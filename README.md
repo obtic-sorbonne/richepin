@@ -78,4 +78,5 @@ L'interface reprend le module de [Risala](https://github.com/obtic-sorbonne/risa
 
 ## Contact
 
-ObTIC – Sorbonne Université · https://obtic.sorbonne-universite.fr/
+Motasem Alrahabi motasem.alrahabi@sorbonne-universite.fr
+
