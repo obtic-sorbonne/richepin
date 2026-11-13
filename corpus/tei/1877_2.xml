@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1877_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">03/01/1877</term>
+          <term type="title">Revue du jour</term>
+          <term type="author">Georges Mayrant</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Gaulois</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Mayrant, « Revue du jour », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 3 janvier 1877, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin publie dans la <hi style="typo_Italique" rend="italic">Lune rousse</hi> la chronique scandaleuse des chiens viveurs : </p>
+          <p style="txt_Normal">J'en connais deux qui sont toujours ensemble, qui n'appartiennent, à personne, qui n'ont ni collier, ni laisse, ni muselière, et qui font la noce…</p>
+          <p style="txt_Normal">Tout le monde les a rencontrés, sans y faire attention, sur le coup de huit heures du soir, au moment du café, flânant, le long du boulevard, entre la rue Montmartre et la place de l'Opéra.</p>
+          <p style="txt_Normal">Car ce sont des boulevardiers, et même des noctambules. </p>
+          <p style="txt_Normal">Ce qu'ils font de leur matinée, et même de leur après-midi, je l'ignore. Sans doute ils nichent dans quelque trou de la banlieue, au pli d'un terrain vague, à l'abri d'une bâtisse abandonnée, ou dans un coin des Halles. Peut-être même changent-ils de domicile tous les jours, selon le hasard, la veine, l'endroit où ils sont quand ils ont envie de dormir. Ils sont assez bohèmes pour cela. Là-dessus, personne ne connait leur secret. </p>
+          <p style="txt_Normal">Mais je sais leur vie de huit heures du soir à cinq heures du matin.</p>
+          <p style="txt_Normal">A huit heures du soir, ils commencent leur tournée par le Suède et le Madrid, et vont ainsi de café en café, récoltant des coups de pied et des morceaux de sucre. </p>
+          <p style="txt_Normal">C'est leur absinthe avant de souper ; car ils soupent. De minuit à trois heures du matin, ils se faufilent dans tous les restaurants nocturnes. Ils entrent doucement, la queue entre les jambes, l'oreille basse, l'échiné de guingois, le nez inquiet, en sondeur. Les patrons et les garçons, qui les connaissent, les guettent souvent pour les flanquer à la porte et leur casser des cannes sur le dos. Mais ils sont plus fins que les patrons et les garçons, ils attendent le moment où on a la tête tournée, ils profitent du moindre éclair de sécurité, et ils se glissent d'un trait sous une banquette, les <hi style="typo_Italique" rend="italic">peinards</hi> ! </p>
+          <p style="txt_Normal">Quelquefois, un consommateur qui les a rencontrés sur le trottoir les amène avec lui. Il faut voir alors comme ils se redressent, comme ils portent beau, comme ils prennent des airs de chiens sérieux et arrivés. Zut pour les patrons, et du flan pour les garçons ! </p>
+          <p style="txt_Normal">Ces soirs-là on monte sur la banquette pour manger, et l'on traine sur le velours des os bien gras, et, sur l'ordre du monsieur protecteur, le garçon apporte de l'eau dans une soucoupe dorée pour tremper les babines du toutou qui rigole. </p>
+          <p style="txt_Normal">Ah ! il y a comme ça de bonnes aubaines. Il y a même des fois où on veut les emmener coucher, leur faire un sort. Mais pas de ça, Lisette. Mes deux chiens sont indépendants. Et ils lâchent brusquement ceux qui leur font des propositions déshonnêtes. Ils ne songent pas à la vieillesse qui vient, au jour où ils auront le nez moins fin, les pattes fourbues, les reins cassés ; ils ne voient pas à l'horizon la fourrière, la hideuse fourrière où on les pendra. Pauvres caniches déclassés ! ils ne pensent jamais à se faire une position.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">GEORGES MAYRANT.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876_1</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">06/01/1876</term>
+          <term type="title">Les Nouveaux journaux</term>
+          <term type="author">Fabrice W.</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Vie littéraire</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Fabrice W., « Les Nouveaux journaux », <hi style="typo_Italique" rend="italic">La Vie littéraire</hi>, 6 janvier 1876 p. 1</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du Site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Les deux derniers mois ont vu paraître sept journaux nouveaux II va sans dire que ce sont des journaux littéraires. Nommons-les dans l’ordre successif de leurs dates d’apparition :</p>
+          <p style="txt_Normal">Le Réveil littéraire et artistique. </p>
+          <p style="txt_Normal">La Vie littéraire. </p>
+          <p style="txt_Normal">Le Siècle littéraire. </p>
+          <p style="txt_Normal">L'Esprit moderne. </p>
+          <p style="txt_Normal">La République des lettres. </p>
+          <p style="txt_Normal">La Chronique illustrée.</p>
+          <p style="txt_Normal">L'Art français. </p>
+          <p style="txt_Normal">Ne faut-il attribuer qu’au hasard la simultanéité de publication de ces nouveautés, ou serait-ce qu’une certaine certitude d’avenir, politiquent parlant (rien qu’un mot en passant), une certaine confiance aient produit ce phénomène heureux ?</p>
+          <p style="txt_Normal">Nous penchons vers cette dernière opinion. Quoiqu’il en soit, signe d’apaisement ou besoin de reconquérir pour notre pays cette place à la tête du mouvement de la pensée en marche, place qui ne lui avait pas été contestée depuis trois siècles, nous nous en félicitons littérairement. Nous saluons ce réveil littéraire de l'esprit moderne qui prouve que l'honorable république des lettres a pris à cœur de faire finir notre <hi style="typo_SC" rend="small-caps">xix</hi>
+							<hi style="typo_Exposant" rend="sup">e</hi> siècle en véritable siècle littéraire. Que l'on nous pardonne de jouer sur les mots et sur les titres, en faveur de notre intention qui est de montrer unis, et marchant résolument au mime but tous ces efforts partiels. Les guidons peuvent être différents, il n’y a qu’une seule bannière, qui porte cette devise : Respect et amour de l’art.</p>
+          <p style="txt_Normal">Le Réveil littéraire, dirigé par M. Hippolyte Buffenoir, nous a donné des articles de critique mordants et originaux, des nouvelles et des fantaisies intéressantes. Nous voudrions en nommer tous les signataires (ceci soit dit aussi pour la suite de notre article), mais cela nous est interdit par l’espace étroit qui nous est réservé. Disons que nous y avons remarqué des lignes spirituelles et paradoxales de M. Jacques Sind et des vers fulgurants de Jean Richepin.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Nous arrivons à la République des lettres, rédacteur en chef : Catulle Mendès. A la première page vingt vers impeccables de Leconte de Lisle ; puis un lambeau magistral de féerie moderne et philosophique, signé Flaubert ; la traduction d’un poème de l’Anglais Swinburne ; Une exécution capitale, de Léon Cladel (que ceux et celles qui ont les nerfs sensibles n’aillent pas jusqu’au bout de ce récit, c’est admissible, mais c’est crânement fait tout de même !) ; des vers encore de Dierx et de Richepin, les poètes virils et philosophiquement forts; des pages énigmatiques et vaguement tendres de Mallarmé; une légende de Louis Ménard ; un article sur le Parnasse contemporain, où reparaît la figure déjà légendaire du bon et brave rieur Glatigny. Tel est ce premier numéro qui annonce un riche et sérieux avenir. Honneur aux maîtres qui ont mené ce bataillon au premier feu !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1876_49</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">21/09/1876</term>
+        <term type="title">Les Mœurs !</term>
+        <term type="author">Francisque Sarcey</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le XIXe siècle</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Francisque Sarcey, « Les Mœurs ! », <hi style="typo_Italique" rend="italic">Le XIX</hi>
+							<hi style="typo_Exposant_Italic" rend="italic sup">e</hi>
+							<hi style="typo_Italique" rend="italic"> siècle</hi>, 21 septembre 1876, p. 2.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Il y a de cela un peu plus de cent ans, Piron, tout jeune alors, provoqué par un autre jeune homme de ses amis, qui n’était rien moins que conseiller au parlement de Dijon, à un cartel de débauche et de poésie, avait composé de verve cette fameuse ode, dont le souvenir a depuis toujours pesé sur sa mémoire. Il fut mandé pour cette débauche d’esprit devant le procureur général, qui ne semblait pas d’humeur à badiner. Savez-vous qui le tira d’affaire ? Un président de cour, l’illustre Bouhier. Cet homme de haute et fine érudition, le moins gourmé des doctes, et très gourmet d’ailleurs, qui se régalait à huis clos, avec son ami La Monnoye, de tous les <hi style="typo_Italique" rend="italic">erotica </hi>et <hi style="typo_Italique" rend="italic">pœtica</hi> de l’anthologie grecque, copiés par Saumaise sur le manuscrit d’Heidelberg, fit venir Piron et lui dit : </p>
+  <p style="txt_Normal">— Jeune homme, vous êtes un imprudent ; mais si l’on vous presse trop pour savoir qui est l’auteur du délit, je vous autorise à dire que c’est moi. » Telles étaient les mœurs du temps. Un grave magistrat n’hésitait pas à pardonner à un garçon d’esprit ces échappées de jeunesse, ces <hi style="typo_Italique" rend="italic">juvenilia</hi>, comme on les a si justement nommées ; il savait bien que ces bouillonnements d’un sang trop impétueux ne tirent pas à conséquence, et que les plus fous deviennent de fort honnêtes gens, et que l’auteur d’une <hi style="typo_Italique" rend="italic">Ode à Priape</hi> est fort capable un jour d’écrire une <hi style="typo_Italique" rend="italic">Métromanie</hi>.</p>
+  <p style="txt_Normal">Un seul vice leur paraissait irrémédiable et digne de tous châtiments : c’était la sottise. Mais avec les gens de talent et d’esprit, il y a toujours de la ressource. Sans doute Piron eut grand tort d’éternuer (c’était son mot favori) les vers scandaleux de l’ode à Priape ; mais comme après tout, il y avait là-dedans quelque étincelle de poésie, on jugeait, au dix-huitième siècle, qu’il fallait passer cette effervescence de libertinage à un jeune homme de vingt ans et l’attendre à d’autres œuvres. C’est cette idée que le vieux et malin Fontenelle résuma un jour sous une forme bien spirituelle, dans un mot qui est resté :</p>
+  <p style="txt_Normal">On parlait de nommer Piron à l’Académie, et ceux qui ne l’aimaient point tâchaient d’éveiller sur cette élection les scrupules de leurs collègues. Ils rappelaient le souvenir de cette ode célèbre, que Piron d’ailleurs avait toujours désavouée. Quand ce fut au tour de Fontenelle d’exprimer son avis : </p>
+  <p style="txt_Normal">— L’ode à Priape... dit-il., oui, je sais bien... l’ode à Priape... Si c’est lui qui l’a faite, il faut le gronder bien fort ; mais, si elle n’est pas de lui, il ne faut pas le nommer. </p>
+  <p style="txt_Normal">Cela n’est-il pas joli et piquant ? </p>
+  <p style="txt_Normal">Toutes ces anecdotes me sont revenues en mémoire, comme je lisais le jugement par lequel M. Jean Richepin, l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, vient d’être condamné à un mois de prison et cinq cents francs d’amende. Il y a déjà quelque temps que j’ai sur ma table de travail ce volume de poésies, et si je n’en avais pas encore parlé au public, c’est que j’en avais été détourné par les soucis de la politique quotidienne. Car il a beaucoup de talent, ce jeune Richepin, et c’est, parmi nos jeunes poètes, un de ceux qui, avec son ami Maurice Bouchor, ont le plus d’avenir. </p>
+  <p style="txt_Normal">J’avais la ferme intention de lui laver la tête. Ce grand gamin de lettres ne s’était-il pas imaginé de mêler à un assez grand nombre de morceaux d’une poésie superbe des fantaisies qui sentent le bohème gouailleur et mal élevé ! Représentez-vous un rapin de génie qui s’interromprait d’un tableau en train pour faire un pied-de-nez ou tirer la langue à la société. C’est l’histoire de Richepin. Ce n’est pas que vous y trouviez rien qui ressemble, même de loin, à l’ode de Piron ou aux épigrammes de Rousseau. Aucune de ces pièces n’est ordurière, ni obscène ; ce ne sont pas même des polissonneries. Régnier en a dit bien d’autres. Ce sont des gamineries d’étudiant, qui trouve plaçant de s'enivrer en un bal public, de briser les pots et de lever le pied à la hauteur de l'œil. Dans tout cela, auraient dit nos pères, il n’y a pas à fouetter un chat. J'aurais mieux aimé assurément que ces niaiseries ne déparassent pas un volume remarquable à tant d’autres points de vue. Mais il est bien probable que l’auteur y tenait plus qu’à tout le reste : à son âge, on croit ne se pouvoir faire remarquer qu’en cassant les vitres. Le travail de ces pièces est exquis ; il les a ciselées avec amour. Quelques-unes sont des modèles de rhythme. Rappelez-vous que le premier volume d’Alfred de Musset fut signalé au public par l’effroyable scandale de la <hi style="typo_Italique" rend="italic">Ballade à la Lune</hi>, à cette lune qui regardait effrontément les ébats de deux jeunes époux. Richepin voulait avoir, lui aussi, sa ballade à la lune. </p>
+  <p style="txt_Normal">— « A quoi bon ? lui aurais-je dit. Voyez ce qui est arrivé de la <hi style="typo_Italique" rend="italic">Ballade à la lune</hi>. Personne ne la lit plus, malgré la grâce du rhythme habilement manié ; tout le monde, au contraire, sait par cœur <hi style="typo_Italique" rend="italic">Portia</hi> et quelques-uns des beaux passages de <hi style="typo_Italique" rend="italic">Franck Belcolor</hi>. Alfred de Musset n’eût-il pas mieux fait de sacrifier cette fantaisie bizarre, qu’il a traînée ensuite des années, comme une burlesque casserole attachée à la queue d’un chien ? Pour combien de gens cet enfant terrible, alors même qu’il était devenu l’Alfred de Musset des <hi style="typo_Italique" rend="italic">Nuits</hi> et de <hi style="typo_Italique" rend="italic">l’Espoir en Dieu</hi>, n’a-t-il pas été l’auteur du <hi style="typo_Italique" rend="italic">point sur l’i </hi>Musset, s’écriait te bourgeois avec un gros rire ; ah ! oui ! C'était dans la nuit brune... et le poète était jugé là-dessus. « Il avait eu le premier tort ; quel besoin avait-il de faire cette niche aux philistins timorés ? Vous, Richepin, mon ami, vous êtes encore plus coupable qu’il ne l’était : car vous n’êtes pas sûr d’avoir l’excuse de son génie. Un jour viendra où vous serez très ennuyé d’avoir écrit certains vers de ce premier volume, et peut être paierez vous cher le plaisir d’avoir fait pâmer de rire quelques têtes folles de jeunes camarades. » </p>
+  <p style="txt_Normal">Je ne me serais pas attendu, en lui parlant ainsi, qu’il pût les payer de la prison. Je révère fort nos magistrats ; mais enfin est-ce leur manquer de respect que de trouver qu’ils n’ont pas toujours autant d’esprit qu’il faudrait pour en avoir assez ? Ils prennent une massue pour assommer une puce. Quoi ! ces bagatelles de poète traînées devant les juges et condamnées après un réquisitoire, où l’on a mis en avant la morale, les principes et le péril social !</p>
+  <p style="txt_Normal">Jadis ces peccadilles littéraires relevaient du tribunal du goût et non de la police correctionnelle. Il n’y avait pour juger l’auteur que les critiques, qui faisaient leur office de leur mieux, et les choses n’en allaient pas plus mal. Un volume de vers n’est guère lu en France que par cinq ou six cents amateurs qui, connaissant les Grecs et les Latins, n’ont plus grand’chose à perdre en fait d’innocence. Celui-là n’avait, j’en mettrais ma main au feu, encore perverti aucun de ses lecteurs. Le voilà signalé aux gens friands de scandale. Ils y chercheront ces pièces érotiques qui ne sont pas, il s’en faut, les meilleures du volume. Est-ce là le résultat qu’ont cherché les juges ? Il est à croire que l’auteur, s’il avait donné une seconde édition de son livre, aurait de lui-même retranché ces <hi style="typo_Italique" rend="italic">juvenilia</hi>, pour n’en pas compromettre le succès dans le monde des femmes. Il se fût corrigé tout doucement ; car il a beaucoup de talent et d’esprit. Si condamnation va l’enfoncer dans ses idées premières. Peut-être aura-t-il la naïveté de poser au martyr ? peut-être voudra-t-il avoir l’air de ne pas céder, et recommencera-t-il ? Bruxelles est là qui lui offrira ses presses. </p>
+  <p style="txt_Normal">Quel dommage qu’il n'y ait plus dans notre magistrature française un président Bouhier ou même un Desbrosses. Il aurait lu le livre ; quelques pièces l’auraient charmé : il eût retrouvé la grâce antique d’André Chénier dans <hi style="typo_Italique" rend="italic">Vieille statue</hi> ; il y eût souri de bon cœur de la <hi style="typo_Italique" rend="italic">Pêche à la ligne</hi> ; il eût admiré quelques morceaux d’un grand souffle, d’une allure jeune et crâne ; il eût surtout été ravi de cette incomparable science du rhythme, de cette virtuosité prodigieuse chez un débutant ; et le volume achevé, il eût mandé l’auteur dans son cabinet : </p>
+  <p style="txt_Normal">— Signez moi mon exemplaire, lui aurait-il dit ; mais ne recommencez plus. Ce n’est pas tout d’avoir de l’esprit, il faut être sage. Et moi, je dirais à nos magistrats : </p>
+  <p style="txt_Normal">- Ce n’est pas tout d’être grave, il faut avoir de l’esprit. </p>
+  <p style="txt_Normal">Francisque Sarcey.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
+

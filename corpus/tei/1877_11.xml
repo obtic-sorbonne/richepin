@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1877_11</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">05/04/1877</term>
+          <term type="title">Les poètes contemporains : Jean Richepin (1)</term>
+          <term type="author">André Theuriet</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Vie littéraire</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">André Theuriet, « Les poètes contemporains : Jean Richepin (1) », <hi style="typo_Italique" rend="italic">La Vie littéraire</hi>, 5 avril 1877, p. 1-2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Vers 1867, un petit groupe poétique, l’école parnassienne, s’épanouit à l’ombre de la renommée de trois maîtres poètes : — Baudelaire, Leconte de Lisle, Banville, — comme un semis de fleurettes bizarres à l’abri de trois beaux arbres de haute futaie. Dès cette époque, les esprits qui s’intéressaient encore à l’histoire littéraire eurent certaines raisons de pressentir que cette floraison un peu artificielle serait rapidement étouffée par un violent épanouissement de plantes plus sauvages et plus vivaces. En effet, toute proportion gardée, les Parnassiens, avec leur impassibilité voulue, leur dédain de la vie moderne, leur dogmatiste féroce en matière de prosodie, ressemblaient de loin à cette hautaine école de Malherbe qui, à la fin du XVI<hi style="typo_Exposant" rend="sup">e</hi> siècle, régentait le Parnasse et s’attirait cette rude apostrophe de Mathurin Régnier : </p>
+          <quote rend="quotation" style="txt_Citation">Froids à l’imaginer, car s’ils font quelque chose. </quote>
+          <quote rend="quotation" style="txt_Citation">C’est proser de la rime et rimer de la prose </quote>
+          <quote rend="quotation" style="txt_Citation">Que l’art lime et relime et polit de façon </quote>
+          <quote rend="quotation" style="txt_Citation">Qu’elle rende à l’oreille un agréable son, </quote>
+          <quote rend="quotation" style="txt_Citation">Et voyant qu’un beau feu leur cervelle n’embrase </quote>
+          <quote rend="quotation" style="txt_Citation">Ils attifent leurs mots, ajolivent leur phrase...</quote>
+          <p style="txt_Normal">De même que le despotisme de Malherbe détermina une réaction et fit surgir des révoltés comme Théophile et Saint-Amand, le poète de <hi style="typo_Italique" rend="italic">Crevaille</hi>, ainsi les dogmes absolus, les formules étroites de l’école parnassienne ont provoqué une explosion de poésie tapageuse, un peu cynique et débraillée, mais au demeurant bien plus vivante et plus humaine. L’un des nouveaux venus, M. Maurice Bouchor, a dit vertement leur fait aux membres du Cénacle, et leur a déclaré tout net que leur régime débilitant ne saurait lui convenir ; </p>
+          <quote rend="quotation" style="txt_Citation">L’amour ne vous a pas tendu son large verre, </quote>
+          <quote rend="quotation" style="txt_Citation">Le vin n’empourpre pas vos fronts décolorés :</quote>
+          <quote rend="quotation" style="txt_Citation">Dans un air étouffant votre muse sévère </quote>
+          <quote rend="quotation" style="txt_Citation">D’huile rance imprégna vos vers élaborés...</quote>
+          <quote rend="quotation" style="txt_Citation">Mais nous, dont la vigueur encore se développe, </quote>
+          <quote rend="quotation" style="txt_Citation">……………………………………………….</quote>
+          <quote rend="quotation" style="txt_Citation">Sous ouvrons notre esprit à toute idée humaine.</quote>
+          <quote rend="quotation" style="txt_Citation">et la réalité, toujours belle sans choix,</quote>
+          <quote rend="quotation" style="txt_Citation">Nous découvre un plus large et plus riche domaine </quote>
+          <quote rend="quotation" style="txt_Citation">Que les souvenirs grecs ou les rêves chinois.</quote>
+          <p style="txt_Normal">Le chef de ces violents, le capitaine de cette bande de renverseurs de dieux, est M. Jean Richepin, l’auteur de cette <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> qui a reçu la férule du tribunal correctionnel et a dû à cette circonstance, non pas tout son succès, — car le livre est plein de talent — mais une publicité dont les volumes de vers, même les meilleurs, ne jouissent que rarement. On me dit que M. Richepin est sorti de l’Ecole normale. Allez donc croire après cela à l’influence des milieux ? Eût-on jamais supposé que de cet austère bâtiment de la rue d’Ulm, dont les couloirs sonores semblent hantés par de nobles périphrases et de solennelles prosopopées, dût jaillir une voix effrontée et narquoise, entonnant dans la langue de Villon ce cantique des gueux ?</p>
+          <quote rend="quotation" style="txt_Citation">Vous, que le chaud soleil a teints, </quote>
+          <quote rend="quotation" style="txt_Citation">Hurlubiers dont les peaux binettes </quote>
+          <quote rend="quotation" style="txt_Citation">Ressemblent à l’or des gratins, </quote>
+          <quote rend="quotation" style="txt_Citation">Gouges au front plein de frisettes, </quote>
+          <quote rend="quotation" style="txt_Citation">Mômignards nus sans chemisettes, </quote>
+          <quote rend="quotation" style="txt_Citation">Vieux à l’œil cave, au nez rugueux, </quote>
+          <quote rend="quotation" style="txt_Citation">Aux mentons en casse-noisettes, </quote>
+          <quote rend="quotation" style="txt_Citation">Le poète est le roi des Gueux.</quote>
+          <p style="txt_Normal">D’où qu’elle vint, la chanson était une gaillarde chanson, et le chanteur un hardi poète. De toutes parts, on lui a fait accueil, et cet audacieux a reçu du premier coup une bienvenue qu’on ne prodigue guère d’habitude aux poètes débutants. I1 ne faudrait pas croire cependant qu’il n’y ait eu là qu’un succès de scandale, et que le tapage fait autour de ce livre ait été la principale cause de la réussite. Non, il y avait autre chose dans cette vogue extraordinaire. Les lettrés saluèrent dans ce nouveau poète deux qualités bien françaises : — l’esprit et le naturel, — deux denrées assez rares dans la poésie contemporaine, et qu’on ne rencontrait qu’à très petites doses dans les productions de l’école paroissienne.</p>
+          <p style="txt_Normal">Parmi les Parnassiens il y avait des virtuoses très-habiles, des psychologues raffinés et de subtils coupeurs de cheveux en quatre, mais leur cénacle sentait le renfermé ; — et la preuve c’est que les meilleurs d’entre eux se sont hâtés d’en sortir, dès qu’ils ont eu un public. Dans ce petit temple plein de parfums exotiques, on avait la nostalgie de la nature et du plein air. On n’y sentait ni sincérité ni passion vraie, et on était tenté de crier à cette poésie maladive et crépusculaire les mots que George Sand adresse à l’un de ses personnages : « Ouvre donc la « bouche quand tu parles, pose donc les pieds « quand tu marches, mange donc avec les « dents, pleure donc avec les yeux, vis donc « de la poitrine et non des sourcils... Si tu es « une fleur ou un papillon, envole-toi ; si tu es « morte, dis-le tout de suite ! » Avec M. Jean Richepin, on est tout heureux de retrouver une poésie bien vivante, bien en chair, ayant de robustes poumons dans la poitrine et du sang sous les ongles. Il suffit de lire la partie de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> intitulée les Gueux aux champs, pour reconnaître qu’on a affaire à un talent vigoureux et bien portant. Le vers de M. Richepin est plein, sonore et forgé de main d’ouvrier. Le poète se sert merveilleusement des ressources emmagasinées avec soin par l’école parnassienne ; comme ses devanciers, il sait trouver des coupes ingénieuses, des rythmes heureux, des rimes riches et neuves, mais de plus qu’eux il a l’émotion, le coup d’aile et une imagination féconde. Certaines pièces : Vieille statue, le Bouc aux enfants, Tristesse des bêtes, Idylles des pauvres, ont une sobriété lumineuse tout à fait grecque, avec une note de passion moderne. On y sent passer un souffle de Théocrite et de Burns, sans que cette double influence tourne jamais au pastiche. Chaque poème a une saveur, un accent tout personnels. On peut citer comme caractéristique de la manière originale de M. Richepin la pièce qui a pour titre : Oiseaux de passage.</p>
+          <p style="txt_Normal">Le poète décrit une cour de ferme, paisible et vulgaire, où, l’œil mi-clos, d’un air satisfait, tous les oiseaux domestiques : pigeons, canards, coqs et dindons, se prélassent dans un béat assoupissement. Tout à coup, bien haut dans le ciel, passe un grand vol d’oiseaux voyageurs, et cette apparition étrange met en rumeur la basse-cour. Les pigeons ont des cris de stupeur, et le coq jette un appel strident vers les hauts pèlerins du ciel. « Soyez donc calme, bourgeois ! s’exclame à son tour ironiquement le poète, il n’y a rien de commun entre eux et vous... » </p>
+          <quote rend="quotation" style="txt_Citation">Regardez-les passer ! Eux, ce sont les sauvages. </quote>
+          <quote rend="quotation" style="txt_Citation">Ils vont où leur désir le veut, par-dessus monts. </quote>
+          <quote rend="quotation" style="txt_Citation">Et bois, et mers, et vents, et loin des esclavages. </quote>
+          <quote rend="quotation" style="txt_Citation">L’air qu’ils boivent ferait éclater vos poumons.</quote>
+          <quote rend="quotation" style="txt_Citation">……………………………………………………..</quote>
+          <quote rend="quotation" style="txt_Citation">Ils sont maigres, meurtris, las, harassés, qu’importe ! </quote>
+          <quote rend="quotation" style="txt_Citation">Là-haut chante pour eux un mystère profond. </quote>
+          <quote rend="quotation" style="txt_Citation">A l’haleine du vent inconnu qui les porte </quote>
+          <quote rend="quotation" style="txt_Citation">Ils ont ouvert sans peur leurs deux ailes. Ils vont ! </quote>
+          <quote rend="quotation" style="txt_Citation">La bise contre leur poitrail siffle avec rage, </quote>
+          <quote rend="quotation" style="txt_Citation">L’averse les inonde et pèse sur leur dos. </quote>
+          <quote rend="quotation" style="txt_Citation">Eux, dévorant l’abîme et chevauchant l’orage, </quote>
+          <quote rend="quotation" style="txt_Citation">Ils vont loin de la terre, au-dessus des badauds.</quote>
+          <p style="txt_Normal">Ce mélange de sarcasme, d’humour et de lyrisme ; cette pitié virile pour les choses, les bêtes, les pauvres gens ; ce naturalisme profond imprégné d’une vive sensibilité, on le trouvera dans Première gelée, Noël misérable, La petite qui tousse, etc., et surtout dans la sombre et magistrale pièce qui clôt le volume : La fin des gueux, un morceau peint à larges coups de pinceau, avec une fougue sauvage et mélancolique. Je laisse de côté les sonnets bigornes, et les chansons à boire, où M. Richepin semble avoir pris trop au sérieux son rôle de disciple de Villon ; je n’y vois que des espiègleries regrettables, n’ayant rien à démêler avec l’art, et écrites uniquement en vue d’ébaubir les bourgeois. Mais je garde de ce volume une impression de haute poésie, robuste, trempée aux sources mêmes de la saturent se tenant toujours, en tant que langue et franchise d’allure, dans la saine tradition française.</p>
+          <p style="txt_Normal">Dans le public lettré, ceux qui avaient goûté le talent de M. Jean Richepin comme ceux qui l’avaient discuté, amis et ennemis, admirateurs et détracteurs, attendaient curieusement le poète à son second volume. Cette seconde publication a surpris du même coup les amis et les malveillants. Sous le titre des <hi style="typo_Italique" rend="italic">Morts bizarres</hi>, le livre attendu contenait des nouvelles en prose, des récits courts, spirituels, bien menés, trahissant un peu trop peut-être la fréquentation d’Edgard Poë, mais en somme ayant du relief, de l’humour et de l’originalité. Là encore l’auteur est resté dans la bonne tradition française. En ce temps de prose prolixe, où, sous prétexte d’analyse exacte, on plaque brutalement les couleurs sans les nuancer, et où on semble avoir perdu l’art de composer, c’est merveille de rencontrer un écrivain sachant encore conter avec sobriété et précision. Voyez cependant le mérite d’une œuvre savamment composée, où aucun détail n’est inutile, où les effets sont habilement ménagés ! Les vingt pages de <hi style="typo_Italique" rend="italic">l’Assassin nu</hi> ou du <hi style="typo_Italique" rend="italic">Chef-d'œuvre du crime</hi> produisent une impression bien autrement dramatique que tel roman avec ses longs chapitres bourrés de descriptions et d’analyses. Cette précieuse sobriété ne serait un danger que si elle tournait à la sécheresse, et c’est là l’écueil dont M. Richepin devra se garer. Il y a dans les <hi style="typo_Italique" rend="italic">Morts bizarres</hi> quelques morceaux qui sont de vrais squelettes de récits, et où on regrette de ne pas trouver un peu plus de chair sur les os.</p>
+          <p style="txt_Normal">Je voudrais pouvoir dire, en terminant cette étude, que le nouveau volume de vers de M. Jean Richepin me satisfait à l’égal de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, malheureusement je suis forcé de convenir que le livre des <hi style="typo_Italique" rend="italic">Caresses</hi> m’a fait éprouver une légère déception. L’auteur a voulu y célébrer l’amour à sa façon ; non pas l'amour chaste, élégiaque ou romanesque, mais, dit-il bien haut, l’amour vivant, « l’amour humain. » Or, j’ai beau me dépouiller de tous les préjugés bourgeois qui me restent, je ne trouve rien de bien humain dans cette débauche purement charnelle qui se prolonge pendant tout un volume. Je m’intéresse peu à ces goinfreries de sensualité, à cette <hi style="typo_Italique" rend="italic">platée de baisers sentant la dragée</hi>, à ces repues franches qui recommencent toujours et lassent à force de monotonie brutale. Certes, dans les <hi style="typo_Italique" rend="italic">Caresses</hi>, M. Richepin n’a perdu aucune de ses qualités d’artiste, mais je vois reparaître avec peine dans ce volume, les subtilités raffinées, les audaces voulues, les fanfaronnades peu sincères que je reprochais tout à l’heure à l'école parnassienne. Si les amours des bourgeois, comme le prétend le poète, « sont des fromages mous » les siens ressemblent un peu trop à un roquefort persillé, vermiculant et prodigieusement avancé. Cet amour fleure peau, où il n’entre pas un atome de passion, me touche si peu que, lorsque le poète l’a perdu, je ne me sens nullement ému par son désespoir. L’un ne me paraît pas plus sincère que l’autre. Je suis tenté de crier à ce faux désespéré : — Pourquoi geindre de la sorte ? L’amour n’était pour toi qu’une ripaille des sens, la première belle fille venue te redonnera le même régal ; il n’y a pas là de quoi te sauver au bord de la mer pour pleurer un trésor qui n’était qu’un tas de monnaie courante et banale...</p>
+          <p style="txt_Normal">Et pourtant, c’est dans cette dernière partie du livre, nivôse, que sont les meilleures pièces ! — L’oubli impossible, L’inconsolable, Deux liards de sagesse, Vaines paroles, Parfum suprême, etc. Mais n'importe, l’effet de l’ensemble est manqué ; le livre des <hi style="typo_Italique" rend="italic">Caresses </hi>est inférieur à la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>.</p>
+          <p style="txt_Normal">Notre temps n’est pas déjà si prude et chacun y peut chanter l’amour à sa guise, mais, pour que cet amour intéresse, il faut avant tout qu’on le sente sincère. Je ne dirai pas à M. Jean Richepin de mettre dans ses poèmes d’amour plus de sensibilité : il me rirait au nez ; cette qualité-là n’est plus à la mode. Mais je lui demanderai d’y mettre de la passion, de la vraie, bien palpitante et saignante, comme celle de Musset ou de Heine. Alors il pourra, sans se soucier de scandaliser les bourgeois ou de leur plaire, annoncer qu'il chante « l’amour vivant, l’amour humain, » — et sa chanson trouvera de l’écho.</p>
+          <p style="txt_Normal">ANDRÉ THEURIET</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

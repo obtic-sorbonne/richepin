@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1916</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+			<textClass>
+				<keywords scheme="indexation">
+					<term type="id">vide</term>
+					<term type="date">date document au format 01/01/1900</term>
+					<term type="title">titre document</term>
+					<term type="author">auteur document</term>
+					<term type="recipient">vide</term>
+					<term type="lang">fr</term>
+					<term type="edition">vide</term>
+					<term type="publisher">vide</term>
+					<term type="topTitle">vide</term>
+					<term type="project">Jean Richepin</term>
+				</keywords>
+			</textClass>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1916</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Janvier</head>
+					<div type="section2" xml:id="div2">
+						<head style="T_2" subtype="level2">Anonyme, « Souvenez-vous ! » <hi style="typo_Italique" rend="italic">La Lecture</hi>, 2 janvier 1916, p. 86.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">C’est une belle ovation qui accueillit Jean Richepin à la matinée de la Sorbonne où il fit connaître la création, sous sa présidence, de la Ligue « Souvenez-vous ! » C’est, en effet, une œuvre indispensable que celle qui a pour but de ne laisser jamais oublier les crimes abominables commis par les Allemands au cours de cette guerre, et d’en tirer les enseignements qu’ils comportent.</p>
+						<p style="txt_Normal">La nouvelle Ligue est patronnée par les noms les plus illustres, à la tête desquels nous remarquons les Ambassadeurs, les Présidents des Chambres et de nombreuses notabilités de l’Institut, du Parlement, des lettres, des arts, etc. Dans le Comité de direction, nous voyons figurer MM. Jean Richepin, Paul Escudier, Ch. Guernier, Romain Coolus, Ed. Benoit-Lévy, F. Laudet, l’abbé Wetterlé, etc.</p>
+						<p style="txt_Normal">La tâche de la nouvelle Ligue est aussi vaste qu’importante, puisqu’il s’agit d’établir les archives écrites et photographiques des crimes allemands, et de répandre ces documents dans le monde entier. Par des livres, des conférences, des images, des commémorations, il faudra entretenir cette haine du Boche que la Kultur aura mise au cœur de tous les civilisés, il faudra lutter contre une nouvelle invasion des Boches et de leurs produits.</p>
+						<p style="txt_Normal">Demandez les notices au siège provisoire, 167, rue Montmartre. Les adhésions y sont reçues toute la journée et par poste. Des conférences seront organisées des sections seront créées partout (Adhérent, t te. ; Membre actif, 5 fr. ; Honoraire, 20 fr. ; Fondateur, 100 fr. ; Donateur, 200 fr. et au-dessus).</p>
+						<p style="txt_Normal">L’adhésion à cette œuvre s’impose à tous les patriotes, à tous les braves gens de tous les pays.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div3">
+					<head style="T_1" subtype="level1">Février</head>
+					<div type="section2" xml:id="div4">
+						<head style="T_2" subtype="level2">Anonyme, « Le Livre rouge », <hi style="typo_Italique" rend="italic">L’Intransigeant</hi>, 26 février 1916, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_local_normal_gras">Les atrocités allemandes résumées. Quarante estampes de J.-G, Doumergue. </p>
+						<p style="txt_Normal">Ce sont quarante estampés de J.-G Doumergue commentées par Jean Richepin et Paul Escudier et précédées d’un dessin de Léandre. Les légendes des dessins ont été prises dans les rapports officiels des gouvernements alliés, et l’artiste, d’un crayon puissant, a évoqué les scènes de sauvagerie, la cruauté imbécile, les tortures effroyables imaginées par nos ennemis. Napoléon affirmait que le croquis le plus simple lui en disait plus long qu’un long rapport. Cette opinion se vérifie une fois de plus. Ces quarante pages offrent en un puissant raccourci toute la terrible gamme des actes abominables des Allemands qu’ont appris au monde les rapports indiscutablement authentiques établis d'après des témoignages oculaires. </p>
+						<p style="txt_Normal">Tout serait à citer de l’épilogue du maître Jean Richepin, chaleureux évocateur entraînant. Voici en quels termes il s’adresse aux neutres :</p>
+						<p style="txt_Normal">« ...Témoins qui êtes désormais en possession de la vérité, de quel droit vous soustraire au devoir impérieux de la formuler telle qu’elle vous apparaît. Témoins ! impartiaux qui avez vu des faits réels, n’avez-vous point qualité pour lui être les plus sûrs arbitres ? Si vous êtes des hommes libres et même tout bonnement des hommes, rien de plus, mais des hommes ayant le respect et l’amour de leur humanité, comment ne vous sentiriez-vous pas mourir de honte, et de rage impuissante, et d’humiliation rentrée, et de mépris total pour vous-mêmes, en ayant seulement balbutié que vous vous refusez à cet arbitrage.</p>
+						<p style="txt_Normal">« ...Non, si lourd et si solidement noué sur votre bouche que soit le bâillon de la terreur vous condamnant au silence, vous ne resterez plus muets, à présent que vous avez vu ! Vous l’arracherez ce bâillon, bon pour des esclaves ! Vous ne le laisserez point étouffer dans votre gorge le cri de votre conscience libre qui veut crier au monde, son grand cri de justice, de civilisation, d’humanité, dé révolte contre l'atroce et immonde barbarie. </p>
+						<p style="txt_Normal">« Debout, donc, les peuples ! Debout, tous les peuples de la Terre ! Debout pour le verdict ! » Dans le prologue, M. Paul Escudier, député de Paris, vice-président de la commission des affaires étrangères de la Chambre, retrace les efforts faits pour endiguer pour réglementer la guerre, efforts aux quels hypocritement l’Allemagne disait apporter son concours. Puis, après avoir énuméré les forfaits commis dès le premier jour-des hostilités par nos ennemis, M. Paul Escudier continue ainsi, parlant aux membres jusqu’ici spectateurs impassibles de l’atroce mêlée j « Voilà que surgissent devant vous les martyrisés 1 Resterez-vous impassibles I « Il faut que votre conscience s’élève ! II faut que vous le compreniez : le même sort <hi style="typo_Italique" rend="italic">menace</hi> les vôtres, et déjà les attentats, les incendies, les complots ténébreusement organisés sont l’indice précurseur de l’égorgement des nations.... « Heureux ceux qui, après avoir courbé leur iront devant les tombes désolées ? sa relèveront brûlants d’une sainte colère pour maudire les assassins, dont les sous-marins pirates—dignes du drapeau noir — transforment les mers en un sépulcre d’innocents. « Heureux les peuples qui oseront ériger leur glaive contre les maudits et se rangeront aux côtés des armées libératrice ? pour hâter la bonne victoire. « Ainsi magistralement présenté, ainsi luxueusement édité, « le Livre rouge », qui a déjà recueilli d’innombrables souscriptions, sera demain dans toutes les mains. Avec de pareilles publications les Français de l’avenir se souviendront</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div5">
+					<head style="T_1" subtype="level1">Avril</head>
+					<div type="section2" xml:id="div6">
+						<head style="T_2" subtype="level2">Etienne Charles, « Récits de guerre par M. Jean Richepin », <hi style="typo_Italique" rend="italic">La Croix</hi>, 8 avril 1916, p. 5.</head>
+						<p style="txt_Normal">La série de conférences sur « l'effort français », organisée par la Société des conférences, a pris fin aujourd’hui avec une brillante causerie de M. Jean Richepin, qui avait pris comme sujet : « Récits de guerre ». </p>
+						<p style="txt_Normal">De tous les conférenciers qui se disputent actuellement la faveur du public, M. Jean Richepin est celui dont la vogue est la plus grande. Où qu’il parle et quel que soit le sujet qu'il traite, il fait toujours salle comble, parce qu’il a sur tous ses confrères un précieux avantage : alors qu’ils lisent, il dit, et tout autre est l'effet produit. Servi par sa forte culture et emporté par sa fougue naturelle, il sait, dans ses improvisations, intéresser, charmer, captiver son auditoire que tantôt il amuse et tantôt il émeut, il anime son discours des digressions que lui suggère le déroulement de sa pensée. Enfin, il est doué d’un organe sonore, et sa voix est ample et chaude ; il gesticule, s'il le faut même il crie. En un mot, ce causeur est un orateur. </p>
+						<p style="txt_Normal">Tout d’abord, il a entretenu l'assistance de quelques-uns des plus célèbres récits de guerre, de ceux qui sont devenus classiques et cités comme les modèles du genre- : la saisissante <hi style="typo_Italique" rend="italic">Prise de la redoute</hi>, l’une des plus célèbres nouvelles de Prosper Mérimée, qui donne si forte ment la sensation de la chose vue et vécue ; l'admirable description de la bataille de Waterloo, au début de la <hi style="typo_Italique" rend="italic">Chartreuse de Parme</hi>, un morceau qui est peut-être le chef-d’œuvre de Stendhal et &amp; propos duquel Balzac écrivait à l’auteur : « J'ai déjà lu dans le <hi style="typo_Italique" rend="italic">Constitutionnel</hi> un article de la <hi style="typo_Italique" rend="italic">Chartreuse</hi> qui me fait commettre le péché d'envie. Oui, j’ai été saisi d'un accès de jalousie à cette superbe et vraie description de bataille que je rêvais pour les Scènes de la vie militaire, la plus difficile portion de mon œuvre, et ce morceau m’a ravi, chagriné, enchanté, désespéré. Je vous le dis naïvement » ; les pages de Guerre et paix, où Tolstoï a fait une peinture si vraie des batailles des troupes russes contre les armées de Nazsolin ; les prodigieux poèmes où, en quelques centaines de vers, Victor Hugo a su renfermer de formidables épopées, comme le Cimetière d’Eylau, la Légende des siècles et le Waterloo, les Châtiments, et le récit, en prose, non moins épique, de la bataille de Waterloo. M. Jean Richepin a lu, joué plutôt, quelques extraits de ces récits, avec cet enthousiasme, cette ardeur et cette exaltation lyrique qu’il sait si bien communiquer à' son auditoire. (Puis il a parlé des récits de guerre d’au jourd’hui, dont il a lu, avec la même force expressive, de nombreux passages. Il les a pris de préférence dans les lettres de soldats, dans les relations de témoins ou d’auteurs du terrible et glorieux drame publiées par les journaux, mais le plus possible en faisant porter son choix sur des lettres et sur des relations anonymes ou tout au moins n'émanant pas d’écrivains professionnels, car ceux-ci, quoi qu'ils fassent, se laissent involontairement aller à envelopper la chose vue d’une adventice parure de littérature qui la gâte en croyant l’embellir. C’est, dans de tels récits, la vérité toute simple que nous recherchons et que nous aimons. Le conférencier a, d’ailleurs, constaté combien il y a d’authentique beauté, de puissance tragique dans ces notes sans prétention, écrites par des soldats qui ne font pas de phrases et qui disent tout uniment, tout bonnement, ce qu’ils ont vu. Et, en effet, ce qu’ils ont vu — qui est souvent ce qu’ils ont fait eux-mêmes — est d’une si extraordinaire grandeur que la littérature n’y saurait rien ajouter, mais, au contraire, y apporterait quelque chose de factice, d'artificiel, de théâtral, tout à fait déplacé en l’occasion. Certains récits de guerre du" à des soldats Illettrés, mais que leur sujet a suffi à inspirer et à sont des pages superbes qui pourront quelque jour figurer avec honneur aux anthologies. </p>
+						<p style="txt_Normal">Etienne Charles</p>
+					</div>
+					<div type="section2" xml:id="div7">
+						<head style="T_2" subtype="level2">Anonyme, « Souvenez-vous », <hi style="typo_Italique" rend="italic">Le Petit Provençal</hi>, 9 avril 1916 p. 3.</head>
+						<p style="txt_Normal">C'est une belle ovation qui accueillit Jean Richepin à la matinée de la Sorbonne, où il fit connaître la création, sous sa présidence, de la Ligue « Souvenez-vous ! ». C’est, en effet, une Œuvre indispensable que celle qui a pour but de ne laisser jamais oublier les crimes abominables commis par les Allemands au cours de cette guerre et d’en tirer les enseignements qu’ils comportent.</p>
+						<p style="txt_Normal">La nouvelle Ligue est patronnée par les noms les plus Illustres, à la tête desquels nous remarquons les ambassadeurs, les présidents des chambres et de nombreuses notabilités de l'Institut, du Parlement, des Lettres des Arts, etc. Dans le Comité de direction nous voyons figurer MM. Jean Richepin, Paul Escudier, Herriot, Beauquier, Ch. Guernier. Romain Coolus, Ed. Benoît-Lévy, F. Laudet, l'abbé Wetterté, etc.</p>
+						<p style="txt_Normal">La tâche de la nouvelle Ligue est aussi vaste qu'importante, puisqu'il s’agit d’établir les archives écrites et photographiées des crimes allemands, et de répandre ces documents dans le monde entier. Par des livres, des conférences, des images, des commémorations, il faudra entretenir cette haine du Boche que la culture aura mise au cœur de tous les civilisés, il faudra lutter contre une nouvelle invasion des Boches et de leurs produits.</p>
+						<p style="txt_Normal">Demandez les notices au siège provisoire. 167, rue Montmartre. Les adhésions y sont reçues toute la journée et par poste. Des conférences seront organisées, des sections seront créées partout (Adhérent, 2 fr.: membre actif. 5 fr. : honoraire. 20 fr. ; fondateur, 100 francs ; donateur, 200 fr., et au-dessus).</p>
+						<p style="txt_Normal">L’adhésion à cette œuvre s'impose à tous les patriotes, à tous les braves gens de tous les pays.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div8">
+					<head style="T_1" subtype="level1">Mai</head>
+					<div type="section2" xml:id="div9">
+						<head style="T_2" subtype="level2">G. Latouche, « Récits de guerre par Jean Richepin » <hi style="typo_Italique" rend="italic">La Lecture</hi>, 21 mai 1916, p. 323-325.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Il y a des gens qui s’étonnent que la guerre actuelle n’ait point encore son poète, son historien, son littérateur. Les grandes épopées n’ont presque jamais eu leurs poètes ou leurs écrivains. C’est longtemps après qu’une imagination de poète ou d’écrivain est échauffée, ensemencée par tout ce qu’une guerre comme cette guerre effroyable et terrible dont nous souffrons a jeté autour d’elle, et qu’il en jaillit ou une œuvre historique, ou une œuvre littéraire, ou des romans.</p>
+						<p style="txt_Normal">« C’est qu’en effet, dit très bien M. Jean Richepin, la littérature n’est pas autre chose que la transposition de la réalité sur un plan supérieur. Mais quel est le plan, aujourd’hui, qui pourrait être supérieur à cette réalité dans laquelle nous vivons ? — Aucun. »</p>
+						<p style="txt_Normal">Aussi dans sa conférence intitulée : « Récits de guerre », Jean Richepin déclare-t-il qu’il parlera le moins possible, mais qu’il fera entendre des choses infiniment plus belles que tout ce qu’il pourrait inventer, car il fera connaître des notes, des lettres de « simples », à part deux écrivains professionnels qu’il citera parce qu’ils ont été au front et en ont rapporté leurs impressions. « Quand ils les ont écrites, ils n’ont plus été du tout littérateurs, ils sont arrivés à ce comble de la littérature qui est de ne plus en faire. » Ils racontent alors comme raconte le pauvre soldat qui était à côté d’eux, et qui raconte ce qu’il a vu, simplement.</p>
+						<p style="txt_Normal">Le premier écrivain que cite Jean Richepin, c’est Charles Le Goffic qui a fait sur l’épopée de Dixmude un livre magnifique dont tous les éléments ont été recueillis parmi ses admirables fusiliers marins commandés par l’amiral Ronach et parmi lesquels, d’ailleurs, il y avait aussi des gens du Midi avec les Bretons, et même des gens de Paris :</p>
+						<p style="txt_Normal">« Allemands et Français ne formaient plus qu’une grande mêlée hurlante qui tourbillonnait en ville et sur les bords du canal de l'Yser. On se fusillait à bout portant ; on s’égorgeait à la baïonnette, au couteau, à coups de crosse, et quand les crosses étaient rompues à force de cogner, on avait encore ses pieds, ses poings, sa tête, ses dents. A trois heures de l’après-midi, la moitié de nos hommes étaient hors de combat, tués, blessés ou prisonniers, et les colonnes allemandes, par la brèche ouverte dans la défense, continuaient à tomber dans Dixmude. Elles nous refoulaient vers les ponts que nous tenions toujours, que nous tiendrons jusqu’au bout. L’ennemi pourra prendre Dixmude, — le petit matelot a raison, — il ne passera pas l’Yser...</p>
+						<p style="txt_Normal">« Ecumant, la face pourpre, un marin qui a vu tomber son frère, jure qu’il aura la peau de vingt Boches. Il les compte à mesure que sa baïonnette plonge : « Et d’un ! « et de deux ! et de trois ! et de quatre ! » Ainsi jusqu’à vingt-deux. Quand il n’a plus de ventre biche à crever, il se retourne contre ses compagnons ; il était fou. »</p>
+						<p style="txt_Normal">Et voyez ce récit de la bataille : « Ici dans l’ivresse de la mêlée, coude à coude, sur seize rangs d’épaisseur, les Boches n’ont qu’une grande âme collective et farouche ; ils avancent d’un mouvement rythmique, à peine onduleux quand la mitraille les bat, vrais fils de ces autres barbares qui se liaient de chaînes pour ne faire qu’un bloc dans la mort ou dans la victoire. Une odeur d’alcool, d’éther et de meurtre les précédait, comme l’haleine de cette machine sanglante. Nos hommes les laissèrent approcher à moins de cent mètres. Aux cris de « Vorwaerts » (En avant !) partis des rangs ennemis, répondirent brusquement chez nous les ordres : « Feu à volonté, feu à répétition ! » jetés par les officiers et les premiers maîtres. Derrière leurs créneaux, dans le bourdonnement des balles et l’éclatement des shrapnells, les fusiliers ne perdaient pas un de leurs coups. Nos mitrailleuses se mettaient de la partie. « On va t’en moudre ! » hurlaient les pointeurs, gagnés à leur tour par l'ivresse contagieuse de la bataille. Les Allemands avançaient toujours, mais leurs masses n’étaient plus aussi profondes, la machine disloquée ne jouait plus que faiblement. Elle vint râler son dernier effort au pied des tranchées, dans les réseaux de fils de fer barbelés où chaviraient les morts sur les vivants. A huit heures du soir, trois coups de sifflet stridents comme une sirène d’usine mettaient fin au travail de ce monstrueux organisme.</p>
+						<p style="txt_Normal">« Depuis six heures on se battait dans la nuit. Une fois de plus nous étions vainqueurs, mais à quel prix ! »</p>
+						<p style="txt_Normal">Quand les littérateurs disent ce qu’ils ont vu, c’est aussi beau qu’aucune autre littérature et ça n’a pas l’air d’en être.</p>
+						<p style="txt_Normal">Après Charles Le Goffic, Henri Massis. Celui-ci est un jeune universitaire de grand talent. Tout jeune, — 26 ans à peine, — marié, père de famille, il est parti le second jour de la mobilisation : il a été grièvement blessé au pied. Voici comment il raconte une attaque à la baïonnette :</p>
+						<p style="txt_Normal">« Les hommes reçoivent l’ordre de l’attaque sans broncher. Une lueur brille dans les yeux de ces groupes de glaise, reliefs vivants de la tranchée étroite. Presque à chacun d’eux on commente l’attaque, car nos hommes aiment à savoir ce qu’ils font.</p>
+						<p style="txt_Normal">{324}</p>
+						<p style="txt_Normal">« C’est l'heure. Le lieutenant K... est à notre gauche : je suis à ses côtés avec la liaison. A voix étouffée : « Demandez au lieutenant M... s’il est prêt... Faites passer. » Et l’on entend la phrase passer de bouche en bouche puis se perdre... Mais avant que la réponse nous parvienne, le noir cyclone de l’artillerie souffle au-dessus de nous... Seconde d’hésitation, pendant laquelle il semble qu’une bataille déjà fasse rage derrière l’horizon impénétrable. Mus par une force folle, nous bondissons dans la nuit... Tout, soudain, s’éclaire d’une lueur verte, cinéraire, lumière d’artifice, étrange, fantastique, où nous nous agitons comme des ombres démesurées... Autour de nous le sourd grondement du 90 qui fait comme une basse au chant inexorable du 73 et, distinct, le crépitement des mitrailleuses ; là-bas, la nuit transpercée d’éclairs. Est-ce cette vision qui nous tient en arrêt à un pas de la tranchée allemande, immobiles, ou l’étonnement d’être là tous vivants.« Mais avancez, avancez donc, hurle K... ; sautez, nous l’avons... » Est-ce possible ? Nous avons leur première ligne ! Quelques coups de feu et ils ont fui... Tous nous nous ruons dans le boyau qui mène à la seconde. Nous tuons tous les occupants qui essaient de fuir; nous nous jetons dans la seconde ligne que la section de V... occupe déjà. Nous crions éperdument : « Victoire ! Victoire ! » c’est le mot de ralliement. Exténué, K... clame ses ordres... Nous nous interpellons, nous courons en tous sens. Dans leurs cahutes, nous les découvrons qui, les bras levés, blêmes, tremblants, crient : « Kamrade ! Kamrade !... » Plus de vingt prisonniers sont évacués en arrière... Un feu de salve en l’air; c’est fini, nous sommes maîtres de la place. »</p>
+						<p style="txt_Normal">Après les littérateurs, Richepin fait parler les « simples », les gens sans lettres, sans instruction. C’est d’abord un Flamand de la Flandre française. Ce pauvre diable, blessé aux deux jambes, se traîne dans un jardin où il se nourrit de pommes de terre et d’oignons qu’il déterre. I1 reste là des jours et des jours et sans cesse revient sa plainte : « On devrait bien se mettre à la recherche des blessés ! » Et il se laisse aller au désespoir.</p>
+						<p style="txt_Normal">Voici un trait vraiment héroïque. Des zouaves occupent une tranchée à 250 mètres de la tranchée allemande. Entre les deux lignes, trois cadavres. Un des zouaves sort de la tranchée, sans qu’on puisse l’en empêcher, et veut ensevelir les trois cadavres. Il emporte quelques briques qu’il place devant lui à bout de bras et il avance à plat ventre derrière ce frêle obstacle. Il atteint le premier cadavre et l’enterres fleur de sol. Pendant ce temps, les Boches ne cessent de tirer sur lui. Son rempart de briques s'effrite sous les balles. Le zouave continue à ramper vers le second cadavre. Il l’enterre comme le précédent cadavre à cent mètres à peine des tranchées ennemies.</p>
+						<p style="txt_Normal">Devant tant d’audace calme, les Boches ne tirent presque plus. Touchés par tant de bravoure, ils admirent.</p>
+						<p style="txt_Normal"/>
+						<p style="txt_Normal">Alors ce fossoyeur sublime se lève, tout droit, sans armes, la pelle sur l'épaule. Lentement il atteint le troisième cadavre et l’enterre profondément sans qu'un seul coup de feu trouble le grand silence.</p>
+						<p style="txt_Normal">Quand il a fini, il s'essuie le front, et toujours face aux Boches, sans se retourner, il ramasse quelques bouts de bois dont il fait une croix qu’il plante sur la tombe.</p>
+						<p style="txt_Normal">De nouveau, il se redresse, semble hésiter quelques instants comme s'il cherchait quelque chose, puis il fait le salut militaire et revient, sans perdre un pouce de sa taille, à sa tranchée.</p>
+						<p style="txt_Normal">A peine y a-t-il sauté qu’une salve formidable siffle au-dessus de sa tête.</p>
+						<p style="txt_Normal">Les camarades, étreints d’une indicible émotion, le félicitent : ils lui demandent pourquoi au dernier moment il avait eu un instant d’hésitation :</p>
+						<p style="txt_Normal">« Je cherchais si je n’avais pas sur moi de quoi faire les trois couleurs du drapeau pour les coller sur la tombe, devant leur gueule ! »</p>
+						<p style="txt_Normal">Une autre petite histoire. — Au cours d’un combat, un soldat reçoit d’abord une balle dans la jambe et il s’écrie en riant : « Trop bas, mon vieux ! » Il continue à avancer et reçoit une seconde balle à la main. « Trop haut », s’écrie-t-il, cette fois. Il avance toujours, une troisième balle le renverse par terre. Obligé d’abandonner la lutte, perdant trop de sang, il se lève alors et face à l’ennemi, il crie : « Tas de c... ne tirez donc pas toujours sur le même ! »</p>
+						<p style="txt_Normal">Voulez-vous savoir comment fut repris Vermelles (une importante position) ? Écoutez ceci :</p>
+						<p style="txt_Normal">Les Allemands avaient réuni les femmes et les enfants du village dans l’école sur laquelle ils avaient installé une batterie de mitrailleuses, qui fauchait tous les gens qui voulaient avancer pour la prendre.</p>
+						<p style="txt_Normal">Le colonel, commandant nos troupes, avait peur, en faisant tirer sur cette batterie, d’atteindre les femmes ou les enfants qui jouaient dans la cour. Tout à coup, le colonel aperçut avec sa lorgnette, étant en observation, un sourd-muet parmi les enfants, reconnaissable à ses gestes. Il fit appeler un de ses hommes et lui dit :</p>
+						<p style="txt_Normal">« N’est-ce pas toi, qui m’as dit l’autre jour que tu savais l’alphabet des sourds-muets ?</p>
+						<p style="txt_Normal">— Oui, mon colonel. — Regarde donc là-bas, celui que je vais t’indiquer, c’est un sourd-muet, a-t-il le même alphabet que toi ? »</p>
+						<p style="txt_Normal">Le soldat regarde. « Oui, mon colonel. — Eh bien ! indique-lui, avec ton langage, de faire mettre les enfants de tel côté, et quand ce sera fait qu’il te dise que ça y est. »</p>
+						<p style="txt_Normal"/>
+						<p style="txt_Normal">Le soldat exécuta l’ordre. Le sourd-muet comprit. Tous les enfants, en jouant à cligne-musette ou à cache-cache, allèrent se mettre dans un coin, et quand le signal fut donné, des tireurs, qui avaient été postés, abattirent d’une seule salve de coups de fusil tous les servants des mitrailleuses, et on put prendre la batterie sans toucher aux enfants.</p>
+						<p style="txt_Normal">D’un récit de bataille extrayons ce croquis amusant : « Un groupe des nôtres, abrite derrière un talus de chemin de fer, voit arriver un grand diable de Marocain couvert de sang, brandissant un sabre allemand rouge jusqu'à la garde. Blessé au poignet et le cou traversé par une balle, il avait été fait prisonnier, un Boche le gardait, sabre en main. Tout à coup, l’Arbi lui saute à la gorge, lui prend son sabre, lui coupe la tête et s’enfuit. Il était si content de son coup qu’il n’y avait plus moyen de lui faire panser ses blessures. Cés</p>
+						<p style="txt_Normal">Mais il faut finir. — Il est très difficile d’analyser les bruits, les visions, la musique et le tableau qui surgissent sur un champ de bataille. Il y a des récits de guerre classiques : Y Enlèvement de la Redoute, de Mérimée; l’admirable début de la Chartreuse de Parme, de Stendhal, le plus beau de tous lus tableaux de guerre ; il y a l’admirable Cimetière d’Eylau, de Victor Hugo; il y a aussi la Bataille de <hi style="typo_Italique" rend="italic">Waterloo</hi>, du même Hugo, mais dans tout {325} cela on ne nous dit pas comment l’œil enregistra la bataille et l’oreille les sons de la bataille.</p>
+						<p style="txt_Normal">Voici des extraits d’une lettre adressée à Maurice Barrès dont Richepin a donné lecture : ils ne savent ni l’un ni l’autre le nom de l’auteur, mais c’est la lettre d’un héros et d’un psychologue puissant qui a pour ainsi dire « photographié » et « photographié » les combats où il a été mêlé, répondant ainsi au problème que nous posions tout à l’heure.</p>
+						<p style="txt_Normal">« Mon ami, un vaillant capitaine d’artillerie, marchait près de moi avec la batterie.</p>
+						<p style="txt_Normal">« Il était radieux, nous venions de faire de la bonne besogne et de démolir avec ses pièces plusieurs canons ennemis en face de nous, dont les caissons avaient sauté en feu d’artifice. Sa gaieté a été brusquement coupée. Une salve d’obus passant par-dessus ma tête est venue s’abattre juste à ses pieds. Un éclat monstrueux lui a traversé la poitrine par le cœur. Il a fait : « Ah ! mon Dieu ! » Son adjudant lui a dit : « Je suis foutu. » Un des pointeurs a exhalé son âme dans un énorme soupir prolongé qui était un gargouillement dont j’ai encore le bruit dans les oreilles. Tout cela, en beaucoup moins d’une seconde, dans une clarté de tonnerre aveuglant. Je me suis retourné, persuadé que c’étaient nos propres obus qui venaient d’éclater dans les pièces. Les trois hommes étaient alignés côte à côte, les mains sur les hanches, comme à la parade, mais ils étaient étendus tout du long sur le dos et avec sur les visages, dont les yeux brillaient encore, un air de calme et de repos que je reverrai toujours. D’autres servants appuyés contre les roues ou tombés sur les genoux, se tenaient les deux mains pressées sur des plaques pourpres qui avaient été l’instant d’avant leur figure, retenant mal des nez, des yeux, des dents et des hoquets d’atroce souffrance.</p>
+						<p style="txt_Normal">« Cette petite scène vécue sur un point minuscule de l’immense champ de bataille eut la durée d’une fulguration, que d’autres instantanés semblables avaient précédée, que d’autres allaient suivre. Imaginez-la répétée à des centaines d’exemplaires sans trop grandes variantes, sur toute l’étendue de la zone où les deux armées s’étreignent, et vous aurez une vision approchée du tableau de guerre brossé par le combat moderne.</p>
+						<p style="txt_Normal">« N’allez pas vous figurer que l’œil y découvre des masses bigarrées de soldats qui s’avancent en troupes serrées les unes contre les autres jusqu’à ce que les baïonnettes soient croisées suivant le cliché traditionnel... pour les civils ! Votre représentation serait complètement erronée. Il faut un œil très exercé pour apercevoir des hommes pendant le combat. Quand enfin on en a vu quelques-uns, subitement dressés comme des diables jaillissant de la boîte à surprises, ce n’est jamais que pour quelques secondes et la vision rentre dans la terre aussi brusquement qu’elle en a jailli.</p>
+						<p style="txt_Normal">« Rien ne donne mieux l’idée de la bataille que les projections au magnésium, cette brusque lumière où tous les objets s’allument, puis s’éteignent. »</p>
+						<p style="txt_Normal">Et maintenant le bruit terrible de la bataille : « Un tintamarre diabolique composé d’une quantité ininterrompue de claquements secs comme ceux que produiraient une multitude de fouets violemment secoués. Ce sont les coups de fusil ponctués à chaque seconde par les explosions stridentes ou graves des obus et marmites dont le bruit est infiniment moins monotone et agaçant que celui des mitrailleuses et des fusils.</p>
+						<p style="txt_Normal">« J’ai souvent pensé que la représentation la plus approchée qu’un non-combattant pourrait s’offrir d’un champ de carnage —locution usuelle — pendant l’action, consisterait pour lui à se placer tout contre un bon piano dont le clavier serait tenu par un virtuose jouant prestissimo un grand air guerrier, et à regarder, par la tablette soulevée, monter et descendre à l’intérieur de la caisse les petits marteaux de bois et de cuir frappant les cordes sonores. Cependant que les autres artistes de l’orchestre, armés de grosses caisses et de castagnettes, agiteraient frénétiquement celles-ci et taperaient comme des sourds sur celles-là. »</p>
+						<p style="txt_Normal">L’harmonie du combat, sa poésie ne sont ni dans sa musique, ni dans le spectacle qu’il offre aux regards, elles sont tout entières dans le sacrifice total et permanent que consent chacun des combattants pour la patrie.</p>
+						<p style="txt_Normal">G. Latouche.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div10">
+					<head style="T_1" subtype="level1">Août</head>
+					<div type="section2" xml:id="div11">
+						<head style="T_2" subtype="level2">Pascalon, « En lisant Jean Richepin », <hi style="typo_Italique" rend="italic">Journal de Beaune</hi>, 26 août 1916, p. 1.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Je ne vous parlerai pas du poète, vigoureux et magnifique, qu’est l’auteur de la « Mer » et de tant d’autres beaux volumes de vers, mais de Jean Richepin journaliste. Avec son lyrisme habituel, voici qu’il nous présente, dans un rutilant article, la « Ligue Nationale Agricole » fondée récemment par des poilus du front, patriotes intelligents dont la guerre a changé heureusement la mentalité au profit de la terre natale.</p>
+						<p style="txt_Normal">C’est Elle surtout qu’ils défendent en ce moment après l’avoir fécondée de leur sang. — Les monuments : églises, usines, maisons peuvent s’écrouler, sous les marmites et les bombes, mais, bien que déchirée et meurtrie, elle demeurera la bonne terre de France, enfin débarrassée de la vermine Boche. Ses enfants « car c’est dans la race des paysans que sont recrutés, pour les trois quarts, les combattants des tranchées » ses fils directs, dis-je, qui l’ont si bien défendue, songent avec angoisse, dès là-bas, à ce que va devenir la vieille mère nourricière après les hostilités ? La guerre aura fait bien des vides dans les fermes et les chaumières.</p>
+						<p style="txt_Normal">De cette inquiétude légitime, vient la création de la « Ligue Nationale Agricole » dont le siège, est établi 52, Rue S‘-Georges à Paris. Elle mérite infiniment la sollicitude des particuliers et des pouvoirs publics et il faut féliciter chaleureusement et sincèrement Jean Richepin d’avoir mis son beau talent d’écrivain — le voilà devenu économiste éclairé — au service de cette œuvre éminente utile — Ah ! ces poètes, quand ils s’y mettent ! Ce ne sont pas seulement des rêveurs, croyez-moi ! ils ont l’intuition naturelle des choses vraies et, par la magie du verbe, le pouvoir enviable de se faire écouter. Puisse l’appel éloquent de Jean Richepin être entendu !</p>
+						<p style="txt_Normal">Ce n’est pas la première fois d’ailleurs que sa voix mâle (qui nous console des rameurs falots et impuissants) se manifeste en faveur de ceux de la Terre ; mais je regrette un peu que son picaresque « Chemineau » — si bon ouvrier agricole à l’occasion — soit presque toujours en goût de vagabondage... Il est vrai que si Toinette réussissait à fixer définitivement son amoureux de passage, celui-ci ne serait plus un chemineau et nous aurions une autre pièce qui ne vaudrait peut-être pas la première. Bravo pour Jean Richepin.</p>
+						<p style="txt_Normal">PASCALON. </p>
+					</div>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

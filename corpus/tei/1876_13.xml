@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876_13</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">30/05/1876</term>
+          <term type="title">Causerie parisienne</term>
+          <term type="author">Jean de Nivelle</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Soleil</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean de Nivelle, « Causerie parisienne », <hi style="typo_Italique" rend="italic">Le Soleil</hi>, 30 mai 1876 p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du Site RetroNews.</p>
+          <p style="txt_Normal">CAUSERIE PARISIENNE Un coin du monde, histoire d’autrefois. — Ecrivains et poètes. — Le besoin de paraître. — <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> : M. Richepin et la poésie. — Il est défendu, sous peine d’amende, de déposer des ordures le long de la poésie. — Gueux et misérables. — Un quatrain de circonstance. — Du chlore, s’il vous plaît ! — Le maestro Jacques Offenbach et les Américains. </p>
+          <p style="txt_Normal">(mention de l’ouvrage <hi style="typo_Italique" rend="italic">Un coin du monde</hi>)</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">C’est faire un saut énorme que de passer d’un livre d’une élégance aussi soutenue aux élucubrations soi-disant poétiques d’un jeune homme qui me semble détourné de sa voie par les conseils d’une coterie, ou par l’aberration du plus rare orgueil. Il y a déjà quelques années que j’avais entendu parler de M. Jean Richepin. Comme la plupart des demi-dieux inconnus, auxquels il suffirait d’un coin du ciel pour tout abattre, M. Richepin arrivait de province, de Toulouse, je crois, ou de Carcassonne, ayant pour tout bien une plume inoccupée et peut-être le désir de bien faire. Quelques pièces de vers récitées çà et là, dans un cénacle ou dans l’autre lui valurent une notoriété échappant à tant de gens de talent qui travaillent et produisent, de sorte que M. Jean Richepin, dans un certain monde, passait pour un poète d’avenir et jour un auteur de talent, parce qu’il débitait, devant une cinquantaine de comparses décidés d’avance à applaudir quelques strophes qui, à l’heure qu’il est, ne sont pas encore dans le domaine littéraire. Malgré cela, la réputation peu encombrante de M. Richepin ne perdait pas de son importance, colportée constamment qu’elle était dans Paris, par quelques intimes. C’était comme une sorte de mine que l’on creusait, au bénéfice d’un jeune homme de bonne foi peut-être, mais qui n’était pas fâché d’avoir ses licteurs et de passer pour consul, sans campagnes et sans états de services. Malheureusement, on a mal calculé la charge de la poudre et le pétard a fait long feu. <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>, qui vient d’avoir les honneurs de la publicité, est ce que, sans ambages, on peut appeler une ordure, qui est, en même temps, une mauvaise action et une mauvaise œuvre. C’est, en vers boursoufflés et d’une grossièreté préméditée, l’Evangile des gueux selon saint Jean Richepin, qui, pour perpétuer la réputation d’originalité factice qui lui était faite, a dû réfléchir, pendant de longs jours, avant de faire vibrer cette corde nouvelle, dans un art poétique où l’auteur doit, sans cesse, tourner le dos au public, sous peine de s’exposer aux amendes édictées par la loi. Jusqu’ici, et malgré les aberrations les plus étranges, j’avais ouï dire que l’art même exigeait qu’on ne déposât aucune rime sale le long du temple de la poésie. M. Richepin, qui se rit des amendes et des ordonnances, en a souillé, avec préméditation, toutes les colonnes, poussé par ce besoin d'originalité ou peut-être d’habitude qui pousse les chiens à lever la patte le long des bornes. Les lecteurs me pardonneront de citer quatre vers de cette aberration litté raire, dont quelques fragments sont déjà retombés, à plusieurs reprises, sur le nez de l’auteur. Les voici, dans toute leur nudité : </p>
+          <quote rend="quotation" style="txt_Citation">Nous pisserons, très beaux, très heureux et très dignes, </quote>
+          <quote rend="quotation" style="txt_Citation">Nous appuyant du front, au mur éclaboussé ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et les Batignollais verront, un jour, des vignes </quote>
+          <quote rend="quotation" style="txt_Citation">Fleurir le long des murs où nous aurons pissé. </quote>
+          <p style="txt_Normal">Ce n’est pas l’échantillon le plus pimenté de l’ouvrage, mais il peut servir à donner une idée du reste. M. Richepin, mal conseillé, a fait une mauvaise action ; et au milieu de tout ce fatras de saletés voulues, on regrette presque de constater une organisation poétique vigoureuse et capable de s’attaquer à d’autres sujets. Malheureusement, comme je l’ai déjà dit, M. Richepin, qui n’avait pas de public, n’a pas manqué de conseillers, et pour donner raison à la réputation d’originalité qui lui était faite, de temps en temps, entre la poire et le fromage, par une petite coterie à l’admiration facile, il s’est oublié au point qu’on vient de voir. Le M. Richepin d’aujourd’hui, qui semble envier la gloire de François Villon et, au lieu d’invoquer la pitié pour la misère, s'ingénie à mettre en relief les vices des misérables, ce M. Richepin se drape dans un succès de mauvais aloi et s’en contente. Plus tard, avant peut-être qu’il ne soit longtemps, M. Richepin fera tout son possible pour retirer de la circulation littéraire, une œuvre de jeunesse par trop débraillée, et d’autant plus coupable, qu’elle est d’un jeune homme de talent, mais trompé sur sa valeur par quelques flatteurs de mauvais goût. Mais pour ne pas tromper le public sur le caractère et la portée de l’œuvre, l’auteur aurait dû user de plus de franchise, et avertir le lecteur de ne pas tourner la page sans une provision de chlore, surtout par ce temps de chaleur et de fermentation qui commence. </p>
+          <p style="txt_Normal">Les Américains, qui sont depuis longtemps accusés d’ingratitude envers nos compatriotes, ont voulu mettre un terme à cette calomnie, en faisant à Jacques Offenbach une réception enthousiaste. Le maestro, qui avait été péniblement éprouvé pendant la traversée, a été tellement heureux de se retrouver sur la terre ferme, même à plus de mille lieues de Paris, qu’il s’est mis à embrasser tout le monde, et qu’il a voulu, séance tenante, faire part de sa joie, par voie de la presse, à tous les amis qu’il a laissés au Boulevard et qui ne seront pas fâchés de savoir en quelle estime on tient l’art musical, et particulièrement le maestro Jacques Offenbach, dans la patrie de Washington. C’est au point qu’après les premiers moments de fureur enthousiaste consacrés à l'anniversaire de l'indépendance, il n’a plus été question que de l’auteur d’Orphée, accueilli à quelques lieues de New-York, en pleine mer, et le cœur encore bien malade, par des musiciens de bonne volonté empressés de lui donner la première aubade. Et dire que toutes ces démonstrations spontanées ne sont que des préliminaires ! Qu’est-il advenu quand, pour la première fois, l’illustre compositeur a tenu le bâton de chef d’orchestre à Gillmore ? C’est avec la plus grande impatience qu’une seconde lettre est attendue, dans laquelle le maestro tant fêté apprendra â ses admirateurs de Paris et de France que c'est par le plus inouï des miracles qu’il a pu s’arracher vivant aux fanatiques bravos des Yankees. Il n’y a que les hommes de génie, pour rencontrer ces bonnes fortunes et pour les accepter ! </p>
+          <p style="txt_Normal">JEAN DE NIVELLE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

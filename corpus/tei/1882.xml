@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1882</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+			<textClass>
+				<keywords scheme="indexation">
+					<term type="id">vide</term>
+					<term type="date">date document au format 01/01/1900</term>
+					<term type="title">titre document</term>
+					<term type="author">auteur document</term>
+					<term type="recipient">vide</term>
+					<term type="lang">fr</term>
+					<term type="edition">vide</term>
+					<term type="publisher">vide</term>
+					<term type="topTitle">vide</term>
+					<term type="project">Jean Richepin</term>
+				</keywords>
+			</textClass>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1882</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Janvier</head>
+					<div type="section2" xml:id="div2">
+						<head style="T_2" subtype="level2">Louis d’Hurcourt, « A l’Armée », <hi style="typo_Italique" rend="italic">Le Drapeau</hi>, 19 janvier 1882, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">La semaine dernière paraissait, dans le <hi style="typo_Italique" rend="italic">Gil Blas</hi>, un article signé Jean Richepin, et prétendant tracer un tableau exact de ce que serait l’armée française au <hi style="typo_SC" rend="small-caps">xx</hi>
+							<hi style="typo_Exposant" rend="sup">e</hi> siècle, c’est-à-dire avant vingt ans.</p>
+						<p style="txt_Normal">Nous regrettons de ne pouvoir citer l’article entier ; le manque d’espace nous force à nous borner aux passages suivants, qui en résument bien l'esprit. Après avoir établi que l’armée est ou sera avant peu une bande de soudards payés par l’aristocratie bourgeoise (?) pour balayer la plèbe, l’auteur écrit ceci :</p>
+						<quote rend="quotation" style="txt_Citation">Ces soudards changés en exécuteurs, ces généraux qui faisaient manouvrier une armée comme une guillotine, tous ces mercenaires coûtaient gros. On devait les nourrir grassement, les choyer, les amuser même, eu temps de paix. On les couvrait d'or en temps de guerre. Ils ne marchaient plus au son du clairon, mais au tintement des écus. Et, si l’on hésitait à les satisfaire, ils menaçaient. Ils parlaient alors de lever la crosse en l’air, de passer à l’insurrection. Sur les tables des cabarets, montaient des orateurs improvisés, au verbe furibond et gouailleur, qui haranguaient les mécontents.</quote>
+						<quote rend="quotation" style="txt_Citation">Et la foule, à moitié ivre, répondait par des vociférations, frappait le sol avec les crosses des fusils, faisait sonner le fourreau des sabres, riait et hurlait. Les uns montraient leurs blessures, demandant pourquoi on ne leur payait pas leur chair perdue au poids des billets de banque. Les moins anciens reprochaient à ces vétérans leur longue faiblesse. D'aucuns parlaient d'aller atteler les canons et de partir aussitôt pour enlever le Sénat et l'Assemblée. Les cris de colère, les quolibets, les menaces, les commandements, les déclamations, se croisaient dans l'air, qui sentait la poudre. Et les bourgeois affolés ne savaient ce qu’ils devaient craindre le plus, des grondements de la rue ou des rugissements de la caserne.</quote>
+						<quote rend="quotation" style="txt_Citation">Des soldats saouls, avec de larges taches brunes et raides sur leurs tuniques, arrivaient bras dessus bras dessous, la mine effroyable et crapuleuse. Ils gueulaient, riaient., faisaient des gestes vagues d’assassins en rabote, disaient des paroles féroces. Quelques-uns, qui n’avaient pas bu, et par cela même plus terribles puisqu'ils avaient conscience, lâchaient en passant des plaisanteries à double sens, pleins de menaces. D’autres proclamaient ouvertement qu'il fallait profiter de l'occasion pour devenir patriciens. Des vétérans, allongeant leur bras chevronné, montraient le poing aux gens bien mis. De vieux sergents trébuchaient en comptant de la monnaie tachée de sang, tiraient leur moustache grise humide de boisson, et s'en venaient, l’haleine empestée d'absinthe et de tabac, regarder sous le nez les filles et les femmes de la bourgeoisie. On n’osait leur rien dire. Ils montraient leur or et vous suivaient en chantant des chansons obscènes.</quote>
+						<p style="txt_Normal">Ces lignes inouïes sont précédées de l'avis suivant : </p>
+						<quote rend="quotation" style="txt_Citation">Voici, sans commentaires, une étrange fantaisie que j’ai reçue par la poste. Elle n'est suivie d’aucune signature, et porte ce singulier titre : Chapitre inédit d’une Histoire de France au vingtième siècle. Je la donne telle quelle. Elle peut, je crois, faire réfléchir. —J. R.</quote>
+						<p style="txt_Normal">Oui, il faut réfléchir en présence de tant d’insanité ou plutôt de tant de mauvaise foi. M. Richepin n’est pas un fou. C’est un écrivain de talent, et même de très grand talent. Il est impossible qu’il ait pris la responsabilité des lignes précitées, sans savoir à quel point elles sont fausses d’un bout à l’autre. Qu’il ait ou non servi son pays, il est une chose que personne aujourd’hui ne peut ignorer, c’est que dans tous les régiments français on ne trouverait pas mille vétérans chevronnés, qu’on ne trouverait pas, hélas ! cinq cents vieux sergents. Les plus vieux soldats, grâce à la nouvelle loi militaire, ont au plus trois ans de service. M. Richepin le sait sans doute aussi bien que qui que ce soit, il y a maintenant, entre l’armée et la nation, un va et vient incessant, un flux et un reflux continuel de conscrits, délibérés et de réservistes. Ou plutôt il n’y a plus dans l’État une armée et une nation formant deux êtres distincts, il y a la nation armée. Il n’est pas une des suppositions de cette diatribe qui ne soit mensongère à plaisir. Où sont ces mercenaires nourris grassement, choyés et amusés ! en temps de paix ? Est-ce bien de notre pauvre armée, une des plus mal payées et des plus mal nourries du monde, qu’il peut être parlé en ces termes ? A quel crétin, s'il a servi, fût-ce vingt-huit jours seulement, fera-t-on croire que l’armée française marche au son des écus et non à celui du clairon ?</p>
+						<p style="txt_Normal">Nous savons bien que l’auteur ne parle de l’armée qu’au futur. Mais quels sont les signes précurseurs d’une telle abomination ? Où sont les indices qui permettent d'avancer de bonne foi de telles accusations ? Pour que dans vingt ans l’armée soif devenue un ramassis d’assassins gagés et de pillards éhontés, il faut admettre que les germes de cette épouvantable corruption existent dès maintenant, existent depuis longtemps même dans ses rangs ; sans cela, si rien ne fait prévoir un état de choses semblable, l'article n’a pas de raison d’être.</p>
+						<p style="txt_Normal">Quoi qu’il en soit, de toutes les insultes de ce pamphlet sans nom, il n’en est pas une qui ne frappe au visage et au cœur chacun des deux millions de Français qui, à l’heure actuelle, ont ou ont eu l’honneur de porter l’uniforme, la sainte livrée de la patrie. Il n’est pas un de ceux-là qui ne serait heureux et fier de châtier, comme il le mérite, le calomniateur.</p>
+						<p style="txt_Normal">Louis D’HURCOURT.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div3">
+					<head style="T_1" subtype="level1">Mars</head>
+					<div type="section2" xml:id="div4">
+						<head style="T_2" subtype="level2">Anonyme, « Nos échos », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 12 mars 1882, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">C'est aujourd'hui que parait la nouvelle et définitive édition des <hi style="typo_Italique" rend="italic">Caresses</hi>, par notre collaborateur Jean Richepin. Nous ne parlerons pas de la valeur même du livre, qui a été consacrée par le succès. Nous signalons seulement aux amateurs cette charmante édition de luxe, que M. Maurice Dreyfous a tirée à un nombre restreint d'exemplaires et qui ne manquera pas d'être vite épuisée, comme l'a été, l’an dernier, l'édition semblable de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. </p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div5">
+					<head style="T_1" subtype="level1">Avril</head>
+					<div type="section2" xml:id="div6">
+						<head style="T_2" subtype="level2">E.B, « Quatre petits romans », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 25 avril 1882, p. 2-3.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">M. Jean Richepin vient de réunir en volume quatre nouvelles qu'il a publiées dans des journaux, à différentes époques. Les livres ainsi composés ont toujours chance d'être intéressants ; des états de pensée successifs ont laissé leur empreinte diverse à chacun des divers récits, et la physionomie de l'écrivain, si mobile, si ondoyante, se voit mieux à travers les masques variés qu'il prend, qu'au cas où elle ne reflète qu'une idée et une œuvre uniques.</p>
+						<p style="txt_Normal">Justement le recueil de M. Richepin, comme lui-même nous en avertit dans une préface humoristique, est le plus varié d'accents qu'on puisse trouver. Ses récits sont aux quatre points cardinaux du Royaume de la Fiction. Un roman chrétien, un roman psychologique, un roman d'aventures, un roman Historique voilà, je pense, de quoi satisfaire les goûts le plus à l'opposé.</p>
+						<p style="txt_Normal">Le roman chrétien jusqu'ici, n'avait guère pour prototype, que <hi style="typo_Italique" rend="italic">Corbin et d’Aubecourt</hi> de M. Veuillot, un des livres les mieux écrits de ce temps. Il a plu à M. Richepin de lui donner un compagnon en publiant <hi style="typo_Italique" rend="italic">Sœur Doctrouvé</hi>. Le sujet du conte est fort simple. Marguerite, une fille noble, de maison à demi ruinée, entre au couvent pour permettre à son frère de faire encore quelque figure dans le monde. Un jour, elle reçoit de Pierre, une lettre sèche, sans aucune explication, contenant seulement l'annonce de ce fait épouvantable, de cette nouvelle monstrueuse « le marquis allait épouser la fille deux fois millionnaire d'un banquier juif », et elle en meurt.</p>
+						<p style="txt_Normal">Les romanciers font bien de se hâter de peindre les dernières créatures de cette sorte ; au contact de la société moderne, elles disparaissent de jour en jour. Nos idées et nos mœurs sont ligués contre ces personnages du <hi style="typo_Italique" rend="italic">Cabinet des Antiques</hi>, ainsi que Balzac les avait nommés. Il est déjà si difficile de ne rien mêler de moderne à l'image que l'on se fait de ces âmes d'un autre siècle, que les plus habiles y sont pris. Les derniers mots qu'en expirant prononce la sœur Doctrouvé « Les sacrifices inutiles sont peut-être les plus beaux » sont une sentence de philosophe bien plutôt qu'une parole de chrétien.</p>
+						<p style="txt_Normal">Je ne reconnais pas ici l'accent de la foi catholique, mais l'écho du dilettantisme raffiné de M. Renan. La critique est légère sans doute, et d'ailleurs M. Richepin, au cours de sa préface optimiste, s'est adressé d'une façon si gaillarde et si amusante tous les compliments qu'il mérite, qu'en fait d'éloges il n'y a plus rien de neuf à dire sur son livre.</p>
+						<p style="txt_Normal">
+							<hi style="typo_Italique" rend="italic">Monsieur Destrémeaux</hi>, si je me souviens bien, s'appelait autrefois <hi style="typo_Italique" rend="italic">Le Clown</hi>. Ce dernier titre a-t-il paru un peu vif à M. Richepin ? Le ton de sa nouvelle, en effet, est le plus simple et le plus uni du monde, et certes il fallait qu'il en fût ainsi, puisque le récit est mis dans la bouche d'une vieille grand'mère bourgeoise. M. Richepin, on le sait, écrit en prose aussi sobrement que ses vers sont éclatants et sonores. Le poète aux rytmes compliqués, aux images violentes, semble, pour ses nouvelles, <hi style="typo_Italique" rend="italic">se donner le ton</hi>, par la lecture quotidienne du Code, ainsi qu'en usait Stendhal. Il y a là, si je ne me trompe, une coquetterie de <hi style="typo_Italique" rend="italic">virtuosité</hi> encore plus raffinée que celle qui fait se jouer M. Richepin aux rimes redoublées, aux césures hardies, et à tous les casse-cous de la poésie.</p>
+						<p style="txt_Normal">Une <hi style="typo_Italique" rend="italic">Histoire de l’autre monde</hi> faisait partie naguère des <hi style="typo_Italique" rend="italic">Morts bizarres</hi>, d'où M. Richepin l'a détachée pour la placer dans son recueil de nouvelles. On relira avec plaisir ce conte étonnamment {3} invraisemblable, ainsi qu'il sied à tout roman d'aventures. Ce ne sont qu'évasions, Surprises et tours de force exécutés par Jean Pioux dit l'Homme-Taureau et Marius Magnetard, surnommé la Sauterelle. Les descriptions, bannies des récits précédents, abondent an contraire dans celui-ci. On ne saurait jurer de leur exactitude, – car le drame se passe à la Nouvelle-Calédonie, mais tout au moins sont-elles colorées et poétiques. Je citerai entre autres la Grotte merveilleuse, pour laquelle M. Richepin s'est évidemment souvenu de la grotte des <hi style="typo_Italique" rend="italic">Travailleurs de la Mer.</hi>
+						</p>
+						<p style="txt_Normal">« Cette grotte a environ mille mètres de diamètre et vingt-cinq ou trente de haut. Elle est bordée par une muraille a qui monte d'abord tout droit pendant près de dix mètres et qui alors se courbe en calotte de sphère.</p>
+						<p style="txt_Normal">Mais ce qui rend cette muraille étrange et splendide à voir, c'est qu'elle s’est faite de corail.</p>
+						<p style="txt_Normal">La partie droite, formée sans doute des assises de l'édifice madréporique, se tasse en masse épaisse. Le plafond, au contraire, est tout découpé, tout déchiqueté, hérissé de branches toutes tordues en tout sens, poussées en T avant, revenant sur elles-mêmes, tournant brusquement de côté ou d'autre, stalactites en forme d'éclairs, inextricable fouillis de zigzags sanglants bizarrement entremêlés. Chaque brin était couvert des mille petits trous a noirs qu'y fait le sable en s'y déposant. Cela dessinait sur le fond rouge comme une broderie en festons à points imperceptibles. »</p>
+						<p style="txt_Normal">Les<hi style="typo_Italique" rend="italic"> Débuts de César Borgia</hi>, la nouvelle qui clôt le volume, mettent en scène le récit connu de Burchard sur la mort de Jean de Gandia, fils du pape Alexandre, assassiné par son frère César. Comme tous les écrivains de ce temps, M. Richepin a été forcé de sortir du monde moderne, quand il a voulu se donner le spectacle d’une vie superbe et effrénée. Notre société, en effet, est plus curieuse à analyser, que pompeuse et magnifique à peindre. Les artistes épris de splendeur ont donc pour unique ressource de se réfugier dans les temps barbares ou dans les époques de décadence. C'est ce qu'ont fait Flaubert avec <hi style="typo_Italique" rend="italic">Salammbô </hi>; T. Gautier, avec le <hi style="typo_Italique" rend="italic">Roman de la momie</hi> Edmond et Jules de Goncourt, avec leurs études si passionnées sur le dix-huitième siècle. C'est aussi ce qu'a fait M. Richepin, et nul sujet ne pouvait mieux convenir que les débuts de César Borgia à son esprit violent, coloré, un peu brutal même, et qui trouve un plaisir singulier au spectacle agité de la mêlée du monde et de la bataille de la vie. </p>
+						<p style="txt_Normal">E. B.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div7">
+					<head style="T_1" subtype="level1">Juin</head>
+					<div type="section2" xml:id="div8">
+						<head style="T_2" subtype="level2">Anonyme, « Revue de la presse », <hi style="typo_Italique" rend="italic">Le Constitutionnel</hi>, 3 juin 1882, p. 3.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">[…]</p>
+						<p style="txt_Normal">– A propos de l'échauffourée des étudiants, M. Paul Bourget, le jeune et brillant chroniqueur du <hi style="typo_Italique" rend="italic">Parlement</hi>, jette un coup d'œil curieux sur le Quartier latin d'aujourd'hui : <hi style="typo_Italique" rend="italic">Quantum mutaius ab illo</hi> ! </p>
+						<p style="txt_Normal">Il constate le désaffectionnement marqué de la jeunesse d'aujourd'hui pour les choses de la politique, qui ont cédé la place aux préoccupations littéraires dans le goût de la jeunesse des Ecoles. </p>
+						<p style="txt_Normal">Sous l'influence de diverses réunions littéraires, où les étudiants se réunissent autour d'un malheureux piano dans quelque café transformé pour la circonstance en une manière de <hi style="typo_Italique" rend="italic">club</hi>, le Quartier latin est redevenu un centre littéraire, de second ordre, il est vrai. </p>
+						<p style="txt_Normal">Des poètes y grandissent qui s'y font une gloire. Des romanciers y prennent des notes. Des journalistes en sortent qui passent hardiment les ponts et forcent la porte des gazettes en vogue. Il semble que les idées esthétiques de tous ces jeunes gens soient très voisines du « naturalisme » pour employer un mot qui demain aura perdu tout à fait sa primitive signification. A lire leurs vers, — car iks les publient, — et leurs romans, — car ils les impriment, — le critique reconnaît un mélange très singulier de disciplines diverses. Baudelaire a inspiré la plupart des vers, mais il y a dans Baudelaire une tendresse triste et pure dont les nouveaux venus ne font pas grand cas. Ils ont pris au poète des Fleurs du Mal l'énergie, parfois brutale, de sa langue et son goût de l'horrible. Baudelaire a dit :</p>
+						<p style="txt_Normal">Les charmes de l'horreur n'enivrent que les forts !</p>
+						<p style="txt_Normal">et la passion, j'allais écrire la manie de la force, ce paradoxe singulier de notre siècle fatigué, se reconnaît dans toutes les compositions qui, de ci de là, dans les journaux, révèlent au curieux de la petite anecdote littéraire les noms des écrivains encore inédits. En même temps le livre si neuf de Jean Richepin, <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi>, paraît avoir exercé une fascination sur tous ces chercheurs de leur propre originalité, qui volontiers emploient des termes d’argot et peignent des tableaux d'une couleur sombre. Mais si, en poésie, les maîtres sont peut-être différents, en prose il n'en va pas ainsi, et l'auteur de l'<hi style="typo_Italique" rend="italic">Assommoir</hi> semble dominer sans partage les imaginations de cette partie de la génération nouvelle. Son procédé de description leur est familier. Ils ont aussi le goût passionné du document. De, là cette abondance de romans à clefs dont je parlais plus haut. De là, dans leurs articles sur leurs amis ou sur leurs aînés, une profusion de détails biographiques... Mais n'est-ce pas là comme un raccourci de la littérature nouvelle, avec son absence d'idées générales, le positivisme acharné de son exactitude et ses préoccupations d'une forme raffinée jusqu'à la subtilité ? La doctrine qui se cause dans les cercles du quartier Latin résume les tendances momentanées qui entraînent toute la jeune génération.</p>
+					</div>
+					<div type="section2" xml:id="div9">
+						<head style="T_2" subtype="level2">A.Z. « Livres Nouveaux », <hi style="typo_Italique" rend="italic">Le Siècle</hi>, 6 juin 1882, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">[…]</p>
+						<p style="txt_Normal">
+							<hi style="typo_Italique" rend="italic">Quatre petits romans</hi>, par Jean Richepin. (Maurice Dreyfous, éditeur.) Les quatre petits romans contenus dans cet amusant volume ont pour titre : <hi style="typo_Italique" rend="italic">Sœur Dorothée</hi>, <hi style="typo_Italique" rend="italic">Monsieur Destrémeaux</hi>, <hi style="typo_Italique" rend="italic">Une histoire de l’autre monde</hi>, <hi style="typo_Italique" rend="italic">les Débuts de César Borgia</hi>. Ils sont précédés d'une préface où l'auteur explique à « Monsieur du lecteur », sous une forme très plaisante, ce qu'il a voulu faire avec ces quatre nouvelles. Cette préface n'est pas le morceau le moins agréable à lire du volume. « J'aurais pu sans doute, dit M. Richepin au lecteur bénévole dont il vient d'ouvrir l'œil sur son merveilleux ta lent, j'aurais pu sans doute m'appesantir davantage sur leurs beautés (des quatre petits romans) et surtout mettre largement à profit l'occasion que m'offrait cette préface pour vilipender tous mes confrères et faire de leurs réputations démolies un piédestal à ma gloire. Mais je suis bon prince et ne veux pas abuser plus qu'il ne faut de mon incontestable supériorité. Il me suffit de savoir que ce sont tous des pleutres, et j'estime que cela ressortira de soi-même, par la comparaison que tu ne manqueras pas de faire entre leurs ouvrages et les miens. » L'ami lecteur est d'ailleurs prévenu que ces quatre petits romans ne sont pas écrits pour les jeunes personnes. La même librairie vient de publier l'édition définitive des <hi style="typo_Italique" rend="italic">Caresses</hi>, du même auteur.</p>
+						<p style="txt_Normal">[…]</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div10">
+					<head style="T_1" subtype="level1">Septembre</head>
+					<div type="section2" xml:id="div11">
+						<head style="T_2" subtype="level2">Henri Taupin, « Carnet d’un flâneur », <hi style="typo_Italique" rend="italic">Le Constitutionnel,</hi> 23 septembre 1882, p. 3.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">[…] </p>
+						<p style="txt_Normal">Une autre classe de noctambules — bizarre entre toutes — nous ramène à notre point de départ la boutade de Roqueplan.</p>
+						<p style="txt_Normal">Où vont les chiens noctambules ? </p>
+						<p style="txt_Normal">Tous les promeneurs nocturnes ont rencontré des caniches indépendants qui leur ont manifesté de la sympathie et qui se sont attachés à eux comme à des maîtres envoyés par le hasard.</p>
+						<p style="txt_Normal">Jean Richepin — le poète exquis et profond des gueux parisiens — les a étudiés à fond, Sans aller, comme Paul Bert, jusqu'à la vivisection, et a chanté ces chevaliers errants.</p>
+						<p style="txt_Normal">Il les croit absolument désintéressés sans bornes, et attribue leurs attachements aux seules affinités électives, plus connues du vulgaire sous le nom d'atomes crochus. </p>
+						<p style="txt_Normal">Les gens qu'ils suivent peuvent selon Richepin, se flatter d'être aimés pour eux-mêmes, car ces braves toutous considéreraient, d'après lui, comme une grossière offense la moindre offrande en belle soupe appétissante ou même en petites sucreries, qui ne tirent point à conséquence. Que demandent-ils donc ? Simplement un abri près du maître qu'ils se sont volontairement donné, plus volontairement que bien des épousées, — et quelques égards. - Quant au reste, nourriture, blanchissage et menus plaisirs, — n'en ayez cure, ils s'en chargent ! Si vous rencontrez jamais quelqu'un de ces animaux, dignes du bon la Fontaine, retenez-le précieusement ; — cela ne vous coûtera pas cher et son désintéressement sera d'un bon exemple pour les gens de votre entourage... ainsi que pour vous-même ! </p>
+					</div>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

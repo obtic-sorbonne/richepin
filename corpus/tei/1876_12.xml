@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876_12</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">29/05/1876</term>
+          <term type="title">La revue dramatique et littéraire</term>
+          <term type="author">Théodore de Banville</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le National</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Théodore de Banville, « La revue dramatique et littéraire », <hi style="typo_Italique" rend="italic">Le National</hi>, 29 mai 1876, p. 2.</head>
+          <p style="txt_Normal">Un volume de poésies qui mérite qu’on s’y arrête, <hi style="typo_Italique" rend="italic">La Chanson des gueux</hi>, de M. Jean Richepin, a paru cette semaine. On disait que le poëte prétendait avoir inventé la <hi style="typo_Italique" rend="italic">modernité</hi> et l’école <hi style="typo_Italique" rend="italic">brutaliste</hi>, ce qui ne serait pas exact ; car la <hi style="typo_Italique" rend="italic">modernité</hi> a été parfaitement connue de Baudelaire, de Balzac, de Gavarni et de quelques autres ; quant à la brutalité, elle ne date pas non plus d’hier, et le bon François Villon lui-même disait ce qu’il voulait dire. Mais, sans remonter si loin, Auguste Barbier non plus, ni Flaubert, ni Gautier, ni les Goncourt n’ont cherché midi à quatorze heures. Non, M. Jean Richepin n’a pas inventé un art nouveau, et ce qu’il fait c’est simplement de la poésie, telle qu’elle a existé depuis Orphée jusqu’à Victor Hugo ; seulement il la fait très bien. Son vers est plein, ferme, sonore, gracieux, d’une netteté toute française, ne se cotonne pas d’épithètes verbeuses et porte bien à la rime le substantif décisif et qui fait tableau. Tout ce qu’il y a dans ce livre, d’une humanité robuste et virile, a été vu, senti, étudié d’après nature, pensé sincèrement, et nulle part on n’y trouve l’imitation et la phrase toute faite. Souvent le poëte se trompe sur lui-même, mais naïvement et de bonne foi. En même temps qu’il se déclare athée, il avoue et proclame qu’il adore le vin et le soleil ; or, il le sait aussi bien que moi, le Vin et le Soleil sont des dieux. Voici un petit morceau franc, lestement enlevé, essentiellement parisien, et dans lequel la manière du poëte se montre dans toute sa bonne humeur juvénile :</p>
+          <quote rend="quotation" style="txt_Citation">LES VIOLETTES</quote>
+          <quote rend="quotation" style="txt_Citation">Adieu, mars ! Déjà l’on peut voir</quote>
+          <quote rend="quotation" style="txt_Citation">Le soleil dorer le trottoir.</quote>
+          <quote rend="quotation" style="txt_Citation">Avril sourit dans les toilettes.</quote>
+          <quote rend="quotation" style="txt_Citation">Et sur le devant des cafés</quote>
+          <quote rend="quotation" style="txt_Citation">Les messieurs fument décoiffées.</quote>
+          <quote rend="quotation" style="txt_Citation">-Achetez mes belles violettes !</quote>
+          <quote rend="quotation" style="txt_Citation">Le pierrot flâneur et bavard</quote>
+          <quote rend="quotation" style="txt_Citation">Dit que le long du boulevard</quote>
+          <quote rend="quotation" style="txt_Citation">Les arbres ne sont plus squelettes.</quote>
+          <quote rend="quotation" style="txt_Citation">La feuille pousse, je l’entends.</quote>
+          <quote rend="quotation" style="txt_Citation">La poussière sent le printemps.</quote>
+          <quote rend="quotation" style="txt_Citation">-Achetez mes belles violettes !</quote>
+          <quote rend="quotation" style="txt_Citation">Les amoureux cherchent un nid.</quote>
+          <quote rend="quotation" style="txt_Citation">Les femmes, boursicot garni,</quote>
+          <quote rend="quotation" style="txt_Citation">Vont aux printanières emplettes.</quote>
+          <quote rend="quotation" style="txt_Citation">Tout le monde sans y penser</quote>
+          <quote rend="quotation" style="txt_Citation">A bien deux sous à dépenser.</quote>
+          <quote rend="quotation" style="txt_Citation">-Achetez mes belles violettes !</quote>
+          <quote rend="quotation" style="txt_Citation">Fleurissez-vous, les beaux messieurs !</quote>
+          <quote rend="quotation" style="txt_Citation">Mes bouquets sont couleur des cieux.</quote>
+          <quote rend="quotation" style="txt_Citation">Mesdames, levez vos voilettes,</quote>
+          <quote rend="quotation" style="txt_Citation">Fleurez-moi ça, comme c’est doux !</quote>
+          <quote rend="quotation" style="txt_Citation">Fleurez-moi ça, fleurissez-vous !</quote>
+          <quote rend="quotation" style="txt_Citation">-Achetez mes belles violettes !</quote>
+          <p style="txt_Normal">Dans ses couplets chantés, M. Jean Richepin <hi style="typo_Italique" rend="italic">patoise</hi>, supprime, en les remplaçant par des apostrophes, les syllabes muettes qui ralentiraient le mouvement ; ainsi faisait M. Scribe en ses vaudevilles. Il fait dire à ses Gueux de Paris des mots d’argot d’une couleur amusante et farouche ; ainsi faisait le bon Villon ; ainsi a fait Eugène Sur en ses romans, après que Victor Hugo l’avait fait déjà dans <hi style="typo_Italique" rend="italic">Le dernier jour d’un condamné</hi>, et tout est éternellement nouveau sous le soleil. Enfin le poëte de <hi style="typo_Italique" rend="italic">La Chanson des Gueux </hi>a pitié de tout ce qui a faim, de tout ce qui a froid ; il est l’ami des mendiants, des deshérités, des gueux sans coiffe et sans semelle, de la fille du peuple qui va à son ouvrage, transie et pâle, de la petite guitariste à la voix grêle, et encore aucune nouveauté, et tout vrai poëte est cela, <hi style="typo_Italique" rend="italic">qu’il le veuille ou non.</hi>
+						</p>
+          <p style="txt_Normal">THÉODORE DE BANVILLE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

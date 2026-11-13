@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876_50</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">23/07/1876</term>
+          <term type="title">Les juges jugés par M. Sarcey</term>
+          <term type="author">Simon Boubée</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Gazette de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Simon Boubée, « Les juges jugés par M. Sarcey », <hi style="typo_Italique" rend="italic">La Gazette de France</hi>, 23 juillet 1876, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La condamnation de M. Jean Richepin auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, inspire à M. Francisque Sarcey un petit article qui ne manque pas de brio. Le moraliste du <hi style="typo_Italique" rend="italic">XIX</hi>
+							<hi style="typo_Exposant_Italic" rend="italic sup">e</hi>
+							<hi style="typo_Italique" rend="italic"> Siècle</hi> compare les magistrats de l’ancien régime aux magistrats du régime actuel, et sa conclusion est que les vieux magistrats avaient plus d’esprit que leurs successeurs. Dans le bon vieux temps, dit-il, les juges, hommes fort lettrés, se fussent contentés de rire des échappées juvéniles (des <hi style="typo_Italique" rend="italic">Juvenilia</hi>) de M. Richepin, tout en lui conseillant d’être plus sage à l’avenir. La chose est possible, et qu’en faut-il conclure ? D’abord que M. Sarcey et ses pareils ne sont pas absolument dans le vrai quand ils nous veulent présenter les hommes de l’ancien régime et les lois d’avant 89 comme si étroitement et violemment hostiles à toutes sortes d’expansions et de libertés. Mais il est une autre conclusion que nous voudrions tirer de l’article de M. Sarcey. Pourquoi les magistrats de l’ancien régime pouvaient-ils — comme l’avoue le moraliste du <hi style="typo_Italique" rend="italic">XIX</hi>
+							<hi style="typo_Exposant_Italic" rend="italic sup">e</hi>
+							<hi style="typo_Italique" rend="italic"> Siècle</hi> — user en certaines matières de plus de tolérance que leurs successeurs actuels ? Tout simplement parce qu’ils vivaient dans un temps où la base de toute morale n'était pas mise en question comme aujourd’hui. On conçoit très bien qu’un magistrat exerçant ses augustes fonctions dans une époque de foi religieuse, se contente de blâmer doucement une petite débauche littéraire. On conçoit même à la rigueur, qu’il en puisse sourire. Il la regarde de haut. Il sait que le public ne verra en elle qu’une débauche et que l’éducation morale et religieuse des masses contrebalancera dans une certaine mesure l’influence délétère qu’elle pourrait avoir. Les temps sont changés et aussi les devoirs du juge. Aujourd’hui une formidable armée, — dans laquelle M. Sarcey est au moins lieutenant-colonel, — cherche à détruire tous les principes religieux, moraux et politiques sur lesquels s’appuyaient les vieilles sociétés. Ce n’est donc pas le moment de laisser la bride sur le col à toutes les fantaisies littéraires de tous les bouillants jeunes hommes qui veulent la notoriété à tout prix. Sous Louis XIV, quand la religion était en honneur, madame la marquise de Sévigné, une des personnes les plus respectables de son temps, pouvait, sans trop d’inconvénient, s’égayer un peu des contes joyeux de son entourage. Il n’en fut pas de même sous Louis XV, quand le scepticisme voltairien devint à la mode. Les gentilshommes du dix-huitième siècle, qui se délectèrent de <hi style="typo_Italique" rend="italic">Juvenilia</hi> ou de <hi style="typo_Italique" rend="italic">Senilia</hi> de leurs poètes ordinaires, surent bientôt ce que peuvent coûter de semblables friandises. En voilà suffisamment sur cette matière. Peut-être M. Sarcey est-il au fond plus de notre avis qu’il n’en voudrait demeurer d’accord. </p>
+          <p style="txt_Normal">SIMON BOUBÉE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

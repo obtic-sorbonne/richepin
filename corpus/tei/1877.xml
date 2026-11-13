@@ -1,0 +1,517 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1877</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+			<textClass>
+				<keywords scheme="indexation">
+					<term type="id">vide</term>
+					<term type="date">date document au format 01/01/1900</term>
+					<term type="title">titre document</term>
+					<term type="author">auteur document</term>
+					<term type="recipient">vide</term>
+					<term type="lang">fr</term>
+					<term type="edition">vide</term>
+					<term type="publisher">vide</term>
+					<term type="topTitle">vide</term>
+					<term type="project">Jean Richepin</term>
+				</keywords>
+			</textClass>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1877</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Janvier</head>
+					<div type="section2" xml:id="div2">
+						<head style="T_2" subtype="level2">Anonyme, « Principaux procès de Presse », <hi style="typo_Italique" rend="italic">Le Bien Public</hi>, 2 janvier 1877, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">
+							<hi style="typo_gras" rend="bold">Janvier</hi>
+						</p>
+						<p style="txt_Normal">On saisit le <hi style="typo_Italique" rend="italic">Tintamarre</hi>, cette saisie a été suivi d’un procès avec 50 fr. d’amende, pour quelques vignettes, si peu importantes qu’il n’avait crû nécessaire de les faire censurer. </p>
+						<p style="txt_Normal">
+							<hi style="typo_gras" rend="bold">Février</hi>
+						</p>
+						<p style="txt_Normal">Condamnation du journal la <hi style="typo_Italique" rend="italic">France</hi> à 1,000 fr. d’amende, pour fausses nouvelles. </p>
+						<p style="txt_Normal">-Le journal l'<hi style="typo_Italique" rend="italic">Aigle</hi>, d’Ajaccio, est poursuivi, à la requête du procureur général, pour avoir publié la proclamation adressée de Wilhemsoehe, en 1871, au peuple français, et la faisant suivre d’attaques contre le gouvernement actuel. </p>
+						<p style="txt_Normal">— Condamnation à Alger du journal l’<hi style="typo_Italique" rend="italic">Akbar</hi> à 750 fr. d’amende et à 1.000 fr.de dommages et intérêts pour diffamation Contre M. Bourlier, candidat aux élections sénatoriales. L’imprimeur a été acquitté. </p>
+						<p style="txt_Normal">— Condamnation, sur la plainte de M. Buffet, de M. Lenoir, gérant de la <hi style="typo_Italique" rend="italic">République française</hi>, à un mois de prison et 2,000 francs d’amende. L’insertion du jugement est ordonnée dans cinq journaux de Paris et des Vosges. — Appel le 17 mars. </p>
+						<p style="txt_Normal">Condamnation du Progrès de l’Est a 1,000 fr. d’amende et 1,000 de dommages-intérêts en vers M. Ravinel, député des Vosges, sur la plainte de celui-ci. — Condamnation du Courrier de Bruxelles à 500 fr, de dommages-intérêts envers M. Cavalié, réfugié de la Commune, que ce journal avait désigné comme promoteur des grèves à Charleroi, </p>
+						<p style="txt_Normal">
+							<hi style="typo_gras" rend="bold">Mars</hi>
+						</p>
+						<p style="txt_Normal">MM. Gustave Firscbach et Auguste Schneegans, l’un gérant, l’autre rédacteur du <hi style="typo_Italique" rend="italic">Journal d'Alsace</hi>, ont été condamnés chacun à un mois de forteresse pour avoir critiqué un arrêté du grand-duc de Mecklembourg. </p>
+						<p style="txt_Normal">
+							<hi style="typo_Italique" rend="italic">Les Droits de l’Homme </hi>sont condamnés par le tribunal correctionnel de Meaux pour l’article : <hi style="typo_Italique" rend="italic">L’Amnistie et le centre gauche</hi> : </p>
+						<p style="txt_Normal">Deville, 3 mois de prison et 1,000 fr. d’amende ; </p>
+						<p style="txt_Normal">Chaplain, un jour de prison et 1,000 fr. d’amende. </p>
+						<p style="txt_Normal">Sur l’appel à <hi style="typo_Italique" rend="italic">minima</hi> du ministère public, la cour d’appel condamne, par défaut, le 7 avril : </p>
+						<p style="txt_Normal">Deville, six mois de prison et 1,000 fr. d’amende ; </p>
+						<p style="txt_Normal">Chaplain, trois mois de prison et 1,000 d’amende ; </p>
+						<p style="txt_Normal">Les imprimeurs, deux mois de prison et 2,000 fr. d’amende. Le jugement est confirmé par la cour d’appel le 4 mai. </p>
+						<p style="txt_Normal">— La 8° chambre correctionnelle de la Seine condamne le 29 mars, les <hi style="typo_Italique" rend="italic">Droits de l’Homme</hi> pour publication d'un journal sans dépôt préalable de cautionnement (par défaut) : </p>
+						<p style="txt_Normal">Chaplain, gérant, 500 f. d’amende ; </p>
+						<p style="txt_Normal">Les imprimeurs, 2,000 fr. d'amende. </p>
+						<p style="txt_Normal">Sur opposition du journal <hi style="typo_Italique" rend="italic">les Droits de l'Homme</hi>, le jugement, par défaut, du 20 mars est confirmé le<hi style="typo_Italique" rend="italic"> Il</hi>avril et l’amende dès imprimeurs réduite à 1,200 fr. </p>
+						<p style="txt_Normal">
+							<hi style="typo_Italique" rend="italic">Le Progrès de l’Est</hi> est condamné, à la requête des Frères de la doctrine chrétienne, à 4,000 francs de dommages-intérêts. Ultérieurement la cour a confirmé cette condamnation. </p>
+						<p style="txt_Normal">
+							<hi style="typo_gras" rend="bold">Avril</hi>
+						</p>
+						<p style="txt_Normal">Procès intenté à M. Ed. About, <hi style="typo_Italique" rend="italic">XIX</hi>
+							<hi style="typo_Exposant_Italic" rend="italic sup">e</hi>
+							<hi style="typo_Italique" rend="italic"> siècle</hi>, par M. Dariste de Chavannes, professeur à la Faculté des sciences de Lille. Diffamation dans le numéro du 8 mars, M. About est condamné à 500 francs d’amende. </p>
+						<p style="txt_Normal">M. Leguereau, gérant des <hi style="typo_Italique" rend="italic">Droits de l’Homme</hi>, parait devant la 9<hi style="typo_Exposant" rend="sup">e</hi> chambre correctionnelle, pour défaut de dépôt au parquet des numéros les 12 et 13 avril ; il est condamné à deux amendes de 100 fr chacune. </p>
+						<p style="txt_Normal">Le gérant et l'imprimeur de <hi style="typo_Italique" rend="italic">l’Opinion nationale</hi>, pour avoir publié un journal à 5 centimes sans avoir versé de cautionnement, sont condamnés à 100 francs d’amende chacun. La cour confirme le jugement. </p>
+						<p style="txt_Normal">
+							<hi style="typo_gras" rend="bold">Mai</hi>
+						</p>
+						<p style="txt_Normal">La 10e chambre correctionnelle condamne les <hi style="typo_Italique" rend="italic">Droits de l'Homme</hi> pour un article intitulé : <hi style="typo_Italique" rend="italic">la Réunion de la rue d’Assas</hi>, dans la personne du gérant Bolâtre, à 2 mois de prison et 3,000 francs d’amende (3 mai). </p>
+						<p style="txt_Normal">— La 11<hi style="typo_Exposant" rend="sup">e</hi> chambre condamne les <hi style="typo_Italique" rend="italic">Droits de l’Homme</hi> pour avoir publié une lettre signée Adolphe Clémence, condamné de la Commune, à 500 francs d’amende (11 mai). </p>
+						<p style="txt_Normal">— L'<hi style="typo_Italique" rend="italic">Univers</hi>, attaqué en diffamation par M. Guyot-Montpayroux, est condamné à 100 fr. d’amende et 200 fr. de dommages-intérêts, et à l’insertion du jugement dans trois journaux. </p>
+						<p style="txt_Normal">— Le pourvoi en cassation de la <hi style="typo_Italique" rend="italic">République française</hi> contre l’arrêt de la cour d’appel du 17 mars, la condamnant à un mois de prison et 2,000 fr. d’amende pour outrages à M. Buffet, est rejeté. </p>
+						<p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Progrès des Côtes-du-Nord</hi>, prévenu d’avoir injurié le corps des officiers de l’armée territoriale, est condamné à un mois de prison, 2,000 francs d’amende et aux frais. — Lo 1 jugement est confirmé par la cour d’appel. Le Journal des Charentes, attaqué en diffamation par la Bibliothèque coopérative et par MM. le docteur Brard et Siret, est condamné successivement à 100 francs d’amende, 100 francs de dommages-intérêts ; 100 francs d'amende et 200 francs de dommages intérêts et les insertions à la première page du Journal des Charentcs , et à 50 francs d’amende et 50 francs de dommages-intérêts. </p>
+						<p style="txt_Normal">L’Estafette, ayant publié une lettre signée Henri Rochefort est condamné à 500 francs d’amende. </p>
+						<p style="txt_Normal">Juin</p>
+						<p style="txt_Normal">La 11<hi style="typo_Exposant" rend="sup">e</hi> chambre condamne les <hi style="typo_Italique" rend="italic">Droits de l'Homme</hi> pour avoir publié les numéros des 24, 25 et 26 mai, alors que le prélèvement d’une amende avait entamé le cautionnement à 3,000 fr. d’amende (9 juin). La cour abaisse l’amende à 2,000 fr, (12 juillet). </p>
+						<p style="txt_Normal">— La 9e chambre jugeant que les articles signés X... sont d’Henri Rochefort, condamne par défaut les <hi style="typo_Italique" rend="italic">Droits de l’Homme</hi> à deux amendes de 5,000 fr., avec exécution provisoire.— L’opposition est repoussée le 7 juillet. Et la cour confirme le jugement le<hi style="typo_Italique" rend="italic"> Il</hi>août tout en supprimant la solidarité de deux gérants. </p>
+						<p style="txt_Normal">— <hi style="typo_Italique" rend="italic">La Fronde</hi> est condamnée à 15 jours de 1 prison et 1,000 fr. d’amende pour publication d’articles politiques dans ledit journal non cautionné (4<hi style="typo_Exposant" rend="sup">e</hi> chambre, Marseille). </p>
+						<p style="txt_Normal">— <hi style="typo_Italique" rend="italic">Le Bien public</hi> pour la <hi style="typo_Italique" rend="italic">« Lettre du pays des soutanes)</hi>, du 17 mai 1876, est condamné par défaut par la 9<hi style="typo_Exposant" rend="sup">e</hi> chambre : M. Tailliez, gérant, à 3 mois de prison et 2.000 fr. d’amende M. Dubuisson, imprimeur, à 500 fr. d’amende.</p>
+						<p style="txt_Normal">Le journal <hi style="typo_Italique" rend="italic">L’Eclipse</hi> est condamné pour diffamation, sur la plainte de M. le baron d'Herpent, à 100 fr. d’amende. </p>
+						<p style="txt_Normal">Juillet</p>
+						<p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Progrès du Var</hi> est condamné à 500 fr. d’amende pour un article dirigé contre le maire d'Hyères, à propos de l'attitude dé ce fonctionnaire lors de l’exhumation des cendres de Michelet. </p>
+						<p style="txt_Normal">Un vaillant journal, le <hi style="typo_Italique" rend="italic">Courrier de la Moselle</hi>, est saisi. </p>
+						<p style="txt_Normal">La 9<hi style="typo_Exposant" rend="sup">e</hi> Chambre, sur la plainte de M. Duke, condamne le 28 juillet, les <hi style="typo_Italique" rend="italic">Droits de l'Homme</hi> À 2.000 fr. d’amende et insertion dans 10 journaux de province. </p>
+						<p style="txt_Normal">La Cour confirme le jugement, par défaut, le 30 août, et contradictoirement le<hi style="typo_Italique" rend="italic"> Il</hi>octobre en fixant à 200 fr. le maximum des insertions à Paris et à 100 fr. en province. </p>
+						<p style="txt_Normal">
+							<hi style="typo_gras" rend="bold">Août</hi>
+						</p>
+						<p style="txt_Normal">MM. Richepin, homme de lettres, Decaux éditeur, et Debons, imprimeur, sont condamnés, le premier à un mois de prison et 500 francs d’amende, les deux autres à 500 fr. d’amende pour la publication du volume intitulé : la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. </p>
+						<p style="txt_Normal">La cour d’appel confirme le jugement de la 9<hi style="typo_Exposant" rend="sup">e</hi> chambre qui condamne M. Alfred Tailliez, gérant du <hi style="typo_Italique" rend="italic">Bien public</hi>, à trois mois de prison et 2,000 fr. d’amende. (Affaire du <hi style="typo_Italique" rend="italic">Pays des Soutanes</hi>.) </p>
+						<p style="txt_Normal">M. Louis Thésia, rédacteur du journal bonapartiste le Mont-Blanc, est condamné à 150 fr. d’amende pour coups et blessures avec canne plombée. </p>
+						<p style="txt_Normal">La 8<hi style="typo_Exposant" rend="sup">e</hi> chambre correctionnelle condamne les <hi style="typo_Italique" rend="italic">Droits de l'Homme</hi> à trois mois de prison et 3.000 fr. d’amende, pour offenses envers la Chambre des députés (24 août). </p>
+						<p style="txt_Normal">La cour d’appels correctionels confirme par défaut le 26 août, et le 30 la cour annule l’arrêt du 26 — Le jugement primitif est confirmé par la cour le 27 septembre. </p>
+						<p style="txt_Normal">Le Journal <hi style="typo_Italique" rend="italic">L’Iroquois</hi>, qui n’a vécu que huit numéros, est condamné par la 11<hi style="typo_Exposant" rend="sup">e </hi>chambre à 350 fr. d’amende. </p>
+						<p style="txt_Normal">Le journal le <hi style="typo_Italique" rend="italic">Frondeur</hi>, de Montpellier, est condamné à 1,000 fr. d’amende pour articles politiques. </p>
+						<p style="txt_Normal">
+							<hi style="typo_gras" rend="bold">Septembre</hi>
+						</p>
+						<p style="txt_Normal">Le journal l’<hi style="typo_Italique" rend="italic">Yonne</hi> est condamné à 50 fr. d’amende et 60 fr. de dommages-intérêts, sur la plainte de M. Moiron, maire de Blaimay, et bonapartiste avéré. </p>
+						<p style="txt_Normal">— La cour d’assises de la Seine condamne M. Gardron, gérant de la Tribune, à trois mois de prison et 4,000 fr. d’amende, pour n'avoir pas respecté les membres du clergé. </p>
+						<p style="txt_Normal">
+							<hi style="typo_gras" rend="bold">Octobre</hi>
+						</p>
+						<p style="txt_Normal">L’<hi style="typo_Italique" rend="italic">Echo de Vincennes</hi>, pour publication d’articles politiques dans un journal littéraire est condamné à huit amendes de 16 francs ; huit contraventions et à une amende de 20 francs pour le délit. </p>
+						<p style="txt_Normal">— Le journal la <hi style="typo_Italique" rend="italic">Comédie</hi> est condamné par la 9<hi style="typo_Exposant" rend="sup">e</hi> chambre à 200 d’amende pour publication d’un dessin (<hi style="typo_Italique" rend="italic">le clergé</hi>) non autorisé. </p>
+						<p style="txt_Normal">— Le journal la <hi style="typo_Italique" rend="italic">Numidie</hi> ayant diffamé M. Lucet, sénateur de l’Algérie, est condamné à 1,000 fr. d’amende. </p>
+						<p style="txt_Normal">La 10° chambre condamne pour la brochure <hi style="typo_Italique" rend="italic">De la nécessité de l'amnistie</hi>, M. Xavier Raspail, à huit mois de prison, 1,000 fr. d’amende, M. Dubuisson, à 500 fr. d’amende. </p>
+						<p style="txt_Normal">Le tribunal correctionnel de Bourg condamne le journal le <hi style="typo_Italique" rend="italic">Progrès de l'Ain</hi>, pour compte-rendu infidèle d’un procès et injure à la magistrature, à 3,000 fr. d’amende et aux dépens. Insertion dans les journaux de l’Ain et affichage dans les communes, au nombre de dix exemplaires par commune. </p>
+						<p style="txt_Normal">-La dixième chambre condamne le 27 octobre, par défaut, M. Rigout, gérant du journal les <hi style="typo_Italique" rend="italic">Droits de I’Homme</hi> pour l’article <hi style="typo_Italique" rend="italic">Gloire aux Vaincus</hi>, à deux ans de prison, 4,000 francs d’amende, avec exécution provisoire ; — statuant sur l'opposition du journal, la dixième chambre confirme le 4 novembre le jugement du 27 octobre en réduisant la prison à un an. — La cour confirme le juge ment par défaut le 18 novembre, et contradictoirement le 25 novembre. </p>
+						<p style="txt_Normal">
+							<hi style="typo_gras" rend="bold">Novembre</hi>
+						</p>
+						<p style="txt_Normal">La <hi style="typo_Italique" rend="italic">Sentinelle de Nancy</hi> est condamnée à quatre mois de prison et à 4,000 fr. d’amende pour diffamation envers l’armée (4 novembre). Le jugement est confirmé par la cour. — La 8e chambre correctionnelle, sur la plainte en diffamation de M. Josse, marchand boucher, condamne la Liberté à 16 fr. d’amende et 25 fr. de dommages et intérêts, et la Petite République française, par défaut, à la même peine. </p>
+						<p style="txt_Normal">Cour d’appel de Paris. — <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>, de M. Jean Richepin, sur l’appel <hi style="typo_Italique" rend="italic">a minima</hi> du procureur général ; confirmation du jugement du 26 août et y ajoutant la suppression et la destruction du livre saisi. </p>
+						<p style="txt_Normal">— Sur la plainte de Mme de Montijo, les <hi style="typo_Italique" rend="italic">Droits de l'Homme</hi> sont condamnés par la 10e chambre, le 16 novembre, à 1,000 francs d'amende, 1,000 fr. de dommages-intérêts et à l’insertion dans des journaux de Paris et des départements. — Le jugement est confirmé par la cour le 22 décembre. </p>
+						<p style="txt_Normal">— Le tribunal correctionnel d’Alger, sur la plainte de Mme de Montijo, condamne les <hi style="typo_Italique" rend="italic">Droits de l’Homme</hi> par défaut à 600 fr. d’amende avec insertion dans plusieurs journaux. </p>
+						<p style="txt_Normal">Sur la plainte du Père Dulac, et sur la plaidoirie de M. de Germiny, le <hi style="typo_Italique" rend="italic">Bien-public</hi>, la <hi style="typo_Italique" rend="italic">République française</hi>, la <hi style="typo_Italique" rend="italic">Petite République</hi>, et le <hi style="typo_Italique" rend="italic">Peuple</hi>, sont condamnés à 2,000 fr. d’amende et à l’insertion dans dix journaux de Paris et vingt journaux de province ; on fixe A 6,000 fr. le prix des insertions. (Affaire de l’Ecole polytechnique). </p>
+						<p style="txt_Normal">Affaire Montijo. — La 10e chambre condamne la <hi style="typo_Italique" rend="italic">Tribune</hi> et la <hi style="typo_Italique" rend="italic">Petite République</hi> à 1,500 fr. d’amende et 1,500 fr. de dommages et intérêts ; l’<hi style="typo_Italique" rend="italic">Evénement</hi>, le <hi style="typo_Italique" rend="italic">Siècle</hi>, le <hi style="typo_Italique" rend="italic">Peuple</hi>, l’<hi style="typo_Italique" rend="italic">Indépendance</hi>, à 1,000 fr. d’amende et 1,000 fr. de dommages et intérêts ; le <hi style="typo_Italique" rend="italic">Havre</hi> et le <hi style="typo_Italique" rend="italic">Courrier de l’Aisne</hi>, à 500 fr. de dommages et intérêts ; plus, les insertions en tête des journaux condamnés, dans sept journaux de Paris et huit de province. </p>
+						<p style="txt_Normal">Le journal clérical le <hi style="typo_Italique" rend="italic">Combat</hi> est condamné à 16 fr. d’amende pour diffamation. M. Tridon, reporter du <hi style="typo_Italique" rend="italic">Figaro</hi>, est condamné par la 9<hi style="typo_Exposant" rend="sup">e</hi> chambre de police correctionnelle à quinze jours de prison pour s’être présenté à l’Hôtel Dieu comme attaché au parquet, ce qui était faux. </p>
+						<p style="txt_Normal">L’<hi style="typo_Italique" rend="italic">Unité française </hi>est condamnée par le tribunal correctionnel de Grenoble, pour diffamation à 100 fr. d’amende, 500 fr. de dommages-intérêts, et à l’insertion dans trois journaux. La 9<hi style="typo_Exposant" rend="sup">e</hi> chambre condamne le Peuple à 200 fr. d’amende pour compte-rendu de la plaidoirie de M<hi style="typo_Exposant" rend="sup">e</hi> Floquet dans l’affaire Du Lac. </p>
+						<p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Figaro</hi>, poursuivi devant la 8<hi style="typo_Exposant" rend="sup">e</hi> chambre pour offenses envers le Sénat et injure envers l’armée, est acquitté. </p>
+						<p style="txt_Normal">
+							<hi style="typo_Italique" rend="italic">Le Gaulois</hi>, attaqué par M. Talandier, est acquitté par la 9e chambre. </p>
+						<p style="txt_Normal">
+							<hi style="typo_gras" rend="bold">Décembre</hi>
+						</p>
+						<p style="txt_Normal">M. Tailliez, gérant du Bien public, sort de la prison de Sainte-Pélagie le 2 décembre. (Voir en juin.) </p>
+						<p style="txt_Normal">Par défaut de déclaration préalable, le journal républicain le <hi style="typo_Italique" rend="italic">Petit Nouvelliste</hi> est condamné A 1,000 fr. d'amende par le tribunal correctionnel de Pithiviers, et supprimé. Sur la plainte de M. Villemot, ancien membre des commissions mixtes, le journal <hi style="typo_Italique" rend="italic">L’Avenir de la Haute-Saône</hi>, est condamné par la Cour de Besançon à 2,000 fr. de dommages-intérêts, et à l’insertion dans un certain nom bre de journaux. </p>
+						<p style="txt_Normal">La 11<hi style="typo_Exposant" rend="sup">e</hi> chambre condamne, le 7 décembre, les <hi style="typo_Italique" rend="italic">Droits de I’Homme</hi> pour l’article : « La Police des mœurs, » MM. Rigout à trois mois de prison et 1,000 fr. d’amende, Yves Guyot à six mois de prison et 3,000 fr. d’amende.</p>
+						<p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Petit Parisien </hi>est condamndé par la 8<hi style="typo_Exposant" rend="sup">e</hi> Chambre corectionnelle, pour compte rendu de procès en diffamation, à 50 fr. d’amende.</p>
+						<p style="txt_Normal">Après refus d’insertion d’une réponse et sur la plainte de M. Arrazat, vice-président conseil général de l’HérauIt, <hi style="typo_Italique" rend="italic">l’Union national</hi>, organe légitimiste, est condamné à 300 fr. d amende, 3,000 fr. de dommages-intérêt et insertion du jugement dans un certain nombre de journaux. </p>
+						<p style="txt_Normal">Le tribunal correctionnel de Brest, condamne le <hi style="typo_Italique" rend="italic">Républicain du Finistère</hi>, à 500 fr. d’amende et un mois de prison. </p>
+						<p style="txt_Normal">Le journal la <hi style="typo_Italique" rend="italic">Vie mondaine</hi>, attaqué en diffamation par M. de Fontanes, rédacteur du journal le <hi style="typo_Italique" rend="italic">Monde élégant</hi>, est condamné à 150 fr d amende et 600 fr. de dommages et intérêts.</p>
+						<p style="txt_Normal">Procès de M. Bertron, candidat humain, contre l’<hi style="typo_Italique" rend="italic">Evénement</hi>. Le plaignant demandait l’insertion dans 1183 journaux. Inutile de dire qu’il est débouté. Sur la plaine de Mme de Montijo, sont condamnés</p>
+						<p style="txt_Normal">L’<hi style="typo_Italique" rend="italic">Avenir de la Vienne</hi>, à 300 fr. d'amenda avec insertion dans 4 journaux, par le tribunal correctionnel de Poitiers. </p>
+						<p style="txt_Normal">
+							<hi style="typo_Italique" rend="italic">L’Yonne</hi>, à 1,500 fr. de dommages et intérêts, 300 fr. d’amende, et insertion dans 10 journaux, par le tribunal correctionnel de Lyon,</p>
+						<p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Progrès libéral</hi> à 200 fr. de dommages-intérêts, 100 fr. d’amende et insertion dans un journal, par le tribunal correctionnel de Toulouse.</p>
+						<p style="txt_Normal">La <hi style="typo_Italique" rend="italic">Dépêche</hi>, à 200 fr. de dommages et intérêts, 300 fr. d’amende, et insertion dans un journal, par le tribunal correctionnel de Toulouse.</p>
+						<p style="txt_Normal">L’<hi style="typo_Italique" rend="italic">Indépendant de l’Oise</hi>, à 300 fr. de dommages et intérêts, 300 fr. d’amende et insertion dans plusieurs journaux, par le tribunal correctionnel de Clermont.</p>
+						<p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Mémorial des Deux-Sèvres</hi> à 200 fr. de dommages-intérpets, 200 fr. d’amende et insertion dans plusieurs journaux, par le tribunal correctionnel de Niort.</p>
+						<p style="txt_Normal">L’<hi style="typo_Italique" rend="italic">Indépendant de la Charente-Inférieure</hi> à 100 fr. de dommages-intérêts, 300 fr. d’amende et insertion dans quatre journaux, par le tribunal correctionnel de La Rochelle.</p>
+					</div>
+					<div type="section2" xml:id="div3">
+						<head style="T_2" subtype="level2">Georges Mayrant, « Revue du jour », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 3 janvier 1877, p. 3.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">M. Jean Richepin publie dans la <hi style="typo_Italique" rend="italic">Lune rousse</hi> la chronique scandaleuse des chiens viveurs : </p>
+						<p style="txt_Normal">J'en connais deux qui sont toujours ensemble, qui n'appartiennent, à personne, qui n'ont ni collier, ni laisse, ni muselière, et qui font la noce…</p>
+						<p style="txt_Normal">Tout le monde les a rencontrés, sans y faire attention, sur le coup de huit heures du soir, au moment du café, flânant, le long du boulevard, entre la rue Montmartre et la place de l'Opéra.</p>
+						<p style="txt_Normal">Car ce sont des boulevardiers, et même des noctambules. </p>
+						<p style="txt_Normal">Ce qu'ils font de leur matinée, et même de leur après-midi, je l'ignore. Sans doute ils nichent dans quelque trou de la banlieue, au pli d'un terrain vague, à l'abri d'une bâtisse abandonnée, ou dans un coin des Halles. Peut-être même changent-ils de domicile tous les jours, selon le hasard, la veine, l'endroit où ils sont quand ils ont envie de dormir. Ils sont assez bohèmes pour cela. Là-dessus, personne ne connait leur secret. </p>
+						<p style="txt_Normal">Mais je sais leur vie de huit heures du soir à cinq heures du matin.</p>
+						<p style="txt_Normal">A huit heures du soir, ils commencent leur tournée par le Suède et le Madrid, et vont ainsi de café en café, récoltant des coups de pied et des morceaux de sucre. </p>
+						<p style="txt_Normal">C'est leur absinthe avant de souper ; car ils soupent. De minuit à trois heures du matin, ils se faufilent dans tous les restaurants nocturnes. Ils entrent doucement, la queue entre les jambes, l'oreille basse, l'échiné de guingois, le nez inquiet, en sondeur. Les patrons et les garçons, qui les connaissent, les guettent souvent pour les flanquer à la porte et leur casser des cannes sur le dos. Mais ils sont plus fins que les patrons et les garçons, ils attendent le moment où on a la tête tournée, ils profitent du moindre éclair de sécurité, et ils se glissent d'un trait sous une banquette, les <hi style="typo_Italique" rend="italic">peinards</hi> ! </p>
+						<p style="txt_Normal">Quelquefois, un consommateur qui les a rencontrés sur le trottoir les amène avec lui. Il faut voir alors comme ils se redressent, comme ils portent beau, comme ils prennent des airs de chiens sérieux et arrivés. Zut pour les patrons, et du flan pour les garçons ! </p>
+						<p style="txt_Normal">Ces soirs-là on monte sur la banquette pour manger, et l'on traine sur le velours des os bien gras, et, sur l'ordre du monsieur protecteur, le garçon apporte de l'eau dans une soucoupe dorée pour tremper les babines du toutou qui rigole. </p>
+						<p style="txt_Normal">Ah ! il y a comme ça de bonnes aubaines. Il y a même des fois où on veut les emmener coucher, leur faire un sort. Mais pas de ça, Lisette. Mes deux chiens sont indépendants. Et ils lâchent brusquement ceux qui leur font des propositions déshonnêtes. Ils ne songent pas à la vieillesse qui vient, au jour où ils auront le nez moins fin, les pattes fourbues, les reins cassés ; ils ne voient pas à l'horizon la fourrière, la hideuse fourrière où on les pendra. Pauvres caniches déclassés ! ils ne pensent jamais à se faire une position.</p>
+						<p style="txt_Normal">[…]</p>
+						<p style="txt_Normal">GEORGES MAYRANT.</p>
+					</div>
+					<div type="section2" xml:id="div4">
+						<head style="T_2" subtype="level2">Robert Briquet, « La Lune rousse », <hi style="typo_Italique" rend="italic">Le Tintamarre</hi>, 14 janvier 1877, p. 2, Source.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Nous sommes heureux de souhaiter la bienvenue au nouveau journal d’André Gill, qui retrouvera certainement la vogue de l’ancienne <hi style="typo_Italique" rend="italic">Lune</hi>, dont le spirituel et puissant caricaturiste a fait jadis le succès.</p>
+						<p style="txt_Normal">Ce ne pourrait être pourtant qu’à la condition de ne pas trop agacer son public avec des poésies grotesques et puantes de prétention, du genre de celles que nous remarquons dans deux de ses derniers numéros et signés : Jules Dementhe.</p>
+						<p style="txt_Normal">Ce versificateur ampoulé vise, sans le moindre succès, depuis une vingtaine d’années, au réalisme dans lequel Richepin s’est fait un nom en trois mois. </p>
+						<p style="txt_Normal">Oui, mais voilà… Richepin, c’est Richepin, et Jules Dementhe… ce n’est rien du tout.</p>
+						<p style="txt_Normal">Richepin a la puissance, la couleur, l’originalité, l’observation. Jules Dementhe est sec, maniéré, boursouflé, redondant, et par-dessus tout profondément ennuyeux. </p>
+						<p style="txt_Normal">Les efforts qu’il tente pour arriver à décrocher un effet, sans cesse rebelle à sa muse de pion d’externat, sont véritablement pénibles et navrants. </p>
+						<p style="txt_Normal">Tantôt il torture la raison au profit de la rime, comme dans ce vers : </p>
+						<p style="txt_Normal">« le vacarme,</p>
+						<p style="txt_Normal"> » Hurlant sur ses talons de quelque émeute de ARME, »</p>
+						<p style="txt_Normal">dédaignant la règle qui défend d’employer le mot <hi style="typo_Italique" rend="italic">armes</hi> au singulier dans cette acception.</p>
+						<p style="txt_Normal">Tantôt il massacre la rime et la raison à la fois au profit de… rien du tout, comme dans ce vers inepte et albert-millaudien :</p>
+						<p style="txt_Normal">« Ne lui ferait dresser l’oreille ni les yeux ». </p>
+						<p style="txt_Normal">« Dresser les yeux » est un chef d’œuvre.</p>
+						<p style="txt_Normal">Nous nous étonnons que Gill, dont la plume de poëte vaut le crayon de dessinateur, pousse la complaisance jusqu’à laisser emm…agnarder sa feuille coquette et spirituelle par d’aussi piètres élucubrations. </p>
+						<p style="txt_Normal">Gill est obligeant et bon, tout le monde le sait… </p>
+						<p style="txt_Normal">Mais il doit y avoir des lampes à faire dans les bureaux de rédaction de la <hi style="typo_Italique" rend="italic">Lune rousse.</hi>
+						</p>
+						<p style="txt_Normal">Robert Briquet</p>
+					</div>
+					<div type="section2" xml:id="div5">
+						<head style="T_2" subtype="level2">Anonyme, « <hi style="typo_Italique" rend="italic">Les Morts bizarres</hi>, par M. Jean Richepin », <hi style="typo_Italique" rend="italic">L’Homme Libre</hi>, 16 janvier 1877, p. 3-4.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">M. Jean Richepin, que la nature a doué de belles et fortes qualités de poète et d’écrivain, a le tort grave de professer la théorie de Baudelaire : <hi style="typo_Italique" rend="italic">étonner le public à tout prix</hi>. Il la conseillait, en la pratiquant lui-même, à un ami, dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, et c’est encore elle qui lui a inspiré les nouvelles réunies sous ce titre : <hi style="typo_Italique" rend="italic">les Morts bizarres</hi>. <hi style="typo_Italique" rend="italic">La chanson des Gueux </hi>nous avait présenté M. Richepin comme un disciple de François Villon, plus cynique que son maître ; <hi style="typo_Italique" rend="italic">les Morts bizarres</hi> nous le montrent comme un imitateur exagéré d’Edgar Poe. A ses poésies, il manquait le charme et la naïveté de Villon ; à ses nouvelles, il manque la conviction d’Edgar Poe. L’auteur du <hi style="typo_Italique" rend="italic">Cas de M. Valdemar</hi>, du <hi style="typo_Italique" rend="italic">Chat noir</hi>, du <hi style="typo_Italique" rend="italic">Puits et du Pendule</hi>, de <hi style="typo_Italique" rend="italic">Ligeia</hi>, etc., croyait à ses récits et vous faisait partager sa croyance. Dans M. Richepin, vous sentez, au contraire, un sceptique, et l’accumulation et la recherche de ces effets à outrance étonnent à vous émouvoir.</p>
+						<p style="txt_Normal">Ceci dit, passons à l’examen des Nouvelles de M. Richepin.</p>
+						<p style="txt_Normal">
+							<hi style="typo_Italique" rend="italic">Constant Guignard</hi> est l’histoire d’un pauvre diable, voué à la malchance. Son guignon commence avec sa naissance. Venu avant terme, sa mère meurt en accouchant, et son père se pend par désespoir. Au collège, son temps se passe à faire des pensums qu’il ne mérite pas, à recevoir des coups destinés aux autres et à acquérir, malgré son intelligence et son travail, la réputation d’un cancre et d’un cafard. Aux examens du baccalauréat, il fait la version de son voisin, qui est reçu, et il se voit refusé sous l’inculpation d’avoir copié la sienne.</p>
+						<p style="txt_Normal">Entré dans une maison de commercé qui brûle le lendemain, Constant Guignard se jette dans les flammes pour sauver la caisse de son patron ; il enfonce le coffre-fort scellé au mur, en enlève les valeurs, que le feu consume dans ses mains, et il est condamné à cinq ans de prison pour avoir essayé, à l’aide d’un incendie, de s'approprier la fortune d’autrui.</p>
+						<p style="txt_Normal">A la maison centrale, où il fait son temps, Constant Guignard s’interpose dans une révolte pour sauver un gardien, qu’il parvient ainsi à faire massacrer par les rebelles, ce qui lui vaut vingt ans de déportation à Cayenne.</p>
+						<p style="txt_Normal">De retour en France, après une évasion heureuse, Constant Guignard fait écraser dans une foule un vieillard, deux femmes et trois enfants, en voulant arrêter un cheval emporté, attelé à une voiture vide. L’argent qu’il donne à de pauvres ménagères est dépensé au cabaret par leurs maris. Les tricots qu’il distribue à des ouvriers habitués au froid leur procurent des fluxions de poitrine. Il recueille un chien errant qui donne la rage à six personnes du quartier. Il achète pour un jeune homme intéressant un remplaçant qui vend à l’ennemi les clés d’une place forte. Il adopte et fait élever, avec la tendresse d’un père, une jeune fille qui, à dix-huit ans, s’éprend de lui, et qu’il trouve un matin couchée au travers de sa porte, un couteau dans le cœur, parce qu’il lui a offert de la doter et de la marier à un autre.</p>
+						<p style="txt_Normal">Répugnant à dénoncer un de ses amis qui va commettre un crime, Constant Guignard se mêle intimement à l’action pour la déjouer, mais son ami, qui l’a deviné, s’arrange de manière, le crime commis, à le faire arrêter et condamner à sa place.</p>
+						<p style="txt_Normal">Au moment d’être guillotiné, Constant Guignard annonce au bourreau qu’il lui a légué sa fortune, et l’exécuteur, ému d’une pareille générosité, s’y prend à trois fois pour couper le cou à son bienfaiteur.</p>
+						<p style="txt_Normal">Enfin, un ami touché des vertus méconnues de Constant Guignard, lui achète une concession à perpétuité, lui commande une tombe en marbre, et lui écrit une belle épitaphe, mais il meurt le lendemain d’un coup de sang et l’ouvrier marbrier grave ainsi l’épitaphe : <hi style="typo_Italique" rend="italic">Ci git, Constant Guignard, homme de rien</hi> !</p>
+						<p style="txt_Normal">
+							<hi style="typo_Italique" rend="italic">Juin, juillet, août</hi> nous racontent la mort d'un égoïste forcené qui, appelé en Amérique par un héritage à recueillir, s’embarqua avec provisions de bouche, pharmacie de poche, ceinture hypogastrique contre le mal de mer et appareil de sauvetage. Les provisions sont avariées par l’embrun, la pharmacie est brisée par un coup de roulis, et la ceinture augmente les nausées de l’égoïste. Le navire touche, près du port, contre un écueil et sombre, mais notre homme surnage, grâce à son costume de gutta-percha. Il repousse son compagnon d’infortune qui voulait s’accrocher à lui ; il prend un nourrisson que lui tendait une pauvre mère sur le point d’être engloutie, et le laisse retomber dans la mer après s’être emparé de son biberon, rejeté sur le rivage, l’égoïste s'accroche à un rocher, en arrache des huîtres et des moules dont il se repaît et y est enfin recueilli par des pêcheurs qui l’installent dans un bon lit et lui font prendre un cordiale énergique. Mais tout à coup il est pris de crampes d’estomac, suivies de tranchées, et on appelle un vieux médecin qui constate, à son grand étonnement, un empoisonnement. « Un empoisonnement ! » s’écrie notre égoïste. « Dans quel mois sommes-nous ? » — « En juin, » lui répond-on. — « Alors, je suis perdu ! » et il expire en murmurant :</p>
+						<p style="txt_Normal">Juin, juillet, août, Ni huîtres, ni femmes, ni choix ! </p>
+						<p style="txt_Normal">Dans l'Assassin nu, un ancien forçat qui a cru nécessaire de se dénuder complètement pour massacrer deux vieillards, s’aperçoit dans une glace, s’effraye de cette apparition et, en voulant la tuer, se précipite sur la glace, la brise en tombant à travers et se coupe ainsi l'artère de la gorge.</p>
+						<p style="txt_Normal">Un empereur, ou le suicide, dans un water-closet du passage Jouffroy, d’un jeune fou qui, ne pouvant être empereur et vivre comme Héliogabale, veut au moins mourir comme lui, dans des latrines.La Paille humide des cachots, Un prisonnier, pour ennuyer ses geôliers et blaguer la justice, prend la résolution de faire sécher la paille. Le soleil n'entrait guère qu'une demi-heure par jour dans son cachot. Sa botte de paille se composait de trois mille trois cent sept brins, Pour sécher un brin, il fallait au prisonnier trois quarts d’heure. En mettant que le soleil ne brille en moyenne qu’un jour sur trois, sa botte de paille, pour cesser d’être humide, exigeait donc seize ans, un mois, une semaine et six jours. Au bout de dix ans, le prisonnier avait sur la poitrine, sous les vêtements, deux tiers | de sa botte de paille' parfaitement secs. Au bout de quinze ans, il ne lui restait que cent trente-six brins de paille humides ; mais une nuit, le prisonnier, en rêvant, renverse sa cruche sur sa poitrine et toute la paille se trouve mouillée. Alors, de désespoir, il mange sa paille et meurt d’une indigestion héroïque.</p>
+						<p style="txt_Normal">Un lâche. — Discours adressé par un individu qui n’ose se suicider à un ami qui, vaincu par son éloquence, le tue d’un coup de revolver.</p>
+						<p style="txt_Normal">Le disséqué. — Nous avons affaire ici à un étudiant en médecine qui veut prendre la matière en flagrant délit de pensée, c’est-à-dire analyser, disséquer un être vivant et tenir sous ses doigts un cerveau pensant. Faute d’un sujet de bonne vo longé, l’étudiant tenta l’expérience sur lui-même, et un beau jour on le trouvé dans la cuisine d’une crémeriez, la poitrine dépouillée et les chairs à vif. Les nerfs blancs, les artères bleues, les muscles rouges, les aponévroses grisâtres, hideusement mis à jour, et la peau taillée en un grand lambeau carré retombant sur le ventre comme un tablier rose, constituent, on en conviendra, un aimable spectacle devant lequel trois spectateurs (insurgés de la Commune) ne peuvent moins faire que d’fisc respectueusement leurs képis.</p>
+						<p style="txt_Normal">
+							<hi style="typo_Italique" rend="italic">Le chef-d'œuvre du crime</hi> — Un nommé Lapissotte, pauvre, sans talent, mais se croyant un homme de génie, débute dans la vie en prenant un pseudonyme et il continue à en changer pendant dix ans, sans parvenir à la gloire et en demeurant le plus inconnu, le plus obscur et le plus pauvre des gens de lettres. Il se décide alors à commettre un crime pour se prouver a lui-même sa supériorité intellectuelle, et il assassine une vieille dame assez habilement pour faire guillotiner à sa place un innocent.</p>
+						<p style="txt_Normal">Mais bientôt lui vient le désir, la tentation de raconter son crime et il en publie le récit dans la Revue des Deux Mondes, sous forme d'une confession, qu’il signe de son vrai nom : Oscar Lapissotte.</p>
+						<p style="txt_Normal">Le succès prodigieux de son Chef-d'œuvre du crime finit par irriter Lapissotte : I<hi style="typo_Exposant" rend="sup">e</hi> parce qu’on s’obstine à prendre son vrai nom pour un pseudonyme ; 2<hi style="typo_Exposant" rend="sup">e</hi> parce qu’on lui attribue la gloire d’avoir inventé et non commis un crime. Il s’en déclare l’auteur et réclame comme sien le nom de Lapissotte.</p>
+						<p style="txt_Normal">On applaudit d’abord à son originalité de vouloir se faire passer pour un assassin; on va même jusqu’à le comparera Baudelaire ; puis on finit par se moquer de lui. Furieux alors, il court se dénoncer lui-même au juge d’instruction qui lui rit au nez et qu’il veut étrangler : et sur ce, on l’arrête et on l’envoie à Charenton.</p>
+						<p style="txt_Normal">Bonjour, monsieur, est encore l’histoire d’un homme de lettres incompris qui vise au rôle de chef d’école. Croyant avoir inventé le genre moderne, il cherche 1 expression propre de notre époque qu’il incarne, sous le titre de Bonjour, monsieur, d’abord dans un sonnet qu’il brûle, puis dans un drame qu’il détruit, ensuite dans un roman en dix volumes qu’il réduit à cinq, à deux, à un, pour arriver à une nouvelle de cent pages qu’il jette au feu pour rechercher en vain son sonnet. Enfin, à quatre-vingt-douze ans, il meurt en léguant à un ami la vie moderne condensée dans ces mots : Bonjour, monsieur.</p>
+						<p style="txt_Normal">La machine à métaphysique n’est Joint chose facile à analyser. Essayons cependant : Un fou croit à l’existence dans l’homme d’un sens de l'absolu, lequel, à la fois interne et externe, saisit son objet comme les sens externes, et immatériel comme les sens internes, et n'a absolument rien de commun avec les uns ni les autres. Pour exercer ce sens nouveau, il faut trouver un état dans lequel l’esprit ne serait occupé ni de sensations, ni de pensées. Rien de plus facile que de supprimer les sensations : c’est une affaire de nerfs à paralyser. Il est plus difficile de supprimer les pensées, mais on peut y arriver en atrophiant toutes les idées au profit d’une seule. Or, la douleur nerveuse produit l’extase et l’ébranlement dans lequel tout s’annihile, sorte de courant qui fond tout l’homme et permet à l’esprit d’être tout à l’absolu. I1 s’agit donc d’imaginer une douleur nerveuse continue, assez puissante pour vous jeter dans cette extase, et un appareil qui, tout en vous empêchant d’échapper à cette douleur, vous permette d’écrire vos visions.</p>
+						<p style="txt_Normal">Partant de ces données lumineuses, le fou commence par mettre dix ans à se rendre aveugle, sourd et muet. Puis, il invente un fauteuil dans lequel ses jambes seront prisonnières, et sa tête s’appuiera sur le long de l’oreillette de droite. Un tampon de fonte, recouvert de caoutchouc, lui maintiendra la bouche ouverte. Une vrille, à mouvement rapide et continu, s’enfoncera dans une dent creuse et parcourra un demi-centimètre de chemin en une heure. Un mécanisme fera courir lentement sous sa main droite un rouleau de parchemin sur lequel il écrira les perceptions.</p>
+						<p style="txt_Normal">Cet appareil, aussi simple qu’ingénieux, préparé, le fou s’y installe et, rivé au fauteuil par deux attaches de fer, il pousse un bouton qui met en mouvement les deux mécanismes, montés pour marcher une heure sans s’arrêter. Lorsque le domestique du fou entre dans la pièce où s’était enfermé son maître pour se livrer à cette adorable expérience, il le trouve mort : la main avait tracé des mots sans suite, et la vrille continuait à grincer dans la dent creuse. Et ce grincement c’était le rire de l’absolu !</p>
+						<p style="txt_Normal">Deshoulières est un fou d’une autre espèce, à la recherche, lui, de l’imprévu. Pour le trouverai tua sa maîtresse, l’embaume et continue à être son amant. Mais son crime est demeuré inconnu et Deshoulières va se dénoncer lui-même, ce qui était imprévu. Son avocat le défend de manière à enlever un acquittement, mais par amour de l’imprévu, Deshoulières demande la parole et démontre sa propre culpabilité si victorieusement qu’il parvient à se faire condamner à mort. Il ne s’agit donc plus pour lui que de se faire guillotiner d’une façon imprévue. Rien de plus simple, et au moments la planche bascule, Deshoulières se rejette en arriéré par un effort terrible et se fait ainsi décalotter le crâne comme un œuf à la coque.</p>
+						<p style="txt_Normal">Une histoire de l'autre monde, traitée plus sobrement au point de vue de l’horrible et de la bizarrerie, aurait pu devenir une œuvre vraiment dramatique et émouvante. Mais il a plus à M. Richepin de faire de ses deux héros, déportés comme insurgés de la Commune à la Nouvelle-Calédonie, deux types physiquement affreux, l’un de la force dit <hi style="typo_Italique" rend="italic">l’homme-taureau</hi>, l’autre de l’agilité dit <hi style="typo_Italique" rend="italic">la sauterelle</hi>, et d’entourer leurs aventures et leurs amours d’incidents si invraisemblables et si repoussants que les souffrances, l’amitié, le dévouement mutuels de ces pauvres diables ne parviennent pas à les rendre intéressants.</p>
+						<p style="txt_Normal">Il en est autrement, par exemple, de la <hi style="typo_Italique" rend="italic">Uhlane</hi> et du <hi style="typo_Italique" rend="italic">Chassepot du petit Jésus</hi>, deux épisodes de la guerre de 1871 tout à fait réussis. Que M. Richepin se résolve donc à être lui, à ne plus rechercher le succès dans le cynisme et l’effarement de ses lecteurs, et il arrivera, sans nul doute, à occuper la place à laquelle son talent lui donne droit d’aspirer et à s’y maintenir.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div6">
+					<head style="T_1" subtype="level1">Février</head>
+					<div type="section2" xml:id="div7">
+						<head style="T_2" subtype="level2">A., « Lettres parisiennes du dimanche », <hi style="typo_Italique" rend="italic">La Gironde</hi>, 20 février 1877, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Je viens de parcourir un nouveau volume de vers de M. Jean Richepin, le fougueux auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Ce livre, intitulé les <hi style="typo_Italique" rend="italic">Caresses</hi>, et publié chez l’éditeur Georges Decaux, sera certainement très remarqué. Il atteste que le jeune écrivain a franchi, et fort crânement, ma foi ! une nouvelle étape littéraire.</p>
+						<p style="txt_Normal">Désormais, on ne trouvera plus dans ses poésies la trace de l’effort. Son vers est souple et vibrant ; il n’est jamais vulgaire, il est souvent étonnant. M. Jean Richepin n’a plus gardé, de l’entrainement juvénile, qu’un certain goût pour les rythmes bizarres ; mais il faut bien lui passer quelque chose…</p>
+						<p style="txt_Normal">Après la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, on pouvait douter encore et faire des réserves prudentes sur le compte de M. Jean Richepin. Après les <hi style="typo_Italique" rend="italic">Caresses</hi>, aucune hésitation n’est plus possible : un nouveau poète nous est né !</p>
+					</div>
+					<div type="section2" xml:id="div8">
+						<head style="T_2" subtype="level2">L’Homme qui lit, « Les Poètes » <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 22 février 1877, p. 3.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Jean Richepin, le poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, vient de publier un nouveau volume de vers chez Decaux. Je l'ai lu avec un plaisir réel, mais le mot « plaisir » rend mal l'impression que cette lecture m'a fait ressentir. Ce que j'ai éprouvé, c'est une vraie joie de lettre, cette joie d'artiste dans laquelle le présent entre toujours pour quelque chose et l'espoir pour beaucoup. On n'a pas souvent l'occasion de se trouver en présence d'un poëte. Je ne sais, pour ma part, rien d'aussi rare. C'est l'oiseau bleu, la rose noire, le phénix. Jean Richepin est un poëte, un grand poète à son second volume. Laissez venir les autres et vous verrez. Je ne crois pas me tromper. L'auteur des <hi style="typo_Italique" rend="italic">Caresses</hi> a tout ce qui constitue un maître avant le chef-d'œuvre : La science et la musique du vers et de la rime, la pensée forte, puissante, dominatrice, rêveuse, câline, la hardiesse, l'imprévu, l'accent, les défauts. Son nouveau volume m'a rappelé les premières toiles de Delacroix, avec leur belle furie de couleurs, leurs incorrections qui faisaient tomber les bras de Ingres. Bien des bras tomberont devant les vers de Richepin, devant ses fautes de goût, car le poète enjambe quelquefois ce garde-fou de la pensée. Il est encore dans l'âge de la gymnastique. Cela passe ; ce qui reste, c'est le talent. </p>
+						<p style="txt_Normal">Au moment de faire un choix, j'hésite. Reproduire un sonnet ce ne serait pas donner une idée suffisante de ce recueil où chaque page est marquée d'un cachet différent. Dans la première partie, le poëte semble s'être essayé à montrer toute la souplesse de son esprit et de son vers. Côte à côte, il a placé des sonnets grec, romain, moyen-âge, renaissance, Watteau, romantique, moderne, et tous ces sonnets paraîtraient de leur temps si la facture exquise du vers ne datait pas d'aujourd'hui. Cette suite de sonnets est comme une préface. Toutes les origines du talent de Richepin s'y trouvent avec l'histoire de la poésie. Autre embarras : à côté d'une chanson toute d'amour, montant du cœur aux lèvres comme les baisers, on rencontre un cri de chair comme le <hi style="typo_Italique" rend="italic">Goinfre</hi>, où la passion éclate, crie, hurle. Ceci n'est point un reproche. Il est bon que les poëtes soient des hommes. D'ailleurs, si la poésie se fait un peu réaliste, la faute en est à Lamartine et à Byron, qui ont créé les pâles et les fatals. Il faut bien que la réaction du bifteck ait lieu. Et le pis qui puisse arriver, c'est que la génération qui lira Richepin engraisse. Cela vaut mieux que de mourir de la poitrine comme la génération qui lisait Lamartine. Ceci dit, j'opte pour <hi style="typo_Italique" rend="italic">le Goinfre d’amour : </hi>l’amour vivant, dit le poète, n'est pas un délicat qui grignote du bout des dents, réglant son estomac et restant sur sa faim de peur d'être malade.</p>
+						<quote rend="quotation" style="txt_Citation">C'est un goinfre attablé qui, plus que de raison </quote>
+						<quote rend="quotation" style="txt_Citation">Enivré de vin pur, gavé de venaison,</quote>
+						<quote rend="quotation" style="txt_Citation">Ote le ceinturon qui lui gêne la taille </quote>
+						<quote rend="quotation" style="txt_Citation">Et sans peur d'avoir mal au ventre, fait ripaille. </quote>
+						<quote rend="quotation" style="txt_Citation">Il ne sait si demain sera jour de gala </quote>
+						<quote rend="quotation" style="txt_Citation">Et veut manger de tout pendant que tout est là. </quote>
+						<p style="txt_Normal"/>
+						<p style="txt_Normal">Ceci n'est que le début. Je cherche un contraste à ce tableau et je le trouve <hi style="typo_Italique" rend="italic">Dans les fleurs.</hi>
+						</p>
+						<quote rend="quotation" style="txt_Citation">Mignonne, allons-nous-en dans un pays de songe, </quote>
+						<quote rend="quotation" style="txt_Citation">Joli, capricieux, absurde, comme vous, </quote>
+						<quote rend="quotation" style="txt_Citation">Azuré d'impossible et fleuri de mensonge, </quote>
+						<quote rend="quotation" style="txt_Citation">Où les arbres, les eaux et le ciel seront fous. </quote>
+						<quote rend="quotation" style="txt_Citation">Regardez ! le soleil sort de chez sa maîtresse </quote>
+						<quote rend="quotation" style="txt_Citation">En galant négligé du matin, pâli, las, </quote>
+						<quote rend="quotation" style="txt_Citation">Tandis qu'à l'horizon tramant sa noire tresse </quote>
+						<quote rend="quotation" style="txt_Citation">Elle lui jette au nez des bouquets de lilas. </quote>
+						<quote rend="quotation" style="txt_Citation">Lilas de l'aube, blancs lilas semés de perles !</quote>
+						<quote rend="quotation" style="txt_Citation">Mettez à votre front ce nimbe gracieux. </quote>
+						<quote rend="quotation" style="txt_Citation">La diane déjà chante au gosier des merles. </quote>
+						<quote rend="quotation" style="txt_Citation">Les feuilles au réveil s'ouvrent comme des yeux. </quote>
+						<p style="txt_Normal">Je voudrais citer encore : Les Fils du télégraphe, la Noce féerique, le Soleil riche, le Soleil pauvre, le Pendu Joyeux, Vieilles Amourettes, les Somnambules. Mais d’autres volumes de vers m’attendent. Il en a fleuri un grand nombre cette semaine.</p>
+					</div>
+					<div type="section2" xml:id="div9">
+						<head style="T_2" subtype="level2">Anonyme, « Librairie », <hi style="typo_Italique" rend="italic">Le Temps</hi>, 23 février 1877, p. 3.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">M. Jean Richepin, dont tout le monde a lu la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, vient de se placer au premier rang des poëtes contemporains par la publication d’un nouveau volume ayant pour titre<hi style="typo_Italique" rend="italic"> </hi>LES CARESSES.</p>
+					</div>
+					<div type="section2" xml:id="div10">
+						<head style="T_2" subtype="level2">Anonyme, « Hier et aujourd’hui », <hi style="typo_Italique" rend="italic">Le Petit Parisien</hi>, 24 février 1877, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">[…]</p>
+						<p style="txt_Normal">M. Jean Richepin vient de publier un second volume de poésies, qui ne sera pas moins remarqué que le premier.</p>
+						<p style="txt_Normal">Il est intitulé <hi style="typo_Italique" rend="italic">les Caresses</hi>, et il est plein de cette jeunesse et de cette fougue qui marquent les œuvres précédentes du poète des gueux, devenu du coup le poète des amoureux.</p>
+						<p style="txt_Normal">[…]</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div11">
+					<head style="T_1" subtype="level1">Mars</head>
+					<div type="section2" xml:id="div12">
+						<head style="T_2" subtype="level2">Anonyme, « Livres », <hi style="typo_Italique" rend="italic">Le Charivari</hi>, 3 mars 1877, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">C’est l’heure où la librairie parisienne reprend toute son activité. </p>
+						<p style="txt_Normal">Il y a la pousse des livres comme il y a la pousse des feuilles.</p>
+						<p style="txt_Normal">Commençons par la poésie.</p>
+						<p style="txt_Normal">Une forte réclame célèbre depuis une quinzaine de jours la gloire de M. Richepin, <hi style="typo_Italique" rend="italic">qui s’est placé au premier rang parmi les poètes modernes.</hi> On ne se dit pas de ces choses-là à soi-même</p>
+						<p style="txt_Normal">Mais il serait injuste de rendre l’auteur responsable de ces excès de zèle. Prenons donc ses vers comme ils sont, sans nous soucier des coups de grosse caisse qui les précèdent.</p>
+						<p style="txt_Normal">M. Richepin s’est fait naguère une notoriété de mauvais aloi en publiant cette <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> dont il n’y a plus à parler, puisque la police correctionnelle est maladroitement intervenue, là où le bon goût devait seul faire justice.</p>
+						<p style="txt_Normal">Le poète de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> traitait le public à coups de triques, Aussi, quel étonnement en lisant le titre de son nouveau volume, les <hi style="typo_Italique" rend="italic">Caresses</hi>. </p>
+						<p style="txt_Normal">Mais il ne faudrait pas s’y méprendre. Ces caresses-là mordent et rugissent. Ne pas s’attendre, sur la foi de l’étiquette,</p>
+						<p style="txt_Normal">A de petits vers doux et langoureux.</p>
+						<p style="txt_Normal">Telles pièces, par exemple : <hi style="typo_Italique" rend="italic">A Corps perdu,</hi> le <hi style="typo_Italique" rend="italic">Goinfre d’amour</hi>, ou la <hi style="typo_Italique" rend="italic">Salive de tes baisers sent la dragées (sic)</hi>, tient plutôt encore du hoquet que du soupir. Et l’on retrouve malheureusement çà et là l’intention d’épater le bourgeois, intention qui exclut toute sincérité dans l’accent.</p>
+						<p style="txt_Normal">C’est le grand défaut de M. Richepin. La pose ! Ah ! s’il voulait être simple ! Ah ! s’il ne préméditait pas ses violences à froid ! Ah ! s’il ne cherchait pas à être le Clodoche de la poésie !</p>
+						<p style="txt_Normal">Cela viendra, n’en doutez pas. Cela a commencé déjà à venir dans certaines pièces des <hi style="typo_Italique" rend="italic">Caresses.</hi>
+						</p>
+						<p style="txt_Normal">Car ce n’est pas un médiocre que cet attroupeur de badauds ! Car il a le souffle, il a l’adresse de la forme, il a même le charme et la pensée quand il veut… ou quand il peut.</p>
+						<p style="txt_Normal">Voilà que la première partie de son programme est réalisée. Il est connu. Cela ne suffira pas, j’en suis convaincu, à son ambition intime. Faire un rassemblement, la belle affaire ! La première virago venue qui se fait casser des pavés sur le ventre obtient le même résultat tout de suite.</p>
+						<p style="txt_Normal">La muse de M. Richepin ne saurait se contenter d’être cette virago-là. Quand on peut voler, il est impossible qu’on s’obstine à patauger.</p>
+						<p style="txt_Normal">Il y a dans les <hi style="typo_Italique" rend="italic">Caresses</hi> de vrais beaux vers. Il y en aura encore davantage dans le prochain volume. A mesure que le limon déposera, les paillettes d’or apparaîtront.</p>
+					</div>
+					<div type="section2" xml:id="div13">
+						<head style="T_2" subtype="level2">Robert Briquet, « Jean Richepin », <hi style="typo_Italique" rend="italic">Le Tintamarre</hi>, 4 mars 1877, p. 6.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal"/>
+						<p style="txt_Normal">JEAN RICHEPIN Après la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et ses âpres hardiesses de réalisme, voici un nouveau volume de poésies, non moins hardies, mais plus tendres. Cette fois, le poète des <hi style="typo_Italique" rend="italic">Bains à quatre sous</hi> chante l'amour comme il le comprend : chaud, ardent et souvent terrible.</p>
+						<p style="txt_Normal">(Que l'on en Juge par ce préambule expressif de son livre)</p>
+						<p style="txt_Normal">DÉCLARATION</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div14">
+					<head style="T_1" subtype="level1">Avril</head>
+					<div type="section2" xml:id="div15">
+						<head style="T_2" subtype="level2">André Theuriet, « Les poètes contemporains : Jean Richepin (1) », <hi style="typo_Italique" rend="italic">La Vie littéraire</hi>, 5 avril 1877, p. 1-2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Vers 1867, un petit groupe poétique, l’école parnassienne, s’épanouit à l’ombre de la renommée de trois maîtres poètes : — Baudelaire, Leconte de Lisle, Banville, — comme un semis de fleurettes bizarres à l’abri de trois beaux arbres de haute futaie. Dès cette époque, les esprits qui s’intéressaient encore à l’histoire littéraire eurent certaines raisons de pressentir que cette floraison un peu artificielle serait rapidement étouffée par un violent épanouissement de plantes plus sauvages et plus vivaces. En effet, toute proportion gardée, les Parnassiens, avec leur impassibilité voulue, leur dédain de la vie moderne, leur dogmatiste féroce en matière de prosodie, ressemblaient de loin à cette hautaine école de Malherbe qui, à la fin du XVI<hi style="typo_Exposant" rend="sup">e</hi> siècle, régentait le Parnasse et s’attirait cette rude apostrophe de Mathurin Régnier : </p>
+						<quote rend="quotation" style="txt_Citation">Froids à l’imaginer, car s’ils font quelque chose. </quote>
+						<quote rend="quotation" style="txt_Citation">C’est proser de la rime et rimer de la prose </quote>
+						<quote rend="quotation" style="txt_Citation">Que l’art lime et relime et polit de façon </quote>
+						<quote rend="quotation" style="txt_Citation">Qu’elle rende à l’oreille un agréable son, </quote>
+						<quote rend="quotation" style="txt_Citation">Et voyant qu’un beau feu leur cervelle n’embrase </quote>
+						<quote rend="quotation" style="txt_Citation">Ils attifent leurs mots, ajolivent leur phrase...</quote>
+						<p style="txt_Normal">De même que le despotisme de Malherbe détermina une réaction et fit surgir des révoltés comme Théophile et Saint-Amand, le poète de <hi style="typo_Italique" rend="italic">Crevaille</hi>, ainsi les dogmes absolus, les formules étroites de l’école parnassienne ont provoqué une explosion de poésie tapageuse, un peu cynique et débraillée, mais au demeurant bien plus vivante et plus humaine. L’un des nouveaux venus, M. Maurice Bouchor, a dit vertement leur fait aux membres du Cénacle, et leur a déclaré tout net que leur régime débilitant ne saurait lui convenir ; </p>
+						<quote rend="quotation" style="txt_Citation">L’amour ne vous a pas tendu son large verre, </quote>
+						<quote rend="quotation" style="txt_Citation">Le vin n’empourpre pas vos fronts décolorés :</quote>
+						<quote rend="quotation" style="txt_Citation">Dans un air étouffant votre muse sévère </quote>
+						<quote rend="quotation" style="txt_Citation">D’huile rance imprégna vos vers élaborés...</quote>
+						<quote rend="quotation" style="txt_Citation">Mais nous, dont la vigueur encore se développe, </quote>
+						<quote rend="quotation" style="txt_Citation">……………………………………………….</quote>
+						<quote rend="quotation" style="txt_Citation">Sous ouvrons notre esprit à toute idée humaine.</quote>
+						<quote rend="quotation" style="txt_Citation">et la réalité, toujours belle sans choix,</quote>
+						<quote rend="quotation" style="txt_Citation">Nous découvre un plus large et plus riche domaine </quote>
+						<quote rend="quotation" style="txt_Citation">Que les souvenirs grecs ou les rêves chinois.</quote>
+						<p style="txt_Normal">Le chef de ces violents, le capitaine de cette bande de renverseurs de dieux, est M. Jean Richepin, l’auteur de cette <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> qui a reçu la férule du tribunal correctionnel et a dû à cette circonstance, non pas tout son succès, — car le livre est plein de talent — mais une publicité dont les volumes de vers, même les meilleurs, ne jouissent que rarement. On me dit que M. Richepin est sorti de l’Ecole normale. Allez donc croire après cela à l’influence des milieux ? Eût-on jamais supposé que de cet austère bâtiment de la rue d’Ulm, dont les couloirs sonores semblent hantés par de nobles périphrases et de solennelles prosopopées, dût jaillir une voix effrontée et narquoise, entonnant dans la langue de Villon ce cantique des gueux ?</p>
+						<quote rend="quotation" style="txt_Citation">Vous, que le chaud soleil a teints, </quote>
+						<quote rend="quotation" style="txt_Citation">Hurlubiers dont les peaux binettes </quote>
+						<quote rend="quotation" style="txt_Citation">Ressemblent à l’or des gratins, </quote>
+						<quote rend="quotation" style="txt_Citation">Gouges au front plein de frisettes, </quote>
+						<quote rend="quotation" style="txt_Citation">Mômignards nus sans chemisettes, </quote>
+						<quote rend="quotation" style="txt_Citation">Vieux à l’œil cave, au nez rugueux, </quote>
+						<quote rend="quotation" style="txt_Citation">Aux mentons en casse-noisettes, </quote>
+						<quote rend="quotation" style="txt_Citation">Le poète est le roi des Gueux.</quote>
+						<p style="txt_Normal">D’où qu’elle vint, la chanson était une gaillarde chanson, et le chanteur un hardi poète. De toutes parts, on lui a fait accueil, et cet audacieux a reçu du premier coup une bienvenue qu’on ne prodigue guère d’habitude aux poètes débutants. I1 ne faudrait pas croire cependant qu’il n’y ait eu là qu’un succès de scandale, et que le tapage fait autour de ce livre ait été la principale cause de la réussite. Non, il y avait autre chose dans cette vogue extraordinaire. Les lettrés saluèrent dans ce nouveau poète deux qualités bien françaises : — l’esprit et le naturel, — deux denrées assez rares dans la poésie contemporaine, et qu’on ne rencontrait qu’à très petites doses dans les productions de l’école paroissienne.</p>
+						<p style="txt_Normal">Parmi les Parnassiens il y avait des virtuoses très-habiles, des psychologues raffinés et de subtils coupeurs de cheveux en quatre, mais leur cénacle sentait le renfermé ; — et la preuve c’est que les meilleurs d’entre eux se sont hâtés d’en sortir, dès qu’ils ont eu un public. Dans ce petit temple plein de parfums exotiques, on avait la nostalgie de la nature et du plein air. On n’y sentait ni sincérité ni passion vraie, et on était tenté de crier à cette poésie maladive et crépusculaire les mots que George Sand adresse à l’un de ses personnages : « Ouvre donc la « bouche quand tu parles, pose donc les pieds « quand tu marches, mange donc avec les « dents, pleure donc avec les yeux, vis donc « de la poitrine et non des sourcils... Si tu es « une fleur ou un papillon, envole-toi ; si tu es « morte, dis-le tout de suite ! » Avec M. Jean Richepin, on est tout heureux de retrouver une poésie bien vivante, bien en chair, ayant de robustes poumons dans la poitrine et du sang sous les ongles. Il suffit de lire la partie de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> intitulée les Gueux aux champs, pour reconnaître qu’on a affaire à un talent vigoureux et bien portant. Le vers de M. Richepin est plein, sonore et forgé de main d’ouvrier. Le poète se sert merveilleusement des ressources emmagasinées avec soin par l’école parnassienne ; comme ses devanciers, il sait trouver des coupes ingénieuses, des rythmes heureux, des rimes riches et neuves, mais de plus qu’eux il a l’émotion, le coup d’aile et une imagination féconde. Certaines pièces : Vieille statue, le Bouc aux enfants, Tristesse des bêtes, Idylles des pauvres, ont une sobriété lumineuse tout à fait grecque, avec une note de passion moderne. On y sent passer un souffle de Théocrite et de Burns, sans que cette double influence tourne jamais au pastiche. Chaque poème a une saveur, un accent tout personnels. On peut citer comme caractéristique de la manière originale de M. Richepin la pièce qui a pour titre : Oiseaux de passage.</p>
+						<p style="txt_Normal">Le poète décrit une cour de ferme, paisible et vulgaire, où, l’œil mi-clos, d’un air satisfait, tous les oiseaux domestiques : pigeons, canards, coqs et dindons, se prélassent dans un béat assoupissement. Tout à coup, bien haut dans le ciel, passe un grand vol d’oiseaux voyageurs, et cette apparition étrange met en rumeur la basse-cour. Les pigeons ont des cris de stupeur, et le coq jette un appel strident vers les hauts pèlerins du ciel. « Soyez donc calme, bourgeois ! s’exclame à son tour ironiquement le poète, il n’y a rien de commun entre eux et vous... » </p>
+						<quote rend="quotation" style="txt_Citation">Regardez-les passer ! Eux, ce sont les sauvages. </quote>
+						<quote rend="quotation" style="txt_Citation">Ils vont où leur désir le veut, par-dessus monts. </quote>
+						<quote rend="quotation" style="txt_Citation">Et bois, et mers, et vents, et loin des esclavages. </quote>
+						<quote rend="quotation" style="txt_Citation">L’air qu’ils boivent ferait éclater vos poumons.</quote>
+						<quote rend="quotation" style="txt_Citation">……………………………………………………..</quote>
+						<quote rend="quotation" style="txt_Citation">Ils sont maigres, meurtris, las, harassés, qu’importe ! </quote>
+						<quote rend="quotation" style="txt_Citation">Là-haut chante pour eux un mystère profond. </quote>
+						<quote rend="quotation" style="txt_Citation">A l’haleine du vent inconnu qui les porte </quote>
+						<quote rend="quotation" style="txt_Citation">Ils ont ouvert sans peur leurs deux ailes. Ils vont ! </quote>
+						<quote rend="quotation" style="txt_Citation">La bise contre leur poitrail siffle avec rage, </quote>
+						<quote rend="quotation" style="txt_Citation">L’averse les inonde et pèse sur leur dos. </quote>
+						<quote rend="quotation" style="txt_Citation">Eux, dévorant l’abîme et chevauchant l’orage, </quote>
+						<quote rend="quotation" style="txt_Citation">Ils vont loin de la terre, au-dessus des badauds.</quote>
+						<p style="txt_Normal">Ce mélange de sarcasme, d’humour et de lyrisme ; cette pitié virile pour les choses, les bêtes, les pauvres gens ; ce naturalisme profond imprégné d’une vive sensibilité, on le trouvera dans Première gelée, Noël misérable, La petite qui tousse, etc., et surtout dans la sombre et magistrale pièce qui clôt le volume : La fin des gueux, un morceau peint à larges coups de pinceau, avec une fougue sauvage et mélancolique. Je laisse de côté les sonnets bigornes, et les chansons à boire, où M. Richepin semble avoir pris trop au sérieux son rôle de disciple de Villon ; je n’y vois que des espiègleries regrettables, n’ayant rien à démêler avec l’art, et écrites uniquement en vue d’ébaubir les bourgeois. Mais je garde de ce volume une impression de haute poésie, robuste, trempée aux sources mêmes de la saturent se tenant toujours, en tant que langue et franchise d’allure, dans la saine tradition française.</p>
+						<p style="txt_Normal">Dans le public lettré, ceux qui avaient goûté le talent de M. Jean Richepin comme ceux qui l’avaient discuté, amis et ennemis, admirateurs et détracteurs, attendaient curieusement le poète à son second volume. Cette seconde publication a surpris du même coup les amis et les malveillants. Sous le titre des <hi style="typo_Italique" rend="italic">Morts bizarres</hi>, le livre attendu contenait des nouvelles en prose, des récits courts, spirituels, bien menés, trahissant un peu trop peut-être la fréquentation d’Edgard Poë, mais en somme ayant du relief, de l’humour et de l’originalité. Là encore l’auteur est resté dans la bonne tradition française. En ce temps de prose prolixe, où, sous prétexte d’analyse exacte, on plaque brutalement les couleurs sans les nuancer, et où on semble avoir perdu l’art de composer, c’est merveille de rencontrer un écrivain sachant encore conter avec sobriété et précision. Voyez cependant le mérite d’une œuvre savamment composée, où aucun détail n’est inutile, où les effets sont habilement ménagés ! Les vingt pages de <hi style="typo_Italique" rend="italic">l’Assassin nu</hi> ou du <hi style="typo_Italique" rend="italic">Chef-d'œuvre du crime</hi> produisent une impression bien autrement dramatique que tel roman avec ses longs chapitres bourrés de descriptions et d’analyses. Cette précieuse sobriété ne serait un danger que si elle tournait à la sécheresse, et c’est là l’écueil dont M. Richepin devra se garer. Il y a dans les <hi style="typo_Italique" rend="italic">Morts bizarres</hi> quelques morceaux qui sont de vrais squelettes de récits, et où on regrette de ne pas trouver un peu plus de chair sur les os.</p>
+						<p style="txt_Normal">Je voudrais pouvoir dire, en terminant cette étude, que le nouveau volume de vers de M. Jean Richepin me satisfait à l’égal de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, malheureusement je suis forcé de convenir que le livre des <hi style="typo_Italique" rend="italic">Caresses</hi> m’a fait éprouver une légère déception. L’auteur a voulu y célébrer l’amour à sa façon ; non pas l'amour chaste, élégiaque ou romanesque, mais, dit-il bien haut, l’amour vivant, « l’amour humain. » Or, j’ai beau me dépouiller de tous les préjugés bourgeois qui me restent, je ne trouve rien de bien humain dans cette débauche purement charnelle qui se prolonge pendant tout un volume. Je m’intéresse peu à ces goinfreries de sensualité, à cette <hi style="typo_Italique" rend="italic">platée de baisers sentant la dragée</hi>, à ces repues franches qui recommencent toujours et lassent à force de monotonie brutale. Certes, dans les <hi style="typo_Italique" rend="italic">Caresses</hi>, M. Richepin n’a perdu aucune de ses qualités d’artiste, mais je vois reparaître avec peine dans ce volume, les subtilités raffinées, les audaces voulues, les fanfaronnades peu sincères que je reprochais tout à l’heure à l'école parnassienne. Si les amours des bourgeois, comme le prétend le poète, « sont des fromages mous » les siens ressemblent un peu trop à un roquefort persillé, vermiculant et prodigieusement avancé. Cet amour fleure peau, où il n’entre pas un atome de passion, me touche si peu que, lorsque le poète l’a perdu, je ne me sens nullement ému par son désespoir. L’un ne me paraît pas plus sincère que l’autre. Je suis tenté de crier à ce faux désespéré : — Pourquoi geindre de la sorte ? L’amour n’était pour toi qu’une ripaille des sens, la première belle fille venue te redonnera le même régal ; il n’y a pas là de quoi te sauver au bord de la mer pour pleurer un trésor qui n’était qu’un tas de monnaie courante et banale...</p>
+						<p style="txt_Normal">Et pourtant, c’est dans cette dernière partie du livre, nivôse, que sont les meilleures pièces ! — L’oubli impossible, L’inconsolable, Deux liards de sagesse, Vaines paroles, Parfum suprême, etc. Mais n'importe, l’effet de l’ensemble est manqué ; le livre des <hi style="typo_Italique" rend="italic">Caresses </hi>est inférieur à la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>.</p>
+						<p style="txt_Normal">Notre temps n’est pas déjà si prude et chacun y peut chanter l’amour à sa guise, mais, pour que cet amour intéresse, il faut avant tout qu’on le sente sincère. Je ne dirai pas à M. Jean Richepin de mettre dans ses poèmes d’amour plus de sensibilité : il me rirait au nez ; cette qualité-là n’est plus à la mode. Mais je lui demanderai d’y mettre de la passion, de la vraie, bien palpitante et saignante, comme celle de Musset ou de Heine. Alors il pourra, sans se soucier de scandaliser les bourgeois ou de leur plaire, annoncer qu'il chante « l’amour vivant, l’amour humain, » — et sa chanson trouvera de l’écho.</p>
+						<p style="txt_Normal">ANDRÉ THEURIET</p>
+					</div>
+					<div type="section2" xml:id="div16">
+						<head style="T_2" subtype="level2">V.N « Chronique de la foire », <hi style="typo_Italique" rend="italic">Le Petit Journal, </hi>16 avril 1877, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Je viens de rencontrer à la foire tout un essaim de jeunes poëtes, parmi lesquels j'ai remarqué Maurice Bouchor, Paul Bourget et Jean Richepin.</p>
+						<p style="txt_Normal">Savez-vous comment ce dernier se repose du mois de prison que lui a valu la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> ? Il va lutter chez Marseille. </p>
+						<p style="txt_Normal">V. N.</p>
+					</div>
+					<div type="section2" xml:id="div17">
+						<head style="T_2" subtype="level2">Anonyme, « Petites nouvelles », <hi style="typo_Italique" rend="italic">Le Petit Parisien</hi>, 17 avril 1877, p. 3.</head>
+						<p style="txt_Normal">Jeudi 19 avril. M. Francisque Sarecy : Jean Richepin, ses poésies.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div18">
+					<head style="T_1" subtype="level1">Juin</head>
+					<div type="section2" xml:id="div19">
+						<head style="T_2" subtype="level2">Maurice Bouchor, « Les Caresses par Jean Richepin », <hi style="typo_Italique" rend="italic">La Vie littéraire, </hi>7 juin 1877, p. 3.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">C’est un poème d’amour de quatre mille vers, qui empoigne comme un roman, qui vous grise, qui vous fait passer sous les yeux une cohue de phrases bariolées, étincelantes, féeriques. Le cœur de l’homme y est autant que dans la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> ; et le poète dévoile ici un coin de lui-même plus intime et plus curieux. C'est l’œuvre d’un artiste passionné, d’un tempérament fougueux, constamment en proie à des sensations aiguës et qui appelle à son aide les procédés les plus délicats du style, pour rendre toute la force et toute la finesse, de ces sensations. Le livre, avant tout, est personnel ; ce sont des airs nouveaux sur des paroles nouvelles. N’y cherchez pas l’ancienne Muse inspiratrice, sans contour et sans couleur, effacée dans les brouillards d’un « ciel d’estampe. » Dignes bourgeois qui croyez-encore aux choses poétiques, lisez ce livre, et convainquez-vous que le poète a su extraire la poésie de son temps ; si vous niez qu’elle existe, vous avez là un monument qui vous crève les yeux, élevé à la gloire d’une parisienne. Elle est bien parisienne, en effet, l’héroïne de ce livre, parisienne de son chapeau mignon à la pointe de ses bottines exiguës, de la toilette au cœur :</p>
+						<quote rend="quotation" style="txt_Citation">J'aime à sentir ployer tes reins, fondre ta taille, </quote>
+						<quote rend="quotation" style="txt_Citation">Dans le froufrou soyeux et craquant de la faille </quote>
+						<quote rend="quotation" style="txt_Citation">J’aime tes bracelets, tes bagues, tes bijoux. </quote>
+						<quote rend="quotation" style="txt_Citation">Tout ce que ton caprice enfant a pour joujoux. </quote>
+						<quote rend="quotation" style="txt_Citation">Et rien ne me rend fou, frénétique, idolâtre, </quote>
+						<quote rend="quotation" style="txt_Citation">Comme l’éclat de tes toilettes de théâtre, </quote>
+						<quote rend="quotation" style="txt_Citation">Quand, faisant palpiter au bout fin de ton gant </quote>
+						<quote rend="quotation" style="txt_Citation">Comme un grand papillon l’éventail élégant, </quote>
+						<quote rend="quotation" style="txt_Citation">Avec des airs de reine et des lires de fée, </quote>
+						<quote rend="quotation" style="txt_Citation">La poitrine en avant, la tête ébouriffée, </quote>
+						<quote rend="quotation" style="txt_Citation">Tu te plais à montrer aux lustres envieux </quote>
+						<quote rend="quotation" style="txt_Citation">Tes diamants aigus qui poignardent les yeux. </quote>
+						<p style="txt_Normal">Une pareille femme n’est pas faite pour inspirer des rêveries sentimentales ; mais bien « l’amour féroce et l’amour solide » qui se traduit par des expressions d’une matérialité ardente, des images sensuelles et exactes. Elle est d’autant plus maîtresse et toute puissante qu’elle n’a pas affaire à un parisien comme elle, léger, spirituel, et d’humeur facile, incapable d’être ému au fond. Le poète a la barbarie et la magnificence à la fois d’un roi d’orient, les brutalités et les raffinements d’un artiste de la Renaissance anglaise. Elle est pour lui « un grand rosier sauvage — aux épines assassines » il se compare à un homme dansant une gigue au bout de la potence ; » c’est un féroce mangeur, un « goinfre d’amour » qui veut être rassasié. La passion physique l’étreint tellement que pour lui « les paroles même ont des doigts caressants. » Il veut qu’elle donne ses baisers « comme si elle n’avait plus qu’un jour à vivre. » Il n’est pas comme il le dit avec une éloquente trivialité,</p>
+						<quote rend="quotation" style="txt_Citation">Un délicat épris de gourmandises </quote>
+						<quote rend="quotation" style="txt_Citation">Qui grignote du bout des dents, plein de dégoûts. </quote>
+						<quote rend="quotation" style="txt_Citation">Réglant son estomac, buvant à petits coups. </quote>
+						<quote rend="quotation" style="txt_Citation">Craignant les larges plats et a grande rasade, </quote>
+						<quote rend="quotation" style="txt_Citation">Et restant sur sa faim pour n’être pas malade. </quote>
+						<quote rend="quotation" style="txt_Citation">C’est un goinfre attablé qui, plus que de raison, </quote>
+						<quote rend="quotation" style="txt_Citation">Enivré de vin pur, gavé de venaison. </quote>
+						<quote rend="quotation" style="txt_Citation">Ote le ceinturon qui lui gêne la taille. </quote>
+						<quote rend="quotation" style="txt_Citation">Et sans peur d’avoir mal au ventre fait ripaille.</quote>
+						<p style="txt_Normal">Il n’en est que plus passionnément épris de cette créature artificielle et changeante, qu’il admire naïvement avec des adorations et des humilités que seul peut avoir un tueur de monstres. Il ne s’accoutume pas à elle ; le moindre chiffon en fait une femme nouvelle. Il a beau se récrier sur la beauté plastique ; au fond, c'est la poupée coquettement attifée qui le séduit. Il la retourne dans tous les sens, comme un joujou ; lui décrit ses toilettes, s’attarde sur un pli que fait son peignoir, la promène et l’analyse partout, dans la rue, au théâtre, et jusque dans des cabarets où une fantaisie déréglée lui donne envie des mêler à des femmes de vie scabreuse. La sincérité de l'écrivain est absolue ; c’est pour cela que cette figure ailée, papillonnant et lumineuse se détache si nettement sur le fond sombre et vigoureux des violences de l’homme.</p>
+						<p style="txt_Normal">Il a développé sa passion depuis <hi style="typo_Italique" rend="italic">a</hi> jusqu’à <hi style="typo_Italique" rend="italic">z</hi> ; Floréal, Thermidor. Brumaire, Nivôse, telles sont les divisions des <hi style="typo_Italique" rend="italic">Caresses</hi>. Au temps des fleurs, il s’est fait singulièrement tendre pour apprivoiser un oiseau aussi capricieux ; la force est contenue, et ce sont les plus suaves pensées, les plus exquises mièvreries de l’amour jeune. Les tètes brûlantes goûtent mieux que les autres la fraîcheur et le repos. De là, quand il peint un paysage printanier, ces vers qui jaillissent du fond de l’être, ces élans magnifiques et ces sensations de visionnaires. Il lui dit :</p>
+						<quote rend="quotation" style="txt_Citation">Là, je veux, l’oreille au vent, </quote>
+						<quote rend="quotation" style="txt_Citation">Te bien faire entendre comme </quote>
+						<quote rend="quotation" style="txt_Citation">Les grands arbres en rêvant </quote>
+						<quote rend="quotation" style="txt_Citation">Parlent tout haut dans leur somme. </quote>
+						<p style="txt_Normal">Plus loin, avec une curiosité d’enfant, il note le cri ou le chant de chaque oiseau, et le traduit adroitement par un mot ou un vers. —</p>
+						<quote rend="quotation" style="txt_Citation">La nuit jette au nez du soleil, son amant, des bouquets de lilas.</quote>
+						<quote rend="quotation" style="txt_Citation">Lilas de l’aube, blancs lilas semés de perles ! </quote>
+						<quote rend="quotation" style="txt_Citation">Nous irons, dit-il dans une autre pièce.</quote>
+						<quote rend="quotation" style="txt_Citation">Nous rafraîchir les yeux dans les yeux verts des feuilles. </quote>
+						<quote rend="quotation" style="txt_Citation">Il dit encore, avec une sorte de négligence grandiose :</quote>
+						<quote rend="quotation" style="txt_Citation">Et tes cheveux seront avec ceux du soleil. </quote>
+						<p style="txt_Normal">Il excelle à rendre d’une façon précise une courte impression, un détail familier :</p>
+						<quote rend="quotation" style="txt_Citation">Dans le rayon filtrant par le trou du volet </quote>
+						<quote rend="quotation" style="txt_Citation">Les atomes dorés danseront leur ballet. </quote>
+						<p style="txt_Normal">La fougue du tempérament se déchaîne plus à l’aise dans la seconde partie, Thermidor. C’est bien un été torride ; un souffle de simoun traverse ces pages qui vous portent à la tête et vous obscurcissent les yeux, tant elles flambent. Rien de voilé : ce sont des spasmes, des cris de joie aigus comme des cris de douleurs, des sanglots, des vêlements.</p>
+						<p style="txt_Normal">Dans des spasmes pareils au rut fauve des cerfs, Fais saigner largement mon corps et ma pensée !<hi style="typo_Italique" rend="italic"> Il</hi>se résume d’une façon admirable quand il dit :</p>
+						<p style="txt_Normal">Et nous fouillons la vie en désirant la mort. La troisième époque, c’est l’automne.</p>
+						<quote rend="quotation" style="txt_Citation">. . . Elle a pour jeux </quote>
+						<quote rend="quotation" style="txt_Citation">De tuer les oiseaux et d’arracher les fouilles.</quote>
+						<p style="txt_Normal">La maturité de l'amour est venue vite, en raison de son intensité. La passion s’énerve et se lasse ; les chaînes deviennent lourdes à porter. Le poète garde rancune à la petite fée qui l'a ensorcelé et qui l’ensorcelle encore. Il lui dit de ne pas trop compter sur sa soumission. Il s’en veut à lui-même, et au temps. Il couche « sur des peaux de hérissons. » Il se compare à un dompteur mangé à la fin par sa tigresse bien-aimée, sans s’apercevoir que c’est lui qui est la bête fauve et qu’il a besoin de liberté. Avec lui, les querelles, les brouilles sont terribles ; il en souffre profondément et ne pardonne qu’à moitié. Cette saison-là est malsaine et donne les fièvres. Les comparaisons ont un goût âpre et étrange :</p>
+						<quote rend="quotation" style="txt_Citation">Mon amour a muré ton corps dans une geôle. </quote>
+						<quote rend="quotation" style="txt_Citation">Mon souvenir jaloux t’a marquée à l’épaule. </quote>
+						<quote rend="quotation" style="txt_Citation">Mon souvenir te tient comme dans un gluau. </quote>
+						<quote rend="quotation" style="txt_Citation">Cette chemise en soufre est collée à ta peau. </quote>
+						<quote rend="quotation" style="txt_Citation">Le jour, quand ton pouls bat la charge de la fièvre, </quote>
+						<quote rend="quotation" style="txt_Citation">C’est que mon souvenir vient te mordre à la lèvre. </quote>
+						<quote rend="quotation" style="txt_Citation">Le soir, quand ton sang bout comme un damné d’enfer, </quote>
+						<quote rend="quotation" style="txt_Citation">C’est que mon souvenir vient allumer ta chair.</quote>
+						<quote rend="quotation" style="txt_Citation">La nuit, quand ton sommeil est un combat sans trêves, </quote>
+						<quote rend="quotation" style="txt_Citation">C’est que mon souvenir vient violer tes rêves. </quote>
+						<p style="txt_Normal">En nivôse, l’amour est mort. Le poète le compare, dans un sonnet plein de grâce et de précocité, à un plat de faïence qu’on a laissé tomber par terre. Les souvenirs reviennent en foule ; mais, dans cette riche imagination, ce ne sont pas de froides et incolores idées ; ce sont des figures vivantes.</p>
+						<quote rend="quotation" style="txt_Citation">Sur une mer cramoisie </quote>
+						<quote rend="quotation" style="txt_Citation">Aux feux roses du levant </quote>
+						<quote rend="quotation" style="txt_Citation">Quand j’ai lancé dans le vent</quote>
+						<quote rend="quotation" style="txt_Citation">Les nefs de ma fantaisie. </quote>
+						<quote rend="quotation" style="txt_Citation">Tous ces bateaux amoureux, </quote>
+						<quote rend="quotation" style="txt_Citation">Plus frais qu’une matinée, </quote>
+						<quote rend="quotation" style="txt_Citation">Sur la vague satinée </quote>
+						<quote rend="quotation" style="txt_Citation">Avaient un ciel fait pour eux. </quote>
+						<quote rend="quotation" style="txt_Citation">Ils voguaient à pleines voiles. </quote>
+						<quote rend="quotation" style="txt_Citation">Et les chants des matelots </quote>
+						<quote rend="quotation" style="txt_Citation">Faisaient sourire les flots </quote>
+						<quote rend="quotation" style="txt_Citation">Et se pâmer les étoiles. </quote>
+						<p style="txt_Normal">L’homme désenchanté n’est plus qu’un « haut bois plaintif qui se nourrit de vent, » un « vieux toit rompu qui se repaît de pluie. » Avec sa brutalité ordinaire il se dit !</p>
+						<p style="txt_Normal">Soupirs et pleurs, tout est stérile. </p>
+						<p style="txt_Normal">Tu n’arroses </p>
+						<p style="txt_Normal">Qu’un linceul, et pas même encore </p>
+						<p style="txt_Normal">— ton mouchoir. </p>
+						<p style="txt_Normal">Une amère philosophie sort de son expérience. Il s’enfonce dans une misanthropie aussi farouche que sa passion était déréglée. Les idées le hantent tellement qu’il ne parle plus que par maximes. Sur quatre vers rimant ensemble au commencement d’un sonnet, trois sont des aphorismes peu folâtres :</p>
+						<quote rend="quotation" style="txt_Citation">La femme et ses désirs sont réglés par la lune. </quote>
+						<quote rend="quotation" style="txt_Citation">Tous les amours du monde ont une fin commune. </quote>
+						<quote rend="quotation" style="txt_Citation">La femme est un danger quand on n’en aime qu’une. </quote>
+						<p style="txt_Normal">Il essaie de se plaisanter ; mais la plaisanterie ne peut lui sortir du gosier ; il est moins badin que jamais. Dès lors, il se consume en inutiles regrets.</p>
+						<quote rend="quotation" style="txt_Citation">Mes pleurs salés faisaient des brûlures au sol, </quote>
+						<quote rend="quotation" style="txt_Citation">Et laissaient des trous noirs dans les herbes fleuries. </quote>
+						<p style="txt_Normal">Je signalerai encore l’avant-dernière pièce, adressée à Paris, ville de corruption et de plaisir, seul endroit où ait pu prendre racine la fleur empoisonnée et capiteuse de son amour ; il bénit la grande Babylone qui a su donner à sa machine de tels ébranlements nerveux. Et, comme la sensation tenace des choses passées l’étreint encore, il termine le livre par cette strophe, en se comparant aux buveurs encore ivres de la veille :</p>
+						<quote rend="quotation" style="txt_Citation">Ils ont beau marcher en plein air, </quote>
+						<quote rend="quotation" style="txt_Citation">Boire les brises parfumées, </quote>
+						<quote rend="quotation" style="txt_Citation">Leurs yeux sont remplis de fumées </quote>
+						<quote rend="quotation" style="txt_Citation">Où flambe encore le vin d’hier. </quote>
+						<quote rend="quotation" style="txt_Citation">Tel est ce livre original et intense.</quote>
+						<p style="txt_Normal">Je n’ai cité aucune longue pièce en entier ; c’est qu’il n’y a pas ici de grand morceau qu’on puisse détacher comme dans une tragédie classique. Bien que M. Richepin ait mis dans cette œuvre ses qualités d'écrivain qui sont la pureté et la fermeté de la langue aussi bien que l’éclat du style, les <hi style="typo_Italique" rend="italic">Caresses</hi> sont plutôt une confession lyrique qu’une œuvre d’art. On ne peut vanter une pièce au détriment des autres, car toutes sont également sincères ; tout dans ce livre a été vécu, et le poète a, sans ambition littéraire, écrit sous la dictée de la plus impérieuse des inspirations : la vie réelle.</p>
+						<p style="txt_Normal">MAURICE BOUCHOR.</p>
+					</div>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

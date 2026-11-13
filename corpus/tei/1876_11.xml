@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876_11</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">28/05/1876</term>
+          <term type="title">A M. Jean Richepin, poëte</term>
+          <term type="author">Incognito</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Charivari</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Incognito, « A M. Jean Richepin, poëte », <hi style="typo_Italique" rend="italic">Le Charivari</hi>, 28 mai 1876, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du Site RetroNews.</p>
+          <p style="txt_Normal">Monsieur, Vous êtes jeune, me dit-on. Vous êtes poète, à ce que m’apprend un volume que je viens de lire.</p>
+          <p style="txt_Normal">Or la France n'a pas, pour le quart d'heure, tant d’hommes de talent qu’elle puisse faire fi des espérances d’avenir qu’elle rencontre sur son chemin.</p>
+          <p style="txt_Normal">Les places laissées vides par Musset, par Lamartine, je dirai même par Alfred de Vigny n’ont pas été remplies. Elles sont toujours à prendre, quoique les Parnassiens aient pu prétendre.</p>
+          <p style="txt_Normal">Donc, il est d’intérêt public de ne pas laisser dérailler, dès leurs premières œuvres, ceux qui, comme vous, pourraient être quelqu’un.</p>
+          <p style="txt_Normal">Le volume que vous venez de publier, monsieur, sous le titre de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, est une œuvre malsaine, coupable et profondément inutile. </p>
+          <p style="txt_Normal">Si elle a, par aventure, la prétention de faire acte de protestation sociale, elle s’y prend bien maladroitement, car elle rend parfaitement odieux ceux dont elle enlumine les portraits.</p>
+          <p style="txt_Normal">Elle exhibe trop complaisamment leurs vices, pour qu’on ait souci de leurs misères.</p>
+          <p style="txt_Normal">Si elle a des ambitions littéraires, ces ambitions sont déçues ; car dans ce fatras de grossièretés voulues, de brutalités préméditées, de cynismes poseurs, il n’y a rien qui sente l’inspiration vraie et sincère.</p>
+          <p style="txt_Normal">Quand je dis rien, je me trompe et je tromperais le public.</p>
+          <p style="txt_Normal">Çà et là tarissantes apparaissent quelques vers exquis, quelques pensées à la fine ciselure, qui font l’effet d’une fleur fraîche nageant par hasard sur l’eau de ce ruisseau.</p>
+          <p style="txt_Normal">Ce sont ces épaves isolées qui m’ont donné en même temps l’estime de votre valeur et la haine de votre livre.</p>
+          <p style="txt_Normal">Car plus on peut et plus on est impardonnable d’aboutir à un avortement.</p>
+          <p style="txt_Normal">Ce qui aggrave encore votre cas, monsieur, c’est que, je le répète, la spontanéité y fait complètement défaut.</p>
+          <p style="txt_Normal">C’est de parti-pris que vous vous êtes assis devant une table, et que vous vous êtes dit :</p>
+          <p style="txt_Normal">— Je vais être violent, indécent, odieux, parce que je veux être étonnant avant tout.</p>
+          <p style="txt_Normal">Et là-dessus vous avez montré au bon public une muse qui <hi style="typo_Italique" rend="italic">jaspine </hi>au lieu de <hi style="typo_Italique" rend="italic">chanter</hi>. Vous avez pris à Rabelais son argot, ses crudités, ses malpropretés, en oubliant par malheur de lui prendre son génie.</p>
+          <p style="txt_Normal">Vous avez cru que la terre allait tressaillir d'admiration parce que vous écriviez des vers de ce genre : </p>
+          <p style="txt_Normal">Nous pisserons, très-beaux, très-heureux et très-dignes, </p>
+          <p style="txt_Normal">Nous appuyant du front au mur éclaboussé,</p>
+          <p style="txt_Normal">Et les Batignollais verront un jour des vignes </p>
+          <p style="txt_Normal">Fleurir le long du mur où nous aurons pissé.</p>
+          <p style="txt_Normal">Parce que vous parliez d’une femme qui dégueule, parce que vous donniez aux Alphonses leur nom technique, parce que vous brailliez mit à la rime, parce que..., parce que.... La plume ne peut vous suivre ; un journal n’a pas le droit d'oublier, comme vous, que « le lecteur français veut être respecté. »</p>
+          <p style="txt_Normal">Et vous êtes jeune, monsieur ! C’est plus triste encore.</p>
+          <p style="txt_Normal">Les jeunes, autrefois, avaient un autre idéal que les propos du bagne, du lupanar ou du mastroquet.</p>
+          <p style="txt_Normal">D'autres harmonies résonnaient à leurs oreilles que les hoquets des s’foulards.</p>
+          <p style="txt_Normal">Mais c’est précisément à cause de voire jeunesse que je vous dis tout cela.</p>
+          <p style="txt_Normal">Vous pouvez encore vous corriger. Pour cela il faut qu’on ne vous déguise pas la vérité, et qu’on vous dise :</p>
+          <p style="txt_Normal">— Non seulement votre <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> est répulsive, mais elle est médiocre et plate.</p>
+          <p style="txt_Normal">Donc, au lieu d'être un Baudelaire de troisième catégorie, redevenez vous-même. Arrachez ce masque carnavalesque. Débarbouillez cette lie postiche. Qu'on retrouve l’homme sous le fantoche.</p>
+          <p style="txt_Normal">J’ai dit, Monsieur, puissiez-vous écouter, un conseilleur loyal !</p>
+          <p style="txt_Normal">INCOGNITO.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876_41</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">03/07/1876</term>
+          <term type="title">Chronique</term>
+          <term type="author">Csse de R</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Gazette de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">C<hi style="typo_Exposant" rend="sup">sse</hi> de R, « Chronique », <hi style="typo_Italique" rend="italic">La Gazette de France</hi>, 3 juillet 1876, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin, auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, ayant envoyé à Victor Hugo son livre poursuivi, le grand poète a répondu à cet hommage par la lettre suivante : </p>
+          <p style="txt_Normal">« 30 juin. </p>
+          <p style="txt_Normal">Je vous remercie, mon cher poète. J'ai dit quelque part qu’un rayon de soleil peut toucher a tout sans cesser d’être un rayon de soleil ; il en est de même de la poésie. Vous le prouvez. Courage ! votre succès fait partie de la liberté de l’art </p>
+          <p style="txt_Normal">C’est une bêtise de persécuter les poètes, ils n'en sont que plus applaudis. </p>
+          <p style="txt_Normal">Bravo, et merci. </p>
+          <p style="txt_Normal">VICTOR HUGO. »</p>
+          <p style="txt_Normal">La lettre de M. Victor Hugo est assurément un modèle de satire à la fois mordante et courtoise. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

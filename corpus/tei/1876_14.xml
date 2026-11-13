@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876_14</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">31/05/1876</term>
+          <term type="title">La Chanson des Gueux, par Jean Richepin</term>
+          <term type="author">auteur document</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Gazette de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Dancourt, « <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>, par Jean Richepin », <hi style="typo_Italique" rend="italic">La Gazette de France</hi>, 31 mai1876, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Courrier de Paris</p>
+          <p style="txt_Normal">30 mai 1876</p>
+          <p style="txt_Normal">Il n’est pas facile de parler ici de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, de M. Jean Richepin. C’est justement pour cela que je vais essayer d'en parler. M. Louis Veuillot, qui n’hésite jamais à prendre les taureaux par les cornes, a déjà touché deux mots des <hi style="typo_Italique" rend="italic">Petiots qu'ont un briquet</hi>. </p>
+          <quote rend="quotation" style="txt_Citation">Ouvrez la porte </quote>
+          <quote rend="quotation" style="txt_Citation">Aux petiots qui ont bien faim. </quote>
+          <quote rend="quotation" style="txt_Citation">Les petiots claquent des dents, </quote>
+          <quote rend="quotation" style="txt_Citation">Ohé ! il faut qu'ils entrent ? </quote>
+          <quote rend="quotation" style="txt_Citation">Vous mangez, là-dedans, </quote>
+          <quote rend="quotation" style="txt_Citation">Bonnes gens, </quote>
+          <quote rend="quotation" style="txt_Citation">Eux n'ont rien dans le ventre. </quote>
+          <quote rend="quotation" style="txt_Citation">Ouvrez la porte </quote>
+          <quote rend="quotation" style="txt_Citation">Aux petiots qu'ont un briquet </quote>
+          <quote rend="quotation" style="txt_Citation">Les petiots grincent des dents. </quote>
+          <quote rend="quotation" style="txt_Citation">Ohé ! les durs d'oreille ! </quote>
+          <quote rend="quotation" style="txt_Citation">Nous verrons là-dedans, Bonnes gens, </quote>
+          <quote rend="quotation" style="txt_Citation">Si le feu vous réveille. </quote>
+          <p style="txt_Normal">Le briquet étant infiniment plus sûr que les allumettes de la régie, il est évident que la sommation des petiots est plus qu'une figure de rhétorique. J'ai cité d’abord ces deux strophes, ou ces deux couplets, qui font tout doucement leur chemin dans la presse, parce qu’ils donnent bien le sentiment... comment dirai-je ? Politique ? social ? — Je persiste à dire poétique (et Je donnerai mes raisons), le gentiment poétique, de M. Richepin. M. Richepin est évidemment un ennemi, un ennemi ardent, mais après lecture de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, œuvre exubérante de jeunesse et de force, je suis infiniment moins inquiet qu’au début du livre. La raison ? C’est que l’auteur est un tempérament et un poète : deux choses qui, par ce temps de pâles couleurs, sont excessivement rares, et où il y a toujours de la ressource. Jamais Robespierre qui eut, Comme savez, des velléités de versification, n’aurait écrit certaines pages de ce livre. Robespierre était maigre, chétif, — et curieux. On a de lui un portrait à vingt ans, dessiné au pastel pour une da me, et au-dessous duquel il fit mettre cette devise fade et bête : Tout pour mon amie. J'aime mieux <hi style="typo_Italique" rend="italic">la Chanson des gueux</hi>. Je ne sais si l’avenir, fécond en surprises, réserve un Jour à M. Richepin un rôle politique quelconque ; mais j’en doute fort. La plupart des pseudo Robespierre et autres, Collot-d’Herbois de ce siècle, comme de l’autre, sont des orateurs ou des écrivains sifflés. Or, il y a beaucoup de choses dans la Chanson des gueux qu’on ne sifflera pas. Cette pièce par exemple, intitulée la <hi style="typo_Italique" rend="italic">Plainte du Bois</hi>, et qui est de beaucoup supérieure an courant du jour : </p>
+          <quote rend="quotation" style="txt_Citation">Dans l'âtre flamboyant le feu siffle et détone,</quote>
+          <quote rend="quotation" style="txt_Citation">Et le vieux bois gémit d'une voix monotone.</quote>
+          <quote rend="quotation" style="txt_Citation">Il dit qu'il était né pour vivre dans l'air pur,</quote>
+          <quote rend="quotation" style="txt_Citation">Pour se nourrir de terre et s'abreuver d'azur,</quote>
+          <quote rend="quotation" style="txt_Citation">Pour grandir lentement et pousser chaque année</quote>
+          <quote rend="quotation" style="txt_Citation">Plus haut, toujours plus haut, sa tête couronnée,</quote>
+          <quote rend="quotation" style="txt_Citation">Pour parfumer avril de ses grappes de fleurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Pour abriter les nids et les oiseaux siffleurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Pour jeter dans le vent mille chansons joyeuses,</quote>
+          <quote rend="quotation" style="txt_Citation">Pour vêtir tour à tour ses robes merveilleuses,</quote>
+          <quote rend="quotation" style="txt_Citation">Son manteau de printemps de fins bourgeons couvert,</quote>
+          <quote rend="quotation" style="txt_Citation">Et la pourpre en automne, et l'hermine en hiver.</quote>
+          <quote rend="quotation" style="txt_Citation">Il dit que l'homme est dur, avare et sans entrailles,</quote>
+          <quote rend="quotation" style="txt_Citation">D'avoir à coups de hache et par d'âpres entailles</quote>
+          <quote rend="quotation" style="txt_Citation">Tué l'arbre ; car l'arbre est un être vivant.</quote>
+          <quote rend="quotation" style="txt_Citation">Il dit comme il fut bon pour l'homme bien souvent,</quote>
+          <quote rend="quotation" style="txt_Citation">Qu'à nos jeunes amours et nos baisers sans nombre</quote>
+          <quote rend="quotation" style="txt_Citation">Il a prêté l'alcôve obscure de son ombre,</quote>
+          <quote rend="quotation" style="txt_Citation">Qu'il nous couvrait le jour de ses frais parasols</quote>
+          <quote rend="quotation" style="txt_Citation">Et nous berçait la nuit aux chants des rossignols,</quote>
+          <quote rend="quotation" style="txt_Citation">Et qu'ingrats, oubliant notre amour, notre enfance,</quote>
+          <quote rend="quotation" style="txt_Citation">Nous coupons sans pitié le géant sans défense.</quote>
+          <quote rend="quotation" style="txt_Citation">Et dans l'âtre en brasier le bois geint et se tord.</quote>
+          <quote rend="quotation" style="txt_Citation">Ô bois, tu n'es pas sage et tu te plains à tort.</quote>
+          <quote rend="quotation" style="txt_Citation">Nos mains en te coupant ne sont pas assassines.</quote>
+          <quote rend="quotation" style="txt_Citation">Enchaîné, subissant l'entrave des racines,</quote>
+          <quote rend="quotation" style="txt_Citation">Tu végétais au même endroit, sans mouvement,</quote>
+          <quote rend="quotation" style="txt_Citation">Et conjoint à la terre inséparablement.</quote>
+          <quote rend="quotation" style="txt_Citation">Toi qui veux être libre et qui proclames l'arbre</quote>
+          <quote rend="quotation" style="txt_Citation">Vivant, tu demeurais planté là comme un marbre,</quote>
+          <quote rend="quotation" style="txt_Citation">Captif en ton écorce ainsi qu'en un réseau,</quote>
+          <quote rend="quotation" style="txt_Citation">Et tu ne devinais l'essor que par l'oiseau.</quote>
+          <quote rend="quotation" style="txt_Citation">Nous t'avons délivré du sol où tu te rives,</quote>
+          <quote rend="quotation" style="txt_Citation">Et te voilà flottant sur l'eau, voyant des rives</quote>
+          <quote rend="quotation" style="txt_Citation">Avec leurs bateliers, leurs maisons, leurs chevaux.</quote>
+          <quote rend="quotation" style="txt_Citation">Ô les cieux différents ! les horizons nouveaux !</quote>
+          <quote rend="quotation" style="txt_Citation">Que de biens inconnus tu vas enfin connaître !</quote>
+          <quote rend="quotation" style="txt_Citation">Quel souffle d'aventure étrange te pénètre !</quote>
+          <quote rend="quotation" style="txt_Citation">Mais tout cela n'est rien. Car tu rampes encor.</quote>
+          <quote rend="quotation" style="txt_Citation">Qu'on le fende et le brûle, et qu'il prenne l'essor !</quote>
+          <quote rend="quotation" style="txt_Citation">Et le feu furieux te dévore la fibre.</quote>
+          <quote rend="quotation" style="txt_Citation">Ah ! tu vis maintenant, tu vis, te voilà libre !</quote>
+          <quote rend="quotation" style="txt_Citation">Plus haut que les parfums printaniers de tes fleurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Plus haut que les chansons de tes oiseaux siffleurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Plus haut que tes soupirs, plus haut que mes paroles,</quote>
+          <quote rend="quotation" style="txt_Citation">Dans la nue et l'espace infini tu t'envoles !</quote>
+          <quote rend="quotation" style="txt_Citation">Vers ces roses vapeurs où le soleil du soir</quote>
+          <quote rend="quotation" style="txt_Citation">S'éteint comme une braise au fond d'un encensoir,</quote>
+          <quote rend="quotation" style="txt_Citation">Vers ce firmament bleu dont la gloire allumée</quote>
+          <quote rend="quotation" style="txt_Citation">Absorbe avec amour ton âme de fumée,</quote>
+          <quote rend="quotation" style="txt_Citation">Vers ce mystérieux et sublime lointain</quote>
+          <quote rend="quotation" style="txt_Citation">Où viendra s'éveiller demain le frais matin,</quote>
+          <quote rend="quotation" style="txt_Citation">Où luiront cette nuit les splendeurs sidérales,</quote>
+          <quote rend="quotation" style="txt_Citation">Monte, monte toujours, déroule tes spirales,</quote>
+          <quote rend="quotation" style="txt_Citation">Monte, évanouis-toi, fuis, disparais ! Voici</quote>
+          <quote rend="quotation" style="txt_Citation">Que ton dernier flocon flotte seul, aminci,</quote>
+          <quote rend="quotation" style="txt_Citation">Et se fond, se dissout, s'en va. Tu perds ton être ;</quote>
+          <quote rend="quotation" style="txt_Citation">Aucun œil à présent ne peut te reconnaître ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et toi qui regrettais le grand ciel et l'air pur,</quote>
+          <quote rend="quotation" style="txt_Citation">Ô vieux bois, tu deviens un morceau de l'azur.</quote>
+          <p style="txt_Normal">— Bien vrai ? C’est l’auteur des Petiots qu'ont un briquet qui a écrit ces vers ? </p>
+          <p style="txt_Normal">— Lui-même. Mais je vous étonnerais bien davantage si je pouvais vous donner une idée de la partie de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, intitulée : <hi style="typo_Italique" rend="italic">Gueux de Paris</hi>, et terminée par <hi style="typo_Italique" rend="italic">l’Egout</hi> ! <hi style="typo_Italique" rend="italic">Les Petiots qu'ont un briquet</hi> sont des roses blanches, comparées à certains de ces tableaux de cloaque. Tirons un voile. Il restera encore de ce livre assez des pièces égales, sinon même supérieures à la Plainte du bois, pour donner la mesure d’un poète auquel il ne manque que l’étoile des rois mages pour aller à la vérité : — la foi. Telle, par exemple, la pièce qui a pour titre le <hi style="typo_Italique" rend="italic">Bouc aux enfants</hi>, et qui finit par ces vers exquis : </p>
+          <quote rend="quotation" style="txt_Citation">...Ils lui mettent un mors taillé dans une branche, </quote>
+          <quote rend="quotation" style="txt_Citation">Et chassent devant eux. à grande coups du rameau, </quote>
+          <quote rend="quotation" style="txt_Citation">Le vénérable chef des chèvres du hameau. </quote>
+          <quote rend="quotation" style="txt_Citation">Avec les sarments verts d'une vigne sauvage </quote>
+          <quote rend="quotation" style="txt_Citation">Ils ajustent au mors des rênes de feuillage. </quote>
+          <quote rend="quotation" style="txt_Citation">Puis, non contents, malgré les pointus de ses os. </quote>
+          <quote rend="quotation" style="txt_Citation">Ils montent tous les deux à cheval sur son dos, </quote>
+          <quote rend="quotation" style="txt_Citation">Et se tiennent aux poils, et de leurs jambes nues </quote>
+          <quote rend="quotation" style="txt_Citation">Font sonner les talons sur ses côtes velues. </quote>
+          <quote rend="quotation" style="txt_Citation">On entend dans le bois, de plus en plus lointains, </quote>
+          <quote rend="quotation" style="txt_Citation">Les voix, les cris peureux, les rires argentins ; </quote>
+          <quote rend="quotation" style="txt_Citation">Et l'on voit, quand ils vont passer sous une branche, </quote>
+          <quote rend="quotation" style="txt_Citation">Vers la tête du bouc leur tête qui se penche. </quote>
+          <quote rend="quotation" style="txt_Citation">Tandis que sous leurs coups et sans presser son pas, </quote>
+          <quote rend="quotation" style="txt_Citation">Lui, va tout doucement pour qu'ils ne tombent pas. </quote>
+          <p style="txt_Normal">Quand un écrivain a ce sentiment ému des choses et des êtres, son affaire est claire. Ce qui est mauvais est aux autres. On m’apprendrait dans un temps plus ou moins long que l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> est devenu trappiste que je ne m'en étonnerais nullement. M. Richepin est un de ces tempéraments sur lequel tout, l'arbre, l’enfant, le son de l’orgue, l’amour et la mort a un écho vibrant et sonore. Il est radical et on le dit athée. Qu’il prenne garde ! Il est bien près de de venir chrétien. </p>
+          <p style="txt_Normal">Dancourt.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

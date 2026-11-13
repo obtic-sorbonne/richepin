@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1877_6</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">22/02/1877</term>
+        <term type="title">Les Poètes</term>
+        <term type="author">Jules Poignand (L'Homme qui lit)</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Gaulois</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">L’Homme qui lit, « Les Poètes » <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 22 février 1877, p. 3.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Jean Richepin, le poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, vient de publier un nouveau volume de vers chez Decaux. Je l'ai lu avec un plaisir réel, mais le mot « plaisir » rend mal l'impression que cette lecture m'a fait ressentir. Ce que j'ai éprouvé, c'est une vraie joie de lettre, cette joie d'artiste dans laquelle le présent entre toujours pour quelque chose et l'espoir pour beaucoup. On n'a pas souvent l'occasion de se trouver en présence d'un poëte. Je ne sais, pour ma part, rien d'aussi rare. C'est l'oiseau bleu, la rose noire, le phénix. Jean Richepin est un poëte, un grand poète à son second volume. Laissez venir les autres et vous verrez. Je ne crois pas me tromper. L'auteur des <hi style="typo_Italique" rend="italic">Caresses</hi> a tout ce qui constitue un maître avant le chef-d'œuvre : La science et la musique du vers et de la rime, la pensée forte, puissante, dominatrice, rêveuse, câline, la hardiesse, l'imprévu, l'accent, les défauts. Son nouveau volume m'a rappelé les premières toiles de Delacroix, avec leur belle furie de couleurs, leurs incorrections qui faisaient tomber les bras de Ingres. Bien des bras tomberont devant les vers de Richepin, devant ses fautes de goût, car le poète enjambe quelquefois ce garde-fou de la pensée. Il est encore dans l'âge de la gymnastique. Cela passe ; ce qui reste, c'est le talent. </p>
+  <p style="txt_Normal">Au moment de faire un choix, j'hésite. Reproduire un sonnet ce ne serait pas donner une idée suffisante de ce recueil où chaque page est marquée d'un cachet différent. Dans la première partie, le poëte semble s'être essayé à montrer toute la souplesse de son esprit et de son vers. Côte à côte, il a placé des sonnets grec, romain, moyen-âge, renaissance, Watteau, romantique, moderne, et tous ces sonnets paraîtraient de leur temps si la facture exquise du vers ne datait pas d'aujourd'hui. Cette suite de sonnets est comme une préface. Toutes les origines du talent de Richepin s'y trouvent avec l'histoire de la poésie. Autre embarras : à côté d'une chanson toute d'amour, montant du cœur aux lèvres comme les baisers, on rencontre un cri de chair comme le <hi style="typo_Italique" rend="italic">Goinfre</hi>, où la passion éclate, crie, hurle. Ceci n'est point un reproche. Il est bon que les poëtes soient des hommes. D'ailleurs, si la poésie se fait un peu réaliste, la faute en est à Lamartine et à Byron, qui ont créé les pâles et les fatals. Il faut bien que la réaction du bifteck ait lieu. Et le pis qui puisse arriver, c'est que la génération qui lira Richepin engraisse. Cela vaut mieux que de mourir de la poitrine comme la génération qui lisait Lamartine. Ceci dit, j'opte pour <hi style="typo_Italique" rend="italic">le Goinfre d’amour : </hi>l’amour vivant, dit le poète, n'est pas un délicat qui grignote du bout des dents, réglant son estomac et restant sur sa faim de peur d'être malade.</p>
+  <quote rend="quotation" style="txt_Citation">C'est un goinfre attablé qui, plus que de raison </quote>
+  <quote rend="quotation" style="txt_Citation">Enivré de vin pur, gavé de venaison,</quote>
+  <quote rend="quotation" style="txt_Citation">Ote le ceinturon qui lui gêne la taille </quote>
+  <quote rend="quotation" style="txt_Citation">Et sans peur d'avoir mal au ventre, fait ripaille. </quote>
+  <quote rend="quotation" style="txt_Citation">Il ne sait si demain sera jour de gala </quote>
+  <quote rend="quotation" style="txt_Citation">Et veut manger de tout pendant que tout est là. </quote>
+  <p style="txt_Normal"/>
+  <p style="txt_Normal">Ceci n'est que le début. Je cherche un contraste à ce tableau et je le trouve <hi style="typo_Italique" rend="italic">Dans les fleurs.</hi>
+						</p>
+  <quote rend="quotation" style="txt_Citation">Mignonne, allons-nous-en dans un pays de songe, </quote>
+  <quote rend="quotation" style="txt_Citation">Joli, capricieux, absurde, comme vous, </quote>
+  <quote rend="quotation" style="txt_Citation">Azuré d'impossible et fleuri de mensonge, </quote>
+  <quote rend="quotation" style="txt_Citation">Où les arbres, les eaux et le ciel seront fous. </quote>
+  <quote rend="quotation" style="txt_Citation">Regardez ! le soleil sort de chez sa maîtresse </quote>
+  <quote rend="quotation" style="txt_Citation">En galant négligé du matin, pâli, las, </quote>
+  <quote rend="quotation" style="txt_Citation">Tandis qu'à l'horizon tramant sa noire tresse </quote>
+  <quote rend="quotation" style="txt_Citation">Elle lui jette au nez des bouquets de lilas. </quote>
+  <quote rend="quotation" style="txt_Citation">Lilas de l'aube, blancs lilas semés de perles !</quote>
+  <quote rend="quotation" style="txt_Citation">Mettez à votre front ce nimbe gracieux. </quote>
+  <quote rend="quotation" style="txt_Citation">La diane déjà chante au gosier des merles. </quote>
+  <quote rend="quotation" style="txt_Citation">Les feuilles au réveil s'ouvrent comme des yeux. </quote>
+  <p style="txt_Normal">Je voudrais citer encore : Les Fils du télégraphe, la Noce féerique, le Soleil riche, le Soleil pauvre, le Pendu Joyeux, Vieilles Amourettes, les Somnambules. Mais d’autres volumes de vers m’attendent. Il en a fleuri un grand nombre cette semaine.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
+

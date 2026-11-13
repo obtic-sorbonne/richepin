@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876_16</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">04/06/1876</term>
+          <term type="title">Les Gueux</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Liberté</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Les Gueux », <hi style="typo_Italique" rend="italic">La Liberté</hi>, 4 Juin 1876, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Connaissez-vous l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> ? Regardez, le voici, me dit hier un de mes amis en me pressant le bras d’une manière significative, comme nous remontions le trottoir de la rue Montmartre.</p>
+          <p style="txt_Normal">Je croyais voir un pauvre hère de poète, fangeux et crotté comme le monde qu’il chante, hâve, dépenaillé, sordide, avec des yeux menaçants sous des cheveux en broussaille, un Tibérius Gracchus orné de la bosse d’un Quasimodo. Quel fut mon étonnement ! Le jeune homme qui s’avançait vers nous était un beau garçon, bien pris, élégant, de tournure à rendre jaloux M. Alphonse Daudet lui-même. Il avait quelque chose de doux et de sauvage dans la figure, l'œil curieux, étonné, profond, la barbe noire, longue et soyeuse, une barbe de jeune prêtre d’Eleusis à l’époque où il y avait des mystères. Rien d’ailleurs, dans sa mise, qui ne fût correct et du meilleur ton ; c’était enfin un gueux plein de familiarité avec les grands boulevards et l’intérieur des petits journaux, mais sans aucune parenté directe avec l’égout et le ruisseau.</p>
+          <p style="txt_Normal">A force de le regarder, ses traits me revinrent. Il me semblait que j’avais vu ce poète quelque part; où? voilà ce que je me rappelais difficilement ; mais ce devait être dans une salle bien éclairée, dans une salle de spectacle, où il jouait à lui seul la comédie et la tragédie pour le public pressé sur les banquettes ; car, à mesure que les souvenirs se coordonnaient dans mon esprit, je le revoyais tel que je l’avais vu alors, en habit et en cravate blanche, l’air ému, troublé, presque timide, avec la lumière qui, lui tombant d’aplomb, faisait ressortir le contraste de sa barbe noire et de la pâleur mate de son teint ; et je revoyais en même temps les figures des auditeurs passer du rire à la tristesse, exprimer successivement l’admiration, l’étonnement, le dégoût, tour à tour captivées et rebutées, protestant contre les hardiesses du poète et ses vulgarités voulues, et ne poupart t s’empêcher de reconnaître ce je ne sais quoi du talent, cette griffe qui marque le trait et l’enfonce, cette sève vigoureuse qui soulève l’inspiration et la promène sur tous les sujets.</p>
+          <p style="txt_Normal">Il y a quelques mois, en effet, tout Paris littéraire fut convoqué à la salle Herz pour assister à la révélation d’un nouveau poète. Depuis qu’il n’y a plus de poésie en France, et que les gourmands de la Muse en sont réduits à grignoter les verdelets d'un Parnassiculet de coterie, nous sommes périodiquement bombardés de révélations de ce genre. On nous dit tout bas, à la porte ; avant d’entrer : « Vous savez, cette fois Victor Hugo est enfoncé. C'est, plus fort, plus puissant que lui, et puis c’est inédit, quelque chose dont vous n’avez pas l’idée. » Nous entrons. Il se trouve que c’est une petite fête de famille. L’orateur déclame pour les frères et amis, dans une langue ringardisée, dont les finesses et les mièvreries nous échappent. Et ils sont tous là, pressés, avides, l’étouffant de leur cercle ; quelques-uns un peu jaloux — quoi de plus naturel ? — de n'en avoir pas fait autant, et surtout de ne pouvoir se débiter devant si noble assistance.</p>
+          <p style="txt_Normal">A l’honneur de M. Jean Richepin, nous devons dire qu’il dépassa, ce soir-là, notre attente et dérouta complètement notre scepticisme. Ses <hi style="typo_Italique" rend="italic">Gueux</hi>, qu'il n'avait pas encore baptisés, étaient bien un peu païens. Mais que voulez-vous ? c’est la mode aujourd’hui. En revanche, ils avaient une sensibilité si naturelle et si profonde dans leur misère ; ils la supportaient si gaiement, et par moment ils étaient si peu gueux par leurs grands coups d’ailes vers l’idéal, un idéal à eux, bien entendu, fait de rayons macabres et de concupiscences rabelaisiennes, que, en un instant la pensée d’une supercherie, d’un subterfuge comme de tout temps, les gens d’esprit en trouvèrent pour se faire accepter du public</p>
+          <quote rend="quotation" style="txt_Citation">Soit fantasque, </quote>
+          <quote rend="quotation" style="txt_Citation">Barbouillé, grimaçant, moqueur, </quote>
+          <quote rend="quotation" style="txt_Citation">Sur ta figure colle un masque ; </quote>
+          <quote rend="quotation" style="txt_Citation">Mets un faux nez ; montre un faux cœur. </quote>
+          <p style="txt_Normal">Ce conseil, c'est lui-même qui l’adresse à un de ses amis, poète et gueux comme lui Pourquoi ne le pratiquerait-il pas pour son propre compte ?</p>
+          <p style="txt_Normal">— Ce garçon-là a quelque chose dans le ventre, disait, en sortant de la salle Herz, un critique à un journaliste.</p>
+          <p style="txt_Normal">— Hum ! de la verve salée, de l’argot, de l’ordure !</p>
+          <p style="txt_Normal">— Du talent. </p>
+          <p style="txt_Normal">— Peut-être ; mais je n'aime pas les gueux je vous l’avoue.</p>
+          <p style="txt_Normal">— Est-il aussi gueux que ça ? L’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> est le représentant presque arrivé d’une bohème qui fait encore son stage à la célébrité dans l’arrière salle basse des mastroquets de la rive gauche. Elle consomme à l’œil le plus qu’elle peut, n’a pas toujours à dîner, mâchonne des bouts de cigare et porte des chaussures éculées. Les plus riches aident les plus pauvres. Ils sont tous liés par un sentiment de confraternité étroite qui sert aux uns pour vivre, aux autres, à ceux (car il y en a) qui se font imprimer, pour trouver une admiration toute prête et des lecteurs qui les applaudissent. De temps à autre le grand public reçoit, dans un volume de vers (chamois et satiné), édité chez Charpentier ou chez Leserre, comme un écho de cette poésie rude et débraillée qui se ramasse dans la boue, le long du trottoir, au matin des nuits d’orgie. Mais ce ne sont pas toujours les plus forts qui percent les premiers ; M. Richepin est depuis longtemps célèbre dans le Parnasse indépendant, et il vient à peine de trouver un éditeur. Je connais pour ma part maintes pièces macabres qui circulent sous le manteau, et dont les feuillets épars se réuniront quelque jour pour former une nouvelle <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

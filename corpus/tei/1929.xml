@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1929</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+			<textClass>
+				<keywords scheme="indexation">
+					<term type="id">vide</term>
+					<term type="date">date document au format 01/01/1900</term>
+					<term type="title">titre document</term>
+					<term type="author">auteur document</term>
+					<term type="recipient">vide</term>
+					<term type="lang">fr</term>
+					<term type="edition">vide</term>
+					<term type="publisher">vide</term>
+					<term type="topTitle">vide</term>
+					<term type="project">Jean Richepin</term>
+				</keywords>
+			</textClass>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1929</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Paul, « Le théâtre en vers », <hi style="typo_Italique" rend="italic">Histoire de la littérature française illustrée</hi>. Vol. 2. 2 vol. Paris : Larousse, 1923, p. 307-308.</head>
+					<p style="txt_Normal">    François Coppée avait remporté en 1869 un succès triomphal avec <hi style="typo_Italique" rend="italic">le Passant</hi>, qu'avait joué Sarah Bernhardt. <hi style="typo_Italique" rend="italic">Le Luthier de Crémone</hi> (1876), <hi style="typo_Italique" rend="italic">Severo Torelli</hi> (1883), surtout <hi style="typo_Italique" rend="italic">Pour la couronne</hi> (1895) marquèrent l'apogée de sa carrière dramatique. Le public goûta dans ses pièces la sécurité des rimes parnassiennes. L'ordre de la composition, le développement logique des sentiments, une générosité, une chaleur, parfois peut-être une ingénuité qui touchait, et constamment une rhétorique classique qui n'avait rien d'inattendu, mais qui plaisait en raison même de ce qu'elle avait de traditionnel.</p>
+					<p style="txt_Normal">    Le cas de Jean Richepin (né en 1849) est plus complexe, parce que la personnalité de cet écrivain robuste et riche est surabondante, tumultueuse et presque contradictoire en ses expressions. Il y a en lui un poète bohème et truculent, ivre de sa jeunesse et de sa force, indépendant, réfractaire et sans hypocrisie, celui qui a écrit <hi style="typo_Italique" rend="italic">les Caresses</hi> et <hi style="typo_Italique" rend="italic">les Blasphèmes</hi>, et qui, avec une étonnante virtuosité, un cliquetis joyeux de rimes et une extrême prodigalité d'images, s'est montré bravement matérialiste, libertin et révolutionnaire. Il y a en lui aussi un poète rêveur et tendre, non point philosophe, mais humain, prompt à l'émotion, idéaliste et fraternel, héroïque, celui qui a chanté <hi style="typo_Italique" rend="italic">la Mer</hi>, qui a composé <hi style="typo_Italique" rend="italic">Mes paradis</hi>, et qui au théâtre a donné <hi style="typo_Italique" rend="italic">le Flibustier</hi> (1888), <hi style="typo_Italique" rend="italic">Par le Glaive</hi> (1892), <hi style="typo_Italique" rend="italic">le Chemineau</hi> (1897), <hi style="typo_Italique" rend="italic">Miarka</hi> (1905). Or, le lien entre ces manifestations diverses d'un tempérament puissant, c'est que Jean Richepin est un classique et un traditionnel. Il est hardi comme Villon et Rabelais ; il est libertin comme ses ancêtres du XVIIe siècle, Mathurin Régnier, Théophile ou Saint-Amant ; il est héroïque comme les poètes du temps de Louis XIII et, s'il est sentimental, idyllique, généreux, c'est qu'entre Corneille et lui, Hugo et George Sand ont passé. Très lettré, nourri de l'Antiquité grecque et latine, familier de Lucrèce et de Martial, d'Ovide et de Juvénal, il reste jusque dans ses excès simple, fort et sain, d'esprit claire, et tout en étant par sa culture un humaniste, il est par sa sensibilité en communication directe avec la masse. De là vient qu'il a té cher à fois aux lettrés et à la foule, et qu'ayant l'estime des gens cultivés, il a été, sans le chercher et naturellement, populaire. <hi style="typo_Italique" rend="italic">Par le Glaive</hi> est une tragédie héroïque ; <hi style="typo_Italique" rend="italic">le Chemineau</hi> est un drame rustique. Dans l'une et dans l'autre de ces pièces il y a certes des conventions ; on peut même dire qu'il y a toutes les conventions habituelles au genre ; mais on n'y trouve nulle trace de naturalisme. L'œuvre de Jean Richepin est aussi éloignée que possible de celle de Zola. Ce qui sauve cet art un peu artificiel, c'en est la puissance et la sincérité. Jean Richepin a, selon la règle classique, pris son bien où il le trouvait et par sa dextérité, sa science de langage et ses prouesses verbales, il a donné à ce qu'il a écrit un ton tout personnel. Il n'a subi {308} l'influence du naturalisme et du lyrisme de son temps que dans la mesure où un écrivain instruit et attentif ne peut demeurer indifférent aux grands mouvements d'idées qui se développent autour de lui. Mais par la solidité de sa culture et la vigueur de son tempérament, il est resté lui-même, il a gardé sa physionomie originale.</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

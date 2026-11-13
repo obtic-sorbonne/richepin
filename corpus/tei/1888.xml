@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1888</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+			<textClass>
+				<keywords scheme="indexation">
+					<term type="id">vide</term>
+					<term type="date">date document au format 01/01/1900</term>
+					<term type="title">titre document</term>
+					<term type="author">auteur document</term>
+					<term type="recipient">vide</term>
+					<term type="lang">fr</term>
+					<term type="edition">vide</term>
+					<term type="publisher">vide</term>
+					<term type="topTitle">vide</term>
+					<term type="project">Jean Richepin</term>
+				</keywords>
+			</textClass>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1888</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Guy de Saint-Môr, « Monsieur Scapin », <hi style="typo_Italique" rend="italic">Paris sur scène, Première année</hi>, Alphonse Piaget, éditeur, 1888, p. 1-9.</head>
+					<p style="txt_Normal">Comédie en 3 actes, en vers, de M. Jean Richepin.</p>
+					<p style="txt_Normal">Représentée pour la première fois le 27 octobre 1886.</p>
+					<p style="txt_Normal">Disons-le tout de suite, la comédie en vers que M. Jean Richepin nous a donnée cette année au Théâtre-Français n’a eu qu’un succès d’estime. Elle n’a pu résister au départ de M. Coquelin aîné, le créateur de <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, et a quitté l’affiche en sa compagnie.</p>
+					<p style="txt_Normal">Mais, comme il y aura toujours à Paris {2} un public adorant les raffinements d’une langue exquise, et que l’on trouvera toujours de quoi remplir plusieurs salles avec la foule des amateurs tout disposés à applaudir l’harmonie de vers ciselés de main de maître, <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> a eu la bonne fortune de résister plus longtemps qu’on ne l’eût cru le soir de la première.</p>
+					<p style="txt_Normal">Pourtant la pièce, ou du moins la donnée de la pièce, ne manquait pas d’intérêt. L’idée première en est tout à fait heureuse, et l’exposition une merveille de finesse et de gaîté.</p>
+					<p style="txt_Normal">Prendre, en effet, l’astucieux Scapin, le rusé valet, propre à toutes les besognes, le fourbe madré et retors, rossant le guet, enlevant pour le compte de ses maîtres les jolies femmes ou filles de rencontre, et nous le montrer sur ses vieux jours, bedonnant et goutteux, devenu un bourgeois enrichi, vivant grassement, à la veille de marier sa fille au fils de son notaire, c’était là le sujet d’une belle et joyeuse comédie. </p>
+					<p style="txt_Normal">Vous voyez d’ici Monsieur Scapin obligé de surveiller la vertu de sa fille, qui soupire pour Florisel, son gentil amoureux, et ne veut à aucun prix du prétendant choisi par son père. – Sa tâche est d’autant plus ingrate, que l’ami passionné de Suzette est soutenu dans ses entreprises audacieuses par un certain Tristan, qui, s’emparant d’une façon alerte de toutes les ficelles de tradition, joue les Scapins comme feu {3} Scapin jeune lui-même ! – La lutte s’engage, et la guerre une fois déclarée se terminera par l’éternelle victoire de la jeunesse sur les cheveux blancs, de l’amour sur la raison. Florisel épousera Suzette, et Scapin, berné, battu et roulé par son successeur Tristan, sera condamné à faire contre fortune bon cœur.</p>
+					<p style="txt_Normal">Si M. Richepin s’était tenu à cette donnée première en la développant logiquement et clairement, la partie était gagnée, et le succès très réel du I<hi style="typo_Exposant" rend="sup">er</hi> acte se serait sans doute transformé en victoire éclatante.</p>
+					<p style="txt_Normal">Malheureusement pour lui, la pièce ne tarde {4} pas à dévier, et ses héros s’embourbent dans toute une série de scènes n’ayant aucun rapport avec le sujet et faisant de déplorables longueurs.</p>
+					<p style="txt_Normal">Aussi l’ennui du public, malgré les excellentes dispositions du début de la soirée, n’a-t-il fait que grandir, à partir du milieu du II<hi style="typo_Exposant" rend="sup">e</hi> acte jusqu’à la fin du III<hi style="typo_Exposant" rend="sup">e</hi>.</p>
+					<p style="txt_Normal">M. Richepin semble avoir perdu le fil de son {5} intrigue, et nous nous égarons avec lui. Il y a dans le IIIe acte toute une histoire de notaire escroc et bandit, fort pénible et qui rend absolument inutiles les efforts désespérés de Tristan.</p>
+					<p style="txt_Normal">On ne comprend plus l’acharnement que met Monsieur Scapin à vouloir unir sa fille à ce fils de voleur, ruiné et déshonoré.</p>
+					<p style="txt_Normal">Oui, tout cela, quoique écrit en vers d’une facture merveilleuse, n’a ni rime ni raison !</p>
+					<p style="txt_Normal">Il est vrai que la poésie de l’auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> atténue, et de beaucoup, ces imperfections scéniques. Ses alexandrins sont d’une sonorité si réjouissante pour l’oreille et d’une grâce à la fois si émue et si spirituelle qu’on ne peut bouder longtemps.</p>
+					<p style="txt_Normal">Comment résister, en effet, devant des éclaircies aussi harmonieuses que ce duo d’amour entre Florisel et Suzette, duo que je me plais à citer presque en entier ?</p>
+					<p style="txt_Normal">Après une dispute très chaude, les deux amants, comme de juste, se pardonnent ; réconciliation charmante que Florisel implore de façon délicieuse.</p>
+					<p style="txt_Normal">Jugez-en :</p>
+					<p style="txt_Normal" rend="TEI_local_centre_gras">Florisel</p>
+					<quote rend="quotation" style="txt_Citation">Pourquoi donc prendre cet air morose ?</quote>
+					<quote rend="quotation" style="txt_Citation">Mais le baiser et toi, c’est l’abeille et la rose.</quote>
+					<quote rend="quotation" style="txt_Citation">De quel droit te crois-tu permis de refuser</quote>
+					<quote rend="quotation" style="txt_Citation">Cette rose à l’abeille, et ta joue au baiser ?</quote>
+					<p style="txt_Normal">{6}</p>
+					<p style="txt_Normal" rend="TEI_local_centre_gras">Suzette</p>
+					<p style="txt_Normal">De quel droit ? C’est très laid.</p>
+					<p style="txt_Normal" rend="TEI_local_centre_gras">Florisel</p>
+					<quote rend="quotation" style="txt_Citation">Comment ! C’est laid, ta joue ?</quote>
+					<p style="txt_Normal" rend="TEI_localcentregras">Suzette </p>
+					<quote rend="quotation" style="txt_Citation">Non.</quote>
+					<p style="txt_Normal" rend="TEI_local_centre-normal">Florisel</p>
+					<quote rend="quotation" style="txt_Citation">Quoi ? L’abeille, alors ? L’abeille qui se joue</quote>
+					<quote rend="quotation" style="txt_Citation">A l’entour de la fleur aimée, et qui voudrait</quote>
+					<quote rend="quotation" style="txt_Citation">S’y poser un instant pour dire un secret ?</quote>
+					<p style="txt_Normal" rend="TEI_local_centre_gras">Suzette</p>
+					<quote rend="quotation" style="txt_Citation">Un secret ! Vous avez un secret ? Lequel est-ce ?</quote>
+					<p style="txt_Normal" rend="TEI_local_centre_gras">Florisel</p>
+					<quote rend="quotation" style="txt_Citation">Oh ! le même, tu sais, le même, que je laisse</quote>
+					<quote rend="quotation" style="txt_Citation">S’exhaler de mon cœur partout où nous passons,</quote>
+					<quote rend="quotation" style="txt_Citation">Que je confie à tout, et de mille façons,</quote>
+					<quote rend="quotation" style="txt_Citation">Au vent par mes soupirs, à la nuit par mes larmes,</quote>
+					<quote rend="quotation" style="txt_Citation">A mon luth par les chants qui célèbrent tes charmes :</quote>
+					<quote rend="quotation" style="txt_Citation">Vieux secret, toujours jeune, et toujours cher, autant</quote>
+					<quote rend="quotation" style="txt_Citation">A celui qui le dit qu’à celui qui l’entend ;</quote>
+					<quote rend="quotation" style="txt_Citation">Secret de mon bonheur, secret de mon martyre,</quote>
+					<quote rend="quotation" style="txt_Citation">Que je t’ai dit cent fois, jamais las de le dire,</quote>
+					<quote rend="quotation" style="txt_Citation">Que je disais hier, que je dirai demain,</quote>
+					<quote rend="quotation" style="txt_Citation">A tes yeux, à ta joue adorable, à ta main ;</quote>
+					<quote rend="quotation" style="txt_Citation">Secret que je voudrais enfin, ô ma farouche,</quote>
+					<quote rend="quotation" style="txt_Citation">Faire chanter par mes deux lèvres sur ta bouche.</quote>
+					<quote rend="quotation" style="txt_Citation">Il veut la baiser sur les lèvres</quote>
+					<p style="txt_Normal" rend="TEI_local_centre_gras">
+						<hi style="typo_SC" rend="small-caps">Suzette</hi>, indignée, s’écartant de lui</p>
+					<quote rend="quotation" style="txt_Citation">Ah ! monsieur Florisel, pour le coup ! Hem ! Tristan !</quote>
+					<p style="txt_Normal">{6}</p>
+					<p style="txt_Normal">{7}</p>
+					<p style="txt_Normal" rend="TEI_local_centre_gras">
+						<hi style="typo_SC" rend="small-caps">Tristan</hi>, se frottant les mains</p>
+					<quote rend="quotation" style="txt_Citation">Bien ! bien !</quote>
+					<p style="txt_Normal" rend="TEI_local_centre_gras">
+						<hi style="typo_SC" rend="small-caps">Florizel</hi>, pressant Suzette de plus en plus</p>
+					<quote rend="quotation" style="txt_Citation">Suzette !</quote>
+					<p style="txt_Normal" rend="TEI_local_centre_gras">Suzette</p>
+					<quote rend="quotation" style="txt_Citation">Non !... Hem !</quote>
+					<quote rend="quotation" style="txt_Citation">Tristan sourit silencieusement sans répondre à l’appel de Suzette</quote>
+					<p style="txt_Normal" rend="TEI_local_centre_gras">Florisel</p>
+					<quote rend="quotation" style="txt_Citation">Suzette !</quote>
+					<p style="txt_Normal" rend="TEI_local_centre_gras">Suzette</p>
+					<quote rend="quotation" style="txt_Citation">Va t’en !</quote>
+					<quote rend="quotation" style="txt_Citation">………………………………</quote>
+					<quote rend="quotation" style="txt_Citation">……………………………….</quote>
+					<p style="txt_Normal" rend="TEI_local_centre_gras">
+						<hi style="typo_SC" rend="small-caps">Tristan</hi>, les séparant et poussant Florisel vers la porte</p>
+					<quote rend="quotation" style="txt_Citation">Voyons, dépêchons-nous ! ah ! la peste soit d’eux,</quote>
+					<quote rend="quotation" style="txt_Citation">Qui ne s’embrassent pas lorsque rien ne les trouble</quote>
+					<quote rend="quotation" style="txt_Citation">Et, lorsqu’il n’est plus temps, veulent s’embrasser double</quote>
+					<p style="txt_Normal">sortent Florisel et Tristan</p>
+					<p style="txt_Normal">N’est-ce pas adorable de jeunesse et de fraîcheur ?</p>
+					<p style="txt_Normal">A ce point de vue spécial d’une facture impeccable, <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> est à écouter et à applaudir d’un bout à l’autre. – Cette pièce merveilleusement écrite, est représentée d’une façon maîtresse par des interprètes distingués de la Comédie-Française.</p>
+					<p style="txt_Normal">M. Coquelin ainé, sans doute pour se faire {8} regretter davantage, s’est supassé dans le rôle de Scapin. Jamais, peut-être, la souplesse prodigieuse de son talent magistral ne s’est affirmée de la sorte. son organe net et puissant faisait carillonner les rimes, que c’était joie de l’entendre.</p>
+					<p style="txt_Normal">A ses côtés, Cadet s’est taillé un joli succès. La salle l’a applaudi à outrance quand, s’adressant à son aîné, il lui a lancé, avec une émotion contenue, ce coupler plein d’allusions :</p>
+					<p style="txt_Normal" rend="TEI_local_centre_gras">Tristan</p>
+					<quote rend="quotation" style="txt_Citation">Mais savez-vous que moi, pauvre avorton,</quote>
+					<quote rend="quotation" style="txt_Citation">Je n’ai qu’une espérance, un rêve, dans ma vie :</quote>
+					<quote rend="quotation" style="txt_Citation">C’est de vous imiter !... oh ! de loin. Mon envie</quote>
+					<quote rend="quotation" style="txt_Citation">Ne va point jusqu’à vous égaler, vous, non pas ! </quote>
+					<quote rend="quotation" style="txt_Citation">Mais baiser seulement la trace de vos pas,</quote>
+					<quote rend="quotation" style="txt_Citation">Et de ce fulgurant éclat qui vous décore</quote>
+					<quote rend="quotation" style="txt_Citation">Être un reflet, un clair de lune, moins encore !</quote>
+					<quote rend="quotation" style="txt_Citation">Rappeler votre gloire, un peu, très peu, si peu,</quote>
+					<quote rend="quotation" style="txt_Citation">Juste assez pour qu’un jour, quand Tristan sera feu,</quote>
+					<quote rend="quotation" style="txt_Citation">On lui grave sur son monument funéraire</quote>
+					<quote rend="quotation" style="txt_Citation">Qu’il vous ressemblait comme un frère… un petit frère.</quote>
+					<p style="txt_Normal">MM. Laugier, Le Bargy, Truffier et Gravollet ont vaillamment soutenu les personnages de second plan. Mme Montaland est une Dorine très appétissante, et Mlle Muller une Suzette à la fois naïve et passionnée. Quant à Mme Samary, sous les traits de la courtisane Rafa, elle nous charme par les jolies gammes de son rire, en nous {9} faisant admirer, une fois de plus, ses dents d’une blancheur éclatante et la verve endiablée de son jeu. Mme Fayolle se prépare consciencieusement aux rôles de duègne. Elle a su esquisser fort habilement la silhouette ingrate de Mme Barnabé.</p>
+				</div>
+				<div type="section1" xml:id="div2">
+					<head style="T_1" subtype="level1">Mai</head>
+					<div type="section2" xml:id="div3">
+						<head style="T_2" subtype="level2">L. Roger-Milès, « Théâtre Français – Le Flibustier, 3 actes en vers, par Jean Richepin », <hi style="typo_Italique" rend="italic">Le Courrier français</hi>, 27 mai 1888, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">La pièce que la Comédie-Française vient de représenter, et qui a été pour Richepin l’occasion d’un succès retentissant, est comme un dernier chapitre ajouté à son beau livre de <hi style="typo_Italique" rend="italic">la Mer</hi>. Dans le poème, Richepin a célébré <hi style="typo_Italique" rend="italic">l’infiniment bleue</hi>, et les gas, qui meurent d’elle et pour elle : dans la pièce, il a sacrifié aux mêmes héros, car la mer aussi y a beau rôle. Pour une fois, elle a été clémente, et elle a rendu, même plus, ce qu’elle avait pris. Le sujet est bien simple et il demeure avec une importance dramatique suffisante pour permettre aux caractères créés par le poète de se développer dans toute leur force, toute leur puissance.</p>
+						<p style="txt_Normal">C’est Legoëz, le vieux marin, qui veut mourir devant les flots délicieusement perfides, parce qu’il a passé l’âge de mourir sur eux ; c’est Pierre, le petit mousse parti depuis quinze ans, et qui, jeté sur une côte lointaine, est devenu terrien, chercheur d’or et bourgeois de fortune ; c’est Jacquemin, le flibustier qui, lui, ne renie pas le rude métier de la mer ; c’est Janik, la douce et fidèle promise, dont un quiproquo change l’amour ; c’est Marie-Anne, la mère que toutes les angoisses souffertes laissent sans volonté, terrienne, pour qui la vie est une continuelle tempête. Jamais le vers de Richepin n’a été plus superbe, plus large que dans cette nouvelle œuvre, et l’on ne peut qu’admirer cette langue qui vous transporte et qui vous remplit l’âme de ses vibrantes sonorités. Celui qui écrit de telles pages est, lui aussi, un gas.</p>
+						<p style="txt_Normal">L’interprétation a été fort remarquable : MM. Got et Worms, Mme Barretta-Worms ne méritent que des éloges. Je ferai quelques réserves pour M. Laroche, qui n’a pas dessiné avec assez de vérité le difficile personnage de Pierre, et pour Mme P. Granger, qui prête à Marie-Anne une allure un peu monotone.</p>
+					</div>
+					<div type="section2" xml:id="div4">
+						<head style="T_2" subtype="level2">J. Roque, « Césarine », <hi style="typo_Italique" rend="italic">Le Courrier français</hi>, 27 mai 1888, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Jean Richepin est, sans contredit, l’un des écrivains les plus doués de notre époque : lui seul est capable de mener de front plusieurs travaux à la fois et de se montrer supérieur dans chacun. Causerie, roman, opéra-comique, poème philosophique, pantomime, etc., il met tout en même temps sur le chantier, et l’on sait d’ailleurs quel succès a accueilli ses œuvres précédentes.</p>
+						<p style="txt_Normal">
+							<hi style="typo_Italique" rend="italic">Césarine</hi>, le roman qu’il publie aujourd’hui chez Maurice Dreyfous, ne fera pas mentir sa réputation, et prendra la place qui lui est due auprès de <hi style="typo_Italique" rend="italic">Madame André</hi>, la <hi style="typo_Italique" rend="italic">Glu</hi>, <hi style="typo_Italique" rend="italic">Miarka, la fille à l’ourse</hi>, <hi style="typo_Italique" rend="italic">Braves Gens</hi>, etc.</p>
+						<p style="txt_Normal">Césarine est une vieille fille, non sans quelque lien de parenté avec M<hi style="typo_Exposant" rend="sup">me </hi>André, qui s’attache à un jeune homme, Paul de Roncieux, lui donne les preuves les plus généreuses de son dévouement et de son amour, et meurt, frappée pendant la Commune insurrectionnelle de Paris, pour ne pas être séparée, même dans la tombe, de celui à qui elle a tout sacrifié.</p>
+						<p style="txt_Normal">Caractère étrange et superbe, donnant prise aux doutes les plus motivés et à l’admiration la plus loyale, très romanesque dans sa passion, très prosaïque dans les soins dont elle entour l’objet ; ayant, sous les apparences d’une inconduite avouée, toutes les pudeurs d’une instinctive chasteté.</p>
+						<p style="txt_Normal">Paul de Roncieux, au contraire, est un faible, un malade ; ayant laissé se développer chez l’homme ce qui n’était que l’affection vague et mal définie du collégien ; il s’abandonne, lui qui a été sevré par son père de toute affection, il s’abandonne à cette tendresse si désintéressée qui berce son mal physique et console avec tant d’exquise sollicitude sa pauvre âme meurtrie.</p>
+						<p style="txt_Normal">A côté de cette idylle, qui s’achève par une double tuerie, nous suivons la farouche existence du père de Paul, le capitaine de Roncieux. Celui-ci est un homme d’un autre temps, ayant sur les devoirs d’époux, de père et de soldat, des idées avec lesquelles l’impeccabilité de sa conduite ne lui permet pas de transiger.</p>
+						<p style="txt_Normal">Lieutenant et marié, il a soupçonné sa femme de trahir son honneur avec un chef d’escadron dont il était le subordonné. Sans reculer devant aucune conséquence de l’acte qu’il allait commettre, devant aucun souvenir de bonheur passé et d’amour, estimant son honneur plus que tout au monde, il a démissionné, blessé mortellement l’amant de sa femme dans un duel, et tué sa femme. L’enfant qu’il avait, et qu’il croyait être le fruit de ce commerce adultère, il l’a maudit et il le poursuit de sa haine, jusqu’à l’heure où il ne rencontre plus qu’un cadavre dans celui qu’il renie comme son fils.</p>
+						<p style="txt_Normal">Cette figure du capitaine Roncieux est certainement l’une des plus puissantes qu’ait conçues l’éminent écrivain. Il y a, dans cette double vengeance qui n’a pas effacé l’amour, et dans cette haine qui est encore de l’amour, je ne sais quoi d’âpre et de vécu qui vous remue profondément.</p>
+						<p style="txt_Normal">A côté de ces trois personnages, il y en a d’autres, de moindre importance, qui tous cependant ont un rôle bien défini dans l’œuvre et se présentent avec une physionomie pleine de vivante originalité.</p>
+						<p style="txt_Normal">Du reste, comme plusieurs critiques l’ont déjà remarqué, et particulièrement notre ami Roger-Milès, dans une récente étude, Richepin semble moins préoccupé dans ses romans de la charpente elle-même que des êtres qui s’y meuvent. Dans son nouveau livre, il y a des types qui ont la même envergure d’inspiration que Tombre, des <hi style="typo_Italique" rend="italic">Braves Gens</hi>, que M<hi style="typo_Exposant" rend="sup">me</hi> André, que la vieille mère, dans la <hi style="typo_Italique" rend="italic">Glu</hi>, que sœur Doctrouvé, etc.</p>
+						<p style="txt_Normal">Peut-être reprochera-t-on à Richepin de s’être laissé entrainer, dans <hi style="typo_Italique" rend="italic">Césarine</hi>, à une tristesse trop continue ; ce n’est là qu’une appréciation et non une critique. Pour nous, et pour tous ceux qui aiment les problèmes difficiles de la psychologie discutés par une âme élevée, ce roman sera un livre de chevet, car l’auteur y oppose, avec son grand talent de penseur et d’écrivain et dans la langue superbe qu’il est accoutumé de parler, l’étroitesse des conventions sociales et l’insondable mystère des passions humaines. </p>
+						<p style="txt_Normal">J. Roques.</p>
+					</div>
+					<div type="section2" xml:id="div5">
+						<head style="T_2" subtype="level2">Artiste Dody, « Chez Jean Richepin », <hi style="typo_Italique" rend="italic">Le Constitutionnel</hi>, 27 Mai 1888, p. 1.</head>
+						<p style="txt_Normal">Je veux parler à nos lecteurs du poète de la « <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> » de l'auteur puissant et original du « flibustier ». Richepin est, certes, l'une des physionomies originales de ce temps-ci. Il est lui, profondément lui, on sent dans la nature de l'homme et du poète cet individualisme énergique qui est la marque spéciale et pour ainsi dire la raison d'être de notre vieille race gauloise, si agissante et si vivante, si généreuse et si humaine jusqu'en ses défaillances.</p>
+						<p style="txt_Normal">Richepin vit six mois aux Ternes dans une jolie villa de la rue Galvani, à deux pas des fortifications. C'est paisible et recueilli, c'est bien un « home » tranquille de travailleur et d'artiste. </p>
+						<p style="txt_Normal">L'été, il vit de soleil et d'air salin en pleine grève, là-bas, sur la côte bretonne de Saint-Jacut. Ah comme le poète de la mer a dû vivre en bonne intelligence avec elle dans l'intimité et la caresse des vagues sur ce pan de Bretagne déchiqueté par les colères jalouses des tempêtes de N. -0 ! </p>
+						<p style="txt_Normal">— Je voulais vous parler de votre pièce lui ai-je dit en entrant, elle m'intéresse fort parce qu'elle est de vous, c'est-à-dire d'un artiste personnel, d'un créateur fier et viril, vous êtes de la veine gauloise savez-vous ? De celle qu'a produit François Villon, Rabelais, Montaigne, Molière, La Fontaine, Diderot, Beaumarchais, Paul Louis Courier, Musset, ce n'est pas la moins riche il me semble, mais ce qui me séduit en votre œuvre indépendamment de la question d'art c'est que l'action reproduit fidèlement et note justement la manière d'être des gens de la côte, vos voisins de là-bas. </p>
+						<p style="txt_Normal">— J'aime ce pays-là, il est rude et sincère, les rochers ne sont point des rochers d'Opéra-Comique, les femmes n'y ont rien de mièvre et d'artificiel, c'est fécond et robuste, ça vous fait des enfants comme d'autres vous chantent une romance. Si vous les voyiez entrer dans la mer jambes nues en plein hiver, les solides pêcheuses de Goëmon ! Ça vous a des hanches à porter de fiers matelots pour l'avenir, figurez-vous la Vénus de Milo en chair et en os, mais au fait, vous les connaissez puisque vous êtes de ces pays-là. </p>
+						<p style="txt_Normal">Pendant qu'il parlait dans le jour qui venait de la croisée, au dehors montait la symphonie des moineaux et la cadence flûtée des merles, dans les grands arbres du parc. — Ce qui m'étonne lui dis-je, c'est que vous, le poète des grands drames de la nature vous avez si complètement l'instinct et la science de cet art de convention qui règne sur les planches au milieu d'un paysage de toile peinte et sous un soleil électrique laissez-moi vous demander, cher maître, quelles sont vos œuvres en prépa ration. </p>
+						<p style="txt_Normal">— J'avais un grand drame reçu à correction à la Comédie-Française, je l'ai laissé dormir et maintenant je le retouche, on juge mieux une œuvre quand on l'a laissée refroidir. J'y travaille maintenant et je corrige les épreuves du « flibustier ». J'aurai aussi un volume de vers le « Paradis du Diable », puis un roman « l'Impénitent ». Vous voyez que je travaille, je viens de faire paraître chez Dreyfus un livre de souvenirs de l'année terrible, vous me permettrez de vous en offrir un exemplaire. Nous avons encore parlé de bien des choses et de bien des êtres lointains déjà dans le souvenir de Pelleport le disciple cher à Hugo, - mort avant le maître, du maître lui -même, mort il y a trois ans, Richepin m'a dit : — J'ai voulu le voir une fois pour que cela me restât dans la mémoire. J’ai quitté Richepin, il m'a reconduit jusqu’à sa porte et je n'ai pu m'empêcher de retourner la tête pour voir une fois de plus cette vivante et virile stature de poète jeune, ce fier type d'ancien homme d’arme en plein <hi style="typo_SC" rend="small-caps">xix</hi>
+							<hi style="typo_Exposant" rend="sup">e</hi> siècle.</p>
+					</div>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

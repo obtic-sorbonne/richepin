@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1877_3</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">14/01/1877</term>
+          <term type="title">La Lune rousse</term>
+          <term type="author">Robert Briquet</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Tintamarre</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Robert Briquet, « La Lune rousse », <hi style="typo_Italique" rend="italic">Le Tintamarre</hi>, 14 janvier 1877, p. 2, Source.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Nous sommes heureux de souhaiter la bienvenue au nouveau journal d’André Gill, qui retrouvera certainement la vogue de l’ancienne <hi style="typo_Italique" rend="italic">Lune</hi>, dont le spirituel et puissant caricaturiste a fait jadis le succès.</p>
+          <p style="txt_Normal">Ce ne pourrait être pourtant qu’à la condition de ne pas trop agacer son public avec des poésies grotesques et puantes de prétention, du genre de celles que nous remarquons dans deux de ses derniers numéros et signés : Jules Dementhe.</p>
+          <p style="txt_Normal">Ce versificateur ampoulé vise, sans le moindre succès, depuis une vingtaine d’années, au réalisme dans lequel Richepin s’est fait un nom en trois mois. </p>
+          <p style="txt_Normal">Oui, mais voilà… Richepin, c’est Richepin, et Jules Dementhe… ce n’est rien du tout.</p>
+          <p style="txt_Normal">Richepin a la puissance, la couleur, l’originalité, l’observation. Jules Dementhe est sec, maniéré, boursouflé, redondant, et par-dessus tout profondément ennuyeux. </p>
+          <p style="txt_Normal">Les efforts qu’il tente pour arriver à décrocher un effet, sans cesse rebelle à sa muse de pion d’externat, sont véritablement pénibles et navrants. </p>
+          <p style="txt_Normal">Tantôt il torture la raison au profit de la rime, comme dans ce vers : </p>
+          <p style="txt_Normal">« le vacarme,</p>
+          <p style="txt_Normal"> » Hurlant sur ses talons de quelque émeute de ARME, »</p>
+          <p style="txt_Normal">dédaignant la règle qui défend d’employer le mot <hi style="typo_Italique" rend="italic">armes</hi> au singulier dans cette acception.</p>
+          <p style="txt_Normal">Tantôt il massacre la rime et la raison à la fois au profit de… rien du tout, comme dans ce vers inepte et albert-millaudien :</p>
+          <p style="txt_Normal">« Ne lui ferait dresser l’oreille ni les yeux ». </p>
+          <p style="txt_Normal">« Dresser les yeux » est un chef d’œuvre.</p>
+          <p style="txt_Normal">Nous nous étonnons que Gill, dont la plume de poëte vaut le crayon de dessinateur, pousse la complaisance jusqu’à laisser emm…agnarder sa feuille coquette et spirituelle par d’aussi piètres élucubrations. </p>
+          <p style="txt_Normal">Gill est obligeant et bon, tout le monde le sait… </p>
+          <p style="txt_Normal">Mais il doit y avoir des lampes à faire dans les bureaux de rédaction de la <hi style="typo_Italique" rend="italic">Lune rousse.</hi>
+						</p>
+          <p style="txt_Normal">Robert Briquet</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

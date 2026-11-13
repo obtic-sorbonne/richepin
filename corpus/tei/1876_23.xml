@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1876_23</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">22/06/1876</term>
+        <term type="title">Nouveautés littéraires</term>
+        <term type="author">Fabrice W.</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">La Vie littéraire</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Fabrice W., « Nouveautés littéraires, <hi style="typo_Italique" rend="italic">La Vie littéraire</hi>, 22 juin 1876, p. 3.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Chanson des gueux</hi>, par Jean Richepin, 1 vol. A la librairie illustrée. — « <hi style="typo_Italique" rend="italic">La popularité c’est la gloire en gros sous </hi>; mais c’est toujours la gloire, » a dû se dire M. Richepin en s’adonnant au genre de poésie tout spécial qui compose son volume. Il ne nous étonnerait nullement que certaines pièces de <hi style="typo_Italique" rend="italic">la chanson des gueux</hi> devinssent populaires, c’est-à-dire connues de la foule. Est-ce bien le but que doit viser un poète de talent capable surtout de réussir en un genre sinon plus original, du moins plus noble ? Sans doute nous avons eu Villon, Rabelais, qui est souvent poète en prose, et beaucoup d’autres écrivains, non sans mérites, qui se sont inspirés de la muse populaire, mais... Ceci nous amène à dire tout de suite le défaut marquant des poésies de M. Richepin. Leur gauloiserie est cherchée, voulue, affectée, et de plus, elle est triste. De la gauloiserie triste ! C’est original, sans doute. Est-ce agréable ? Non. On y rencontre à chaque pas ce je ne sais quoi de forcé, d’appuyé, de combiné pour l’effet, qui fait le comique sinistre des mélodrames populaires parisiens. La poésie s'accommode-t-elle de ce réalisme théâtral ? Nous ne le croyons pas. Il en est de même de sa rusticité. Voulons-nous dire qu’il n’y a rien de poétique dans la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> ? Pas le moins du monde. Ainsi ce début :</p>
+  <quote rend="quotation" style="txt_Citation">Ouvrez la porte. </quote>
+  <quote rend="quotation" style="txt_Citation">Aux petiots qui ont bien froid... </quote>
+  <p style="txt_Normal">Ce début, malgré l’hiatus que nous admettons, nous ouvre un horizon poétique. Mais la fin :</p>
+  <quote rend="quotation" style="txt_Citation">Ohé, les durs d’oreille, Nous verrons là-dedans</quote>
+  <quote rend="quotation" style="txt_Citation">Braves gens. </quote>
+  <quote rend="quotation" style="txt_Citation">Si le feu vous réveille. </quote>
+  <p style="txt_Normal">Cette fin nous ferme brusquement cet horizon. Cette menace d’incendie nous jette en plein mélodrame. Un froid de glace se répand et tue la complainte, qui, naïve, et simplement désolée, eût été charmante.</p>
+  <quote rend="quotation" style="txt_Citation">De même dans l’Enfant de Bohême.</quote>
+  <quote rend="quotation" style="txt_Citation">L’épine est en fleurs ; à l’épine blanche </quote>
+  <quote rend="quotation" style="txt_Citation">En me promenant j’ai pris une branche.</quote>
+  <quote rend="quotation" style="txt_Citation">J’avais emporté mon petit couteau.</quote>
+  <quote rend="quotation" style="txt_Citation">Oh ! oh ! Avec mon couteau </quote>
+  <quote rend="quotation" style="txt_Citation">J’ai coupé la branche</quote>
+  <quote rend="quotation" style="txt_Citation">Bien haut ! </quote>
+  <quote rend="quotation" style="txt_Citation">Pourquoi faut-il que cela aboutisse à cette menace encore ?</quote>
+  <quote rend="quotation" style="txt_Citation">Quand je serai grand, pour gagner des sommes, </quote>
+  <quote rend="quotation" style="txt_Citation">J’en ferai ma lance et tirai les hommes.</quote>
+  <p style="txt_Normal">Même recherche d’effet mélodramatique. Même froid. Même anéantissement de l’impression poétique.</p>
+  <p style="txt_Normal">Comment n’a-t-il pas senti cela, le poète de : Le bouc aux enfants, La gloire des insectes, Grand-père sans enfants, A. Frédéric Lemaître. Nous ne pouvons-nous l’expliquer, pas plus que nous ne comprenons l’opportunité et la grâce des sonnets en argot. C’est un jeu, une excentricité, soit ! Mais ce qu’il nous répugne absolument de décorer du nom de poésies, ce sont des pièces comme Fils de fille, Voyou, Un vénérable, où la hideur morale s’étale et fait la roue. Non, l’ignoble ne peut être poétique, à moins que la poésie ne le transfigure et qu’il ne soit plus l’ignoble.</p>
+  <p style="txt_Normal">Voulez-vous avoir un spécimen détalent de l’auteur, un échantillon exact de ses défauts et qualités, lisez ces douze derniers vers de la Fin du gueux, qui termine ce livre :</p>
+  <p style="txt_Normal">Quand je n’aurai plus rien à jouer de mon rôle, </p>
+  <quote rend="quotation" style="txt_Citation">Quand les hommes, après m’avoir trouvé bien drôle, </quote>
+  <quote rend="quotation" style="txt_Citation">Ou très-grand, trouveront que je suis ennuyeux, </quote>
+  <quote rend="quotation" style="txt_Citation">Quand mes rimes aussi diront que je suis vieux, </quote>
+  <quote rend="quotation" style="txt_Citation">Alors, sans feu ni lieu, courbant ma tête altière, </quote>
+  <quote rend="quotation" style="txt_Citation">J'irai m’asseoir tout seul dans quelque cimetière </quote>
+  <quote rend="quotation" style="txt_Citation">Par une nuit sans lune et par un temps glacé, </quote>
+  <quote rend="quotation" style="txt_Citation">Et là, je raillerai, moi-même mon passé, </quote>
+  <quote rend="quotation" style="txt_Citation">Et, parlant d'une voix cyniquement mordante, </quote>
+  <quote rend="quotation" style="txt_Citation">Sous le vent du malheur à l’haleine stridente, </quote>
+  <quote rend="quotation" style="txt_Citation">Las d’avoir tant marché, triste d’avoir vécu, </quote>
+  <quote rend="quotation" style="txt_Citation">De mes espoirs défunts je chaufferai mon c... </quote>
+  <p style="txt_Normal">Quelle nécessité de cette trivialité finale ? Après des vers fermes et francs, à la Régnier, ne vous parait-elle pas simplement plate, et que cette gauloiserie inattendue réellement sonne faux ?</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
+

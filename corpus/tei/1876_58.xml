@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876_58</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">10/09/1876</term>
+          <term type="title">Revue des journaux</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Ordre de Paris</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Revue des journaux », <hi style="typo_Italique" rend="italic">L’Ordre de Paris</hi>, 10 septembre 1876, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Nous avons raconté la grande querelle survenue entre l’économiste de la <hi style="typo_Italique" rend="italic">Tribune</hi> et l'économiste de l’<hi style="typo_Italique" rend="italic">Opinion</hi>.</p>
+          <p style="txt_Normal">L’économiste de l’<hi style="typo_Italique" rend="italic">Opinion</hi> le prenait hier de haut avec son collègue de la <hi style="typo_Italique" rend="italic">Tribune</hi>, ce dernier lui répond ce matin sur le mode ironique : c’est un adieu, M. Richepin se trouvant obligé de se retirer pour quelque temps du monde, en récompense des services qu’il a rendus, comme chansonnier, à la littérature française.</p>
+          <p style="txt_Normal">Bonsoir, Monsieur de l’<hi style="typo_Italique" rend="italic">Opinion </hi>! A mon corps défendant, je suis obligé de cesser la lutte avec vous. Je me constitue prisonnier aujourd'hui même, comme chansonnier, ce qui fait que je ne pourrai plus vous répondra comme journaliste. Si vous ne m’avez pas trop gardé rancune, j’espère que vous serez assez aimable pour m’envoyer votre prose à Sainte Pélagie. Je ne sais pas jusqu'à quel point j’y pourrai puiser la science économique que vous pensez avoir ; mais je suis sûr à tout le moins de trouver dans cette lecture quelques moments de douce gaîté, dont je vous remercie d’avance. — Jean Richepin.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

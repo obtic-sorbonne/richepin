@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1874</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+			<textClass>
+				<keywords scheme="indexation">
+					<term type="id">vide</term>
+					<term type="date">date document au format 01/01/1900</term>
+					<term type="title">titre document</term>
+					<term type="author">auteur document</term>
+					<term type="recipient">vide</term>
+					<term type="lang">fr</term>
+					<term type="edition">vide</term>
+					<term type="publisher">vide</term>
+					<term type="topTitle">vide</term>
+					<term type="project">Jean Richepin</term>
+				</keywords>
+			</textClass>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1874</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Janvier</head>
+					<div type="section2" xml:id="div2">
+						<head style="T_2" subtype="level2">Armand Sylvestre, « La Poésie », <hi style="typo_Italique" rend="italic">L’opinion nationale</hi>, 2 janvier 1874, p. 3.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du Site RetroNews.</p>
+						<p style="txt_Normal">[…]</p>
+						<p style="txt_Normal">Citons, parmi les meilleurs volumes parus pendant cette période, les <hi style="typo_Italique" rend="italic">Filles de marbre</hi>, de M. Albert Mérat, recueil d’impressions toutes chaudes du soleil d'Italie, et son adieu, dont les meilleures pièces ont un peu du charme de l’<hi style="typo_Italique" rend="italic">Intermezzo</hi> d’Henri Heine ; le Coffret à Santal, de M. Charles Cross, plein d’une recherche curieuse et heureuse souvent ; les Poèmes parisiens, de M. Delthill ; <hi style="typo_Italique" rend="italic">Jeff Afalgar</hi>, une fantaisie charmante de M. Ernest d Hervilly ; deux petites comédies amusantes en vers, le Mascarille, de M. Jean Aicard, le ! vidame, de M. Pradel ; une plus grave et où les beaux vers abondent, <hi style="typo_Italique" rend="italic">l’Etoile</hi>, de MM. André Gill et Richepin ; et ne quittons pas le passage Choiseul, cette avenue du nouveau Parnasse, sans avoir mentionné la réimpression des poésies d’Emile Deschamps.</p>
+						<p style="txt_Normal">[…]</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div3">
+					<head style="T_1" subtype="level1">Mars</head>
+					<div type="section2" xml:id="div4">
+						<head style="T_2" subtype="level2">Anonyme, « Les on-dit », <hi style="typo_Italique" rend="italic">Le Rappel</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mars 1874, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du Site RetroNews.</p>
+						<p style="txt_Normal">M. Jean Richepin nous demande l’insertion de la lettre suivante, qu’il adresse au <hi style="typo_Italique" rend="italic">Bien Public</hi> en réponse à un article contre l’excellente et littéraire revue la <hi style="typo_Italique" rend="italic">Renaissance.</hi>
+						</p>
+						<p style="txt_Normal">Paris, 27 février 1874.</p>
+						<p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Valère</hi> qui fait les yeux doux à la cassette du <hi style="typo_Italique" rend="italic">Bien Public</hi> est étonné que nous ayons un rédacteur en chef, des bureaux, une administration et de l’enthousiasme. Il traite la <hi style="typo_Italique" rend="italic">Renaissance</hi> comme une de ces feuilles mort-nées que fane un mois d’existence au quartier latin, et dans lesquelles il a jeté un peu de la gourme qui lui reste encore. Il nous permettra de lui répondre en deux mots.</p>
+						<p style="txt_Normal">Oui, la <hi style="typo_Italique" rend="italic">Renaissance</hi> a une administration et une rédaction. La rédaction est même payée, chose devenue assez rare dans certain journal à grand format et petites idées que Valère doit bien connaître.</p>
+						<p style="txt_Normal">Non, la <hi style="typo_Italique" rend="italic">Renaissance </hi>n’est pas un journal de collégiens, car ces collégiens s’appellent Victor Hugo, Michelet, Sainte-Beuve, Théophile Gautier, Auguste Vacquerie, Leconte de Lisle, Banville, Coppée, A. Daudet, Monselet, Champfleury, Zola, André Lefèvre, Ph. Burty, etc.</p>
+						<p style="txt_Normal">Aussi a-t-elle des lecteurs. Et si on enlevait à la liste d’abonnés du <hi style="typo_Italique" rend="italic">Bien Public</hi> les invités obligés de cet organe officieux, il en resterait environ dix-huit, tandis que la <hi style="typo_Italique" rend="italic">Renaissance </hi>en compte quelques-uns de plus.</p>
+						<p style="txt_Normal">Que <hi style="typo_Italique" rend="italic">Valère</hi> nous épargne donc ses bons conseils, dont nous le remercions toutefois, car nous ne voulons pas être en reste de politesse avec lui, et la <hi style="typo_Italique" rend="italic">Renaissance </hi>est assez riche pour boire à la santé du <hi style="typo_Italique" rend="italic">Bien Public</hi>.</p>
+						<p style="txt_Normal">Jean Richepin</p>
+						<p style="txt_Normal">Rédacteur de la <hi style="typo_Italique" rend="italic">Renaissance.</hi>
+						</p>
+					</div>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

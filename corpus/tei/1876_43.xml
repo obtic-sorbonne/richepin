@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876_43</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">09/07/1876</term>
+          <term type="title">Les volumes de vers. La Chanson des gueux</term>
+          <term type="author">Edmond Péradon</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La République des Lettres</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Edmond Péradon, « Les volumes de vers. La Chanson des gueux », <hi style="typo_Italique" rend="italic">La République des Lettres, </hi>9 juillet 1876, p. 28-31.</head>
+          <quote rend="quotation" style="txt_Citation">Venez à moi, claquepatins,</quote>
+          <quote rend="quotation" style="txt_Citation">Loqueteux, joueurs de musettes,</quote>
+          <quote rend="quotation" style="txt_Citation">Clampins, loupeurs, voyous, catins,</quote>
+          <quote rend="quotation" style="txt_Citation">Et marmousets, et marmousettes,</quote>
+          <quote rend="quotation" style="txt_Citation">Tas de traîne-cul-les-housettes,</quote>
+          <quote rend="quotation" style="txt_Citation">Race d’indépendants fougueux !</quote>
+          <quote rend="quotation" style="txt_Citation">Je suis du pays dont vous êtes :</quote>
+          <quote rend="quotation" style="txt_Citation">Le poète est le Roi des Gueux.</quote>
+          <p style="txt_Normal">{29} Entonne à tue-tête, M. Jean Richepin à la première page de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Les claquepatins et autres habitants de la Cour des Miracles ne sont pas seuls allés à lui, et nous avons fait la connaissance d’un poète que nous soupçonnions bien un peu, mais que nous n’avions pas encore vu dans l’épanouissement de l’œuvre.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> est fort discutée, et bien des choses, pour et contre, ont été dites à ce sujet : la justice, prétend-on, a même été saisie d’une poursuite qu’on intenterait à l’auteur. A quoi bon ? Ce livre n’avait certes pas besoin de cette constatation pour que son succès fut évident.</p>
+          <p style="txt_Normal">Nous avons dit : succès, et nous maintenons ce mot ; mais nous croyons et nous espérons que c’est surtout un succès d’avenir et d’espérances. A travers les orages et les tempêtes de cette poésie intense, on a, par larges échappées de ciel bleu, la vision d’un poète délicat et fort, viril et humain. Le masque voulu dont M. Jean Richepin a affublé son talent, laisse, comme ces loups de satin qui tout en déguisant le visage font place au regard, percer le bout de l’oreille de l’artiste, impressionnable à l’excès et très expérimenté. Malheureusement, M. Jean Richepin est de son temps ; il est jeune et veut arriver vite. La vapeur et le télégraphe ont tué la patience : on sait le temps que l’on met à acquérir une réputation, et les peines, et les déboires, et les ennuis que cela donne ; aussi veut-on sauter d’un bond par-dessus et arriver d’emblée au sommet. Ainsi a voulu, ainsi a fait l’auteur de la <hi style="typo_Italique" rend="italic">chanson des Gueux</hi>. Nouvel Alcibiade, - il a du reste la beauté et l’excentricité de l’ancien, - il a coupé gravement la queue de son chien. Nous ne nous en plaindrons pas. Il a sonné une telle fanfare, qu’il a bien fallu, même aux indifférents et aux niais, regarder et entendre. On s’est retourné aux éclats de cette musique endiablée, et on a considéré l’instrumentiste. Cette attention semblait lassée ; la justice s’en mêle et va de nouveau prêter une nouvelle actualité au poète : tant mieux !</p>
+          <p style="txt_Normal">Son volume est plein de choses, plein d’idées. Choses et idées qui pour n’être pas exprimées dans une forme achevée – la forme que nous aimons et recherchons – n’en sont pas moins dites dans un style parfois original et étincelant. Certes, nous admettons volontiers que le poète fait les vers et le grammairien les règles d’après les vers du poète, mais nous ne sommes pas, à ce point, partisans de ces heurts de mots, de ces phrases sans tournures et prétentieuses dans leur débraillé, de ces ruptures perpétuelles avec les pauvres règles prosodiques, - surtout quand elles n’ont pour but que d’éviter le travail. Nous devons, cependant, le reconnaître. La vie déborde tellement de ces chansons des gueux, que nous nous laissons avec plaisir emporter avec elles. Il y a si peu de livres faisant vivant une vie qui a été réellement vécue, si peu de livres de bonne foi !</p>
+          <p style="txt_Normal">Tous les gueux modernes ont leur portrait dans cette galerie ; ils y sont tous, avec leurs têtes, leurs attitudes et leurs loques. Nous trouvons même que certains d’entre eux sont trop pris sur le réel. Il est des choses qu’il faut savoir et vouloir gazer.</p>
+          <p style="txt_Normal">Parmi les petits poèmes qui attirent et retiennent l’attention, il faut placer au premier rang : <hi style="typo_Italique" rend="italic">Les Petiots, l’enfant de Bohême</hi> ; et dans un genre plus tempéré et aussi plus réellement poétique : <hi style="typo_Italique" rend="italic">les Plaintes du bois, Vieille statue, l’Epitaphe pour un lièvre</hi>, et <hi style="typo_Italique" rend="italic">le Bouc aux enfants</hi>, dont voici la fin qui est exquise :</p>
+          <quote rend="quotation" style="txt_Citation">On entend dans le bois, de plus en plus lointains</quote>
+          <quote rend="quotation" style="txt_Citation">Les voix, les cris peureux, les rires argentins ;</quote>
+          <p style="txt_Normal">{30}</p>
+          <quote rend="quotation" style="txt_Citation">Et l’on voit, quand ils vont passer sous une branche,</quote>
+          <quote rend="quotation" style="txt_Citation">Vers la tête du bouc leur tête qui se penche,</quote>
+          <quote rend="quotation" style="txt_Citation">Tandis que sous leurs coups et sans presser le pas,</quote>
+          <quote rend="quotation" style="txt_Citation">Lui, va tout doucement pour qu’ils ne tombent pas.</quote>
+          <p style="txt_Normal">Ne dirait-on pas un morceau détaché des <hi style="typo_Italique" rend="italic">Contemplations ?</hi> – <hi style="typo_Italique" rend="italic">Les Oiseaux de passage</hi> sont une pièce bien lancée, bien campée sur ses stances, et tout à fait dans le genre romantique pur : Petrus Borel l’eût enviée. A côté, un sentimentalisme viril et à bon escient émane du <hi style="typo_Italique" rend="italic">Grand-père sans enfants</hi>. La note intime et émue y est touchée, sans affectation et très juste. – Tout cela peut bien faire passer sur les grosses verrues du volume.</p>
+          <p style="txt_Normal">La partie qui a soulevé le plus de colères est celle qui s’intitule : Gueux de Paris, et qui est dédiée à Raoul Ponchon, un poète aussi – nous dit-on- et un gueux, celui-là, si l’on en croit la légende, mais de qui on semble jouer abusivement, depuis quelques temps. C’est, cependant, dans cette partie que nous voyons cette fantaisie élégiaque que M. Jean Richepin appelle <hi style="typo_Italique" rend="italic">Variations de printemps sur l’orgue de Barbarie</hi>, et qui a pour pendant des <hi style="typo_Italique" rend="italic">Variations d’automne</hi>. Là aussi est <hi style="typo_Italique" rend="italic">la petite qui tousse</hi> :</p>
+          <quote rend="quotation" style="txt_Citation">La pauvre enfant ! regardez.</quote>
+          <quote rend="quotation" style="txt_Citation">La toux, par coups saccadés</quote>
+          <quote rend="quotation" style="txt_Citation">La secoue</quote>
+          <quote rend="quotation" style="txt_Citation">Et la bise qui la mord</quote>
+          <quote rend="quotation" style="txt_Citation">Met les roses de la mort</quote>
+          <quote rend="quotation" style="txt_Citation">Sur sa joue.</quote>
+          <quote rend="quotation" style="txt_Citation">Elle épousera, ce soir,</quote>
+          <quote rend="quotation" style="txt_Citation">Sans bouquets, sans encensoir.</quote>
+          <quote rend="quotation" style="txt_Citation">Sans musiques,</quote>
+          <quote rend="quotation" style="txt_Citation">Plus tôt qu’on n’aurait pensé,</quote>
+          <quote rend="quotation" style="txt_Citation">L’hiver, ce vieux fiancé</quote>
+          <quote rend="quotation" style="txt_Citation">Des phtysiques !...</quote>
+          <p style="txt_Normal">Hélas ! Pourquoi l’auteur de <hi style="typo_Italique" rend="italic">la Fin des Gueux</hi>, de <hi style="typo_Italique" rend="italic">Polichinelle</hi>, des stances à <hi style="typo_Italique" rend="italic">Frédérick Lemaître</hi>, de <hi style="typo_Italique" rend="italic">Cimetière intime</hi>, dont nous détachons ces strophes :</p>
+          <quote rend="quotation" style="txt_Citation">Et tous les soirs lorsque vient l’heure</quote>
+          <quote rend="quotation" style="txt_Citation">Où loin du monde, je suis seul,</quote>
+          <quote rend="quotation" style="txt_Citation">J’ouvre chaque bière et je pleure</quote>
+          <quote rend="quotation" style="txt_Citation">En déployant chaque linceul.</quote>
+          <quote rend="quotation" style="txt_Citation">Quand j’ai fini, d’une main lente,</quote>
+          <quote rend="quotation" style="txt_Citation">Je clos mon cœur, morne cité,</quote>
+          <quote rend="quotation" style="txt_Citation">Cimetière, cité dolente,</quote>
+          <quote rend="quotation" style="txt_Citation">Où pas un n’est ressuscité !...</quote>
+          <p style="txt_Normal">Pourquoi M. Jean Richepin a-t-il écrit des vers orduriers comme la Marseillaise des benoits ? pourquoi s’est-il cru obligé de nous apprendre qu’il possède à merveille l’argot des forçats, des pensionnaires – et des pensionnés – des maisons publiques ? A quoi bon ? Croit-il que son originalité en est plus éclatante et son mérite plus franc à nos yeux ? Pourquoi des polissonneries comme fils de fille ? Cette dernière pièce a, du moins, le mérite d’être écrite en français. – Pourquoi, enfin et surtout, a-t-il voulu {31} marcher dans les bottes que son confrère et ami, M. Maurice Bouchor, avait si merveilleusement étrenné dans ses <hi style="typo_Italique" rend="italic">Chansons joyeuses</hi>. M. Bouchor avait une vivacité d’allures et une verve de gaîté que n’a pu trouver M. Jean Richepin. Ce dernier fait l’effet d’un homme à jeun qui se prétendrait gris : il n’a pu être communicatif, la pire chose qui dût lui advenir. Il s’est trompé ; ses chansons bachiques sentent trop l’incubation.</p>
+          <p style="txt_Normal">Que Richepin suive à la lettre les conseils que Son Expérience donne à Sa Jeunesse Maurice Bouchor, qu’il aille bien haut, bien loin !</p>
+          <quote rend="quotation" style="txt_Citation">Là-bas, c’est le pays de l’étrange et du rêve,</quote>
+          <quote rend="quotation" style="txt_Citation">C’est l’horizon perdu par de là les sommets,</quote>
+          <quote rend="quotation" style="txt_Citation">C’est le bleu paradis, c’est la lointaine grève</quote>
+          <quote rend="quotation" style="txt_Citation">Où votre espoir banal n’abordera jamais !</quote>
+          <p style="txt_Normal">Qu’en attendant, il se roule dans toutes les fanges, qu’il ait toutes les ivresses à cuver, même celle de la popularité – le petit bleu de la gloire ; - mais qu’il se dépêche de se débarbouiller dans l’aurore et de se sécher dans le soleil. <hi style="typo_Italique" rend="italic">Amen.</hi>
+						</p>
+          <p style="txt_Normal">Edmond Péradon</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876_62</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">17/09/1876</term>
+          <term type="title">L’homme du jour – M. Jean Richepin</term>
+          <term type="author">P[aul] B[ourget] « L’homme du jour – M. Jean Richepin »</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Eclipse</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">P[aul] B[ourget] « L’homme du jour – M. Jean Richepin », <hi style="typo_Italique" rend="italic">L’Eclipse,</hi>
+							<hi style="typo_Italique" rend="italic">revue comique illustrée</hi>, 17 septembre 1876 p.89-90.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">L'auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> est pour le moment en prison. Il purge la condamnation qui lui a été infligée pour avoir outragé les bonnes mœurs dans six passages de son livre. C'est évidemment ce qu'a voulu exprimer André Gill, en lui donnant cet air farouche. Il a fait le portrait du condamné plutôt que celui du poëte. A l'état libre, M. Jean Richepin n'a point une mine si rébarbative ; la bouche est moins torve, le nez moins sauvage. L’œil moins, féroce, la chevelure moins broussailleuse. Un critique de la <hi style="typo_Italique" rend="italic">Liberté</hi>, parlant de lui dans <hi style="typo_Italique" rend="italic">Hommes et Choses</hi>, lui prête un regard doux et une barbe de jeune prêtre d'Eleusis. Il ressemble beaucoup au Garacalla du musée des Antiques. C'est un homme de vingt-six ans environ, solidement construit, bien planté sur ses jambes, les extrémités fines et les muscles forts, les épaules<lb/>larges, et Aurélien Scholl l'a rangé avec raison dans <hi style="typo_Italique" rend="italic">l’Académie des Hercules</hi>. Le <hi style="typo_Italique" rend="italic">Roi des Gueux</hi> ne porte guère l'uniforme de ses sujets. Il n'a ni souliers percés, ni culotte à jour, ni pourpoint de truand. Au contraire, il est vêtu avec une certaine élégance. Sans tirer l'œil, sa toilette témoigne d'un dandysme moderne et sobre. Ce <hi style="typo_Italique" rend="italic">maitre-gueux</hi> des <hi style="typo_Italique" rend="italic">traine-cul-les-houssettes</hi> est un homme du monde.</p>
+          <p style="txt_Normal">Toutefois, il a connu la misère et les durs moments. Ancien élève de l'Ecole normale, ayant renoncé à l'Université pour courtiser la Muse, il a plus d'une fois diné d'un sonnet et déjeuné d'une ballade. Pendant quatre ou cinq ans il a fait le terrible métier, qui consiste à vendre au rabais du grec, du latin, de la philosophie, et tout ce qu'il faut pour faire des bacheliers. Ce n'est donc pas, malgré ses airs d'aujourd'hui, un gueux absolument d'imagination. Tout en livrant le combat delà vie, M. Jean Richepin faisait son œuvre. Il passe pour paresseux, ce qui ne l'empêche pas d'avoir en portefeuille plus d'un livre. C'est ainsi qu'il va publier successive- ment : un volume de Nouvelles, intitulé <hi style="typo_Italique" rend="italic">Les Morts bizarres</hi> ; un second recueil de vers appelé <hi style="typo_Italique" rend="italic">Les Caresses</hi>, et un roman, <hi style="typo_Italique" rend="italic">André Fairdolle</hi>. Nous souhaitons que ces coups rapides sur le tam-tam de la publicité aient le même retentissement que la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>-, en effet, est une des œuvres qui ont fait le plus de bruit cette année. Elle a fait même tant de bruit que la justice s'en est émue, ce qui a valu à l'auteur son logement à Sainte-Pélagie. La presse tout entière s'est occupée de ce vigoureux début. Les critiques n'ont pas manqué. On a reproché au poëte sa brutalité, ses mots crus, son cynisme, son débraillé voulu. M. Pierre Véron, dans le Charivari, a même été jusqu'à dire que ce livre était une mauvaise action. Mais en somme, tout le monde a reconnu la puissance et l'originalité de l'œuvre. Les journaux les plus opposés, le <hi style="typo_Italique" rend="italic">XIX</hi>
+							<hi style="typo_Exposant_Italic" rend="italic sup">e</hi>
+							<hi style="typo_Italique" rend="italic"> Siècle</hi> et la Gazette de France, l’<hi style="typo_Italique" rend="italic">Événement </hi>et le <hi style="typo_Italique" rend="italic">Gaulois</hi>, ont rendu hommage au talent nouveau. Victor Hugo a protesté, dans une lettre adressée à M. Jean Richepin, contre les poursuites de la justice ; et Louis Veuillot a dit, en parlant du poëte poursuivi : « Il a le cuivre, il retentira. » Peut-être a-t-il trop le cuivre ; peut-être se complaît-il plus qu'il ne faut dans les peintures violentes, dans les accords bruyants. Si j'avais un conseil à donner à M. Jean Richepin, je lui dirais, maintenant qu'il a fait son entrée en poussant une note vibrante, de ne point répéter cette note. Il ne faut pas qu'il s'attarde dans le réalisme à outrance. En attendant ses nouvelles œuvres, nous allons avoir bientôt la seconde édition de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, L'édition sera émondée. On n'y trouvera plus {90} les six passages incriminés. Mais qu'on se rassure ! Cette suppression n'enlèvera pas au livre sa physionomie. Les lecteurs n'y perdront rien, et je crois même que M. Jean Richepin y gagnera. A sa place, j'aurais retranché de moi-même toutes les choses trop crues. Il est vrai que c'eût été une grosse besogne ; car, malgré les ratures de la justice, il en reste encore beaucoup dans le volume. M. Jean Richepin est aujourd'hui un des principaux collaborateurs de la <hi style="typo_Italique" rend="italic">Tribune.</hi>
+						</p>
+          <p style="txt_Normal">P.B.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
