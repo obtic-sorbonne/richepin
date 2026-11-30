@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Richepin | 1872</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1872-07-24</term>
+        <term type="title">Les Étapes d’un réfractaire, Jules Vallès, par Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Corsaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Les Étapes d’un réfractaire,
+                            Jules Vallès, par Jean Richepin », <hi style="typo_Italique" rend="italic">Le Corsaire, </hi>24 juillet 1872 p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            Site RetroNews.</p>
+          <p style="txt_Normal">On se rappelle que la censure avait frappé
+                            d’interdiction le portrait de <hi style="typo_Italique" rend="italic">
+                            Vallès</hi>, fait par André Gill, et qui devait se trouver en tête des <hi style="typo_Italique" rend="italic">Etapes d’un Réfractaire</hi>.</p>
+          <p style="txt_Normal">Les démarches inutiles de l’auteur et de l’éditeur
+                            pour faire lever cette interdiction ont longtemps retardé la publication
+                            de cette curieuse et remarquable brochure.</p>
+          <p style="txt_Normal">Nous sommes heureux d’annoncer qu’elle est enfin parue
+                            et mise en vente.</p>
+          <p style="txt_Normal">Inutile d’ajouter que nous la recommandons chaudement
+                            à nos lecteurs.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
