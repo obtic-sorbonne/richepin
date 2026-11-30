@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1873</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1873-08-12</term>
+        <term type="title">Les Théâtres</term>
+        <term type="author">Emile Marsy</term>
+        <term type="publisher">Le Rappel</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Emile Marsy, « Les Théâtres », <hi style="typo_Italique" rend="italic">Le Rappel</hi>, 12 août 1873,
+                            p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            Site RetroNews.</p>
+          <p style="txt_Normal">Il commence à y avoir du monde aux représentations des
+                            acteurs anglais. Après <hi style="typo_Italique" rend="italic">Hamlet</hi>,
+                            ils ont joué <hi style="typo_Italique" rend="italic">Othello. </hi>« Fleur
+                            sur fleur ! » dit Gertrude ; on peut dire : Chef-d’œuvre sur
+                            chef-d’œuvre ! Quel prodigieux drame que cet <hi style="typo_Italique" rend="italic">Othello</hi>, que cette jalousie versée goutte à
+                            goutte comme un poison ! Quelques verres de vin grisent Cassio jusqu’à
+                            en faire une belle brute ; la jalousie qu’Iago fait boire au More le
+                            grise bien plus terriblement et fait de lui une bête bien autrement
+                            féroce. Et quelle pitié quand il étouffe Desdemona ! Quelle scène, ce
+                            meurtre abominable d’une innocente où l’on ne sait qui l’on plait le
+                            plus, la victime ou le bourreau !</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Hier soir, au théâtre de la Tour-d’Auvergne, il y a eu
+                            une soirée intéressante. On jouait trois pièces nouvelles, dont la
+                            nouveauté n’était pas le seul intérêt. L’originalité de la
+                            représentation était que les pièces étaient jouées par les auteurs en
+                            personne ! </p>
+          <p style="txt_Normal">On a commencé par une vive et alerte comédie de M.
+                            Paul Arène, le <hi style="typo_Italique" rend="italic">Mariage aux
+                            lanternes</hi>. Puis ç’a été le tour d’un drame terriblement tragique,
+                            l’<hi style="typo_Italique" rend="italic">Étoile</hi>, un père forcé de
+                            rendre un enfant à une femme qu’il exècre et qui aime mieux le
+                            poignarder ; auteurs : MM. Gill et Richepin. On a fini par une saynette
+                            espagnole, la <hi style="typo_Italique" rend="italic">Ronde de nuit</hi>,
+                            un mélange d’alguazils, de guitares et d’amoureux, au milieu desquels se
+                            démène un tuteur astronome qui n’a qu’une ambition : marier sa pupille
+                            au plus vite, et retourner à ses astrolabes.</p>
+          <p style="txt_Normal">L’auteur de la <hi style="typo_Italique" rend="italic">Ronde
+                            de nuit</hi> étant notre ami et collaborateur Ernest d’Hervilly, on
+                            pourrait nous soupçonner de partialité, si nous disions ce que nous
+                            pensons de sa piécette. Nous la laisserons donc se louer elle-même, ce
+                            dont elle s’acquittera très bien, comme vous pourrez en juger par ces
+                            vers où un alguazil-mayor déplore l’ordre moral qui règne dans Séville :</p>
+          <quote rend="quotation" style="txt_Citation">Pas une infraction aux lois !
+                            C'est désolant ! </quote>
+          <quote rend="quotation" style="txt_Citation">Où donc est mon gibier
+                            ordinaire : galant, </quote>
+          <quote rend="quotation" style="txt_Citation">Poète, spadassin, ivrogne,
+                            tire-laine, </quote>
+          <quote rend="quotation" style="txt_Citation">Ces chats gris de la nuit dont
+                            ma Séville est pleine ? </quote>
+          <quote rend="quotation" style="txt_Citation">Tout est calme. Tout dort. — Je
+                            suis très étonné. </quote>
+          <quote rend="quotation" style="txt_Citation">Que les temps sont changés !...
+                            — Le couvre-feu sonné, </quote>
+          <quote rend="quotation" style="txt_Citation">L'obscurité, jadis, apportait
+                            la discorde. </quote>
+          <quote rend="quotation" style="txt_Citation">Ce n'étaient que rapière et
+                            qu'échelles de corde ! </quote>
+          <quote rend="quotation" style="txt_Citation">Ça, compagnons, je suis très
+                            étonné. — </quote>
+          <quote rend="quotation" style="txt_Citation">(Il contemple le ciel.) </quote>
+          <quote rend="quotation" style="txt_Citation">Le ciel Est pourtant d'un
+                            sinistre aimable. — Est-ce qu'au miel </quote>
+          <quote rend="quotation" style="txt_Citation">Du prochain les frelons, à deux
+                            pieds et sans ailes. </quote>
+          <quote rend="quotation" style="txt_Citation">N'oseraient plus goûter ? — Le
+                            cœur des demoiselles </quote>
+          <quote rend="quotation" style="txt_Citation">N'est-il plus de jaloux brutaux
+                            environné ? </quote>
+          <quote rend="quotation" style="txt_Citation">Tout est calme. Tout dort. Je
+                            suis très étonné. </quote>
+          <quote rend="quotation" style="txt_Citation">Les galères du Roi pourrissent
+                            dans les rades : </quote>
+          <quote rend="quotation" style="txt_Citation">Elles manquent de bras ! —
+                            Qu'est ceci, camarades ? </quote>
+          <quote rend="quotation" style="txt_Citation">N'avons-nous plus le flair ? Ah
+                            ! le noble métier </quote>
+          <quote rend="quotation" style="txt_Citation">D'alguazil ne va plus. Il est
+                            vrai, le quartier </quote>
+          <quote rend="quotation" style="txt_Citation">Est pauvre : en douze jours ne
+                            pas faire une prise 1 </quote>
+          <quote rend="quotation" style="txt_Citation">(Tombant des nues.) </quote>
+          <quote rend="quotation" style="txt_Citation">Cette sécurité redouble ma
+                            surprise. </quote>
+          <quote rend="quotation" style="txt_Citation">(Après un silence.) </quote>
+          <quote rend="quotation" style="txt_Citation">Mais il faut des délits à
+                            l'alguazil-mayor. </quote>
+          <quote rend="quotation" style="txt_Citation">Comme il faut au moulin des
+                            sacs de froment ; or, </quote>
+          <quote rend="quotation" style="txt_Citation">(A ses alguazils.) </quote>
+          <quote rend="quotation" style="txt_Citation">Amis qui m'écoutez, gens
+                            d'esprit, gens capables, </quote>
+          <quote rend="quotation" style="txt_Citation">O mailles du filet pêcher les
+                            coupables. </quote>
+          <quote rend="quotation" style="txt_Citation">Suivez-moi ! — Mosca veut,
+                            avant qu'il soit demain, </quote>
+          <quote rend="quotation" style="txt_Citation">Saisir un criminel quelconque
+                            de sa main ! </quote>
+          <p style="txt_Normal">Les auteurs-acteurs ont été gracieusement et
+                            excellement aidés par Mmes Wilson, Saint-Martin, Rehn et Henriot.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

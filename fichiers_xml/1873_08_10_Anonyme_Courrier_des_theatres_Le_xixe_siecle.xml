@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1873</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1873-08-10</term>
+        <term type="title">Courrier des théâtres</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le xixe siècle</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Courrier des théâtres », <hi style="typo_Italique" rend="italic">Le </hi><hi style="typo_" rend=" small-caps italic">xix</hi><hi style="typo_Exposant_Italic" rend="italic sup">e</hi><hi style="typo_Italique" rend="italic">
+                            siècle</hi>, 10 août 1873, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            Site RetroNews.</p>
+          <p style="txt_Normal"> Ce soir, au théâtre de la Tour-d'Auvergne, aura lieu
+                            la représentation fantaisiste dont nous avons déjà parlé.</p>
+          <p style="txt_Normal"> Les répétitions se sont continuées toute la semaine
+                            et les artistes (qui sont des auteurs) ont déployé un zèle dont maints
+                            directeurs seraient jaloux.</p>
+          <p style="txt_Normal">    Dire que les vers des trois pièces sont de MM.
+                            D'Hervilly, Gill, Richepin, Paul Arène, etc, c'est assurer d'avance à
+                            cette curieuse soirée un charmant succès.</p>
+          <p style="txt_Normal">    Il n'y aura que des invités.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

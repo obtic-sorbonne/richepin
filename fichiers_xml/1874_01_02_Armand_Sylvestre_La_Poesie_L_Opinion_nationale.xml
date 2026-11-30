@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1874</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1874-01-02</term>
+        <term type="title">La Poésie</term>
+        <term type="author">Armand Sylvestre</term>
+        <term type="publisher">L’Opinion nationale</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Armand Sylvestre, « La Poésie », <hi style="typo_Italique" rend="italic">L’Opinion nationale</hi>, 2
+                            janvier 1874, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            Site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Citons, parmi les meilleurs volumes parus pendant
+                            cette période, les <hi style="typo_Italique" rend="italic">Filles de
+                            marbre</hi>, de M. Albert Mérat, recueil d’impressions toutes chaudes du
+                            soleil d'Italie, et son adieu, dont les meilleures pièces ont un peu du
+                            charme de l’<hi style="typo_Italique" rend="italic">Intermezzo</hi>
+                            d’Henri Heine ; le Coffret à Santal, de M. Charles Cross, plein d’une
+                            recherche curieuse et heureuse souvent ; les Poèmes parisiens, de M.
+                            Delthill ; <hi style="typo_Italique" rend="italic">Jeff Afalgar</hi>,
+                            une fantaisie charmante de M. Ernest d Hervilly ; deux petites comédies
+                            amusantes en vers, le Mascarille, de M. Jean Aicard, le <hi style="typo_Italique" rend="italic">Vidame</hi>, de M. Pradel ; une
+                            plus grave et où les beaux vers abondent, <hi style="typo_Italique" rend="italic">l’Etoile</hi>, de MM. André Gill et Richepin ; et ne
+                            quittons pas le passage Choiseul, cette avenue du nouveau Parnasse, sans
+                            avoir mentionné la réimpression des poésies d’Emile Deschamps.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

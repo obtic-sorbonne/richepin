@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">Richepin | 1872</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1872-05-19</term>
+        <term type="title">Les Étapes d’un Réfractaire, Jules Vallès, PAR JEAN RICHEPIN</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Corsaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Les Étapes d’un Réfractaire,
+                            Jules Vallès, PAR JEAN RICHEPIN », <hi style="typo_Italique" rend="italic">Le Corsaire</hi>, 19 mai 1872, p. 4. </head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            Site RetroNews.</p>
+          <p style="txt_Normal">Nos lecteurs n’ont sans doute, pas oublié les
+                            feuilletons si intéressants que notre collaborateur Jean Richepin
+                            consacrait, l’an dernier dans la <hi style="typo_Italique" rend="italic">
+                            Vérité</hi>, aux Réfractaires et à Jules Vallès.</p>
+          <p style="txt_Normal">L’accueil fait par le public et la presse à cette
+                            étude décidèrent l’auteur à en faire un livre. Il a donc réuni des faits
+                            nouveaux et des observations plus curieuses. Il a ajouté certaines
+                            réflexions, et surtout une conclusion, qu’il eût été impossible, au
+                            lendemain de la commune, de faire entendre à la bourgeoisie affolée de
+                            peur et avide de répression.</p>
+          <p style="txt_Normal">C’est donc maintenant une œuvre à la fois complète et
+                            nouvelle. Plus que jamais on peut dire du livre ce qu’écrivait un
+                            journal à propos des feuilletons : « C’est amusant comme un roman, et
+                            c’est instructif comme un chapitre de morale. »</p>
+          <p style="txt_Normal">Un vif attrait ajouté au volume, est le portrait de
+                            Vallès, gravé à l’eau-forte par le célèbre et populaire André Gill.</p>
+          <p style="txt_Normal">C’est la semaine prochaine, que les éditeurs Lacroix,
+                            Verbœchoven et C<hi style="typo_Exposant" rend="sup">e</hi>, mettront en
+                            vente</p>
+          <p style="txt_Normal" rend="ad_localcentreitalique">Les Étapes d'un
+                            Réfractaire,</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Par Jean Richepin.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

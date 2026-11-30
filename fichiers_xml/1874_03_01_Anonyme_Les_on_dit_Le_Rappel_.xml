@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1874</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">DATE_INCONNUE</term>
+        <term type="title">Les on-dit</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Rappel, 1er mars 1874, p. 2.</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Les on-dit », <hi style="typo_Italique" rend="italic">Le Rappel</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mars 1874, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            Site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin nous demande l’insertion de la lettre
+                            suivante, qu’il adresse au <hi style="typo_Italique" rend="italic">Bien
+                            Public</hi> en réponse à un article contre l’excellente et littéraire
+                            revue la <hi style="typo_Italique" rend="italic">Renaissance.</hi></p>
+          <p style="txt_Normal">Paris, 27 février 1874.</p>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Valère</hi>
+                            qui fait les yeux doux à la cassette du <hi style="typo_Italique" rend="italic">Bien Public</hi> est étonné que nous ayons un
+                            rédacteur en chef, des bureaux, une administration et de l’enthousiasme.
+                            Il traite la <hi style="typo_Italique" rend="italic">Renaissance</hi>
+                            comme une de ces feuilles mort-nées que fane un mois d’existence au
+                            quartier latin, et dans lesquelles il a jeté un peu de la gourme qui lui
+                            reste encore. Il nous permettra de lui répondre en deux mots.</p>
+          <p style="txt_Normal">Oui, la <hi style="typo_Italique" rend="italic">
+                            Renaissance</hi> a une administration et une rédaction. La rédaction est
+                            même payée, chose devenue assez rare dans certain journal à grand format
+                            et petites idées que Valère doit bien connaître.</p>
+          <p style="txt_Normal">Non, la <hi style="typo_Italique" rend="italic">
+                            Renaissance </hi>n’est pas un journal de collégiens, car ces collégiens
+                            s’appellent Victor Hugo, Michelet, Sainte-Beuve, Théophile Gautier,
+                            Auguste Vacquerie, Leconte de Lisle, Banville, Coppée, A. Daudet,
+                            Monselet, Champfleury, Zola, André Lefèvre, Ph. Burty, etc.</p>
+          <p style="txt_Normal">Aussi a-t-elle des lecteurs. Et si on enlevait à la
+                            liste d’abonnés du <hi style="typo_Italique" rend="italic">Bien Public</hi>
+                            les invités obligés de cet organe officieux, il en resterait environ
+                            dix-huit, tandis que la <hi style="typo_Italique" rend="italic">
+                            Renaissance </hi>en compte quelques-uns de plus.</p>
+          <p style="txt_Normal">Que <hi style="typo_Italique" rend="italic">Valère</hi>
+                            nous épargne donc ses bons conseils, dont nous le remercions toutefois,
+                            car nous ne voulons pas être en reste de politesse avec lui, et la <hi style="typo_Italique" rend="italic">Renaissance </hi>est assez riche
+                            pour boire à la santé du <hi style="typo_Italique" rend="italic">Bien
+                            Public</hi>.</p>
+          <p style="txt_Normal">Jean Richepin</p>
+          <p style="txt_Normal">Rédacteur de la <hi style="typo_Italique" rend="italic">Renaissance.</hi></p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

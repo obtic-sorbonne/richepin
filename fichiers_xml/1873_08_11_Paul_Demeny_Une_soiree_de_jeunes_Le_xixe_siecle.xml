@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1873</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1873-08-11</term>
+        <term type="title">Une soirée de jeunes</term>
+        <term type="author">Paul Demeny</term>
+        <term type="publisher">Le xixe siècle</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Paul Demeny, « Une soirée de jeunes » <hi style="typo_Italique" rend="italic">Le </hi><hi style="typo_" rend=" small-caps italic">xix</hi><hi style="typo_Exposant_Italic" rend="italic sup">e</hi><hi style="typo_Italique" rend="italic">
+                            siècle</hi>, 11 août 1873, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            Site RetroNews.</p>
+          <p style="txt_Normal">Nous sortons du théâtre de la Tour d'Auvergne.
+                            Chambrée complète de journalistes, d'artistes, de littérateurs ; tout le
+                            Parnasse est sur le pont. Quelques jolies femmes et des mines souriantes
+                            du haut en bas de cette salle de jeunes.</p>
+          <p style="txt_Normal">C'est une tentative très-nouvelle et très
+                            piquante : les auteurs eux-mêmes jouant leurs pièces et disant leurs
+                            vers, parfois avec maladresse, mais toujours avec conviction. Cela fait
+                            du bien, pour peu qu'on soit jeune, de se sentir dans cette atmosphère
+                            généreuse et vivifiante d'où sortiront peut-être des célébrités ; pour
+                            le moment les auteurs-acteurs ont des jeunes gens de talent, et les
+                            braves qu'on leur a prodigués étaient chauds et sincères.</p>
+          <p style="txt_Normal">Plusieurs critiques avaient tenu à assister à ces
+                            trois premières. Nous avons remarqué dans la salle : MM. de La
+                            Pommeraye, Claretie, Monselet, de la Rounat, Hosteil ; puis l'éditeur
+                            Lemerre, le Dieu des jeunes poètes, MM. Blum, Moreau-Sainti, Asseline,
+                            Mounet-Sully et Prudhon de la Comédie-Française, François, de l’Odéon,
+                            Camille Pelletan, le sculpteur Préault, Guyot, Gill, Ducros
+                            l'improvisateur, Touroude, Silvestre, Mérat, etc. Un joli prologue de M.
+                            Richepin a été dit avec art par M. Millainvoy. </p>
+          <p style="txt_Normal">La petite comédie, le <hi style="typo_Italique" rend="italic">Mariage aux lanternes</hi>, de Paul Arène, est vif,
+                            joyeux ; les vers sont troussés galamment et sont bien modernes. Le
+                            jeune poète s'est déjà fait applaudir à l'Odéon.</p>
+          <p style="txt_Normal">Un rôle étourdissant de Polichinelle dit par M.
+                            Richepin a été particulièrement applaudi, quand, le verre en main et
+                            trébuchant, bosse devant, bosse derrière, l'acteur improvisé a chanté ce
+                            délicieux couplet :</p>
+          <quote rend="quotation" style="txt_Citation">Du temps qu’on adorait les
+                            merles,</quote>
+          <quote rend="quotation" style="txt_Citation">Cléopâtre, reine du Nil,</quote>
+          <quote rend="quotation" style="txt_Citation">Dans le vin grec jetait des
+                            perles</quote>
+          <quote rend="quotation" style="txt_Citation">Grosses comme des grains de
+                            mil ;</quote>
+          <quote rend="quotation" style="txt_Citation">Or, je fais, moi, Polichinelle,</quote>
+          <quote rend="quotation" style="txt_Citation">Autrement qu’elle :</quote>
+          <quote rend="quotation" style="txt_Citation">En fait de perles j’aime mieux</quote>
+          <quote rend="quotation" style="txt_Citation">Boire les larmes de ma belle</quote>
+          <quote rend="quotation" style="txt_Citation">Dans un grand verre de vin
+                            vieux</quote>
+          <p style="txt_Normal">Il y a bien eu quelques lanternes brûlées, mais bah !
+                            puisque c’était dans le titre ! … </p>
+          <p style="txt_Normal">Nous passons alors au sinistre : c'est un drame, un
+                            vrai drame shakespearien de MM. Gill et Richepin, intitulé l’<hi style="typo_Italique" rend="italic">Étoile.</hi></p>
+          <p style="txt_Normal">Un fou, une femme coupable qui revient au foyer et
+                            réclame son enfant.</p>
+          <p style="txt_Normal">L'enfant est adoré du père ; il exècre la femme qui
+                            l'a trompé, et il le poignarde avant de le lui rendre.</p>
+          <p style="txt_Normal">Des vers splendides, et pleins ont excité les bravos
+                            de toute la salle. M. Richepin se multipliant a remporté dans le rôle du
+                            fou un succès d'acteur.</p>
+          <p style="txt_Normal">Des notes vigoureuses et des gestes à la Mounet-Sully,
+                            lequel fronçait les lèvres comme d'ordinaire</p>
+          <p style="txt_Normal">Il est trop tard pour porter un jugement sur le
+                            drame : M. de la Rounat le fera mieux que moi et plus à loisir. Les
+                            situations sont fortes ; il y a évidemment des longueurs, mais beaucoup
+                            d'originalité et de savoir-faire : les auteurs sont loin d’être les
+                            premiers venus, et on ne saurait trop encourager ces tentatives
+                            littéraires où les jeunes forgent des armes comme on en fait dans les
+                            salles d'escrime avant de se risquer sur le terrain.</p>
+          <p style="txt_Normal">La soirée s'est terminée par une fantaisie espagnole
+                            de M. d’Hervilly, la <hi style="typo_Italique" rend="italic">Ronde de
+                            nuit</hi>, pétillante d'esprit et pleine de grâce poétique. Le charmant
+                            poète et quel acteur !</p>
+          <p style="txt_Normal">PAUL DEMENY.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

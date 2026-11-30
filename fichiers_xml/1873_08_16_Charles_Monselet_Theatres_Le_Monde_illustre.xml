@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1873</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1873-08-16</term>
+        <term type="title">Théâtres</term>
+        <term type="author">Charles Monselet</term>
+        <term type="publisher">Le Monde illustré</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Charles Monselet, « Théâtres », <hi style="typo_Italique" rend="italic">Le Monde illustré</hi>, 16 août
+                            1873, p. 110.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            Site RetroNews.</p>
+          <p style="txt_Normal">LA TOUR-D’AUVERGNE : <hi style="typo_Italique" rend="italic">Le Duel aux lanternes, </hi>comédie en un acte et en
+                            vers, par M. Paul Arène ; <hi style="typo_Italique" rend="italic">
+                            l’Etoile</hi>, drame en un acte et en vers, par MM. André Gill et Jean
+                            Richepin ; la <hi style="typo_Italique" rend="italic">Ronde de nuit</hi>,
+                            fantaisie espagnole en un acte et en vers, par M. Ernest d’Hervilly –
+                            CIRQUE DES CHAMPS ELYSEES : Exercices de Mlle Chiarini – La préface de
+                            Thérèse Raquin</p>
+          <p style="txt_Normal">C’est à l’extrémité de Paris, au bas du coteau de
+                            Montmartre, dans le petit théâtre de la rue de la Tour-d’Auvergne enfin,
+                            que, par ce temps de disette dramatique, je suis obligé aujourd’hui
+                            d’aller chercher les premières représentations. Encore pour cela me
+                            faut-il presque violer le huis-clos d’un spectacle d’amateurs, - car ce
+                            sont des amateurs, des hommes de lettres, s’il vous plait, qui
+                            interprétaient l’autre soir les trois ouvrages dont les titres sont
+                            inscrits en tête de cette chronique. Ils se sont tirés à leur gloire de
+                            cette tentative. Comédies inédites et comédiens anonymes ont obtenu le
+                            plus franc succès.</p>
+          <p style="txt_Normal">On avait déjà le <hi style="typo_Italique" rend="italic">Mariage aux lanternes </hi>d’Offenbach ; on a
+                            maintenant le <hi style="typo_Italique" rend="italic">Duel aux lanternes</hi>,
+                            de M. Paul Arène, lanternes de couleur, duel pittoresque, arrangé comme
+                            la plupart des duels d’aujourd’hui où il n’y a ni mort ni blessés. Du
+                            choc des épées, il ne jaillit que des strophes charmantes ; le tube
+                            effilé des pistolets ne laisse échapper, au lieu de balles, que
+                            d’aimables rimes. Je m’en voudrais de ne pas ramasser quelques-uns de
+                            ces jolis projectiles pour les offrir au lecteur. Voici un couplet qui
+                            respire le plus pur enthousiasme bachique :</p>
+          <quote rend="quotation" style="txt_Citation">
+                            Quel vin ! Vit-on jamais escarboucle pareille ?</quote>
+          <quote rend="quotation" style="txt_Citation">
+                            C’est bien simple : Un rayon flâne dans une treille<lb/>
+                            Et se cache entre les grappes, comme un lézard ;<lb/>
+                            Un brave vigneron passe là, par hasard,</quote>
+          <quote rend="quotation" style="txt_Citation">
+                            Sans y songer ; du bout de sa serpe il attrape<lb/>
+                            Le rayon, et le coupe ensemble avec la grappe.<lb/>
+                            Au panier ! au panier !… L’homme verse le tout,<lb/>
+                            Raisins mûrs et rayons, dans la cuve qui bout.<lb/>
+                            Rayons et raisins mûrs se mêlent dans la cuve,<lb/>
+                            La cuve qu’on emplit fume comme un Vésuve,<lb/>
+                            Et voilà la raison qui fait que nous voyons<lb/>
+                            Ce diable de vin vieux toujours plein de rayons !</quote>
+          <p style="txt_Normal">L’<hi style="typo_Italique" rend="italic">Etoile</hi>,
+                            de MM. André Gill et Richepin, contraste violemment avec cette
+                            gaieté-là. Toutes les atrocités imaginables sont réunies dans ce petit
+                            drame, où un père, fou lyrique, égorge son enfant avec délices. Je suis
+                            encore de ceux qui discutent sur le choix d’un sujet et qui ne se le
+                            laissent pas imposer. C’est dire que l’<hi style="typo_Italique" rend="italic">Etoile</hi> ne m’a charmé qu’à demi, malgré tout le
+                            talent et toute l’énergie qui y éclatent. – Un des auteurs a joué le
+                            principal rôle avec une puissance et une science qui l’égalent aux
+                            meilleurs artistes. Pourquoi M. Jean Richepin n’aborderait-il pas
+                            bravement le théâtre ? C’est une carrière plus en honneur que jamais.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
