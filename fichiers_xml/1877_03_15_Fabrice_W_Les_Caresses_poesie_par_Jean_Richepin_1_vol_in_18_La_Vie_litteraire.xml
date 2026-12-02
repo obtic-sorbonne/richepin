@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1877</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1877-03-15</term>
+        <term type="title">Les Caresses, poésie par Jean Richepin ; 1 vol. in -18</term>
+        <term type="author">Fabrice. W.</term>
+        <term type="publisher">La Vie littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Fabrice. W., « Les Caresses, poésie par
+                            Jean Richepin ; 1 vol. <hi style="typo_Italique" rend="italic">in</hi>
+                            -18 », <hi style="typo_Italique" rend="italic">La Vie littéraire</hi>,
+                            15 mars 1877, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">Nous en avons été convaincu dès l’apparition du
+                            premier livre de M. Richepin : il y a deux hommes en lui : 1° Le poète
+                            de tempérament et d’instinct en même temps, savant en l’art des vers,
+                            d’un talent souple et varié ; 2° l'homme possédé du désir irrésistible
+                            de faire naître un grand brouhaha autour de ses productions. Cet homo
+                            duplex, nous le retrouvons dans les Caresses. Le sujet du livre, c’est
+                            l'amour : espoirs, désirs, bonheurs, jouissances, triomphes ; puis
+                            jalousies, désillusions, désespoirs, malédictions, regrets, enfin
+                            apaisements, consolations dans le souvenir des jours roses. A chaque
+                            saison, Floréal, Thermidor, Brumaire, nivôse, correspond une des phases
+                            amoureuses sus-indiquées. Notre cadre étroit nous interdit absolument
+                            l’analyse et la critique développée de ces pièces si nombreuses et si
+                            variées. Il faudrait nous arrêter d’abord aux <hi style="typo_Italique" rend="italic">sept Sonnets</hi>, <hi style="typo_Italique" rend="italic">grec</hi>, <hi style="typo_Italique" rend="italic">
+                            romain</hi>, <hi style="typo_Italique" rend="italic">moyen-âge</hi>, <hi style="typo_Italique" rend="italic">renaissance</hi>, <hi style="typo_Italique" rend="italic">Watteau</hi>, <hi style="typo_Italique" rend="italic">romantique</hi> <hi style="typo_Italique" rend="italic">et</hi> <hi style="typo_Italique" rend="italic">moderne</hi>. Le sonnet grec a nos préférences. Il
+                            nous parait impossible, techniquement, de faire mieux. <hi style="typo_Italique" rend="italic">La noce féerique</hi>, <hi style="typo_Italique" rend="italic">Le bateau rose</hi>. <hi style="typo_Italique" rend="italic">Le galant jardinie</hi>r, sont
+                            de jolies divagations d’amoureux. <hi style="typo_Italique" rend="italic">Le goinfre d’amour</hi>, qui est dans les meilleures
+                            cordes de l’auteur, est une chose presque parfaite. Malheureusement
+                            quand nous arrivons aux jalousies, aux fureurs, nous ne pouvons plus
+                            guère admirer. Lorsque le poète parle de ses yeux de cuivre, il nous
+                            fait vaguement penser à un Othello de baraque à la foire aux jambons, et
+                            dans Les poisons inutiles nous sentons qu’il cherche l’horrible, mais
+                            nous trouvons qu’il rencontre l’écœurant et le ridicule. L’apaisement,
+                            la consolation dans les souvenirs heureux, nous rendent les jolies
+                            pièces délicates et artistement travaillées.</p>
+          <p style="txt_Normal">On pourrait nous accuser d’être encore trop resté sous
+                            l’impression du premier volume de M. Richepin et de hasarder un reproche
+                            que ne mérite pas son nouveau livre. C’est pourquoi nous citons les
+                            fragments suivants </p>
+          <p style="txt_Normal">L’AMOUR MALSAIN</p>
+          <quote rend="quotation" style="txt_Citation">Non, nous ne savons plus aimer
+                            comme nos pères. </quote>
+          <quote rend="quotation" style="txt_Citation">Ils aimaient en lapins, nous
+                            aimons en vipères. </quote>
+          <quote rend="quotation" style="txt_Citation">Ils avaient l’amour calme et
+                            faisaient des enfants, </quote>
+          <quote rend="quotation" style="txt_Citation">Nous, nos plaisirs fiévreux ont
+                            des nœuds étouffants. </quote>
+          <quote rend="quotation" style="txt_Citation">Notre bonheur n'est point le
+                            fade cataplasme, </quote>
+          <quote rend="quotation" style="txt_Citation">C’est le vésicatoire aigu qui
+                            donne un spasme.</quote>
+          <quote rend="quotation" style="txt_Citation">Nous cherchons le poison subtil
+                            et l’art nouveau </quote>
+          <quote rend="quotation" style="txt_Citation">Qui vous crispent les sens, les
+                            nerfs et le cerveau. </quote>
+          <quote rend="quotation" style="txt_Citation">Nous sommes dégoûtés de
+                            l’épouse placide, </quote>
+          <quote rend="quotation" style="txt_Citation">Dont le baiser n’est pas
+                            rongeant comme un acide. </quote>
+          <quote rend="quotation" style="txt_Citation">Vos amours, ô bourgeois, sont
+                            des fromages mous ; </quote>
+          <quote rend="quotation" style="txt_Citation">Le nôtre, un océan d’alcool
+                            plein de remous. </quote>
+          <p style="txt_Normal">Excusez-nous de ne point citer toute la pièce.
+                            L’espace nous fait défaut.</p>
+          <p style="txt_Normal">FABRICE W.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

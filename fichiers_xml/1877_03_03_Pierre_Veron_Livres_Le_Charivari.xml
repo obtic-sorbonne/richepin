@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1877</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1877-03-03</term>
+        <term type="title">Livres</term>
+        <term type="author">Pierre Veron</term>
+        <term type="publisher">Le Charivari</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pierre Veron, « Livres », <hi style="typo_Italique" rend="italic">Le Charivari</hi>, 3 mars 1877,
+                            p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">C’est l’heure où la librairie parisienne reprend toute
+                            son activité. </p>
+          <p style="txt_Normal">Il y a la pousse des livres comme il y a la pousse des
+                            feuilles.</p>
+          <p style="txt_Normal">Commençons par la poésie.</p>
+          <p style="txt_Normal">Une forte réclame célèbre depuis une quinzaine de
+                            jours la gloire de M. Richepin, <hi style="typo_Italique" rend="italic">qui
+                            s’est placé au premier rang parmi les poètes modernes.</hi> On ne se dit
+                            pas de ces choses-là à soi-même</p>
+          <p style="txt_Normal">Mais il serait injuste de rendre l’auteur responsable
+                            de ces excès de zèle. Prenons donc ses vers comme ils sont, sans nous
+                            soucier des coups de grosse caisse qui les précèdent.</p>
+          <p style="txt_Normal">M. Richepin s’est fait naguère une notoriété de
+                            mauvais aloi en publiant cette <hi style="typo_Italique" rend="italic">Chanson
+                            des gueux</hi> dont il n’y a plus à parler, puisque la police
+                            correctionnelle est maladroitement intervenue, là où le bon goût devait
+                            seul faire justice.</p>
+          <p style="txt_Normal">Le poète de la <hi style="typo_Italique" rend="italic">Chanson
+                            des gueux</hi> traitait le public à coups de triques, Aussi, quel
+                            étonnement en lisant le titre de son nouveau volume, les <hi style="typo_Italique" rend="italic">Caresses</hi>. </p>
+          <p style="txt_Normal">Mais il ne faudrait pas s’y méprendre. Ces caresses-là
+                            mordent et rugissent. Ne pas s’attendre, sur la foi de l’étiquette,</p>
+          <p style="txt_Normal">A de petits vers doux et langoureux.</p>
+          <p style="txt_Normal">Telles pièces, par exemple : <hi style="typo_Italique" rend="italic">A Corps perdu,</hi> le <hi style="typo_Italique" rend="italic">Goinfre d’amour</hi>, ou la <hi style="typo_Italique" rend="italic">Salive de tes baisers sent la dragées (sic)</hi>,
+                            tient plutôt encore du hoquet que du soupir. Et l’on retrouve
+                            malheureusement çà et là l’intention d’épater le bourgeois, intention
+                            qui exclut toute sincérité dans l’accent.</p>
+          <p style="txt_Normal">C’est le grand défaut de M. Richepin. La pose ! Ah !
+                            s’il voulait être simple ! Ah ! s’il ne préméditait pas ses violences à
+                            froid ! Ah ! s’il ne cherchait pas à être le Clodoche de la poésie !</p>
+          <p style="txt_Normal">Cela viendra, n’en doutez pas. Cela a commencé déjà à
+                            venir dans certaines pièces des <hi style="typo_Italique" rend="italic">
+                            Caresses.</hi></p>
+          <p style="txt_Normal">Car ce n’est pas un médiocre que cet attroupeur de
+                            badauds ! Car il a le souffle, il a l’adresse de la forme, il a même le
+                            charme et la pensée quand il veut… ou quand il peut.</p>
+          <p style="txt_Normal">Voilà que la première partie de son programme est
+                            réalisée. Il est connu. Cela ne suffira pas, j’en suis convaincu, à son
+                            ambition intime. Faire un rassemblement, la belle affaire ! La première
+                            virago venue qui se fait casser des pavés sur le ventre obtient le même
+                            résultat tout de suite.</p>
+          <p style="txt_Normal">La muse de M. Richepin ne saurait se contenter d’être
+                            cette virago-là. Quand on peut voler, il est impossible qu’on s’obstine
+                            à patauger.</p>
+          <p style="txt_Normal">Il y a dans les <hi style="typo_Italique" rend="italic">Caresses</hi> de vrais beaux vers. Il y en aura encore
+                            davantage dans le prochain volume. A mesure que le limon déposera, les
+                            paillettes d’or apparaîtront.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1875</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1875-03-14</term>
+        <term type="title">Conférences</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Globe</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Conférences », <hi style="typo_Italique" rend="italic">Le Globe</hi>, 14 mars 1875,
+                            p. 12.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            Site RetroNews.</p>
+          <p style="txt_Normal">Conférences, 39, boulevard des Capucines, à 8 h. 1/2
+                            du soir. — Dimanche 14 mars, M. Jean Richepin : <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>. —
+                            Lundi 15 mars, M. Henri de la Pommeraye : La Semaine dramatique, 16e
+                            feuilleton parlé. — Mardi 16 mars, M. Charles Monselet : Rétif de la
+                            Bretonne, analyse du <hi style="typo_Italique" rend="italic">Paysan
+                            perverti</hi>. — Mercredi 17 mars, M. H. Ghavée : Le Spiritisme et la
+                            Psychologie expérimentale. — Jeudi 18 mars, M. Henri de la
+                            Pommeraye : Etude sur <hi style="typo_Italique" rend="italic">l’Aventure
+                            d’une Ame en peine</hi>, roman historique de M. Gilbert-Augustin
+                            Thierry. — Vendredi 19 mars, M. Jules Arboux : Lamennais,</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

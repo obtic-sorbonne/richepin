@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1876-02-19</term>
+        <term type="title">Courrier des théâtres</term>
+        <term type="author">Angus</term>
+        <term type="publisher">La Presse</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Angus, « Courrier des théâtres », <hi style="typo_Italique" rend="italic">La Presse</hi>, 19 février 1876,
+                            p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves
+                            Jacq.</p>
+          <p style="txt_Normal">M. Villiers de l’Isle-Adam consent à laisser à
+                            l’Ambigu son drame couronné le <hi style="typo_Italique" rend="italic">Nouveau
+                            Monde</hi>.</p>
+          <p style="txt_Normal">Directeur et auteur se sont fait des concessions
+                            mutuelles.</p>
+          <p style="txt_Normal">M. de l’Isle-Adam n’accorde que la moitié des coupures
+                            demandées. Le traité conclu, la pièce a été immédiatement distribuée
+                            comme il suit :</p>
+          <p style="txt_Normal">Lord Cécil, MM. Gerbert</p>
+          <p style="txt_Normal">Stéphen, Richepin</p>
+          <p style="txt_Normal">Washington, Arondel</p>
+          <p style="txt_Normal">Franklin, Fleury</p>
+          <p style="txt_Normal">Vaudreuil, Borjat</p>
+          <p style="txt_Normal">Bab, Courtès</p>
+          <p style="txt_Normal">Orso, Libert</p>
+          <p style="txt_Normal">Tom Burnett, Seiglet</p>
+          <p style="txt_Normal">Hélène, Mme Schmidt</p>
+          <p style="txt_Normal">Edith,Mayer</p>
+          <p style="txt_Normal">Marie,Morand</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

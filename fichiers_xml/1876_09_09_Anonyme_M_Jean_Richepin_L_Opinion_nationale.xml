@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1876-09-09</term>
+        <term type="title">M. Jean Richepin…</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">L’Opinion nationale</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « M. Jean Richepin… », <hi style="typo_Italique" rend="italic">L’Opinion nationale</hi>, 9
+                            septembre 1876, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin, de la <hi style="typo_Italique" rend="italic">Tribune</hi>, nous répond aujourd’hui par un argument
+                            qu’il croit sans réplique : « Où sont, dit-il, les familles nombreuses ?
+                            Dans le peuple. Donc, etc... »</p>
+          <p style="txt_Normal">Le qu’il y a de certain, ce que prouvent les chiffres,
+                            c’est que, si les paysans avaient seulement, en moyenne, quatre enfants,
+                            la question de la population ne se poserait même pas devant l’opinion
+                            publique.</p>
+          <p style="txt_Normal">Que M. Richepin se renseigne ; il verra que dans les
+                            régions particulièrement signalées par M. Léonce de Lavergne, en
+                            Normandie, en Bourgogne, etc., il n’y a guère plus de deux ou trois
+                            enfants par famille de paysans.</p>
+          <p style="txt_Normal">A moins que M. Richepin ne veuille mettre les paysans
+                            en dehors du peuple, il se verra donc forcé de reconnaître que notre
+                            thèse est absolument juste.</p>
+          <p style="txt_Normal">Cela posé, nous ne voulons pas prolonger indéfiniment
+                            une discussion désormais sans objet.</p>
+          <p style="txt_Normal">Quant aux critiques que M. Jean Richepin dirige contre
+                            notre style, nous tâcherons d’en faire notre profit, et nous
+                            reconnaîtrons par un bon conseil le service qu’il veut bien nous rendre.</p>
+          <p style="txt_Normal">En parlant au hasard de questions qu'il ne connaît
+                            pas, M. Jean Richepin est déjà assez amusant. Quand il saura ce qu’il
+                            dit, il sera irrésistible.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

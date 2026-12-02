@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1876-07-17</term>
+        <term type="title">Informations</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le xixe siècle</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Informations », <hi style="typo_Italique" rend="italic">Le </hi><hi style="typo_" rend=" small-caps italic">xix</hi><hi style="typo_Exposant_Italic" rend="italic sup">e</hi><hi style="typo_Italique" rend="italic">
+                            siècle</hi>, 17 juillet 1876, p. 2.</head>
+          <p style="txt_Normal">Nous avons annoncé les poursuites dirigées contre M.
+                            Richepin, l’auteur de la <hi style="typo_Italique" rend="italic">Chanson
+                            des Gueux</hi>, MM. Richepin, Debons, imprimeur, et Decoux [sic],
+                            éditeur, ont comparu aujourd’hui sous la prévention d’outrage aux bonnes
+                            mœurs. M. Richepin a été condamné à un mois de prison et 500 fr.
+                            d’amende, MM. Decoux et Debons à 500 fr. d’amende chacun.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

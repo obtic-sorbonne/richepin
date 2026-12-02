@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1876-06-08</term>
+        <term type="title">Causerie parisienne</term>
+        <term type="author">Jean De Nivelle</term>
+        <term type="publisher">Le Soleil</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean De Nivelle, « Causerie parisienne », <hi style="typo_Italique" rend="italic">Le Soleil</hi>, 8 juin 1876,
+                            p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">P. S. — J’ai reçu, à propos de ma dernière causerie,
+                            une lettre de M. Jean Richepin, me demandant une rectification que
+                            j’insère bien volontiers. L’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> réclame contre Toulouse et
+                            Carcassonne que je lui ai attribués comme lieux probables de naissance.
+                            M. Jean Richepin, né à Médéah (Algérie), est Parisien depuis l’âge de
+                            quatre mois et déclare qu’après avoir fait ses études dans un lycée, il
+                            fut élève de l'Ecole normale supérieure. Tant pis ! car alors on ne
+                            s’explique pas qu’un jeune auteur de talent et de savoir, comme M.
+                            Richepin, ait pu s’oublier jusqu’au point de fournir, par une production
+                            malencontreuse, des armes terribles aux adversaires de l’Université en
+                            général, et de l’Ecole normale en particulier. </p>
+          <p style="txt_Normal">J. DE N.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

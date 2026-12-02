@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1877</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1877-03-04</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">Robert Briquet</term>
+        <term type="publisher">Le Tintamarre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Robert Briquet, « Jean Richepin », <hi style="typo_Italique" rend="italic">Le Tintamarre</hi>, 4 mars 1877,
+                            p. 6.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">Après la <hi style="typo_Italique" rend="italic">Chanson
+                            des Gueux</hi> et ses âpres hardiesses de réalisme, voici un nouveau
+                            volume de poésies, non moins hardies, mais plus tendres. Cette fois, le
+                            poète des <hi style="typo_Italique" rend="italic">Bains à quatre sous</hi>
+                            chante l'amour comme il le comprend : chaud, ardent et souvent terrible.</p>
+          <p style="txt_Normal">(Que l'on en Juge par ce préambule expressif de son
+                            livre)</p>
+          <p style="txt_Normal">DÉCLARATION</p>
+          <p style="txt_Normal">L’amour que je sens, l’amour qui me cuit,</p>
+          <p style="txt_Normal">Ce n’est pas l’amour chaste et platonique,</p>
+          <p style="txt_Normal">Sorbet à la neige avec un biscuit ;</p>
+          <p style="txt_Normal">C’est l’amour de chair, c’est un plat tonique.</p>
+          <p style="txt_Normal">Ce n’est pas l’amour des blondins pâlots</p>
+          <p style="txt_Normal">Dont le rêve flotte au ciel des estampes.</p>
+          <p style="txt_Normal">C’est l’amour qui rit parmi des sanglots</p>
+          <p style="txt_Normal">Et frappe à coups drus l’enclume des tempes.</p>
+          <p style="txt_Normal">C’est l’amour brûlant comme un feu grégeois.</p>
+          <p style="txt_Normal">C’est l’amour féroce et l’amour solide.</p>
+          <p style="txt_Normal">Surtout ce n’est pas l’amour des bourgeois.</p>
+          <p style="txt_Normal">Amour de bourgeois, jardin d’invalide !</p>
+          <p style="txt_Normal">Ce n’est pas non plus l’amour de roman,</p>
+          <p style="txt_Normal">Faux, prétentieux, avec une glose</p>
+          <p style="txt_Normal">De si, de pourquoi, de mais, de comment.</p>
+          <p style="txt_Normal">C’est l’amour tout simple et pas autre chose.</p>
+          <p style="txt_Normal">C’est l’amour vivant. C’est l’amour humain.</p>
+          <p style="txt_Normal">Je serai sincère et tu seras folle,</p>
+          <p style="txt_Normal">Mon cœur sur ton cœur, ma main dans ta main.</p>
+          <p style="txt_Normal">Et cela vaut mieux que leur faribole !</p>
+          <p style="txt_Normal">C’est l’amour puissant. C’est l’amour vermeil.</p>
+          <p style="txt_Normal">Je serai le flot, tu seras la dune.</p>
+          <p style="txt_Normal">Tu seras la terre, et moi le soleil.</p>
+          <p style="txt_Normal">Et cela vaut mieux que leur clair de lune !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

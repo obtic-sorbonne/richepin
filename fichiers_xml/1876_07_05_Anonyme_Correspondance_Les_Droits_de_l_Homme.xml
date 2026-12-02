@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1876-07-05</term>
+        <term type="title">Correspondance</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Les Droits de l’Homme</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Correspondance », <hi style="typo_Italique" rend="italic">Les Droits de l’Homme</hi>, 5
+                            juillet 1876, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">Nous avons annoncé hier que nous rendrions compte de
+                            la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, de M.
+                            Jean Richepin, livre saisi et poursuivi.</p>
+          <p style="txt_Normal">En présence d’un parquet qui, loin d’être frotté,
+                            frotte les <hi style="typo_Italique" rend="italic">Droits de l’Homme</hi>
+                            jusqu’au derme, nous croyons devoir ajourner notre appréciation d’un
+                            volume en vers, dans la crainte fort justifiée de nous voir poursuivis
+                            pour un simple aperçu bibliographique.</p>
+          <p style="txt_Normal">Toutefois, nous consulterons des légistes aux cheveux
+                            blancs et au crâne dénudé, puis après avoir compulsé des textes,
+                            farfouillé tous les codes connus et inconnus, nous espérons pouvoir
+                            publier notre compte rendu.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Les Droits de
+                            l’Homme</hi> adressent à l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> leurs compliments de
+                            condoléance en tant que victime du parquet.</p>
+          <p style="txt_Normal">Comme poète, ils le jugeront.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

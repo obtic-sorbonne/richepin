@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1875</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1875-12-19</term>
+        <term type="title">« Une soirée au Tintamarre</term>
+        <term type="author">Robert Briquet</term>
+        <term type="publisher">Le Tintamarre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Robert Briquet, « Une soirée au
+                            Tintamarre, <hi style="typo_Italique" rend="italic">Le Tintamarre</hi>,
+                            19 décembre 1875, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            Site RetroNews.</p>
+          <p style="txt_Normal">Mardi dernier, la longue file des abonnés qui se
+                            pressait au guichet d'Ernest (rien d'Ernesto Rossi) était toute surprise
+                            de se voir, à quatre heures précises — heure réglementaire de la
+                            fermeture de nos bureaux — coupée net au ras de la porte, comme la queue
+                            d'un simple enterrement civil par un préfet à poigne.</p>
+          <p style="txt_Normal">Quel événement pouvait donc motiver cette rigueur
+                            excessive ?</p>
+          <p style="txt_Normal">Pourquoi tant de seize francs refusés avec ce mépris ?</p>
+          <p style="txt_Normal">C'étaient tout simplement les tapissiers du futur
+                            sénat (un sénateur par jour) qui prenaient possession en toute hâte du
+                            local du Tintamarre, afin de le métamorphoser pour la grande réception
+                            de gala du soir.</p>
+          <p style="txt_Normal">Nous renonçons à décrire les merveilles qui furent
+                            exécutées en moins de cinq heures par ces vaillants artistes du
+                            baldaquin et de la torsade.</p>
+          <p style="txt_Normal">A neuf heures précises, tout était transformé.</p>
+          <p style="txt_Normal">Et d'une voix de stentor à faire crever de jalousie le
+                            maître des cérémonies de madame la princesse de Ratazzi, renommé
+                            cependant pour son beau creux, un des colleurs de bande du journal qui
+                            se tenait en bas de soie et de l'escalier d'honneur, annonçait les
+                            invités.</p>
+          <p style="txt_Normal">Mais quittons ce ton sérieux.</p>
+          <p style="txt_Normal">Mardi dernier, donc, notre rédacteur en chef offrait à
+                            nos amis de la presse sa première réunion artistique de la saison.</p>
+          <p style="txt_Normal">Nous serions, bien entendu, gênés pour raconter ici
+                            combien cette fête a été charmante.</p>
+          <p style="txt_Normal">Mais ce que nous avons bien le droit de faire, c'est
+                            de constater avec quelle bonne grâce et quelle cordialité quelques-uns
+                            des plus célèbres artistes parisiens ont organisé, sous forme
+                            d'impromptu, le plus brillant programme qu'il soit possible de rêver.</p>
+          <p style="txt_Normal">Ismaêl a fait entendre les Champs de houblon, nouvelle
+                            composition très-puissante de Louis Blasini, l'auteur de la Valse du
+                            Printemps.</p>
+          <p style="txt_Normal">Le maître avait aussi amené deux de ses meilleurs
+                            élèves : Mlle Desgremont, qui a interprété la susdite Valse du Printemps
+                            avec une voix superbe ; et M. Queulain, une jeune basse chantante, qui
+                            s'est fait applaudir dans l'air, très peu commode, du Philtre.</p>
+          <p style="txt_Normal">Puis est venu Coquelin cadet, qui a égrené à profusion
+                            son répertoire fantaisiste qu'il compose avec tant de goût. Citons entre
+                            autres le Vieil habit, de Richepin, une petite merveille.</p>
+          <p style="txt_Normal">Le joyeux Fadinard du Chapeau de paille d'Italie a
+                            ensuite joué avec la charmante et spirituelle Mademoiselle Bianca de la
+                            Comédie-Française : <hi style="typo_Italique" rend="italic">En wagon</hi>,
+                            de Verconsin.</p>
+          <p style="txt_Normal">Le grand air de <hi style="typo_Italique" rend="italic">Don Carlos</hi>, interprété par M. Boudouresque de
+                            l'Opéra, le formidable Bertram d'un avenir très -prochain, a commencé à
+                            compromettre sérieusement la solidité de l'immeuble où perche le
+                            Tintamarre.</p>
+          <p style="txt_Normal">Au bruit de ces terribles détonations de la clef de
+                            fa, les locataires des étages inférieurs ont mis le nez à leurs
+                            fenêtres, effarés par un mouvement de trépidation inquiétant.</p>
+          <p style="txt_Normal">Ce que voyant, Hamlet-Lassalle a, pour les calmer un
+                            instant, fait entendre quelques-unes des douces mélodies de Gounod,
+                            qu'il aime beaucoup, et qu'il chante comme il les aime.</p>
+          <p style="txt_Normal">Primavère et l’Extase ont en même temps charmé
+                            l'assistance et rassuré les locataires mitoyens qui sont allés se
+                            coucher à peu près tranquillisés.</p>
+          <p style="txt_Normal">Garcin, de l'Opéra, est venu avec son violon et sa
+                            délicieuse fantaisie sur Faust, enchanter l'auditoire. Après
+                            Boudouresque, Lassalle et Garcin. Après la trombe, la brise douce et
+                            légère.</p>
+          <p style="txt_Normal">Mais hélas !... ce n'était là pour nos infortunés
+                            voisins qu'un instant de répit.</p>
+          <p style="txt_Normal">Lassalle, Salomon et Boudouresque viennent se ranger
+                            silencieusement au piano, à côté de l'infatigable Blasini</p>
+          <p style="txt_Normal">Tout à coup on entend cette interjection terrible : «
+                            Tu n'étais pas seul en ces lieux !»</p>
+          <p style="txt_Normal">C'est le grand trio de Guillaume Tell qui éclate !</p>
+          <p style="txt_Normal">Depuis longtemps, on le sait, cette remarquable page
+                            n'avait réuni à l'Opéra trois interprètes aussi complets.</p>
+          <p style="txt_Normal">Que l'on juge de l'effet qu'ils peuvent produire dans
+                            un salon de… petit Journal.</p>
+          <p style="txt_Normal">Au fameux : <hi style="typo_Italique" rend="italic">Ou
+                            l'indépendance ou la</hi> <hi style="typo_Italique" rend="italic">mort</hi>
+                             <hi style="typo_Italique" rend="italic">!</hi>... les tentures sont
+                            arrachées, les porcelaines brisées, les bronzes tordus, les vitres
+                            cassées, les invités culbutés, les cloisons lézardées.</p>
+          <p style="txt_Normal">Par dessous les portes la bourrasque s'engouffre dans
+                            l'escalier, enlève les paillassons et les cordons de sonnettes de tous
+                            les étages, et les précipite en tas sur la chaussée du boulevard de
+                            Strasbourg.</p>
+          <p style="txt_Normal">Louis Ulbach lui-même, qui montait à ce moment, est
+                            renversé.</p>
+          <p style="txt_Normal">Les voisins, réveillés en sursaut, se lèvent en
+                            chemise, et croyant à un cataclysme, jettent à la hâte par les fenêtres
+                            tout ce qu'ils ont de plus précieux.</p>
+          <p style="txt_Normal">Heureusement !... L’idée ne vient à aucun d'eux d'y
+                            jeter sa femme ni sa belle-mère.</p>
+          <p style="txt_Normal">Enfin le trio s'achève au milieu de l'enthousiasme des
+                            invités. La panique extérieure cesse.</p>
+          <p style="txt_Normal">Et M. Thiéron et Bruet, deux charmants artistes
+                            attachés à l'Eldorado, viennent terminer la soirée (quatre heures du
+                            matin) l'un avec la romance de Martha dite avec beaucoup de sentiment,
+                            l'autre avec de douces tyroliennes pleines de charme.</p>
+          <p style="txt_Normal">Nous avons gardé pour la fin le plaisir de mentionner
+                            un des incidents les plus intéressants de cette soirée, aussi solennelle
+                            qu'intime.</p>
+          <p style="txt_Normal">Mademoiselle Julia Hisson s'est fait entendre dans le
+                            magnifique grand air de la Reine de Saba.</p>
+          <p style="txt_Normal">Jamais la superbe Sélika que nous connaissons tous ne
+                            s'était montrée plus belle et plus dramatique. Jamais cette voix
+                            étonnante n'avait retenti plus pure et plus puissante.</p>
+          <p style="txt_Normal">Eloignée du théâtre depuis quelque temps, — trop
+                            longtemps, — mademoiselle Julia Hisson vient de contracter, là devant
+                            nos amis de la presse, qui ne manqueront pas de le crier sur les toits,
+                            un engagement auquel il lui sera difficile d'échapper plus longtemps.</p>
+          <p style="txt_Normal">Nous sommes certainement partisans, au Tintamarre, de
+                            la liberté individuelle ; mais il est des cas où nous comprenons presque
+                            qu'on la viole.</p>
+          <p style="txt_Normal">Et si nous étions au pouvoir, nous rendrions un décret
+                            condamnant mademoiselle Julia Hisson à mort si dans les trois mois elle
+                            n'avait pas reparu sur la scène de l'Opéra.</p>
+          <p style="txt_Normal">Ainsi s'est terminée cette soirée qui a un instant
+                            compromis la tranquillité du quartier.</p>
+          <p style="txt_Normal">Au nombre de nos amis, qui s'étaient joints à toute la
+                            rédaction du Tintamarre, bien entendu, citons au hasard MM. Edmond
+                            Magnier, Marc de Montifaut, Raoul Dral et Meyer du Sifflet. Edouard
+                            Lockroy, Ernest d'Hervilly, Richard Leselide, Aurélien Scholl, Bouvier,
+                            le docteur Jobert, Antoine Beaure, Doublemard, Paul Courty, Eugène Paz,
+                            Y von, Louis Ulbach, Lafosse, Renard directeur de l'Eldorado, Richepin
+                            l'acteur, Labbe, etc., etc. Sans oublier Henri Cellot, qui, de la
+                            meilleure grâce du monde a partagé avec Blasini les palmes du martyre de
+                            l'accompagnement forcé gratuit et obligatoire.</p>
+          <p style="txt_Normal">Au moment où nous mettons sous presse, nous recevons
+                            la visite de l'architecte de notre propriétaire, qui nous réclame
+                            250,000 francs de dommages-intérêts pour ébranlement de fondations.</p>
+          <p style="txt_Normal">Nous envoyons la note à Guillaume, Arnold et le père
+                            Walter, qui s'arrangeront avec Rossini comme ils pourront.</p>
+          <p style="txt_Normal">Quant à nous, nous ne nous occupons que d'une chose
+                            depuis mardi : c'est de boucher dans le parquet avec du mastic les trous
+                            que les contre-fa graves de Boudouresque y ont fait, et de secouer les
+                            rideaux pour en faire tomber les sol de poitrine et les naturels aigus
+                            que Lassalle et Salomon y ont logés.</p>
+          <p style="txt_Normal">Nous en avons déjà plein un carton à chapeau.</p>
+          <p style="txt_Normal">Nous vendrons tout cela, un de ces jours, à des
+                            barytons et à des ténors viciés. C'est une fortune en portefeuille.</p>
+          <p style="txt_Normal">ROBERT BRIQUET.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

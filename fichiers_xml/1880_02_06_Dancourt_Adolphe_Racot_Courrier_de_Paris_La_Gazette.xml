@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1880</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1880-02-06</term>
+        <term type="title">Courrier de Paris</term>
+        <term type="author">Dancourt [Adolphe Racot]</term>
+        <term type="publisher">La Gazette</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Dancourt [Adolphe Racot], « Courrier de Paris », <hi style="typo_Italique" rend="italic">La Gazette</hi>, 6 février 1880, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Autre exemple, M. Jean Richepin dont les idées athées et excessives ne m’empêcheront jamais de reconnaître le grand talent d’écrivain, solide et nourri de fortes études, publia il y a trois ans, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Certes il y avait là des appels violents, des tableaux féroces. On saisit le livre, et on ne le rendit qu’après suppression, destruction, de trois ou quatre poëmes particulièrement signalés. Car il s’agissait de vers, remarquez-le. Ce n’était plus de la prose, comme <hi style="typo_Italique" rend="italic">Nana</hi>, de la prose qui s’adresse à tout le monde : il s’agissait de petits poëmes, de vers, c’est-à-dire d’une langue qui écarte et ennuie énormément de gens : qui ne s’adresse qu’à des lettrés. A telles enseignes que le premier jour l’apparition de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, M. Louis Veuillot, dans <hi style="typo_Italique" rend="italic">L’Univers</hi>, tout en signalant les dangereuses tendances du poëte, ne put s’empêcher d’en constater la valeur littéraire. Aujourd’hui il est impossible de se procurer <hi style="typo_Italique" rend="italic">La Chanson des Gueux </hi>dans son intégralité. La justice a prononcé : il faut se contenter de l’édition expurgée.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

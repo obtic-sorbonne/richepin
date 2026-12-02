@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1876-05-20</term>
+        <term type="title">La Journée</term>
+        <term type="author">L’Homme de Quart</term>
+        <term type="publisher">Le Corsaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">L’Homme de Quart, « La Journée », <hi style="typo_Italique" rend="italic">Le Corsaire</hi>, 20 mai 1876,
+                            p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            Site RetroNews.</p>
+          <p style="txt_Normal">Nous recevons les bonnes feuilles de <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi>, par
+                            Jean Richepin. Le volume sera mis en vente demain seulement. Qu’on nous
+                            permette d’en citer une petite pièce dans la note.</p>
+          <quote rend="quotation" style="txt_Citation">LA PÊCHE A LA LIGNE. </quote>
+          <quote rend="quotation" style="txt_Citation">Un chapeau de paille jaune </quote>
+          <quote rend="quotation" style="txt_Citation">Dont les bords n’ont pas
+                            d’ourlet, </quote>
+          <quote rend="quotation" style="txt_Citation">Au bout de la pointe en cône. </quote>
+          <quote rend="quotation" style="txt_Citation">Une plume de poulet.</quote>
+          <quote rend="quotation" style="txt_Citation">Un chapeau de paille encore, </quote>
+          <quote rend="quotation" style="txt_Citation">Un troisième, un autre !</quote>
+          <quote rend="quotation" style="txt_Citation">Ainsi Le rivage se décore </quote>
+          <quote rend="quotation" style="txt_Citation">Du Point-du-Jour à Bercy. </quote>
+          <quote rend="quotation" style="txt_Citation">Sous ces éteignoirs sans nombre </quote>
+          <quote rend="quotation" style="txt_Citation">Rien ne bouge. </quote>
+          <quote rend="quotation" style="txt_Citation">On ne peut voir </quote>
+          <quote rend="quotation" style="txt_Citation">Que les pas lents de leur ombre </quote>
+          <quote rend="quotation" style="txt_Citation">Qui s’allonge avec le soir.</quote>
+          <quote rend="quotation" style="txt_Citation">Pourtant de chaque statue </quote>
+          <quote rend="quotation" style="txt_Citation">Sort un long sceptre en roseau, </quote>
+          <quote rend="quotation" style="txt_Citation">Et ce peuple s’évertue </quote>
+          <quote rend="quotation" style="txt_Citation">A tremper du fil dans l’eau. </quote>
+          <quote rend="quotation" style="txt_Citation">Tout le long de la journée, </quote>
+          <quote rend="quotation" style="txt_Citation">O destin, tu leur promets </quote>
+          <quote rend="quotation" style="txt_Citation">La douce proie ajournée </quote>
+          <quote rend="quotation" style="txt_Citation">Qu’ils n’attraperont jamais. </quote>
+          <quote rend="quotation" style="txt_Citation">Et pas un ne s’en indigne. </quote>
+          <quote rend="quotation" style="txt_Citation">Pas un ne songe à partir ! </quote>
+          <quote rend="quotation" style="txt_Citation">Car le pêcheur à la ligne </quote>
+          <quote rend="quotation" style="txt_Citation">Vit et meurt vierge et martyr.</quote>
+          <quote rend="quotation" style="txt_Citation">L’Homme de Quart.</quote>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

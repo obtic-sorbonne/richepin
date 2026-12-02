@@ -1,0 +1,254 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1876-05-26</term>
+        <term type="title">Courrier de Paris</term>
+        <term type="author">Aurélien Scholl</term>
+        <term type="publisher">L’Événement</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Aurélien Scholl, « Courrier de Paris », <hi style="typo_Italique" rend="italic">L’Événement</hi>, 26 mai 1876,
+                            p. 1.</head>
+          <quote rend="quotation" style="txt_Citation">Ouvrez la porte</quote>
+          <quote rend="quotation" style="txt_Citation">Aux petiots qui ont bien froid.</quote>
+          <quote rend="quotation" style="txt_Citation">Les petiots claquent des dents.</quote>
+          <quote rend="quotation" style="txt_Citation">Ohé ! ils vous écoutent !</quote>
+          <quote rend="quotation" style="txt_Citation">S’il fait chaud là-dedans,</quote>
+          <quote rend="quotation" style="txt_Citation">Bonnes gens,</quote>
+          <quote rend="quotation" style="txt_Citation">Il fait froid sur la route.</quote>
+          <quote rend="quotation" style="txt_Citation">Ouvrez la porte</quote>
+          <quote rend="quotation" style="txt_Citation">Aux petiots qu’ont un briquet.</quote>
+          <quote rend="quotation" style="txt_Citation">Les petiots grincent des dents.</quote>
+          <quote rend="quotation" style="txt_Citation">Ohé ! les durs d’oreille !</quote>
+          <quote rend="quotation" style="txt_Citation">Nous verrons là-dedans,</quote>
+          <quote rend="quotation" style="txt_Citation">Bonnes gens,</quote>
+          <quote rend="quotation" style="txt_Citation">Si le feu vous réveille !</quote>
+          <p style="txt_Normal">Ainsi débute la Chanson des gueux. Les petits
+                            mendiants d’abord ; puis les vieux et les ancêtres.</p>
+          <quote rend="quotation" style="txt_Citation">Le vieux, poilu comme un lapin,</quote>
+          <quote rend="quotation" style="txt_Citation">Qui s’en va mendiant son pain,</quote>
+          <quote rend="quotation" style="txt_Citation">Clopin-clopant, clopant-clopin,</quote>
+          <quote rend="quotation" style="txt_Citation">Où va-t-il ? D’où vient-il ?
+                            Qu’importe !</quote>
+          <quote rend="quotation" style="txt_Citation">Suivant le hasard qui l’emporte</quote>
+          <quote rend="quotation" style="txt_Citation">Il chemine de porte en porte.</quote>
+          <quote rend="quotation" style="txt_Citation">Un pied nu, l’autre sans
+                            soulier,</quote>
+          <quote rend="quotation" style="txt_Citation">Sur son bâton de cornouiller</quote>
+          <quote rend="quotation" style="txt_Citation">Il fait plus de pas qu’un
+                            roulier.</quote>
+          <p style="txt_Normal">La note du jour est complète ; les terrains vagues ;
+                            les larmes d’arsouille ; vieux habits, vieux galons ; la ballade des
+                            loupeurs, les ivres morts, ce sont bien les Occidentales de 1876.</p>
+          <p style="txt_Normal">Le temps est loin où l’on chantait le soleil. C’est
+                            bien sa faute, si on l’oublie ; il n’éclaire et ne chauffe que les
+                            surfaces, et nous allons aujourd’hui au fond des choses.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Louis Veuillot n’a pas encore fait connaître son
+                            sentiment sur les catalogues philosophiques de M. Renan (de l’Institut),
+                            mais il parait étourdi de la <hi style="typo_Italique" rend="italic">Chanson
+                            des Gueux</hi>, du sieur Jean Richepin (de l’Académie des hercules).</p>
+          <p style="txt_Normal">Il y a quelques années, Veuillot, dans la préface de
+                            ses <hi style="typo_Italique" rend="italic">Satires</hi>, morigénait M.
+                            Schérer qui s’était permis de lui faire la leçon.</p>
+          <p style="txt_Normal">« L’erreur de M. Schérer, disait-il, vient de ce qu’il
+                            a appris la langue à Genève... Et jamais il n'obtiendra que j’enfourche
+                            son petit français de manège oui trottine si proprement. Je ne monte
+                            point cette bête honorée ! J’aime mieux me casser le cou sur l’autre. »</p>
+          <p style="txt_Normal">Et il se fâche parce que M. Schérer lui impute des
+                            sentiments atroces, en prétendant que lui, Veuillot, a reproché à un de
+                            ses adversaires de n’avoir qu’un œil.</p>
+          <p style="txt_Normal">Voici le vers : </p>
+          <p style="txt_Normal">Buloz, qui d’un seul œil peut éclairer deux mondes !</p>
+          <p style="txt_Normal">Veuillot rappelle que Polyeucte, qui n’entend
+                            nullement déprécier le visage de Pauline, a pu dire :</p>
+          <p style="txt_Normal">Un bel œil est bien fort !</p>
+          <p style="txt_Normal">Mais qu’est la langue de Schérer à côté de la langue
+                            de Richepin ? Veuillot est terrifié.</p>
+          <p style="txt_Normal">« Défiez-vous de ces <hi style="typo_Italique" rend="italic">Marseillaises</hi> ! » s’écrie-t-il.</p>
+          <p style="txt_Normal">Et il frissonne en songeant à ces <hi style="typo_Italique" rend="italic">petiots qui ont un briquet</hi>
+                            et qui chantent :</p>
+          <quote rend="quotation" style="txt_Citation">Donnez du pain ! Donnez des
+                            sous !</quote>
+          <quote rend="quotation" style="txt_Citation">Car nous sons soûls </quote>
+          <quote rend="quotation" style="txt_Citation">D’aller à pied</quote>
+          <quote rend="quotation" style="txt_Citation">Sans avoir rien dans le gésier.</quote>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">M. Renan s’exprime d’une tout autre manière dans ses <hi style="typo_Italique" rend="italic">Dialogues philosophiques</hi>
+                            entre des députés invalidés qu’il appelle Philalèthe, Euthyphron, Eudoxe
+                            et Théophraste.</p>
+          <p style="txt_Normal">Quoique M. Renan ait divisé son ouvrage <hi style="typo_Italique" rend="italic">en Certitudes, probabilités et
+                            rêves</hi>, le tout me parait tenir du rêve.</p>
+          <p style="txt_Normal">J’ai lu l’ouvrage d’un bout à l’autre et il ne m’a pas
+                            appris grand’chose.</p>
+          <p style="txt_Normal">Philalèthe dit : « Je ne nie pas la prière comme hymne
+                            mystique. Tout acte d’admiration, de joie, d’amour est une prière en ce
+                            sens. Mais la prière intéressée, la prière par laquelle l’être fini
+                            cherche à substituer sa volonté à celle de Vôtre infini, je la rejette
+                            et je la tiens même pour une sorte d’injure faite, innocemment sans
+                            doute, à la Divinité. »</p>
+          <p style="txt_Normal">Et plus loin : « On pourrait faire une expérience...
+                            On composerait, par exemple, deux salles d’enfants atteints de la même
+                            maladie. Aux uns on laisserait des personnes religieuses mettre des
+                            médailles censées miraculeuses, aux autres on ne mettrait rien, et on
+                            verrait si cela produirait une différence appréciable. »</p>
+          <p style="txt_Normal">Est-ce assez enfantin ? L’expérience, hélas ! est
+                            faite depuis longtemps.</p>
+          <p style="txt_Normal">J’aime mieux : « Le grand agent de la marche du monde,
+                            c’est la douleur. »</p>
+          <p style="txt_Normal">« Le bien-être n’engendre que l’inertie ; la gêne est
+                            le principe du mouvement. La pression seule fait monter l’eau... » Et
+                            amène les révolutions ! »</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">M. Renan parait convaincu que la chimie montera un
+                            jour sur le trône. C’est avec la chimie qu’on gouvernera, qu’on
+                            administrera.</p>
+          <p style="txt_Normal">La chimie doit remplacer les rois, les empereurs, les
+                            présidents et le bon Dieu.</p>
+          <p style="txt_Normal">« L’idéal n’est pas encore matériellement réalisé ; il
+                            le sera un jour... L’œuvre universelle de tout ce qui vit est de faire
+                            Dieu parfait. La raison prendra un jour en main l’intendance de ce grand
+                            travail, et, après avoir organisé l’humanité, organisera Dieu. »</p>
+          <p style="txt_Normal">Du moment que cela se passe en douceur, je n’y vois
+                            aucun inconvénient. Et vous ?</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">« L’univers pense et jouit par des millions
+                            d’individus... »</p>
+          <p style="txt_Normal">(Nous sommes donc les bouches d’une extase ?)</p>
+          <p style="txt_Normal">« Le monde n’est qu’une série de sacrifices humains ;
+                            on les adoucirait par la joie et la résignation. »</p>
+          <p style="txt_Normal">La joie ? </p>
+          <p style="txt_Normal">« Les animaux qui servent à la nourriture de l’homme
+                            de génie ou de l’homme de bien devraient être contents, <hi style="typo_Italique" rend="italic">s'ils savaient à quoi ils
+                            servent. </hi>»</p>
+          <p style="txt_Normal">Ils le sauront un jour, monsieur Renan, en vertu de la
+                            progression infinie. S’ils le savaient déjà, le métier de boucher serait
+                            absolument impraticable.</p>
+          <p style="txt_Normal">Voyez-vous un mouton disant : </p>
+          <p style="txt_Normal">« Je ne veux être mangé que par Victor Hugo. Je lui
+                            décerne mes rognons, mes côtelettes et mes gigots. N’allez pas me
+                            détailler au premier venu, ça m’embête. »</p>
+          <p style="txt_Normal">Dans le même ordre d’idées, le bœuf ferait son
+                            testament avant d’être conduit à l’abattoir.</p>
+          <p style="txt_Normal">« Désirant, dirait le pauvre bœuf, être utile jusqu’au
+                            bout à la cause conservatrice, je lègue : mon aloyau à M. Buffet ; mon
+                            rumsteck à M. de Mun ; mes pieds à M. le duc de Broglie ; mes cornes et
+                            ma queue — à qui en voudra. </p>
+          <p style="txt_Normal">Il y aurait je ne sais quoi de touchant dans ce
+                            sacrifice volontaire.</p>
+          <p style="txt_Normal">On s’imagine facilement un cochon qui refuse avec
+                            énergie sa hure et ses boudins à la Gauche républicaine.</p>
+          <p style="txt_Normal">« Être mangé par ces gens-là, jamais ! grogne
+                            l’honorable victime. J’entends régaler de mes jambons des personnes
+                            pieuses et bien pensantes ; d’abord, je ne veux pas être mangé un
+                            vendredi... Je suis superstitieux, je suis sûr que ça me porterait
+                            malheur. »</p>
+          <p style="txt_Normal">Si un veau faisait le récalcitrant, on lui
+                            dirait : Voyons, mon ami, c’est pour une jolie femme !...</p>
+          <p style="txt_Normal">— Est-elle honnête, au moins ? demanderait le veau.</p>
+          <p style="txt_Normal">— tout ce qu’il y a de plus honnête ? — Alors,
+                            allez-y.</p>
+          <p style="txt_Normal">Avant de passer de vie à trépas, le canard choisira
+                            lui-même ses olives et le pigeon ses petits pois.</p>
+          <p style="txt_Normal">Puis chacun d’eux désignera la personne qu’il consent
+                            à nourrir.</p>
+          <p style="txt_Normal">C’est beau, le sacrifice volontaire ! Mais je ne vois
+                            pas que les gueux aient une part suffisante dans l’ouvrage de M. Renan,
+                            où l’on trouve un bétail si distingué.</p>
+          <p style="txt_Normal">Quelle place ferait l’auteur des <hi style="typo_Italique" rend="italic">Dialogues philosophiques</hi> au
+                            cynique personnage que Richepin appelle :</p>
+          <p style="txt_Normal">FILS DE FILLE </p>
+          <quote rend="quotation" style="txt_Citation">Je suis le fis d'une gueuse </quote>
+          <quote rend="quotation" style="txt_Citation">Qui, dans ses désirs fougueuse, </quote>
+          <quote rend="quotation" style="txt_Citation">Comptait ses maris par cents ; </quote>
+          <quote rend="quotation" style="txt_Citation">Si bien que les médisants </quote>
+          <quote rend="quotation" style="txt_Citation">M'appellent nœud de vipères, </quote>
+          <quote rend="quotation" style="txt_Citation">Enfant de trente-six pères, </quote>
+          <quote rend="quotation" style="txt_Citation">Sans compter tous les passants.</quote>
+          <quote rend="quotation" style="txt_Citation">……………………………………</quote>
+          <quote rend="quotation" style="txt_Citation">Moi, depuis, je cours les
+                            villes, </quote>
+          <quote rend="quotation" style="txt_Citation">Tout plein de façons civiles, </quote>
+          <quote rend="quotation" style="txt_Citation">Cherchant mon père avec soin. </quote>
+          <quote rend="quotation" style="txt_Citation">J’ai fouillé partout, bien
+                            loin,</quote>
+          <quote rend="quotation" style="txt_Citation">Et ma foi je désespère </quote>
+          <quote rend="quotation" style="txt_Citation">De jamais trouver ce père... </quote>
+          <quote rend="quotation" style="txt_Citation">Une aiguille dans du foin ! </quote>
+          <quote rend="quotation" style="txt_Citation">En attendant, il faut vivre, </quote>
+          <quote rend="quotation" style="txt_Citation"/>
+          <quote rend="quotation" style="txt_Citation">Et quand on est ivre. </quote>
+          <quote rend="quotation" style="txt_Citation">Donc je vole. C'est charmant ! </quote>
+          <quote rend="quotation" style="txt_Citation">C'est aussi mon droit vraiment
+                            ; </quote>
+          <quote rend="quotation" style="txt_Citation">Car, si je vole à la ronde, </quote>
+          <quote rend="quotation" style="txt_Citation">C’est ce monsieur
+                            Tout-le-monde, </quote>
+          <quote rend="quotation" style="txt_Citation">L'ancien mari de maman. </quote>
+          <p style="txt_Normal">Ainsi s’exprime Jean Richepin. </p>
+          <p style="txt_Normal">Renan ajoute comme conclusion : </p>
+          <p style="txt_Normal">« O Père céleste, j’ignore ce que tu nous réserves... </p>
+          <p style="txt_Normal">« Sois béni pour ton mystère, béni pour t’être caché,
+                            béni pour avoir réservé la pleine liberté de nos cœurs ! »</p>
+          <p style="txt_Normal">Et Veuillot, affilé, s’écrie (voir <hi style="typo_Italique" rend="italic">L’Univers</hi> du mercredi 24
+                            mai) :</p>
+          <p style="txt_Normal">« Zut aux vieux qui parlent sans utilité... Le
+                            briquet, tout est là. Gare à ceux qu’ont un briquet... et sut à Raspail
+                            ! et zut à Victor Hugo ! »</p>
+          <p style="txt_Normal">Aurélien Scholl.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

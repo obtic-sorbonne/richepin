@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1876-09-10</term>
+        <term type="title">Dernières nouvelles</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Progrès de la Somme</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Dernières nouvelles »,<hi style="typo_Italique" rend="italic"> Le Progrès de la Somme</hi>, 10
+                            septembre 1876, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">M. Jean Richepin, condamné à un mois de prison pour sa
+                            « chanson des Gueux », s’est constitué prisonnier ce matin à Ste-Pélagie
+                            où il a retrouvé M. Deville des <hi style="typo_Italique" rend="italic">Droits
+                            de l’homme</hi>, et M. Alfred Taillez, gérant du <hi style="typo_Italique" rend="italic">Bien Public</hi>. Si Ste-Pélagie
+                            n’est pas plus remplie encore, ce n’est pas la faute de <hi style="typo_Italique" rend="italic">L’Univers </hi>et du <hi style="typo_Italique" rend="italic">Français</hi> qui signalent hier
+                            soir au ministre de la justice divers articles de leurs confrères. Ce
+                            n’est pas au ministre, c’est aux républicains que je signale la phrase
+                            suivante que je trouve dans un journal bonapartiste de Toulouse : l’<hi style="typo_Italique" rend="italic">Union méridionale </hi>: « Sous
+                            la République, qui naît toujours en France soit d’un crime comme celle
+                            du 4 Septembre 1870, soit d’un faux comme celle du 25 février 1875. »</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1876-07-14</term>
+        <term type="title">Courrier des théâtres</term>
+        <term type="author">Charles de Lorbac</term>
+        <term type="publisher">Le Bien public</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Charles de Lorbac, « Courrier des
+                            théâtres », <hi style="typo_Italique" rend="italic">Le Bien public</hi>,
+                            14 juillet 1876, p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">Grande soirée littéraire et musicale, hier, chez Mme
+                            de Villars. L’intelligente et gracieuse maîtresse de la maison, M.
+                            Fraizier (de la Porte-Saint-Martin) et l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, ont fort
+                            bien joué une comédie inédite, en un acte et en vers, de M. Jean
+                            Richepin. Titre : <hi style="typo_Italique" rend="italic">la Statue</hi>
+                            (rien de M. Reyer). Le sujet de ce petit acte n’est peut-être pas très
+                            neuf ; mais les vers sont frappés au bon coin, énergiques, harmonieux et
+                            richement rimes. On a Beaucoup applaudi, et ces bravos devaient être
+                            d’autant plus agréables à l’auteur, qu'ils partaient d'un auditoire
+                            d’élite, formé d’artistes et de gens de lettres. Les couplets qui se
+                            chantent dans les coulisses, et qu’on a beaucoup remarqués, sont de la
+                            composition de Mme de Villars. M. Adolphe Nibelle les a accompagnés, et
+                            c'est Mme Lhéritier qui les a chantés, en excellente musicienne, d’une
+                            voix chaude, colorée, sympathique. ‘ Au fait, pourquoi Mme Lhéritier
+                            n’appartient-elle pas à une de nos principales scènes lyriques ? C'est
+                            ce que tout le monde se demandait, après lui avoir entendu chanter d'une
+                            façon remarquable des fragments de Faust, du Prophète et de la Reine de
+                            Saba. </p>
+          <p style="txt_Normal">Charles de Lorbac.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

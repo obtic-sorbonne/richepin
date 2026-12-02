@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1877</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1877-03-11</term>
+        <term type="title">Chronique</term>
+        <term type="author">Paul Demeny</term>
+        <term type="publisher">Le Bien Public</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Paul Demeny, « Chronique », <hi style="typo_Italique" rend="italic">Le Bien Public</hi>, 11 mars
+                            1877, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">En amour comme à table, il y a gourmands et gourmets.</p>
+          <p style="txt_Normal">Je sais bien qu’il est de mise aujourd’hui de railler
+                            Lamartine et Byron, qui sont, prétend-on, de l’école des poitrinaires ;
+                            mais, quoi qu’on fasse pour fonder une société de fonte et de fer,
+                            boulonnée, graissée, agencée à l’instar d’une machine, il y aura encore,
+                            comme on l’a très bien dit, des heures où l’on éprouvera la joie
+                            d’aimer, le bonheur de cueillir les fleurs de la route, toujours
+                            fraîches malgré les escarbilles du coke, et de regarder un pan du ciel,
+                            toujours bleu malgré les fumées des usines.</p>
+          <p style="txt_Normal">Le hasard fait que le même jour, deux livres de poëtes
+                            amis se trouvent côte à côte, sur ma table, l’<hi style="typo_Italique" rend="italic">Exilée</hi>, de François Coppée et les <hi style="typo_Italique" rend="italic">Caresses</hi> de Jean Richepin.
+                            Quelle dissonance ! Un rêveur, un nuageux, un sentimental et un
+                            matérialiste, un réaliste, un brutal.</p>
+          <p style="txt_Normal">Le parallèle est piquant à faire et je veux le tenter.</p>
+          <p style="txt_Normal">Tous deux sont jeunes : Coppée a déjà donné sa note ;
+                            il a un nom dans les lettres et tout son tort c’est d’avoir débuté par
+                            un petit chef-d’œuvre, goûté des délicats, le <hi style="typo_Italique" rend="italic">Passant</hi>. Richepin, un vieux camarade de collège,
+                            a attendu pour casser les vitres. </p>
+          <p style="txt_Normal">Il n’y a pas été de main morte, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> l’a mené
+                            droit à Sainte-Pélagie. Quelle gloire ! La paille humide des cachots
+                            pour un volume de vers ! c’est rare. Aussi, s’est-il dit : on me coffre
+                            pour chanter la société que je rêve, je vais chanter l’amour comme je
+                            l’entends : </p>
+          <quote rend="quotation" style="txt_Citation">C’est un goinfre attablé qui,
+                            plus que de raison</quote>
+          <quote rend="quotation" style="txt_Citation">Enivré de vin pur, gavé de
+                            venaison,</quote>
+          <quote rend="quotation" style="txt_Citation">Ote le ceinturon qui lui gêne
+                            la taille</quote>
+          <quote rend="quotation" style="txt_Citation">Et sans peur d’avoir mal au
+                            ventre, fait ripaille</quote>
+          <quote rend="quotation" style="txt_Citation">Il ne sait si demain sera jour
+                            de gala,</quote>
+          <quote rend="quotation" style="txt_Citation">Et veut manger de tout pendant
+                            que tout est là…</quote>
+          <quote rend="quotation" style="txt_Citation">Voilà bien le gourmand.</quote>
+          <quote rend="quotation" style="txt_Citation">Coppée, le gourmet, s’exprime
+                            autrement :</quote>
+          <quote rend="quotation" style="txt_Citation">Pour monter d’un coup d’aile au
+                            sommet de la tour,</quote>
+          <quote rend="quotation" style="txt_Citation">Pour emplir de clarté l’horizon
+                            noir d’orage</quote>
+          <quote rend="quotation" style="txt_Citation">Et pour nous enchanter de son
+                            puissant mirage,</quote>
+          <quote rend="quotation" style="txt_Citation">Quel temps faut-il à l’aigle, à
+                            l’amour ?</quote>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Richepin chante la chair, le triomphe des sens, les
+                            nuits folles, et tout cela, avec une fougue étonnante, un entrain qui
+                            enlève les plus froids, une foi robuste d’amoureux qui se vautre dans le
+                            plaisir :</p>
+          <quote rend="quotation" style="txt_Citation">L’amour que je sens, l’amour
+                            qui me cuit,</quote>
+          <quote rend="quotation" style="txt_Citation">Ce n’est pas l’amour chaste et
+                            platonique,</quote>
+          <quote rend="quotation" style="txt_Citation">Sorbet à la neige avec un
+                            biscuit ;</quote>
+          <quote rend="quotation" style="txt_Citation">C’est l’amour de chair, c’est
+                            un plat tonique.</quote>
+          <p style="txt_Normal">Foin des blondins pâlots ! Foin de l’amour bourgeois !
+                            Foin surtout de l’amour de roman, faux et prétentieux ; c’est l’amour
+                            vivant, l’amour humain qu’il lui faut, et, comme il le dit en propres
+                            termes, l’amour « qui porte à la peau. »</p>
+          <p style="txt_Normal">Coppée ne sonne pas cette fanfare bruyante ; il module
+                            ses chastes sentiments sur le chalumeau, comme le poète de Mantoue :</p>
+          <quote rend="quotation" style="txt_Citation">A votre lampe, aux soirs d’été</quote>
+          <quote rend="quotation" style="txt_Citation">Les papillons couleur de soufre</quote>
+          <quote rend="quotation" style="txt_Citation">Meurent pour avoir palpité.</quote>
+          <quote rend="quotation" style="txt_Citation">Ainsi mon amour, comme un
+                            gouffre</quote>
+          <quote rend="quotation" style="txt_Citation">M’entraîne et je vais
+                            m’engloutir :</quote>
+          <quote rend="quotation" style="txt_Citation">Ne me plaignez pas si j’en
+                            souffre</quote>
+          <p style="txt_Normal">Souffrir pour une femme ! Allons donc ! Ce n’est pas
+                            une qu’il faut aimer,</p>
+          <quote rend="quotation" style="txt_Citation">La femme est un danger quand on
+                            n’en aime qu’une.</quote>
+          <quote rend="quotation" style="txt_Citation">Aime-les toutes, c’est le parti
+                            le plus sûr ;</quote>
+          <quote rend="quotation" style="txt_Citation">La brune aux yeux de nuit, la
+                            blonde aux yeux d’azur,</quote>
+          <quote rend="quotation" style="txt_Citation">La rousse aux yeux de mer, et
+                            bien d’autres encore. </quote>
+          <p style="txt_Normal">crie Richepin à son ami Bouchor. </p>
+          <p style="txt_Normal">Et pourtant, à côté de l’instinct quelque peu bestial
+                            et exprimé à l’avenant, le poëte des <hi style="typo_Italique" rend="italic">Caresses</hi> est souvent tendre, et même élégiaque.
+                            Ce singulier mélange ne manque pas de charme : que la passion hurle,
+                            éclate, parle en maîtresse, ou que le sentiment couve, triste et rêveur,
+                            loin de l’objet aimé, le vers est toujours plein, sonore, ciselé de main
+                            de maître. Rien de plus exquis, par exemple, que la pièce intitulée : <hi style="typo_Italique" rend="italic">Ses yeux </hi>:</p>
+          <quote rend="quotation" style="txt_Citation">Beaux yeux bleus aux lueurs
+                            profondes,</quote>
+          <quote rend="quotation" style="txt_Citation">Comment mes vers oseront-ils</quote>
+          <quote rend="quotation" style="txt_Citation">Voguer sur les mouvantes ondes</quote>
+          <quote rend="quotation" style="txt_Citation">Que font vos changements
+                            subtils ?</quote>
+          <p style="txt_Normal">Est-ce là du Coppée ou du Richepin ? C’est à s’y
+                            méprendre en vérité ! Le poëte de l’<hi style="typo_Italique" rend="italic">Exilée</hi> trouve, en effet, les mêmes accents :</p>
+          <quote rend="quotation" style="txt_Citation">Quand vous me montrez une
+                            étoile,</quote>
+          <quote rend="quotation" style="txt_Citation">Pourquoi les pleurs, comme un
+                            brouillard,</quote>
+          <quote rend="quotation" style="txt_Citation">Sur mes yeux jettent-ils leur
+                            voile ?</quote>
+          <quote rend="quotation" style="txt_Citation">Quand vous me montrez une
+                            étoile,</quote>
+          <quote rend="quotation" style="txt_Citation">C’est que je pense à son
+                            regard.</quote>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Le duo poétique pourrait continuer ainsi longtemps,
+                            les dissonances s’effaçant de plus en plus et concourant au même effet
+                            harmonique, car mes deux musiciens sont artistes à un haut degré, bien
+                            que dans des tonalités différentes. </p>
+          <p style="txt_Normal">Richepin m’enchante avec ses comparaisons
+                            gastronomiques, et sa voluptueuse fantasmagorie de l’amour matériel.
+                            Coppée me berce doucement avec ses rêves un peu gris, mais toujours
+                            tendres et touchants.</p>
+          <p style="txt_Normal">Dans le premier, il y a certainement plus de feu, plus
+                            de tempérament, plus de jeunesse et plus de force. Mais les désillusions
+                            du second, et son besoin d’aimer quand même, besoin moins impérieux,
+                            plus discret et de meilleure compagnie, séduiront bien des cœurs. </p>
+          <p style="txt_Normal">Du reste, Coppée ne peut pas être jugé sur ce fragment
+                            poétique qui n’est qu’un lambeau de mélodie échappé à sa lyre, et
+                            Richepin ne voudrait pas être jugé sans ressort sur un livre qui est
+                            encore une œuvre de jeunesse, mais qui le range déjà au premier rang des
+                            poètes contemporains.</p>
+          <p style="txt_Normal">On n’est pas plus ardent, plus hardi, plus
+                            révolutionnaire en amour, sans compter que, dans une série de sonnets,
+                            empruntant leur nom aux différentes époques littéraires, l’art du
+                            pastiche est poussé bien loin. </p>
+          <p style="txt_Normal">D’ailleurs, ni l’un ni l’autre n’a de tête-à-tête
+                            gênant à redouter, puisque, comme dit l’antique géométrie, les
+                            parallèles ne se rencontrent jamais.</p>
+          <p style="txt_Normal">Paul Demeny</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

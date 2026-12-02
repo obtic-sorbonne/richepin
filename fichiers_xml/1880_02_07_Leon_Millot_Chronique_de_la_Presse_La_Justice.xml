@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1880</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1880-02-07</term>
+        <term type="title">Chronique de la Presse</term>
+        <term type="author">Léon Millot</term>
+        <term type="publisher">La Justice</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Léon Millot, « Chronique de la Presse », <hi style="typo_Italique" rend="italic">La Justice</hi>, 7 Février 1880, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">La furibonde <hi style="typo_Italique" rend="italic">Gazette de France</hi>, qui s'en douterait ? se plaint que l'on ait interdit les <hi style="typo_Italique" rend="italic">diaboliques</hi> (à la cantharide) de Barbey d'Aurevilly, qu'on ait mutilé l'Arétin, qu'on ait coupé Jean Richepin, et Ch. Baudelaire, et que Mme Marc de Montifaud ait été traduite devant les polices les plus correctionnelles. Oui, Dancourt de la <hi style="typo_Italique" rend="italic">Gazette</hi> s'apitoie à la pensée que jamais, au grand jamais, on ne pourra <hi style="typo_Italique" rend="italic">proh</hi> ! <hi style="typo_Italique" rend="italic">pudor</hi> ! relire la <hi style="typo_Italique" rend="italic">Lesbos</hi> de Baudelaire, cette apologie de <hi style="typo_Italique" rend="italic">Mlle Giraud ma femme</hi> avant la lettre et que certaine pièce de Richepin, frappée par la justice, soit perdue pour la postérité.</p>
+          <p style="txt_Normal">Nous partageons les regrets de Dancourt ; malheureusement cet accès de libéralisme inattendu n'est qu'à fleur de peau. C'est pour demander des poursuites contre <hi style="typo_Italique" rend="italic">Nana</hi> qu'il plaint Baudelaire, Mme Marc de Montifaud et Richepin.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

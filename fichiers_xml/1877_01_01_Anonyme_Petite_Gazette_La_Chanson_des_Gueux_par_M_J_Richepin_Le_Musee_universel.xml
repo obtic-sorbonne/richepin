@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1877</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1877-01-01</term>
+          <term type="title">Petite Gazette – La Chanson des Gueux, par M. J. Richepin</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Musée universel</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Petite Gazette – La Chanson
+                            des Gueux, par M. J. Richepin », <hi style="typo_Italique" rend="italic">Le
+                            Musée universel</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi>
+                            janvier 1877, p. 32.</head>
+          <p style="txt_Normal">Ce volume de poésie est d’un véritable poète, chez qui
+                            l’on voit cependant, – fort mal à propos selon nous, – le dessein de
+                            tirer quelques coups de pistolet pour éveiller les gens.</p>
+          <p style="txt_Normal">Eh, bon Dieu ! les coups de pistolet ne vont qu’aux
+                            détrousseurs de popularité ; et M. Richepin n’en est pas un. Il a trop
+                            de talent pour s’arrêter à ces moyens vulgaires ; il y renoncera.</p>
+          <p style="txt_Normal">C’est déjà un diplomate. Voyez comment il parle à ceux
+                            qu’il appelle les « critiques influents » :</p>
+          <quote rend="quotation" style="txt_Citation">O tigres que la presse abrite
+                            dans ses jungles,</quote>
+          <quote rend="quotation" style="txt_Citation">N’aiguisez pas vos crocs,
+                            n’allongez pas vos ongles,</quote>
+          <quote rend="quotation" style="txt_Citation">Et, comme de bons chats faisant
+                            un gros dos rond, </quote>
+          <quote rend="quotation" style="txt_Citation">– Sans trop vous endormir
+                            pourtant, faites ron-ron.</quote>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

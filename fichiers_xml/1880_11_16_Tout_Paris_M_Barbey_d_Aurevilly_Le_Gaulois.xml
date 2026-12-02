@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1880</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1880-11-16</term>
+        <term type="title">M. Barbey d’Aurevilly</term>
+        <term type="author">Tout-Paris</term>
+        <term type="publisher">Le Gaulois</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Tout-Paris, « M. Barbey d’Aurevilly », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 16 novembre 1880, p 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Au cirque d'Eté, les samedis soirs, vous le rencontrerez en cravate rouge brodée d'or, sa redingote pincée à la taille, ses gants à côtes moulant sa main de patricien. Son pantalon de tricot blanc rayé d'une bande de soie vert tendre ou rose pale, braquant sur les jambes de Mlle Océana ou sur la taille svelte de Mme Elisa un jumelle de capitaine de vaisseau ; « mon canon Krupp », dit-il plaisamment. Sa figure, basanée comme celle d'un Maure, est largement coupée d'une moustache de bachi-bouzouk, et, s'il soulève son chapeau pour saluer un spectateur qui passe devant lui en gagnant sa place, le regard stupéfié de la voisine, s'aperçoit que la coiffe du chapeau est, elle aussi, d’un rose exquis. Et cependant il cause haut, darde des mots comme des flèches – porte à sa bouche la corne de cerf qui termine sa mince cravache, celle de ses cannes qu’il appelle plaisamment « sa femme » – corne de cerf autour de laquelle s’enroule un anneau d’argent timbré de son blason symbolique : deux barbeaux d’azur sur champ de sable. Inoubliable apparition qui fait se retourner la badauderie vulgaire, et aussi le véritable lettré qui reconnaît un des princes de la critique et du roman, dans le dandy cambré sur sa stalle et suivant avec passion : les cabrioles de ces acrobates aux maillots bariolés. « Ils font avec leur corps ce que nous faisons avec nos phrases, dit-il à l'ami qui l'accompagne, et qui d'ordinaire est Octave Uzanne, le bibliophile délicat, ou Jean Richepin, un poète qu'il aime, autant pour son talent que pour sa préoccupation du dandysme.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

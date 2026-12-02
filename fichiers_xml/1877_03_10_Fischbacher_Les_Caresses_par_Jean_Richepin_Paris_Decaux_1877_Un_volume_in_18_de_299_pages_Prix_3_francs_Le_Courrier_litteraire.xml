@@ -1,0 +1,167 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1877</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1877-03-10</term>
+        <term type="title">Les Caresses, par Jean Richepin, Paris, Decaux, 1877. Un volume in-18 de 299 pages. Prix 3 francs</term>
+        <term type="author">Fischbacher</term>
+        <term type="publisher">Le Courrier littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Fischbacher, « <hi style="typo_Italique" rend="italic">Les Caresses</hi>, par Jean Richepin, Paris, Decaux,
+                            1877. Un volume in-18 de 299 pages. Prix 3 francs », <hi style="typo_Italique" rend="italic">Le Courrier littéraire</hi>, 10
+                            mars 1877, p. 85-87.</head>
+          <p style="txt_Normal">L’auteur de la Chanson des Gueux avait une revanche à
+                            prendre auprès du public, non pas au point de vue du talent— car M.
+                            Richepin a beaucoup de talent, — mais de la morale. Cette <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, en
+                            effet, à part certaines pièces fort belles, et qui détonent dans
+                            l’ensemble du livre, telles que le Bouc, n’est guère que le tableau
+                            très-réaliste des vices les plus ignobles de notre époque, et de
+                            l'ivrognerie en particulier; et, sans approuver la mesure qui a déféré
+                            le livre à la justice, estimant qu’en pareille matière le public est le
+                            véritable juge, nous sommes autorisés à dire que M. Richepin avait de ce
+                            côté une revanche à prendre, et qu’il devait d’autant plus la désirer,
+                            que son talent de poète est plus incontestable. A-t-il pris cette
+                            revanche ? Nous croyons qu’il en a eu l’intention, mais nous<lb/>ne
+                            sommes pas très-persuadé qu’il y soit parvenu. Dans son premier livre,
+                            il avait beaucoup chanté l’amour, comme il avait beaucoup chanté le vin.
+                            Dans celui-ci il célèbre moins le vin, mais presque exclusivement
+                            l’amour. <hi style="typo_Italique" rend="italic">Les Caresses</hi> : ce
+                            titre le dit assez. Nous ne chicanerons cependant pas M. Richepin sur le
+                            choix de son sujet : de tout temps il a été le thème favori des poètes,
+                            et a produit quelques-uns des plus admirables chefs-d’œuvre littéraires
+                            de l’humanité. Mais il y a amour et amour : et celui de M. Richepin
+                            n’est pas positivement celui que nous aurions voulu lui voir choisir
+                            pour objet de ses inspirations poétiques : cet amour dont il a dit au
+                            seuil même de son livre ;</p>
+          <quote rend="quotation" style="txt_Citation">L’amour que je sens, l’amour
+                            qui me cuit,</quote>
+          <quote rend="quotation" style="txt_Citation">Ce n’est pas l’amour chaste et
+                            platonique,</quote>
+          <quote rend="quotation" style="txt_Citation">Sorbet à la neige avec un
+                            biscuit ;</quote>
+          <quote rend="quotation" style="txt_Citation">C’est l’amour de chair, c’est
+                            l’amour tonique.</quote>
+          <quote rend="quotation" style="txt_Citation">C’est l’amour qui rit parmi des
+                            sanglots</quote>
+          <quote rend="quotation" style="txt_Citation">Et frappe à coups drus
+                            l’enclume des tempes.</quote>
+          <p style="txt_Normal">{86}</p>
+          <p style="txt_Normal">Pas plus que M. Richepin, nous ne nous plaisons au
+                            spectacle de l’amour platonique, genre et sentiment également faux. Mais
+                            il ne faudrait pas cependant confondre, comme il le fait, l'amour
+                            platonique et l’amour chaste. La chasteté est une vertu et une force et
+                            nous semble tout à fait inséparable du véritable amour.</p>
+          <p style="txt_Normal">Quant à son amour de chair et qui n’est pas chaste,
+                            nous craignons bien, malgré l’affirmation de M. Richepin, qu'il ne soit
+                            pas plus tonique qu’il n’est chaste. L’amour véritable sera toujours
+                            chaste, parce que l'honnête homme respectera toujours dans son corps la
+                            femme qu’il aime véritablement, et cet amour pourra être, comme dit M.
+                            Richepin, un amour do chair, sans cesser pour cola d’être chaste.
+                            L’amour, tel que le comprend M. Richepin, est l’amour des bêtes, l’amour
+                            des fauves, plus que celui des hommes. </p>
+          <quote rend="quotation" style="txt_Citation">Puisqu’à mon fauve amour tu
+                            voulus te soumettre, </quote>
+          <quote rend="quotation" style="txt_Citation">Il faudra désormais le nourrir
+                            comme un maître, </quote>
+          <quote rend="quotation" style="txt_Citation">Et tu sais qu’il est plein
+                            d’appétits exigeants. </quote>
+          <quote rend="quotation" style="txt_Citation">Un féroce mangeur ! Il n’est
+                            pas de ces gens </quote>
+          <quote rend="quotation" style="txt_Citation">Qu’un morceau de pain sec
+                            rassasie et contente. </quote>
+          <quote rend="quotation" style="txt_Citation">Ce qu’il demande, lui, c’est la
+                            chair palpitante,</quote>
+          <quote rend="quotation" style="txt_Citation">C’est ton corps tout entier,
+                            c’est ton être absolu,</quote>
+          <quote rend="quotation" style="txt_Citation">Et tout le nécessaire et tout
+                            le superflu</quote>
+          <quote rend="quotation" style="txt_Citation">Serait à peine assez pour notre
+                            convoitise.</quote>
+          <p style="txt_Normal">Telle est la note dominante de ces poésies, et on la
+                            retrouve avec plus d’acuité encore dans nombre de pièces que nous ne
+                            pourrions citer, telles que <hi style="typo_Italique" rend="italic">au
+                            Théâtre</hi>, <hi style="typo_Italique" rend="italic">une Fantaisie</hi>
+                            , <hi style="typo_Italique" rend="italic">Insatiablement</hi>, et même
+                            celle de Paris, où bien des qualités littéraires sont gâtées par la
+                            brutalité réaliste de certains tableaux qu’il vaudrait mieux voiler que
+                            mettre en lumière : J’ai connu les rideaux du fiacre hasardeux, s’écrie,
+                            en un endroit M. Richepin. Ce sont là des confidences que le public ne
+                            lui demandait pas, pas plus peut-être que la muse. Mais cotte part faite
+                            à la critique, il est juste de reconnaître que M. Richepin est un vrai
+                            poète, que ses vers sont énergiques et sonores, venus souvent d’un seul
+                            jet ; qu’il a une manière à lui, et que si sa tendance à l’originalité
+                            lui fait souvent trop hasarder, du moins il n’est jamais banal. Ces
+                            qualités nous les rencontrons surtout dans les divisions de son recueil
+                            qu’il a intitulées Brumaire et Nivôse, que, sous le rapport du talent
+                            aussi bien que de la moralité, nous préférons beaucoup à celle de
+                            Thermidor, L’automne et même l’hiver de l’amour l’eût mieux inspiré que
+                            son été. On v entend de vrais accents partis du cœur, et souvent d’un
+                            cœur meurtri. L’amour, même celui que chante M. Richepin, ne rit pas, ne
+                            mange pas et ne boit pas toujours ; les pleurs voilent parfois ses yeux,
+                            et sur ses lèvres les sanglots succèdent aussi au rire. Les vers où
+                            cotte tristesse, cette amertume du bonheur— ce <hi style="typo_Italique" rend="italic">nescio quai amare voluptas</hi> que connaissait déjà
+                            Lucrèce— ont laissé leur trace, sont, à notre avis,<lb/>les meilleurs
+                            que M. Richepin ait écrits, et c’est bien d’eux que l'on pourrait dire,
+                            avec Alfred de Musset, </p>
+          <p style="txt_Normal">Les chants désespérés sont les chants les plus beaux </p>
+          <p style="txt_Normal">Et j’en sais d’immortels qui sont de purs sanglots.</p>
+          <p style="txt_Normal">{86}</p>
+          <p style="txt_Normal">Ces sanglots ne durent pas chez notre poëte, mais
+                            comme ils sont sincères et viennent de l’homme même, ils émeuvent et
+                            prouvent que le beau émane véritablement de l’âme.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

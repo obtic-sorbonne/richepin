@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1876-06-17</term>
+        <term type="title">Causerie littéraire</term>
+        <term type="author">Maxime Gaucher</term>
+        <term type="publisher">La Revue politique et littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maxime Gaucher, « Causerie littéraire », <hi style="typo_Italique" rend="italic">La Revue politique et littéraire</hi>,
+                            17 juin 1876, p. 597.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Je ne puis dire que quelques mots d’un étrange volume
+                            de vers, la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>
+                            (1), par M. Richepin. Non qu’il n’y ait là du talent ; il y en a et
+                            beaucoup : mais l’auteur, comme Villon et Régnier, a une liberté
+                            d’allures et de ton, une crudité de langage qui nous effarouche un peu.
+                            Non, il n’est pas assez prude, en vérité ; la chanson qu’il nous fait
+                            entendre a déjà fait la joie du cabaret de la <hi style="typo_Italique" rend="italic">Pomme de pin</hi>, on l’a répétée en chœur à la Cour
+                            des miracles, parmi les éclopés, les maritaux, les faux aveugles ; on
+                            l’a redonnée dans la mansarde et même sur le trottoir. Que voulez-vous !
+                            c’est le chantre des gueux, ses bons amis, gueux de la campagne et gueux
+                            de la ville. Il aime les pauvres diables, les misérables, les
+                            déshérités, tout ce qui souffre, glapit, piaule, coasse et croasse. S’il
+                            va aux champs, par exemple, il se penche sur la taupinière pour envoyer
+                            un bonjour amical à la taupe ; il s’entretient avec le mulot, cause avec
+                            le crapaud de ses petites affaires intimes. El encore, voici le crapaud
+                            réhabilité par une circulaire ministérielle, on a fait son éloge à la
+                            première page de l’<hi style="typo_Italique" rend="italic">Officiel</hi>
+                            ; sans doute, c’est aujourd’hui un ami de moins pour le poète des gueux.</p>
+          <p style="txt_Normal">Cependant, que ceux qui aiment Villon et Régnier ne
+                            craignent pas d’écouter M. Richepin ; qu’ils ne se laissent pas rebuter
+                            par certains excès de langage et l’abus d’une trivialité voulue et
+                            cherchée, car il faut bien constater qu’il y a la du parti pris. Mais
+                            que de fleurs au bord de ces marécages où se complaît le poète ! Quand
+                            il oublie un instant son rôle, que de grâce et même quelle fraîcheur !
+                            N’est-ce pas un joli tableau, par exemple, que celui du Bouc aux
+                            enfants ? Pauvre vieux bouc, pauvre gueux, autrefois utile, soigné,
+                            maintenant hors d’âge et abandonné. Les enfants du village s’en font une
+                            monture :</p>
+          <quote rend="quotation" style="txt_Citation">Avec les sarments verts d'une
+                            vigne sauvage </quote>
+          <quote rend="quotation" style="txt_Citation">Ils ajustent à l’endors des
+                            rênes de feuillage :</quote>
+          <quote rend="quotation" style="txt_Citation">Puis, non contents, malgré les
+                            pointes de ses os, </quote>
+          <quote rend="quotation" style="txt_Citation">Ils montent tous les deux à
+                            cheval sur son dos, </quote>
+          <quote rend="quotation" style="txt_Citation">Et se tiennent au poil, et de
+                            leurs jambes nues </quote>
+          <quote rend="quotation" style="txt_Citation">Font sonner les talons sur ses
+                            côtes velues. </quote>
+          <quote rend="quotation" style="txt_Citation">On entend dans les bois, de
+                            plus en plus lointains, </quote>
+          <quote rend="quotation" style="txt_Citation">Les voix, les cris peureux, les
+                            rires argentins ; </quote>
+          <quote rend="quotation" style="txt_Citation">Et l’on voit, quand ils vont
+                            passer sous une branche, </quote>
+          <quote rend="quotation" style="txt_Citation">Vers la tête du bouc leur tête
+                            qui se penche </quote>
+          <quote rend="quotation" style="txt_Citation">Tandis que sous leurs coups, et
+                            sans presser son pas, </quote>
+          <quote rend="quotation" style="txt_Citation">Lui va tout doucement pour
+                            qu’ils ne tombent pas. </quote>
+          <p style="txt_Normal">Cela est tout simplement charmant. Je pourrais encore
+                            citer d’autres scènes ; mais c’est assez pour donner une idée de ce que
+                            l’on peut attendre de ce poète s’il cesse de puiser trop bas ses
+                            inspirations.</p>
+          <p style="txt_Normal">MAXIME GAUCHER</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

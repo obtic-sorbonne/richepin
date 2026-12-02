@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1876-06-07</term>
+        <term type="title">Le Salon de 1876</term>
+        <term type="author">L[éon] Laurent-Pichat</term>
+        <term type="publisher">Le Phare de la Loire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">L[éon] Laurent-Pichat, « Le Salon de
+                            1876 », <hi style="typo_Italique" rend="italic">Le Phare de la Loire</hi>,
+                            7 juin 1876 p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">[…] Je lisais hier un volume de poésies étrange et
+                            rempli de talent, la <hi style="typo_Italique" rend="italic">Chanson des
+                            Gueux</hi>, par M. Jean Richepin. Il y a de l’argot dans son livre où
+                            Villon et Henri Meunier se rencontrent, où Mathurin Régnier et Henri
+                            Heine se confondent, où un cynisme artificiel et froid se trouve racheté
+                            par un peu de sentiment sincère et d’émotion vraie. Encore un qui veut
+                            étonner le bourgeois. Il met des chiens dans ses tableaux, comme M.
+                            Manet ; il y met des pipes ; mais aussi, il y place des morceaux de
+                            verve amère violemment et vivement écrits. Sur les toiles et dans les
+                            livres, voilà ce que je cherche à travers les prétentions qui finissent
+                            par disparaître. Je cherche un peu de franchise et s’il s’y trouva un
+                            germe de talent, il y a espoir.</p>
+          <p style="txt_Normal">Puisque j’ai parlé d’un livre, j’en citerai une page
+                            et nous reviendrons à nos tableaux :</p>
+          <quote rend="quotation" style="txt_Citation">Dans un verre de Bohême</quote>
+          <quote rend="quotation" style="txt_Citation">Creux comme un ravin,</quote>
+          <quote rend="quotation" style="txt_Citation">J’ai versé du vin que j’aime, </quote>
+          <quote rend="quotation" style="txt_Citation">J’ai versé du vin.</quote>
+          <quote rend="quotation" style="txt_Citation">Mon estomac peu sévère</quote>
+          <quote rend="quotation" style="txt_Citation">S’en est inondé.</quote>
+          <quote rend="quotation" style="txt_Citation">J’avais du vin plein mon verre.</quote>
+          <quote rend="quotation" style="txt_Citation">Mon verre est vidé.</quote>
+          <quote rend="quotation" style="txt_Citation">Le vin fumeux de la gloire</quote>
+          <quote rend="quotation" style="txt_Citation">Tenta mon cerveau,</quote>
+          <quote rend="quotation" style="txt_Citation">Et je voulus aussi boire</quote>
+          <quote rend="quotation" style="txt_Citation">De ce vin nouveau.</quote>
+          <quote rend="quotation" style="txt_Citation">Ce vieux tonneau qu’on révère,</quote>
+          <quote rend="quotation" style="txt_Citation">Je l’ai débondé.</quote>
+          <quote rend="quotation" style="txt_Citation">En songe, il remplit mon verre.</quote>
+          <quote rend="quotation" style="txt_Citation">Mon verre est vidé.</quote>
+          <quote rend="quotation" style="txt_Citation"><lb/>L’amour est une piquette</quote>
+          <quote rend="quotation" style="txt_Citation">Qui mord le palais.</quote>
+          <quote rend="quotation" style="txt_Citation">Or, je m’en suis mis en quête,</quote>
+          <quote rend="quotation" style="txt_Citation">Du bouge au palais.</quote>
+          <quote rend="quotation" style="txt_Citation">Effeuillant la primevère</quote>
+          <quote rend="quotation" style="txt_Citation">Dans ce vin fraudé,</quote>
+          <quote rend="quotation" style="txt_Citation">J’ai bu l’amour à plein verre.</quote>
+          <quote rend="quotation" style="txt_Citation">Mon verre est vidé.</quote>
+          <quote rend="quotation" style="txt_Citation">Loin des chants et des
+                            vacarmes,</quote>
+          <quote rend="quotation" style="txt_Citation">Dans un coin bien clos,</quote>
+          <quote rend="quotation" style="txt_Citation">J’ai fait du vin de mes larmes</quote>
+          <quote rend="quotation" style="txt_Citation">Et de mes sanglots.</quote>
+          <quote rend="quotation" style="txt_Citation">Mis en croix sur un calvaire,</quote>
+          <quote rend="quotation" style="txt_Citation">De fiel transsudé</quote>
+          <quote rend="quotation" style="txt_Citation">J’ai bu sans pâlir un verre.</quote>
+          <quote rend="quotation" style="txt_Citation">Mon verre est vidé.</quote>
+          <quote rend="quotation" style="txt_Citation">Après tant de boissons vaines,</quote>
+          <quote rend="quotation" style="txt_Citation">Que boire à présent ?</quote>
+          <quote rend="quotation" style="txt_Citation">Reste le sang de mes veines.</quote>
+          <quote rend="quotation" style="txt_Citation">C’est du mauvais sang.</quote>
+          <quote rend="quotation" style="txt_Citation">N’importe ! je persévère.</quote>
+          <quote rend="quotation" style="txt_Citation">De mon cœur ridé</quote>
+          <quote rend="quotation" style="txt_Citation">Le sang pleure dans mon verre.</quote>
+          <quote rend="quotation" style="txt_Citation">Mon verre est vidé.</quote>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

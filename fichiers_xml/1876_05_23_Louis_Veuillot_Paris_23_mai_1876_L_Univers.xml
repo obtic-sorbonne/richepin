@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1876</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1876-05-23</term>
+        <term type="title">INCONNU</term>
+        <term type="author">Louis Veuillot</term>
+        <term type="publisher">INCONNU</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Louis Veuillot, « Paris, 23 mai 1876 », <hi style="typo_Italique" rend="italic">L’Univers</hi>, 24 mai 1876,
+                            p. 1. </head>
+          <p style="txt_Normal">Paris, 23 Mai 1876</p>
+          <p style="txt_Normal">On nous a remis cette semaine un volume de vers
+                            nouveaux intitulé la <hi style="typo_Italique" rend="italic">Chanson des
+                            Gueux</hi>. L'auteur a voulu et peut-être a cru ne point faire de
+                            politique ; mais plusieurs couplets de sa chanson renferment les notes
+                            très sonores des couches « nouvelles » : </p>
+          <quote rend="quotation" style="txt_Citation">Ouvrez la porte </quote>
+          <quote rend="quotation" style="txt_Citation">Aux petiots qu'ont un briquet. </quote>
+          <quote rend="quotation" style="txt_Citation">Les petiots grincent des dents.</quote>
+          <quote rend="quotation" style="txt_Citation">Ohé ! les durs d'oreilles ! </quote>
+          <quote rend="quotation" style="txt_Citation">Nous verrons là-dedans, </quote>
+          <quote rend="quotation" style="txt_Citation">Braves gens, </quote>
+          <quote rend="quotation" style="txt_Citation">Si le feu vous réveille ! </quote>
+          <p style="txt_Normal">A la place de M. de Marcère et même de M. Gambetta,
+                            nous prendrions garde à ces paysanneries, qui pourraient devenir des
+                            Marseillaises plus efficaces que la vieille, laquelle a fait son temps.
+                            Nous allons à un temps, et même nous y sommes, qui verra de plus
+                            redoutables mêlées. Le même poëte, un peu plus loin : </p>
+          <quote rend="quotation" style="txt_Citation">Donnez du pain ! donnez des
+                            sous ! </quote>
+          <quote rend="quotation" style="txt_Citation">Car nous sons soûls </quote>
+          <quote rend="quotation" style="txt_Citation">D'aller à pied </quote>
+          <quote rend="quotation" style="txt_Citation">Sans avoir rien dans le gésier. </quote>
+          <p style="txt_Normal">Et le poëte qui parle ainsi, très parisien et très
+                            lettré, est un vrai, poëte, je vous en préviens. Il a fait ses classes,
+                            il sait ce qu'on enseigne dans les académies, il a le cuivre, il
+                            retentira. </p>
+          <p style="txt_Normal">Hier, un autre poëte, M. Hugo, dont celui-ci est
+                            d'ailleurs le fils très légitime et sera l'héritier, a fait de la prose
+                            pour le Sénat. Il réclame l'amnistie entière, comme le vieux Raspail.
+                            Mais c'est un patriarche, il baisse et, comme le vieux Raspail, il n'est
+                            plus au pas de la jeunesse. De même qu'au vieux Raspail, on lui a dit
+                            zut ! Nous ne sortons pas du langage de la poésie nouvelle ! : Personne
+                            n’a répondu au discours de M. Hugo. Un discours très sage d'ailleurs, et
+                            qui ferait honneur à M. Jules Favre, le seul sénateur qui lui ait
+                            accordé un applaudissement. Nous le répétons, M. Hugo n'est plus au pas.
+                            Il est vieux, il fait de vieilles phrases, il emploie de vieux tours.
+                            Tout cela est passé, est fané, est <hi style="typo_Italique" rend="italic">pané</hi>. Les petiots qu'ont un briquet ayant aussi
+                            des dents dont ils claquent, grincent et mordent, ne daignent avoir une
+                            langue que pour boire. Zut aux vieux qui parlent sans utilité ! La mort
+                            qu'ils ont tant appelée est venue, et leur dit <hi style="typo_Italique" rend="italic">zut !</hi> Bossuet lui faisait dire ! pompeusement et
+                            respectueusement : Couche ton corps ! Mais zut est plus démocratique.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Celui qui sait
+                            tout abrège tout</hi>, disait l'ancêtre Montesquieu. A plus forte raison
+                            ceux qui votent, c'est-à-dire ceux « qu'ont le briquet ». Ils abrègent
+                            le discours, la langue et même la vie. </p>
+          <p style="txt_Normal">Voilà, belle Emilie, à quel point nous en sommes </p>
+          <p style="txt_Normal">Louis Veuillot.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

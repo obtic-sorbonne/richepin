@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1939_1</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">1880</term>
+        <term type="title">Chapitre V</term>
+        <term type="author">Jean Ajalbert</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">au temps du symbolisme</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_1" subtype="level1">Jean Ajalbert, « Chapitre V », <hi style="typo_Italique" rend="italic">Mémoires en vrac : au temps du symbolisme, 1880-1890</hi>, 1939, p. 54.</head>
+  <p style="txt_Normal">La <hi style="typo_Italique" rend="italic">Revue Moderne</hi> se différencia tout de suite des publications d’alors, en se défendant d’arborer le drapeau de l’art pour l’art des Parnassiens. Ce fut le lieu de groupement de débutants qui s'affilièrent par la suite au <hi style="typo_Italique" rend="italic">Club de l’Art Social</hi>, devaient collaborer à la <hi style="typo_Italique" rend="italic">Revue Socialiste </hi>de Benoit Malon, à la <hi style="typo_Italique" rend="italic">Révolte</hi> de Jean Grave, d’Elisée Reclus, de Kropotkine... Là, commença d’apparaître l’âme bariolée, tachetée d’anarchisme, des futurs symbolistes.</p>
+  <p style="txt_Normal">La Revue hétéroclite avait ses banquets panachés, chez un marchand de vins de la rue du Département, dans ce populeux 18<hi style="typo_Exposant" rend="sup">e</hi>, où Ernest Raynaud, costaud et moustachu, opérait comme secrétaire du Commissariat de police, — où son collègue, Oscar Méténier nous rejoignait de la Roquette. Jean Moréas y venait du Vachette et les poètes y fusionnaient avec Eugène Fournière, Charles Malato, et le proscrit à la chevelure de patriarche, Amilcare Cipriani, sous la présidence de Jean Richepin ; <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>, les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, alors classés comme révolutionnaires. Paul Adam voisinait avec Henry Févre et Tabarant. Le convive le plus assidu était le plus nomade : Henry Lapauze, postier ambulant de Bordeaux-Paris à qui son emploi permettait souvent d’être là entre deux trains... Darzens, Mikhaël, Jean Lorrain, Rachilde, toute jeune fille...</p>
+  <p style="txt_Normal">[…]</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
