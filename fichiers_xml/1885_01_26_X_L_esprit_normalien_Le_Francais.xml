@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1885-01-26</term>
+        <term type="title">L’esprit normalien</term>
+        <term type="author">X.</term>
+        <term type="publisher">Le Français</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">X., « L’esprit normalien », <hi style="typo_Italique" rend="italic">Le Français</hi>, 26 janvier 1885, p. 1.</head>
+          <p style="txt_Normal">L’étude que nous publions nous a été envoyée par un de nos amis, ancien élève de l’Ecole normale. S’il nous fallait examiner ce que devrait être, dans un État régulier, le rôle de l’Ecole chargée de former les professeurs qui doivent enseigner dans les collèges, peut-être y aurait-il lieu de toucher certaines questions que notre correspondant a volontairement laissées de côté ; mais, au point de vue où il s’est placé, sa communication nous a paru intéressante à connaître : </p>
+          <p style="txt_Normal">La presse, s’occupant d’Edmond About, pendant cette dernière semaine, en est venue tout naturellement à s’occuper de l’École normale. Le rapprochement s’imposait. About fut un des plus remarquables sujets de l’École normale ; et celle-ci, en se faisant représenter à ses obsèques, a montré qu’elle pardonnait à son brillant élève des articles parus à propos d’une récente affaire, et où l’ancien normalien malmenait rudement ses jeunes camarades. C’était une bonne occasion pour jeter un coup d’œil sur les écrivains, romanciers, journalistes, historiens, sortis de l’École. Or, il y a, en pareil cas, un cliché que les journaux de toute nuance ne manquent pas de rééditer, un article tout fait qu’on prend à peine le soin de rafraîchir. Il est entendu que tous les normaliens se ressemblent, comme les copies d’un même exemplaire, et qu’à lire dix lignes de leur prose on peut dire sans crainte de se tromper : Cela vient de la rue d’Ulm. Regardons à notre tour. </p>
+          <p style="txt_Normal">La promotion qu’il est d’usage de citer est celle de 1818, qui comptait, avec About, MM. Taine et Sarcey. J’accepte l’exemple. About et Sarcey ont pu être les meilleurs des amis et les plus inséparables des frères d’armes. C’étaient deux écrivains diamétralement opposés. Le premier, esprit vif, léger, alerte, dont la prose rapide et pimpante faisait songer à Voltaire. Sarcey, lourd, pédant, pesant, étale sa large carrure, son gros rire et ses propos gras. A qui ressemble M. Taine, sinon à lui-même et à lui seul ? Tempérament de chercheur, érudit prodigieux, historien philosophe, quelles qualités a-t-il en commun avec le littérateur brillant et superficiel qui fut About, avec le journaliste étincelant qui fut Paradol, ou bien encore avec l’historien qui est M. Wallon ? Et sa phrase, chargée de mots, amie de la comparaison et de l’image, non point délicate, mais puissante et poussée à l’effet, n’est-elle pas l’opposé de la phrase élégante, correcte et gris clair, qui passe auprès du public pour être la phrase normalienne ? Prenons d’autres exemples : Cousin, Bersot, ce furent deux normaliens et je cherche pour ma part un rapport entre la phrase courte, l’ironie fine de celui-ci, et la période arrondie, sonore, ronflante du premier. M Weiss et M. Ganderax font de la critique dramatique, et en font autrement que le feuilletoniste du <hi style="typo_Italique" rend="italic">Temps</hi>. Et, pour finir, c’est encore un normalien que l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et de la <hi style="typo_Italique" rend="italic">Glu</hi>, M. Jean Richepin. Mettez à la suite les noms que je viens de citer, oubliez pour un instant leur origine normalienne pour ne vous souvenir que des œuvres produites, et je doute que vous sentiez la nécessité impérieuse d’unir ces écrivains dans une indissoluble confraternité. Que faire alors de ce vieux et si commode cliché, de l’air de famille normalien ? Qu’en faire, sinon le briser ? </p>
+          <p style="txt_Normal">Si l’on tient à toute force à prouver, en dépit de la réalité, que tous les normaliens sont fabriqués sur le même modèle, cela vient, je crois, d’une métaphore consacrée. L’Ecole normale, bon gré, mal gré, est pour le public un « séminaire laïque ». La locution est sotte et ne veut rien dire, je l’accorde, mais cela n’a jamais empêché une locution de faire fortune. Or, dans un séminaire, tous les jeunes gens ont même croyance, même avenir, et font les mêmes études en vue d’une même œuvre. Il y a une uniformité qui doit avoir un écho dans le style comme dans la parole. Mais c’est précisément l’inverse qui a lieu à l’École normale ; les idées y sont profondément diverses, et chacun tient à ses idées. </p>
+          <p style="txt_Normal">Que cette absence d’unité soit un bien ou un mal, je laisse à d’autres le soin de trancher cette question. On a dit que l’Ecole normale était une école de scepticisme voltairien ; on a dit aussi, et je vous l’assure, que c’est un foyer de cléricalisme. Ces deux assertions sont également fausses : la vérité est que toutes les opinions sont représentées dans une école qui compte parmi ses anciens élèves, à côté d’About et de Sarcey, Mgr Perraud, qui est évêque, et le P. Olivaint, qui fut Jésuite. Il y a là des athées et des croyants, des républicains et des royalistes. Et ceux qui assurent que les normaliens pensent, croient ou nient tous comme un seul homme, en sont cette fois encore pour leurs frais d’imagination. </p>
+          <p style="txt_Normal">Faut-il conclure qu’il n’y a pas d’ « esprit normalien », qu’il n’existe aucune tendance commune aux écrivains sortis de cette même école ? Non certes. Mais l’influence normalienne, au lieu de fondre en un seul teint les différences des caractères et des esprits, contribuerait, au contraire, à accuser davantage la personnalité de chacun. Cet esprit normalien, il me semble que M. Sarcey l’a justement indiqué dans une page de ses <hi style="typo_Italique" rend="italic">Souvenirs</hi>. M. Sarcey a bien souvent parlé à faux de son école, comme un ancien qui on est resté à ses vieilles idées pendant que les jeunes générations marchaient en avant. Mais il disait juste, quand il a écrit : « Il n’est pas de lieu au monde où l’on ait plus qu’à l’école normale la sainte horreur de la phrase. » </p>
+          <p style="txt_Normal">Ajoutez : l’horreur de ce qui est factice et convenu. Opinions reçues sans contrôle et phrases toutes faites, idées qui traînent partout et métaphores usées, grands mots qui ne veulent rien dire et qui sonnent creux, on désapprend tout cela rue d’Ulm. Et cela est tout naturel. Dans un milieu jeune, si l’on veut avoir sa place, il faut d’abord déposer à la porte les vieilleries ; on n’a pas vingt ans pour rabâcher. De là un souci, et, si l’on veut, une recherche de l’originalité : il faut être soi-même et rien que soi. Les écrivains normaliens l’ont compris ; c’est leur mérite.</p>
+          <p style="txt_Normal">C’est aussi leur défaut ; je le reconnais, et j’y vois une preuve de plus pour l’opinion que j’exprime. On a dit bien souvent que l’Ecole normale avait produit peu d’écrivains. La première raison de cette stérilité relative est que cette école est destinée à former des professeurs et non des hommes de lettres. Mais il y a encore une autre cause. Pour écrire un volume de trois cents pages, il faut se résoudre à rhabiller un lieu commun et à dire plus de banalités que de choses neuves. Combien d’ouvrages qui ont eu un grand succès, et mérité, et qui ne sont que l’expression d’idées courantes, presque vulgaires. Il faut n'être ni trop délicat, — ce qui est un défaut, — ni trop difficile. Il faut écrire pour tout le monde : d’instinct le normalien écrit toujours pour les anciens camarades et les maîtres d’autrefois, et il juge inutile de leur raconter des choses qu’ils savent sans doute comme lui. Quand il n’a rien de neuf, ou tout au moins de personnel à dire, il se tait. C’est un tort. La méthode est mauvaise et, si tout le monde l’appliquait, elle nuirait singulièrement à la production littéraire. Nous constatons cependant l’existence de cette méthode, et pour l’opposer à l'opinion reçue, répétée et réimprimée, et à laquelle il serait temps de dire adieu. L’Ecole normale a pu ne produire que peu d’écrivains et surtout de grands écrivains ; mais, â coup sûr, elle est autre chose qu’une association d'anciens camarades, réduits par une inconsciente nécessité à n’être que les copistes et les singes les uns des autres. Les normaliens aiment mieux encore renoncer à être écrivains que se résoudre à endosser l’uniforme, fût-ce l’uniforme de l’Ecole. </p>
+          <p style="txt_Normal">X.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

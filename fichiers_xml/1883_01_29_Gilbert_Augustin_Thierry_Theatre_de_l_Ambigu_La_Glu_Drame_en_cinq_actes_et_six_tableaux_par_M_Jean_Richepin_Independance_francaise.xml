@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-01-29</term>
+        <term type="title">Théâtre de l’Ambigu – La Glu – Drame en cinq actes et six tableaux, par M. Jean Richepin</term>
+        <term type="author">Gilbert-Augustin Thierry</term>
+        <term type="publisher">Indépendance française</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Gilbert-Augustin Thierry, « Théâtre de
+                            l’Ambigu – La Glu – Drame en cinq actes et six tableaux, par M. Jean
+                            Richepin », <hi style="typo_Italique" rend="italic">Indépendance
+                            française</hi>, 29 janvier 1883, p. 2-3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">La Glu… L’école littéraire dite <hi style="typo_Italique" rend="italic">naturaliste </hi>a livré
+                            avant-hier soir grande bataille au théâtre de l’Ambigu et tente grosse
+                            aventure.</p>
+          <p style="txt_Normal">Un de ses chefs, M. Jean Richepin, a fait représenter
+                            un drame destiné, dans sa pensée, à devenir un manifeste. Je ne connais
+                            point personnellement M. Richepin, mais j’ai lu son œuvre, et, avant
+                            d’ouvrir toute discussion, je tiens à dire qu’il m’a toujours paru homme
+                            de valeur, fin connaisseur de langue française, curieusement doué du
+                            sens de l’observation, et hardi avec bonheur dans ses conceptions comme
+                            dans son style.</p>
+          <p style="txt_Normal">Oui, certes, l’auteur de <hi style="typo_Italique" rend="italic">la Chanson des gueux</hi> et des <hi style="typo_Italique" rend="italic">Morts bizarres</hi> est une
+                            personnalité intéressante. J’en demande d’ailleurs, bien pardon à ses
+                            admirateurs comme à ses critiques : cet écrivain est évidemment un
+                            hérésiarque en l’église naturaliste, puisqu’il a de l’imagination.</p>
+          <p style="txt_Normal">Devenu, en peu d’années, un des maitres du roman
+                            contemporain, et, comme dit l’autre « loué par ceux-ci, blâmé par
+                            ceux-là », M. Richepin essaye aujourd’hui de transporter ses procédés
+                            littéraires au théâtre. Son entreprise a-t-elle réussi au gré de son
+                            ambition ? C’est là ce que nous allons dire.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Glu !...</hi>
+                            Bien avant notre auteur, un vieux conteur du seizième siècle faisait
+                            ainsi jargonner ses héros :</p>
+          <quote rend="quotation" style="txt_Citation">« O belle, que votre grâce et
+                            votre maintient me gluent ! »</quote>
+          <p style="txt_Normal">Et le bon maître Ronsard, parlant de l’amoureux,
+                            disait aussi :</p>
+          <quote rend="quotation" style="txt_Citation">Il ressemble à l’oiseau lequel
+                            plus se remue</quote>
+          <quote rend="quotation" style="txt_Citation">Captif dans les gluaux plus
+                            fort se renglue.</quote>
+          <p style="txt_Normal">La métaphore, pour être naturaliste, n’en est pas
+                            moins ancienne : elle n’en demeure que plus française… Mais, quelle est
+                            cette « Glu » dont nous entretient M. Richepin ! L’exposition de son
+                            drame va nous l’apprendre.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Au lever du rideau, nous sommes au Croisic, dans le
+                            château du vieux comte de Kerman, une bonne bête de la vieille roche qui
+                            court la maritorne et vie dans l’attente de son « roy ». Il a fort usé
+                            sa vie et perdu ses cheveux au jeu de la galanterie. Mais que
+                            d’illusions encore sous votre crâne, monsieur le comte !</p>
+          <p style="txt_Normal">Dans son salon causent et fument : un jeune idiot, le
+                            vicomte son petit-neveu, beau nourrisseur de cocottes : un chevalier
+                            d’Amblezeuille, qui d’ailleurs n’a rien à faire dans la pièce, et le
+                            docteur Cézambre, médecin principal de la marine, à en juger par les
+                            cinq galons d’or brodés sur le velours grenat des manches de sa tunique.
+                            Salut, monsieur le major ! mais pourquoi diable n’êtes-vous pas à votre
+                            service ?... Ces messieurs bavardent et parlent filles.</p>
+          <p style="txt_Normal">Entre un vieux loup de mer, le matelot Gilloury : un
+                            excellent type de buveur d’eau de vie et de chanteur de complaintes.
+                            Dans une langue imagée, notre matelot vient demander au docteur Cézambre
+                            d’aller faire visite à la mère Marie-des-Anges…</p>
+          <p style="txt_Normal">La pauvre femme est quasi folle depuis que son <hi style="typo_Italique" rend="italic">gars</hi> l’a quittée. Ah !
+                            tonnerre de Brest ! stupide Marie-Pierre ! Il s’est laissé enjôler,
+                            l’innocent, par c’te parisienne de malheur qui a jeté l’ancre au chalet
+                            de la baie des <hi style="typo_Italique" rend="italic">Bonnes-femmes.</hi></p>
+          <p style="txt_Normal">– Oui ! Oui ! Cette chère Fernande, mademoiselle <hi style="typo_Italique" rend="italic">la Glu !</hi> di Kerman,
+                            esquissant une grimace mécontente…</p>
+          <p style="txt_Normal">– La Glu ?</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">– </hi>Eh
+                            oui ! la fine fleur de la galanterie parisienne, la déesse de la rue
+                            Mosnier, l’adorable charmeuse à l’amour de qui nul ne peut s’arracher !
+                            La Glu ! Parce qu’elle a pour devise : « qui s’y frotte, s’y colle… »</p>
+          <p style="txt_Normal">Et le rideau tombe sur ce premier tableau assez terne,
+                            trop dépourvu d’intérêt ; exposition d’une banalité toute classique.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Maintenant, voici la baie des <hi style="typo_Italique" rend="italic">Bonnes-Femmes</hi>. Un décor
+                            superbe. Au fond, la mer se brisant contre les récifs sous un ciel en
+                            tourmente, où par instants se montre la lune. Sur le premier plan, à
+                            gauche, une masse de roches toutes noires sous leur sombre vesture de
+                            varech ; à droite, un élégant chalet bâti sur une terrasse et qui brille
+                            en la nuit d’une lueur discrète. De grands cris de femme se font
+                            entendre :</p>
+          <p style="txt_Normal">« Marie-Pierre ! Marie-Pierre ! »</p>
+          <p style="txt_Normal">C’est la pauvre « ancienne », la mère du gars, la
+                            Marie-des-Anges, qui appelle son fieu à clameurs désespérées. Gillioury,
+                            la bonne pratique, l’accompagne et veut remmener.</p>
+          <p style="txt_Normal">— Allons, la mère, pas de bon sens de faire une telle
+                            sarabande à pareille heure !...</p>
+          <p style="txt_Normal">Elle ne veut rien entendre : « Marie-Pierre !
+                            Marie-Pierre ! » — Eli ben, l’ancienne, poursuit l’amateur de chiques,
+                            puisque vous n’avez pas la jupette de vous taire, j’m’en vais vous
+                            l’appeler, ce coureur ! Cachez-vous seulement derrière le rocher...</p>
+          <p style="txt_Normal">Ainsi fait-elle. Alors, décrochant son <hi style="typo_Italique" rend="italic">banjo</hi>, une guimbarde qu’il
+                            porte toujours en sautoir, notre gibier se met à chanter une sérénade
+                            tout comme s’il était à l’Opéra-Comique « sous le beau ciel des
+                            Espagnes. »</p>
+          <p style="txt_Normal">Le petit gars ouvre la fenêtre et se montre en bras de
+                            chemise sur le balcon.</p>
+          <p style="txt_Normal">— Eh ! c’est toi, l’ami ? Mais il n’a pas le temps de
+                            tenir un long discours ; Mlle La Glu, en simple peignoir de nuit, lui
+                            met la main sur l’épaule :</p>
+          <p style="txt_Normal">— Allons, rentre, grand benêt ? Tu sais, mon mignon,
+                            je t’aime.</p>
+          <p style="txt_Normal">— C’est mon ami, Fernande. </p>
+          <p style="txt_Normal">— Du propre, ton ami ! Un pochard, un vieux soûlaud
+                            !... Allons, chéri, les draps nous attendent ; viens t’en achever la
+                            nuit !</p>
+          <p style="txt_Normal">Mais l’ancienne, la Marie-des-Anges s’est élancée :</p>
+          <p style="txt_Normal">— Marie-Pierre ! Marie-Pierre ! </p>
+          <p style="txt_Normal">— Oh ! là, là ! fait Mlle la Glu ; c’est ta maman,
+                            bijou ! Quelle gueule !</p>
+          <p style="txt_Normal">Et de fait qu’elle est bien en gueule, ce soir-là,
+                            Marie-des-Anges. Elle endégoise ferme à cette demoiselle <hi style="typo_Italique" rend="italic">La Glu</hi>.</p>
+          <p style="txt_Normal">— Ah ça ! est-ce que son gars va devenir un fainéant,
+                            un propre a rien ? Il ne va plus relever les filets ! Est-ce donc elle,
+                            la vieille, qui ira chercher les homards ? (Le homard tient large place
+                            dans ses doléances.) Et pour l’amour de qui se moisit-il ainsi, bon Dieu
+                            ! Pour un avorton, un manche à balai, une punaise sur laquelle tout le
+                            monde a craché !</p>
+          <p style="txt_Normal">Et patati et patata, tous les mots en <hi style="typo_Italique" rend="italic">in </hi>d’être vomis à la file.</p>
+          <p style="txt_Normal">— Voyons ! ne vas-tu pas me venger ? crie La glu au
+                            gars hébété.</p>
+          <p style="txt_Normal">— Oui dà, mon amour !... Il saisit un pot de fleurs et
+                            menace la tête de sa mère ; mais la main du drôle a tremblé et son
+                            projectile n’atteint pas Marie-des-Anges.</p>
+          <p style="txt_Normal">On a beaucoup applaudi l’énergie brutale de ce second
+                            acte. La conception de cette fille galante, écœurée d’amours anémiques
+                            ou d’impuissances séniles, découvrant au bord de la mer un gaillard de
+                            formes athlétiques, bien musclé, bien râble, bien bestial, fort comme un
+                            taureau et comme lui, dur à la besogne qu’elle demande, se gaudissant à
+                            cette vue et soudain sautant sur ce mâle, a paru à beaucoup
+                            d’admirateurs du naturalisme la plus haute expression de l’audace
+                            littéraire. Et de fait, messieurs, ce n’est point là du Florian ! Je
+                            reconnais, d’ailleurs, que nombre d’hystériques, pareilles à La Glu, se
+                            rencontrent à la Salpêtrière dans le service du docteur Charcot. Les
+                            filles galantes, de tous trottoirs, doivent fournir quantité de
+                            pensionnaires. Considérée comme cas pathologique, j’admire, sans
+                            restriction, l’héroïne de M. Richepin... Maintenant, mon tribut de
+                            louanges une fois payé, je poursuis mon analyse.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">« Après la nuit le jour », dit le proverbe. Or, la
+                            nuit d’amour de La Glu vient de prendre fin (troisième tableau) vers les
+                            deux heures de l’après-midi. Madame est déjà en grande toilette ; sous
+                            les armes. Tout en trinquant avec Mlle Mariette, sa femme de chambre,
+                            elle expose à cette confidente ses projets d’avenir et ses desseins du
+                            présent.</p>
+          <p style="txt_Normal">Pour l’instant, elle met proprement le gars à la
+                            porte : il « posera » une semaine, voilà tout. On va faire atteler ;
+                            madame montera dans son panier, prendra en son château le vieux- comte
+                            de Kerman et s’en ira passer huit lunes de miel avec lui à Nantes. Quel
+                            malheur qu’elle soit mariée ! (Cet artifice de dialogue nous apprend
+                            qu’elle est mariée, en effet.) Comme elle amènerait le bon birbe A la
+                            blasonner du titre de comtesse ! Et son coquin d’époux qui ne peut pas
+                            mourir ! N’importe, il y a gros à gagner ; belle affaire... En route
+                            pour Nantes ! Aimable petite dame.</p>
+          <p style="txt_Normal">Marie-Pierre descend enfin de la chambre nuptiale.
+                            Dans quel état on l’a mis, bon Dieu ! ce pêcheur de homards ! Il
+                            s’effondre sur un canapé, s’étire les bras et bâille à se rompre la
+                            mâchoire.</p>
+          <p style="txt_Normal">— Quelle nuit ! mon doux Jésus, et que j’ai sommeil
+                            !...</p>
+          <p style="txt_Normal">Mariette, l’attrape-science de <hi style="typo_Italique" rend="italic">La Glu</hi>, s'approche de lui :</p>
+          <p style="txt_Normal">— Que servirai-je ? Un biscuit et un verre de bordeaux
+                            ? C’est le réveillon ordinaire de ces messieurs...</p>
+          <p style="txt_Normal">— Pas de tisane ! Une croûte de pain et du cidre...</p>
+          <p style="txt_Normal">{3}</p>
+          <p style="txt_Normal">Le gars se taille une tartine et vide le pichet.</p>
+          <p style="txt_Normal">— Mauvais pain et mauvais cidre ! dit ce gourmet
+                            toujours en appétit de ragoût faisandé.</p>
+          <p style="txt_Normal">— Oh ! pour ce que ça coûte à monsieur ! répond
+                            cyniquement la soubrette. </p>
+          <p style="txt_Normal">Puis, changeant de ton :</p>
+          <p style="txt_Normal">— Maintenant, mon garçon, il faut partir. Madame fait
+                            un petit voyage et te renvoie pour quelque temps à ta maman.</p>
+          <p style="txt_Normal">Mais, Marie-Pierre, qui a pris goût, paraît-il, au lit
+                            de palissandre, n’entend pas ainsi. Il ferme les poings, tape du pied,
+                            grince des dents et va s’élancer à la poursuite de sa Glu voyageuse
+                            quand – ô tableau ! – l’ami Gillioury le reçoit dans ses bras et le
+                            jette ensuite dans ceux de « l’ancienne » la mère Marie-des-Anges.</p>
+          <p style="txt_Normal">Dire au lecteur que ce tableau rappelle à la mémoire
+                            deux situations fameuses, l’une de <hi style="typo_Italique" rend="italic">la Dame aux Camélias </hi>d’Alexandre Dumas, l’autre
+                            des <hi style="typo_Italique" rend="italic">Filles de marbre</hi> de
+                            Théodore Barrière, serait, je pense, un soin superflu. Qui, d’ailleurs,
+                            ne serait frappé de la curieuse ressemblance existant entre Fernande
+                            dite <hi style="typo_Italique" rend="italic">La Glu</hi> et Mlle Marco,
+                            sa congénère et devancière de trente années ?... Mais n’insistons pas.
+                            « La nouvelle génération de littérateurs, disait un jour un vétéran des
+                            gloires d’antan, M. d’Ennery, est bien heureuse : elle peut impunément
+                            reproduire tout ce qu’a fait le passé, puisqu’elle refuse de le
+                            connaître ».</p>
+          <p style="txt_Normal">***</p>
+          <quote rend="quotation" style="txt_Citation">Et dig din don,</quote>
+          <quote rend="quotation" style="txt_Citation">Allons à Lorient pêcher la
+                            sardine ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et dig din don,</quote>
+          <quote rend="quotation" style="txt_Citation">Allons à Lorient pêcher le
+                            hareng.</quote>
+          <p style="txt_Normal">Nous sommes à l’Opéra-Comique. C’est la fête des
+                            sardinières. Les garçons et les filles du port de Croisic, costumés
+                            comme ceux du pays de Quimperlé d’il y a quelque cent ans – pourquoi ? –
+                            culottés de la braie et coiffés en longs cheveux plats, dansent une
+                            branle et un <hi style="typo_Italique" rend="italic">hroal</hi>. </p>
+          <p style="txt_Normal">Marie-Pierre pendant ce temps boit et boit comme un
+                            gouffre : pichets de cidre et bouteilles d’eau-de-vie passent dans son
+                            gosier et bientôt enfument sa cervelle. Une parole imprudente que laisse
+                            échapper le cabaretier François, un jovial et un malin, lui apprend que
+                            La Glu son adorée a pendant huit jours fait à Nantes les délices du
+                            comte de Kerman. Aussitôt, ce gars irascible de reproduire les jeux de
+                            scène des actes précédents : grincements de dents, cris gutturaux et
+                            sauvages… « Ah ! nom de Dieu ! nous allons rire ! » Et soudain, l’enragé
+                            prend son élan, culbutant sur son passage Marie-des-Anges, la vieille
+                            qui pleure, et Naïk, une jeunesse qui lui sourit. </p>
+          <p style="txt_Normal">Rien à dire de ce tableau, sinon qu’il est traversé
+                            d’un bout à l’autre par un souffle de poésie champêtre que sauront
+                            apprécier les amis de la couleur locale… Mais pourquoi Fernande, <hi style="typo_Italique" rend="italic">La Glu</hi>, n’a-t-elle pas
+                            daigné venir elle-même arracher le gars à sa mère et à sa fiancée ? Une
+                            telle scène a été attendue de tout le monde pendant la durée entière de
+                            l’acte. L’auteur l’a dédaignée : elle eût été sans doute excellente…
+                            oui, mais si « vieux jeu ! ».</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Cinquième tableau. Encore chez La Glu.</p>
+          <p style="txt_Normal">La donzelle est en pleine occupation – occupation
+                            d’affaires. Le comte de Kerman, le vicomte son neveu et le chevalier
+                            d’Amblezeuille l’entourent et la chiffonnent : trio de vieillards de
+                            tous âges, mais sans chaste Suzanne. </p>
+          <p style="txt_Normal">La porte s’ouvre : le gars se jette en scène avec la
+                            furie d’un bœuf piqué par un taon. D’explications avec l’infidèle, il
+                            n’en veut pas – ou plutôt ses deux poings vont lui en donner, et de
+                            bonnes… Mais toujours chevalier des belles, le comte de Kerman sort un
+                            revolver de sa poche et le braque sur le butor.</p>
+          <p style="txt_Normal">– Tire, eh ! tire donc sur lui ! s’écrie <hi style="typo_Italique" rend="italic">La Glu</hi>, excédée à la fin de
+                            tant d’ardeur.</p>
+          <p style="txt_Normal">De nouveau, la porte s’ouvre et, sur le seul, le
+                            docteur Cézambre s’arrête épouvanté :</p>
+          <p style="txt_Normal">« Ma femme ! »</p>
+          <p style="txt_Normal">Dans Fernande, il vient de reconnaître sa légitime
+                            épouse.</p>
+          <p style="txt_Normal">Alors, hébété, ahuri, le gars, en vrai Breton, donne
+                            de la tête sur la muraille et tombe sur le plancher, le crâne fracassé,
+                            la face sanglante. On l’emporte.</p>
+          <p style="txt_Normal">Une grande scène, bien faite et remplie de tirades
+                            éloquentes, s’engage entre les époux. A qui la faute de tant de
+                            malheurs ?... La Glu démontre péremptoirement à son mari qu’il est le
+                            seul coupable. Pourquoi – pauvre homme ! – n’a-t-il compris les
+                            aspirations de la femme ? Qu’avait-il besoin, l’imprudent, d’épouser
+                            plus jeune que lui ?... Pour conclusion, La Glu offre amoureusement à
+                            l’époux retrouvé de s’asseoir derechef au foyer conjugal et de reprendre
+                            sa place dans son cœur comme dans son lit. Indigné – on le comprend sans
+                            peine – le chirurgien Cézambre refuse ; il crache son mépris à la face
+                            de la drôlesse et lui commande de partir. </p>
+          <p style="txt_Normal">–Quitte ces lieux, malheureuse, avant ce soir ! ou
+                            sinon, prends garde !</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Nous arrivons maintenant à une scène vraiment
+                            superbe : le dénouement.</p>
+          <p style="txt_Normal">Marie-des-Anges et la petite Naïk veillent sur le
+                            sommeil de Marie-Pierre à grand’peine sauvé de la mort. Pour endormir
+                            l’enfant, sa mère lui a chanté la complainte du</p>
+          <quote rend="quotation" style="txt_Citation">Pauv’ gas</quote>
+          <quote rend="quotation" style="txt_Citation">Qu’aimait cell’ qui n’l’aimait
+                            pas.</quote>
+          <p style="txt_Normal">Où M. Richepin a-t-il trouvé cette ballade d’une
+                            mélancolie si navrante ? Elle ne figure pas au <hi style="typo_Italique" rend="italic">Barden- Breiz</hi>, et, pour ma part, je ne la connais
+                            point. Si elle est l’œuvre de sa seule imagination, je m’incline et veux
+                            lui dire : « Monsieur, vous êtes un vrai poète !... »</p>
+          <p style="txt_Normal">Le chirurgien de marine est entré dans la maison du
+                            pêcheur ; il constate que le pauvre garçon est bien malade et ordonne
+                            qu’on le porte en sa chambre. Les deux femmes soulèvent le blessé et
+                            s’éloignent avec lui. Mais voilà qu’au moment où le médecin va sortir il
+                            voit devant lui se dresse sa femme. La Glu n’a pas obéi : elle ose
+                            venir… elle veut son amant…</p>
+          <p style="txt_Normal">– Vous n’entrerez pas ! lui enjoint le docteur
+                            Cézambre.</p>
+          <p style="txt_Normal">– Je suis entrée ! riposte-t-elle, et je vais voir
+                            Marie-Pierre ! </p>
+          <p style="txt_Normal">Déjà, elle gravit les marches de l’escalier rustique
+                            situé au fond de la chambre, quand Marie-des-Anges apparaît.</p>
+          <p style="txt_Normal">– Sors d’ici, voleuse d’enfant !</p>
+          <p style="txt_Normal">La Glu ricane.</p>
+          <p style="txt_Normal">– Sors d’ici ! crie de nouveau la mère, qui saisit une
+                            cognée de bûcheron.</p>
+          <p style="txt_Normal">La Glu monte encore une marche, hautaine, provocante.
+                            Alors, le bras de la mère abat la cognée, et l’ignoble créature roule au
+                            bas de l’escalier et tombe sur le sol – morte.</p>
+          <p style="txt_Normal">– Qu’avez-vous fait ? demande le docteur Cézambre.</p>
+          <p style="txt_Normal">Et comme la vieille femme se tait, stupéfaite de son
+                            crime, le médecin s’empare d’une hache, ouvre violemment la porte, et
+                            appelant les gens du village :</p>
+          <p style="txt_Normal">— Venez voir tous ici comment un mari outragé se venge
+                            et châtie !</p>
+          <p style="txt_Normal">Ce dénouement, d’une énergie féroce, mais d’une
+                            puissante beauté, a fait le succès de la pièce. Il rachète bien des
+                            défauts répandus dans une œuvre dont les crudités de langage ne
+                            suffisent pas toujours à dissimuler les inexpériences scéniques... Mais
+                            quels que soient mes critiques, le drame de M. Jean Richepin n’en est
+                            pas moins un essai de haut vol, à large envergure et qui ne fera
+                            qu’accroître le juste renom de l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">La pièce est montée avec un luxe pittoresque de
+                            costumes et de décors : les artistes sont presque tous excellents.</p>
+          <p style="txt_Normal">Mlle Agar a déployé une science de composition
+                            remarquable dans le rôle de la vieille Marie-des-Anges, « l’ancienne »,
+                            à l’amour maternel presque bestial.</p>
+          <p style="txt_Normal">Un débutant, M. Decori, a compris son rôle de gars
+                            breton en véritable artiste : on ne saurait imaginer avec quelle âpreté
+                            sauvage ce jeune acteur a rendu la physionomie de ce rôle difficile.</p>
+          <p style="txt_Normal">Très intéressants également M. Lacressonnière et M.
+                            Georges Richard dans leurs deux rôles de mari justicier et de galantin
+                            sexagénaire.</p>
+          <p style="txt_Normal">Le comique, M. Petit (Gillioury), a fait
+                            rire : beaucoup de naturel.</p>
+          <p style="txt_Normal">Mais le triomphe de la soirée a été pour Mlle Réjane.
+                            Quelle perversité savamment étudiée dans son allure ! Quel cynisme dans
+                            ses yeux et dans l’intonation de sa voix ! D’une créature répugnante,
+                            elle a fait un type presque effrayant : et dans les palpitations de son
+                            agonie, on a cru voir un instant la merveilleuse artiste Sarah
+                            Bernhardt.</p>
+          <p style="txt_Normal">Le théâtre de l'Ambigu, en dépit de quelques
+                            protestations qui se produiront peut-être, vient de remporter une grande
+                            victoire auprès des lettrés.</p>
+          <p style="txt_Normal">Gilbert-Augustin Thierry.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

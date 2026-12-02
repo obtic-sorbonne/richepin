@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1884-07</term>
+          <term type="title">Lettre de Paris</term>
+          <term type="author">Racot</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Revue générale</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Racot, « Lettre de Paris », <hi style="typo_Italique" rend="italic">Revue générale</hi>, juillet 1884, p. 110-111.</head>
+          <p style="txt_Normal">[…] quelque idée que M. Richepin a dû plus d’une fois rire dans sa barbe d’ébène, d’un succès auquel contribuaient si puissamment et si bénévolement ceux-là même contre lesquels il avait dirigé son livre.</p>
+          <p style="txt_Normal">Mon sentiment est que ce livre, dans lequel on a voulu voir, ou feint de voir une œuvre de passion et d’entraînement, est au contraire un livre systématique, composé de sang-froid par un homme qui possède à fond la langue et les secrets du rythme, et qui, avant tout, rient à arriver à la notoriété rapide. Tirer des pétards est, en France, un moyen sûr de faire retourner les passants. En peinture, comme en littérature, nous en avons de nombreux exemples. M. Richepin, qui est doublé d’un érudit, qui est entré premier à l’école normale et en serait sorti premier s’il l’avait voulu, a perfectionné le pétard, ou plutôt l’a changé en fusée, en feu d’artifice, en bouquets. Il a commencé par <hi style="typo_Italique" rend="italic">tirer</hi> la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, œuvre de révolte sociale qui attira les foudres de la police correctionnelle. Il a <hi style="typo_Italique" rend="italic">tiré</hi> ensuite les <hi style="typo_Italique" rend="italic">Morts bizarres</hi>, recueil de nouvelles plus extraordinaires ou plus horribles que celles d’Edgar Poë. Puis il a abordé le roman et le théâtre, dans un livre et dans un drame où l’on voit un fils tenter d’assommer sa mère avec un pot de fleurs, parce qu’elle trouve mauvaise la cohabitation de ce fils avec une coquine. Tout cela a mis très vite en vue M. Jean Richepin. Il convient de lui rendre cette justice, qu’entretemps il a publié sous le titre <hi style="typo_Italique" rend="italic">les Tendresses</hi> un volume, où l’on trouve sans doute encore bien des violences, mais qui, en résumé, appartient à un tout autre ordre d’idées. <hi style="typo_Italique" rend="italic">Les Tendresses</hi> trahissent un vrai poète, qui, à une autre époque que celle-ci, n’aurait probablement pas songé à demander le succès au tapage et au scandale. Mais M. Richepin est de son temps. Il est jeune, il a du sang, de l’ambition : il ne veut être dupe à aucun prix, et s’étant rendu compte, au premier coup d’œil, de la parfaite bassesse, de la stupide lâcheté de notre société décadente, ayant reconnu, à des précédents déjà nombreux, qu’une œuvre pacifique et pure, même lorsqu’elle est supérieure, met dix ans à pénétrer dans le public et ne nourrit jamais son auteur, M. Richepin s’est dit qu’il fallait donner à ce public, à cette société, ce qu’elle méritait. Il s’est dit : « Tu me maudiras, tu crieras à l’outrage, au subversif, mais au fond tu m’admireras, parce que la force et l’audace sont aujourd’hui les seules choses qui t’imposent, et parce que tu auras peur. » Ainsi a fait M. Richepin et l’événement, comme il n’était pas difficile de le prévoir, lui a donné complètement raison.</p>
+          <p style="txt_Normal">Qu’un livre licencieux, obscène, réussisse, même sans l’ombre de talent, à se vendre à cinquante et cent éditions, tandis qu’un autre livre, honnête, élevé, écoule avec lenteur ses mille ou quinze cents {111} exemplaires, il n’y a à cela rien que de naturel et de logique. Du jour où la loi est faite de telle sorte que de pareilles œuvres s’étalent impudemment aux vitrines des libraires, ou même peuvent être feuilletées en plein vent par les passants, depuis le désœuvré riche, jusqu’à l’ouvrière et le collégien qui passent, il est tout simple que la tentation du mal aboutisse à ce résultat. Il ne s’agit plus ici, en effet, de littérature ; il s’agit de vice. Précisément parce que l’œuvre est vile, médiocre, sans caractère et sans style, elle est accessible aux intelligences les moins ouvertes, et le succès ne vient pas des classes lettrées ou instruites. Mais lorsqu’on se trouve en présence d’un livre comme les <hi style="typo_Italique" rend="italic">Blasphèmes </hi>de M. Richepin, il en va différemment. Ici, d’abord, il s’agit d’un recueil de vers, d’un assemblage de poèmes, tous laborieusement conçus et rendus, où le mot propre a été cherché avec soin, où l’artiste se montre avant même l’athée et le révolutionnaire. Les classes travailleurs, l’ouvrier, et aussi l’enfant liste peu les volumes de vers, et à plus forte raison les vers à prétention didactique et philosophique. Même au théâtre, la forme poétique n’est jamais populaire : elle est un régal de délicat. Lors donc que je constate que les<hi style="typo_Italique" rend="italic"> Blasphèmes</hi> ont atteint soixante éditions, c’est-à-dire ont été tirées à soixante mille exemplaires, je suis bien forcé de conclure que la majeure partie des soixante mille lecteurs qui ont donné trois francs cinquante pour savourer à loisir les imprécations de M. Richepin contre la religion, contre l’autorité, contre la famille, contre la morale, appartiennent à la classe instruite et lettrée. Or, cette classe étant précisément celle qui se targue de représenter la morale, la famille, l’autorité, on arrive à cette constatation attristante, que M. Richepin a accompli ce tour de force, de se faire faire un succès précisément par les gens dont il vilipende le plus cruellement les idées et les croyances.</p>
+          <p style="txt_Normal">J’insiste là-dessus, parce que c’est le plus terrible symptôme de notre décadence. Il s’est trouvé de nobles esprits pour dire hautement l’indignation que provoquait en eux ce livre violent. Personne, que je sache, ne s’est avisé jusqu’à ce jour de juger les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> comme je crois qu’ils doivent être jugés : comme un défi méprisant à la badauderie d’une génération flasque, désorientée et sans boussole. Remarquez d’ailleurs que M. Jean Richepin ne s’en prend point seulement aux catholiques. Personne ne trouve grâce devant ce qu’il appelle ses blasphèmes : c’est un nihiliste qui veut faire table rase de tout ce qui existe. Il écrit dans sa préface :</p>
+          <p style="txt_Normal">« Quand je passe en revue les diverses catégories d’opinions que j’attaque sans quartier, opinions souvent contraires entre elles, mais toutes unies contre moi, je me demande avec inquiétude à qui ma sincérité ne sera pas désagréable. Avant tout, je vais scandaliser les dévots, les fidèles d’une religion organisée, quelle qu’elle soit. »</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

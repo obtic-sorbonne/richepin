@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-12-06</term>
+        <term type="title">Tous fumistes !</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Matin</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Tous fumistes ! » <hi style="typo_Italique" rend="italic">Le Matin</hi>, 6 décembre 1884, p. 1.</head>
+          <p style="txt_Normal">Depuis tantôt deux mois, le poète des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> et le traducteur attitré de Shakespeare pour Mme Sarah Bernhardt, a laissé se former peu à peu autour de lui une légende qui, sans doute, ne déplaisait pas à cet habile metteur en scène.</p>
+          <p style="txt_Normal">Un beau jour, mystérieusement, dans les petits coins, quelques amis de Richepin se racontent à l'oreille qu’une rupture éclatante vient d'avoir lieu entre l'auteur de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> et sa fameuse interprète. Peu à peu, le bruit va grandissant. Richepin, pour fuir la charmeuse, s'est embarqué pour les pays d'outre-mer ; il est parti pour Terre-Neuve.</p>
+          <p style="txt_Normal">En même temps, Mme Sarah-Bernhardt tombe malade, et va s'enfermer dans son cottage de Sainte Adresse. La légende est faite. Calypso ne peut se consoler du départ d'Ulysse.</p>
+          <p style="txt_Normal">Cependant Paris, la ville oublieuse, ne s'occupait plus ni de cette fuite poétique, ni de ce grand désespoir de la tragédienne à la voix d'or.</p>
+          <p style="txt_Normal">Tout à coup c'est d’Alger qu'arrive la nouvelle. Une dépêche met en émoi le « tout-Paris » qui commence à la place de l'Opéra pour finir faubourg Montmartre : Richepin est fou ! Il a voulu entrer à la Trappe, puis, comme les religieux ont fermé la porte à ce mécréant, nouveau saint Jean-Baptiste, il s'est enfui au désert. Et Paris s'inquiète, et les journaux racontent le grand événement, et le nom de Richepin vole de bouche en bouche</p>
+          <p style="txt_Normal">Eh bien Paris, la presse, le boulevard ont été victimes d'une simple mystification.</p>
+          <p style="txt_Normal">Légende, le départ pour Terre-Neuve ! Légende, la folie ! Légende, la fuite au désert !</p>
+          <p style="txt_Normal" rend="ad_local_normal_gras">Chez Richepin.</p>
+          <p style="txt_Normal">Un rédacteur du <hi style="typo_Italique" rend="italic">Matin</hi> s'est présenté hier, dans la journée, au domicile de Richepin.</p>
+          <p style="txt_Normal">Bien loin, bien loin, à deux pas des fortifications, le poète a planté sa tente dans une petite rue qui va du boulevard Pereire au chemin de ronde, et qui porte le nom de rue Galvani. Au numéro 7 de cette rue, on voit un petit hôtel précédé d'un petit jardin : c'est là que, depuis quelques années, demeurent Richepin et sa famille.</p>
+          <p style="txt_Normal">En arrivant, le rédacteur du <hi style="typo_Italique" rend="italic">Matin</hi> remarque que les volets de la maison sont fermés ; fermés aussi les volets de la grille, et, même en montant sur le siège de son cocher, il est impossible à notre collaborateur de plonger un regard indiscret dans le jardin.</p>
+          <p style="txt_Normal">La maison serait-elle inhabitée ?</p>
+          <p style="txt_Normal">Le rédacteur du <hi style="typo_Italique" rend="italic">Matin</hi> sonne. La porte reste close : personne ne vient. Notre collaborateur veut en avoir le cœur net, il resonne, deux fois, trois fois. Toujours même silence. Enfin, il se pend à la sonnette et l’agite fébrilement. On entend d'abord une fenêtre s'ouvrir, puis des pas font craquer le sable du jardin. Un petit coin d’un volet de la grille s'entr'ouvre, mais un tout petit coin, et la tête d'une soubrette accorte apparaît.</p>
+          <p style="txt_Normal">M. Richepin ?</p>
+          <p style="txt_Normal">– Il n'est pas ici, monsieur. </p>
+          <p style="txt_Normal">– Mme Richepin ? </p>
+          <p style="txt_Normal">– Elle voyage avec monsieur.</p>
+          <p style="txt_Normal" rend="ad_local_normal_gras_italique">Un voyage sentimental.</p>
+          <p style="txt_Normal">– Pourriez-vous me donner des nouvelles de Richepin, tout au moins ; on prétend qu'il vient de devenir fou !</p>
+          <p style="txt_Normal">– Ah ! monsieur vient de la part d'un journal ! Eh ! bien, tout ce qu'on a dit sur monsieur, c'est autant de mensonges.</p>
+          <p style="txt_Normal">– Vraiment ?</p>
+          <p style="txt_Normal">Jamais monsieur n'a été dans une maison de santé en Auvergne, il n'est pas plus fou que moi, et jamais il ne s'est mieux porté. </p>
+          <p style="txt_Normal">– Mais où est-il ?</p>
+          <p style="txt_Normal">Monsieur voyage, avec madame et ses enfants. </p>
+          <p style="txt_Normal">–Pouvez-vous me dire au moins où il voyage ? </p>
+          <p style="txt_Normal">– Oh cela monsieur, c'est impossible ! Monsieur ne veut pas qu'on sache où il est. Il ne le veut à aucun prix.</p>
+          <p style="txt_Normal">– Pourquoi ce mystère ?</p>
+          <p style="txt_Normal">– Oh ! Monsieur doit savoir pourquoi. </p>
+          <p style="txt_Normal">–Richepin aurait il peur qu'une dame ne courût après lui ?</p>
+          <p style="txt_Normal">– !!!!!!!!!!!!</p>
+          <p style="txt_Normal">La consigne ne vous permet pas d'en dire davantage ?</p>
+          <p style="txt_Normal">– !!!!!!!</p>
+          <p style="txt_Normal">Aussitôt la soubrette referme son volet ; elle a déjà disparu quand elle murmure</p>
+          <p style="txt_Normal">– Bonsoir, monsieur !</p>
+          <p style="txt_Normal">On entend encore le sable crier dans le jardin, puis une serrure grincer. Et la maison du poète rentre dans son mystérieux silence.</p>
+          <p style="txt_Normal" rend="ad_local_normal_gras">Le mystificateur.</p>
+          <p style="txt_Normal">Nous avons vu, hier, quelques amis de Richepin, tous ont été très frappés de la nouvelle publiée hier et se sont indignés contre le mystificateur ou la mystificatrice. Beaucoup en effet, prétendent que l'auteur de cette fumisterie serait une femme. Mais nous n'en croyons rien.</p>
+          <p style="txt_Normal">Ce qui est certain, c'est qu'une dépêche a été envoyée et envoyée d'Alger. Voilà une belle affaire à élucider pour notre habile chef de sûreté, M. Kuehn. </p>
+          <p style="txt_Normal" rend="ad_local_normal_gras">Un ami de Richepin.</p>
+          <p style="txt_Normal">D'autre part, le <hi style="typo_Italique" rend="italic">Gil Blas</hi>, ce matin, publie la note suivante</p>
+          <p style="txt_Normal">Nous avons reçu hier, au moment de mettre sous presse, une dépêche concernant l'état de santé de notre collaborateur et ami Jean Richepin. L'heure avancée à laquelle nous est parvenu ce télégramme ne nous permettait pas de contrôler l'exactitude de la terrible nouvelle qu'il contenait. Nous avons dû par suite l'enregistrer purement et simplement, en nous réservant toutefois de vérifier l'exactitude du fait et en gardant l'espoir de le voir démentir. Fort heureusement, il ne s'agissait là que d'une mystification lamentable, dont l'origine doit être recherchée et établie.</p>
+          <p style="txt_Normal">Nous avons télégraphié, en effet, à l'un de nos confrères d'Alger, à qui sa situation de journaliste en vue permet d'être bien informé. Il nous a été répondu par lui qu'après informations prises, personne en Algérie n'avait connaissance de ce fait.</p>
+          <p style="txt_Normal">D'autre part, nous avons envoyé au domicile particulier de notre collaborateur. Précisément, son père venait d'envoyer de ses nouvelles. Jean Richepin, qui, depuis deux mois, voyage avec sa femme et son fils Jacques, était hier en parfaite santé.</p>
+          <p style="txt_Normal">Par surcroit nous avons été rendre visite à celui des amis du poète qui est son correspondant à Paris : un récent télégramme de Richepin lui donnait les nouvelles les plus rassurantes.</p>
+          <p style="txt_Normal">Il n'y a donc là, nous le répétons, qu'une mystification sinistre, et il importe de savoir le nom du drôle qui en est l'auteur et à quel mobile il a obéi. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

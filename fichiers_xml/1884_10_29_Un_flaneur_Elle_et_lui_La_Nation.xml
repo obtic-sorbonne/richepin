@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-10-29</term>
+        <term type="title">Elle et lui</term>
+        <term type="author">Un flâneur</term>
+        <term type="publisher">La Nation</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Un flâneur, « Elle et lui », <hi style="typo_Italique" rend="italic">La Nation</hi>, 29 octobre 1884, p. 1. </head>
+          <p style="txt_Normal">Il n'est question, depuis une semaine, que de la maladie de Mme Sarah Bernhardt. Non contents de nous donner, chaque matin, le bulletin de santé de la tragédienne, les gazetiers, pour qui rien n'est sacré, ont conté par le menu l’histoire de cette maladie plutôt morale que physique. </p>
+          <p style="txt_Normal">En romanciers-feuilletonistes habiles, ils ont parlé d'abord vaguement, avec force points suspensifs, de fatigues physiques excessives, de peines de cœur qu'il serait inhumain de dévoiler. Puis, la curiosité du public étant suffisamment éveillée, ils ont étalé en plein soleil le linge intime de l'artiste, pour la plus grande joie des badauds. On sait maintenant, dans les cinq parties du monde, que Mme Sarah Bernhardt est malade du mal d’amour, qu'un poète, M. Jean Richepin, l'a abandonnée, et qu'elle s'en va, nouvelle Calypso, errer sur les roches de Sainte-Adresse, clamant sa douleur aux vents de la mer. Au risque de passer pour un naïf, j'avouerai très franchement que je ne goûte pas beaucoup ce genre de reportage. Il aurait mieux valu, à mon avis, garder le silence sur cette aventure. La vie privée d’une femme doit être respectée, cette femme fût-elle la dernière des « filles ». Une comédienne ne relève du public qu’au théâtre, et c’est faire une mauvaise action que montrer et fouiller à coups de plume ses misères intimes.Ah ! si Mme Sarah Bernhardt pouvait lire, dans la solitude de Sainte-Adresse où elle s’est enfermée, tout ce qu’on imprime sur son compte, j’imagine qu’elle ferait d’amères réflexions. Si elle ne peut souffrir et pleurer sans que tout le monde le sache, c’est parce qu’elle-même a pris soin de prendre maintes fois l’opinion publique pour juge, dans des affaires purement personnelles. On ne joue pas impunément avec la réclame ; elle finit par tuer ceux qui en ont trop abusé.</p>
+          <p style="txt_Normal">Si Mme Sarah Bernhardt est à plaindre, M. Jean Richepin, lui, est profondément ridicule. Beau comme un jeune homme, plein de talent, la vie s’ouvrait belle pour lui. A l’âge où les poètes balbutient encore et font rimer jour avec amour, il a publié un volume de vers admirables, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. </p>
+          <p style="txt_Normal">D’autres œuvres ont suivi : <hi style="typo_Italique" rend="italic">Les Morts bizarres</hi>, les <hi style="typo_Italique" rend="italic">Caresses</hi>, <hi style="typo_Italique" rend="italic">Madame André</hi>, les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> qui lui firent une célébrité.</p>
+          <p style="txt_Normal">Mais la maladie de la réclame, qui fait tant de victimes, l’a gagné. Malgré les conseils de ses plus sincères amis, il s’est jeté, tête baissée, dans le cabotinage. La figure barbouillée de fard, vêtu d’oripeaux, on l’a vu sur les planches d’un théâtre jouer le rôle principal d’une de ses pièces.</p>
+          <p style="txt_Normal">Lui, le dompteur de mots, venait, à la fin de chaque acte, saluer le public comme un cabotin qui a bien dégoisé son « couplet », lui qui avait au front le vert laurier des poètes quémandait les couronnes en papier peint. C’était pitoyable.</p>
+          <p style="txt_Normal">Il a fini par comprendre tout le ridicule de sa situation. Il a quitté ses habits de carnaval, il a rompu brusquement la liaison qui le faisait vivre comme un chien à l’attache, et il est rentré dans sa petite maison tapissée de fleurs et de lierre grimpant. Espérons qu’il n’en sortira plus, et que, débarbouillé dans l’aurore et séché dans le soleil, il nous fera entendre encore ces belles et hardies chansons qu’il chante si bien.</p>
+          <p style="txt_Normal">Un flâneur.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

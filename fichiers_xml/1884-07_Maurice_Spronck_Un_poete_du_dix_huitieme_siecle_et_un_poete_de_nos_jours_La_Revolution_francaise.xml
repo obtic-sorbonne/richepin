@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1884-07</term>
+          <term type="title">Un poète du dix-huitième siècle et un poète de nos jours</term>
+          <term type="author">Maurice Spronck</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Révolution française</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Spronck, « Un poète du dix-huitième siècle et un poète de nos jours », <hi style="typo_Italique" rend="italic">La Révolution française, </hi>juillet 1884, p. 31-40.</head>
+          <p style="txt_Normal">Il est rare que l'écrivain le plus soucieux d'originalité n'ait pas avant lui quelque précurseur qui non seulement a émis des idées identiques aux siennes pour le fond, mais même les a présentées dans une forme et selon un mode aisément assimilables à la forme de l'œuvre que l'on considère comme entièrement nouvelle. Que l'auteur connaisse ou non cet ancêtre qui l'a précédé sur la route, que les ressemblances résultent d'imitations ou d'un simple rapprochement fortuit, peu importe au point de vue de la valeur littéraire ! Et cependant l'analogie devient sans conteste plus piquante si elle est inconsciente, et si l'on peut établir que les deux auteurs sont parvenus au même point sans être guidés l'un par l'autre et sans avoir cherché à se rejoindre. Les exemples de pareilles rencontres sont extrêmement fréquents dans l'histoire de la littérature ou de la philosophie on en pourrait citer des centaines et c'en est encore un nouveau que nous signalons aujourd'hui. A un siècle d'intervalle, deux poètes dont le plus ancien est probablement inconnu à l'autre se sont posés non seulement en négateurs, {32} mais même en blasphémateurs de la divinité. Le premier, Sylvain Maréchal, publiait en 1781 un <hi style="typo_Italique" rend="italic">Poème moral sur Dieu</hi>, œuvre très peu lue de son temps et maintenant complètement oubliée. Quant au second, Jean Richepin, il y a quelques semaines qu'il a donné son dernier volume de vers, dont le titre est déjà une profession de foi.</p>
+          <p style="txt_Normal">Il va sans dire qu'ici nous ne relevons les similitudes qui peuvent exciter entre Sylvain Maréchal et Jean Richepin qu'à titre de curiosité littéraire et sans intention aucune d'en tirer le moindre argument contre la puissance imaginative de ce dernier. Il a pris son bien où il lui a plu, quelquefois dans le trésor encore inexploré des civilisations orientales. Sur de vieux sujets il a mis son style personnel et ses rimes. Rien de mieux. Tous les poètes, à commencer par Victor Hugo, dans la <hi style="typo_Italique" rend="italic">Légende des siècles</hi>, pourraient encourir tout aussi fortement que lui l'étrange accusation de plagiat ; si l'on recherchait avec soin les sources auxquelles ils ont puisé, les vers qu'ils ont imités, les passages qu'ils ont traduits. D'ailleurs, dans le cas présent, la différence de mérite est telle entre les deux hommes qu'il ne viendra jamais à l'esprit de personne de reprocher à notre contemporain d'avoir été le copiste d'un écrivain assez obscur, mort et oublié depuis longtemps.</p>
+          <p style="txt_Normal">C'est même une tâche assez délicate que de mettre en parallèle dans une même étude d'une part le vers incolore, mal rythmé et à peine rimé dont se servit toute l'école du dix-huitième siècle, d'autre part la poésie éclatante, à rimes riches et à métaphores hardies, que le romantisme a fait triompher de de nos jours. Sylvain Maréchal, déjà bien terne par lui-même, apparaîtra à côté de l'auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> plus pâle encore. Aussi n'est-ce pas un intérêt de style ni une émotion poétique qu'il faut chercher dans son œuvre ce qu'on y peut trouver, c'est la manifestation d'un certain état psychologique qui se produit avec des allures particulières, parfaitement identiques {33} à celles qu'on découvre dans Jean Richepin dès qu'il agite la question religieuse.</p>
+          <p style="txt_Normal">Ni l'un ni l'autre n'a inventé l'athéisme. Ce qui les distingue de leurs nombreux devanciers, c'est l'ardeur acharnée et presque fanatique avec laquelle ils défendent leur idée du néant. Ils en ont fait une sorte de divinité nouvelle aux pieds de laquelle ils brûlent tout leur encens et chantent leurs cantiques les plus enthousiastes ce ne sont plus les négateurs sereins, les philosophes qui, après une vie d'études et de recherches, en arrivent à conclure que Dieu est une chimère, et qui se réfugient dans un calme mélancolique, sans cris haineux et sans blasphèmes. Ici nous sommes en présence, on pourrait dire, d'apôtres, qui ne supportent pas une religion en concurrence avec la leur ; ils ont presque l'air de provoquer leurs adversaires et leur attitude de défi semble faite pour exciter la foule, appeler la riposte et soulever le scandale.</p>
+          <p style="txt_Normal">Prenons la préface que Jean Richepin place au début de son œuvre. Comme il s'attend lui-même à n'être pas compris, il a soin d'indiquer aux dévots, aux déistes, à tous les philosophes, aux matérialistes aussi bien qu'aux autres, que c'est à eux qu'il en veut ; et, avant que personne puisse songer à l'attaquer, il prévient en se vantant qu'il s'est montré sans pitié pour les spiritualistes <hi style="typo_Italique" rend="italic">religiosâtres</hi>, pour les sectateurs de la Raison qui le verront <hi style="typo_Italique" rend="italic">cracher dans leur stupide encensoir</hi>. Toutes les oies du Capitule vont clabauder contre lui. Il s'attend à ne plaire à personne, à être jugé à tort et à travers, calomnié, vilipendé, voire persécuté. Peu importe il se croisera les bras devant ces persécutions dont il ne met pas l'imminence en doute et en quelques lignes il confesse nettement sa foi dans une langue parfaitement claire et accessible à tous </p>
+          <p style="txt_Normal">« Coûte que coûte, j'ai emboîté le pas à mon athéisme jusqu'au bout. Partout où se cachait l'idée de Dieu, j'allais vers elle pour la tuer. Je poursuivais le monstre sans me laisser effrayer {34} ni attendrir, et c'est ainsi que je l'ai frappé dans ses avatars les plus subtils ou les plus séduisants, j'entends le concept de cause, la foi dans une loi, l'apothéose de la science, la religion dernière du Progrès, Voilà ce que j'ai fait, et quelle qu'en doive être l'issue, je ne saurais m'en repentir » ; Sylvain Maréchal ne se pose pas devant le public avec la même insolente hauteur et il use assurément d'une forme moins violente dans l'exposé de son système. Cependant si l'on songe que le <hi style="typo_Italique" rend="italic">Poème moral de Dieu</hi> remonte à 1781 et qu'il a été, par conséquent, publié à une époque où l'Eglise possédait une puissance singulièrement plus étendue qu'à présent, on en arrive à reconnaître que l'écrivain du siècle dernier a de beaucoup sur- passé en audace notre contemporain. En 1781, il y avait dix- neuf ans que Calas avait été roué, quinze seulement qu'on avait brûlé vif le chevalier de Labarre, et l'auteur pouvait garder encore, net et précis dans sa pensée, le souvenir des terribles exécutions qu'avait provoquées un clergé ombrageux. Lui, plus que tout autre, il aurait pu s'attendre à être <hi style="typo_Italique" rend="italic">calomnié, vilipendé</hi>, voire <hi style="typo_Italique" rend="italic">même persécuté</hi> et lui aussi cependant, il met je ne sais quelle fanfaronnade à se proclamer le négateur de Dieu et des dieux. Toutes ses œuvres révèlent l'intention manifeste de frapper la foule par la hardiesse de ces conceptions, et il renverse les idées, unanimement admises jusqu'à lui, en quelque sorte avec l'éclat que les premiers chrétiens mettaient à détruire les statues des dieux. Son <hi style="typo_Italique" rend="italic">Dictionnaire des Athées</hi> contient les noms de saint Augustin, de Bossuet, de Leibnitz dans son <hi style="typo_Italique" rend="italic">Almanach des honnêtes gens</hi>, publié avant la Révolution, en 1788, ce n'est pas Satan qu'on trouve comme dans la chanson de Béranger, entre Épicure et Ninon, mais Jésus-Christ en personne. Et s'il n'écrit pas de préface au Poème sur Dieu, c'est que la première page, avec son titre, son épigraphe, ses indications de librairie, est déjà tout un audacieux exposé de doctrines. Quand un homme indique le lieu et la date de la {35} publication par ces mots : « <hi style="typo_Italique" rend="italic">A Athéopolis</hi> – <hi style="typo_Italique" rend="italic">L'an premier du règne de la Raison</hi> » on peut sans crainte de méprise se prononcer sur son compte. Nous sommes en face d'un adorateur exclusif de la Raison et de la Vertu. <hi style="typo_Italique" rend="italic">Ad majorem gloriam virtutis</hi>, dit-il ; c'est la première phrase qui frappe les yeux quand on ouvre le volume, et c'est la dernière qu'on retrouve à la fin, après l'épilogue, après l'épitaphe que Sylvain Maréchal avait préparée lui-même pour sa tombe. Il semble avoir voulu enfermer son œuvre dans une double affirmation de respect pour la seule abstraction à laquelle il reconnaisse devoir un culte. Quant à Dieu ou aux dieux, les deux vers placés en épigraphe générale en font immédiatement justice :</p>
+          <quote rend="quotation" style="txt_Citation">L'homme a dit : « Faisons Dieu ; qu'il soit à notre image. » </quote>
+          <quote rend="quotation" style="txt_Citation">Dieu fut : et l'ouvrier adora son ouvrage.</quote>
+          <p style="txt_Normal"><lb/>Cette idée de la création de Dieu par l'homme et de l'influence humaine sur la nature divine on la retrouve à plusieurs reprises dans le poème. Elle apparaît également, de temps à autre, dans Jean Richepin. </p>
+          <quote rend="quotation" style="txt_Citation">O Dieu ! mirage vain des désirs d'ici-bas.</quote>
+          <quote rend="quotation" style="txt_Citation">Ta gloire et ton orgueil sont le fruit de nos songes,</quote>
+          <quote rend="quotation" style="txt_Citation">Et sans nous tu n'es pas.</quote>
+          <p style="txt_Normal">Et plus loin il dit de Jésus :</p>
+          <quote rend="quotation" style="txt_Citation">Le dernier né des dieux,</quote>
+          <quote rend="quotation" style="txt_Citation">Homme très doux que l'homme a fait très odieux.</quote>
+          <p style="txt_Normal">Mais les coïncidences se distinguent bien plus nettes et plus nombreuses à mesure qu'on feuillette le volume, et peu à peu on en rencontre toute une série qu'on ne saurait attribuer au seul hasard, encore moins à un plagiat, et qui deviennent explicables, étant donnée la similitude de but où tendent les deux écrivains.</p>
+          <p style="txt_Normal">{36} Il y a peu d'hommes qui, dans le calme de la nuit, ne se soient laissé aller à une sorte d'émotion mystique devant les étoiles, ces millions d'étoiles qui vers nous clignent si doucement des yeux. Tous les poètes ont chanté avec plus ou moins de lyrisme la splendeur des cieux constellés d'astres. Les plus religieux, comme Lamartine, chaque fois qu'ils ont repris le sujet, y ont retrouvé les aspirations les plus sublimes et ont élevé vers le créateur des hymnes d'enthousiaste adoration. D'autres plus sceptiques, mais non moins artistes, se sont contentés de célébrer la beauté plastique du tableau. Même l'athée de parti pris – comme Jean Richepin, – le philosophe sauvage qui se jure d'écraser sous les sabots des <hi style="typo_Italique" rend="italic">noirs chevaux de sa pensée</hi> toute la foule des divinités auxquelles nous dressions des autels, le voilà qui se sent envahir par un respectueux recueillement il hésite il doute de sa négation humblement, en implorant à deux genoux, il commence sa requête et lui qui, au début, nous avait si catégoriquement proclamé l'inanité de nos dieux, il vient demander à ces cierges, qui éternellement scintillent dans l'espace, le mot de l'énigme indéchiffrable. Peu à peu l'extase le domine il oublie ses serments de destruction il cesse de voir le but qu'il s'est proposé, et lui, Jean Richepin, il termine le morceau par une prière, et s'adressant aux étoiles il leur dit :</p>
+          <quote rend="quotation" style="txt_Citation">O vous que j'aime tant, ô vous que je bénis,</quote>
+          <quote rend="quotation" style="txt_Citation">Ma prière vers vous comme un oiseau s'élance.</quote>
+          <quote rend="quotation" style="txt_Citation">Ah ! ne la laissez pas dans les cieux infinis</quote>
+          <quote rend="quotation" style="txt_Citation">A travers les hasards errer à l'aventure !</quote>
+          <quote rend="quotation" style="txt_Citation">Dans vos seins maternels qu'elle trouve des nids ! </quote>
+          <quote rend="quotation" style="txt_Citation">A la pauvrette en pleurs que le doute torture, </quote>
+          <quote rend="quotation" style="txt_Citation">Montrez le clair chemin qui conduit au savoir ;</quote>
+          <quote rend="quotation" style="txt_Citation">Ouvrez-lui vos secrets merveilleux eu pâture ;</quote>
+          <quote rend="quotation" style="txt_Citation">Donnez-lui la clarté que vous semblez avoir ;</quote>
+          <quote rend="quotation" style="txt_Citation">Changez en hymne ardent sa cantilène triste ; </quote>
+          <p style="txt_Normal">{37}</p>
+          <quote rend="quotation" style="txt_Citation">Et dans le sanctuaire obscur faites lui -voir</quote>
+          <quote rend="quotation" style="txt_Citation">L'éternelle splendeur de l'Être, s'il existe !</quote>
+          <p style="txt_Normal"><lb/>S'il existe ! – C'est au dernier mot seulement que reparaît l'homme de la préface et des autres pièces du volume. Et encore est-il bon de noter que ce mot est moins une affirmation d'athéisme qu'un simple doute émis sur une question irrésoluble.</p>
+          <p style="txt_Normal">Sylvain Maréchal, en semblable occurrence, est plus conséquent avec ses principes : il ne les dément pas il profite même de l'occasion pour les affirmer avec une énergie nouvelle. Car, lui aussi, il a composé une requête aux étoiles ; lui aussi, en face des astres, il s'est demandé si tant de merveilles ne décelaient pas une intelligence suprême. Mais moins artiste, moins poète que Jean Richepin, il a su garder son sang-froid, et, aux questions posées par lui, sans hésitation il a répondu lui-même : non.</p>
+          <quote rend="quotation" style="txt_Citation"><lb/>O Toi ! le souverain du monde planétaire,</quote>
+          <quote rend="quotation" style="txt_Citation">Astre majestueux qui féconde la terre</quote>
+          <quote rend="quotation" style="txt_Citation"><lb/>Sans se mouvoir. Soleil ! qui meus tout, es-tu Dieu ? </quote>
+          <quote rend="quotation" style="txt_Citation">Non tu n'es qu'un foyer de lumière et de feu. </quote>
+          <quote rend="quotation" style="txt_Citation">Astre plus doux, et toi, des nuits reine paisible, </quote>
+          <quote rend="quotation" style="txt_Citation">Dont le pâle flambeau plaît à l'amant sensible ;</quote>
+          <quote rend="quotation" style="txt_Citation">Toi qui brilles, dit-on, d'un éclat emprunté,</quote>
+          <quote rend="quotation" style="txt_Citation">Tu prétends encor moins à la divinité.</quote>
+          <quote rend="quotation" style="txt_Citation"><lb/>Feux sans nombre, habitants de la voûte azurée,</quote>
+          <quote rend="quotation" style="txt_Citation">Êtes-vous Dieux aussi ? Toi, profond empirée </quote>
+          <quote rend="quotation" style="txt_Citation">Quand le peuple sur toi lève en tremblant les yeux,</quote>
+          <quote rend="quotation" style="txt_Citation">Ciel, le dernier de tous, lui caches-tu des dieux ?</quote>
+          <quote rend="quotation" style="txt_Citation">Non… l'Être qu'on adore est l'âme universelle ;</quote>
+          <quote rend="quotation" style="txt_Citation">La nature agissante en fournit le modèle.</quote>
+          <p style="txt_Normal"><lb/>Quelle piètre poésie à côté de la prière aux étoiles mais n'est-elle pas un nouvel exemple curieux de ce parallélisme d'inspirations entre deux écrivains étrangers l'un à l'autre ? Parfois ce n'est pas seulement la pensée qui est identique ; {38} les mêmes expressions, les mêmes vocables se retrouvent. Jean Richepin résume en deux mots les intentions agressives qui remplissent son œuvre et il l'intitule les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> ; Sylvain Maréchal condense en un vers tous ses sentiments à l'égard de la divinité :</p>
+          <quote rend="quotation" style="txt_Citation">Et si je pense à Dieu c'est pour le blasphémer.</quote>
+          <p style="txt_Normal">dit-il. Même idée, mêmes termes.</p>
+          <p style="txt_Normal">Néanmoins le poète du dix-huitième siècle, soit par prudence, soit par tempérament, use d'une forme moins violente dans ses réquisitoires, et, s'il blasphème, c'est plutôt par ses conclusions négatives que par des injures. Il intente de nouveau à Dieu le procès qui lui a été fait et refait des centaines de fois, dans le <hi style="typo_Italique" rend="italic">de natura rerum</hi> de Lucrèce, par exemple, ou encore dans un livre qu'on ne s'attendrait guère à voir citer comme un monument d'impiété, dans la Bible, dans le poème de Job. Il contemple le monde il y voit le mal régner sans opposition et son triomphe lui parait un irréfutable argument : </p>
+          <quote rend="quotation" style="txt_Citation"><lb/>Les ris du crime heureux, les pleurs de l'innocence,</quote>
+          <quote rend="quotation" style="txt_Citation">Tout atteste d'un Dieu la malice ou l'absence.</quote>
+          <p style="txt_Normal"><lb/>Si d'autre part il regarde la société, il la trouve gouvernée par des rois et des prêtres, tous plus ou moins revêtus d'une mission sacrée, et tous plus ou moins souillés de meurtres et de débauches. Dieu, aussi bien qu'un autre souverain, sera responsable des infamies de ses mandataires non sans une apparence de raison, le poète lui jette à la face les monstruosités commises en son nom, et il dénie à ce despote féroce le moindre droit au respect des sages qui ont vécu, souffert et qui parfois sont morts pour le triomphe de la vérité et de la vertu.</p>
+          <p style="txt_Normal">Et puisqu'il faut à l'humanité des objets d'adoration, des êtres à qui rendre un culte matériel et tangible, les voilà ceux dont on doit placer les images sur des autels ce sont les sages. Leur mémoire mérite d'être à jamais respectée de la foule. Ils symboliseront les vertus :</p>
+          <quote rend="quotation" style="txt_Citation"><lb/>S'il nous fallait des dieux pour être nos modèles,</quote>
+          <quote rend="quotation" style="txt_Citation">Dans le chemin du vrai nos conducteurs fidèles,</quote>
+          <quote rend="quotation" style="txt_Citation">Que ne choisissons-nous un Socrate, un Caton ?</quote>
+          <quote rend="quotation" style="txt_Citation">Ces dieux ne seraient point un fantôme, un vain nom.</quote>
+          <quote rend="quotation" style="txt_Citation">Qu'Antonin soit pour nous le dieu de la prudence</quote>
+          <quote rend="quotation" style="txt_Citation">Bénissons dans Henri le dieu de la clémence, etc., etc.</quote>
+          <p style="txt_Normal">Voilà donc les hommes affranchis de l'idée divine d'où sont sortis tous les malheurs et tous les crimes du monde. Dès lors nous allons voir renaître <hi style="typo_Italique" rend="italic">le temps de l'âge d'or</hi>, et l'humanité délivrée subitement de ses passions mauvaises ne vivra plus que pour la pratique de la sagesse et de la vertu. Elle trouvera sa récompense dans le parfait bonheur, goûté dès ici-bas et dû au calme de la vie, à la contemplation de la nature, à la jouissance modérée de tous les plaisirs moraux et physiques nous arrivons en somme à l'épicurisme, dans la belle et noble acceptation du mot.</p>
+          <p style="txt_Normal">Toutes ces idées ne sont pas neuves. Nous les retrouvons dans <hi style="typo_Italique" rend="italic">les Blasphèmes</hi>, analogues quant au fond, rajeunies dans la forme par l'incomparable talent de dompteur de mots auquel est due la meilleure gloire de Jean Richepin seules, ses conclusions peuvent au premier abord sembler différentes, et elles présentent cette originalité assez étrange d'être formées de deux théories absolument opposées. Là encore, son sens artistique l'a conduit à une contradiction le philosophe devait logiquement être amené à l'épicurisme. Mais d'autre part le poète, séduit par la sombre beauté du nihilisme, se laisse bercer dans les rêves d'une destruction grandiose de tous les dogmes, de toutes les croyances, de toutes les vertus sur lesquelles a vécu l'humanité. Et quand on a fini le volume, on se demande si {40} l'auteur est un adepte d'Épicure ou un disciple de Schopenhauer, deux écoles qui sont précisément, la négation l’une de l'autre.</p>
+          <p style="txt_Normal">Au reste nous n'avons ici à discuter la valeur philosophique ni de l'œuvre de Sylvain Maréchal, ni des poèmes de Jean Richepin. Le grand et mérité succès qu'a obtenu ce dernier nous a fourni l'occasion de rappeler le nom d'un écrivain contemporain de la Révolution française. Pour ce qui est de savoir si Dieu existe, si l'athéisme serait utile à répandre dans les sociétés, si même, étant donnée la nature humaine, il est susceptible d'être jamais propagé, ce sont des questions qu'il faut laisser résoudre aux métaphysiciens et aux psychologues ; depuis des siècles ils les agitent vainement, et il est probable qu'ils les agiteront longtemps encore avant qu'on puisse déclarer la discussion définitivement close.</p>
+          <p style="txt_Normal">Maurice Spronck</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

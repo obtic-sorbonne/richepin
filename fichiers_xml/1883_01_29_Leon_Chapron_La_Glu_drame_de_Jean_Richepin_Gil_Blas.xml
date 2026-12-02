@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-01-29</term>
+        <term type="title">La Glu, drame de Jean Richepin</term>
+        <term type="author">Léon Chapron</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Léon Chapron, « La Glu, drame de Jean
+                            Richepin », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 29
+                            janvier 1883, p. 1-2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">Le drame que le théâtre de l'Ambigu a représenté hier,
+                            était impatiemment attendu. Après les <hi style="typo_Italique" rend="italic">Mères ennemies</hi>, la <hi style="typo_Italique" rend="italic">Glu</hi>. L'administration de ce théâtre s'honore par
+                            de belles tentatives. La Glu est l'œuvre d'un écrivain de haute valeur,
+                            que je n'ai pas à présenter aux lecteurs du <hi style="typo_Italique" rend="italic">Gil Blas</hi>, attendu qu'ils le connaissent et
+                            l'apprécient de longue date, Jean Richepin. Comme tous les gens qui ont
+                            poussé dès le début un ut de poitrine formidable, Richepin a manqué de
+                            succomber sous sa <hi style="typo_Italique" rend="italic">Chanson des
+                            Gueux</hi>. <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>
+                            a failli être pour lui ce que le fameux sonnet a été pour Arvers, et ce
+                            que le <hi style="typo_Italique" rend="italic">Vase brisé</hi> a menacé
+                            d'être pour Sully Prudhomme. Il en a appelé vaillamment, en laborieux et
+                            en vigoureux, a chroniqué, fait des romans, s'est affirmé. Aujourd'hui
+                            il aborde le théâtre.</p>
+          <p style="txt_Normal">C'est dans les colonnes mêmes de ce journal que le
+                            roman la Glu a paru en feuilletons. Vous vous rappelez le sujet. Un
+                            monstre, une hideuse femelle s'accroche aux flancs d'un jeune sauvage,
+                            un peu calqué sur le modèle de ce louveteau de Mauprat. Mais la Glu
+                            n'est pas la douce Edmée. Elle se fait gloire de son surnom et, comme le
+                            dit l'épigraphe du livre, a pris pour devise insolente : Qui s'y frotte
+                            s'y colle. Je suis sûr que personne, parmi ceux qui à ce moment-là
+                            lisaient <hi style="typo_Italique" rend="italic">Gil Blas</hi>, n'a
+                            oublié la puissance de déduction psychologique qui émanait de cette rude
+                            étude. Un instant, l'affolé d'amour va sacrifier sa mère. Et je ne puis
+                            résister au désir de citer les trois derniers couplets ; de la chanson,
+                            vieille légende bretonne, qui clôt le livre et en dégage la moralité. La
+                            Glu, la Goule, a dit au gas qu'elle a perdu de passion qu'il lui faut,
+                            dès le lendemain, « le cœur de sa mère pour son chien ». Et l'infâme va
+                            tuer la vieille, lui arrache le cœur et court l'apporter à sa maîtresse.</p>
+          <quote rend="quotation" style="txt_Citation">Comme il courait, il tomba</quote>
+          <quote rend="quotation" style="txt_Citation">Et lonlan laire</quote>
+          <quote rend="quotation" style="txt_Citation">Et lonlan la</quote>
+          <quote rend="quotation" style="txt_Citation">Et par terr'le coeur roula.</quote>
+          <quote rend="quotation" style="txt_Citation">Et pendant que l' coeur roulait</quote>
+          <quote rend="quotation" style="txt_Citation">Et lonlan laire</quote>
+          <quote rend="quotation" style="txt_Citation">Et lonlan la, </quote>
+          <quote rend="quotation" style="txt_Citation">Et pendant que 1' coeur
+                            roulait,</quote>
+          <quote rend="quotation" style="txt_Citation">Entendit l' coeur qui parlait.</quote>
+          <quote rend="quotation" style="txt_Citation">Et l’coeur disait en pleurant</quote>
+          <quote rend="quotation" style="txt_Citation">Et lon lan laire</quote>
+          <quote rend="quotation" style="txt_Citation">Et lon lan la,</quote>
+          <quote rend="quotation" style="txt_Citation">Et l’coeur disait en pleurant :</quote>
+          <quote rend="quotation" style="txt_Citation">T’es-tu fait mal mon enfant ?</quote>
+          <p style="txt_Normal">Cette belle, cette touchante, cette admirable chanson
+                            du vieux temps, c'est tout le roman de Richepin et toute sa pièce. Une
+                            femme, surnommée la Glu dans le monde où l'on est censé s'amuser, est la
+                            femme légitime d'un ex-médecin-major de la marine qu'elle a abandonné
+                            depuis longtemps, le docteur Cézambre. La Glu s'est lancée, à corps — et
+                            à cœur - perdu, dans la haute bicherie, où elle tient le haut du pavé.
+                            Un hasard de sa vie galante la met à même de plumer au choix {2} ou le
+                            comte de Kerman ou son neveu. Comme de raison, elle se décide pour
+                            l'oncle et va tendre ses filets en Bretagne, au Croisic, où le vieux
+                            comte a sa gentilhommière. A cette habituée du tour du lac, à cette
+                            vicieuse éternellement inassouvie, il faut un passe-temps. Le
+                            passe-temps lui apparaît sous la forme d'un pêcheur de homards, un gars
+                            bien râblé et bien musclé, Marie-Pierre. Marie-Pierre, qui n'a jamais
+                            flairé tant d'opoponax, se prend pour la donzelle d'une passion furieuse
+                            et maudite. Sa mère, Marie des Anges, l'<hi style="typo_Italique" rend="italic">ancienne</hi>, comme ils disent sur la lande bretonne,
+                            aidée de tous les gens qui aiment Marie-Pierre, le docteur, le vieux
+                            Guilloury, la jeune Naïk, essaye de ramener au bercail la brebis égarée.
+                            Peines perdues ! vains efforts ! La gangrène y est, et le corps y
+                            passera. A plusieurs reprises, la vieille sainte tâche de reprendre son
+                            bien. La pieuvre est là, qui ouvre ses suçoirs et happe le malheureux
+                            enfant. Mais les événements se précipitent. Avec un indicible effroi et
+                            un suprême dégoût, le docteur Cézambre reconnaît dans la Glu sa femme
+                            légitime, cette créature odieuse qui a déserté son foyer. L'explication
+                            a lieu devant Marie-Pierre, qui, de désespoir, se fracasse la tête sur
+                            les roches. Au dernier acte, dont le décor est agencé à merveille, nous
+                            nous trouvons dans un intérieur de pêcheur. Un escalier conduit à la
+                            chambre où repose Marie- Pierre, blessé. Il semble que la paix
+                            définitive soit revenue dans l'humble demeure. Le docteur et la vieille
+                            Marie des Anges croient tout péril conjuré. C'est compter sans la
+                            drôlesse. Elle se présente, le front haut. Marie-Pierre est sa proie,
+                            elle veut sa proie. Alors, en face de cette misérable, Marie des Anges,
+                            l’ancienne, se sent prise comme d'une fureur sainte. Avec un cri de
+                            lionne à qui on veut arracher son petit : « Tu ne passeras pas ! »
+                            crie-t-elle. La drôlesse hausse les épaules. Vous voyez venir, n'est-ce
+                            pas, le coup de pistolet du Mariage d'Olympe ! La Glu gravit quelques
+                            marches. C'en est trop ! La vieille vengeresse, la grande justicière —
+                            la mère — s'arme de sa hache et — han ! — brise le crâne de l'immonde
+                            traînée. On accourt au bruit. L'assassinat va se découvrir, quand le
+                            docteur, brandissant l'instrument, prend bravement le crime pour son
+                            compte et, fort de l'excuse légale, s'écrie : « C'est moi qui l'ai tuée
+                            ! » Tel est ce drame sobre et fort. Il est très bien joué par la troupe
+                            de l'Ambigu. L'éloge n'est plus à faire de M. Lacressonnière. Il prend
+                            possession de tous ses personnages avec une sûreté et une autorité sans
+                            pareilles. Sous les traits de Marie-des- Anges, Mlle Agar jargonne des
+                            harné ! des morguenne et des jarnonbille qui nous évitent son habituelle
+                            et insupportable vibration. Mlle Raynard est fort gentiment gnangnan
+                            dans l'éternel rôle de la jeune personne sacrifiée tout le long de
+                            quatre actes et définitivement heureuse à la fin du cinquième. La
+                            silhouette originale du vieux loup de mer Guilloury — un des rôles les
+                            mieux venus du drame — est très finement esquissée par le comique Petit.
+                            M. Decori, L'englué, a beaucoup de chaleur et de force. J'ai gardé pour
+                            la fin Mlle Réjane. Nous savions déjà qu'elle avait bien de
+                            l'intelligence et de la finesse. A notre grand étonnement, elle s'est
+                            révélée hier artiste remarquable, presque de premier plan. Cette jeune
+                            femme sèche, nerveuse, sans beauté de visage, taillée à coups de serpe,
+                            mais pleine d'un charme singulier et pénétrant, est bien la Glu, telle
+                            qu'a dû la rêver Richepin. La création de ce rôle fait le plus grand
+                            honneur à cette comédienne qui, hier encore, n'était qu'une fantaisiste
+                            de tréteau.</p>
+          <p style="txt_Normal">LÉON CHAPRON.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

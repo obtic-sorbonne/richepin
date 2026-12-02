@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1882</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1882-01-22</term>
+        <term type="title">Un doigt de causerie – Par ci, par là</term>
+        <term type="author">Léojeanne</term>
+        <term type="publisher">Beaumarchais</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-20">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Léojeanne, « Un doigt de causerie – Par ci, par là »,<hi style="typo_Italique" rend="italic"> Beaumarchais</hi>, 22 janvier 1882, p. 3</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Un journal <hi style="typo_Italique" rend="italic">littéraire</hi> du matin, qui s'occupe plus spécialement de pornographie, et qui s'entend si bien à retrousser <hi style="typo_Italique" rend="italic">coram populo</hi> jupes et cotillons que la correctionnelle a dû lui montrer sa face camarde, compte, parmi ses rédacteurs les plus distingués, M. Jean Richepin. Tout le monde aujourd'hui connaît M. Richepin et sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. L'un et l'autre sont présentement célèbres, grâce au procès ridicule intenté par le Parquet, qui s'imagina de voir dans cette folle sanctification de l'argot quelque chose d'attentatoire aux bonnes mœurs.</p>
+          <p style="txt_Normal">M. Richepin-s'en souvient-on ? se défendit comme un beau diable ; et s'il fut vaincu devant la justice, il</p>
+          <p style="txt_Normal">triompha devant l'opinion. Le public, qui adore les persécutés, lui fit un succès très gros. Cela lui tourna</p>
+          <p style="txt_Normal">un peu la tête ; à dater de ce jour, tout à coup il devint coq, et, montant sur ses ergots, il s'essaya tous</p>
+          <p style="txt_Normal">les matins à jeter aux échos d'alentour un large et retentissant « cocorico »! Politique, moeurs, socialisme, philosophie, histoire, il cocoricola tant et si bien, barbotant au milieu de ces choses graves et les éclaboussant de potins ineptes, d'incroyables cancans, qu'il l finit par « se croire », comme on dit dans le Midi et qu'il imagina que ses plumes ont le don d'émouvoir le public.</p>
+          <p style="txt_Normal">C'est à propos d'un horrible petit journal borgne que M. Richepin vient de faire un appel à la presse. Prenant sous sa protection la guerre que cette feuille déclare aux juifs, Jean-le-Triste s'écrierait volontiers :</p>
+          <p style="txt_Normal">« Puisque je fais au monde entier l'honneur de m'occuper de cette question, il serait impertinent à tous de ne pas répondre quand je bats la grosse caisse. Parlez. J'attends. » Et avec cet air d'importance suffisante qui lui est propre, il écrit longuement pour s'étonner que les Juifs ne soient point encore proscrits en masse de la France ; pour un peu, il serait disposé à s'étonner aussi qu'on ait oublié de les massacrer.</p>
+          <p style="txt_Normal">M. Richepin ne se doute point assurément du triste rôle qu'il joue. La campagne est détestable. Il attend</p>
+          <p style="txt_Normal">« les fusillades et les charges à la baïonnettes de la discussion ». Qu'il prenne garde ! Un juif pourrait se</p>
+          <p style="txt_Normal">tourner vers lui et lui dire : « Monsieur, je suis Français, je jouis de tous mes droits civils, mon casier judiciaire porte néant. Eh bien ! j'ai le droit de chercher ma fortune où je veux, et l'ayant acquise de la dépenser comme je l'entends. Cela ne vous plaît pas ? Dites-le ! » Et il aurait raison.</p>
+          <p style="txt_Normal">La loi est égale pour tous. Fort heureusement. Ce ne sont point les grossièretés de l'Anti-Juif, ce ne sont pas les « buccinations » de M. Richepin qui feront déchirer à la France une des plus belles pages de la Déclaration des Droits de l'homme.</p>
+          <p style="txt_Normal">LÉOJEANNE</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

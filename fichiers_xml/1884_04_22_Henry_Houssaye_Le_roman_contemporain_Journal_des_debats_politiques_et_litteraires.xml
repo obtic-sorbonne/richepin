@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-04-22</term>
+        <term type="title">Le roman contemporain</term>
+        <term type="author">Henry Houssaye</term>
+        <term type="publisher">Journal des débats politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henry Houssaye, « Le roman contemporain », <hi style="typo_Italique" rend="italic">Journal des débats politiques et littéraires</hi>, 22 avril 1884, p. 3-4.</head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">III.</p>
+          <p style="txt_Normal">Avant d'en venir à ces hommes de rigoureuse doctrine qui prétendent renouveler le roman moderne par l'expérimentation et le document humain, il faut parler de quelques romanciers trop souvent classés à tort parmi les naturalistes. Certaines analogies de détail dans les procédés expliquent la confusion, mais on s'abuserait en regardant ces écrivains comme des représentants de la nouvelle Ecole.</p>
+          <p style="txt_Normal">S'il suffisait d'être un analyste et un peintre pour être incorporé dans l'escouade des naturalistes, l'escouade deviendrait vite un régiment, et M. Alphonse Daudet en aurait le commandement au même titre que M. Zola ou que M. de Goncourt. Mais il va de soi que l'analyse et la description n'appartiennent pas en propre aux naturalistes. Et, d'ailleurs, M. Daudet regarde peu à la physiologie ; c'est surtout un psychologue. Chez lui, la faculté de l'observation n'est point développée au détriment du sens critique. Il pense, comme George Sand, qu’il ne faut choisir dans le réel que ce qui vaut la peine d'être raconté. S'il lui arrive de composer des romans, un peu à l'aventure, par tableaux juxtaposés, témoin le <hi style="typo_Italique" rend="italic">Nabab et Numa Roumestan,</hi> il sait aussi concentrer l'action, témoin Fromont jeune, et surtout <hi style="typo_Italique" rend="italic">l'Evangéliste</hi>. M. Alphonse Daudet a de la poésie, du charme, de la chaleur, de la sensibilité ; il sympathise avec ses personnages, et, pour nous émouvoir, il suit le conseil d'Horace : <hi style="typo_Italique" rend="italic">Si vis me flere</hi>... Toutes ces qualités-là sont des hérésies esthétiques, selon les naturalistes. Par quoi M. Alphonse Daudet se rapproche quelquefois d'eux, c'est par la recherche et la complication raffinée du style, les savantes tortures infligées à la langue. On n'ignore pas, en effet, que la suprême caractéristique du naturaliste est le plus profond dédain pour le style naturel.</p>
+          <p style="txt_Normal">Comme M. Emile Zola, et même avant M. Emile Zola, M. Jules Claretie s'est avisé de romans qui fussent surtout des tableaux de la vie contemporaine. C'est ainsi qu'il a montré le monde politique dans <hi style="typo_Italique" rend="italic">le Renégat</hi> et <hi style="typo_Italique" rend="italic">Monsieur le Ministre</hi>, le monde des ouvriers dans le <hi style="typo_Italique" rend="italic">Train </hi>17 et <hi style="typo_Italique" rend="italic">la Maîtresse</hi>, le théâtre dans le <hi style="typo_Italique" rend="italic">Troisième Dessous</hi>, la galanterie dans <hi style="typo_Italique" rend="italic">Mademoiselle Cachemire</hi>, l'hôpital dans les <hi style="typo_Italique" rend="italic">Amours d'un interne</hi>. Avant de concevoir le drame, M. Jules Claretie conçoit la scène ; les personnages ne sont créés que pour motiver les décors et la foule des comparses. De là, la prolixité des expositions, l'abondance des détails, la multitude des épisodes, le luxe des descriptions. Sur ce point, M. Claretie se rencontre avec les naturalistes, mais il s'en sépare sur tous les autres. Bien que le sujet proprement dit ne soit pas chez lui l'idée première du roman, ce sujet, il ne s'épargne point à le chercher avant de se mettre à l'œuvre, et il le trouve touchant ou dramatique, et il le développe d'une façon intéressante. M. Jules Claretie ne fait point fi de l'idéal. Il estime avec La Bruyère et avec Voltaire que tous, les tableaux ne sont point bons à montrer. Il oppose les sentiments aux instincts, l'effort vers le bien au mal irrémédiable ; il proteste au nom du libre arbitre contre la loi de l'hérédité, cet avatar de la Fatalité antique. M. Guy de Maupassan.t est un conteur qui a de l'imagination, de la largeur, de l'abandon, de la verve. C'est plus qu'il n'en faut pour le mettre hors des rangs naturalistes. Il manie la plume avec légèreté et vivacité, au contraire de M. Zola, qui semble écrire avec un soc de 'char rue. Si ce n'étaient l'inconvenance de certaines scènes et un choix d'héroïnes qui sortent trop souvent de la Maison Tellier, on n'aurait jamais pensé à voir dans les romans et les Nouvelles de M. de Maupassant des œuvres naturalistes. M. Jean Richepin est physiquement et psychologiquement un sanguin. C'est un chaleureux et un emporté, un homme de premier jet et de spontanéité. Il diffère ainsi des greffiers naturalistes, qui sont, dans l'ordre littéraire, ce que les animaux à sang froid sont dans le règne animal. Supprimez de <hi style="typo_Italique" rend="italic">Madame André</hi> quelques mots trop crus et quelques tableaux trop passionnés, et vous ne trouverez plus dans ce remarquable roman le moindre vestige de naturalisme. Dans la Glu, qui est bien loin de valoir Madame André, la donnée, les personnages, le dénouement à coup de merlin sont tout à fait romantiques. Romantiques aussi, absolument romantique est cette scène de <hi style="typo_Italique" rend="italic">Une Vie</hi>, de M. de Maupassant, où le mari outragé enferme les deux amants dans une cabane de berger, asile de leurs amours, la roule jusqu’au bord d’une falaise et la précipite sur les brisans.</p>
+          <p style="txt_Normal">[…] </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

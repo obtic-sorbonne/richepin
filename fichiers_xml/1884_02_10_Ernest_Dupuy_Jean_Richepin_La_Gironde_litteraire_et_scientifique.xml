@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-02-10</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">Ernest Dupuy</term>
+        <term type="publisher">La Gironde littéraire et scientifique</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Ernest Dupuy, « Jean Richepin », <hi style="typo_Italique" rend="italic">La Gironde littéraire et scientifique</hi>, 10 février 1884, p. 5.</head>
+          <p style="txt_Normal">Jean Richepin est loin d'être un nouveau venu. Depuis dix ou douze ans qu'il bataille pour la renommée, sa voix de cuivre a dominé plus d’une fois le bruit de la mêlée, et non-seulement les témoins du combat, mais les combattants eux-mêmes se sont laissés aller à noter cet accent. Richepin n’est pas non plus un inconnu pour les lecteurs de ce journal ; nous leur avons déjà présenté le jeune poète et nous avons fait passer sous leurs yeux de nombreux extraits de ses œuvres ; mais il y a encore intérêt à y revenir.</p>
+          <p style="txt_Normal">Il me serait assez facile de parler aux lecteurs du journal de la jeunesse de Richepin, et de retracer ici les traits principaux de sa physionomie ou de son caractère. Mais il me semble que la critique abuse aujourd’hui de ces sortes d'enquêtes ; à force de vouloir interroger l'homme, elle finit par perdre de vue les écrits de l'auteur. Je dirai plus. Dans les œuvres d’un écrivain qui a fait métier de sa plume (et presque tous les écrivains d’à présent en sont réduits à cette nécessité), c’est le droit, c'est le devoir de la critique de négliger tout ce qui a été produit au jour le jour, toute la besogne alimentaire. Il faut chercher les mérites et les défauts de l’auteur dans les œuvres écrites à loisir, et où il a eu le dessein de donner la mesure. Je ne prendrai donc dans les écrits déjà nombreux, et tous intéressants, de Richepin que trois ouvrages qui me semblent dominer les autres, le poème de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, le roman de <hi style="typo_Italique" rend="italic">Miarka la fille à l’ourse</hi> et le drame de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>.</p>
+          <p style="txt_Normal">I.</p>
+          <p style="txt_Normal">On se souvient du bruit que souleva l’apparition de la Chanson des Gueux. L’auteur du poème fut maltraité par les tribunaux ; mais le jugement du public lettré ne se laissa pas égarer, et tous les gens qui, pour crier « bravo ! », n’ont pas besoin de s’appuyer sur des années d’admiration publique, tressaillirent de surprise et d’aise. Ce début était celui d’un vrai poète. L’inspiration de certaines parties du livre pouvait choquer bien des lecteurs ; mais, à n’en pas douter, il y avait là inspiration. Il y avait surtout une facture hardie, éclatante, un tour très personnel, une note nouvelle, et je ne sais quoi d’inédit jusque dans les imitations. Car il y avait des imitations, c’est-à-dire des adaptations de souvenirs antiques dans cet ouvrage d’aspect si moderne, et comme je ne crois pas qu’on les ait souvent indiquées, comme elles sont tout l’opposé de plagiats vulgaires, qu’elles nous montrent au contraire le procédé poétique de Richepin et les ressources de son invention, je prendrai la liberté d’y insister dans cette étude.</p>
+          <p style="txt_Normal">Je n’ai pas à apprendre au lecteur ce que contient la Chanson des Gueux : elle a déjà eu plus d’éditions que beaucoup de romans en vogue. Si je rappelle ici la disposition du livre et sa division en trois grandes parties : Les Gueux des Champs, Les Gueux de Paris, Nous autres Gueux, c’est surtout pour avoir l’occasion de dire que Richepin s’est peut-être avisé le premier de composer très rigoureusement un volume de vers.</p>
+          <p style="txt_Normal">À regarder de près, ces divisions sont cependant un peu artificielles.</p>
+          <p style="txt_Normal">Ainsi, sous la rubrique : Gueux des Champs, l’auteur fait entrer deux sortes de pièces d’inspiration fort diverse. C’est d’abord un groupe de poésies très modernes et, à mon sens, très originales, d’un accent très âpre, mais très fort. Ce sont les Chansons de Mendiants. Elles enferment presque toutes quelque menace sinistre :</p>
+          <quote rend="quotation" style="txt_Citation">Ouvrez la porte</quote>
+          <quote rend="quotation" style="txt_Citation">Aux petiots qu’ont un briquet.</quote>
+          <quote rend="quotation" style="txt_Citation">Les petiots grincent des dents.</quote>
+          <quote rend="quotation" style="txt_Citation">Ohé ! les durs d’oreille !</quote>
+          <quote rend="quotation" style="txt_Citation">Nous verrons là-dedans,</quote>
+          <quote rend="quotation" style="txt_Citation">Bonnes gens,</quote>
+          <quote rend="quotation" style="txt_Citation">Si le feu vous réveille !</quote>
+          <p style="txt_Normal">J’en découvre au moins deux qui viennent en droite ligne de l’Anthologie grecque. La première est cette pièce de la Flûte qui ouvre la série intitulée : Les Plantes, Les Choses, Les Bêtes.</p>
+          <quote rend="quotation" style="txt_Citation">Je n’étais qu’une plante inutile, un roseau.</quote>
+          <quote rend="quotation" style="txt_Citation">Aussi je végétais si frêle, qu’un oiseau</quote>
+          <quote rend="quotation" style="txt_Citation">En se posant sur moi pouvait briser ma vie.</quote>
+          <quote rend="quotation" style="txt_Citation">Maintenant, je suis flûte, et l’on me porte envie.</quote>
+          <quote rend="quotation" style="txt_Citation">Car un vieux vagabond, voyant que je pleurais,</quote>
+          <quote rend="quotation" style="txt_Citation">Un matin, en passant, m’arracha du marais,</quote>
+          <quote rend="quotation" style="txt_Citation">De mon cœur, qu’il vida, fit un tuyau sonore,</quote>
+          <quote rend="quotation" style="txt_Citation">Le mit sécher un an, puis, le perçant encore,</quote>
+          <quote rend="quotation" style="txt_Citation">Il y fixa la gamme avec huit trous égaux ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et depuis, quand sa lèvre aux souffles musicaux</quote>
+          <quote rend="quotation" style="txt_Citation">Éveille les chansons au creux de mon silence,</quote>
+          <quote rend="quotation" style="txt_Citation">Je tressaille, je vibre, et la note s’élance ;</quote>
+          <quote rend="quotation" style="txt_Citation">Le chapelet des sons va s’égrenant dans l’air ;</quote>
+          <quote rend="quotation" style="txt_Citation">On dirait le babil d’une source au flot clair ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et dans ce flot chantant qu’un vague écho répète,</quote>
+          <quote rend="quotation" style="txt_Citation">Je sais noyer le cœur de l’homme et de la bête.</quote>
+          <p style="txt_Normal">Voici le canevas de cette broderie exquise. C’est l’œuvre anonyme d’un des innombrables poètes, dont l’anthologie de Planude et celle de Céphalas nous ont transmis quelques feuillets merveilleux, quelques distiques inoubliables : « J’étais un roseau, une plante inutile, ne produisant ni figue, ni pomme, ni raisin. Mais un homme m’a initié aux fêtes de l’Hélicon, en me taillant un bec effilé, en me creusant un étroit canal. Depuis cette initiation, quand j’ai bu un noir breuvage, je suis comme inspiré, et de ma bouche muette il sort toute espèce de paroles et de vers. »</p>
+          <p style="txt_Normal">Je n’ai pas besoin d’insister sur la supériorité de l’imitation. Ce n’est pas ici une simple traduction des idées, une reproduction des images du poète ancien ; c’est un développement du thème retrouvé ; c’est surtout une adaptation ingénieuse, exquise, de sentiments nouveaux sous ces formes grecques, les plus belles et les plus pures qu’on ait encore imaginées.</p>
+          <p style="txt_Normal">Quelquefois, comme dans la pièce du Bouc aux Enfants, un mot du modèle sert de prétexte à quelque large et superbe amplification. Je ne citerai point la pièce même, que le lecteur connaît sans doute, et à laquelle il sera heureux de revenir, en relisant tout le volume ; mais voici le modèle. C’est une épigramme de quatre vers de la poétesse Anyté, une Grecque qui écrivait trois siècles avant notre ère : « O bouc », dit-elle, « des enfants t’ont mis des rênes de pourpre et ont garni d’un mors ta bouche barbue ; ils se jouent à figurer des courses de chevaux autour de l’autel du Dieu, tandis que doucement tu les portes tout réjouis. » L’expression de « bouche barbue » est devenue, dans Richepin, le point de départ d’une excellente peinture. Il décrit ce bouc, dont on lui a montré un trait : <hi style="typo_Italique" rend="italic">ab ungue leonem</hi>. Sa pièce, par là même, perd le caractère antique, la sobriété du détail ; par contre, elle devient un morceau accompli de réalisme vigoureux. Mais c’est ici le point à noter : Richepin a besoin de faire rentrer ces pièces d’origine grecque dans son cadre des Gueux des Champs, et de les rallier, en quelque sorte, à l’opinion communiste qui inspire les morceaux voisins ; il imagine donc que c’est un vieux gueux qui a façonné la flûte, et que les enfants à cheval sur le bouc sont de tout petits mendiants. À ce vieux vagabond comme à ces petits va-nu-pieds la nature est plus douce que la société.</p>
+          <p style="txt_Normal">Si Richepin a lu de près les poètes grecs, il n’a pas moins étudié son seizième siècle. Il doit être un des rares auteurs de ce temps-ci qui réciteraient par cœur des pages de Rabelais. Je n’en veux pour exemple que cette pièce, l’une des plus curieuses du volume, et qui a pour titre La Fin des Gueux. Un gueux qui rôde aperçoit dans la nuit ce spectacle assez singulier :</p>
+          <quote rend="quotation" style="txt_Citation">…Le vieux</quote>
+          <quote rend="quotation" style="txt_Citation">Faisait une besogne à vous troubler les yeux.</quote>
+          <quote rend="quotation" style="txt_Citation">Il avait ramassé, parmi les tombes vertes,</quote>
+          <quote rend="quotation" style="txt_Citation">Les pommes de sapin dont elles sont couvertes ;</quote>
+          <quote rend="quotation" style="txt_Citation">Dans les petits enclos ravagés et fouillés,</quote>
+          <quote rend="quotation" style="txt_Citation">Il avait pris les bois de croix les moins mouillés ;</quote>
+          <quote rend="quotation" style="txt_Citation">Puis, pour faire son feu, se construisant un âtre</quote>
+          <quote rend="quotation" style="txt_Citation">Avec des os pour pierre et du sable pour plâtre,</quote>
+          <quote rend="quotation" style="txt_Citation">Il avait en chenets appuyé contre un mur</quote>
+          <quote rend="quotation" style="txt_Citation">Deux tibias posés en travers d’un fémur,</quote>
+          <quote rend="quotation" style="txt_Citation">Et, comme s’il était l’esprit du cimetière,</quote>
+          <quote rend="quotation" style="txt_Citation">Il se chauffait, assis sur le dos d’une bière.</quote>
+          <p style="txt_Normal">Je n’ai pas peur que Richepin me démente, si je lui dis que sa pièce, de plus de deux cents vers, a été faite le jour où il s’est avisé de remarquer cette ligne du Pantagruel, au livre II, chapitre 7 : « car les guenaulx (gueux) de Saint-Innocent se chauffoient le cul des ossements des morts. » Et je ne veux pas, en m’exprimant ainsi, diminuer l’idée qu’il faut se faire de Richepin. C’est, au contraire, la marque des imaginations de poètes de faire jaillir ainsi du premier texte venu quelque image inaperçue jusqu’alors, et de l’enchâsser richement dans le vers, comme une pierre de belle eau. Je serais bien étonné, par exemple, que Hugo, qui a tant lu et tant retenu, n’eût pas tiré de Rabelais, lui aussi, son dénouement d’Eviradnus :</p>
+          <quote rend="quotation" style="txt_Citation">« Hé ! dit-il, je n’ai pas besoin d’autre massue ! »</quote>
+          <quote rend="quotation" style="txt_Citation">Et, prenant aux talons le cadavre du roi,</quote>
+          <quote rend="quotation" style="txt_Citation">Il marche à l’empereur qui chancelle d’effroi ;</quote>
+          <quote rend="quotation" style="txt_Citation">Il brandit le roi mort comme une arme, il en joue,</quote>
+          <quote rend="quotation" style="txt_Citation">Il tient dans ses deux poings les deux pieds, et secoue</quote>
+          <quote rend="quotation" style="txt_Citation">Au-dessus de sa tête en murmurant : « Tout beau ! »</quote>
+          <quote rend="quotation" style="txt_Citation">Cette espèce de fronde horrible du tombeau.</quote>
+          <p style="txt_Normal">Qu’on relise le chapitre vingt-neuvième du deuxième livre de Pantagruel : « Les géans n’en tindrent compte, voyant que Pantagruel était sans baston (sans armes). Lorsque approcher les vit, Pantagruel prit Lougarou par les deux pieds, et son corps leva comme une picque en l’air, et, d’iceluy armé d’enclumes, frappoit, parmi ces géans armés de pierres de taille et les abatoit comme un maçon fait des couppeaux… Et, à voir Pantagruel, sembloit un fauscheur qui de sa faux — c’estoit Lougarou — abatoit l’herbe d’un pré — c’estoient les géans. — »</p>
+          <p style="txt_Normal">Pour revenir à la Chanson des Gueux et à ce que Richepin n’a trouvé chez personne, il faut noter dans la seconde partie du volume toutes les satires sous forme de noëls, de ballades et de chansons. La petite fille qui tousse, le petit mendiant qui s’est « repu de vent » tout le jour de Noël, et qui n’a pas de cheminée où mettre son soulier dur et crevé, la marchande de violettes dont « les bouquets sont couleur des cieux », les vendeurs de mouron, c’est-à-dire la vieille aux jambes de fuseau avec les deux petits qui, trouvant le temps long, « traînent en allant leur talon », voilà des sujets cueillis au bon endroit, et maniés en maître. Que nous sommes loin de la sentimentalité un peu fade d’un Coppée crayonnant les humbles ! Combien ici la plainte est pénétrante, la raillerie amère, le trait mordant, l’impression troublante ! C’est là le meilleur du livre, le chapitre qu’emplit un sentiment — profond sous sa forme discrète — de sympathie pour les déshérités.</p>
+          <p style="txt_Normal">Mais il faut tourner la page et arriver à cette longue plaisanterie des pièces en argot. Ce n’est pas une raison, parce que l’on admire Villon, et qu’il a écrit Les Repues franches, pour s’imposer un travail également bizarre, et pour infliger aux lecteurs l’étude d’une trentaine de rébus. C’est à croire que Richepin, qui excellait jadis aux vers latins, a gardé le goût de cet exercice, et qu’armé d’un dictionnaire de la langue verte en guise de Gradus, il a voulu perpétuer, sous une forme nouvelle, ce labeur assez ingénu. Quand il a eu son cahier d’expressions à peu près fourni, il s’est mis en quête de sujets appropriés à son jargon d’emprunt. Mais ceux qui s’indignent de ce qu’il a écrit là, et qui prennent certains mots au pied de la lettre, ne connaissent guère le tour d’esprit mystificateur de Richepin : c’est une de ses facéties ; il en a commis de pires, et de meilleures.</p>
+          <p style="txt_Normal">Il y a bien de la fantaisie dans Nous autres Gueux, la partie du livre qui met en scène le groupe des familiers de Richepin : Ponchon, Bouchor, Bourget et autres néo-romantiques. Comme leurs devanciers, ceux-ci ont lu Shakespeare, mais leur héros n’est plus Hamlet le mélancolique, c’est Falstaff, le joyeux buveur. Ils se « gavent » donc du matin au soir, et, du soir au matin, se grisent d’ale, de vin, d’espoirs fumeux et peut-être aussi de rengaines paradoxales. Leur plus grand tort est de nous détourner des misères du début et de nous faire oublier les vrais gueux, ceux qui n’avaient pas une croûte à mettre sous la dent. L’impression du livre en est, on peut dire, affaiblie.</p>
+          <p style="txt_Normal">Tel qu’il parut, le livre de Richepin semblait un peu gros ; il a éprouvé le besoin de le grossir, dans ce qu’on appelle l’édition définitive. Cette édition est épuisée, et l’exemplaire vaut déjà quatre fois son prix ; les exemplaires de l’édition saisie sont introuvables. Si j’étais l’auteur, je réduirais le livre à un assez petit nombre de pièces de choix. Mais que ce choix serait exquis et quelles pages achevées, impérissables même, que celles qu’on voudrait détacher pour les loger dans une anthologie, qui nous consolerait d’avoir perdu « la fleur du panier » de celle de Méléagre ! Relisez, avec cette idée, Pâle et Blonde, Mon petit Toutou, etc. ; rapprochez de la première de ces pièces une chanson à boire d’Horace ou le motif sépulcral de Ronsard : « Et mi-nue me verse du vin » ; comparez à l’épitaphe de dom Buchet le petit chien, le Moineau de Catulle, ou tel autre chef-d’œuvre analogue, la Chatte de Remi Belleau : vous aurez de la peine à décider de quel côté est l’avantage, et vous pourrez, sans être mauvais juge, préférer encore l’accent plus nouveau, plus vivant, de la Chanson des Gueux.</p>
+          <p style="txt_Normal">II.</p>
+          <p style="txt_Normal">En passant de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> au roman de <hi style="typo_Italique" rend="italic">Miarka</hi>, nous passons seulement d’un poète en vers à un poème en prose. A dire vrai j'aime mieux qu’il en soit ainsi. Ce n'est pas là les vrais romans de Richepin. Madame André, par exemple, soient ceux d’un médiocre psychologue ou d'un écrivain qu'on puisse dédaigner. Je n’apprendrai à personne qu'il y avait dans <hi style="typo_Italique" rend="italic">Madame André</hi> des pages de premier ordre, que la conception en était hardie, les analyses fines, et la plupart des tableaux d'un réalisme original. Le livre avait, si je ne me trompe, un défaut qu’on a peu remarqué. Il rappelait, par certain côté, le chef-d'œuvre des Concourt, ce Charles Demailly, peu lu aujourd’hui, sinon des curieux, mais d’où sont sorties tant d'idées qui ont germé, tant de mots qui ont fait fortune, tant de pourpre et d’oripeaux dont d’autres se parent, tant de bijoux d’expressions, tant de cailloux de strass que des trousseurs illustres ont sertis. Richepin, à l’époque de <hi style="typo_Italique" rend="italic">Madame André</hi> était encore un peu l’élève de ces bleu maîtres. Dans <hi style="typo_Italique" rend="italic">Miarka</hi> il est revenu à sa nature, et il a conçu le livre avec son cerveau de poète, et de poète incontestablement original.</p>
+          <p style="txt_Normal">L’histoire est, dans sa première donnée, d’une simplicité charmante. Une Bohémienne fait et grandit dans un village du nord de la France. C’est en vain que les liens de l’amitié, de la reconnaissance forment autour d’elle un réseau comme autour d'un oiseau captif. Exaltée par les récifs et les leçons de la vieille Bohémienne qui l’éleva, elle allumé la venue de la tribu d’où elle est originaire, d’où son père avait été exclu pour s’être métallisé, et où le sort, souvent consulté, lui a prédit qu'elle règnerait. La tribu vient un jour, et la jeune fille part avec soie, aimée du roi des Bohémiens, de ce jeune héros « aux yeux jaunes » qu’elle avait adoré dans la légende et dans le rêve avant de le voir surgir tout à coup dans la réalité.</p>
+          <p style="txt_Normal">Tout ce que l’auteur du roman a accumulé de scènes violentes, de tableaux aux couleurs sanglantes, d'effets sinistres et de détails terrifiants n’arrive pas à détruire l'impression de grâces de fraîcheur qui se dégage de la fable même, et qui est le principal, le plus durable attrait de ce volume.</p>
+          <p style="txt_Normal">Je sais bien qu’il faut un grand talent pour imaginer el exécuter une exposition de roman comme celle-ci : une voiture de Bohémiens où pourrit le cadavre d’un homme mort depuis trois jours ; une jeune femme, sa veuve, on gésine; une vieille, la mère «lu mort, attendant avec impatience la délivrance de cette malheureuse qu’elle hait pour lui arracher le fruit de ses entrailles et la laisser pourrir par mégarde ou peut-être à dessein : car elle aurait donné à l'enfant du lait d’étrangère. Mais à ce réalisme violent, dont on commence à être un peu moins étonné, je préfère l'idylle exquise et tout à fait neuve du chapitre <hi style="typo_Italique" rend="italic">Miarka grandit</hi> ; j’aime mieux ces courses de Miarka et de la Vougne à travers les bois et les ravins, en compagnie de l'innocent Gleude, l’oiseleur merveilleux, qui fait penser au Polyplième amoureux de celle qui ne peut pas se fixer près de lui; j’avina mieux ces entretiens, dans le silence de la nuit, avec les livres mystérieux d’où l’auteur extrait un peu beaucoup de choses, de la botanique, de la pharmacie, des proverbes, mais quatre ou cinq merveilleuses chansons. Celle du savoir, celle de l’eau, celle des nuages, celle de la poussière, celle de la pluie.</p>
+          <p style="txt_Normal">La pluie, la pluie aux doigts verts</p>
+          <p style="txt_Normal">Joue sur la peau des feuilles mortes</p>
+          <p style="txt_Normal">Son joyeux air de tambourin</p>
+          <p style="txt_Normal">J’aime encore beaucoup, quoi qu’on en ait dit, cet admirable fragment d’odyssée où les vagabonds impatients s’élancent dans les aventures, à la recherche de la tribu qui tarde à venir, et cette page tragique la recherche de la tribu qui tarde à venir, et cette page tragique de la mort de la Vougne au milieu d'une tempête, avec ce sinistre enfouissement de la vieille Romane dans la boue crayeuse d'une lande. On a rappelé, à propos de cet épisode, la scène fameuse du Capitaine Fracasse, l'ensevelissement du Matamore sous un linceul de neige dans le désert où le char de ce nouveau roman comique manque périr avec tous les voyageurs. Ce rapprochement meme donne plus que toute autre chose la mesure du grand talent de Richepin. Les pages de Gautier sont des plus belles qu'il ait écrites; on peut les relire et ne pas sentir diminuer le plaisir et l'admiration que cause toute cette partie du roman de Miarka.</p>
+          <p style="txt_Normal">Le livre finit sur une scène d'amour d'une grâce poétique telle qu'il faudrait, pour en re- trouver l'équivalent, remonter aux pastorales bibliques, aux effusions passionnées de la Sulamite et de son amoureux. « A ce moment, le roi se dressa. Suivant l'usage, après la chanson de bienvenue chantée par les Romanis, il devait à son tour improviser quelques vers à sa fiancée. Tandis qu'elle le regardait, souriante, presque agenouillée devant lui, il chanta d'une voix chaude et douce :</p>
+          <p style="txt_Normal">C'est toi, je t'ai reconnue</p>
+          <p style="txt_Normal">Aux serpents de tes cheveux,</p>
+          <p style="txt_Normal">Aux saphirs verts de tes yeux,</p>
+          <p style="txt_Normal">C'est toi, je t'ai toujours vue !</p>
+          <p style="txt_Normal">Toujours ton image a lui</p>
+          <p style="txt_Normal">Dans les astres de mes nuits.</p>
+          <p style="txt_Normal">C'est toi, je t'ai attendue !</p>
+          <p style="txt_Normal">Ton amour est arrivé.</p>
+          <p style="txt_Normal">Vivant ce que j'ai rêvé.</p>
+          <p style="txt_Normal">C’est toi t contre ma peau nue</p>
+          <p style="txt_Normal">Tout ton corps frissonnera,</p>
+          <p style="txt_Normal">Et mon sang te brûlera.</p>
+          <p style="txt_Normal">C'est toi ! sois la bienvenue !</p>
+          <p style="txt_Normal">Je veux mourir épuisé</p>
+          <p style="txt_Normal">Dans un linceul de baisers.</p>
+          <p style="txt_Normal">A son tour Miarka se leva. Là-bas, derrière elle, le village disparaissait, le village ou avait fleuri son enfance ... Un soupir de regret lui gonfla le cœur, et elle eut envie de tourner la tète pour adresser à sa patrie passagère un suprême adieu.</p>
+          <p style="txt_Normal">Mais le roi la regardait avec ses beaux yeux jaunes, pailletés d'or et flambants d'amour. Et alors, se dressant jusqu’à ses lèvres, elle le baisa longuement, puis chanta cette chanson improvisée qui racontait l'histoire mème de sa vie :</p>
+          <p style="txt_Normal">Miarka nait. Miarka grandit.</p>
+          <p style="txt_Normal">Miarka s'instruit. Miarka n'aime pas.</p>
+          <p style="txt_Normal">Miarka se défend. Miarka s'en va.</p>
+          <p style="txt_Normal">Miarka était une hirondelle</p>
+          <p style="txt_Normal">Qu'on avait mise dans une cage.</p>
+          <p style="txt_Normal">Et les hirondelles n'y vi vent pas.</p>
+          <p style="txt_Normal">Un jour le vent est arrive.</p>
+          <p style="txt_Normal">Il a ouvert la porte de la cage.</p>
+          <p style="txt_Normal">L'hirondelle est repartie dans l'orage.</p>
+          <p style="txt_Normal">L'orage est beau. L'orage est libre.</p>
+          <p style="txt_Normal">Il a les cheveux en noirs nuages ;</p>
+          <p style="txt_Normal">Il a des yeux aux prun les de cuivre.</p>
+          <p style="txt_Normal">Ne pleurez pas sur la cage ouverte.</p>
+          <p style="txt_Normal">La petite hirondelle est heureuse.</p>
+          <p style="txt_Normal">Elle a des ailes, c'est pour s'envoler.</p>
+          <p style="txt_Normal">Elle s'envole dans la tourmente.</p>
+          <p style="txt_Normal">Dans les aventures, dans le vent qui pas.</p>
+          <p style="txt_Normal">Dans la liberté, dans l'amour.</p>
+          <p style="txt_Normal">III</p>
+          <p style="txt_Normal">Le drame de Nana-Sahib a eu contre lui les dispositions d'une critique en général hostile, et voici la meilleure preuve de cette hostilité. La première représentation a été un grand succès. Les acteurs ont été rappelés à chaque acte ; des applaudissements très nourris et réitérés ont accueilli à la fin le nom de l'auteur. Le lendemain, la plupart des journaux constataient un échec.</p>
+          <p style="txt_Normal">Qu'ils eussent trouve la pièce mauvaise, c'était leur droit comme c'est le nôtre de voir la une œuvre éminente ; mais qu'ils aient donne un compte-rendu inexact de la soirée, cela n'est plus de bonne guerre, et toutes les imprudences de Richepin ne justifient pas ces sortes de représailles.</p>
+          <p style="txt_Normal">La plus grave de ces imprudences, nos lecteurs l'ont peut-être oublie, c'est la préface de la Glu. Au lendemain de la représentation de sa pièce réaliste, Richepin, mécontent de quelques feuilletons, crut à propos de rééditer la fameuse injure adressée aux critiques par Théophile Gautier dans la preface de Mademoiselle de Maupin. II écrivit un apologue oriental assez joli sur l'impuissance des lundistes. Ceux qu'il avait traite d'eunuques ont tire leur grand coutelas, et, comme dirait Jean des Entomeures, ils se sont délectés à « égorgeter » <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>.</p>
+          <p style="txt_Normal">Aux yeux de presque tous, le grand tort du drame, c'est de n'être pas une pièce bien faite. N'en finirons-nous pas avec ce préjugé que nos habitudes dramatiques ont fait naitre et que notre critique se charge d'entretenir, à savoir qu'une pièce de théâtre est une sorte de meuble a compartiments, une pièce de menuiserie compliquée, et que les chefs-d'œuvre, les morceaux de maitre en ce genre sont les bibelots industrieux d'un Scribe ou de tout autre ébéniste acccompli ? Si une Chaine est l'idéal dramatique, si tout ouvrage de théâtre qui n'est pas agencé et chevillé de la sorte n'est pas bon, il faut retirer le nom de tragédie à presque toutes les pièces du théâtre grec ; il faut, dans le théâtre de Shakespeare, ne laisser l'étiquette de drame qu'à deux ou trois de ses œuvres, et même, à la grande rigueur, qu'a l'unique pièce d'Othello. Cette préoccupation de la structure, de la charpente, qui est le plus sérieux effort de nos écrivains en tout genre, ce fanatisme de la composition, qui est l'erreur de tout notre art français, cette superstition de l'unité ou plutôt de l'uniformité, qui est le péché mignon de notre critique, il serait bien à souhaiter qu'un écrivain autorisé prit à tâche d'en démontrer la puérilité.</p>
+          <p style="txt_Normal">C’est bien la peine d’avoir fait une révolution romantique, une réaction réaliste, et d’avoir ferraillé sous toute espèce de drapeaux pour en revenir à des jugements aussi exclusifs que pourraient l’être ceux des abbés d’Aubignac : « Voyez, s’écrient ceux qui devraient conduire et non pas suivre le public ; voyez, jeunes gens, ce que c’est que la puissance des règles, et combien une pièce banale, mais <hi style="typo_Italique" rend="italic">bien faite</hi>, est sûre de son effet. <hi style="typo_Italique" rend="italic">Discite et erudimini</hi>. » Est-ce là le langage de la vraie critique ? N'a-t-elle pas un ròle plus noble et plus utile à remplir que celui de tâter ainsi le pouls du gros public, et d'adopter ses préférences vulgaires et de se rallier à ses mesquines exclusions?</p>
+          <p style="txt_Normal">« Ris donc, parterre; ris donc, » disait Molière à son public bien moins nombreux, bien plus apte</p>
+          <p style="txt_Normal">à juger des véritables mérites, mais qui cependant s'égarait lui-même en matière de goût.</p>
+          <p style="txt_Normal">« Voilà qui est beau et bon, en dépit de votre surprise », devraient dire aux spectateurs ceux qui ont des chances d'être écoutés et d'être pris au mot. Ils le disent, il est vrai, mais ils semblent préférer le dire après ou d'après tout le monde.</p>
+          <p style="txt_Normal">L'objection connue « quand tout le monde a tort, tout le monde a raison » n'en est pas une. Rien n'est plus facile à guider que la foule quand il s'agit d'art. La preuve en est dans cette fortune bizarre de Nana-Sahib. Le premier soir, succès incontestable ; le lendemain, enterrement par les journaux ; depuis, salle froide et réservée, qui n'ose applaudir de peur du ridicule, qui ricane de temps à autre aux passages un peu hardis d'ex- pression. Sentant le désarroi, l'auteur se jette à l'eau et se décide à jouer le principal rôle, comme Molière revenant dire son sonnet ; les applaudissements du premier soir éclatent de nouveau.</p>
+          <p style="txt_Normal">Qu'aurait-il fallu pour que la pièce allât aux nues, c'est-a-dire eut le même nombre de représentations que menace d'avoir le <hi style="typo_Italique" rend="italic">Maitre de forges </hi>? Il eut suffi qu'un Weiss et un Sarcey se fussent décidés tout des premiers à la louer très franchement. Le feuilleton de Francisque Sarcey est venu un peu tard, et bien qu'il marque son estime pour l'œuvre de Richepin et le grand cas qu'il fait de son talent, de sa forme imagée, hardie et vigoureuse, il reste là un parti-pris classique ; il aurait fallu faire grâce à l'auteur de Nana-Sahib de la formule étroite d'après laquelle ont composé surtout nos dramaturges français.</p>
+          <p style="txt_Normal">Pour laisser de côté les critiques de détail, on blâme Richepin d'avoir confondu les genres, d'avoir mis dans sa pièce de la poésie lyrique, des fragments d'épopée, de la musique, de la danse, des décors de féerie. Savez-vous que c'est là un reproche dont il aurait lieu d'être fier, si le public naïf ne devait pas le prendre trop au sérieux ?</p>
+          <p style="txt_Normal">Aristote pensait qu'une bonne tragédie doit justement contenir tout cela. C'est la vraie formule du drame antique. Les anciens louaient Eschyle de rappeler l'Iliade et l'Odyssée par la splendeur de ses récits épiques, et lui-même appelait modestement ses œuvres « les miettes du festin d'Homère ».</p>
+          <p style="txt_Normal">Quant au lyrisme de l'Orestie, du Prométhée, des Sept chefs devant Thèbes, je crois superflu d'y insister. La musique et la danse accompagnaient ces chœurs inimitables. Les scènes se déroulaient dans un cadre gigantesque, illuminé de splendeurs naturelles, avec lesquelles tous les Rubé et Chaperon du monde ne luttent pas. Quand un auteur arrive avec une œuvre composée d'après de tels modèles, il faut, pour s'en plaindre, avoir dans le cerveau des cellules fortement impression- nées par la tradition des Campistron et des La Harpe.</p>
+          <p style="txt_Normal">D'autres s'attaquent au style et lui reprochent de ne pas avoir la platitude de celui de tel drame</p>
+          <p style="txt_Normal">a la mode. Quelques vers, qui pour le ton rappellent ceux de la <hi style="typo_Italique" rend="italic">Légende des Siècles</hi>, ou des <hi style="typo_Italique" rend="italic">Quatre Vents</hi> de l'esprit, et qui, pour être mal déclamés, n'en sont pas moins beaux, ont paru étranges. Le style est précisément la qualité inattaquable de cette œuvre. Il procède directement de la conception des caractères : d'une part, les Hindous avec leurs images colorées et ardentes, de l'autre les Anglais avec leur sècheresse hautaine et leur formalisme orgueilleux.</p>
+          <p style="txt_Normal">C'est là le principe général ; mais, dans l'application, que de nuances intéressantes à saisir, et qu'il serait seulement juste de signaler, non plus au parterre, comme autrefois, mais plutôt au publie plus illettré des gens du monde ! Voici le héros de la pièce, Nana-Sahib avec ses emportements passionnés, soit que sa haine de l'étranger, longtemps contenue et dissimulée par une sorte de complicité criminelle, éclate enfin en véritables transports et se marque par des flots d'éloquence brulante autant que par des actes inouïs, soit que son amour pour Djamma s'exhale en effusions de tendresse heureuse, ou jaillisse en traits violents, en paroles heurtées, en imprécations de de jalousie sauvage. Voici Djamma, d'abord poétique et idéale comme une héroïne des antiques poésies de l'Inde, comme une Saïvala, puis ardente et jalouse comme une Hermione, enfin fidèle au souvenir de celui qu'elle a aimé, et mourant comme une Didon virgilienne, mais une Didon plus heureuse, puisqu'en montant les degrés du bucher, elle étreint entre ses bras son farouche amoureux. Et l'ascète, le yogui, dont la bouche souffle des imprécations, et qu'un des personnages de la pièce compare à un prophète hébreu, mais qui, dans sa fureur sanguinaire, ressemble plus encore à quelque prêtre du dieu Moloch, l'idole punique qu'on nourrissait de chair humaine.</p>
+          <p style="txt_Normal">Par une chance heureuse, toute cette couleur que le poète a répandue dans son œuvre, il a pu la réaliser jusque dans les moindres détails de l'exécution. Les décors, les costumes, les accessoires, sont d'une richesse et d'une beauté fastueuses, et ici l'effet produit par le pur spectacle est d'un ordre vraiment élevé. Il n'est pas si aisé qu'on le croit de sortir du médiocre en matière de figuration. Ce n'est pas affaire de paillon, de feux de Bengale ou de lumière électrique. Par exemple, au moment où Djamma entre en scène, sur ce palanquin du dix-huitième siècle, dans sa toilette orientale de paravent Louis XV, avec un œillet rouge aux mains, un de mes amis, placé à mes côtés à la représentation, reconnaissait et croyait voir se détacher la figure principale de la merveilleuse tapisserie du château de Boussac ; et les amateurs d’art peuvent, à ce souvenir, estimer la valeur du « tableau vivant », qui se déroulait sous nos yeux.</p>
+          <p style="txt_Normal">On pourrait multiplier les preuves et montrer au public combien, s’il était juste, il devrait de reconnaissance à l’étrange et fantasque actrice qui, loin de spéculer sur les œuvres d’esprit comme un barnum vulgaire, prodigue toutes les ressources et fait appel à toutes les inspirations pour donner aux Béotiens comme aux Athéniens de Paris une impression de tous points artistique.</p>
+          <p style="txt_Normal">Ernest Dupuy</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

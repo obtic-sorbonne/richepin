@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1882</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1882-01-19</term>
+        <term type="title">À l’Armée</term>
+        <term type="author">Louis d’Hurcourt</term>
+        <term type="publisher">Le Drapeau</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-20">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Louis d’Hurcourt, « À l’Armée », <hi style="typo_Italique" rend="italic">Le Drapeau</hi>, 19 janvier 1882, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La semaine dernière paraissait, dans le <hi style="typo_Italique" rend="italic">Gil Blas</hi>, un article signé Jean Richepin, et prétendant tracer un tableau exact de ce que serait l’armée française au <hi style="typo_SC" rend="small-caps">xx</hi><hi style="typo_Exposant" rend="sup">e</hi> siècle, c’est-à-dire avant vingt ans.</p>
+          <p style="txt_Normal">Nous regrettons de ne pouvoir citer l’article entier ; le manque d’espace nous force à nous borner aux passages suivants, qui en résument bien l'esprit. Après avoir établi que l’armée est ou sera avant peu une bande de soudards payés par l’aristocratie bourgeoise (?) pour balayer la plèbe, l’auteur écrit ceci :</p>
+          <quote rend="quotation" style="txt_Citation">Ces soudards changés en exécuteurs, ces généraux qui faisaient manouvrier une armée comme une guillotine, tous ces mercenaires coûtaient gros. On devait les nourrir grassement, les choyer, les amuser même, en temps de paix. On les couvrait d'or en temps de guerre. Ils ne marchaient plus au son du clairon, mais au tintement des écus. Et, si l’on hésitait à les satisfaire, ils menaçaient. Ils parlaient alors de lever la crosse en l’air, de passer à l’insurrection. Sur les tables des cabarets, montaient des orateurs improvisés, au verbe furibond et gouailleur, qui haranguaient les mécontents.</quote>
+          <quote rend="quotation" style="txt_Citation">Et la foule, à moitié ivre, répondait par des vociférations, frappait le sol avec les crosses des fusils, faisait sonner le fourreau des sabres, riait et hurlait. Les uns montraient leurs blessures, demandant pourquoi on ne leur payait pas leur chair perdue au poids des billets de banque. Les moins anciens reprochaient à ces vétérans leur longue faiblesse. D'aucuns parlaient d'aller atteler les canons et de partir aussitôt pour enlever le Sénat et l'Assemblée. Les cris de colère, les quolibets, les menaces, les commandements, les déclamations, se croisaient dans l'air, qui sentait la poudre. Et les bourgeois affolés ne savaient ce qu’ils devaient craindre le plus, des grondements de la rue ou des rugissements de la caserne.</quote>
+          <quote rend="quotation" style="txt_Citation">Des soldats saouls, avec de larges taches brunes et raides sur leurs tuniques, arrivaient bras dessus bras dessous, la mine effroyable et crapuleuse. Ils gueulaient, riaient., faisaient des gestes vagues d’assassins en rabote, disaient des paroles féroces. Quelques-uns, qui n’avaient pas bu, et par cela même plus terribles puisqu'ils avaient conscience, lâchaient en passant des plaisanteries à double sens, pleins de menaces. D’autres proclamaient ouvertement qu'il fallait profiter de l'occasion pour devenir patriciens. Des vétérans, allongeant leur bras chevronné, montraient le poing aux gens bien mis. De vieux sergents trébuchaient en comptant de la monnaie tachée de sang, tiraient leur moustache grise humide de boisson, et s'en venaient, l’haleine empestée d'absinthe et de tabac, regarder sous le nez les filles et les femmes de la bourgeoisie. On n’osait leur rien dire. Ils montraient leur or et vous suivaient en chantant des chansons obscènes.</quote>
+          <p style="txt_Normal">Ces lignes inouïes sont précédées de l'avis suivant : </p>
+          <quote rend="quotation" style="txt_Citation">Voici, sans commentaires, une étrange fantaisie que j’ai reçue par la poste. Elle n'est suivie d’aucune signature, et porte ce singulier titre : Chapitre inédit d’une Histoire de France au vingtième siècle. Je la donne telle quelle. Elle peut, je crois, faire réfléchir. —J. R.</quote>
+          <p style="txt_Normal">Oui, il faut réfléchir en présence de tant d’insanité ou plutôt de tant de mauvaise foi. M. Richepin n’est pas un fou. C’est un écrivain de talent, et même de très grand talent. Il est impossible qu’il ait pris la responsabilité des lignes précitées, sans savoir à quel point elles sont fausses d’un bout à l’autre. Qu’il ait ou non servi son pays, il est une chose que personne aujourd’hui ne peut ignorer, c’est que dans tous les régiments français on ne trouverait pas mille vétérans chevronnés, qu’on ne trouverait pas, hélas ! cinq cents vieux sergents. Les plus vieux soldats, grâce à la nouvelle loi militaire, ont au plus trois ans de service. M. Richepin le sait sans doute aussi bien que qui que ce soit, il y a maintenant, entre l’armée et la nation, un va et vient incessant, un flux et un reflux continuel de conscrits, délibérés et de réservistes. Ou plutôt il n’y a plus dans l’État une armée et une nation formant deux êtres distincts, il y a la nation armée. Il n’est pas une des suppositions de cette diatribe qui ne soit mensongère à plaisir. Où sont ces mercenaires nourris grassement, choyés et amusés ! en temps de paix ? Est-ce bien de notre pauvre armée, une des plus mal payées et des plus mal nourries du monde, qu’il peut être parlé en ces termes ? A quel crétin, s'il a servi, fût-ce vingt-huit jours seulement, fera-t-on croire que l’armée française marche au son des écus et non à celui du clairon ?</p>
+          <p style="txt_Normal">Nous savons bien que l’auteur ne parle de l’armée qu’au futur. Mais quels sont les signes précurseurs d’une telle abomination ? Où sont les indices qui permettent d'avancer de bonne foi de telles accusations ? Pour que dans vingt ans l’armée soif devenue un ramassis d’assassins gagés et de pillards éhontés, il faut admettre que les germes de cette épouvantable corruption existent dès maintenant, existent depuis longtemps même dans ses rangs ; sans cela, si rien ne fait prévoir un état de choses semblable, l'article n’a pas de raison d’être.</p>
+          <p style="txt_Normal">Quoi qu’il en soit, de toutes les insultes de ce pamphlet sans nom, il n’en est pas une qui ne frappe au visage et au cœur chacun des deux millions de Français qui, à l’heure actuelle, ont ou ont eu l’honneur de porter l’uniforme, la sainte livrée de la patrie. Il n’est pas un de ceux-là qui ne serait heureux et fier de châtier, comme il le mérite, le calomniateur.</p>
+          <p style="txt_Normal">Louis D’HURCOURT.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

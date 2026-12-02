@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-07-06</term>
+        <term type="title">La Fête de Neuilly</term>
+        <term type="author">Grelot</term>
+        <term type="publisher">Le Triboulet</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Grelot, « La Fête de Neuilly », <hi style="typo_Italique" rend="italic">Le Triboulet</hi>, 6 juillet 1884, p. 6.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Entrez, rentrez dans nos boutiques,</p>
+          <p style="txt_Normal">Entrez, nourrices et moutards,</p>
+          <p style="txt_Normal">Epiciers, hommes politiques,</p>
+          <p style="txt_Normal">Gens grêlés et dynamitards.</p>
+          <p style="txt_Normal">Entrez, entrez dans nos baraques,</p>
+          <p style="txt_Normal">Tout le public en sort ravi ;</p>
+          <p style="txt_Normal">Pas de carottes, pas de craques :</p>
+          <p style="txt_Normal">C’est deux sous, un sou pour Grévy.</p>
+          <p style="txt_Normal">Regardez au stéréoscope,</p>
+          <p style="txt_Normal">Mesdames, c’est un pilori ;</p>
+          <p style="txt_Normal">Mais ne tombez pas en syncope</p>
+          <p style="txt_Normal">A l’aspect du nez de Ferry.</p>
+          <p style="txt_Normal">Et vous qui soupirez peut-être</p>
+          <p style="txt_Normal">Pour Waldeck, Don Juan Florissant,</p>
+          <p style="txt_Normal">Par ici ! vous allez connaître</p>
+          <p style="txt_Normal">Quelle est votre chaleur du sang.</p>
+          <p style="txt_Normal">Prudence, la magicienne,</p>
+          <p style="txt_Normal">Célibataires arriérés,</p>
+          <p style="txt_Normal">Prenant votre main dans la sienne,</p>
+          <p style="txt_Normal">Y lit que vous vous marierez.</p>
+          <p style="txt_Normal">Empiffrez-vous, douce débauche,</p>
+          <p style="txt_Normal">De macarons, c’est détergeant…</p>
+          <p style="txt_Normal">Voici la femme à barbe à gauche,</p>
+          <p style="txt_Normal">On dirait un intransigeant.</p>
+          <p style="txt_Normal">Là les puces apprivoisées</p>
+          <p style="txt_Normal">Avec un talent sans pareil :</p>
+          <p style="txt_Normal">Comme elles sautent, les rusées !</p>
+          <p style="txt_Normal">On dirait Foucher de Careil.</p>
+          <p style="txt_Normal">Voici le tir à l’arbalète ;</p>
+          <p style="txt_Normal">A tous coups on gagne un lapin.</p>
+          <p style="txt_Normal">Voici Marseille, fier athlète,</p>
+          <p style="txt_Normal">Qu’envie en secret Richepin. </p>
+          <p style="txt_Normal">Tirard, de ses yeux ardents, couvre</p>
+          <p style="txt_Normal">La femme géante en passant</p>
+          <p style="txt_Normal">Et tâte son mollet qu’il trouve</p>
+          <p style="txt_Normal">Plus ferme que son trois pour cent.</p>
+          <p style="txt_Normal">Çà ! voyons, qu’on accoure en foule,</p>
+          <p style="txt_Normal">Et qu’un public peu recueilli,</p>
+          <p style="txt_Normal">comme un large torrent, s’écoule</p>
+          <p style="txt_Normal">Le long de la foire de Neuilly</p>
+          <p style="txt_Normal">Ça ne va pas fort, le commerce,</p>
+          <p style="txt_Normal">Les nez des marchands sont bien longs ;</p>
+          <p style="txt_Normal">Mais narguons la fortune adverse,</p>
+          <p style="txt_Normal">Vive la fête et rigolons !</p>
+          <p style="txt_Normal">Dzim boum la boum, et que l’on masque</p>
+          <p style="txt_Normal">Sous les gais accents du crin-crin,</p>
+          <p style="txt_Normal">Sous le bruit des tambours de basque,</p>
+          <p style="txt_Normal">Tes misères, peuple souverain !</p>
+          <p style="txt_Normal">GRELOT.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

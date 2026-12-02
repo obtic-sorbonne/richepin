@@ -1,0 +1,615 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-12-28</term>
+        <term type="title">Premières représentations – Porte-Saint-Martin – Nana Sahib – Drame en vers en 7 tableaux, de M. Jean Richepin</term>
+        <term type="author">V. Tréholle</term>
+        <term type="publisher">L’Album théâtral</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">V. Tréholle, « Premières représentations
+                            – Porte-Saint-Martin – Nana Sahib – Drame en vers en 7 tableaux, de M.
+                            Jean Richepin »<hi style="typo_Italique" rend="italic">, L’Album
+                            théâtral</hi>, 28 décembre 1883, p. 1-4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves
+                            Jacq.</p>
+          <p style="txt_Normal">L’auteur s’est emparé de l’idée de M. de Villiers de
+                            l’Isle-Adam. C’est une nouvelle édition du Nouveau-Monde, que M.
+                            Richepin nous a offerte. Même idée, mêmes personnages, à cela près que
+                            l’Inde remplace l’Amérique. </p>
+          <p style="txt_Normal">Je pourrais même ajouter que le rôle de courtisan,
+                            joué par Nana Sahib dans la première partie de l’œuvre, rappelle un peu <hi style="typo_Italique" rend="italic">l'Espion</hi>, joué sur la même
+                            scène par M. Dumaine. </p>
+          <p style="txt_Normal">Mais je n’en finirais pas s’il fallait disséquer
+                            l’œuvre et retrouver un à un tous les auteurs dont M. Richepin s’est
+                            inspiré.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Nana-Sahib</hi>
+                            n’a de bien personnel que le style, qui est vigoureux, mais peu
+                            théâtral. Je suis certain qu’à la lecture l’œuvre gagnera beaucoup. Il
+                            est toujours agréable de lire de beaux vers, et ceux de M. Richepin sont
+                            très colorés, trop parfois, ce qui leur donne, entendus au théâtre, une
+                            certaine tournure enfantine, qui nous reporterait aux commencements du
+                            théâtre. </p>
+          <p style="txt_Normal">Mme Sarah Bernhardt s’est enthousiasmée du sujet ;
+                            elle y a vu un triomphe personnel et une bonne spéculation ; elle s’est
+                            trompée, tant pis, mais ce qui est fait est fait. Personne ne peut
+                            s’intéresser aux amours de ce monstre, qui tue pour le plaisir de
+                            satisfaire des rancunes personnelles et non pour sauver son pays. </p>
+          <p style="txt_Normal">Il faut bien le dire aussi, il y a écueil, quand une
+                            pièce, qui a la prétention d'être une épopée grandiose, est entièrement
+                            remplie parles bâillements amoureux d’une actrice et les rugissements de
+                            son amant. </p>
+          <p style="txt_Normal">Aimez-vous Mme Sarah Bernhardt et M. Marais, on en a
+                            mis partout. Devant ces deux personnalités, tout s’efface. La mort
+                            héroïque de Lord Whisley est ennuyeuse. Le divertissement et la musique
+                            de M. Massenet sont monochromes, sans existence. Tout est sacrifié à la
+                            couleur locale. Cette boucherie en sept tableaux écœure et fait sur le
+                            public une douloureuse impression.</p>
+          <p style="txt_Normal">Les spectateurs sont dans la position d’un monsieur
+                            qui s’ennuie beaucoup dans un salon et qui n’ose le dire ? il regarde
+                            avec envie la porte. C’est cette impression qui a été ressentie par tous
+                            ceux qui ont assisté à la première. A la deuxième, c’était plus triste
+                            encore, des creux dans la salle, des loges vides, tout cela augmentait
+                            le sentiment de malaise. Il n’y a rien qui donne une sensation
+                            désagréable comme de voir, en présence d’une salle peu garnie, un
+                            spectacle coûteux et de songer que tout ce luxe a été dépensé en pure
+                            perte. Cette sensation, je l’ai éprouvée, et je crois être très franc,
+                            en disant que tous nous l’avons ressentie. J’aborde de suite la mise en
+                            scène qui est merveilleuse, mais je dois dire que de beaux décors et de
+                            jolis costumes ne sont pas suffisants pour sauver une pièce littéraire,
+                            insuffisamment jouée.</p>
+          <p style="txt_Normal">Mme Sarah Bernhardt n’a pas produit son effet
+                            ordinaire, elle a joué avec un sans- gêne qui frise la malhonnêteté
+                            artistique. Elle se réserve pour certains effets, comme un clown qui ne
+                            désire se faire applaudir et rappeler qu’au moment du double saut
+                            Périlleux. Si j’osais donner un conseil à la<lb/>directrice, je lui
+                            dirais : « Ne jouez que les reprises, que des pièces où vous ne puissiez<lb/>rien
+                            toucher ». On sent que dans <hi style="typo_Italique" rend="italic">
+                            Nana-Sahib</hi> vous avez fait trancher, rogner et<lb/>ajouter bien des
+                            scènes pour vous faire la pièce meilleure. Mauvaise politique qui<lb/>coule
+                            et a toujours coulé les directeurs-acteurs. Je pourrai citer des
+                            exemples, mais<lb/>ce n’est ni le lieu ni le moment. — Que Mme Sarah
+                            Bernhardt le sache bien : quelques pièces comme celles-là la couleront
+                            comme artiste, comme directrice, espérons que celle-ci ne sera pas
+                            suffisante. M. Marais est archi mauvais, est-ce sa faute, il est surmené
+                            ; il cherche à étonner et il n’est arrivé qu’à détonner</p>
+          <p style="txt_Normal">M. Valvy, ordinairement froid et ennuyeux, est
+                            aujourd’hui excellent, un bon<lb/>point à cet acteur. Compliments à
+                            Laray, un tempérament artistique qui seul a un peu d’énergie et de
+                            couleur. M. Lenormand, qui a le rôle héroïque et sympathique de la
+                            pièce, manque de moyens.</p>
+          <p style="txt_Normal">Quant aux autres rôles, ils n’existent pas. Je n’ai
+                            pas besoin de vous dire qu’il<lb/>n’y a pas un seul rôle de femme,
+                            madame Sarah Bernhardt, la grande tragédienne, les remplace toutes, et
+                            ennuie à elle seule autant que toutes les autres réunies.</p>
+          <p style="txt_Normal">V. TRÉHOLLE.</p>
+          <p style="txt_Normal">Voici en quelques lignes mon opinion sur la pièce de
+                            M. Richepin, j’ai résumé la<lb/>pensée générale, la pilule que va
+                            avaler la famille Bernhardt est très amère. Je ne parle naturellement
+                            pas du préposé à la location, M. Derembourg. On m’affirme que ce
+                            roublard de fils des Hébreux n’a pas risqué grand’chose dans cette
+                            affaire et qu’il se rembourse tous les jours. Tant mieux pour lui. Cet
+                            impressario est en cela plus heureux qu’avec M. Lisbonne, qui l’avait
+                            royalement, radicalement, républicainement giflé et qui n’a été condamné
+                            qu’à UN FRANC pour tout dommage. Enfin, si l’indemnité a été faible, il
+                            aura la chance de ne pas avoir perdu d’argent avec Mme Sarah Bernhardt,
+                            ce qui est et sera un titre de gloire. Du reste, le bailleur de fonds de
+                            la Porte Saint-Martin aura une ressource s’il perd quelque chose, il
+                            viendra à la Bourse, le Parquet et la Coulisse sont à sa disposition.</p>
+          <p style="txt_Normal">Je ne puis finir mieux qu’en donnant l’opinion de la
+                            Presse sur la pièce, j’ai pris indistinctement tous les journaux et tous
+                            sont d’accord sur un point, c’est que l’œuvre est faiblement interprétée
+                            et que la pièce est franchement ennuyeuse.</p>
+          <p style="txt_Normal">Ce jugement a été ratifie par le public, le soir de la
+                            deuxième représentation la salle présentait des vides lamentables et les
+                            marchands de billets donnaient pour rien des fauteuils d’orchestre
+                            Espérons que M. Fournier, le chef des Biftonniers, aura le temps de
+                            repêcher les 40,000 francs qu’il a prêtés à la grande Tragédienne, pour
+                            prendre le théâtre des Nations, et aider M. Ballande à acheter cinquante
+                            mille pieds de vigne pour son château du Périgord. </p>
+          <p style="txt_Normal">En attendant, amis lecteurs, juge vous-même l’œuvre de
+                            M. Richepin, et voyez si<lb/>votre avis n’est pas celui de la Presse.
+                            Dites carrément si, après avoir souffert pendant quatre heures et demie
+                            dans votre fauteuil, vous serez tenté d’entendre à nouveau les vers de
+                            M. Richepin et la voix d’or de Mme Sarah Bernhardt.</p>
+          <p style="txt_Normal">REVUE DE LA PRESSE</p>
+          <p style="txt_Normal">A tout Seigneur-Souteneur tout honneur, à toi bon <hi style="typo_Italique" rend="italic">Figaro</hi>, qui, malgré ton
+                            toupet ordinaire n’a pu faire séduire M. Auguste Vitu, le plus correct
+                            des critiques :</p>
+          <p style="txt_Normal">« Ce long mélodrame n’est, comme on le voit, depuis le
+                            premier jusqu’au dernier tableau, qu’une suite de massacres et de
+                            tueries ; il n’en ressort pas un intérêt proportionné à la quantité
+                            d’horreur qui s’en dégage. J’ai cité deux fragments qui suffisent à
+                            faire connaître le style de M. Jean Richepin. Ce style possède des
+                            qualités maîtresses, l’abondance, la couleur, le nombre et la puissance.
+                            L’auteur de <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi>
+                            est maître de son instrument ; il ne reste donc qu’à discuter la musique
+                            qu’il y joue. </p>
+          <p style="txt_Normal">« A vrai dire, son nouveau drame ne me fixe pas encore
+                            sur le point de savoir si M. Richepin a le don du théâtre et s’il pourra
+                            l’acquérir. Après avoir étudié <hi style="typo_Italique" rend="italic">Nana
+                            Sahib</hi> avec l’attention bienveillante que mérite un effort
+                            considérable en soi, je n’y ai pas découvert une idée-mère, une
+                            situation centrale, qui expliquât et justifiât l’éclosion de la pièce. »</p>
+          <p style="txt_Normal">M. A. Vitu arrive à la fin de son compte-rendu et se
+                            résume ainsi :</p>
+          <p style="txt_Normal">« En résumé, le drame de la Porte-Saint-Martin
+                            ressemble beaucoup plus à un roman ou à une épopée découpés en morceaux
+                            qu’à un drame véritable. Le défaut de préméditation dans le plan amène
+                            M. Jean Richepin à traverser, à chaque instant, sans en avoir
+                            conscience, des situations créées ou popularisées par d’autres que par
+                            lui. C’est ainsi que sa meilleure figure, le général Whisley, rappelle
+                            de très près le personnage analogue dessiné par M. Villiers de
+                            Lisle-Adam dans son <hi style="typo_Italique" rend="italic">Nouveau
+                            Monde</hi>, et que son dénoûment pourrait être ainsi résumé : « La
+                            dernière scène d'Aida dans le caveau aurifère de Lise Tavernier,
+                            d’Alphonse Daudet.» Les réminiscences sont inévitables lorsqu’on
+                            entreprend d’écrire une pièce sans savoir où l’on va, et pour ainsi dire
+                            au hasard de la Muse. » </p>
+          <p style="txt_Normal">Puis, arrivant à l’interprétation, le critique du <hi style="typo_Italique" rend="italic">Figaro </hi>se montre très
+                            sévère : « L’interprétation de Nana-Sahib ne m’a pas donné, à
+                            franchement parler, les satisfactions que j’en attendais. Sans doute,
+                            Mme Sarah Bernhardt possède toujours le don d’agir sur la foule ; elle a
+                            des étrangetés de regard et d’attitude qui séduisent ; elle excelle dans
+                            l’art de débiter une tirade entière sans la nuancer, mais en la
+                            terminant par une sorte de câlinerie caressante et presque enfantine
+                            d’un irrésistible effet. Quant aux passages de force, Mme Sarah
+                            Bernhardt ferait sagement de les éliminer dorénavant de ses rôles ; elle
+                            est trop habile et trop savante pour ne s’en pas tirer encore par la
+                            puissance du geste, par l’exubérance étourdissante de l’action et,
+                            aussi, moins heureusement, par des déblaiements redoublés qui lui
+                            permettent de reprendre son élan sur un ou deux passages de valeur. Mais
+                            la voix s’y brise et s’y détimbre, et la diction s’y perd. On a pu s’en
+                            apercevoir dans le dithyrambe final de Djamma, que la tragédienne s’est
+                            sentie obligée de crier pour le faire parvenir du haut de son bûcher
+                            jusqu’au public. »</p>
+          <p style="txt_Normal">M. Vitu traite les autres interprètes de la même
+                            façon, il ne fait exception que pour M. Laray qu’il trouve excellent, ce
+                            qui est vrai. Je ne parle naturellement pas de la soirée du <hi style="typo_Italique" rend="italic">Monsieur de l'Orchestre</hi>. En
+                            ce jour mémorable, M. Mortier a cédé sa place à M. G. Boyer, son
+                            secrétaire, et le Salarié de Mme Sarah Bernhardt. C’est vous dire que
+                            les fleurs étouffent les plaintes des victimes et des mécontents. M. A.
+                            Wolff, le couriériste de <hi style="typo_Italique" rend="italic">
+                            L’Evènement</hi> et le défenseur à forfait de Mlle Sarah Bernhardt dans
+                            le Figaro, a été tellement dégoûté de la besogne qu’il avait à faire,
+                            qu’il a passé sa bonne plume de Tolède à M. L. Beseon ( <hi style="typo_Italique" rend="italic">Ponserosse</hi>) :</p>
+          <p style="txt_Normal">« Ainsi finit l’œuvre, dont les larges extraits que je
+                            publie donnent au lecteur une<lb/>idée précise. Elle est superbe dans
+                            sa forme, mais parfois confuse dans le fond. — Partant, elle est
+                            discutable au point de vue de l’architecture générale.</p>
+          <p style="txt_Normal">« Les personnages qu’on nous présente sont tous odieux
+                            à force d’être violents. Djamma seule inspire la sympathie pour son
+                            amour farouche, et Cimrou le Barbare intéresse, plus que Nana Sahib, le
+                            spectateur, à cause de la sincérité de ses désirs.</p>
+          <p style="txt_Normal">« Mais ce rajah sanguinaire, mais ce beau-père cupide
+                            deviennent écœurants</p>
+          <p style="txt_Normal">« M. Richepin a pu être vrai et logique. — Il eût dû
+                            peut-être, dans l’intérêt bien entendu de son œuvre, faire des
+                            concessions plus grandes au public.</p>
+          <p style="txt_Normal">« Il est beau de chausser les souliers de Shakespeare,
+                            mais encore faut-il marcher dans une voie acceptable, et trop souvent
+                            Richepin a mis le pied dans des sentiers de traverse.</p>
+          <p style="txt_Normal">Sa tentative n’en restera pas moins grandiose, et le
+                            poète a droit à des éloges unanimes, malgré la forme saccadée de ses
+                            vers, dont l’hémistiche est emporté et haché souvent dans la tempête de
+                            ses phrases à la moderne.</p>
+          <p style="txt_Normal">« Mme Sarah Bernhardt, qu’on a acclamée, — peut-être
+                            avec une ostentation qui ressemblait à une revanche, — a composé le type
+                            de Djamma d’une superbe façon.</p>
+          <p style="txt_Normal">« Elle a repris sa voix d’or, monotone et harmonieuse
+                            comme le bruit de la vague tranquille qui lèche les paillettes sur les
+                            bords des fleuves aurifères Elle est amante enivrante et patriote
+                            terrible. Elle a des soubresauts étranges et se cabre magnifiquement. »</p>
+          <p style="txt_Normal">Les journalistes qui trouvent la voix d’or monotone
+                            sont priés de ne plus passer à la caisse.<lb/>C’est ça qui fera plaisir
+                            à Edmond, un de ceux qui aiment le plus et le mieux à payer de Paris.</p>
+          <p style="txt_Normal">Dans le Gil-Blas, M. Léon Chapron apprécie ainsi la
+                            pièce : « Ah ! ce Richepin, comme il nous a mis l’eau à la bouche, et
+                            comme nous avons cru un instant qu’il allait nous donner une œuvre
+                            puissante et magistrale. »</p>
+          <p style="txt_Normal">Puis il passe à l’analyse de la pièce même, et conclut
+                            que tout cela est digne tout au plus d’une féerie au Châtelet. M.
+                            Richepin a fait œuvre de poète, mais le dramaturge n’a pas su intéresser
+                            le public. Tous les personnages ne sont point en chair, en sang et en
+                            os, mais en métal, comme ce dieu Siva. Tout cela ne saurait nous
+                            émouvoir. M. Chapron, passant à l’interprétation, termine court en
+                            disant :</p>
+          <p style="txt_Normal">« La pièce de M. Richepin est d’ailleurs
+                            supérieurement jouée par M. Marais et Mme Sarah Bernhardt,
+                            particulièrement par M. Yolny, l’homme à la cédille, qui nous a surpris
+                            et s’est taillé un joli succès personnel dans ce drame. Les autres
+                            acteurs du théâtre de la Porte-Saint-Martin<lb/>ne disent pas
+                            l’alexandrin : ils le baragouinent. »</p>
+          <p style="txt_Normal">Le Gaulois, sous la plume autorisée de M. H. de Pêne,
+                            fait ressortir les côtés hi deux de l’œuvre :</p>
+          <p style="txt_Normal">« J’ai raconté patiemment cette œuvre considérable
+                            d’un poète digne d’attention, qui, dans un jour heureux, fit résonner sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, page
+                            immortelle. Il y a dans Nana-Sahib de grandes qualités de versification,
+                            de la sonorité, de la richesse.</p>
+          <p style="txt_Normal">Les rimes semblent faire partie du trésor même de
+                            Siva, dont il est tant question dans le poème. Les images sont plus
+                            pauvres ; elles pèchent par une certaine mono tonie dans la force, qui
+                            est le défaut de ce style. L’Inde de M. Richepin est une ménagerie, car
+                            ses personnalités ne cessent guère de se comparer à des fauves. Il est
+                            vrai qu’ils agissent à l’avenant, et ils hurlent, et ils rugissent ! On
+                            dirait un concours dans un conservatoire d’animaux féroces. »</p>
+          <p style="txt_Normal">M. de Pêne critique sévèrement les principaux
+                            interprètes. Voici ce qu’il dit de Mme Sarah Bernhardt et de M. Marais :
+                            « Le prestige de Mme Sarah Bernhardt est très grand ; elle exerce une
+                            véritable domination sur le public, qui la fête presque également dans
+                            ce qu’elle manque et dans<lb/>ce qu’elle réussit. Son nom sur l’affiche
+                            est un aimant. A quoi bon dire que son geste est rarement juste et
+                            d’accord avec sa parole ; que celle-ci a, par moments, des
+                            précipitations étranges et que ce caprice seul de l’artiste justifie ?
+                            Mais elle est supérieure et impose même ses défauts, j’ai presque dit :
+                            ses ridicules, « M. Marais, qui n’est pas, tant s’en faut, de la même
+                            taille, est en train de perdre ses qualités précieuses à cette
+                            dangereuse école. Dans Nana-Sahib ce n’est plus qu’un hurleur. ».
+                            Remarquez que cet article est signé par celui qui chevaleresquement
+                            proteste contre le livre ordurier de Mlle Marie Colombier.</p>
+          <p style="txt_Normal">Le Clairon, sous la plume de M. François Oswald,
+                            cherche les circonstances atténuantes, voir même un alibi, et, malgré
+                            ses sympathies, ce rédacteur est obligé de reconnaître que M. Richepin a
+                            probablement trop écouté les conseils de la grande tragédienne ; lisez : </p>
+          <p style="txt_Normal">« Je dois dire ici que le dramaturge m’a semblé moins
+                            heureux que le poète. M. Richepin a trouvé, pour peindre l’exaltation
+                            guerrière de Nana-Sahib, des accents d’une énergie extraordinaire ; il a
+                            trouvé, pour ses duos d’amour avec Djamma, des accents d’un charme
+                            infini, mais il a trop vite épuisé, au point de vue de l’action, les
+                            ressources que lui offrait ce combat entre les passions de son héros, et
+                            il a été obligé d’introduire, vers le milieu de la pièce, un nouveau
+                            personnage sur lequel se concentre désormais l’intérêt. De là, un manque
+                            de pondération dans l’œuvre, qui n’en reste pas moins, à mes yeux, une
+                            des plus con sidérables que nous ayons eu à apprécier depuis longtemps.
+                            » Voici pour les circonstances atténuantes ; quant à l’alibi, M. Oswald
+                            est en train de le chercher ; prière de le rapporter au bureau du
+                            Figaro-Programme, 26, rue Feydeau, Paris.</p>
+          <p style="txt_Normal">Certes, notre numéro aurait paru plus tôt, si je
+                            n’avais attendu avec impatience l’article de M. Francisque Sarcey. Le
+                            critique du Temps ne dit pas un mot des interprètes ; en six lignes, il
+                            résume son impression et ces quelques mots, prouvent que Nana-Sahib n’a
+                            pas fait une meilleure impression sur lui que sur les autres :</p>
+          <p style="txt_Normal">« La semaine prochaine sera vide : je réserve donc
+                            pour, le feuilleton de lundi, et le Nana Sahib de Richepin, un conte des
+                            Mille et une Nuits, découpé en forme de drame et écrit en vers,
+                            spectacle plus curieux qu’intéressant, plus bizarre qu’original. »</p>
+          <p style="txt_Normal">M. Paul Perret, dans la Liberté, n’est pas satisfait,
+                            il traite la pièce d’œuvre enfantine : « Je me bornerai à cette analyse
+                            d’une œuvre violente et enfantine. On dit que la critique est aisée ;
+                            ici, elle le serait, vraiment, jusqu’à être inutile. On raconte encore
+                            que M. Jean Richepin composa ce<lb/>drame il y a une dizaine d’années ;
+                            il l’aurait rajusté seulement et mis au point où le souhaitait Mme Sarah
+                            Bernhardt, blessée par la fantaisie de paraître sur la scène en habit de
+                            princesse orientale ? ce caprice en vaut un autre.</p>
+          <p style="txt_Normal">« Quant à la qualité de l’ouvrage, peut- être ne s’en
+                            soucie-t-elle point ; elle peut donc être satisfaite. Le vers de M.
+                            Richepin, ordinairement énergique et tout plein de douleurs, n’est que
+                            soufflé et boursouflé dans Nana-Sahib. Les images sont forcées, prolixes
+                            autant qu’abondantes, et tous ces<lb/>artifices font long feu. De la
+                            conception, encore une fois, je ne parlerai plus.; j’ad mirerai
+                            seulement, et sans réussir à le comprendre, comment l’auteur et la
+                            tragédienne en sont arrivés à s’imaginer que ce grand massacre rimé
+                            pourrait intéresser un public moderne et même altéré de « modernité ».</p>
+          <p style="txt_Normal">Puis le critique aborde l’interprétation et constate
+                            que Mme Sarah Bernhardt joue en comédienne très fatiguée, et que M.
+                            Marais a produit une douloureuse impression. En passant, il faut
+                            constater que la critique est d’accord pour trouver M. Marais en-
+                            exécrable. C’est mon avis, et j’en profite pour dire qu’il n’y a de la
+                            chance que pour ce frétillant de Kouing ; il est lâché par un<lb/>comédien
+                            qui faisait recette chez lui ; il en retrouve immédiatement un autre, M.
+                            Damala, qui remplace avec avantage le pour Dieu, la Patrie, le Czar et
+                            Mme Sarah Bernhardt. M. Koning, directeur éclairé, l’est de cent mille
+                            francs par le dit M. Marais, et cet artiste, devenu mauvais, insuffisant
+                            dans Froufrou, est insupportable dans <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>.</p>
+          <p style="txt_Normal">M. Alexandre Hepp, du Voltaire, n’est pas tendre pour
+                            la pièce, il serait même tenté de démolir l’œuvre, si on ne devait avoir
+                            quelque ménagement pour un drame en vers en cinq actes. Voici son entrée
+                            en matière :</p>
+          <p style="txt_Normal">« Le succès de la Gravait posé au théâtre M. Richepin
+                            comme un mâle ; il avait eu de belles audaces de tempérament et des
+                            trouvailles pleines de saveur. Le drame en sept tableaux qu’il donne
+                            aujourd’hui est encore une œuvre d’artiste, parfaite dans la forme, mais
+                            heurtée, confuse et par endroits languissante pour le fond.</p>
+          <p style="txt_Normal">« Ce qu’il faut admirer sans restrictions dans cette
+                            pièce, c’est la facture de M. Richepin ; le poète est un merveilleux
+                            ouvrier qui force le vers à dire ce qu’il veut, sans inversion ni
+                            contorsion ; tout ce qu’on peut faire avec les oiseaux, les brises et
+                            les fleurs, il le fait. Quant au drame lui-même, quoiqu’applaudi souvent
+                            pour sa haute inspiration, il m’a paru d’assez mince étoffe. Mélo, {4}
+                            fée- rie, tragédie, Nana-Sahib emprunte à tous les genres, même au genre
+                            ennuyeux.</p>
+          <p style="txt_Normal">« Je ne veux pas insister trop sur ces imperfections,
+                            étant de ceux qui estiment que le labeur immense, — et rare, d’un drame
+                            en cinq actes et en vers, mérite plus d’un ménagement. »<lb/>Dans le <hi style="typo_Italique" rend="italic">Paris</hi>, M. Henri de
+                            Lapommeraye s’exprime ainsi. L’honorable critique remet le détail de son
+                            appréciation au feuilleton du dimanche :</p>
+          <p style="txt_Normal">« Pour le moment, dit-il, je ne veux que résumer mes
+                            impressions et celles des spectateurs des deux soirées.</p>
+          <p style="txt_Normal">« Or, nous sommes tous, critiques et public, d’accord
+                            sur ce point, que le drame de M. Richepin a de grandes beautés.</p>
+          <p style="txt_Normal">« Les scènes d’amour sont d’une poésie délicieuse, et
+                            elles ont été dites avec un admirable talent par Mme Sarah Bernhardt.
+                            Dans l’acte de la citadelle, il y a deux épisodes très saisissants. Le
+                            dénouement est d’une magnifique élévation. Les autres parties du drame
+                            ont de la vie, du mouvement, du pittoresque et de la couleur. Le style
+                            est ferme et souvent éloquent. Voilà pour le poète. »</p>
+          <p style="txt_Normal">Le critique ne conclut pas, ne parle ni de M. Marais,
+                            ni des autres interprètes. Critique poli, qui est ordinairement
+                            enthousiaste.</p>
+          <p style="txt_Normal">Dans le feuilleton de dimanche, M. de Lapommeraye a
+                            sans doute revu la pièce, il semble plus favorable à l’œuvre et il
+                            conclut :</p>
+          <p style="txt_Normal">« Je n’ai pas dissimulé dans cette analyse les parties
+                            faibles de l’œuvre, mais il reste assez de beautés pour que
+                            j’applaudisse l’auteur qui parle une langue à la fois si virile, si
+                            imagée et si tendre. »<lb/>Partisan enthousiaste de l’artiste, M. de
+                            Lapommeraye constate cependant que dans certains passages Mme Sarah
+                            Bernhard détonne, comme tout ce qui se fait à la Porte- Saint-Martin
+                            depuis la direction de la nerveuse tragédienne.</p>
+          <p style="txt_Normal">M. <hi style="typo_Italique" rend="italic">Saint-Juirs</hi>,
+                            le critique de la France, est poli, mais on voit bien qu’il n’a aucune
+                            foi dans la pièce : « Il faut voir Nana-Sahib avec des yeux de peintre
+                            et l’écouter avec des oreilles de poète. Alors c’est un spectacle qui
+                            laisse loin derrière lui les misères du théâtre moderne et les
+                            splendeurs des opéras et des féeries. Le ravissement est grand. On jouit
+                            d’une éblouissante vision de l’Inde, splendidement évoquée par les
+                            décors, par les costumes et par les passions de tigres qui<lb/>grondent
+                            dans les beaux vers de Jean Richepin. »</p>
+          <p style="txt_Normal">Eau bénite de cour qui ne signifie absolument rien. Le
+                            critique ne peut espérer que le public* qui apporte ses dix francs pour
+                            s’amuser au théâtre sera suffisamment peintre et poète pour applaudir
+                            l’œuvre bien écrite, mais ridicule de M. Richepin.</p>
+          <p style="txt_Normal">Puis, plus loin, détaillant la pièce : « Si l’on se
+                            place à un autre point de vue, si l’on cherche l’émotion poignante et
+                            grandissante qui résulte d’une action savamment concentrée, il se peut
+                            qu’on ne la trouve pas dans la pièce nouvelle. Avec une accumulation de
+                            faits dramatiques presque excessive, M. Jean Richepin n’est pas parvenu
+                            à donner à son œuvre un intérêt puissant.</p>
+          <p style="txt_Normal">« Peut-être s’est-il trop laissé tenter par les
+                            surfaces et par les couleurs. Il agite bien et souvent le rideau rouge
+                            brodé d’or, mais il ne le soulève pas. Son observation ne fouille pas
+                            assez profondément le cœur humain. »</p>
+          <p style="txt_Normal">« Et puis, il faut bien le dire, l’auteur de la
+                            Chanson des Gueux ne paraît pas avoir fait une étude complète du métier
+                            d’auteur dramatique.</p>
+          <p style="txt_Normal">« De même que les charpentiers négligent presque
+                            toujours le style, au théâtre, les poètes, beaux chanteurs de vers, sont
+                            trop portés à dédaigner l’architecture des pièces. Ils obéissent à leur
+                            tempérament, et le travail de l’ingénieur qui calcule les résistances
+                            des chevrons leur est odieux. »</p>
+          <p style="txt_Normal">Le critique ajoute que la pièce est faiblement jouée :
+                            M. Marais est sans voix, madame Sarah Bernhardt n’a pas un rôle
+                            important. C’est donc un insuccès. Si la pièce n’est pas faite par un
+                            auteur qui a fait une étude complète du métier d'auteur dramatique ; si
+                            les artistes sont au-dessous de leur talent ordinaire, c’est donc un
+                            four.</p>
+          <p style="txt_Normal">Fauchery, de <hi style="typo_Italique" rend="italic">
+                            l'Intransigeant</hi>, est aimable, mais constate que s’il y a de bonnes
+                            scènes, il y en a d’autres qui sont ennuyeuses au point de porter le
+                            diable en terre. Lisez cette phrase hypocritement démocratique :</p>
+          <p style="txt_Normal">« Il y a, dans ce drame violent, sauvage, des scènes
+                            d’amour pleines de tendresse, et aussi des épisodes terribles ou
+                            héroïques. L’un des plus beaux est la mort du général anglais Whisley,
+                            qui, pour échapper à des supplices raffinés, se fait fusiller par ses
+                            propres soldats. La scène a produit un grand effet. »</p>
+          <p style="txt_Normal">Voyez comme est jugée la pièce par M. Alphonse
+                            Duchemin, du Soir :</p>
+          <p style="txt_Normal">« Nous pouvions espérer que, sur cette sanglante
+                            épopée du chef hindou, M. Jean Richepin avait bâti un grand drame
+                            historique dans le goût de Dumas ou de Casimir Delavigne Hélas ! M.
+                            Richepin a écrit une féerie en vers, où la banalité le dispute à
+                            l’invraisemblance.</p>
+          <p style="txt_Normal">« Je n’insisterai pas sur les détails d’un drame où
+                            abondent les réminiscences, depuis celles du Nouveau-Monde, de Villiers
+                            de l’Isle-Adam, jusqu’à la scène finale, qui rappelle à la fois Aida,
+                            Guido et Ginevra, la Haine, etc., etc. Toutes ces banalités, entassées
+                            et comme empilées sans ordre et sans mesure, forment le plus curieux
+                            salmigondis qui se puisse imaginer.</p>
+          <p style="txt_Normal">« Si le poète a manqué d’invention dans le
+                            développement de son sujet, a-t-il eu au moins l’idée d’un drame ?
+                            Certes non, car je ne puis donner le nom de drame à cette intrigue à la
+                            fois si noire et si puérile où je cherche en vain un sentiment humain ou
+                            un caractère sympathique. </p>
+          <p style="txt_Normal">Puis, passant à l’interprétation : « Malgré son
+                            activité dévorante, Mme Sarah Bernhardt ne peut suffire aux obligations
+                            que lui impose son double emploi de directrice et d’artiste. Confiante
+                            dans son grand talent et dans la faveur du public, il me semble qu’elle
+                            néglige un peu, depuis quelque temps, les études sans lesquelles une
+                            artiste, si grande qu’elle soit, ne peut conserver l’exercice de ses
+                            facultés.</p>
+          <p style="txt_Normal">« Si M me Sarah Bernhardt possède toujours cette voix
+                            d’or, cette voix musicale et enchanteresse qui n’a dû appartenir, avant
+                            elle, qu’aux sirènes de la Fable, son organe manque de persuasion dans
+                            les parties vio lentes du rôle. M me Sarah Bernhardt doit s’en rendre
+                            compte cependant, car elle se réserve dans les scènes de médiocre
+                            importance au point de ne plus prendre même la peine de nuancer ; elle
+                            ne dit plus, elle récite des tirades toutes entières.</p>
+          <p style="txt_Normal">« Mais je la retrouve avec tout l’éclat de son talent
+                            dans les couplets d’amour qu’elle roucoule avec un charme incomparable,
+                            mêlant son élégance exquise à la grâce demi-sauvage de cette fille de
+                            l’Inde, qui nous séduit malgré la pauvreté du rôle.</p>
+          <p style="txt_Normal">« M. Marais n’a rien pu faire du personnage
+                            antipathique de Nana, où il ne peut être ni touchant dans sa tendresse,
+                            ni dramatique dans sa colère. Cet artiste fera bien aussi de surveiller
+                            sa prononciation, qui s’altère sensiblement. »</p>
+          <p style="txt_Normal">Résumé : un insuccès complet.</p>
+          <p style="txt_Normal">Le critique de la Paix juge ainsi l’œuvre : « L’auteur
+                            de la Chanson des Gueux est et restera un poète. Il faut qu’il s’y
+                            résigne. Nous éprouvons d’autant moins de peine à le lui dire, qu’une
+                            telle résignation est de celles dont un écrivain ne doit pas se sentir
+                            humilié. N’est pis poète qui veut, surtout poète de grand talent. M.
+                            Jean Richepin l’est et le reste si absolument, qu’il ne peut dépouiller
+                            le vieil homme même lorsque les circonstances exigeraient qu’il revêtit
+                            un autre personnage. »</p>
+          <p style="txt_Normal">Puis, examinant l’œuvre, il se résume ainsi :</p>
+          <p style="txt_Normal">« Nous avons admiré l’habileté de l’ouvrier, la
+                            virtuosité de l’artiste, mais nous avons vainement attendu le dramaturge
+                            qui devait nous prendre aux entrailles et faire vibrer nos passions. »</p>
+          <p style="txt_Normal">La conclusion est très juste, et l’écrivain dit, comme
+                            nous, sous une forme plus douce :</p>
+          <p style="txt_Normal">« Aussi ne croyons-nous pas que le directeur de la
+                            Porte-St-Martin puisse sur cette pièce fonder de grandes espérances. Il
+                            est évident que le public, celui qui fait nombre et recette, n’y viendra
+                            pas. Le luxe de quelques décors et la bonne volonté de quelques artistes
+                            de talent ne sauraient tenir lieu de tout. Or, au théâtre, le principal,
+                            pour ne pas dire le tout, est de faire du théâtre. M. Derembourg, qui
+                            préside aux destinées de la scène où se produit Mme Sarah Bernhardt,
+                            fera sagement, s’il tient à s’épargner des déceptions fâcheuses, de ne
+                            pas compter exclusivement, pour fixer le succès, sur l’incontestable
+                            action que sa pensionnaire exerce sur le public. Or, il nous paraît que
+                            l’occasion est bonne de lui donner ce conseil désintéressé. »</p>
+          <p style="txt_Normal">Le Petit Parisien est moins sévère, mais il est à
+                            remarquer que la sévérité des journaux est en raison inverse de leur
+                            autorité sur le public. Cependant, ce journal avoue que :</p>
+          <p style="txt_Normal">« La pièce, au fond, n’est qu’un [long mélodrame, une
+                            suite de massacres et de tueries d’où ne ressort pas un véritable
+                            intérêt, ce je ne sais quoi qui vous empoigne et vous tient haletant
+                            jusqu’au dénouement.</p>
+          <p style="txt_Normal">Rien qui vous saisisse et vous étreigne : du
+                            pittoresque à pleins tableaux, et rien que cela. Beaucoup d’inspiration,
+                            à coup sûr, et pourtant drame inégal, heurté, confus et languissant
+                            parfois »</p>
+          <p style="txt_Normal">Ce journal chante les louanges des artistes. Bonne
+                            politique, mais tout cela sonne faux.</p>
+          <p style="txt_Normal">Le Petit Caporal dit franchement que la pièce est
+                            nulle, mais que c’est écrit en beaux vers.</p>
+          <p style="txt_Normal">« Ses vers sont une musique tour à tour délicieuse,
+                            passionnée et sauvage. Au point de vue littéraire, <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> est une œuvre de
+                            premier ordre a malheureusement, l’architecture dramatique ne répond pas
+                            au poème. En outre, l’action, bien qu’intéressante, est poussée au noir
+                            avec excès ; à chaque tableau, le nombre des gens tués est
+                            incalculabl ;; au troisième, particulièrement, il y a une boucherie
+                            véritablement pénible pour les spectateurs.</p>
+          <p style="txt_Normal">« En somme, c’est un ^insuccès dont je voudrais être
+                            l’auteur. » Moi aussi, je voudrais en être l’auteur, mais je ne voudrais
+                            pas être à la place de ceux qui ont dépensé des sommes folles pour
+                            monter une œuvre que le prestige de Mme Sarah Bernhardt ne pourra
+                            sauver.</p>
+          <p style="txt_Normal">La Lanterne constate le succès de la mise en scène et
+                            des vers de M. Richepin, mais le critique reste absolument muet sur la
+                            pièce :</p>
+          <p style="txt_Normal">« Constatons d’abord le succès avec lequel ont été
+                            accueillis les beaux vers de M Jean Richepin, et félicitons la direction
+                            de la Porte-Saint-Martin d’avoir monté un drame en vers avec un luxe de
+                            mise en scène habituellement réservé aux féeries : les décors et les
+                            costumes sont dignes de l’Opéra et, quant à l’interprétation, elle est
+                            absolument remarquable. Sarah Bernhardt a été acclamée d’un bout à
+                            l’autre de la pièce et a partagé cette longue ovation avec MM. Volny,
+                            Marais, Laray et P. Reney. »</p>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Tam-Tam</hi>
+                            n’y va pas par quatre chemins, je donne in extenso le compte rendu de
+                            notre ami A. Bapeaume :</p>
+          <p style="txt_Normal">« Succès d’estime avec Nana-Sahib où Marais, Volny et
+                            Laray ont rivalisé de talent. Belle mise en scène et beaux décors. Mais
+                            l’intérêt... Ah ! il fait défaut. Quant à Sarah Bernhardt, elle a,
+                            pendant trois heures, psalmodié la même ritournelle. C’est énervant ! »</p>
+          <p style="txt_Normal">Voyez la Silhouette : Maurice Lagarde tourne en
+                            charge... la charge charentonnesque de M. Richepin, et conclut ainsi :</p>
+          <p style="txt_Normal">« Somme toute, beaucoup de travail pour tous dans ces
+                            sept tableaux, l’auteur a dépensé une force énorme sans parvenir mal
+                            heureusement à intéresser le public à aucun de ses personnages ; c’est
+                            triste, triste, et nous doutons que le public se précipite aux guichets
+                            de location.</p>
+          <p style="txt_Normal">« M me Damala, qui fut Sarah Bernhardt, soit fatigue,
+                            soit émotion, perd de plus en plus de la beauté de sa voix et de sa
+                            diction, on senties efforts qu’elle est obligée de fai re à certains
+                            passages, et l’on déplore qu’une artiste qui avait tous les dons pour
+                            rester au rang des grandes célébrités en soit arrivée par sa faute à
+                            surmener et, par conséquent, à affaiblir un talent que les années se
+                            chargent de saper. Vienne le jour où les amis, trop zélés, se lasseront
+                            et disparaîtront, et les jeunes, n’auront vu de ses superbes facultés
+                            que ce qu’il en restera, diront en haussant les épaules : « Décidément
+                            nos anciens avaient la vue basse ! »</p>
+          <p style="txt_Normal">M. Maurice Lagarde est vrai. Mme Sarah Bernhardt
+                            déploie un laisser-aller qui justifie son article-charge Sarah-Barnum de
+                            Marie Colombier. </p>
+          <p style="txt_Normal">CONCLUSION</p>
+          <p style="txt_Normal">J’ai fait un compte rendu fidèle et impartial d’une
+                            œuvre jouée dans un théâtre dont je ne suis ni l’ami, ni l’ennemi. J’ai
+                            reproduit l’opinion des hommes les plus autorisés de la presse
+                            parisienne. Tous sont d’accord pour trouver <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> parfaitement ennuyeux.</p>
+          <p style="txt_Normal">Un restant de politesse et une protestation légitime
+                            leur a forcé la main en faveur de cette femme insultée dans sa vie
+                            privée Ces messieurs ont eu raison ; mais le fait brutal est là. La
+                            pièce est mauvaise et sinistre. C’est du théâtre malsain, qui rappelle
+                            les douloureuses époques de notre<lb/>existence politique.</p>
+          <p style="txt_Normal">C’est l’œuvre d’un cerveau mal équilibré, appuyée par
+                            une femme capricieuse et malade.</p>
+          <p style="txt_Normal">La Glu était malpropre comme pièce mais quelques beaux
+                            caractères en sauvaient les parties bestiales et triviales. Dans
+                            Nana-Sahib rien de beau, de bon, ni d’humain ; l’horrible seul reste.
+                            Est-ce assez pour satisfaire le public ? non ! non ? mille fois non !</p>
+          <p style="txt_Normal">Je me résume : la pièce de la Porte. Saint-Martin est
+                            un insuccès complet, mal gré des efforts artistiques très louables, nous
+                            sommes en présence d’une œuvre qui lasse le public et qui ne fait pas
+                            faire un pas à l’art.</p>
+          <p style="txt_Normal">Quelles seront les conséquences de ce four pour la
+                            direction ? Madame Sarah Bernhardt sera-t-elle obligée de passer la main
+                            et de finir là sa carrière directoriale ?</p>
+          <p style="txt_Normal">Cette artiste a fatigué tout le monde par ses
+                            excentricités. Elle fatigue par ses colères stupides ; elle se joue du
+                            public en jouant comme par grâce. Il est donc temps qu’elle en finisse
+                            une bonne fois et qu’elle rentre dans le rang. Allez, Madame Sarah
+                            Bernhard ! quittez la Porte-Saint-Martin comme vous avez quitté les
+                            Nations et l’Ambigu ! Promenez votre réputation en province et à
+                            l’étranger ; amassez des gros sous, et que l’on n’entende plus parler de
+                            vous que comme d’une actrice de talent, désireuse de plaire au public et
+                            de se créer une honorabilité artistique que vos farces théâtrales ne
+                            vous donneront jamais.</p>
+          <p style="txt_Normal">V. TRÉHOLLE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

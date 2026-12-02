@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1884-07</term>
+          <term type="title">M. Jean Richepin</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Bibliothèque universelle et revue suisse</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « M. Jean Richepin »,<hi style="typo_Italique" rend="italic"> Bibliothèque universelle et revue suisse</hi>, juillet 1884, p. 171-174. </head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">– L'événement du mois a été un volume de vers. Pendant au moins huit jours - un siècle pour Paris - on s'est abordé en se demandant : Avez-vous lu les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> ? Les journaux avaient appris à la France ravie que, grâce aux <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, la seconde moitié du XIX<hi style="typo_Exposant" rend="sup">e</hi> siècle n'avait rien à envier, en poésie, à la première moitié, et que M. Richepin valait à lui seul Lamartine, Musset et tous les autres réunis. J'ai lu cela de mes yeux, non pas une fois et dans une feuille de chou, mais plusieurs fois et dans ce qu'on appelle les grands journaux. - O mon Dieu, disait un sage, délivrez-moi de mes amis ; je me charge de mes {172} ennemis. M. Richepin n'a pas la ressource de s'adresser au bon Dieu, puisqu'il n'y croit pas, mais il ferait bien de s'adresser à quelque autre qui le débarrasse des réclames. Il doit aux amis trop zélés la déception qui a suivi le premier mouvement de curiosité. </p>
+          <p style="txt_Normal">M. Jean Richepin intéresse les Parisiens par sa personne autant que par ses œuvres. C'est un de ces êtres remuants, bruyants, originaux, qu'on aime ici à avoir pour bêtes curieuses. Sa physionomie étrange fait rêver les femmes, et lui-même en tire parti pour s'attribuer une de ces origines mystérieuses qui frappent les imaginations. « J'ai beau vivre en France, dit-il, </p>
+          <quote rend="quotation" style="txt_Citation">…je ne suis ni Latin ni Gaulois,</quote>
+          <quote rend="quotation" style="txt_Citation">J'ai les os fins, la peau jaune, des yeux de cuivre,</quote>
+          <quote rend="quotation" style="txt_Citation">Un torse d'écuyer et le mépris des lois.</quote>
+          <p style="txt_Normal">Qu'est-ce qu'on peut bien être, en France, quand on n'est ni Latin ni Gaulois, qu'on a un torse d'écuyer et qu'on s'appelle tout bêtement Richepin ? Je vais vous le dire. On est Touranien. Et qu'est-ce qu'on est, quand on est Touranien ? On est peut-être Bohémien, peut être Turc, peut-être Samoyède, peut-être Tatare. M. Richepin ne sait pas au juste de quelle nation il est sorti, mais il sait qu'il n'est pas Aryen et il a entrepris de réaliser dans sa vie l'antithèse des mots <hi style="typo_Italique" rend="italic">arya</hi> et <hi style="typo_Italique" rend="italic">toura</hi> dont l'un, « signifiant le travail de labour, de la culture, représente un peuple sédentaire et agricole, tandis que l'autre, exprimant la vitesse du cavalier, est l'image d'une race primitive de nomades et de chasseurs, ennemie jurée du premier. » L'explication est de Vapereau, dans son <hi style="typo_Italique" rend="italic">Dictionnaire des littératures</hi>, et M. Richepin, dans sa <hi style="typo_Italique" rend="italic">Chanson du sang</hi>, a paraphrasé la définition de Vapereau :</p>
+          <quote rend="quotation" style="txt_Citation">Avant les Aryas, laboureurs de la terre,</quote>
+          <quote rend="quotation" style="txt_Citation">Qui la firent germer sous leurs lourdes sueurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Et qui mirent des dieux dans le ciel solitaire,</quote>
+          <quote rend="quotation" style="txt_Citation">Vivaient les Touraniens nomades et tueurs.</quote>
+          <quote rend="quotation" style="txt_Citation">Ils allaient, éternels coureurs toujours en fuite,</quote>
+          <quote rend="quotation" style="txt_Citation">Insoucieux des morts, ne sachant pas les dieux,</quote>
+          <quote rend="quotation" style="txt_Citation">Et massacraient gaîment pour les manger ensuite</quote>
+          <quote rend="quotation" style="txt_Citation">Leurs enfants mal venus et leurs parents trop vieux.</quote>
+          <p style="txt_Normal">Toute la série de pièces de la <hi style="typo_Italique" rend="italic">Chanson du sang</hi> fait ressortir l'antagonisme des deux races et le mépris du Touranien pour {173} les lois, la religion, la morale, l'existence tranquille et réglée. Personne n'ignore que la physiologie a découvert que les cellules dont se compose notre corps ont une mémoire obscure, par laquelle s'explique la transmission héréditaire des habitudes du corps, des gestes, des goûts. M. Richepin s'est toujours senti irrésistiblement entraîné par la mémoire des cellules à vivre de la vie sauvage et vagabonde de ses ancêtres touraniens. </p>
+          <quote rend="quotation" style="txt_Citation">Le nomade ! oui, ce nom, tout mon sang le répète.</quote>
+          <quote rend="quotation" style="txt_Citation">Les globules, dans un tumulte plus ardent,</quote>
+          <quote rend="quotation" style="txt_Citation">Ainsi qu'à des appels furieux de trompette</quote>
+          <quote rend="quotation" style="txt_Citation">Redoublent à ce nom leur flot cavalcadant.</quote>
+          <quote rend="quotation" style="txt_Citation">……………………………………………</quote>
+          <quote rend="quotation" style="txt_Citation">Oui, oui, je me souviens. J'écoute. Je savoure.</quote>
+          <quote rend="quotation" style="txt_Citation">Chantez, chantez plus fort, chantez tous à la fois,</quote>
+          <quote rend="quotation" style="txt_Citation">O globules ! Battez vos marches de bravoure !</quote>
+          <quote rend="quotation" style="txt_Citation">Les voilà, mes aïeux, les voilà Je les vois.</quote>
+          <p style="txt_Normal"><lb/>Il ne pouvait pourtant pas, quelque envie qu'il en eût, se faire nomade et anthropophage, à Paris, en 1884. Obligé de renoncer à redevenir Bohémien et à manger les petits enfants, M. Richepin se contenta d'être un peu bohème. Il fut cabotin, hercule de foire, normalien et portefaix. Il se lia avec un groupe d'aimables jeunes gens, dont M. Maurice Bouchor l'auteur des <hi style="typo_Italique" rend="italic">Contes parisiens en vers</hi>, qui se donnaient le plaisir innocent de se faire faire des gilets roses et des pantalons bleu de ciel qu'ils mettaient dans leur chambre, à huis clos, avec la conviction qu'ils portaient un coup terrible à la bourgeoisie. Nous avions, dans ce temps-là, le même tailleur, et il fallait voir les étonnements de l'honnête père Strôm, obligé de fabriquer des pantalons couleur du temps. Je n'oublierai jamais l'expression ahurie et orgueilleuse de son visage le jour où je lui appris que Maurice Bouchor l'avait mis dans ses vers :</p>
+          <quote rend="quotation" style="txt_Citation">Il se fit faire chez Strôm, le tailleur suédois,</quote>
+          <quote rend="quotation" style="txt_Citation">Une jaquette étroite et tellement olive, etc.</quote>
+          <p style="txt_Normal">Hélas ! M. Maurice Bouchor s'est perverti dans les derniers temps. Son ami Richepin l'annonce tristement au public dans un post-scriptum de la préface des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. La préface dédiait le livre à M. Maurice Bouchor. Le post-scriptum dit « Pendant que je persévérais dans mes idées, tu modifiais les tiennes. Tu avais subrepticement repris goût au mauvais vin de l'idéal, {174} des illusions spiritualistes, de la foi en l'éternelle justice. C'est ton sang bleu qui t'est remonté au cerveau, ton sang d'<hi style="typo_Italique" rend="italic">Arya</hi>, ton pauvre sang vicié par six mille ans d'hérédité dévotieuse. M. Maurice Bouchor redevenant spiritualiste, c'est encore un tour de la mémoire des cellules. M. Richepin, lui, reste ferme, grâce à son origine touranienne. Il a continué à porter des coups à la bourgeoisie en jouant, l'hiver dernier, avec Sarah Bernhardt, et il achève, cette fois, la société en proclamant en vers le nihilisme absolu. Rien n'existe, ni Dieu, ni le progrès, ni la morale, ni la beauté. Tout est néant et duperie. L'homme qui regarde plus loin que son assiette et son verre est un fou. M. Richepin le lui répète durant plus de 300 pages avec une variété de mètres et de rythmes, un éclat d'expressions, une verve de colère qui le classent au premier rang, non parmi tous les poètes du siècle, comme on l'a proclamé imprudemment, mais parmi les poètes de la jeune génération. Peu d'écrivains, au jour où nous sommes, manient la langue française avec autant de <hi style="typo_Italique" rend="italic">maestria</hi>. Quant aux idées, elles ne sont ni neuves ni profondes. C'est le matérialisme tout simple et tout cru. Par-ci par-là, des grossièretés telles qu'on fera bien de ne pas laisser traîner le volume dans une maison où il y a des femmes et de très jeunes gens.</p>
+          <p style="txt_Normal">– Les <hi style="typo_Italique" rend="italic">Blasphèmes </hi>sont cause que le nouveau roman de M. Alphonse Daudet a fait sans bruit son entrée dans le monde. <hi style="typo_Italique" rend="italic">Sapho</hi> (Charpentier) avait pourtant, en outre du talent, une forte pointe de piment. […]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-06-23</term>
+        <term type="title">Variétés – Les Blasphèmes par M. Jean Richepin Maurice Dreyfous, éditeur Paris 1884.</term>
+        <term type="author">Henri Chantavoine</term>
+        <term type="publisher">Journal des débats politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henri Chantavoine, « Variétés – <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi> par M. Jean Richepin Maurice Dreyfous, éditeur Paris 1884. », <hi style="typo_Italique" rend="italic">Journal des débats politiques et littéraires</hi>, 23 juin 1884, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Depuis dix ans M. Richepin a fait beaucoup de bruit et beaucoup de besogne. Il court sur lui un tas de légendes à dormir debout, dont quelques-unes à peine ont un petit fond de vérité. Il a donné au public, dans ces dix années, environ une dizaine de volumes, qui ne sont pas tous excellents, mais où il y a des qualités peu communes de verve et de style, et qui prouvent au moins chez leur auteur la fertilité et la variété de l'invention. Tel que je le connais, ou plutôt que je l'ai connu, avant qu'il fût décidément un « Touranien » et quand nous le prenions encore pour un « Arya », l'auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> est un vert et vigoureux garçon ; tout en dehors, un peu bruyant et vociférant, respirant la joie et l'ardeur de vivre, portant à bras tendu des poids invraisemblables, bon écuyer, bon gymnaste, bon escrimant, bon forgeron de vers, les récitant volontiers, comme il les fait, avec plus de mouvement peut-être que de justesse et plus d'éclat que de nuances, avide de bruit et de renommée mais prenant un peu le grelot et la clochette de la notoriété pour la grosse cloche de la gloire, dépourvu de tous les préjugés et même de ces préjugés séculaires et nécessaires dont la Bohème seule ne veut plus, musclé et aimé pour la bataille des êtres, où il a jeté son cri hardiment et fait sa trouée, </p>
+          <quote rend="quotation" style="txt_Citation">Au demeurant le meilleur fils du monde, </quote>
+          <p style="txt_Normal">bref, un bon enfant et un grand enfant. </p>
+          <p style="txt_Normal">Voilà l'homme. Mettez en face un Léopardi, contrefait et maladif, tout souffrant de vivre sans joie et saignant d'aimer sans espérance, miné par la fièvre et par le lent et amer dégoût de soi-même et des autres, exaspéré par cette lutte silencieuse mais terrible contre la maladie, la douleur et l'obscurité, en révolte contre une nature vraiment marâtre et une Providence qui lui paraît injuste et féroce, irrité et déchiré par ce qu'il appelle dans ses <hi style="typo_Italique" rend="italic">Ricordanze</hi> « le cruel, l'odieux mystère des choses », vous aurez l'antithèse de deux figures et la différence de deux poésies.</p>
+          <p style="txt_Normal">M. Richepin qui est avant tout un poète, d'une imagination fougueuse et débridée, mais puissante, se donne à nous dans sa préface et dans son livre, pour un philosophe, c'est-à-dire pouf un homme à système, raisonné, mûri et cohérent. Je doute cependant de sa philosophie, et je hé suis pas convaincu par sa conviction. Je ne discute pas sa sincérité, mais sa compétence, à charge de revanche, bien entendu. Dans une des pièces de son poème, les Nomades, M. Richepin se des Huns et des Bohémiens, races vagabondes, dont il choit et prétend venir, en ligne directe. Je ne combats point cette thèse un peu étrange d'une hérédité si lointaine et d'un atavisme si persistant ; je l'admets. La thèse établie et ajoute :</p>
+          <p style="txt_Normal">Oui, ce sont mes aïeux, à moi. Car j’ai beau vivre</p>
+          <p style="txt_Normal">En France, je ne suis ni Latin ni Gaulois.</p>
+          <p style="txt_Normal">J’ai les os fins, la peau jaune, des yeux de cuivre,</p>
+          <p style="txt_Normal">Un torse d’écuyer et le mépris des lois.</p>
+          <p style="txt_Normal">Elle aussi, la philosophie de M. Richepin est une philosophie d’écuyer. Il monte à cheval, comme Attila, et part en guerre contre les dieux, depuis l’Inde et la Grèce jusqu’au Calvaire.</p>
+          <p style="txt_Normal">Dieu le veut ! Dieu le veut ! te dis-je.</p>
+          <p style="txt_Normal">Et je sens l’attirant vertige</p>
+          <p style="txt_Normal">Me remuer</p>
+          <p style="txt_Normal">Il me prend une folle envie</p>
+          <p style="txt_Normal">D’épandre à flots rouges ma vie.</p>
+          <p style="txt_Normal">Et de tuer.</p>
+          <p style="txt_Normal">Hurrah ! mon grand cheval frissonne.</p>
+          <p style="txt_Normal">Hurrah ! hurrah ! le clairon sonne</p>
+          <p style="txt_Normal">D’après les chansons.</p>
+          <p style="txt_Normal">Je veux que mon sabre ruisselle,</p>
+          <p style="txt_Normal">Et que les morts modent ma selle</p>
+          <p style="txt_Normal">Jusqu’aux arçons.</p>
+          <p style="txt_Normal">Hurrah ! hurrah ! ma bonne bête !</p>
+          <p style="txt_Normal">Fends du poitrail et de la tête</p>
+          <p style="txt_Normal">Ce tourbillon,</p>
+          <p style="txt_Normal">Et dans ce sol de chair mouvante</p>
+          <p style="txt_Normal">Hurrah ! hurrah ! que l’épouvante</p>
+          <p style="txt_Normal">Creuse un sillon.</p>
+          <p style="txt_Normal">Il paraît inexplicable, à première vue, que cette croisade fantasmagorique contre les divinités ou, pour mieux dire, contre les idoles, se fasse au cri dévot et enthousiaste de : « Dieu le veut ! » mais M. Richepin est à cheval et n'en descend pas.</p>
+          <p style="txt_Normal">Le cheval qui l'emmène a pour nom la Révolte ; </p>
+          <p style="txt_Normal">et la route aussi, probablement. La bête renâcle, s'efface et se cabre. Mais comme elle est bonne et bien menée, elle emporte son cavalier à perdre haleine et fait çà et là des bonds superbes. Donc, M. Richepin, le fléau de Dieu, s'en donne à cœur joie, « A mort ! à mort ! Du sang ! Du fer ! » Il tue et massacre. Les dieux, tous les dieux, épouvantés, reculent devant lui, qui est tout seul. Le philosophe les foule, les écrase et jure après eux, car ces <hi style="typo_Italique" rend="italic">Blasphèmes</hi> ne sont parfois que des jurons. M. Richepin jure beaucoup et il jure bien ; il a l'imprécation facile, abondante, variée et toujours sonore. Fuis, sa besogne faite, et sa chevauchée d'iconoclaste et de blasphémateur accomplie, quand il a poussé tous les dieux, nouveaux et anciens, dans le chaos, </p>
+          <p style="txt_Normal">Et qu'il les a vus choir éperdument dans l'ombre, </p>
+          <p style="txt_Normal">M. Richepin se retourne fièrement vers le bon public vous et moi après ce grand travail équestre où il me semble avoir pris une piste d'hippodrome pour le tour de l'lnfini, et il nous dit avec tranquillité :</p>
+          <p style="txt_Normal">Frères, vous le voyez, j'ai lutté fier et nu </p>
+          <p style="txt_Normal">Contre ces tout-puissans revêtus d'épouvante. </p>
+          <p style="txt_Normal">J'ai fait acte d'orgueil impie, et je m'en vante,</p>
+          <p style="txt_Normal">Je suis parti là-haut et j'en suis revenu. </p>
+          <p style="txt_Normal">Ce n'est point « là-haut » que M. Richepin était parti, c'est « là-bas » au bout du monde et à l'envers du sérieux, du côté des Apocalyses. Est-il bien sûr, en descendant, de son hippogriffe, que les fleurs mystiques du champ des religions ne repousseront plus là où le pied de sa bête aura passé ! Le vieil Epicure et le grand Lucrèce qui furent tous les deux, le premier surtout, de vrais, philosophes, étaient moins certains de leurs systèmes et plus sombres d'affirmations ; et cependant leurs systèmes étaient plus complets et leurs affirmations plus raisonnées. M. Richepin se recommande de Lucrèce, qu'il connaît bien, et qu'il a, par endroits, très bien traduit, mais il n'a rien qui nous rende ou nous rappelle tout le vaste appareil, scientifique et démonstratif, du poète profond de <hi style="typo_Italique" rend="italic">la Nature des choses</hi>. Malgré les illusions dogmatiques de sa préface et certaines théories matérialistes de son poème, où il y a moins de vues que de visions et de faits probans que de métaphores, c'est un philosophe à la, Diderot, oratoire et inconséquent. Après tout, je suis peut-être comme M. Maurice Bouchor, un ancien ami de M. Richepin qui lui a dédié son livre. J'ai pris goût « au mauvais vin de l'ldéal, des Illusions spiritualistes, de la Foi en l'éternelle Justice ». Sans doute aussi, « c'est mon sang bleu qui m'est remonté au cerveau, mon sang d'Arya, mon pauvre sang vicié par six mille ans d'hérédité dévotieuse ». Quant à M. Richepin, il nous promet de « s'envelopper de plus en plus dans l'orgueilleuse solitude de sa pensée et de continuer son œuvre, sans autre désir que de s'y complaire », Il nous promet encore « d'établir à sa manière » – plus tard – « une morale, une métaphysique , une politique et une cosmogonie matérialistes ». Voilà bien des promesses, et, comme chante le bohémien, dont le poète a écouté la chanson :</p>
+          <quote rend="quotation" style="txt_Citation">Coulera ce qui coula,</quote>
+          <quote rend="quotation" style="txt_Citation">Je repasserai par là. </quote>
+          <p style="txt_Normal">En attendant, M. Richepin vient de lancer dans <hi style="typo_Italique" rend="italic">les Blasphèmes</hi> sa première profession philosophique ; il a cogné du front et du poing aux étoiles ; mais un défi n'est pas une victoire et un coup de poing n'est pas une démonstration. Venons au poète qui, heureusement, vaut mieux et beaucoup mieux que le philosophe. Il serait assez curieux de ! rechercher les origines littéraires de M. Richepin. Là encore on retrouverait les irréguliers, ou, comme il aime à dire, les bohémiens et les bohèmes de lettres, des Enfans sans-souci aux Bousingots et de François Villon à Baudelaire, en passant par les Burlesques et les Grotesques, inconnus ou méconnus, du siècle de Louis XIV, Saint-Amant, Cyrano de Bergerac, Scarron et les autres. Villon en particulier, je crois, et de bonne heure, a dû exercer sur l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des gueux </hi>et des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> une sorte d'attrait qui venait de l'affinité et comme une influence générique. Villon, Rabelais, Shakespeare et Victor Hugo, voilà, nous semble-t-il, ses livres de chevet. Puis, si les bons Touraniens ont donné leur sang de nomades à ce « buveur d'air », les « Aryas, blancs et subtils, les mangeurs d’idéal », ne lui ont pas refusé leur littérature. M. Richepin a beaucoup lu, et il a beaucoup retenu. Rien de plus naturel et j'ajouterai rien de plus rare. « Un homme qui digère mal et qui est vorace, a écrit Vauvenargues, est peut-être une image assez fidèle du caractère d'esprit de la plupart des savans. » M Richepin n’est pas un savant. Mais là où un pur érudit aurait trouvé surtout un prétexte à citations, un grammairien à commentaires, un lettré à rapprochement un moraliste à réflexions et un philosophe à théories, M. Richepin, jongleur et trouvère, dompteur de mots, fabricateur de rythmes et d’images, prend des thèmes, des métaphores et des harmonies. </p>
+          <p style="txt_Normal">La langue poétique de M. Richepin est une des plus colorées et des plus éclatantes que nous ayons vues ou écoutées depuis quelque temps. Les imagés sont parfois brutales et violentes ; elles tirent l'œil et le blessent, brusquement ; elles n'ont rien, par exemples de la naïveté toute fleurie et printanière des images alors que le langage était encore voisin de l'origine des pensées et que l’humanité, à son premier réveil, </p>
+          <p style="txt_Normal">Laissait errer sa vue étonnée et ravie </p>
+          <p style="txt_Normal">avec la candeur de ses yeux d'enfant ; elles n'ont pas non plus la grâce et la brièveté des images virgiliennes qui pas sent et frémissent, comme un rayon, flans des vers limpides. M. Richepin est un coloriste à outrance qui aime ce qui reluit et fait tapage, comme les lumières crues et les oppositions vives et feutrées. Il se soucie moins du charme des nuances et des demi-teintes que de l'effet soudain et irrésistible des projections. Le vers métallique et enflammé qu'il forge sur son enclume lance et répand autour de lui une gerbe d'étincelles. On en garde dans les yeux un éblouissement qui trompe quelquefois, à dire vrai, sur la valeur du métal et même sur les talents du forgeron, dont le marteau fait tant de feu et de bruit.</p>
+          <p style="txt_Normal">M. Richepin frappe et forge, comme un sourd, mais en cadence, et avec de beaux rythmes sonores et neufs, bien qu’il ait peut-être l’oreille, comme la vue, plus large que fine et plus ouverte que délicate. Après le grand orgue religieux et mélancolique de Lamartine, la lyre prodigieuse et indéfinissable de Victor Hugo, le beau luth éploré de Musset, le cor d’ivoire de Vigny, le chapeau chinois à clochettes d’or de Gautier, et à clochettes d’argent de M. de Banville, le gong barbare et la cithare grecque de M. Leconte de Lisle, le violoncelle grave et profond de M. Sully-Prudhomme, la mandoline de M. Coppée, et les flûtes, les fifres, les guitares ou les crécelles du Parnasse contemporain, M. Richepin est venu avec la paire de cymbales la plus retentissante et la caisse roulante la plus claire de tout l'orchestre poétique de ces dernières années. Il a choqué ses cymbales et battu sa caisse, vigoureusement, à tour de bras. On s'est attroupé et presque ameuté au tour de lui. Il en a été comme de la musique de Wagner chez M. Pasdeloup. Les uns ont applaudi, les autres sifflé. Les classiques ont persisté à tenir pour Bach, Gluck, Mozart, Beethoven, Meyerbeer et même Rossini ; les romantiques ont pro clamé la musique de l'avenir et traité les vieux musiciens de croque-notes. M. Richepin, comme il arrive toujours, a eu des idolâtres, amis fanatiques et maladroits, qui lui ont jeté des pavés, et de bons amis, un peu jaloux, qui lui ont lancé des pierres. Il a laissé faire les uns, avec bonté-et les autres, avec dédain, et il a continué sa musique. On ne peut plus douter aujourd'hui qu'on n'ait affaire à un musicien de talent et de savoir, doué entre tous et passé maître. Il y a dans les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> toutes les notes et toutes les gammes, arpèges et trilles, accords plaqués ou filés, toutes les violences et les caresses, toutes les brusqueries et les langueurs du rythme, du chant et de la voix que l'on peut imaginer. Il y a même des hardiesses d'invention et des dissonances ou des assonances imprévues, qui ne sont pas également heureuses, à notre avis, mais qui sont le plus souvent originales : ainsi la strophe suivante, ailée et rapide comme une course de Nomades : </p>
+          <p style="txt_Normal">Les Aryas blancs. </p>
+          <p style="txt_Normal">Vont prier, tremblans, </p>
+          <p style="txt_Normal">Le soir, </p>
+          <p style="txt_Normal">Leurs morts précieux </p>
+          <p style="txt_Normal">Qu'ils envoient aux cieux </p>
+          <p style="txt_Normal">S'asseoir...</p>
+          <p style="txt_Normal">et celle-ci encore, où le refrain bondit et résonne en quatre couplets, comme les quatre fers d'un cheval qui galope : </p>
+          <quote rend="quotation" style="txt_Citation">Si mon rival </quote>
+          <quote rend="quotation" style="txt_Citation">Est sans cheval </quote>
+          <quote rend="quotation" style="txt_Citation">Et sans appui, </quote>
+          <quote rend="quotation" style="txt_Citation">Voici ma loi : </quote>
+          <quote rend="quotation" style="txt_Citation">Tant mieux pour moi, </quote>
+          <quote rend="quotation" style="txt_Citation">Tant pis pour lui ! </quote>
+          <p style="txt_Normal">Toute la partie du volume qui a pour titre <hi style="typo_Italique" rend="italic">la Chanson de sang</hi>, et, dans cette suite de motifs un peu bizarres parfois et trébuchans mais nouveaux, les <hi style="typo_Italique" rend="italic">Marches touraniennes</hi>, sont un tour de force de virtuose. Nous ne disons rien de la rime, qui n'est pas toujours l'esclave de la raison, comme le voulait Boileau, un Arya ; mais il y a antipathie et divorce entre Boileau et M. Richepin ; comme entre le <hi style="typo_Italique" rend="italic">Lutrin </hi>et les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> il y a un gouffre. Les rimes de M. Richepin ne sont pas seulement des rimes riches ; elles sont d'un luxe écrasant et insolent, d'une insolence qui va jusqu'au mépris pour la netteté du sens et la précision des termes, quand la pensée a le tort d'exiger un mot qui ne rime pas. Aussi bien cette richesse de la rime n'est que la petite monnaie du talent de facture très réel et très vigoureux de M. Richepin. L'abondance, la variété, l'éclat et le mouvement sont des qualités autrement précieuses qu'il possède et qu'il étale, sans contre dit, et qu'on ne Saurait nier ou diminuer chez lui, sans injustice. Il est déjà hors de rang ; il ne tient qu'à lui d'être hors de pair, quand il le voudra, quand il sera moins préoccupé d'étonner la foule que de l'émouvoir, de heurter la raison que de la satisfaire, d'effaroucher le goût par des brutalités sans mesure et sans excuse que de le contenter par des œuvres sans reproche, de tuer les dieux que de ravir les hommes, et quand, au lieu de ces Marches touraniennes, qu'il ne fera plus d'ailleurs puisqu'il les a faites, le long de sa route de bohémien voyageur, , il chantera d'une voix plus haute, et plus humaine les « Chansons éternelles » du beau pays, du doux pays des rêves, de la vraie poésie et de l'immortelle beauté. </p>
+          <p style="txt_Normal">Nous aurions voulu pouvoir donner du livre de M. Richepin des citations plus nombreuses. La <hi style="typo_Italique" rend="italic">Requête aux étoiles</hi>, la <hi style="typo_Italique" rend="italic">Prière de l’athée</hi>, le <hi style="typo_Italique" rend="italic">Juif errant</hi>, la <hi style="typo_Italique" rend="italic">Mort des dieux</hi> et les <hi style="typo_Italique" rend="italic">Dernières Idoles</hi> offrent un intérêt et renferment des beautés de premier ordre qui se goûtent et se sentent mieux à la lecture que dans une analyse forcément sommaire et insuffisante. Tel qu'il est, d'un bout à l'autre – et on le comprend de reste – le volume n'est pas fait pour toutes les mains, bien qu'il y en ait un peu pour tous les goûts. Ce « Bréviaire de l'athéisme », comme l'appelle M. Richepin, n'est pas encore la Bible de l’humanité. M. Richepin aura bien des lecteurs et quelques disciples ; il en a déjà. Les premiers pardonneront beaucoup à son talent, surtout s'il se renouvelle et s'épure ; mais qu'il se méfie des autres et de lui-même. Le malheur, quand on s'est mis une fois à crier très fort, est qu'il faut crier longtemps pour continuer à se faire entendre. D'ailleurs, les goûts changent, les modes passent, et il n'y a guère que le sens commun qui (demeure. Le précieux, jadis, a eu la vo gue, comme le naturalisme l'avait hier dans le roman, et paraît l'avoir à présent dans la poésie. Mais la nature, la bonne et simple nature, est plus jeune, et plus vieille que tous les naturalistes, en vers ou en prose. Le jour où M. Richepin ne choquera plus personne, il sera bien près de plaire à tout le monde. Il aura plus de lecteurs et plus de lectrices, comme Lamartine, Hugo et Musset, qu'on peut laisser sur toutes les tables et qui sont dans toutes les mémoires. Tant mieux pour lui. C'est la prière que je fais à M. Richepin, humblement. Mais il ne croit pas aux prières. Il va me traiter, moi aussi, de « catéchumène ». Tant pis pour moi. </p>
+          <p style="txt_Normal">HENRI CHANTAVOINE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

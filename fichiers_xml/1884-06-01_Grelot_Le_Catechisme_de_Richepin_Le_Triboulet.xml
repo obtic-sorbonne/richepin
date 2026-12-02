@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1884-06-01</term>
+          <term type="title">Le Catéchisme de Richepin</term>
+          <term type="author">Grelot</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Triboulet</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Grelot, « Le Catéchisme de Richepin », <hi style="typo_Italique" rend="italic">Le Triboulet</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> juin 1884, p. 2</head>
+          <p style="txt_Normal">Credo</p>
+          <quote rend="quotation" style="txt_Citation">Je crois à mon biceps puissant,</quote>
+          <quote rend="quotation" style="txt_Citation">A ma forte musculature,</quote>
+          <quote rend="quotation" style="txt_Citation">A mon point levé menaçant</quote>
+          <quote rend="quotation" style="txt_Citation">Contre le ciel, cette imposture.</quote>
+          <quote rend="quotation" style="txt_Citation">Je crois au hasard qui m’a fait,</quote>
+          <quote rend="quotation" style="txt_Citation">Sur cette terre où je respire,</quote>
+          <quote rend="quotation" style="txt_Citation">-double cadeau, double bienfait-</quote>
+          <quote rend="quotation" style="txt_Citation">Acteur, auteur comme Shakespeare ;</quote>
+          <quote rend="quotation" style="txt_Citation">Au dieu Fatum, qui fait sans lois,</quote>
+          <quote rend="quotation" style="txt_Citation">Sans cause première illusoire,</quote>
+          <quote rend="quotation" style="txt_Citation">Pousser les feuilles dans les bois</quote>
+          <quote rend="quotation" style="txt_Citation">Et les charlatans sur la foire.</quote>
+          <quote rend="quotation" style="txt_Citation">Je crois à mon vers éloquent,</quote>
+          <quote rend="quotation" style="txt_Citation">A ma rime sonore et riche,</quote>
+          <quote rend="quotation" style="txt_Citation">Et je crois au théâtre quand</quote>
+          <quote rend="quotation" style="txt_Citation">Nana Sahib est sur l’affiche.</quote>
+          <quote rend="quotation" style="txt_Citation">Confiteor.</quote>
+          <quote rend="quotation" style="txt_Citation">Je me confesse, étant bébé,</quote>
+          <quote rend="quotation" style="txt_Citation">Frais poupon, vautré dans ma lange,</quote>
+          <quote rend="quotation" style="txt_Citation">Quel opprobre ! d’avoir gobé</quote>
+          <quote rend="quotation" style="txt_Citation">Que sur moi veillait un bon ange ;</quote>
+          <quote rend="quotation" style="txt_Citation">D’avoir, quand mon torse suait</quote>
+          <quote rend="quotation" style="txt_Citation">Sur les pupitres du collège,</quote>
+          <quote rend="quotation" style="txt_Citation">Cru que le Dieu de Bossuet</quote>
+          <quote rend="quotation" style="txt_Citation">N’était pas un vain sortilège,</quote>
+          <quote rend="quotation" style="txt_Citation">Et maintenant même, morbleu !</quote>
+          <quote rend="quotation" style="txt_Citation">D’avoir écrit, à tort peut-être,</quote>
+          <quote rend="quotation" style="txt_Citation">Mes Blasphèmes. Blasphémer Dieu,</quote>
+          <quote rend="quotation" style="txt_Citation">C’est encore le reconnaître.</quote>
+          <quote rend="quotation" style="txt_Citation"/>
+          <quote rend="quotation" style="txt_Citation">Les commandements de Richepin</quote>
+          <quote rend="quotation" style="txt_Citation">Œuvre de chair admireras</quote>
+          <quote rend="quotation" style="txt_Citation">Chez toi d’abord modestement.</quote>
+          <quote rend="quotation" style="txt_Citation">A peine éveillé tu feras</quote>
+          <quote rend="quotation" style="txt_Citation">Une grimace au firmament.</quote>
+          <quote rend="quotation" style="txt_Citation">Tes sourcils tu hérisseras</quote>
+          <quote rend="quotation" style="txt_Citation">Et ta crinière mêmement.</quote>
+          <quote rend="quotation" style="txt_Citation">Touranien tu te diras</quote>
+          <quote rend="quotation" style="txt_Citation">De race et de tempérament.</quote>
+          <quote rend="quotation" style="txt_Citation">Les chrétiens vilipenderas</quote>
+          <quote rend="quotation" style="txt_Citation">Et les païens pareillement.</quote>
+          <quote rend="quotation" style="txt_Citation">Zeus et Vhischnou tu blagueras</quote>
+          <quote rend="quotation" style="txt_Citation">Et Teutatès également.</quote>
+          <quote rend="quotation" style="txt_Citation">Comme tombeur de Dieux seras</quote>
+          <quote rend="quotation" style="txt_Citation">Des foires d’été l’ornement.</quote>
+          <quote rend="quotation" style="txt_Citation">Sur les églises cracheras</quote>
+          <quote rend="quotation" style="txt_Citation">Et pis encore, bravement.</quote>
+          <quote rend="quotation" style="txt_Citation">Et tous les jours tu couperas</quote>
+          <quote rend="quotation" style="txt_Citation">La queue à ton chien bruyamment.</quote>
+          <p style="txt_Normal">Pour copie conforme :</p>
+          <p style="txt_Normal">GRELOT.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

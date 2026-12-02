@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1882</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1882-09-23</term>
+        <term type="title">Carnet d’un flâneur</term>
+        <term type="author">Henri Taupin</term>
+        <term type="publisher">Le Constitutionnel</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-20">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henri Taupin, « Carnet d’un flâneur », <hi style="typo_Italique" rend="italic">Le Constitutionnel,</hi> 23 septembre 1882, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…] </p>
+          <p style="txt_Normal">Une autre classe de noctambules — bizarre entre toutes — nous ramène à notre point de départ la boutade de Roqueplan.</p>
+          <p style="txt_Normal">Où vont les chiens noctambules ? </p>
+          <p style="txt_Normal">Tous les promeneurs nocturnes ont rencontré des caniches indépendants qui leur ont manifesté de la sympathie et qui se sont attachés à eux comme à des maîtres envoyés par le hasard.</p>
+          <p style="txt_Normal">Jean Richepin — le poète exquis et profond des gueux parisiens — les a étudiés à fond, Sans aller, comme Paul Bert, jusqu'à la vivisection, et a chanté ces chevaliers errants.</p>
+          <p style="txt_Normal">Il les croit absolument désintéressés sans bornes, et attribue leurs attachements aux seules affinités électives, plus connues du vulgaire sous le nom d'atomes crochus. </p>
+          <p style="txt_Normal">Les gens qu'ils suivent peuvent selon Richepin, se flatter d'être aimés pour eux-mêmes, car ces braves toutous considéreraient, d'après lui, comme une grossière offense la moindre offrande en belle soupe appétissante ou même en petites sucreries, qui ne tirent point à conséquence. Que demandent-ils donc ? Simplement un abri près du maître qu'ils se sont volontairement donné, plus volontairement que bien des épousées, — et quelques égards. - Quant au reste, nourriture, blanchissage et menus plaisirs, — n'en ayez cure, ils s'en chargent ! Si vous rencontrez jamais quelqu'un de ces animaux, dignes du bon la Fontaine, retenez-le précieusement ; — cela ne vous coûtera pas cher et son désintéressement sera d'un bon exemple pour les gens de votre entourage... ainsi que pour vous-même ! </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

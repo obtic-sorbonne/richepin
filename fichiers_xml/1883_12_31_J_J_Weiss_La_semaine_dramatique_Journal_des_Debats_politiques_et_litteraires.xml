@@ -1,0 +1,551 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-12-31</term>
+        <term type="title">La semaine dramatique</term>
+        <term type="author">J-J. Weiss</term>
+        <term type="publisher">Journal des Débats politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">J-J. Weiss, « La semaine dramatique », <hi style="typo_Italique" rend="italic">Journal des Débats politiques et
+                            littéraires</hi>, 31 décembre 1883, p. 1-2.</head>
+          <p style="txt_Normal">Péripétie de <hi style="typo_Italique" rend="italic">
+                            Nana-Sahib</hi>. Le poète s'est fait acteur ; le directeur de la
+                            Porte-Saint- Martin a forcé les artistes à étudier leurs rôles à neuf ;
+                            il a pratiqué des coupures dans la pièce et voici que le monde se porte
+                            à son théâtre. </p>
+          <p style="txt_Normal">Il ne faudrait pas croire pour cela que le drame de M.
+                            Richepin se soit transformé d'une semaine à l'autre. Les tirades
+                            amphigouriques restent de l'amphigouri ; seulement les vers à effet et
+                            les bons vers se détachent et ont trouvé tout leur prix. Nana-Sahib
+                            n'est pas plus qu'auparavant une composition qui respecte les règles
+                            élémentaires du drame; seulement le public s'est fait à cette pièce en
+                            panorama, et il l'écoute; les parties scéniques du second, du quatrième
+                            et du cinquième tableau ne le laissent plus incertain; bref, Nana-Sahib
+                            serait un succès d'estime et d'honneur assez prononcé, n'étaient les
+                            deux derniers tableaux frelatés et surannés où se combine le vieux conte
+                            de la lampe merveilleuse avec le conte rebattu de la caverne d'Ali-Baba.
+                            Le risque le plus grave que coure désormais la pièce, ce n'est pas
+                            d'être arrêtée dans sa carrière faute de spectateurs qui la viennent
+                            voir, c'est de ne plus être représentée, faute de comédiens qui la
+                            jouent. Nous avons dit que les divers personnages du drame meurent tous
+                            à la scène les divers acteurs chargés de ces personnages mourront tout
+                            de bon de fatigue dans leur lit avant que le drame ait atteint cinquante
+                            représentations.</p>
+          <p style="txt_Normal">M. Marais n'a pas pu y tenir. Il a rendu le rôle de
+                            Nana-Sahib. Ce n'est pas tant la longueur que la nature du rôle qui est
+                            écrasante. Nana-Sahib n'a pas en somme à prononcer et à pousser plus de
+                            460 vers, hémistiches ou exclamations variées. Or, les comédiens à
+                            l’Odéon et à la Comédie française ne succombent pas sous le rôle
+                            d’Oreste qui contient près de 420 vers, ni même sous le rôle d'Hernani
+                            qui, outre qu'il est fort dur, renferme environ 800 vers. La passion
+                            d'Oreste qui coule de source aide beaucoup soutenir un acteur ; Oreste
+                            n'est pas toujours en fureur ; il a des parties d'entretien doux et
+                            ordinaire ; il prononce des harangues où il n'a à mettre que le ton
+                            calme, raisonné et persuasif de la politique. Dans le drame de M.
+                            Richepin tous les rôles sont tout le temps à la violence et à l'éclat ;
+                            ils souffrent tous de la même prolixité stérile ; celui de Nana-Sahib
+                            plus que les autres. Même quand Nana-Sahib roucoule ses élégies
+                            amoureuses, il ne s'agit là-dedans que de tempêtes, de tigres et de
+                            sang, et tout cela à froid, avec des vers savans et contournés, sans
+                            choc de l'âme. Ajoutez qu'à la Porte-Saint-Martin les mêmes artistes
+                            jouent tous les jours et au besoin deux fois en un jour et qu'ils n'ont
+                            pas, comme leurs camarades de la Comédie et de l'Odéon, la longue
+                            habitude et la pratique continue du vers qui, plus facile à la mémoire
+                            que la prose, est beaucoup plus fatiguant pour le débit. Vous vous
+                            expliquerez par là la défaillance vocale subite de M. Marais et
+                            cependant M. Marais est possesseur de l'un des organes les plus mordans
+                            et les plus vibrans qu'il y ait au théâtre. M. Marais a joué le
+                            personnage</p>
+          <p style="txt_Normal">touffu et chargé de Nana-Sahib cinq fois le soir, deux
+                            fois le jour, en tout sept fois il a beau être jeune et fait d'acier
+                            flexible, à la septième fois, il a cassé. Il n'y a pas de raison pour
+                            que M. Laray, qui débite avec une vigueur extraordinaire les vers plus
+                            qu'humains du rôle du Yogui, ne soit pas bientôt aussi contraint de se
+                            reposer. Seule, la déesse résistera sa voix, chose mirifique, est
+                            devenue meilleure que le premier jour. Cette voix ne déblaye plus elle
+                            perle tout elle ne bronche jamais ; comme elle a l'éclat limpide du
+                            cristal, elle en a la solidité.</p>
+          <p style="txt_Normal">M. Jean Richepin a pris bravement le rôle quitté par
+                            M. Marais. Il opère lui-même. Le spectacle est curieux je crains que
+                            pour l'aller voir il ne faille se dépêcher. Dans cinq jours d'ici le
+                            médecin du théâtre sera obligé de mettre M. Richepin au régime des eaux
+                            d’Enghien à domicile, dans dix jours il le fera partir millions, ils
+                            veulent bien ne pas désespérer pour Cannes par le rapide. L'aphonie
+                            commence. J'applaudis de grand cœur à la résolution originale et
+                            courageuse qu'an prise M. Jean Richepin de jouer son œuvre en personne.
+                            Foin des préjugés La poésie comme l'amour est enfant de bohème et le
+                            poète ne connaît pas les lois des Philistins.</p>
+          <p style="txt_Normal">Mais faire un livre, disait sagement La Bruyère, est
+                            un métier, et jouer la comédie en est un aussi, bien différent de
+                            l'autre. Nul exercice, nul entraînement graduel n'a préparé M. Richepin
+                            aux labeurs de la profession comique nulle étude préalable ne lui en a
+                            appris les procédés, les règles, les artifices. La fatigue pour lui est
+                            énorme ; il ne joue que depuis quatre jours et tout indique qu'il ne se
+                            maintient en scène que par un effort héroïque de volonté. Si M. Richepin
+                            a pris le parti de devenir comédien, certes il le deviendra. C'est une
+                            chose surprenante comme il s'est mis tout de suite au point du théâtre.
+                            M. Richepin a bien un peu de gaucherie lorsqu'il fait le tigre énamouré
+                            auprès de Djamma, tigresse. Il bien un peu d'embarras dans la démarche.
+                            Il a bien un peu de monotonie dans le regard. Il frappe un peu bien
+                            souvent le plancher de son pied droit ; c'est sa manière de produire des
+                            effets imposans. Voilà les critiques à faire. M. Jean Richepin joue
+                            d'ailleurs admirablement le second tableau et la scène du paria au
+                            quatrième. Il se précipite du haut des tours comme s'il n'avait fait que
+                            cela toute sa vie. Son débit est clair et sobre ; son énergie de
+                            diction, singulière. Je ne prétends pas que M. Richepin produise d'aussi
+                            beaux effets que Talma dans le rôle de Néron ou Beauvallet dans le rôle
+                            de Polyeucte.</p>
+          <p style="txt_Normal">Il a pourtant dit avec une atrocité saisissante le
+                            vers à la vieille femme Tu vas être bénie aussi dans l'eau du Gange. </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Au fond ! allez !</hi>
+          </p>
+          <p style="txt_Normal">les mots soulignés surtout. Il a été superbe au
+                            quatrième tableau dans sa prise à partir du général anglais. Lorsqu'il a
+                            déployé ces deux vers</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Ainsi je massacrais, j'écrasais,
+                                j'étranglais,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Moi, l'éléphant indou, ces
+                                léopards anglais,</hi>
+          </p>
+          <p style="txt_Normal">il vibrait d'une joie féroce. Assurément, M. Richepin
+                            ne doit pas aimer l’Angleterre. Mais la voix, la voix ! Toute forte
+                            soulevait pas seulement une question et toute mâle qu'elle soit, elle
+                            paraît dès à présent plus qu'à demi-brisée. Ce n'est pas son métier, à
+                            cette voix, d'éclater pendant cinq actes tous les soirs elle ne suffira
+                            pas à la tâche où se meut désormais à l'aise l'harmonieuse Djamma. La
+                            tigresse vaincra à l'user le tigre. C'est une figure que M. Jean
+                            Richepin. Ne perdons pas l'occasion de l'arrêter au passage. M. Richepin
+                            peut avoir maintenant de trente à trente-cinq ans. Il est fils d'un
+                            chirurgien militaire qui était né lui-même dans un village du nord de la
+                            France, où la légende veut qu'une colonie de tziganes se soit établie,
+                            il y a longtemps. M. Jean Richepin, s'il faut en croire son biographe et
+                            son ami M. Pierre Giffard {Figaro du 27 janvier 1883), attacherait une
+                            certaine signification à cette dernière circonstance. Le <hi style="typo_Italique" rend="italic">heïmweh</hi> vers l'Inde lui
+                            viendrait de là. M. Richepin a fait ses études à Charlemagne et il est
+                            bien du cru ; Louis-le-Grand, Rollin et Fontanes ne produisent guère de
+                            ces types. A. vingt ans M. Richepin eut le tort ou le malheur, se
+                            sentant la vocation du poète et du romancier, d'aller se mettre sous
+                            cloche à l'Ecole normale. Il est vrai qu'il s'est dégagé le plus tôt
+                            qu'il a pu de cette machine pneumatique. Il était entré à l'Ecole, je
+                            crois, en 1868 ou 1869. En 1870, la trompette sonna ; le fils du
+                            chirurgien des armées se fit soldat. La guerre finie, il alla se jucher
+                            dans un grenier du quartier Latin. Il embrassa avec vaillance et
+                            confiance la vie de travail à bâtons rompus, de gêne et de misère à
+                            laquelle doit se résigner l'homme qui, se réservant pour écrire, veut se
+                            tenir indépendant de tout métier. Cette vie de misère, soutenue
+                            d'espérance, est malheureusement aussi entre jeunes gens une vie de
+                            cénacle et de coterie. Jean Richepin passa alors à l'état d'idole
+                            littéraire pour tous les décousus et tous les réfractaires pair genre de
+                            jeunesse qui fourmillent entre le quai de Seine et l'allée de
+                            l'Observatoire. Il leur lisait ses vers qu'ils applaudissaient sans
+                            discuter. M. Jean Richepin, en ce temps-là, ne déjeunait pas tous les
+                            matins. Qu'importe Il était immense pour Ponchon, Chepin, Bourchor et
+                            une demi-douzaine d’autres. Il était immense, mais inédit. </p>
+          <p style="txt_Normal">Enfin ses vers à huis clos trouvèrent marchand. Le
+                            volume la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>
+                            parut. Pour une fois, les petits camarades de cénacle ne s'étaient pas
+                            trompés. Nous avions un poète ; très restreint encore à un genre, mais
+                            ce genre lui appartenait bien. Depuis la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, M. Jean Richepin à beaucoup
+                            écrit. Il a publié au Gaulois et au Gill Blas de vigoureuses chroniques
+                            qui valent par le tempérament. Il a composé de petits récits et de
+                            petits tableaux de prose, à la mode du jour; deux ou trois romans qui
+                            ont paru en feuilleton. Il a aussi donné un second volume devers, les
+                            Caresses. Je n'ai pas eu occasion de lire les romans. On peut à propos
+                            de Nana-Sahib, laisser de côté dans M. Richepin le prosateur et
+                            considérer uniquement le poète. Tenons-nous en donc au bagage poétique
+                            de M. Richepin, qui se compose de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, des <hi style="typo_Italique" rend="italic">Caresses</hi> et de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>. Il y a plus de bien à en dire,
+                            beaucoup plus de bien à dire de <hi style="typo_Italique" rend="italic">
+                            Nana-Sahib</hi>, suite de vers, que de Nana- Sahib, drame. De la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> à <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> M. Jean Richepin
+                            a élargi notablement son champ de poésie; dans ce champ plus étendu, le
+                            bouquet d'herbes capiteuses reste toujours la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Avec les Gueux, M. Richepin a,
+                            été pur poète. Il a eu là sa matière et son heure. Je voudrais pouvoir
+                            dire en quelle année, dans quelles circonstances chronologiques a paru
+                            ce livre d'une saveur si particulière.</p>
+          <p style="txt_Normal">M. Richepin néglige de nous renseigner là-dessus, quoi
+                            qu'il ait mis à sa <hi style="typo_Italique" rend="italic">Chanson des
+                            Gueux</hi> une préface assez longue et même deux. Je possède la onzième
+                            édition du livre- qui est elle-même sans date. En quelque année que la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> ait paru,
+                            (en tous cas, c'est postérieurement à 1871), je me souviens que le livre
+                            de M. Richepin fit éclat. Il y avait dans les vers du jeune poète la
+                            sensation, la facture, la verve, le son et aussi la note du moment. Les
+                            gueux et les vagabonds que nous exprime M. Richepin, sont des vagabonds
+                            et des gueux tout à fait impropre. Adieu le vagabond amer, mais contenu
+                            et classique de Béranger</p>
+          <quote rend="quotation" style="txt_Citation">Que me font vos vins et vos
+                            blés</quote>
+          <quote rend="quotation" style="txt_Citation">Et vos orateurs assemblés ?</quote>
+          <p style="txt_Normal">Adieu les gueux ratissés, émondés et débarbouillés du
+                            chantre de <hi style="typo_Italique" rend="italic">Roger Bontemps</hi>
+                            et des <hi style="typo_Italique" rend="italic">Bohémiens</hi> Adieu le
+                            bonhomme Patience, vagabond prédicateur et doué de respectabilité !
+                            Adieu également la Cour des Miracles du romantisme où il y avait tant
+                            qu'on voulait des clampins, des loqueteux, des truands, des ribaudes,
+                            des coupeurs de bourse et des coupe-jarrets, mais d'où les haines
+                            sociales étaient exclues Adieu don César de Bazan, grand d'Espagne
+                            jusque dans sa gueuserie! Ce sont là des gueux 1830, des gueux
+                            orléanistes. Sur les gueux mal lavés et pris en leurs bricoles de Jean
+                            Richepin ont passé les journées de juin 1848, la Commune de 1871,
+                            l'école de la littérature brutale, les sensations littéraires sinistres
+                            à la façon de Vallès. Pour que M. Jean Richepin eut la vision qu'il a
+                            eue des gueux et s'enhardit à la fixer en ses vers, il a fallu d'abord
+                            que M. Vallès eût écrit la <hi style="typo_Italique" rend="italic">Rue</hi>
+                            et les <hi style="typo_Italique" rend="italic">Réfractaires</hi>. Chez
+                            M. Vallès, le besoin des attitudes et le propos délibéré gâtent tout,
+                            tandis que M. Richepin a chanté ses chansons sous l'impression
+                            sincèrement subie des loques, de la paresse, des vices de misère, de la
+                            faim, du froid, de la bise, de l'indiscipline errante.</p>
+          <quote rend="quotation" style="txt_Citation">Dors, mon fieu, dors,</quote>
+          <quote rend="quotation" style="txt_Citation">Bercé, berçant;</quote>
+          <quote rend="quotation" style="txt_Citation">Fait froid dehors,</quote>
+          <quote rend="quotation" style="txt_Citation">Ça glace l'sang;</quote>
+          <quote rend="quotation" style="txt_Citation">Mais gna d' chez soi,</quote>
+          <quote rend="quotation" style="txt_Citation">Qu' pour ceux qu'a d' quoi.</quote>
+          <p style="txt_Normal">Dans ces cris de gueux grincent l'envie, la colère, la
+                            haine bestiale populaire, un esprit destructeur, l'implacable mépris de
+                            tout droit convenu, sans lequel ni morale ni société pourtant ne
+                            subsistent. L'accent de vérité pénètre et entraîne, même quand on
+                            voudrait se défendre et se retenir. Quelle couleur ! Quelle saisie du
+                            paysage ! Parfois, quel sentiment profond de la vertu des misérables et
+                            des félicités de la misère ! On pourrait citer sur ce ton cinq ou six
+                            pièces de l'inspiration la plus délicate et la plus robuste. Je ne
+                            demanderais pas mieux que de vous en dire au moins les titres. La chose
+                            m'est impossible quand on a lu le volume de M. Richepin et qu’on y veut
+                            repasser ce qui a plu, on s’aperçoit que ce volume sans millésime est
+                            aussi sans table des {2} matières</p>
+          <p style="txt_Normal">MM. les éditeurs et MM. les auteurs ne marquent pas
+                            assez d'égards pour le public quand ils commettent ces sortes de
+                            négligeance.</p>
+          <p style="txt_Normal">Je ne yeux tromper personne. S'il n'y avait dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> que les
+                            dépenaillés en révolte contre la vie et contre la morale bourgeoise
+                            (qui, en somme, est la bonne), je ne mettrais guères de sourdine à mes
+                            éloges ; les cœurs d'hommes indépendans et rebelles sous la guenille,
+                            les ébats de dévergondage hors de la geôle sociale, la nature libre en
+                            son plein air appartiennent au large domaine du poète. Malheureusement,
+                            M. Richepin n'écarte rien, mais rien il ne supprime rien, ne réserve
+                            rien, ne se retranche rien. Il y a dans son livre des pages
+                            littéralement nauséabondes, où lui, qui est poète, se laisse pervertir
+                            par l'exemple de ceux qui, sous prétexte d'art, ne font qu'exercer la
+                            profession de ciseleur en immondices. Est-ce que M. Richepin n'a pas
+                            imaginé d'introduire dans sa <hi style="typo_Italique" rend="italic">Chanson
+                            des Gueux</hi> sous la rubrique commune au <hi style="typo_Italique" rend="italic">Pays de Largonji</hi> (au Pays de l'argot) une
+                            demi-douzaine de pièces, où il célèbre les joies, les tristesses et même
+                            les nobles fiertés du métier de… du métier qui… enfin du métier d'ami
+                            des femmes ! – Mais je m'explique en argot, dira M. Richepin ce n'est
+                            pas moi qui parle, c'est mes héros. Il se peut que l'argot dans les mots
+                            brave l'honnêteté il ne sauve pas le lecteur du dégoût. Pouah</p>
+          <p style="txt_Normal">D'ailleurs, même en français, et parlant en son nom,
+                            M. Richepin sur ce sujet ne s'est pas toujours épargné. Voir les Larmes
+                            de l'arsouille, où il court des bouffées si étranges de contentement
+                            poétique. Je ne crois pas qu'il y ait rien de plus propre à soulever le
+                            cœur que la sensation poétique répandue sur tout ce qu'il y a de plus
+                            ignoble. La pire des dégradations est encore celle de la poésie.</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Optimi corruplio pessima.</hi>
+          </p>
+          <p style="txt_Normal">Revenons bien vite à ce qui est dans M. Richepin, le
+                            poète avouable, encore que hardi et se donnant licence jusqu'aux
+                            extrêmes limites. Pas de millésime, je le répète dans les livres de M.
+                            Richepin ; je ne sais, par conséquent, à quelle distance les <hi style="typo_Italique" rend="italic">Caresses</hi> ont suivi la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Dans les
+                            Caresses, le poète et la poésie sont beaucoup moins immédiats que dans
+                            la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Ils
+                            sont l'un et l'autre moins intenses de deux ou trois degrés. Vous
+                            trouverez dans les <hi style="typo_Italique" rend="italic">Caresses,</hi>
+                            quantité de choses vives, charmantes, capricieuses, légères, osées et
+                            enlevées. Par exemple, cette strophe</p>
+          <quote rend="quotation" style="txt_Citation">Mignonne, allons-nous en dans
+                            un pays de songe,</quote>
+          <quote rend="quotation" style="txt_Citation">Joli, capricieux, absurde,
+                            comme vous,</quote>
+          <quote rend="quotation" style="txt_Citation">Azuré d'impossible et fleuri de
+                            mensonge,</quote>
+          <quote rend="quotation" style="txt_Citation">Où les arbres, les eaux et le
+                            ciel seront fous.</quote>
+          <p style="txt_Normal">ou ces versiculets :</p>
+          <quote rend="quotation" style="txt_Citation">Te souviens-tu du baiser,</quote>
+          <quote rend="quotation" style="txt_Citation">Du premier que je vins prendre</quote>
+          <quote rend="quotation" style="txt_Citation">Tu ne sus pas refuser,</quote>
+          <quote rend="quotation" style="txt_Citation">Mais tu n'osas pas le rendre.</quote>
+          <quote rend="quotation" style="txt_Citation">Te souviens-tu du baiser,</quote>
+          <quote rend="quotation" style="txt_Citation">Du dernier que je vins prendre</quote>
+          <quote rend="quotation" style="txt_Citation">Tu n'osas pas refuser,</quote>
+          <quote rend="quotation" style="txt_Citation">Mais tu ne sus pas le rendre.</quote>
+          <p style="txt_Normal">Il y a là peu de pièces du volume les <hi style="typo_Italique" rend="italic">Caresses</hi> où l'on ne trouve
+                            ainsi à glaner de l'ingénieux, du joli, du pittoresque, du violent.
+                            Saisit-on là dedans la « caresse » elle-même? Y sent-on le courant
+                            d'amour</p>
+          <p style="txt_Normal">Ou de volupté ? Euh ! euh ! Combien il a existé dans
+                            le monde de poètes de l'amour mais parmi ces poètes, combien peu
+                            d'amoureux et d'éperdus Pas même Henri Heine écrivant les <hi style="typo_Italique" rend="italic">Lieder</hi>, encore moins Goethe
+                            écrivant les <hi style="typo_Italique" rend="italic">Elégies romaines !</hi>
+                            Pas non plus M. Richepin !</p>
+          <p style="txt_Normal">M. Richepin a la prétention, venu après tant d'autres,
+                            d'exprimer enfin l'amour réel, <hi style="typo_Italique" rend="italic">el
+                            amor netto</hi>, celui qui n'est pas en quintessence, celui du taureau
+                            qui enlève Europe</p>
+          <quote rend="quotation" style="txt_Citation">L'amour que je sens, l'amour
+                            qui me cuit,</quote>
+          <quote rend="quotation" style="txt_Citation">Ce n'est pas l'amour chaste et
+                            platonique,</quote>
+          <quote rend="quotation" style="txt_Citation">Sorbet à la neige avec un
+                            biscuit.</quote>
+          <quote rend="quotation" style="txt_Citation">Ce n'est pas non plus l'amour
+                            de roman, </quote>
+          <quote rend="quotation" style="txt_Citation">Faux, prétentieux, avec une
+                            glose</quote>
+          <quote rend="quotation" style="txt_Citation">De si, de pourquoi, de mais, de
+                            comment ;</quote>
+          <quote rend="quotation" style="txt_Citation">
+            <hi style="typo_Italique" rend="italic">C'est l'amour tout simple et pas
+                                autre chose.</hi>
+          </quote>
+          <p style="txt_Normal">Très bien dit, et le dernier vers très bien touché,
+                            pour railler les amours en extase et en festons verbeux des autres !
+                            Mais comment va-t-il nous le rendre lui-même, son amour tout simple</p>
+          <quote rend="quotation" style="txt_Citation">C'est l’amour puissant, c'est
+                            l'amour vermeil.</quote>
+          <quote rend="quotation" style="txt_Citation">Je serai le flot; tu seras la
+                            dune,</quote>
+          <quote rend="quotation" style="txt_Citation">Tu seras la terre et moi le
+                            soleil,</quote>
+          <quote rend="quotation" style="txt_Citation">Et cela vaut mieux que leur
+                            clair de lune !</quote>
+          <p style="txt_Normal">Que de métaphores, tout aussitôt, pour nous faire
+                            comprendre et goûter cet amour tout simple !</p>
+          <p style="txt_Normal">Et M. Richepin ira presque toujours ainsi. Il décrira,
+                            il discutera, il moralisera en termes plus ou moins chauds, plus ou
+                            moins hardis, avec des audaces plus ou moins décentes, plutôt moins que
+                            plus. II se donnera des airs d'étalon bondissant, la crinière échevelée,
+                            sous l'aiguillon d'amour. Il se gavera sur le lit orgiaque avec toutes
+                            les mines qu'il faut pour effaroucher le bourgeois et flageller son
+                            ménage pudibond. Et moi, je penserai que les poètes qui sont amoureux,
+                            et amoureux très pratiques, n'ont pas besoin de tant de cris fauves et
+                            d'images sans respect pour' écrire le billet à Eléonore : </p>
+          <quote rend="quotation" style="txt_Citation">Apprenez, ma belle,</quote>
+          <quote rend="quotation" style="txt_Citation">Qu'à minuit sonnant,</quote>
+          <quote rend="quotation" style="txt_Citation">Une main fidelle,</quote>
+          <quote rend="quotation" style="txt_Citation">Une main d'amant.</quote>
+          <p style="txt_Normal">et le billet à Lesbie</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Vivamus mea Lesbia, alque
+                                amemus…</hi>
+          </p>
+          <p style="txt_Normal">Le voilà, l'amour au naturel, sans recherche d'idéal,
+                            sans roman ni romantisme. On croit entendre parfois dans les <hi style="typo_Italique" rend="italic">Caresses</hi>, malgré tout le
+                            talent et à cause du talent de l'auteur, un imaginatif blasé qui
+                            s'éperonne avec des mots. L'étalage de crudité sensuelle n'y fait rien.
+                            Lui aussi, le peintre superbe et viril de la Vénus impudique, il glose ;
+                            il donne des gloses d'artiste en amour; le vers qu'il frappe sur son
+                            tambourin de corybante sonne l'amour et n'est pas amoureux.</p>
+          <p style="txt_Normal">Il faut qua M. Richepin surveille en lui l'artiste,
+                            pour l'empêcher de se développer aux dépens du poète si franc de la
+                            première heure. Dans le style de Nana- Sahib, il y a lutte encore entre
+                            le poète et l'artiste. Comme l'artiste autrefois s'est étudié à parler
+                            l'argot, il s'étudie maintenant à parler l'indoustani ou le dravidien.</p>
+          <p style="txt_Normal">Car je suppose que c'est la couleur locale et le génie
+                            indoustani que tous les tropes flamboyans sous lesquels M. Jean Richepin
+                            submerge dans Nana-Sahib sa langue poétique. </p>
+          <quote rend="quotation" style="txt_Citation">Je ne sens pas encor le vint de
+                            la défaite</quote>
+          <quote rend="quotation" style="txt_Citation">Aux ailes de corbeau souffler
+                            dans mes cheveux.</quote>
+          <p style="txt_Normal">Ce doit être de l'indoustani puisque ce n'est pas du
+                            français. Il y a beaucoup du poète, il y a un peu trop de l'artiste en
+                            mots jusque dans le rôle élégiaque si mélancolique et si doux, mais trop
+                            fleuri, de Djamma. Ecoutez, entre autres, le couplet délicieux avec
+                            préciosité </p>
+          <quote rend="quotation" style="txt_Citation">Plus tu seras maudit et plus je
+                            t'aimerai,</quote>
+          <quote rend="quotation" style="txt_Citation">Viennent les jours de deuil.</quote>
+          <quote rend="quotation" style="txt_Citation">Djamma sera couchée au travers
+                            de ta selle.</quote>
+          <quote rend="quotation" style="txt_Citation">Pauvre, tu n’auras pas besoin
+                            d’autre trésor,</quote>
+          <quote rend="quotation" style="txt_Citation">Avec mes dents de perle et ma
+                            crinière d’or.</quote>
+          <p style="txt_Normal">C'est encore l'artiste qui trompe et abuse le poète
+                            dramatique, quand M. Richepin met indifféremment tel ou tel couplet
+                            poétique dans la bouche de tel ou tel personnage. L'artiste trouve que
+                            la poésie en subsiste toujours, où qu'elle soit placée; le dramaturge,
+                            maître de lui, l'eût fixée à sa vraie place. Je signale, à ce point de
+                            vue, l'effet tout à fait bizarre que produit le récit de bataille de
+                            Nana-Sahib, au quatrième acte. La comparaison,</p>
+          <quote rend="quotation" style="txt_Citation">Quand l'éléphant de chasse
+                            attaqué par derrière.</quote>
+          <p style="txt_Normal">serait d'un mouvement et d'une cou- leur magnifiques,
+                            elle vaudrait la description du monstre dans le récit trop raillé de
+                            Théramène, si c'était un officier de Nana-Sahib, qui, le combat étant
+                            encore incertain, vînt conter, pendant la bataille même, par le menu,
+                            les exploits de son chef. Puis Nana-Sahib arriverait</p>
+          <p style="txt_Normal">haletant, pour dire la déroute. En fait, c'est
+                            Nana-Sahib qui parle. Il est dans la rage et dans les soucis de la
+                            défaite; il a été gravement blessé Et il a le souci de dresser de si
+                            belles comparaisons! Il va jusqu'à limer des vers qui, l'hôtel de
+                            Rambouillet, eussent paru affectés : </p>
+          <quote rend="quotation" style="txt_Citation">Dans les rangs dont la
+                            broussaille m'entourait, </quote>
+          <quote rend="quotation" style="txt_Citation">Bûcheron de la mort, j'ouvris
+                            une clairière. </quote>
+          <p style="txt_Normal">Cela passerait encore si M. Jean Richepin ne se
+                            piquait pas au théâtre de naturalisme. Mais il s'en pique. Nana-Sahib
+                            apparaît couvert de sang, des pieds à la tête, afin de prouver
+                            pertinemment que l'auteur se moque bien d'agacer les nerfs du bourgeois.
+                            Mais plus le sang lui dégoutte du front, de la main, du bras, moins nous
+                            concevons qu'il mette en ce moment-là l'histoire romaine ou indienne en
+                            madrigaux et qu'il s'enjolive du titre de bûcheron de la mort qui ouvre
+                            des clairières. </p>
+          <p style="txt_Normal">Comme on goûte cependant les vers de M. Richepin quand
+                            ils sont en leur lieu, et qu'il en a émondé les choses trop orientales,
+                            le galimatias double, tel que le morceau de Nana-Sahib « Ma haine est un
+                            palais », le gongorisme, plus insupportable à la scène qu'ailleurs. Que
+                            de beaux vers que de vers suaves</p>
+          <quote rend="quotation" style="txt_Citation">Astre qui brille encor même en
+                            disparaissant</quote>
+          <quote rend="quotation" style="txt_Citation">Je suis sa fille, douce au cœur
+                            désespéré,</quote>
+          <quote rend="quotation" style="txt_Citation">Comme la flamme au pauvre et
+                            comme l'onde au pré</quote>
+          <quote rend="quotation" style="txt_Citation">Dans une fleur d'un jour
+                            fleurit tout le printemps</quote>
+          <quote rend="quotation" style="txt_Citation">………………………………………………………………………..</quote>
+          <quote rend="quotation" style="txt_Citation">II se peut qu'elle hésite et
+                            manque de courage </quote>
+          <quote rend="quotation" style="txt_Citation">A suivre l'aigle altier qui
+                            plane en plein orage,</quote>
+          <p style="txt_Normal">Le vers, concis et frappé droit du marteau tragique,
+                            ne lui manque pas non plus :</p>
+          <quote rend="quotation" style="txt_Citation">Par crainte de l'Anglais, vous
+                            rêvez aujourd'hui,</quote>
+          <quote rend="quotation" style="txt_Citation">L'ayant trahi pour moi, de me
+                            trahir pour lui.</quote>
+          <quote rend="quotation" style="txt_Citation">J'ai rougi pour Djamma d'un
+                            époux sans honneur,</quote>
+          <quote rend="quotation" style="txt_Citation">Et, si dans les éclairs, je
+                            hausse un front rebelle,</quote>
+          <quote rend="quotation" style="txt_Citation">C'est que je voulais être aussi
+                            grand qu'elle est belle.</quote>
+          <p style="txt_Normal">La coupe du dialogue lui-même est ferme, rapide,
+                            serrée, lorsque le sujet scénique lui vient. Voir la scène VIII du
+                            quatrième tableau, l'une des très rares où le spectateur sente vivement
+                            une an- goisse de drame, et qui se termine ainsi</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">DJAMMA</p>
+          <p style="txt_Normal">C'est le rajah ! vainqueur!</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">LORD WHISHLEY</p>
+          <p style="txt_Normal">C'est le rajah battu</p>
+          <p style="txt_Normal">On le voit. La poésie tragique et l'art du style
+                            tragique sont prêts chez M. Richepin, ou bien près d'être prêts. Il est
+                            nécessaire maintenant que M. Richepin apprenne le drame et que, l'ayant
+                            appris, il trouve un sujet dramatique. Trop d'idées, naïves sur l'art du
+                            drame lui courent dans la tête. M. Richepin est bien persuadé qu'un
+                            personnage en scène excite la terreur par cela seul qu'il débite du
+                            terrible en veux-tu, en voilà ; c'est ce que fait Nana-Sahib quand il
+                            décrit le palais de sa haine, qui d'ailleurs se trouve être aussi un
+                            verger, ou quand il détaille au général anglais, son prisonnier, toutes
+                            les tortures qu'il lui fera subir. Hélas Nana-Sahib, en ce moment-là,
+                            n'épouvante pas il frise le ridicule. M. Richepin est tout à fait
+                            convaincu qu'un massacre en scène, par fusillade, c'est empoignant.
+                            Qu'arrive-t-il ? Les femmes, dans la salle se bouchent les oreilles,
+                            pour n'entendre pas les coups de fusil des assassins; et c'est tout ce
+                            qu'on éprouve d'émotion. Un dramaturge sachant son métier eût mis le
+                            massacre à la cantonade et les fusillades dans la coulisse; il n'eût
+                            gardé, en scène que lord Whisley et miss Ellen, suivant des yeux le
+                            carnage, par une fenêtre, en contant d'une façon brève les épisodes, en
+                            disant les douleurs et les colères; et l'horreur passant fille à l'âme
+                            du spectateur, eût été auss i tendue que possible; car, au théâtre, on
+                            s'intéresse à un homme, et non à la foule innommée. M. Richepin croit
+                            encore, comme il croirait au Coran, que, plus on met de morts dans une
+                            pièce et de squelettes sur un décor, plus la pièce est une tragédie. Le
+                            contraire tout juste est la vérité ; l'un des maîtres de la scène l'a
+                            observé en termes exquis remettons sous les yeux des jeunes auteurs sa
+                            leçon</p>
+          <quote rend="quotation" style="txt_Citation">Ce n'est point une nécessité
+                            qu'il y ait du sang et des morts dans une tragédie; il suffit que
+                            l'action en soit grande, que les acteurs en soient héroïques; que les
+                            passions y soient excitées et que tout s'y ressente de cette tristesse
+                            majestueuse qui fait tout le plaisir de la tragédie. <hi style="typo_Italique" rend="italic">Toute l'invention consiste à
+                            faire quelque chose de rien</hi> ; et tout ce grand nombre des incidens
+                            a toujours été le refuge des poètes qui ne sentaient dans leur génie ni
+                            assez d'abondance ni assez de force pour attacher durant cinq actes
+                            leurs spectateurs par une action simple, soutenue de la violence des
+                            passions. </quote>
+          <p style="txt_Normal">M. Jean Richepin n'a qu'à relire son drame, avec cette
+                            règle sous les yeux ; il verra que dans Nana-Sahib l'action est toujours
+                            violente, au lieu d'être simple, et que les passions qui devraient être
+                            violente, sont toutes à la bonne franquette, non seulement trop simples
+                            et trop peu compliquées, mais presque plates en leurs brusqueries. M.
+                            Georges Ohnet, qui n'est peut-être pas aussi bien doué que M. Richepin,
+                            a appliqué dans le <hi style="typo_Italique" rend="italic">Maître de
+                            forges</hi>, les conseils de Racine. Il n'a pas mis trente-six choses et
+                            le reste dans son drame. Il y a mis deux amans, nés l'un pour l'autre,
+                            qu'une faute d'une heure semble avoir séparés pour toujours et qu'il
+                            s'agit de ramener l'un à l'autre. C'est assez. Le pathétique du sujet et
+                            de l'action subjuguent le spectateur et le fait passer par dessus les
+                            fautes de composition que nous avons signalées.</p>
+          <p style="txt_Normal">Le succès de la pièce, noble et généreuse, de M. Ohnet
+                            va grandissant. Il prend les proportions d'un événement. On dirait d'une
+                            réaction délibérée du public, non pas seulement contre les procédés de
+                            M. Zola, mais encore contre la méthode de M. Dumas fils. Grâce à M.
+                            Damala, la Mode s'en mêle. Tout le monde a vu, veut voir et verra M.
+                            Damala dans le <hi style="typo_Italique" rend="italic">Maître de forges</hi>
+                            .</p>
+          <p style="txt_Normal">J.-J. Weiss.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

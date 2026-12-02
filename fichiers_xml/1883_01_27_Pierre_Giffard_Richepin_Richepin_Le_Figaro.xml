@@ -1,0 +1,197 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-01-27</term>
+        <term type="title">Richepin</term>
+        <term type="author">Pierre Giffard « Richepin »</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pierre Giffard « Richepin », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 27 janvier 1883,
+                            p. 1-2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">Voilà Richepin à la veille d'affronter « le feu de la
+                            rampe. » Et sous quelles auspices ! L'Ambigu renaissant, un jeune
+                            directeur, la Censure en émoi, une affiche piquante, tout Paris
+                            attentif. C'est un grand jour dont les <hi style="typo_Italique" rend="italic">copains</hi> du lycée Charlemagne saluent l'aurore.
+                            Pour quelques-uns d'entre eux, qui travaillent encore sans éclat dans le
+                            brouhaha littéraire, un jour semblable viendra plus tard. Pour le grand
+                            nombre d'entre eux, il ne luira jamais, parce qu'ils ont placé
+                            obstinément entre lui et eux-mêmes des montagnes de contrats de mariage
+                            ou des encyclopédies médicales, des piles de dossiers et des monceaux de
+                            réquisitoires. Peu importe ; les Charlemagne de 1869 saluent Richepin.
+                            Il leur donnait tant d'espérances ! </p>
+          <p style="txt_Normal">Imaginez la rue Saint-Antoine d'une part, avec
+                            l'église Saint-Paul et le lycée Charlemagne au bout ; d'autre part la
+                            rue Culture-Sainte-Catherine, et les deux bandes interminables des
+                            Favard et des Massin convergeant vers le vieux lycée, comme au temps
+                            décrit par Edmond About dans les <hi style="typo_Italique" rend="italic">Mariages
+                            de Paris</hi>, mettez à ce décor la date de 1869, et vous aurez le
+                            premier milieu, le premier public de Richepin, un gros garçon noir, à
+                            tête crépue, qui enlevait au grand concours tous les prix de sa classe,
+                            pour la plus grande gloire de l'institution Massin. Il avait l'air d'un
+                            créole ou plutôt d'un Tzigane. C'était un Tzigane de La Fère en
+                            Tardenois. Sérieusement ! Il y a près de là Fère, racontait Richepin, un
+                            petit village où vivent depuis deux siècles des Tziganes qui font de la
+                            vannerie, et son père, chirurgien en retraite de l'armée, est né au
+                            milieu de ces Tziganes-là.</p>
+          <p style="txt_Normal">{2}</p>
+          <p style="txt_Normal">Nous étions les uns plus jeunes, les autres plus âgés
+                            que Richepin ; tous nous disions <hi style="typo_Italique" rend="italic">qu'il
+                            ferait quelque chose</hi>. Il avait des vers étonnants plein son buvard.
+                            Il faisait des sonnets et des odes aux rimes parfaites, aux images
+                            originales. </p>
+          <p style="txt_Normal">Nous sentions en lui— ceux d'entre nous du moins qui
+                            rêvaient de choses littéraires — un « bonhomme ». Il lisait à ceux de sa
+                            classe un poème qui roulait, je crois, sur la pluralité des mondes. On
+                            en récitait des fragments un peu partout dans le lycée. Il y avait, si
+                            je ne m'abuse, une apostrophe au soleil et, à la terre qui se, terminait
+                            ainsi : </p>
+          <quote rend="quotation" style="txt_Citation">Va, papillon d'or et de soufre, </quote>
+          <quote rend="quotation" style="txt_Citation">Va, fleur brune aux pétales
+                            verts !</quote>
+          <p style="txt_Normal">Sur cette chûte, on, s'exclamait ; et le reste était
+                            vraiment très bien. </p>
+          <p style="txt_Normal">La manie du journal imprimé est, on le sait, l'une des
+                            plus âpres qui s'emparent du jeune homme qui veut écrire. Nous avons
+                            tous plus ou moins fondé des journaux au collège. Pour ma part, je
+                            faisais alors circuler dans la classe, de seconde un -pamphlet manuscrit
+                            et périodique, intitulé <hi style="typo_Italique" rend="italic">
+                            l'Anthropophage</hi> (on n'a jamais su pourquoi), qui fut saisi maintes
+                            fois, non sans avoir porté la bonne parole dans un tas de sous-mains
+                            discrètement entr'ouverts. Mais, hélas ! Richepin, élève de philosophie,
+                            faisait à ces petits papiers une concurrence terrible, avec un vrai
+                            journal, une feuille imprimée qui s'appelait <hi style="typo_Italique" rend="italic">la Jeunesse</hi>, et qu'il dirigeait sournoisement
+                            sous le pseudonyme d'Henri Pic. Nous allions l'acheter, avec rage chez
+                            une vieille libraire de la rue des Lions-Saint-Paul. </p>
+          <p style="txt_Normal">Le pseudonyme était transparent, mais la boutique du
+                            charbonnier de la rue d'Ulm où siégeait la rédaction, était très
+                            malpropre. Ce qui s'imprimait là-dedans faisait hausser les épaules à
+                            nos professeurs ; mais nous exultions. On y glissait surtout des
+                            allusions politiques qui faisaient notre joie, car nous en voulions à
+                            l'Empire, naturellement. Richepin avait été des « nôtres » à la Sorbonne
+                            quand le petit Cavaignac, aujourd'hui ingénieur et député, avait refusé
+                            le prix que devait lui remettre le Prince Impérial. Les Charlemagne
+                            s'étaient distingués ce jour-là par le boucan dont ils avaient
+                            accompagné la démonstration de Cavaignac. Et nous étions fiers ! Il
+                            fallait nous voir.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Richepin était des forts en thème ; il entra à l'Ecole
+                            Normale sans qu'on sût pourquoi. Qu'allait-il faire dans cette galère ?
+                            Lui, un poète ! Nous l'eussions préféré à l'Ecole de Droit, plus commode
+                            pour les expansions poétiques que la grande caserne de la rue d'Ulm, —
+                            justement voisine de la boutique du charbonnier où la <hi style="typo_Italique" rend="italic">Jeunesse</hi> continuait à
+                            paraître. Il fallut à Richepin beaucoup de force d'âme pour résister au
+                            régime de la maison-mère de l'Université. Il donna un beau jour sa
+                            démission et s'en alla sur le pavé de Paris, seul, sans un rouge liard,
+                            chercher des gens à qui sa muse pût dire des choses en vers. Le père
+                            n'était pas content. </p>
+          <p style="txt_Normal">La guerre vint ; Richepin s'engagea dans des
+                            francs-tireurs quelconques, et fit la campagne de l'Est. Après la guerre
+                            commencèrent les dures périodes où l'esprit est vivant, le gousset vidé,
+                            l'existence vague. Le père n'aimait pas la littérature
+                            vagabonde : Richepin donna çà et là des leçons. Il ne fait pas
+                            grand-chose pendant trois ou quatre ans. Nous le revoyons de loin en
+                            loin, tantôt au café de la jeunesse archi-sérieuse, au Tabourey— défunt
+                            aujourd'hui— devisant de psychologie fantaisiste, tantôt sur les
+                            planches du théâtre de la Tour d'Auvergne, où il joue lui-même une pièce
+                            faite en collaboration avec André Gill : l'<hi style="typo_Italique" rend="italic">Etoile</hi>. </p>
+          <p style="txt_Normal">La singulière soirée ! C'était en 1873. Rien que des
+                            amis et des camarades dans la salle. La pièce était en vers. Richepin et
+                            Gill y, comparaient ensemblement les âmes à des chandelles qui s'en vont
+                            illuminer le paradis après la mort. Et Richepin vibrait tout comme un
+                            autre ; et il roulait ses grands yeux noirs sous sa tignasse d'ébène. </p>
+          <p style="txt_Normal">Après un petit entr'acte, Ernest d'Hervilly parut
+                            habillé en astrologue et joua aussi quelques scènes de sa façon. Il
+                            avait un grand bonnet pointu, naturellement. C'était on ne peut plus
+                            drôle. </p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Enfin Richepin, vers 1875, arrive à publier la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. L'œuvre
+                            est forte, peu commune. On lui administre un mois de prison. C'est
+                            toujours autant, mais la besace du poêle est toujours vide. Alors le
+                            journalisme, le fatal journalisme s'empare du barde qui voudrait bien
+                            gagner sa vie en même temps que les sommets du Pinde. Le Richepin des
+                            dernières années est connu. Il a publié successivement de curieux
+                            romans, d'inexplicables paradoxes, des fumisteries, si l'on veut, et de
+                            beaux volumes de vers, en même temps qu'il a chroniqué çà et là. Il
+                            s'est marié voilà cinq ans, à Marseille, où il a dirigé quelque temps un
+                            journal. </p>
+          <p style="txt_Normal">La<hi style="typo_Italique" rend="italic"> Glu</hi> de
+                            l'Ambigu fut d'abord un roman que Richepin écrivit d'après nature, je
+                            crois, à Escoublac et au Croisic. Pour revenir du Croisic à Paris,
+                            Richepin n'avait pas d'argent. Il trouva un moyen simple de gagner son
+                            voyage. Ardent comme tous les robustes aux voyages sur la mer, il
+                            s'embarqua en qualité de novice sur un bateau qui faisait le cabotage
+                            pour Bordeaux. Arrivé en Gironde, Richepin aida l’équipage, comme
+                            c'était son devoir, à débarquer les barils d'huile, les mannes de
+                            harengs et autres marchandises, du bord, en chantant des <hi style="typo_Italique" rend="italic">riguinguettes</hi> et des <hi style="typo_Italique" rend="italic">riguingo</hi> qu'il improvisait
+                            sur des airs vieillots, ce qui paraissait délicieux aux mathurins ses
+                            frères. </p>
+          <p style="txt_Normal">Son noviciat avait effacé les traces d'une passion
+                            cruelle... et il avait gagné son retour à Paris, en troisième classe, je
+                            suppose. Il écrivait à un ami cette phrase étonnante, qu'on ne peut
+                            guère rapporter textuellement : </p>
+          <p style="txt_Normal">— Je viens d'arriver en loques. Mon pantalon est aussi
+                            troué que mon cœur. </p>
+          <p style="txt_Normal">Que sera cette <hi style="typo_Italique" rend="italic">
+                            Glu </hi>? Le public le dira demain. Heureux ou non devant le public,
+                            son auteur est un « bonhomme » Et chose rare, dès le collège c'était
+                            quelqu'un. </p>
+          <p style="txt_Normal">Pierre Giffard.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

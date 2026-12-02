@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-06-15</term>
+        <term type="title">Les Blasphèmes</term>
+        <term type="author">Aϕ</term>
+        <term type="publisher">Journal des Villes et des Campagnes</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Aϕ, « Les Blasphèmes », <hi style="typo_Italique" rend="italic">Journal des Villes et des Campagnes</hi>, 15 Juin 1884, p. 3.</head>
+          <p style="txt_Normal">Nous ne nous faisons pas d’illusion. Parler de certains écrivains, c’est tomber dans un piège. Notre indignation court le danger de leur être une manière de réclame et en criant au scandale nous en prolongeons le bruit, ce qui ne déplaît pas à un auteur qui précisément a compté sur le scandale pour vendre son livre. Cependant il est des questions de moralité et de propreté publique auxquelles ne peuvent rester indifférents ceux qui ne consentent pas encore à livrer la littérature aux rôdeurs de barrière. Et comme nous sommes en un temps où toute direction manque aux esprits, où le mot banal et niais de talent — appliqué à tort et à travers — suffit à tout excuser, à tout justifier, c’est un devoir pour nous de protester contre des indulgences qui touchent de près à des complicités. D’ailleurs, même dans le spectacle écœurant d’une littérature qui s’en va à l’égout, il y a une leçon à retirer. Il est triste mais nécessaire de montrer dans quels bas-fonds honteux se perd l'intelligence humaine, quand elle a rompu avec Dieu, avec l’âme, avec toutes les vérités qui doivent l’éclairer et la soutenir. Il est bon, puisque l’on nous accuse de répéter un lieu commun, d’apporter nos exemples, dussent-ils blesser la délicatesse. Sparte, pour inspirer à ses enfants le dégoût de l’ivresse, faisait danser devant eux des Ilotes ivres. Les Ilotes ont pris le goût du vin et aujourd’hui ce sont eux-mêmes qui s’enivrent et dansent sans en être priés. </p>
+          <p style="txt_Normal">* * * </p>
+          <p style="txt_Normal">Il nous fallait des motifs de ce genre pour imposer â nos lecteurs le nom et les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> de M. Richepin. Que cette œuvre d’impiété obscène soit applaudie par la basse presse, nous n’en sommes pas étonnés ; mais ce qui est profondément triste, c’est le jugement à la fois indigné et flatteur par lequel on prétend concilier les droits du talent et ceux de la morale. On se dit révolté par les idées de M. Richepin et par la forme odieuse qu’il leur a donnée, on lui déclare que l’humanité ne se laissera pas arracher par lui ses espérances et ses consolations ; on est ainsi en règle avec la morale. Mais le poète ! oh ! le poète, dit-on, c’est une autre question. Athée ou croyant ? cela ne nous regarde pas. C’est un poète, un vrai poète. Quelle force et quelle verve ! Que Nana Saïb est beau dans ses colères ! C’est Prométhée qui fait voler en éclats le rocher auquel il a été enchaîné ! Blasphèmes, trivialités, gravelures : le flot emporte tout. Des flaques de boue, ou pire encore, c’est possible ; mais le pavé est en marbre. — Voilà quelques-unes des images que nous avons rencontrées ces derniers jours sous la plume de certains critiques qui s’occupent de M. Richepin. Eh bien ! ce mélange d’éloge et de blâme nous attriste. Il y a là le signe d’une sorte de transaction essayée entre l’art et la morale, où l’un et l’autre ont autant à perdre. Quoi donc ? On viendra insulter tout ce qui nous est cher, souiller tout ce que nous vénérons, blasphémer contre Dieu, la patrie, la famille, on viendra nous accuser, nous qui croyons, de mentir impudemment, de tromper le peuple et de le tenir, par nos grimaces sacrées, dans une ignorance que nous exploitons à notre profit ; mais le vers est ronflant, la rime est riche, l’expression a de l’insolence et de la hardiesse. Nous avons assez de sang-froid pour distinguer le poète de l’insulteur ! Et quand devant, nous le Christ, la Vierge sont bafoués, quand un homme, devant nous, ose détourner dans un sens infâme L’appel du Christ aux petits enfants, quand un homme ose jeter cet immonde sonnet à la face d’un père ou peut-être sur son tombeau, notre impartialité critique regrettera la pensée et louera l’expression ! </p>
+          <p style="txt_Normal">* * * </p>
+          <p style="txt_Normal">M. Richepin peut alors se féliciter du résultat : il a fait les dupes qu’il voulait. Son livre se vend et son absinthe lui est assurée pour cet été. Qu’il ne se fie pas cependant à son succès, et puisque ses biographies — il ne les a pas démenties — nous apprennent qu’en temps de disette il se louait comme lutteur forain, nous lui conseillons de ne pas rompre avec toute relation avec les baraques dont il a fait le plus bel ornement. Il pourrait bien un jour avoir besoin de ses anciens confrères. Croit-il bonnement que ce succès honteux va durer ? Que tout ce bruit ne sera pas évanoui dans quelques semaines ? Que beaucoup ne rougiront pas d’avoir chez eux un livre dont on ne peut tourner les pages qu’avec des pincettes ? La niaiserie publique a sa limite. Il faudrait désespérer du bon sens français si ce scandale durait plus longtemps. Je l’avoue, je n’aurais jamais cru, avant d'avoir lu la préface de M. Richepin, que l’orgueil humain pût s’étaler avec ce mépris du ridicule. Mais Don Quichotte et Matamore n’approchent pas de M. Richepin. Savez-vous ce qu’il va faire, M. Richepin ? Il va retrousser ses manches et « éventrer toutes les idoles », oui toutes les idoles, celles d’abord des dévots d’une religion organisée, puis les idoles des déistes, adorateurs d’un Être suprême, ensuite les idoles des libres penseurs « accrochés à la ridicule trimourti du Vrai, du Beau et du Bien », après cela les idoles « en baudruche » des panthéistes, et enfin les idoles des matérialistes timides et honteux qui n’osent pas remplacer les causes par des hasards et les lois par des habitudes. Car M. Hercule Richepin se donne la mission de « traquer l’idée de Dieu » et partout où elle se cache « d’aller à elle et de la tuer ». M. Richepin se donne même de gaieté de cœur un ridicule de plus, celui de prévoir « la persécution » dont il va être la victime. Persécuté en l’an de grâce 1884, pour avoir insulté Dieu ! Quand nous nous préparons à chasser Dieu de la constitution ! Vraiment la prétention est par trop forte. </p>
+          <p style="txt_Normal">* * *</p>
+          <p style="txt_Normal">Eh bien ! non ! cette prétention n’est pas ? encore la dernière ni la plus grotesque. M. Richepin annonce qu’il se propose de nous donner « une morale, une métaphysique, une politique et une cosmogonie matérialistes ». Rien que cela, s'il vous plaît. Il veut bien nous dire « qu’il roule cette œuvre dans sa tête depuis plus de dix ans », et il se demande mélancoliquement s’il aura le loisir de mener à bout « cette terrible et chère besogne ». Que M. Richepin se rassure ! S’il devait tomber sur la route avant le temps, l’humanité n’y perdrait pas grand’chose. Ses <hi style="typo_Italique" rend="italic">Blasphèmes </hi>ont dit tout son secret. Sa métaphysique est d’une incomparable simplicité. Ces problèmes, qui ont fait pendant des siècles le tourment des plus hautes intelligences, d’un tour de de main il vous les a résolus. Tout est matière et le monde est un hasard qu’éveille le chaos. Quand on en sait tant, on connaît toute la métaphysique de M. Richepin. Les matérialistes vous bernent quand ils disent qu’il y a des lois. Il n’y a que des habitudes. Le soleil se lève et se couche, parce qu’il a l’habitude de le faire et qu’il n’a aucun motif pour changer d’habitude. Vous avez compris, n’est-ce pas, la différence essentielle des lois et des habitudes ? L’originalité du système de M. Richepin est là tout entière. Pour sa morale, elle est réjouissante et d’une pratique facile. Boire et manger, s'intoxiquer quand on a du chagrin, sans trop penser que demain on aura « mal aux cheveux et la gueule de bois », aimer « notre bon corps », le repaître, le rassasier, l’assouvir, « être un bœuf vautré dans l’herbe », ou mieux encore « un porc repu, le groin dans son auge ». M. Richepin a raison : sa morale peut se définir ainsi ; c’est la morale « du groin dans l’auge ». </p>
+          <p style="txt_Normal">* * * </p>
+          <p style="txt_Normal">Hélas ! l’homme est une si faible créature qu’il a même de la peine à se tenir aussi constamment « le groin dans l’auge ». Il a des distractions et il relève le groin. Serait-il vrai que l’homme est encore un orgueilleux jusque dans l’effort qu’il fait pour descendre au-dessous de la brute ? Oui, M. Richepin lui-même en est un exemple. Chose bien remarquable en effet ? Chez lui, comme chez tous les poètes matérialistes, les seules lueurs de poésie lui viennent de ces croyances mêmes qu’il nie et qu’il blasphème. Nous l’avions déjà remarqué en lisant les vers de Mme Ackermann, où peut-être pour la première fois se faisait directement sentir le contre-coup du positivisme contemporain. Mme Ackermann n’était poète que par le reflet même de la foi dont elle prétendait s’être affranchie. Le poète qui s’attaque au spiritualisme est comme ce fou qui voulait percer de ses flèches le soleil et qui devait au soleil même de le pouvoir viser. Mais Lucrèce lui-même, où est-il poète, je vous prie ? Est-ce quand il développe la doctrine ingrate et vide d’Épicure son maître ? En aucune façon ; mais c’est lorsqu’il personnifie, lorsqu’il divinise ces forces obscures dont il veut prouver l’aveugle et sourde fatalité, lorsqu’il invoque les Dieux dont il veut démontrer le néant. Eh bien ! oui, Richepin lui-même si enfoncé dans son « auge » qu'il a la vanité de paraître, ne contredit pas cette observation, et, si quelques fleurs ont poussé sur tout ce fumier, il les doit au spiritualisme qu’il nie, à l’idée religieuse qu’il insulte, â l’âme dont il est honteux. Nous en donnerons un seul exemple, car nous n’avons pas le goût, on le comprendra, de rester longtemps dans cette compagnie. De toutes ces pièces mal venues, grossières, qui sont du Tragaldabas de deuxième cuvée, je ne veux retenir que la Prière de l’athée. La prière ? un mot d’abord que M. Richepin vole à la langue religieuse et sur lequel il n’a aucun droit. Mais passe encore. L’athée s’en courage à ne plus penser, à vivre comme une brute, il veut être </p>
+          <p style="txt_Normal">Comme un gras champignon qui pousse au pied d’un hêtre </p>
+          <p style="txt_Normal">Le cœur plein de fumier. </p>
+          <p style="txt_Normal">A la bonne heure ! voilà la vraie poésie du matérialisme. M. Richepin s’y étale, s’y épanouit. C’est son droit et en bonne conscience il faut faire honneur au matérialisme d’avoir dicté à son poète des vers aussi élégants que ceux-ci : </p>
+          <quote rend="quotation" style="txt_Citation">Je voulais m’échapper de la fange : j’y rentre, </quote>
+          <quote rend="quotation" style="txt_Citation">Et je me traînerai, s’il le faut, à plat ventre </quote>
+          <quote rend="quotation" style="txt_Citation">Dans l’imbécillité... </quote>
+          <quote rend="quotation" style="txt_Citation">J’ai du ventre et je suis bête ; </quote>
+          <quote rend="quotation" style="txt_Citation">Tout est pour le mieux... </quote>
+          <quote rend="quotation" style="txt_Citation">Je ne suis, insoucieux, </quote>
+          <quote rend="quotation" style="txt_Citation">Qu’un paquet de chair qui passe... </quote>
+          <quote rend="quotation" style="txt_Citation">J’ai le cerveau plein de terre ; </quote>
+          <quote rend="quotation" style="txt_Citation">Tout est pour le mieux... </quote>
+          <p style="txt_Normal">Le ton est irréprochable, le genre est ici dans toute sa pureté. M. Richepin, en bon matérialiste, doit s’y tenir. Eh bien ! non. Voici une éclaircie soudaine, imprévue. Un instant — mais un instant seulement — M. Richepin, comme s’il avait été saisi par le doute de son néant, s’adresse à l’Inconnu — Dieu ou nature — dont la lèvre est close et le regard impassible et il lui crie sa misère : </p>
+          <quote rend="quotation" style="txt_Citation">O mystère orgueilleux de tes voiles funèbres, </quote>
+          <quote rend="quotation" style="txt_Citation">Quand on se dit un père, il faut l’être en effet. </quote>
+          <quote rend="quotation" style="txt_Citation">Comment peux-tu me voir saigner dans les ténèbres, </quote>
+          <quote rend="quotation" style="txt_Citation">Si c’est toi qui m’as fait ? </quote>
+          <quote rend="quotation" style="txt_Citation">Comment peux-tu me voir à genoux sur la pierre, </quote>
+          <quote rend="quotation" style="txt_Citation">Les bras tendus vers toi, de sanglots étouffants, </quote>
+          <quote rend="quotation" style="txt_Citation">Sans qu’il vienne une larme au pli de ta paupière, </quote>
+          <quote rend="quotation" style="txt_Citation">Si je suis ton enfant ? </quote>
+          <quote rend="quotation" style="txt_Citation">L’aumône par pitié ! Ma misère est si grande ! </quote>
+          <quote rend="quotation" style="txt_Citation">Je ne suis pas méchant. Sois bon. Regarde-moi. </quote>
+          <quote rend="quotation" style="txt_Citation">Mon pauvre cœur est plein d’amour et ne demande </quote>
+          <quote rend="quotation" style="txt_Citation">Qu’à s’exhaler vers toi. </quote>
+          <p style="txt_Normal">Ces vers sont presque beaux, j’ose le dire ; mais pourquoi ? parce qu’ils expriment un doute cruel, une angoisse morale, et c’est là du spiritualisme. Oui, chacun de nous, â un certain jour, a pu sentir son cœur percé par une de ces tentations. L’insondable problème de la souffrance s’est dressé devant nous et notre plainte s’est élevée vers Dieu presque comme un re proche. Mais aussitôt ; nous nous sommes ressaisis nous-mêmes. Nous nous sommes souvenus que Dieu se découvre aux humbles et qu’il ne répond pas à la sommation de l’orgueilleux, que le mystère même dont il s’enveloppe est la condition de notre mérite. Et notre plainte ne s’est pas achevée en blasphème ! Mais M. Richepin ne s’est-il pas dit que gras champignon et cette chair qui passé il n’a même pas idée de ressentir ces tristesses ? Les douze bons vers — les seuls â peu près — que nous ayons relevés dans son odieux livre sont une défaillance, une apostasie.</p>
+          <p style="txt_Normal">* * *</p>
+          <p style="txt_Normal">Rendons-lui d’ailleurs cette justice. Cette défaillance ne se reproduit pas et il rentre dans son « auge » pour n’en plus sortir. Nous l’y laisserons et nous n’aurons pas la naïveté de nous mettre en frais pour discuter les idées de M. Richepin. On ne discute pas le néant. Car tout se réduit à ceci : M. Richepin au début a juré qu’il tuerait Dieu et à la fin il jure qu’il a tué Dieu. Et la preuve qu’il apporte, c’est qu’il a blasphémé « à pleine gueule » et que Dieu ne l’a pas foudroyé ! Ces vers pleins de bave et d’écume ne sont que d’épilepsie. Que M. Richepin ait dans notre pitié le bénéfice de sa triste maladie ! Car nous ne voulons pas croire que M. Richepin soit de ces épileptiques savants — comme il en tombe parfois sur le pavé des rues — qui dupent les âmes sensibles, font ouvrir les porte-monnaie, empochent la caisse et vont continuer leur exercice dans un autre quartier. </p>
+          <p style="txt_Normal">Aϕ.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

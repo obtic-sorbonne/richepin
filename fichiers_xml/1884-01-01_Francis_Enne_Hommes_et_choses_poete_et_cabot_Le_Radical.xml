@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1884-01-01</term>
+          <term type="title">Hommes et choses – poète et cabot</term>
+          <term type="author">Francis Enne</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Radical</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Francis Enne, « Hommes et choses – poète et cabot », <hi style="typo_Italique" rend="italic">Le Radical</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> janvier 1884, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Eh bien ! oui. Voilà Richepin acteur ; il joue lui-même sa pièce ; il récite ses vers, il ne se contente pas d'écrire un drame, il le mime, il le déclame devant le public étonné, et il est aussi bon dit-on que les autres artistes dramatiques.</p>
+          <p style="txt_Normal">Tous les soirs maintenant on court à la porte Saint-Martin applaudir le poète-cabot ; on le voit se rouler aux pieds de Sarah-Bernhardt comme un tigre du jardin des Plantes ; et il donne aux spectatrices le frisson d'amour, — car il est beau Richepin ; n'est-ce pas mesdames ? beau comme Capoul seulement, mais pas comme Molière et Shakespeare ; et cependant c'est à ces deux grands hommes qu'il voudrait ressembler ; il n'en faut pas douter.</p>
+          <p style="txt_Normal">Richepin se trompe ; Molière et Shakespeare exerçaient le métier d'acteurs ; par conséquent, ils se rehaussaient en écrivant leurs drames ; pour Richepin c'est le contraire, eût-il le génie dramatique de Frédéric-Lemaître, il s'abaisse en jouant son drame, et en s'exhibant ainsi.</p>
+          <p style="txt_Normal">Richepin n'a pas conscience de l'époque dans laquelle il vit !</p>
+          <p style="txt_Normal">Parbleu ! il a eu toujours la manie de cabotiner ; on le sait : n'a-t-il pas joué jadis une piécette bizarre de lui et d'André Gill : <hi style="typo_Italique" rend="italic">L’Etoile</hi> ? Mais encore, si bel acteur fût-il alors, on ne considérait cet essai de cabotinage que comme une <hi style="typo_Italique" rend="italic">fumisterie</hi>, et d'ailleurs la salle de la Tour-d'Auvergne où on représentait l'Etoile n'était remplie que d'amis.</p>
+          <p style="txt_Normal">Il n'en est plus de même aujourd'hui ; Richepin ne joue plus pour les artistes, mais pour les passants quels qu'ils soient.</p>
+          <p style="txt_Normal">J'ai connu un autre poète qui, comme Richepin, adorait le cabotinage, mais c'était un fantaisiste plus fort, et un poète plus grand ; il ne jouait pas ses pièces — elles étaient injouables — et il était mauvais acteur. Ce poète c'est Albert Glatigny.</p>
+          <p style="txt_Normal">Il comptera certainement dans la littérature de notre temps ; il comptera plus que Richepin, quoiqu'il ait été grotesque au point de vue de l'art scénique et qu'il ait laissé une légende dans le monde des cabotins. </p>
+          <p style="txt_Normal">Albert Glatigny, né dans une gendarmerie de province, se croyait enfant de la balle, parce qu'un beau jour il était parti de son pays avec une bande de saltimbanques ; c'est ce qui a fait sa perte au théâtre ; après des tournées épiques dans toutes les foires de départements, il avait trouvé moyen de débuter à Paris dans <hi style="typo_Italique" rend="italic">les Deux Aveugles</hi>. C'est Glatigny qui passait sur le pont et laissait tomber le sou, objet de l'homérique dispute entre Patachon et Giraffier.</p>
+          <p style="txt_Normal">Ce début glorieux a gâté toute la vie de ce poète !</p>
+          <p style="txt_Normal">En effet, il n'a plus voulu « quitter le théâtre » ; il avait la rage de réaliser, dans sa vie, le <hi style="typo_Italique" rend="italic">Roman comique</hi>, et il a parcouru l'Europe entière en jouant les utilités et les pères nobles.</p>
+          <p style="txt_Normal">Entre les répétitions et les représentations, il écrivait les <hi style="typo_Italique" rend="italic">Flèches d'or</hi>, par exemple — une œuvre qui restera à côté des œuvres des maîtres du seizième siècle, et que les poètes futurs apprendront, réciteront et imiteront.</p>
+          <p style="txt_Normal">Il me semble très difficile d'établir un parallèle exact entre le poète Richepin et Glatigny, tous deux acteurs. Ce dernier était excusable, parce qu'il jouait la comédie <hi style="typo_Italique" rend="italic">comme une savate</hi> ; tandis que Richepin a un véritable talent de cabotin. Glatigny était méprisé par ses confrères du théâtre, on le considérait comme un simple comparse ; il n'en est pas ainsi pour Richepin, qui, certainement, peut porter ombrage aux Mounet-Sully et aux Coquelin de nos jours.</p>
+          <p style="txt_Normal">Pourtant, je dois l'avouer, Glatigny avait, comme on dit, des prétentions, il essayait de faire croire à ses amis du journalisme qu'il possédait un grand talent de comédien et il advint un jour qu'il nous envoya des dépêches pour nous annoncer qu'il venait d'avoir un grand succès dans <hi style="typo_Italique" rend="italic">Pierrot Posthume</hi> au grand théâtre de Castelnaudary. Personne n'ajouta foi à cette dépêche.</p>
+          <p style="txt_Normal">Chaque artiste a sa manie : on sait que Ingres se croyait un violoniste hors ligne, Glatigny aurait donné toute sa gloire de poète pour un succès dans une pièce quelconque et, quand on le plaisantait sur son incapacité d'artiste dramatique, il se fâchait très sérieusement.</p>
+          <p style="txt_Normal">Pauvre Glatigny ! Quelle épopée tragicomique que la sienne !</p>
+          <p style="txt_Normal">Presque tous les théâtres dans lesquels il allait s'engloutir en province faisaient faillite, et on le rapatriait chaque été difficilement. Ses amis, Théodore de Banville et Asselineau, essayaient bien, à l'entrée de l'hiver, de le retenir à Paris ; ils n'y réussissaient pas. Glatigny avait la rage des coulisses provinciales et, dès le mois d'août, il se mettait à courir les agences théâtrales pour y découvrir un engagement quelconque ; ah ! il ne regardait pas au prix qu'on lui offrait, il ne discutait guère les emplois ; pourvu qu'il entrât dans une troupe — peu lui importait. </p>
+          <p style="txt_Normal">Quelques années avant sa mort, il fit une saison désastreuse au théâtre de Clermont-Ferrand ; il avait affaire à un directeur brutal et filou tout à la fois.</p>
+          <p style="txt_Normal">Un jour, ce directeur voit arriver Glatigny qui lui demande une avance peut retirer un colis resté en souffrance à la gare. </p>
+          <p style="txt_Normal">– Je n'ai pas mis dans mon traité que je vous avancerais de l'argent, lui dit sèchement le directeur.</p>
+          <p style="txt_Normal">Et il refuse. Glatigny ne souffle mot.</p>
+          <p style="txt_Normal">Le lendemain, on jouait la <hi style="typo_Italique" rend="italic">Tour de </hi>Nesle. Au troisième acte, Glatigny s'arrête a milieu d'un mot et quitte la scène.</p>
+          <p style="txt_Normal">Tumulte dans la salle. On est obligé de baisser le rideau. -</p>
+          <p style="txt_Normal">Le directeur arrive furieux.</p>
+          <p style="txt_Normal">– Pardon, lui dit Glatigny, dans mon engagement, il est convenu que je ne dois apprendre que 150 lignes par jour — or, je me suis arrêté à la 151<hi style="typo_Exposant" rend="sup">e</hi> ligne, nous sommes quittes, mon colis est toujours à la gare !</p>
+          <p style="txt_Normal">Et il fit faillite ce directeur, naturellement.</p>
+          <p style="txt_Normal">Un beau soir, je vis arriver Glatigny la gare d'Orléans avec un passeport d'indigent.</p>
+          <p style="txt_Normal">Le poète portait un large chapeau de paille sur la tête ; il était vêtu d'une blouse et avait des sabots aux pieds.</p>
+          <p style="txt_Normal">C'est en ce costume bizarre de paysan qu'il voulut aller au café de Suède sur le champ ; puis chez Dinocheau, où on dîna copieusement.</p>
+          <p style="txt_Normal">On a beaucoup ri ce soir-là et, au dessert, Glatigny nous a récité <hi style="typo_Italique" rend="italic">L'illustre Brizacter</hi>, trois actes en vers qu'il avait écrits pendant que son directeur le malmenait et le laissait crever de faim ; et ces vers là valent bien ceux de l'acteur Jean Richepin ; j'en appelle au jugement des vrais poètes.</p>
+          <p style="txt_Normal">On meurt à mal jouer la comédie, comme Glatigny, mais le poète reste. </p>
+          <p style="txt_Normal">Francis Enne.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

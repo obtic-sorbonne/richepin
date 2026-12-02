@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-06-25</term>
+        <term type="title">Bibliographie</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Voltaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Bibliographie », <hi style="typo_Italique" rend="italic">Le Voltaire</hi>, 25 juin 1883,
+                            p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Un nouvel ouvrage de Jean Richepin est toujours une
+                            bonne fortune pour les gourmets de lettres. <hi style="typo_Italique" rend="italic">Le Pavé</hi> est le titre du livre qu’il vient de
+                            publier chez Maurice Dreyfous, dans le format de luxe de l’édition
+                            définitive de ses œuvres.</p>
+          <p style="txt_Normal">C’est tout ce que Paris contient d’existences bizarres
+                            ou joyeuses, ce sont les misères et les gaietés de la grande ville,
+                            dites en cette prose nourrie, coloriée et vive qui rappelle la langue de
+                            la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>.</p>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Pavé</hi> a
+                            été écrit pour ceux qui aiment la rêverie les promenades sans but, le
+                            noctambulisme, les coins ignorés du Paris désert, et les romans du
+                            trottoir. La lecture de ce livre vigoureux et bien portant sera un
+                            délassement de haut goût pour les lettres.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

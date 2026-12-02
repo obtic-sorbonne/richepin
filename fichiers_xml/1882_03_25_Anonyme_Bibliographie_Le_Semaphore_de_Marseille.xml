@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1882</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1882-03-25</term>
+        <term type="title">Bibliographie</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Sémaphore de Marseille</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-20">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Bibliographie », <hi style="typo_Italique" rend="italic">Le Sémaphore de Marseille</hi>, 25 mars 1882, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Avis aux amateurs de beaux vers, et en même temps aux bibliophiles. « Les Caresses », par Jean Richepin, viennent de paraître chez l’éditeur Maurice Dreyfous, dans le même format de luxe que la « Chanson des Gueux ». Toutes les œuvres de Jean Richepin seront successivement publiées ainsi, et tirées à un petit nombre d’exemplaires. Or, la « Chanson des Gueux », parue dans cette édition il y a six mois à peine, est épuisée depuis longtemps, et ne se rencontre plus que chez les libraires à raretés, déjà cotée à des prix extrêmes. Il faut donc se hâter, si l’on veut être parmi les privilégiés qui possèderont la collection complète de ces volumes si délicieusement imprimés.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

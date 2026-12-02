@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1882</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1882-06-06</term>
+        <term type="title">Livres Nouveaux</term>
+        <term type="author">A.Z. « Livres Nouveaux »</term>
+        <term type="publisher">Le Siècle</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-20">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">A.Z. « Livres Nouveaux », <hi style="typo_Italique" rend="italic">Le Siècle</hi>, 6 juin 1882, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Quatre petits romans</hi>, par Jean Richepin. (Maurice Dreyfous, éditeur.) Les quatre petits romans contenus dans cet amusant volume ont pour titre : <hi style="typo_Italique" rend="italic">Sœur Dorothée</hi>, <hi style="typo_Italique" rend="italic">Monsieur Destrémeaux</hi>, <hi style="typo_Italique" rend="italic">Une histoire de l’autre monde</hi>, <hi style="typo_Italique" rend="italic">les Débuts de César Borgia</hi>. Ils sont précédés d'une préface où l'auteur explique à « Monsieur du lecteur », sous une forme très plaisante, ce qu'il a voulu faire avec ces quatre nouvelles. Cette préface n'est pas le morceau le moins agréable à lire du volume. « J'aurais pu sans doute, dit M. Richepin au lecteur bénévole dont il vient d'ouvrir l'œil sur son merveilleux ta lent, j'aurais pu sans doute m'appesantir davantage sur leurs beautés (des quatre petits romans) et surtout mettre largement à profit l'occasion que m'offrait cette préface pour vilipender tous mes confrères et faire de leurs réputations démolies un piédestal à ma gloire. Mais je suis bon prince et ne veux pas abuser plus qu'il ne faut de mon incontestable supériorité. Il me suffit de savoir que ce sont tous des pleutres, et j'estime que cela ressortira de soi-même, par la comparaison que tu ne manqueras pas de faire entre leurs ouvrages et les miens. » L'ami lecteur est d'ailleurs prévenu que ces quatre petits romans ne sont pas écrits pour les jeunes personnes. La même librairie vient de publier l'édition définitive des <hi style="typo_Italique" rend="italic">Caresses</hi>, du même auteur.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,684 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-12-24</term>
+        <term type="title">Critique dramatique</term>
+        <term type="author">Henri de la Pommeraye</term>
+        <term type="publisher">Paris</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henri de la Pommeraye, « Critique
+                            dramatique », <hi style="typo_Italique" rend="italic">Paris</hi>, 24
+                            décembre 1883, p. 1-2.</head>
+          <p style="txt_Normal">Lorsque Racine, dont le Théâtre-Français et l’Odéon
+                            ont célébré cette semaine a naissance, donna en 1672 à ses contemporains
+                            étonnés sa tragédie de <hi style="typo_Italique" rend="italic">Bajazet</hi>,
+                            il y avait trente-sept ans seulement que le héros de cette tragédie
+                            avait été tué. Aussi Racine croyait-il devoir expliquer pourquoi « il
+                            avait osé mettre sur la scène une histoire si récente ». </p>
+          <p style="txt_Normal">Il écrivait dans sa préface : « Je ne conseillerais
+                            pas à un auteur de prendre pour sujet d’une tragédie une action aussi
+                            moderne que celle-ci, si elle s’était passée dans le pays où il veut
+                            faire représenter sa tragédie, ni de mettre des héros sur le théâtre qui
+                            auraient été connus de la plupart des spectateurs. Mais, on peut dire
+                            que le respect que l’on a pour les héros augmente à mesure qu’ils
+                            s’éloignent de nous ; <hi style="typo_Italique" rend="italic">Major e
+                            longinquo reverentia</hi>. L’éloignement des pays répare en quelque
+                            sorte la trop grande proximité des temps. Car le peuple ne met guère de
+                            différence entre ce qui est, si j’ose ainsi parler, à mille ans de lui,
+                            et ce qui en est à mille lieues. » </p>
+          <p style="txt_Normal">Si M. Richepin avait besoin d’un <hi style="typo_Italique" rend="italic">précédent</hi> et de raisons à
+                            donner pour le choix de son sujet, il pourrait recourir à cette haute
+                            autorité de l’auteur de <hi style="typo_Italique" rend="italic">Bajazet</hi>.
+                            Car M. Richepin aussi « a osé mettre sur la scène une histoire
+                            récente », Nana-Sahib avant dirigé la révolte contre les Anglais, en
+                            1857, c’est-à-dire il y a seulement un quart de siècle. Mais la
+                            condition d’<hi style="typo_Italique" rend="italic">éloignement des pays</hi>
+                            répare bien la <hi style="typo_Italique" rend="italic">proximité des
+                            temps</hi>, la province de Cawnpore dans l’Hindoustan, où se passe
+                            l’action du drame nouveau, étant à plus de mille lieues du boulevard
+                            Saint-Martin. Oui, quand la toile se lève pour la première fois, on voit
+                            une terrasse du palais qu’habite Nana-Sahib, rajah de Cawnpore. On est
+                            en 1857, et le gouverneur anglais va venir visiter Nana-Sahib. Aussi
+                            fait-on de grands préparatifs pour la réception. On suspend des
+                            guirlandes aux branchages, on dresse des mâts pour les étendards
+                            anglais. Les travailleurs s’entretiennent de Nana-Sahib, dont ils
+                            blâment la soumission aux Anglais et la dureté pour ses concitoyens. Ils
+                            déclarent lui préférer Tippoo-Raï, son cousin, qui affecte d’être bon
+                            pour le peuple et dont la fille Djamma est charitable à tous. Elle
+                            paraît presque aussitôt, cette Djamma dont nous avons entendu l’éloge —
+                            Djamma c’est Mme Sarah Bernhardt — et pratiquant l’une des vertus qu’on
+                            lui attribue, la générosité, elle répand des bienfaits sur tous ceux qui
+                            l’entourent. A un guerrier elle donne un poignard ; aux enfants des
+                            fruits, des gâteaux ; aux femmes des voiles et des robes ; au cou des
+                            vierges qui bientôt seront des épousées, elle suspend des bijoux. Un
+                            vieillard est dans la foule. Djamma le questionne sur ses désirs. Et le
+                            vieillard répond : </p>
+          <quote rend="quotation" style="txt_Citation">Un seul présent, pourrait me
+                            satisfaire, un seul, </quote>
+          <quote rend="quotation" style="txt_Citation">Mais hélas ! il n’est pas dans
+                            votre main bénie. </quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">DJAMMA</p>
+          <quote rend="quotation" style="txt_Citation">Qu'est-ce donc ? Dis toujours.</quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">LE VIEILLARD</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">La mort sans agonie. </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">DJAMMA</p>
+          <quote rend="quotation" style="txt_Citation">Eh bien ! j’ai ce trésor.
+                            Prends ce grain de poison.</quote>
+          <quote rend="quotation" style="txt_Citation">Il vous fait voir la mort comme
+                            un clair horizon </quote>
+          <quote rend="quotation" style="txt_Citation">Dans lequel, parmi des vapeurs
+                            roses et vertes </quote>
+          <quote rend="quotation" style="txt_Citation">On s’envole en chantant, les
+                            deux ailes ouvertes. </quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">LE VIEILLARD</p>
+          <quote rend="quotation" style="txt_Citation">Merci, princesse ! </quote>
+          <quote rend="quotation" style="txt_Citation">(Il avale le grain de poison.) </quote>
+          <quote rend="quotation" style="txt_Citation">O joie ! ô sommeil radieux ! </quote>
+          <quote rend="quotation" style="txt_Citation">O ciel illuminé du sourire des
+                            dieux ! </quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">(Il meurt.)</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">DJAMMA</p>
+          <quote rend="quotation" style="txt_Citation">Homme, te voilà libre et quitte
+                            envers la vie ! </quote>
+          <quote rend="quotation" style="txt_Citation">De ta chair qui souffrait sort
+                            ton âme ravie. </quote>
+          <quote rend="quotation" style="txt_Citation">Quel que soit le destin qu’on
+                            lui réserve après, </quote>
+          <quote rend="quotation" style="txt_Citation">Elle n’aura pas vu les funèbres
+                            apprêts. </quote>
+          <quote rend="quotation" style="txt_Citation">Les râles, les sanglots, les
+                            affres coutumières. </quote>
+          <quote rend="quotation" style="txt_Citation">Tandis qu’elle s’en va dans des
+                            flots de lumière,</quote>
+          <quote rend="quotation" style="txt_Citation">Ton corps descend d’un coup à
+                            la paix du tombeau. </quote>
+          <quote rend="quotation" style="txt_Citation">Et mon dernier présent fut
+                            ainsi le plus beau. </quote>
+          <p style="txt_Normal">Cette façon de présenter Djamma est originale, et dès
+                            cette scène le public comprend qu’il est en face d’une héroïne de race
+                            particulière. </p>
+          <p style="txt_Normal">Djamma est fiancée à Nana-Sahib. Elle est, en outre,
+                            aimée par un paria, Çimrou, qui a rêvé de l’épouser. Pour cela, le paria
+                            compte sur la puissance d’un secret magique. Fils d’un brahme sacrilège
+                            qui a quitté le sacerdoce pour une paria, Çimrou a appris de son père où
+                            se trouvait le fameux trésor du dieu Siva, et, seul au monde, il a la
+                            clef du mystère. Mais pour pouvoir arriver jusqu’au trésor, il lui faut
+                            franchir les trois enceintes d’un temple, et les parias sont éloignés
+                            des lieux sacrés. Çimrou veut donc s’ennoblir par son mariage avec la
+                            fille d’un rajah ; du reste, il adore Djamma. J’avouerai tout franc que
+                            cette histoire de trésor m’a paru très mélodramatique. J’accorde que
+                            nous sommes dans un pays où peuvent fleurir des contes comme ceux des <hi style="typo_Italique" rend="italic">Mille et une Nuits</hi>, mais
+                            nonobstant cette raison, je n’aime guère l’épisode du trésor qui amènera
+                            cependant le dénouement. </p>
+          <p style="txt_Normal">Tippoo-Raï, au lieu d’accepter les propositions de
+                            Çimrou, fait mettre le paria en prison, aux fers, et c’est sur cette
+                            sentence que finit le premier tableau. </p>
+          <p style="txt_Normal">Quand la toile se relève, on est encore sur la
+                            terrasse du palais, mais la réception est commencée et Nana-Sahib est
+                            assis sur un banc de gazon en face du gouverneur anglais. </p>
+          <p style="txt_Normal">Le rajah se montre injuste et cruel envers les
+                            indigènes qui ont eu à souffrir les mauvais traitements des Anglais.
+                            Même lorsque le gouverneur reconnaît le bien fondé de la plainte,
+                            Nana-Sahib refuse justice et punit les plaignants. Il agit ainsi pour
+                            exaspérer le peuple ; celui-ci hésite à se rebeller, mais enfin les
+                            Indiens ne peuvent supporter que les Anglais insultent un <hi style="typo_Italique" rend="italic">yogui</hi> un ascète divin ; ils
+                            tuent donc un sergent qui avait bâtonné le <hi style="typo_Italique" rend="italic">yogui</hi> ; alors Nana-Sahib comprend que la mesure
+                            de la patience est comble, et que l’heure de la révolte peut sonner.
+                            Aussi jette-t-il le masque et, après avoir donné l’ordre aux cipayes
+                            d’arrêter le gouverneur et les officiers anglais, il s’écrie : </p>
+          <quote rend="quotation" style="txt_Citation">… J'ai longtemps préparé la
+                            révolte. </quote>
+          <quote rend="quotation" style="txt_Citation">Ma haine est un verger,
+                            Aujourd’hui j’y récolte.</quote>
+          <quote rend="quotation" style="txt_Citation">Mais par quels soins jaloux
+                            j’ai fait mûrir le fruit ! </quote>
+          <quote rend="quotation" style="txt_Citation">Ma haine est un palais
+                            patiemment construit ; </quote>
+          <quote rend="quotation" style="txt_Citation">Mais avant d’en drosser les
+                            hautaines murailles, </quote>
+          <quote rend="quotation" style="txt_Citation">Quels travaux souterrains pour
+                            fouiller ses entrailles ! </quote>
+          <quote rend="quotation" style="txt_Citation">O palais monstrueux, palais
+                            resplendissant </quote>
+          <quote rend="quotation" style="txt_Citation">Dont les pieds ont germé dans
+                            des mares de sang, </quote>
+          <quote rend="quotation" style="txt_Citation">O palais de ma haine, enfin je
+                            te contemple, </quote>
+          <quote rend="quotation" style="txt_Citation">Comme un dieu réveillé qui
+                            marche dans son temple ! </quote>
+          <p style="txt_Normal">L’image est belle, n’est-il pas vrai ? </p>
+          <p style="txt_Normal">Et, continuant son œuvre de vengeance, Nana-Sahib,
+                            après avoir fait emmener les otages, permet à la foule de se ruer sur
+                            les Anglais. </p>
+          <p style="txt_Normal">Au troisième tableau, l’auteur nous introduit dans
+                            l’une des salles du palais de Nana-Sahib. Le père de Djamma, Tippoo-Raï,
+                            voudrait que Nana-Sahib renonçât à l’union promise. Il a réfléchi, et la
+                            proposition du paria Çimrou a soulevé ses appétits et son ambition. </p>
+          <p style="txt_Normal">Il a donc supplié sa fille d’obtenir de Nana-Sahib un
+                            ajournement au mariage. Mais l’amour de Djamma pour le rajah est plus
+                            fort que le respect filial, et voici en quels termes, d’une éloquence
+                            passionnée, la jeune fille jure fidélité à son fiancé : </p>
+          <quote rend="quotation" style="txt_Citation">O fier seigneur, vers vous tout
+                            mon être s’élance. </quote>
+          <quote rend="quotation" style="txt_Citation">Je vous aime. Je vous suivrais.
+                            Je vous comprends. </quote>
+          <quote rend="quotation" style="txt_Citation">C’est pour moi, pour Djamma,
+                            que vos desseins sont grands. </quote>
+          <quote rend="quotation" style="txt_Citation">Vous la vouliez parmi des
+                            gloires triomphales ! </quote>
+          <quote rend="quotation" style="txt_Citation">Et de la guerre alors
+                            affrontant les rafales, </quote>
+          <quote rend="quotation" style="txt_Citation">Quittant le port tranquille où
+                            l’on dort près du quai, </quote>
+          <quote rend="quotation" style="txt_Citation">Sur des flots hasardeux vous
+                            avez embarqué. </quote>
+          <quote rend="quotation" style="txt_Citation">Oui, ces Ilots contre vous
+                            poussent des cris funèbres. </quote>
+          <quote rend="quotation" style="txt_Citation">Et vous allez voguant, roulant
+                            dans les ténèbres, </quote>
+          <quote rend="quotation" style="txt_Citation">Perdu. Mais je te vois surgir à
+                            l’Orient, </quote>
+          <quote rend="quotation" style="txt_Citation">Trône d’or ou Djamma s’assied
+                            en souriant ! </quote>
+          <quote rend="quotation" style="txt_Citation">Je te vois, clair pays
+                            qu’aborde notre rêve ! </quote>
+          <quote rend="quotation" style="txt_Citation">O mon maître, avec vous je veux
+                            toucher la grève. </quote>
+          <quote rend="quotation" style="txt_Citation">Si noirs que soient les flots,
+                            je vous suivrai sur eux. </quote>
+          <quote rend="quotation" style="txt_Citation">Partez, partez gaiement, mon
+                            bel aventureux </quote>
+          <quote rend="quotation" style="txt_Citation">Aux souffles inconnus ouvrez
+                            vos larges voiles ! </quote>
+          <quote rend="quotation" style="txt_Citation">Mes yeux que vous aimez vous
+                            serviront d’étoiles. </quote>
+          <quote rend="quotation" style="txt_Citation">Et si contre un écueil la nef
+                            doit se briser, </quote>
+          <quote rend="quotation" style="txt_Citation">Nous y mourrons tous deux dans
+                            un dernier baiser. </quote>
+          <p style="txt_Normal">Ainsi qu’on le voit par ces deux dernières citations,
+                            le poète use volontiers de la métaphore. Cela, est tout naturel, puis
+                            qu’il fait parler des Orientaux ; et ses métaphores sont aussi riches
+                            par 1’expression que hardies, aussi justes qu’abondantes.</p>
+          <p style="txt_Normal">Cependant, le père de Djamma, et aussi le yogui,
+                            insistent au nom des intérêts de la révolte. Pour soutenir l’effort de
+                            l’insurrection contre les Anglais ; il faut des fusils, des canons, et
+                            pour cela l’argent manque. Or Çimrou sait où en avoir abondamment ; mais
+                            il est inébranlable : il veut Djamma comme prix de son secret, il ne
+                            veut qu’elle ! Nana-Sahib refuse de vendre sa fiancée et ne se laisse
+                            pas effrayer même par les prophéties sinistres du yogui, lequel lui
+                            annonce la défaite, la captivité et la mort. Djamma raffermit l’âme
+                            triste de Nana-Sahib, en l’assurant que tout au moins, il gardera la
+                            consolation et les joies de l’amour : </p>
+          <quote rend="quotation" style="txt_Citation">Vaincu, traqué, proscrit, au
+                            milieu des périls, </quote>
+          <quote rend="quotation" style="txt_Citation">Tu garderas toujours les
+                            éternels avrils </quote>
+          <quote rend="quotation" style="txt_Citation">De mon cœur printanier
+                            entr’ouvrant ses corolles, </quote>
+          <quote rend="quotation" style="txt_Citation">Et mes chansons d’amour aux
+                            magiques paroles, </quote>
+          <quote rend="quotation" style="txt_Citation">Et mon rire d’enfant plus
+                            gazouillant qu’un nid, </quote>
+          <quote rend="quotation" style="txt_Citation">Et mes bras à ton cou comme un
+                            collier bénit. </quote>
+          <p style="txt_Normal">Réconforté par ce serment, Nana-Sahib ne pense plus
+                            qu’à triompher ; pour terrifier l’Angleterre, il ordonne qu’on
+                            introduise les prisonniers anglais, leurs femmes, leurs enfants, et il
+                            fait fusiller tous ces malheureux, afin que désormais il y ait, entre
+                            les dominateurs de l’Inde et les révoltés, un fleuve de sang que ceux-ci
+                            ne puissent plus franchir pour aller faire leur soumission. Le massacre
+                            a lieu sous les yeux du public et il a paru à beaucoup de personnes un
+                            spectacle trop horrible. Parmi les prisonniers, lord Whisley et sa fille
+                            Ellen ont seuls été épargnés afin que leur vie puisse servir comme de
+                            rempart à Nana-Sahib. Le rebelle espère traiter à de meilleures
+                            conditions en vendant la liberté des deux captifs. Car Nana-Sahib est
+                            acculé aux dernières extrémités. Il a subi déjà plusieurs défaites, et
+                            lorsque commence le quatrième tableau du drame, le radjah livre un
+                            suprême combat aux Anglais. Djamma et lord Whisley en attendent chacun
+                            l’issue, mais naturellement avec des sentiments différents qu’ils
+                            expriment en phrases rapides et coupées qui sont d’un très saisissant
+                            effet : </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">LORD WHISLEY</p>
+          <quote rend="quotation" style="txt_Citation">On distingue un galop de
+                            chevaux haletants.</quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">DJAMMA</p>
+          <quote rend="quotation" style="txt_Citation">Il s’y mêle des cris, comme des
+                            cris de fête </quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">LORD WHISLEY</p>
+          <quote rend="quotation" style="txt_Citation">Vous vous trompez. Ce sont des
+                            clameurs de défaite.</quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">DJAMMA</p>
+          <quote rend="quotation" style="txt_Citation">C’est le rajah vainqueur ! </quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">LORD WHISLEY</p>
+          <quote rend="quotation" style="txt_Citation">C’est le rajah battu </quote>
+          <p style="txt_Normal">Oui, Nana-Sahib est battu. Il accourt dans la
+                            citadelle, son dernier refuge. I1 est couvert de sang, affolé,
+                            furieux : </p>
+          <quote rend="quotation" style="txt_Citation">Aux fossoyeurs anglais j’ai
+                            taillé de l’ouvrage. </quote>
+          <quote rend="quotation" style="txt_Citation">Ils m’ont vu fuir, mais comme
+                            on voit fuir un orage </quote>
+          <quote rend="quotation" style="txt_Citation">Qui laisse, en s’en allant,
+                            l’épouvante après fui. </quote>
+          <quote rend="quotation" style="txt_Citation">Tel le tonnerre avant que son
+                            éclair ait lui, </quote>
+          <quote rend="quotation" style="txt_Citation">Mon sabre les frappait sans
+                            donner à sa proie </quote>
+          <quote rend="quotation" style="txt_Citation">Le temps de regarder sa lame
+                            qui flamboie. </quote>
+          <p style="txt_Normal">Pourtant, Nana-Sahib compte sur ses otages ; mais il
+                            lui manque miss Ellen, Djamma, jalouse de la jeune Anglaise, l’a fait
+                            sortir de la citadelle afin que Nana-Sahib ne soit plus tenté par la vue
+                            de cette Européenne. Miss Ellen a dû, malgré son dévouement filial et
+                            par patriotisme, obéir à son père qui lui a ordonné d’accepter la
+                            liberté. On devine l’exaspération de Nana-Sahib. Enfin, il lui reste du
+                            moins un des deux otages ; il somme le général anglais d’exécuter ses
+                            ordres que voici : </p>
+          <quote rend="quotation" style="txt_Citation">Du haut de ce talus on domine
+                            la porte. </quote>
+          <quote rend="quotation" style="txt_Citation">Vous allez y monter ; et là,
+                            d’une voix forte, </quote>
+          <quote rend="quotation" style="txt_Citation">Parlant à vos soldats, mylord,
+                            vous leur direz </quote>
+          <quote rend="quotation" style="txt_Citation">Que je veux du pays les voir
+                            tous retirés, </quote>
+          <quote rend="quotation" style="txt_Citation">Que je veux pour mes gens, pour
+                            moi, libre sortie, </quote>
+          <quote rend="quotation" style="txt_Citation">Les honneurs de la guerre avec
+                            pleine amnistie,</quote>
+          <quote rend="quotation" style="txt_Citation">Et que si votre Edwards y met
+                            trop de lenteurs, </quote>
+          <quote rend="quotation" style="txt_Citation">Je vous livre à l’instant aux
+                            bras des tourmenteurs. </quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">LORD WHISLEY</p>
+          <quote rend="quotation" style="txt_Citation">Si dure qu’elle soit,
+                            j’accomplirai ma tâche. </quote>
+          <quote rend="quotation" style="txt_Citation">J’y vais. </quote>
+          <quote rend="quotation" style="txt_Citation">(<hi style="typo_Italique" rend="italic">Il se dirige vers le talus</hi>.) </quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">NANA-SAHIB, à part.</p>
+          <quote rend="quotation" style="txt_Citation">Ah ! grâce au ciel, cet homme
+                            n’est qu’un lâche ! </quote>
+          <quote rend="quotation" style="txt_Citation">La torture l’effraie, et nous
+                            sommes sauvés...</quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">L’ARMÉE ANGLAISE, <hi style="typo_Italique" rend="italic">au lointain</hi>.</p>
+          <quote rend="quotation" style="txt_Citation">Hurrah !</quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">NANA-SAHIB</p>
+          <quote rend="quotation" style="txt_Citation">Parlez mylord. </quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">LORD WHISLEY, d'une voix
+                            forte.</p>
+          <quote rend="quotation" style="txt_Citation">Soldats de l’Angleterre </quote>
+          <quote rend="quotation" style="txt_Citation">C’est toujours moi qui suis
+                            votre chef militaire, </quote>
+          <quote rend="quotation" style="txt_Citation">Et sir Edwards ici n’est que
+                            mon lieutenant.</quote>
+          <quote rend="quotation" style="txt_Citation">Donc vous m’obéirez. Ecoutez,
+                            maintenant. </quote>
+          <quote rend="quotation" style="txt_Citation">Je vais être soumis aux plus
+                            affreux supplices</quote>
+          <quote rend="quotation" style="txt_Citation">C’est l’ordre du rajah.
+                            Serez-vous ses complices </quote>
+          <quote rend="quotation" style="txt_Citation">Soldats ? Souffrirez-vous qu’un
+                            de vos généraux </quote>
+          <quote rend="quotation" style="txt_Citation">Meure en esclave au lieu de
+                            mourir en héros ? </quote>
+          <quote rend="quotation" style="txt_Citation">Non ! Choisissez pour lui le
+                            trépas qu’il préfère, </quote>
+          <quote rend="quotation" style="txt_Citation">Et faites hardiment ce qu’il
+                            vous dit de faire </quote>
+          <p style="txt_Normal">{2}</p>
+          <quote rend="quotation" style="txt_Citation">Ecoutez bien ! Soldats, pour la
+                            reine et pour Dieu !</quote>
+          <quote rend="quotation" style="txt_Citation">(<hi style="typo_Italique" rend="italic">Découvrant sa poitrine.</hi>)</quote>
+          <quote rend="quotation" style="txt_Citation">Et visez droit au cœur, voici
+                            la cible ! Feu !</quote>
+          <quote rend="quotation" style="txt_Citation">(<hi style="typo_Italique" rend="italic">Mousqueterie</hi>. <hi style="typo_Italique" rend="italic">Lord Wisley tombe mort</hi>.)</quote>
+          <p style="txt_Normal">Est-il besoin de dire que la situation est sublime ?
+                            Par cet admirable sacrifice de sa vie, lord Whisley enlève à Nana-Sahib
+                            tout moyen de traiter, et le révolté, préférant être la proie des tigres
+                            que le prisonnier des Anglais, s’élance du haut de la citadelle au
+                            risque de se noyer dans la vase ou de périr dans les jungles. Entre le
+                            quatrième et le cinquième tableau, un certain temps s’est écoulé. On ne
+                            sait quel a été le sort de Nana-Sahib. La révolte a été étouffée, les
+                            Anglais ont accordé l’amnistie et l’on célèbre la paix par des chants et
+                            par des danses. Le nouveau gouverneur anglais, lord Edwards, qui a
+                            épousé miss Ellen, assiste à la fête avec un brillant état-major. </p>
+          <p style="txt_Normal">La musique des hymnes et du ballet a été écrite par
+                            Massenet, le maître-coloriste, qui n’avait qu’à se souvenir du <hi style="typo_Italique" rend="italic">Roi de Lahore</hi>, pour noter
+                            les chants religieux des brahmes et les harmonies qui conviennent aux
+                            bayadères. </p>
+          <p style="txt_Normal">Après le divertissement, Tippoo-Raï présente à la
+                            foule le nouveau fiancé de Djamma, Çimrou ; mais un homme, vêtu comme un
+                            paria, s’avance ; il déclare que Çimrou est de <hi style="typo_Italique" rend="italic">sang esclave</hi> et qu’il n’est pas digne d’une telle
+                            union. Cet homme ressemble à Nana-Sahib. Est-ce une résurrection, est-ce
+                            un simple hasard ? Si Nana-Sahib est reconnu, il va être mis à mort.
+                            Alors, tour à tour, Djamma, miss Ellen et un ancien compagnon d’armes de
+                            Nana-Sahib sont interrogés. Aucun des trois ne consent à reconnaître
+                            Nana-Sahib : le soldat, par fidélité ; miss Ellen, par reconnaissance,
+                            et Djamma, par amour. Bien plus, pour écarter tout soupçon, Djamma
+                            accepte la main de Çimrou, résolue toutefois à se donner la mort dès le
+                            soir même. « Non, vis, je le veux ! » lui dit tout bas le paria ; qui
+                            est bien vraiment Nana-Sahib.</p>
+          <p style="txt_Normal">Nous voici au dénouement. Ainsi qu'il s’y est engagé,
+                            Çimrou, maintenant qu’il est marie à Djamma, va révéler à Tippoo-Raï le
+                            secret du trésor de Siva ; seulement, comme ils se méfient l’un de
+                            l’autre, ils se font accompagner par Djamma ; Tippoo-Raï ne voulant pas
+                            donner la fille avant d’avoir le trésor, et Çimrou ne voulant pas
+                            montrer le trésor sans être sûr que la fille ne lui échappera pas.</p>
+          <p style="txt_Normal">M. Richepin conviendra avec moi qu’il y a dans cette
+                            promenade forcée de Djamma, à travers les cavernes, quelque chose de
+                            bizarre, et qui rappelle trop le genre d’Ennery, et lorsque Çimrou veut
+                            appliquer le principe « un tiens vaut mieux que deux tu l’auras », on a
+                            plus envie de sourire que de trembler. Mais ne chicanons pas trop le
+                            poète, qui va nous donner de belles émotions. En effet, Nana-Sahib a
+                            suivi Çimrou, Tippoo-Raï et Djamma, et au moment où Çimrou se rue sur
+                            Djamma pour la posséder — même devant le père ! — Nana-Sahib
+                            s’interpose. Un duel s’engage, duel dont encore je n’ai que médiocre
+                            souci. Mais ce qui me plaît, c’est la scène finale. Frappé à mort par
+                            Nana-Sahib, Çimrou refuse de dire à son rival comment il pourra rouvrir
+                            la porte de fer qui est retombée sur eux, et qui fera de la caverne un
+                            tombeau. En outre, et pour assurer encore mieux la mort de Djamma et de
+                            Nana-Sahib, Çimrou met le feu à un bûcher dont la flamme et la fumée
+                            rendront plus fatalement mortel le lieu où les amants se trouvent
+                            réunis. Alors, à la lueur du bûcher, et aussi du scintillement des
+                            richesses, diamants, or accumulés, Djamma et Nana-Sahib célèbrent leurs
+                            tristes noces. Cela rappelle la <hi style="typo_Italique" rend="italic">
+                            Haine</hi>. C’est vrai ! Et aussi <hi style="typo_Italique" rend="italic">Aïda</hi>. Je le sais bien ; mais le duo écrit par
+                            Richepin vaut celui de Verdi. Ecoutez-en les derniers accents : </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">DJAMMA.</p>
+          <quote rend="quotation" style="txt_Citation">(A Nana-Sahib, en courant an
+                            bûcher.) </quote>
+          <quote rend="quotation" style="txt_Citation">Viens, viens ! je n’ai plus
+                            peur du bûcher qui rougeoie. </quote>
+          <quote rend="quotation" style="txt_Citation">A notre nuit d'hymen qu’il
+                            serve de flambeau ! </quote>
+          <quote rend="quotation" style="txt_Citation">Pour chambre nuptiale acceptons
+                            ce tombeau. </quote>
+          <quote rend="quotation" style="txt_Citation">L’enfer même est un ciel
+                            lorsque l’amour le dore, </quote>
+          <quote rend="quotation" style="txt_Citation">Et je t’aime ! </quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">NANA-SAHIB.</p>
+          <quote rend="quotation" style="txt_Citation">O Djamma, mon âme, je t’adore. </quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">DJAMMA, montant sur le
+                            bûcher.</p>
+          <quote rend="quotation" style="txt_Citation">Viens donc ! Viens ! Nos
+                            baisers seront notre linceul, </quote>
+          <quote rend="quotation" style="txt_Citation">Nos deux cœurs en mourant n’en
+                            feront plus qu’un seul. </quote>
+          <quote rend="quotation" style="txt_Citation">(Ils s’enlacent dans la flamme
+                            qui grandit toujours.) </quote>
+          <quote rend="quotation" style="txt_Citation">Oui, monte, monte encore, ô
+                            flamme ardente et folle ! </quote>
+          <quote rend="quotation" style="txt_Citation">Notre amour avec toi prend
+                            l’essor et s’envole. </quote>
+          <quote rend="quotation" style="txt_Citation">C’est parmi les chansons de ton
+                            hymne vermeil </quote>
+          <quote rend="quotation" style="txt_Citation">Que nous allons dormir notre
+                            dernier sommeil. </quote>
+          <quote rend="quotation" style="txt_Citation">De ces murs rayonnants quand tu
+                            vas redescendre, </quote>
+          <quote rend="quotation" style="txt_Citation">Ta suprême caresse unira notre
+                            cendre. </quote>
+          <quote rend="quotation" style="txt_Citation">Et quand tout croulera, quand
+                            tes langues de feu </quote>
+          <quote rend="quotation" style="txt_Citation">Jailliront, fleurs de pourpre
+                            et d’or, vers le ciel bleu,</quote>
+          <quote rend="quotation" style="txt_Citation">Tu nous emporteras, mêlés,
+                            fondus en elles, </quote>
+          <quote rend="quotation" style="txt_Citation">Au paradis rêvé des amours
+                            éternelles ! </quote>
+          <p style="txt_Normal">(Ils sont enveloppés dans les tourbillons de la
+                            flamme.) </p>
+          <p style="txt_Normal">Mort, non pas <hi style="typo_Italique" rend="italic">
+                            bizarre</hi> comme celles qu’a contées M. Richepin dans un livre connu,
+                            mais mort grandiose, poétique, et qui m’émeut bien plus que celle de
+                            Nana, par exemple, victime de la petite vérole. </p>
+          <p style="txt_Normal">Oui, je suis résolument pour la poésie contre la
+                            réalité ! Et je sais bien des gens qui sont de ma religion artistique,
+                            m’encourageant à affirmer ma foi. </p>
+          <p style="txt_Normal">Je n’ai pas dissimulé dans cette analyse les parties
+                            faibles de l'œuvre, mais il reste assez de beautés pour que
+                            j’applaudisse l’auteur qui parle une langue à la fois si virile, si
+                            imagée et si tendre. Et cette magie du style eût encore soulevé
+                            davantage les bravos, si, comme je l’ai déjà dit, le spectacle pour les
+                            yeux n’avait trop souvent distrait les esprits. Je ne crois pas que la
+                            pompe de la mise en scène, le luxe des décors soient très propres au
+                            drame en vers. </p>
+          <p style="txt_Normal">M. Richepin se rappelle certainement que le 9 août
+                            1873, avant la représentation de trois pièces de Paul Arène, de Gill, de
+                            d’Hervilly et de lui, il disait ceci au public : </p>
+          <quote rend="quotation" style="txt_Citation">… Nous jouons dans un drame
+                            écossais </quote>
+          <quote rend="quotation" style="txt_Citation">Et très féroce, avec des
+                            costumes français ; </quote>
+          <quote rend="quotation" style="txt_Citation">Et parmi les splendeurs d'un
+                            ex-palais tragique, </quote>
+          <quote rend="quotation" style="txt_Citation">Nous donnons un grand bal qui
+                            doit être magique, </quote>
+          <quote rend="quotation" style="txt_Citation">Dans un petit jardin de
+                            guinguette avec dix </quote>
+          <quote rend="quotation" style="txt_Citation">Ou quinze lampions qui
+                            servirent jadis, </quote>
+          <quote rend="quotation" style="txt_Citation">Nous avons une pièce en un
+                            décor de ville </quote>
+          <quote rend="quotation" style="txt_Citation">Qui doit représenter
+                            l'espagnole Séville, </quote>
+          <quote rend="quotation" style="txt_Citation">Et sur lequel, comme un dos de
+                            caméléon, </quote>
+          <quote rend="quotation" style="txt_Citation">On voit s’enfler le dôme altier
+                            du Panthéon. </quote>
+          <quote rend="quotation" style="txt_Citation">Bast ! tout cela n’est rien.
+                            Dites-vous que Shakespeare </quote>
+          <quote rend="quotation" style="txt_Citation">Se jouait sans décors et n’en
+                            était pas pire. </quote>
+          <quote rend="quotation" style="txt_Citation">Certes, nous n’avons pas
+                            l’outrecuidance, non, </quote>
+          <quote rend="quotation" style="txt_Citation">De comparer nos noms obscurs à
+                            ce grand nom ; </quote>
+          <quote rend="quotation" style="txt_Citation">Mais enfin, si nos vers disent
+                            ce qu’il faut dire, </quote>
+          <quote rend="quotation" style="txt_Citation">Si nous faisons sonner les
+                            sanglots et le rire, </quote>
+          <quote rend="quotation" style="txt_Citation">Si notre jeu traduit dans sa
+                            naïveté </quote>
+          <quote rend="quotation" style="txt_Citation">Ou l’âpre passion ou la franche
+                            gaîté, </quote>
+          <quote rend="quotation" style="txt_Citation">Si vous vous sentez pris aux
+                            mailles de la rime, </quote>
+          <quote rend="quotation" style="txt_Citation">C’est tout ! Vous n’oserez
+                            vraiment nous faire un crime </quote>
+          <quote rend="quotation" style="txt_Citation">Des mille petits riens que
+                            verront les railleurs. </quote>
+          <quote rend="quotation" style="txt_Citation">C’est dans vos cœurs que sont
+                            nos décors les meilleurs. </quote>
+          <p style="txt_Normal">Dans <hi style="typo_Italique" rend="italic">
+                            Nana-Sahib</hi>, on a été <hi style="typo_Italique" rend="italic">pris
+                            aux mailles de la rime</hi>, surtout quand l’œil était le moins en lutte
+                            avec l’oreille. L’un nuit parfois à l’autre. </p>
+          <p style="txt_Normal">Cette réserve formulée, nous rendrons de nouveau
+                            hommage au luxe et au goût des metteurs en scène, peintres, dessinateurs
+                            et costumiers.</p>
+          <p style="txt_Normal">Le troisième tableau, l’intérieur du palais de
+                            Nana-Sahib, est le décor que je préfère. Mais, occupons-nous surtout des
+                            interprètes. </p>
+          <p style="txt_Normal">Mme Sarah Bernhardt dépasse de cent coudées tous ses
+                            partenaires. Quelles ailes elle met à la poésie, et comme, en passant
+                            par sa bouche, les mots prennent des sonorités enchanteresses ! Et quel
+                            art apporte Mme Sarah Bernhardt dans la composition d’un rôle ! Comme
+                            tout, par le geste, l’attitude, la démarche, la façon d’écouter, comme
+                            tout est bien mis en valeur, rendu avec soin, et, sauf en un ou deux
+                            passages où les nerfs ont dominé, comme tout est dans la mesure, avec
+                            les contrastes nécessaires ! </p>
+          <p style="txt_Normal">M. Marais a certes aussi de la passion, mais cette
+                            passion est mal réglée. Il a voulu trop donner, cela lui a nui.
+                            D’ailleurs, au second tableau et au cinquième, M. Marais a montré ce
+                            qu’il pourra faire quand il sera plus familiarisé avec le vers, dont il
+                            avait un peu perdu la pratique. </p>
+          <p style="txt_Normal">M. Volny était mieux préparé par son séjour à la
+                            Comédie-Française et il a été fort remarquable dans sa création de
+                            Çimrou. </p>
+          <p style="txt_Normal">M. Laray a bien dit les belles strophes du yogui, et
+                            le jeune M. Lenormand, qui tenait le rôle du gouverneur anglais, a eu
+                            une mort très dramatique. </p>
+          <p style="txt_Normal">Les autres artistes sont convenables, rien de plus. </p>
+          <p style="txt_Normal">Le talent n’est pas un fruit à la portée de tous, et
+                            comme M. Richepin — qu’il est naturel que je cite beaucoup aujourd’hui —
+                            l’a écrit dans sa pièce de vers à Frédérick-Lemaître : </p>
+          <quote rend="quotation" style="txt_Citation">Ah ! le monde qui vient au
+                            théâtre et s’amuse </quote>
+          <quote rend="quotation" style="txt_Citation">Ne sait pas ce que coûte un
+                            baiser de la Muse, </quote>
+          <quote rend="quotation" style="txt_Citation">Quelle amertume il laisse et
+                            quels déchirements </quote>
+          <quote rend="quotation" style="txt_Citation">Dans les grands cœurs blessés
+                            qu’elle a pris pour amants. </quote>
+          <quote rend="quotation" style="txt_Citation">Non, vous ne savez pas qu’il
+                            faut souffrir sans trêve </quote>
+          <quote rend="quotation" style="txt_Citation">Pour donner une forme, une vie,
+                            à son rêve, </quote>
+          <quote rend="quotation" style="txt_Citation">Que la fleur idéale a pour sève
+                            les pleurs, </quote>
+          <quote rend="quotation" style="txt_Citation">Que les enfantements sont
+                            toujours des douleurs. </quote>
+          <p style="txt_Normal">Rapprochement piquant et non singulier, car les idées
+                            justes germent — Dieu merci ! — dans plus d’un cerveau, c’est un
+                            sentiment semblable à celui que vous venez de voir exprimé qui a inspiré
+                            à M. Paul Pellegrin l’à-propos en vers représenté à l’Odéon vendredi,
+                            jour anniversaire de la naissance de Racine, et intitulé la <hi style="typo_Italique" rend="italic">Veillée du Poète</hi>. M. Paul
+                            Pellegrin nous montre Racine sous le coup d’une grande tristesse, d’un
+                            abattement profond. La Muse lui demandé quelle est la cause de cette
+                            mélancolie, qui le pousse vers la retraite et le cloître, et qui lui
+                            ferait, d’une main sacrilège, anéantir dans les flammes ses
+                            chefs-d’œuvre. Racine dit, lui aussi, les amertumes ressenties par le
+                            poète, les injustices dont il est la victime, les blessures de son cœur,
+                            et ce que « le baiser de la Muse lui a coûté ». Mais la Muse relève le
+                            courage de Racine, en lui exposant éloquemment quelle est la mission des
+                            hommes de génie, sublimes éducateurs ; et l’auteur d’<hi style="typo_Italique" rend="italic">Andromaque</hi> quitte son
+                            stérile désespoir. </p>
+          <p style="txt_Normal">C’est par l’élévation des pensées que l'à-propos de M.
+                            Pellegrin m’a conquis, et je salue en mon confrère un coreligionnaire
+                            dans le culte de l’idéal. </p>
+          <p style="txt_Normal">L’Odéon a aussi honoré Racine en remontant avec soin
+                            Phèdre. J’assistais, non le vendredi, mais le lundi à la représentation
+                            de cette tragédie, dans la quelle Mlle Hadamard jouait le rôle si lourd
+                            de Phèdre. Mlle Hadamard a eu l’intelligence de ne point forcer sa
+                            nature et de prendre le personnage sous l’aspect qui convient le mieux à
+                            sa propre personnalité. </p>
+          <p style="txt_Normal">Or, on peut à merveille comprendre une Phèdre plus
+                            contenue, moins en dehors que celles dont le public a eu souvent la vue.
+                            Mlle Hadamard, qui a plus de pénétration que de force, nous a donné
+                            cette Phèdre-là et elle a produit beau coup d’effet. On l’a fort
+                            applaudie et rap pelée. Ce n’était que justice. Je voudrais avoir la
+                            place nécessaire pour louer comme <hi style="typo_Italique" rend="italic">ils</hi> et <hi style="typo_Italique" rend="italic">
+                            elles</hi> le méritent : M. Prad, un acteur qui fait progressivement et
+                            sûrement son chemin ; MM. Rebel et Cornaglia, Mlle Léa Caristie, une
+                            touchante Aricie, et Mlle Lefèvre. Ce lundi-là, on jouait après <hi style="typo_Italique" rend="italic">Phèdre</hi>, le <hi style="typo_Italique" rend="italic">Jeu de l’amour et du hasard</hi>,
+                            ce qui nous a permis de goûter une fois de plus le charme de Mlle Nancy
+                            Martel dont la beauté et la grâce ont une action indéniable sur le
+                            public. </p>
+          <p style="txt_Normal">Mais hâtons-nous, car voici des débutants qui nous
+                            appellent à la Comédie-Française, Mlle Marsy surtout dont le triomphe
+                            foudroyant aux derniers concours du Conservatoire est dans le souvenir
+                            de tous ceux qui s’intéressent aux études théâtrales classiques. </p>
+          <p style="txt_Normal">Mlle Marsy avait, lors de ces concours, séduit tout le
+                            monde par l’éclat de sa jeunesse et la verve de son jeu qui illuminèrent
+                            un instant la salle du Conservatoire d’un, rayonnement inattendu. Hier,
+                            Mlle Marsy s’est enlevé tout d’abord l’une de ses deux qualités. La jupe
+                            de sa robe la rapetissait ; la taille se dégageait mal la coiffure
+                            découvrait trop le front, les diamants dont Mlle Marsy était surchargée,
+                            pesaient lourdement sur elle ; bref, la jeune comédienne qui a
+                            réellement l’âge de Célimène, vingt ans, paraissait avoir la trentaine.
+                            Il faudra réformer cela et la chose est facile. </p>
+          <p style="txt_Normal">Quant à la verve, je comprends qu’une débutante qui
+                            joue si grosse partie ne soit pas en possession d’elle-même et je ne
+                            tiens que peu de compte d’un apparent aplomb qui parfois cache
+                            imparfaitement, à des yeux exercés, une peur très grande. Donc, nous ne
+                            sommes point surpris que Mlle Marsy ait eu hier moins de brio qu’au
+                            Conservatoire. Mais ce que nous devons lui conseiller c’est de ne pas
+                            gâter, par de l’afféterie, ses qualités naturelles et de ne pas
+                            abandonner la sincérité dans l’expression qui était chez elle un don
+                            inné. Pour accentuer les mots de Molière — qui certes, n’ont pas besoin
+                            de cela, — elle a forcé sa diction jusqu’à la sécheresse. Et pourtant la
+                            voix est vibrante, d’un timbre clair et sonore. </p>
+          <p style="txt_Normal">Nous disons ces vérités à Mlle Marsy, car nous la
+                            servirions mal en les lui cachant ; et ce devoir accompli nous nous
+                            empressons de reconnaître que Mlle Marsy a été très applaudie, rappelée
+                            plusieurs fois, et nous la félicitons d’avoir tenu avec autorité
+                            certaines parties d’un rôle si difficile. Mlle Marsy peut certainement
+                            espérer un avenir brillant ; mais il ne faut pas qu’elle se grise d’un
+                            encens qui l’empêcherait de se diriger sérieusement vers un but qu’elle
+                            n’a pas atteint du premier coup. </p>
+          <p style="txt_Normal">M. Samary a été sans gaieté ; Acaste est cependant une
+                            figure facile à reproduire. </p>
+          <p style="txt_Normal">Mme Broisat est une Elianto idéale. </p>
+          <p style="txt_Normal">Il ne me reste plus de place pour <hi style="typo_Italique" rend="italic">Fanfreluche !</hi> Mais cette
+                            bonne fille si délurée et qui a su se faire bien venir de tous n’a pas
+                            besoin de moi. Elle est gentille comme sa sosie Jeanne Granier ; MM.
+                            Burani, Hirsch et Saint-Arroman lui ont donné leur esprit et leur pointe
+                            de gaieté gauloise ; M. Serpette a écrit pour elle les mélodies les plus
+                            gracieuses dans un style plus pur que les pensées quelles recouvrent ;
+                            elle a conquis et elle gardera le succès sans mon aide. Je ne dédaigne
+                            pas, tant s’en faut, le théâtre aimable ; mais je suis plus attentif aux
+                            manifestations dramatiques dans lesquelles la littérature, la
+                            philosophie et la poésie ont la plus grande part. </p>
+          <p style="txt_Normal">Voilà pourquoi j’ai sacrifié Fanfreluche à Djamma, à
+                            la Muse de Racine, à Phèdre, à Célimène, qui sont, — dans des
+                            proportions différentes, — de hautes expressions de l’art. </p>
+          <p style="txt_Normal">HENRI DE LA POMMERAYE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

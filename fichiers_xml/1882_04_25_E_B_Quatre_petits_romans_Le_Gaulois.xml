@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1882</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1882-04-25</term>
+        <term type="title">Quatre petits romans</term>
+        <term type="author">E.B</term>
+        <term type="publisher">Le Gaulois</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-20">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">E.B, « Quatre petits romans », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 25 avril 1882, p. 2-3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin vient de réunir en volume quatre nouvelles qu'il a publiées dans des journaux, à différentes époques. Les livres ainsi composés ont toujours chance d'être intéressants ; des états de pensée successifs ont laissé leur empreinte diverse à chacun des divers récits, et la physionomie de l'écrivain, si mobile, si ondoyante, se voit mieux à travers les masques variés qu'il prend, qu'au cas où elle ne reflète qu'une idée et une œuvre uniques.</p>
+          <p style="txt_Normal">Justement le recueil de M. Richepin, comme lui-même nous en avertit dans une préface humoristique, est le plus varié d'accents qu'on puisse trouver. Ses récits sont aux quatre points cardinaux du Royaume de la Fiction. Un roman chrétien, un roman psychologique, un roman d'aventures, un roman Historique voilà, je pense, de quoi satisfaire les goûts le plus à l'opposé.</p>
+          <p style="txt_Normal">Le roman chrétien jusqu'ici, n'avait guère pour prototype, que <hi style="typo_Italique" rend="italic">Corbin et d’Aubecourt</hi> de M. Veuillot, un des livres les mieux écrits de ce temps. Il a plu à M. Richepin de lui donner un compagnon en publiant <hi style="typo_Italique" rend="italic">Sœur Doctrouvé</hi>. Le sujet du conte est fort simple. Marguerite, une fille noble, de maison à demi ruinée, entre au couvent pour permettre à son frère de faire encore quelque figure dans le monde. Un jour, elle reçoit de Pierre, une lettre sèche, sans aucune explication, contenant seulement l'annonce de ce fait épouvantable, de cette nouvelle monstrueuse « le marquis allait épouser la fille deux fois millionnaire d'un banquier juif », et elle en meurt.</p>
+          <p style="txt_Normal">Les romanciers font bien de se hâter de peindre les dernières créatures de cette sorte ; au contact de la société moderne, elles disparaissent de jour en jour. Nos idées et nos mœurs sont ligués contre ces personnages du <hi style="typo_Italique" rend="italic">Cabinet des Antiques</hi>, ainsi que Balzac les avait nommés. Il est déjà si difficile de ne rien mêler de moderne à l'image que l'on se fait de ces âmes d'un autre siècle, que les plus habiles y sont pris. Les derniers mots qu'en expirant prononce la sœur Doctrouvé « Les sacrifices inutiles sont peut-être les plus beaux » sont une sentence de philosophe bien plutôt qu'une parole de chrétien.</p>
+          <p style="txt_Normal">Je ne reconnais pas ici l'accent de la foi catholique, mais l'écho du dilettantisme raffiné de M. Renan. La critique est légère sans doute, et d'ailleurs M. Richepin, au cours de sa préface optimiste, s'est adressé d'une façon si gaillarde et si amusante tous les compliments qu'il mérite, qu'en fait d'éloges il n'y a plus rien de neuf à dire sur son livre.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Monsieur Destrémeaux</hi>, si je me souviens bien, s'appelait autrefois <hi style="typo_Italique" rend="italic">Le Clown</hi>. Ce dernier titre a-t-il paru un peu vif à M. Richepin ? Le ton de sa nouvelle, en effet, est le plus simple et le plus uni du monde, et certes il fallait qu'il en fût ainsi, puisque le récit est mis dans la bouche d'une vieille grand'mère bourgeoise. M. Richepin, on le sait, écrit en prose aussi sobrement que ses vers sont éclatants et sonores. Le poète aux rytmes compliqués, aux images violentes, semble, pour ses nouvelles, <hi style="typo_Italique" rend="italic">se donner le ton</hi>, par la lecture quotidienne du Code, ainsi qu'en usait Stendhal. Il y a là, si je ne me trompe, une coquetterie de <hi style="typo_Italique" rend="italic">virtuosité</hi> encore plus raffinée que celle qui fait se jouer M. Richepin aux rimes redoublées, aux césures hardies, et à tous les casse-cous de la poésie.</p>
+          <p style="txt_Normal">Une <hi style="typo_Italique" rend="italic">Histoire de l’autre monde</hi> faisait partie naguère des <hi style="typo_Italique" rend="italic">Morts bizarres</hi>, d'où M. Richepin l'a détachée pour la placer dans son recueil de nouvelles. On relira avec plaisir ce conte étonnamment {3} invraisemblable, ainsi qu'il sied à tout roman d'aventures. Ce ne sont qu'évasions, Surprises et tours de force exécutés par Jean Pioux dit l'Homme-Taureau et Marius Magnetard, surnommé la Sauterelle. Les descriptions, bannies des récits précédents, abondent an contraire dans celui-ci. On ne saurait jurer de leur exactitude, – car le drame se passe à la Nouvelle-Calédonie, mais tout au moins sont-elles colorées et poétiques. Je citerai entre autres la Grotte merveilleuse, pour laquelle M. Richepin s'est évidemment souvenu de la grotte des <hi style="typo_Italique" rend="italic">Travailleurs de la Mer.</hi></p>
+          <p style="txt_Normal">« Cette grotte a environ mille mètres de diamètre et vingt-cinq ou trente de haut. Elle est bordée par une muraille a qui monte d'abord tout droit pendant près de dix mètres et qui alors se courbe en calotte de sphère.</p>
+          <p style="txt_Normal">Mais ce qui rend cette muraille étrange et splendide à voir, c'est qu'elle s’est faite de corail.</p>
+          <p style="txt_Normal">La partie droite, formée sans doute des assises de l'édifice madréporique, se tasse en masse épaisse. Le plafond, au contraire, est tout découpé, tout déchiqueté, hérissé de branches toutes tordues en tout sens, poussées en avant, revenant sur elles-mêmes, tournant brusquement de côté ou d'autre, stalactites en forme d'éclairs, inextricable fouillis de zigzags sanglants bizarrement entremêlés. Chaque brin était couvert des mille petits trous a noirs qu'y fait le sable en s'y déposant. Cela dessinait sur le fond rouge comme une broderie en festons à points imperceptibles. »</p>
+          <p style="txt_Normal">Les<hi style="typo_Italique" rend="italic"> Débuts de César Borgia</hi>, la nouvelle qui clôt le volume, mettent en scène le récit connu de Burchard sur la mort de Jean de Gandia, fils du pape Alexandre, assassiné par son frère César. Comme tous les écrivains de ce temps, M. Richepin a été forcé de sortir du monde moderne, quand il a voulu se donner le spectacle d’une vie superbe et effrénée. Notre société, en effet, est plus curieuse à analyser, que pompeuse et magnifique à peindre. Les artistes épris de splendeur ont donc pour unique ressource de se réfugier dans les temps barbares ou dans les époques de décadence. C'est ce qu'ont fait Flaubert avec <hi style="typo_Italique" rend="italic">Salammbô </hi>; T. Gautier, avec le <hi style="typo_Italique" rend="italic">Roman de la momie</hi> Edmond et Jules de Goncourt, avec leurs études si passionnées sur le dix-huitième siècle. C'est aussi ce qu'a fait M. Richepin, et nul sujet ne pouvait mieux convenir que les débuts de César Borgia à son esprit violent, coloré, un peu brutal même, et qui trouve un plaisir singulier au spectacle agité de la mêlée du monde et de la bataille de la vie. </p>
+          <p style="txt_Normal">E. B.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

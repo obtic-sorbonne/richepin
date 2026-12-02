@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1884-08-01</term>
+          <term type="title">Jean Richepin (suite et fin)</term>
+          <term type="author">F-E Adam</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Parnasse</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">F-E Adam, « Jean Richepin (suite et fin) », <hi style="typo_Italique" rend="italic">Le Parnasse</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> août 1884, p. 1-2.</head>
+          <p style="txt_Normal">Le livre des Blasphèmes n'est d'un bout à l'autre qu'une négation, sans preuve: ce n'est pas un livre de discussion. Le poète n'est pas le théologien de l'athéisme ; il n'a voulu faire œuvre ni de prêtre ni d'apôtre. S'il en est qui pensent comme lui, tant mieux; s'il est seul, cela lui est bien égal. Il a voulu seulement s'interroger, il a révélé le fond de son être; il a dit l'état de son cerveau fabriqué de telle sorte qu'il ne croit qu'aux hasards ; il n'admet pas les mots de Dieu, d'âme, de providence, de justice, dont sont remplies les théodicées humaines; d'un trait il biffe toutes les croyances, terribles ou consolantes, implacables ou clémentes, pleines de haine ou pleines d'amour. C'est le Balaam de nos jours, chargé de maudire; mais croyez-le bien, fidèle à la parole qu'il s'est donnée lui-même, il ne changera pas ses imprécations en bénédictions. Ah ! vous qui avez un moment de tristesse, ne prenez pas ce volume: ce n'est pas un livre de consolation, votre cœur n'y trouvera pas le sourire dont vous avez besoin; l'âme désespérée sortira de cette lecture plus désespérée encore. L'auteur l'a voulu ainsi, parce qu'il s'est cru en possession de la vérité. « Pourtant, — dit-il à son ami Maurice Bouchor, dans sa préface dédicatoire, — pourtant je ne demeure point sans tristesse en songeant à l'inimitié des gens de bonne foi, qui n'entreront pas en communion avec moi, simplement par impuissance. Hélas ! même parmi ceux qui me loueront, combien dénatureront mes idées en les accommodant à leurs partis pris ! même parmi ceux qui m'aimeront, combien peu oseront me suivre jusqu'au bas de cet escalier vertigineux qui conduit à l'épouvantable et serein nihilisme ! Mais il faut en faire son deuil ! Après tout, je ne cherche pas ma joie dans le suffrage des timides et des débiles, je la puise à la certitude d'avoir dit pleinement ce que j'avais dans la tête. Je suis descendu au fin fond de ma pensée, et cela suffit à mon « orgueil. » Son orgueil, voilà le sentiment grand, noble, sublime, qui le guide dans son œuvre et le fera aller jusqu'au bout. Comme l'archange révolté de la légende sacrée, il ne s'avouera jamais vaincu. Rien ne pourra le <hi style="typo_Italique" rend="italic">tomber</hi>, ce vaillant athlète des luttes de la pensée :</p>
+          <quote rend="quotation" style="txt_Citation">Avouer ma défaite et coucher au cercueil</quote>
+          <quote rend="quotation" style="txt_Citation">Ce moi si fier, armé d'un indomptable orgueil,</quote>
+          <quote rend="quotation" style="txt_Citation">Non, je ne puis ! Fuyons cette porte d'auberge !</quote>
+          <quote rend="quotation" style="txt_Citation">Hâleur de l'infini, je hâle jusqu'au bout,</quote>
+          <quote rend="quotation" style="txt_Citation">Et quand viendra mon tour de tomber sur la berge,</quote>
+          <quote rend="quotation" style="txt_Citation">Je veux mourir dans un dernier effort, debout !</quote>
+          <p style="txt_Normal">Cette mort, il veut bien l'attendre, mais non pas la chercher.</p>
+          <quote rend="quotation" style="txt_Citation">Bah ! se tuer! et puis?.</quote>
+          <p style="txt_Normal">recommencer, sans doute, une seconde existence aussi ridicule, aussi pénible que la première. Mieux vaut rester à l'attache, le regard perdu sur l'horizon, cherchant quelque chose dans ces lointains vagues et mystérieux. Le poète sait bien qu'il n'y a rien derrière tout cela, mais pourtant il ne peut s'empêcher de regarder, de scruter, de désirer :</p>
+          <p style="txt_Normal">Tous un pareil désir, souvent à leur insu,</p>
+          <p style="txt_Normal">Les travaille, et toujours pareillement déçu,</p>
+          <p style="txt_Normal">Il demeure quand même à jamais implacable.</p>
+          <p style="txt_Normal">0 désir d'infini, malgré tout persistant !</p>
+          <p style="txt_Normal">Hélas ! il nous soutient autant qu'il nous accable ; On en meurt, et la vie en est faite pourtant.</p>
+          <p style="txt_Normal">Laissez-moi vous citer en entier le délicieux sonnet qui suit celui dont je viens de reproduire la fin :</p>
+          <p style="txt_Normal">LE PAYS DES CHIMÈRES</p>
+          <quote rend="quotation" style="txt_Citation">Où je vais ? Au pays fabuleux des chimères,</quote>
+          <quote rend="quotation" style="txt_Citation">Vers les cieux enchantés où les âmes en fleurs</quote>
+          <quote rend="quotation" style="txt_Citation">Sont divins rossignols et non merles siffleurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Où nulle volupté n'a de rancœurs amères,</quote>
+          <quote rend="quotation" style="txt_Citation">Où l'on ne connaît point les plaisirs éphémères</quote>
+          <quote rend="quotation" style="txt_Citation">Que suivent pas à pas les regrets querelleurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Où l'amour toujours calme ignore les pâleurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Où les femmes sont plus câlines que les mères.</quote>
+          <quote rend="quotation" style="txt_Citation">Où je vais ? Au pays du repos éternel</quote>
+          <quote rend="quotation" style="txt_Citation">Où le cœur, cessant d'être idéal et charnel,</quote>
+          <quote rend="quotation" style="txt_Citation">N’est plus comme un blessé que chaque effort mutile.</quote>
+          <quote rend="quotation" style="txt_Citation">Où je vais ? Au pays des rêves superflus,</quote>
+          <quote rend="quotation" style="txt_Citation">Au pays dont l'espoir, hélas ! est inutile.</quote>
+          <quote rend="quotation" style="txt_Citation">Je sais bien qu'il n'est pas ; je l'en aime encor plus.</quote>
+          <p style="txt_Normal">Combien de fois dans cette œuvre—je ne dirai pas désespérée, puisqu'il n'espère rien ou plutôt ne veut rien espérer — se trouvent de ces rêves d'outre-terre, de ces contemplations mystiques d'un pays innommé ! Le cerveau du poète en est hanté ; il a beau se débattre, il a beau dire : « Je sais bien qu'il n'est pas! » il a beau le répéter cent fois, le crier bien haut pour se le faire croire à lui-même, il y a des moments, j'en ai l'intime conviction, où il doit se demander — sans se répondre — : « Si pourtant ce n'était pas le pays des chimères?. » Prenez la merveilleuse pièce intitulée: Requête aux étoiles, l'une des plus belles de l'œuvre de Richepin, et dites-moi si l'on n'est pas tenté d'y trouver — malgré la forme ironiquement émue et pénétrante, — une preuve à l'appui de ce que je viens d'écrire…</p>
+          <p style="txt_Normal">L'écrivain m'accusera, peut-être, s'il me lit, d'avoir dénaturé l'esprit de ses vers, de leur donner un sens qu'ils n'ont jamais eu ; soit, j'accepte l'accusation, et n'ai garde de m'en défendre. Quand je lis un poète, c'est pour moi seul que je le lis et non pas pour lui; dans son livre, je vois ce que j'y vois et non pas ce que le poète peut y voir lui-même; et si ma tournure d'esprit du {2} moment y découvre, çà et là, un sentiment, une aspiration idéale, du domaine de ce que nous autres rêveurs nous appelons le monde de l'âme, du diable si quelqu'un pourra me convaincre que j'ai tort !</p>
+          <p style="txt_Normal">Nous avons, à propos de la Mort des Dieux, montré quelle parenté Jean Richepin peut avoir avec Dante (I) ; l'auteur aura encore un autre point de ressemblance avec le grand Florentin : la Divine Comédie est une trilogie, l'œuvre du Touranien sera une tétralogie ; c'est lui qui l'annonce dans la première page de son volume. Voici en quels termes :</p>
+          <p style="txt_Normal">Il a dédié les Blasphèmes à son ami, Maurice Bouchor ; mais Bouchor n'a pas suivi Richepin dans les régions du nihilisme ; il a « repris goût au vin de l'idéal, des illusions spiritualistes, de la foi en l'éternelle justice », ce qui nous a valu un des plus beaux recueils de poésies de l'année 1883. L'auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> plaint son ami, mais son livre lui reste dédié quand même. « Je ne t'en veux pas, lui dit-il. C'est ton sang bleu qui t'est remonté au cerveau, ton sang d'Arya, ton pauvre sang vicié par six mille ans d'hérédité dévotieuse. Tant pis ! Mais ta rechute ne saurait me décourager, ni m'empêcher de t'aimer non plus. Seulement je ne chercherai qu'en moi-même mes <hi style="typo_Italique" rend="italic">Templa serena</hi>. Je m'envelopperai de plus en plus dans l'orgueilleuse solitude de ma pensée. Je continuerai mon œuvre sans autre désir que de m'y complaire. Cette œuvre, je la roule dans ma tête depuis plus de dix ans, et elle commence à prendre forme sous l'espèce de quatre livres que je publierai successivement : <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi>, <hi style="typo_Italique" rend="italic">le Paradis de l'Athée</hi>, <hi style="typo_Italique" rend="italic">l'Evangile de l'Antechrist</hi>, <hi style="typo_Italique" rend="italic">les Chansons éternelles</hi>, etc. »</p>
+          <p style="txt_Normal">F. -E. ADAM.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

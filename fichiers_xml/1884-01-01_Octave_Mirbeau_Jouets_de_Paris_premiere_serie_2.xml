@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1925_1</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">1884</term>
+        <term type="title">Jouets de Paris</term>
+        <term type="author">Octave Mirbeau</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">première série (</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_1" subtype="level1">Octave Mirbeau, « Jouets de Paris », <hi style="typo_Italique" rend="italic">Les Écrivains : première série (1884-1894</hi>), Paris, E. Flammarion, 1925, p. 16-</head>
+  <p style="txt_Normal">[…]</p>
+  <p style="txt_Normal">Enfin que ce soit du grec, du français ou du bigorne, en prose ou bien en vers, nous savons maintenant que M. Richepin est revenu à sa famille. Nous savons même de quelle façon, avec quelle eau parfumée la triste Pénélope lava les pieds d’Ulysse repenti. On nous a mis dans la confidence de ce détail intime et bien athénien de sa vie. Mais rien n’est intime de ce qui a touché — de près ou de loin — à Mme Sarah Bernhardt. Sa maison est de verre, comme celle que rêvait Socrate, et tout le monde y peut regarder. On dirait aussi que ceux qui en sont partis gardent, autour d’eux, une sorte de lumière vive qui perce les retraites les mieux cachées et les fait reconnaître, même dans les nuits les plus profondes. Donc, M. Richepin est revenu à la raison, au calme de la vie, à la vérité des affections bénies. Que va-t-il faire de cela aujourd’hui ?</p>
+  <p style="txt_Normal">***</p>
+  <p style="txt_Normal">En dehors du cabotinisme dont il s’est plu à s’entourer, j’ai la plus grande estime pour le talent de M. Richepin. C’est vraiment un poète, d’un souffle superbe, et dont le lyrisme amer escalada souvent les cimes inexplorées, trop hautes pour les poumons malades de la plupart des rimailleurs parnassiens. Son premier livre fut <hi style="typo_Italique" rend="italic">La Chanson des gueux</hi>, qui restera dans notre littérature, à une place meilleure que les {17} satires de Mathurin Régnier. La <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> nous donna un art nouveau, des rythmes nouveaux, une poésie magnifique et canaille où l’âme de Lamartine transparaissait sur des lèvres crispées de voyou. Il fit <hi style="typo_Italique" rend="italic">Les Caresses</hi>, ces vers d’une forme presque parfaite ; <hi style="typo_Italique" rend="italic">La Glu</hi>, si vibrante, si étonnante par les remuements de ses mots. Il y avait donc là de réelles promesses de gloire car, parmi les jeunes gens, aucun n’était mieux armé de bonheur et de talent que M. Richepin, et l’on aurait pu croire que, l’âge venant, les petites vanités, les petits ridicules dont il enveloppait sa personne, cette sorte de cynisme retentissant et poseur qu’il donnait à ses allures disparaîtraient tout à fait… C’est alors qu’il connut Mme Sarah Bernhardt et qu’il fut, par elle, affiché à la face de Paris, comme son poète aimé. Ces deux cabotinismes s’exaspérèrent l’un par l’autre, et ils en vinrent aux plus sombres folies. Il fallait que cela fût bien avéré que Mme Sarah Bernhardt avait mis sa griffe sur ce cerveau, et fait un jouet de cette pensée qu’on disait ardente et mâle. Richepin, barbouillé de fard, couvert de paillons, s’étala sur la scène. Le poète sombrait dans le comédien. Lui, le chanteur des grands ciels, qui dorent les guenilles des mendiants et réjouissent le dos maigre des gueux, lui, le chanteur des mers vastes qui hâlent le visage et bercent la pauvreté des matelots, il n’eut pour horizon que des toiles de fond aux cieux déteints, aux mers qui s’écaillent, et il ne vit plus que les {18} becs de gaz des herses à la place des étoiles dont ses yeux étaient pleins.</p>
+  <p style="txt_Normal">Il ne me déplaît pas qu’un homme se mette au-dessus des routines, des préjugés, des lois même, qu’il entre hardiment, les poings tendus, dans la révolte humaine, douloureux et sincère, qu’il crie à Dieu ses souffrances et ses doutes. Alfred de Musset l’a fait : mais, chez Alfred de Musset, ses malédictions sont pleines d’amour, ses blasphèmes pleins de croyances ; son orgueil, qui n’est que le cri momentané de l’âme inquiète et blessée, s’abat devant la toute-puissance de Dieu. Mais Jean Richepin, il continue avec Dieu la bonne farce qu’il a commencée envers les hommes, et il se croit obligé de se montrer à lui, comme il s’est montré à eux, en habit de comédien. Ses Blasphèmes sont la continuation de Nana-Sahib. Il prend Dieu pour un bourgeois qui a payé sa place au théâtre et il veut l’étonner. Il n’étonne personne, car ses Blasphèmes manquent de bravoure. Ils n’ont même pas cette crânerie malsaine de l’homme qui se dégrade devant des hommes, s’expose volontairement aux sifflets et aux pommes cuites. M. Richepin savait bien que Dieu ne le sifflerait pas.</p>
+  <p style="txt_Normal">Insulter Dieu en ce temps, où le blasphème est partout étalé, où il émarge au budget, où il trône en habits officiels sur les bancs du gouvernement, où il est devenu le credo des ministres et la religion des foules, où on le voit, ricanant la bouche tordue, sur les affiches, au {19} coin de toutes les rues, ne voilà-t-il pas un beau courage et une belle originalité. Insulter Dieu quand on le chasse des hôpitaux, des écoles, des armées, quand on le traque en tous lieux comme un ennemi, et qu’on n’ose plus lui donner nulle part un asile, comme à un maudit : mais c’est vous rabaisser, vous, un indépendant, au niveau des courtisans, de ces briseurs d’autels et de ces détrousseurs de temples ; c’est tomber, vous, un poète, dans la tourbe agenouillée des Belmontet qui, sous l’Empire, chantaient le 2 décembre et attendaient la croix au 15 août, pour prix de leur cantate. Ce qui eût été brave, ce qui n’eût point été banal, c’eût été de le défendre, de recueillir au pied de ses calvaires, son sang qui coule toujours, non point pour le jeter à la face du ciel, comme un jet d’immonde salive, mais pour le répandre sur l’humanité, comme une rosée d’espérance et de consolation.</p>
+  <p style="txt_Normal">***</p>
+  <p style="txt_Normal">M. Richepin, aujourd’hui, a payé largement sa dette à la fantaisie. Il va oublier et faire oublier, je l’espère pour lui, pour ses amis, pour la littérature, ses outrances et ses folies dans les joies retrouvées du ménage. Jouet entre les mains d’une femme, laquelle était elle-même un jouet entre les mains de Paris, il n’a pas été brisé. Il est sorti victorieux des mains de la {20} femme, mais la femme n’est pas sortie des mains de Paris. À qui le jouet maintenant ? Il n’en manque point dans la boutique à treize sous de la littérature : poètes blonds et crottés, comédiens à la face ridée, polichinelles et pantins. Allons, les ratés, les impuissants, les ventres creux ! Allons, les joujoux, allons les bijoux ! À qui le jouet, le nouveau jouet, le joli jouet de l’année ?</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

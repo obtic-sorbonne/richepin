@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-09-30</term>
+        <term type="title">A M. Jean Richepin – Dernière lettre du père Hyacinthe à l’auteur des « Blasphèmes</term>
+        <term type="author">Hyacinthe Loyson</term>
+        <term type="publisher">Le Matin</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Hyacinthe Loyson, « A M. Jean Richepin – Dernière lettre du père Hyacinthe à l’auteur des « Blasphèmes », <hi style="typo_Italique" rend="italic">Le Matin</hi>, 30 septembre 1884, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Au rédacteur du <hi style="typo_Italique" rend="italic">Matin</hi>,</p>
+          <p style="txt_Normal">Neuilly, 29 septembre</p>
+          <p style="txt_Normal">M<hi style="typo_SC" rend="small-caps">onsieur</hi>, – Ma lettre à M. Richepin, quand je la lui écrivains après avoir lu une seule pièce de son livre, la plus cynique et la plus odieuse, il est vrai, était un cri d’irrésistible indignation. Cette lettre a reçu depuis une publicité pour laquelle elle n’était pas faite, mais que je ne regrette point, bien qu’elle m’ait attiré, de la presse irreligieuse ou légère, un débordement d’outrages adressés à ma famille et à mon Eglise autant qu’à ma personne.</p>
+          <p style="txt_Normal">Les journaux du boudoir et de la sacristie, qui prennent sous leur haut patronnage le célibat et l’adultère, en commun, me dénient le droit de parler contre l’immoralité. Comme si, en refusant d’enseigner l’infaillibilité du pape, que je ne crois point, et en réclamant mon droit à la vie de famille, que la superstition et l’arbitraire voudraient m’interdire, et que le pape reconnaît aux prêtres orientaux – ce sont les deux seuls crimes que l’on ait à me reprocher – je n’avais pas acquis des droits nouveaux au respect de ceux qui défendent, autrement que du bout des lèvres, l’absolue sincérité de la conscience humaine et l’absolue sainteté du mariage chrétien.</p>
+          <p style="txt_Normal">Quant aux feuilles qui semblent avoir pris à tâche de rendre la République odieuse, en l’identifiant avec l’impiété la plus grossière, elles s’étonnent que je puisse croire à l’âme et à Dieu, puisque je ne crois pas à la Salette et à Lourdes ; elles se raillent de moi, avec une gaieté plus bruyante que spirituelle, en me désignant comme le créateur et le pontife d’une religion nouvelle, religion qui pourtant s’appelle le vieux catholicisme, parce qu’elle n’a d’autres credos et d’autres rites que ceux de l’ancienne Eglise chrétienne, et qui est, à ce titre, officiellement reconnue par l’Etat en Suisse comme en Allemagne.</p>
+          <p style="txt_Normal">De telles critiques ne sauraient m’émouvoir. Mais ce que je tiens à repousser comme une calomnie, fruit de l’irréflexion ou de la perfidie, c’est le reproche que l’on m’adresse d’avoir dénoncé M. Richepin aux sévérités de la justice. </p>
+          <p style="txt_Normal">L’intolérance et la dénonciation n’ont jamais été dans mes habitudes, ni dans mon caractère, et il suffit de lire ma lettre avec quelque attention pour comprendre que la personne de M. richepin n’est nullement en cause, mais seulement son livre. J’ai dit après avoir lu une page de ce livre, et je répète, <hi style="typo_Italique" rend="italic">après l’avoir lu tout entier</hi>, que malgré son incontestable talent, et à cause de ce talent lui-même, il constitue un outrage des plus formels et des plus violents à la morale publique, et qu’à ce titre, il relève, non de la critique, mais des tribunaux, ou mieux encore de la pathologie. Il sera l’un des documents à consulter pour une étude qui s’écrira un jour sous ce titre : <hi style="typo_Italique" rend="italic">La Névrose anti-religieuse.</hi></p>
+          <p style="txt_Normal">Libre, du reste, à M. Richepin – puisqu’il faut le citer tout en l’adoucissant – libre à M. Richepin de se donner pour « <hi style="typo_Italique" rend="italic">un spermatozoïde</hi> » égaré à travers les amours vagues « d’une succube » et « d’un touranien ! » Mais quand, du haut d’une telle noblesse, dont il paraît très fier, et dans le calcul ou dans la passion d’une éloquence brutale, il insulte à ces « pâles aryas », créateurs des dieux et de la morale, quand il menace « de son poing » ce qu’ils ont de plus cher et de plus sacré, c’est le droit du dernier d’entre eux de relever son insolent défi, au nom de la France et du bon sens déshonorés par ce fils d’Attila. Point n’est besoin, pour cela, d’être pape, inquisiteur ou célibataire : il suffit d’être un homme et d’être un patriote. </p>
+          <p style="txt_Normal">Je vous serai reconnaissant, monsieur, si vous voulez bien publier cette lettre dans votre prochain numéro, et je vous prie de recevoir l’assurance de ma considération distinguée.</p>
+          <p style="txt_Normal">HYACINTHE LOYSON,</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Prêtre catholique.</hi>
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-02-06</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">Maurice Guillemot</term>
+        <term type="publisher">L’Opinion nationale</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Guillemot, « Jean Richepin », <hi style="typo_Italique" rend="italic">L’Opinion nationale</hi>, 6
+                            février 1883, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Je passe sur le « Révérend père Calixte, publié en
+                            feuilleton dans la « Petite république française » sur « les morts
+                            bizarres », recueil de nouvelles fantastiques, sur « Madame André » ou
+                            histoire d’un « collage » (ô Paul Alexis !) et j’arrive de suite à la «
+                            Glu » livre avec lequel Jean Richepin s’affirme. Je trouve dans un
+                            cahier de notes anciennes quelques lignes écrites immédiatisent après
+                            une première lecture sous l’impression encore toute chaude et toute,
+                            fiévreuse de l’effet produit : « Roman d’une simplicité tragique qui
+                            fait songer aux pièces de théâtre grec: intrigue nue et dramatique,
+                            style osé, violent, âcre la narration brusque en phrases courtes,
+                            hachées, scandées avec intention , fait image : on songe aux
+                            fantastiques compositions de Goya, aux hallucinations étranges
+                            d’Hogarth; c'est âpre et sauvage comme le paysage qui sert de décor
+                            comme la tempête qui mugit sur la falaise, comme les flots qui rien
+                            cents briser sur les rochers du bord. »</p>
+          <p style="txt_Normal">« La Glu » laisse une impression de cauchemar. « C’est
+                            ce que j’ai voulu lu faire» me disait l’acteur à qui je faisais part de
+                            ce que j’avais éprouvé : ce personnage de la mère, sacrifié dans «
+                            Madame André », le premier roman, mais exalté ici, grandit démesurément
+                            à la réflexion : cette pauvre vieille paysannerie Marie-des-Anges,
+                            courant affolée dans les rochers en clamant lamentablement des appels
+                            désespérés à son fils qui l’abandonne possédé qu’il est par « la Glu »,
+                            semble avec ses cheveux défaits, ses mèches grises cinglant sa figure
+                            couturée de rides, sillonnée de pleurs, quelque personnage de ballade
+                            bretonne que le voyageur attardé dans la lande croit distinguer dans les
+                            vapeurs grises s’élevant des marais ; c’est la nature dans toute sa
+                            sauvagerie, comme la Glu c’est la modernité dans toute sa hideur
+                            raffinée ; cette Nana effrayante de puissance est comme une pieuvre
+                            engluant tout ce qu’elle touche, retenant collé à son corps tout ce que
+                            ses tentacules peuvent atteindre, c’est la chair, rien que la chair,
+                            avec la griserie de ses parfums capiteux, le relent de ses voluptés
+                            secrètes ; la femme, arrivée à ce point confine au monstre et il est
+                            juste qu’elle disparaisse, frappée par un coup de hache vengeur.</p>
+          <p style="txt_Normal">Si l’on ne tient compte d’une piécette faite avec A.
+                            Gill, le pauvre grand artiste interné, et qui a été jouée par l’auteur
+                            lui-même au théâtre de la Tour-d’Auvergne, jadis, c’est par « la Glu »
+                            qu’il a tirée du roman dont nous venons de parler que Richepin va
+                            affronter la scène pour la première fois et nous pouvons prédire que la
+                            foule sera violemment remuée, impressionnée, brusquée même par ce jeune
+                            auteur dramatique; l'analyse du drame est simple comme celle du roman ;
+                            l’amour maternel en lutte avec l’amour physique et passionnel, et le
+                            terrassant : j’ai appelé la Glu une Nana, le rapprochement d’ailleurs ne
+                            s’impose-t-il pas, la pièce de Jean Richepin se jouant là même ou celle
+                            de Zola retouchée par Busnach ou (vise versâ) a été applaudie.</p>
+          <p style="txt_Normal">Au reste, nous verrons sans doute l’auteur critiqué
+                            par lui-même, car il est journaliste, et ici un scrupule me prend à
+                            parler de ce poète faisant de la copie, comme il me déplairait dans un
+                            autre ordre d’idées de noter chez un peintre les travaux essentiellement
+                            productifs, du commerce; sauf les « petites chroniques du pavé » que
+                            leur auteur va réunir en volume et qui se rattachent comme généalogie
+                            littéraire aux si curieuses et si amusantes études de Rivat [<hi style="typo_Italique" rend="italic">sic</hi>] d’Anglemont, je ne
+                            veux rien dire de Jean Richepin journaliste, il n’est ni plus ni moins
+                            bon qu’un autre, supérieur seulement à certains par un style vigoureux
+                            et violent qui est la marque de sa personnalité; qu’il ne m’en veuille
+                            pas de paraître ainsi laisser de côté des quatre ou cinq cents lignes
+                            qu’il donne deux fois la semaine au « Gil Blas », je lui emprunterai à
+                            lui-même la justification de mon silence : n’est-ce pas dans « Madame
+                            André » qu’il a mis ces paroles sur les lèvres du spirituel et original
+                            Nargaud.</p>
+          <p style="txt_Normal">« ... Le journalisme, c’est le poison pour l’artiste.
+                            Tous ceux qui en ont bu, en sont morts, même les plus vaillants. Le
+                            journal est au livre ce que la glaise est au marbre : on s’y gâte la
+                            main dans la facilité d’un travail vulgaire. Étant forcé de parler quand
+                            même tous les jours et sur toutes choses, on prend l'habitude de parler
+                            pour ne rien dire. La poésie, l’art, c'est une autre paire de manches
+                            qu’un article broché sur commande à tant la ligne. On ne doit pas, on ne
+                            peut pas prendre l’hippogriffe à l’heure, comme un fiacre. Le poète et
+                            le journaliste, c’est le chanteur et l’avocat : tu vois d’ici la
+                            différence. L'un émet des notes, l’autre du bruit. L’aime entre eux est
+                            encore plus grand que cela : je n’en dis pas assez. Les journalistes et
+                            nous, deux races qui n’ont rien de commun. Nous, les gentils hommes de
+                            l’esprit, voilà ! eux, les bourgeois de la plume. Que dis-je ? les
+                            nègres de la copie. Ils disent qu’ils font de la littérature ; ce n’est
+                            pas vrai. Ils en vendent au détail et d’occasion, et frelatée. Ils ne
+                            l’aiment pas. Ils ne la comprennent pas. Ils prétendent la vulgariser,
+                            oui, au vrai sens du mot, en la rendant vulgaire. Ils se vantent de la
+                            mettre à la portée de tout le monde. Quelle gloire ! c’est ce qu’on fait
+                            d’une femme quand on la prostitue ».</p>
+          <p style="txt_Normal">X X X </p>
+          <p style="txt_Normal">Jean Richepin a le travail facile, — trop facile
+                            parfois ; son écriture est épaisse, les lettres grosses, appuyées ;
+                            rappelant celles de Zola, avec cependant moins de lourdeur, moins de
+                            rectitude pesante : tandis que l’auteur de « Pot Bouille » va toujours
+                            d’un pas uniforme, ne traçant pas un mot plus viatique l’autre, avançant
+                            lentement et uniformément, celui de la « Glu » a des emballements
+                            brusques, des emportements fiévreux qui hachent et qui brouillent les
+                            manuscrits.</p>
+          <p style="txt_Normal">J’ai dit comment Jean Richepin écrivait dans le sens
+                            le plus terre à terre du mot, je voudrais maintenant montrer ce qu’il
+                            écrit ; comme les croquis que l’on met dans une étude sur un peintre ou
+                            un sculpteur, ne puis-je pas enchâsser ici à la fin de cet article, une
+                            pièce de vers, aussi fraîche et aussi gracieuse qu’une aquarelle de
+                            Heilbuth, qui me chantonne dans la mémoire et que j’écris sous la dictée
+                            du souvenir ; c’est, je crois, dans les « caresses ».</p>
+          <p style="txt_Normal">X X X</p>
+          <p style="txt_Normal">C’est le matin. À la fenêtre grande ouverte<lb/>Tu
+                            viens respirer l’air de la ramure verte,<lb/>Et tes yeux sont encore
+                            imprégnés de sommeil.<lb/>Aussi, pour les garder des baisers du soleil,<lb/>As-tu
+                            mis sur ta tête un grand chapeau de paille.<lb/>Quel chapeau
+                            merveilleux, étrange ! Une broussaille<lb/>De rubans clairs, de fleurs
+                            folles s’ébouriffant,<lb/>Un nimbe de féerie à ton minois d’enfant.<lb/>Pour
+                            goûter la fraîcheur du jour tu te recueilles.<lb/>Tous les petits
+                            oiseaux dans leurs maisons de feuilles</p>
+          <p style="txt_Normal"> <lb/>Redoublent de chansons et de cris éclatants<lb/>À
+                            voir s’épanouir en toi tout le printemps.<lb/>Moi j’admire, dans la
+                            fenêtre grande ouverte,<lb/>Le bouquet chaud que mêle à la ramure verte<lb/>Ton
+                            chapeau d’arc-en-ciel, jardin des sept couleurs,<lb/>Tout fleuri de
+                            rubans, tout rubanné de fleurs.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

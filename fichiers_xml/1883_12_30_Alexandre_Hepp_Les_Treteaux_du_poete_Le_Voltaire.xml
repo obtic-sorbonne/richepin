@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-12-30</term>
+        <term type="title">Les Tréteaux du poète</term>
+        <term type="author">Alexandre Hepp</term>
+        <term type="publisher">Le Voltaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Alexandre Hepp, « Les Tréteaux du
+                            poète », <hi style="typo_Italique" rend="italic">Le Voltaire</hi>, 30
+                            décembre 1883, p. 1.</head>
+          <p style="txt_Normal">Un des collaborateurs du <hi style="typo_Italique" rend="italic">Voltaire</hi> a donné hier son opinion sur l’étrange
+                            fantaisie de M. Richepin : c’est mieux qu’un coup de théâtre, ai-je lu
+                            avec stupéfaction, c’est un coup de maître.</p>
+          <p style="txt_Normal">Les opinions étant libres et les coudées franches dans
+                            ce journal, j’en profite.</p>
+          <p style="txt_Normal">Pour moi, je n’assiste pas sans chagrine humeur à
+                            cette pot-bouille de la Porte-Saint-Martin.</p>
+          <p style="txt_Normal">Richepin, dans cette maison, n’est plus le poète qui
+                            remet son œuvre, la livre en toute fierté et disparaît tandis qu’elle
+                            vit son destin : il est dans la coulisse, suivant la robe de son
+                            interprète, soumis, — associé.</p>
+          <p style="txt_Normal">Il apporte à cette exploitation, ses vers en capital,
+                            et sur un sourire de la patronne, il culbute pour sauver la caisse.</p>
+          <p style="txt_Normal">Elle a dernièrement traîné l’homme à sa suite dans une
+                            aventure histrionnique ; elle s’en est parée, elle l’a touché de sa
+                            folie,— et maintenant voici qu’elle fait du poète que nous aimions, le
+                            cabot qui grimace.</p>
+          <p style="txt_Normal">Lui, il ne sait plus ! indépendant et fort, il tombe
+                            dans le lamentable énervement ; il est pris à la glu, et <hi style="typo_Italique" rend="italic">la Glu</hi> le laissera là
+                            quelque jour, sec d’os et de pensée I</p>
+          <p style="txt_Normal">Sa jeunesse et son inspiration aboutissent à la boîte
+                            à grime ; il est encaqué dans une loge et s’étouffe sous les oripeaux,
+                            lui qui chantait tout ce qui est le ciel ouvert !</p>
+          <p style="txt_Normal">Ali ! il s’agit bien maintenant de plein soleil, de
+                            mouron pour les petits oiseaux, de gueux qui frissonnent : le régisseur
+                            crie : « Le deux commence ! » et Djamma, avant qu’il entre en scène, dit
+                            au poète près de s’émouvoir à sa propre œuvre :</p>
+          <p style="txt_Normal">— Surtout, bêta, ne va pas croire que c’est arrivé !</p>
+          <p style="txt_Normal">Qu’on demande aux colonnes Morris si le poète compte
+                            encore pour quelque chose I</p>
+          <p style="txt_Normal">En vedette, en grosses lettres, elles portent ces noms
+                            d’acteurs : Sarah Bernhardt et Jean Richepin ; plus bas, sous le titre,
+                            le nom de l'auteur, un Jean Richepin tout petit, honteux, annihilé.</p>
+          <p style="txt_Normal">Allons ! c’est toi qui as rêvé cette œuvre, qui l’as
+                            forgée, qui t’es élevé avec elle ? disparais gendelettre !</p>
+          <p style="txt_Normal">Tu nous as montré l’âme du poète, — sors donc ta tête,
+                            et tes bras et tes cuisses, cela sera mieux ; à cette condition seule tu
+                            auras droit au tire l’œil !</p>
+          <p style="txt_Normal">Elle t’a dit : Tu vois ce que vaut et rapporte une
+                            œuvre, ça nous met tous dedans ; lâche donc cette obsession stupide, en
+                            avant la parade ! Et le poète inconscient s’est affublé, et au lieu de
+                            chercher encore et de découvrir la rime merveilleuse, il a pris la patte
+                            de lièvre !</p>
+          <p style="txt_Normal">En vain, autour de lui, l’étourdit-on avec l’histoire,
+                            digne de Shakespeare et de Molière/ Il apparaît à cette heure comme le
+                            déserteur de l’art grand et pur.</p>
+          <p style="txt_Normal">Ce mâle s’est allongé sur les coussins de Nana-Sahib
+                            et de Nana-Sarah, et il y a perdu de sa crâne mine, de sa puissance, de
+                            sa dignité.</p>
+          <p style="txt_Normal">Oui, nous avions tous tenu ce concert, chanté qu’elle
+                            rendait service à l’Art, et qu’elle sauvait les poètes. Ah ! elle en
+                            fait de belles exécutions !</p>
+          <p style="txt_Normal">Pour plaire à Djamma, mais ce poète aujourd’hui
+                            couperait sa poésie en petits morceaux de prose !</p>
+          <p style="txt_Normal">Lui qui aurait pu avoir le superbe rôle du dédaigné et
+                            de l’incompris, lui que ses vers plaçaient plus haut que ce public qui
+                            s’y ennuyait, il a capitulé, il s’est servi en hors-d’œuvre, il s’est
+                            laissé montrer...</p>
+          <p style="txt_Normal">Djamma le produit à la foule, elle le tient par la
+                            patte, — dresseuse de poètes savants.</p>
+          <p style="txt_Normal">Et il est docile, et lui qui a pensé, il répète la
+                            leçon, — perroquet de son génie !</p>
+          <p style="txt_Normal">Dans cette déchéance ce qui me blesse et m’irrite,
+                            c’est le succès exorbitant. Paris court à la Porte-Saint-Martin, Paris,
+                            qui donne dans tous les cabotainages. Personne ne s’est donc trouve
+                            parmi les amis du poète pour le tirer brutalement par la manche et
+                            l’enlever à l’attention paternelle du souffleur ? Personne dans le
+                            public ne s’est rencontré pour siffler ce dévoyé et le remettre ainsi
+                            dans son chemin !</p>
+          <p style="txt_Normal">Le sifflet aurait été généreux, — et il aurait relevé
+                            ce temps. Il serait venu là comme un avertissement, comme les justes
+                            représailles du bon sens et de la pudeur.</p>
+          <p style="txt_Normal">Si quelque sifflet s’était produit le premier soir,
+                            Richepin n’en serait pas à doubler aujourd’hui M. Marais, à qui il
+                            commandait hier de toute sa hauteur d’inspiré !</p>
+          <p style="txt_Normal">Mais non, on s’est ébaubi et l’aveuglement et la
+                            bêtise du grand Paris ont laissé cet homme tranquillement se jeter à la
+                            mer.</p>
+          <p style="txt_Normal">Ils ont accouru, les bons petits pour cette noyade, et
+                            le poète, un nom au début du spectacle, n’était plus à la fin, qu’une
+                            curiosité. On l’encourage dans cette voie, on lui sert l’épithète avec
+                            luxe, — la rampe seule est glorieuse.</p>
+          <p style="txt_Normal">Pourquoi Richepin a-t-il pâli sur sa table ? Un peu de
+                            rouge sur les pommettes lui assure plus de succès que ses veilles
+                            laborieuses.</p>
+          <p style="txt_Normal">Il a tapé dans le mille du cabotinage, — et c’est le
+                            cabotin, depuis quatre jours, qu’on crie à la porte et qu’on acclame.</p>
+          <p style="txt_Normal">En une heure l’acteur Richepin a empoigné la vogue, —
+                            il peut être satisfait ; les directeurs qui lui refusaient ses drames
+                            vont lui offrir d’interpréter les drames des autres.</p>
+          <p style="txt_Normal">De quelle allure il doit arpenter les coulisses de son
+                            théâtre !</p>
+          <p style="txt_Normal">Hier auteur tombé, de qui le menton violet s’écarte,
+                            dédaigneux ; aujourd’hui étoile qui fait recette et qui assure aux
+                            ouvreuses de longs pourboires !</p>
+          <p style="txt_Normal">Richepin est roi des planches, rajah de l’avenue du
+                            Villiers, et, qui sait, le futur Frédérick ?</p>
+          <p style="txt_Normal">Combien pourtant il comptait plus à cette époque
+                            lointaine déjà, où Mounet-Sully disait sur la tombe du grand artiste ces
+                            vers de notre Richepin naissant : <hi style="typo_Italique" rend="italic">Tu ne nous connais pas, mais nous te connaissons !</hi>
+                            Allons ! rappelle-toi ce temps-là, ce temps où lu portais dans ton cœur
+                            la chanson des gueux, où tu rôdais avec ton Ponchon et ton Bouchor sous
+                            les marronniers du Luxembourg, où tu étais nôtre, — où tu étais toi !</p>
+          <p style="txt_Normal">Mon cher Richepin, lâchez-nous cette baraque, ce fard,
+                            ces accessoires, ces peluches, cette vedette : vous avez parbleu bien
+                            droit à une autre vedette que celle-là !</p>
+          <p style="txt_Normal">Vous valez mieux que cette fin, vous êtes au-dessus de
+                            cette débandade; retirez-vous des pitreries de ce quart de siècle — le
+                            siècle de Sarah !</p>
+          <p style="txt_Normal">Les cercueils de I’Ensorcelée c’était bien ; les
+                            excentricités, c’était permis. Je ne veux pas refaire le procès de son
+                            existence bizarre tout au long, on le sait de trop...</p>
+          <p style="txt_Normal">Mais, cette fois, j’ai le droit de crier haut : car ce
+                            n’est plus un indifférent, un inutile qu’elle agrippe, c’est un poète, —
+                            un avenir, qu’elle nous prend et qu’elle perd...</p>
+          <p style="txt_Normal">Alexandre Hepp</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

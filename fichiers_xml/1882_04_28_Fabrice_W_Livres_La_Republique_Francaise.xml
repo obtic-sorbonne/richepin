@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1882</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1882-04-28</term>
+        <term type="title">Livres</term>
+        <term type="author">Fabrice W.</term>
+        <term type="publisher">La République Française</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-20">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Fabrice W., « Livres », <hi style="typo_Italique" rend="italic">La République Française</hi>, 28 avril 1882, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Quatre petits romans</hi>, par Jean Richepin, (1 v. Maurice Dreyfus)</p>
+          <p style="txt_Normal">Petits romans, nouvelles, comme on voudra les qualifier, ces quatre récits n’avaient pas besoin, pour se faire lire, ou plutôt relire, de la singulière <hi style="typo_Italique" rend="italic">Préface</hi> au ton de bravache romantique, dont M. Richepin a eu la fantaisie de les faire précéder. Là où se montrent l’énergie et l’originalité de l’auteur des <hi style="typo_Italique" rend="italic">Caresses</hi>, nous savons fort bien les voir, et quand, dans une courte histoire comme celle de sœur <hi style="typo_Italique" rend="italic">Doctrouvé</hi>, qu’il sous-intitule <hi style="typo_Italique" rend="italic">roman chrétien</hi>, nous regrettons qu’il n’ait pas mis plus de violence, plus de modernité pour nous peindre les souffrances, les remords d’une carmélite sans vocation, victime tour à tour des orgueils, des hypocrisies et des cupidités d’une certaine classe ; ce ne sont pas les allures de <hi style="typo_Italique" rend="italic">Ma Préface</hi> qui nous feront changer d’avis. Dans les <hi style="typo_Italique" rend="italic">Débuts de César Borgia</hi>, à la bonne heure ! Coloris, mouvement, drame, ont toute la puissance demandée. Il est vrai que le sujet prêtait considérablement. N’importe ; il fallait, comme on dit, de la poigne pour peindre les intimités de famille du pape Alexandre VI. Aucun excès d’expression ne peut ici être incriminée, l’histoire ayant signé toutes ces horreurs.</p>
+          <p style="txt_Normal">Bien équilibrées de style et d’intérêt sont les deux autres nouvelles : <hi style="typo_Italique" rend="italic">Monsieur Destrémeaux</hi> et <hi style="typo_Italique" rend="italic">Une Histoire de l’autre monde</hi>, extraites de volumes précédemment parus. </p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

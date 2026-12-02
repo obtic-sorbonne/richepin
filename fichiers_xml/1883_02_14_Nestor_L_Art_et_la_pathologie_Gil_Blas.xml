@@ -1,0 +1,201 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-02-14</term>
+        <term type="title">L’Art et la pathologie</term>
+        <term type="author">Nestor</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Nestor, « L’Art et la pathologie », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 14 février 1883,
+                            p. 1. </head>
+          <p style="txt_Normal">A Monsieur J. Richepin</p>
+          <p style="txt_Normal"><lb/>Moi, qui ne suis pas un « soireux », comme dit
+                            M. E. Bergerat en ses colères ingénues, et qui me donne le loisir de
+                            voir et de revoir une comédie ou un drame avant de m'en faire une idée
+                            définitive, je suis retourné à votre <hi style="typo_Italique" rend="italic">Glu</hi>. Je l'ai revue bien tranquillement, assis
+                            dans un bon fauteuil, entre deux bourgeois innocents, entouré d'un
+                            public sans nervosité, sans parti-pris, sans malices. Rien ne m'a
+                            distrait, ni les bons mots des reporters, ni les aphorismes des
+                            critiques graves, colportés dans les corridors, ni les minois connus et
+                            les chapeaux toujours grandissants des belles dames qui, n'ayant plus
+                            d'illusions sur les premières de l'amour, se rattrapent sur les
+                            premières de la comédie.</p>
+          <p style="txt_Normal">Je ne vous dirai pas que vous avez fait un
+                            chef-d'œuvre. Vous avez assez d'esprit et de talent pour n'avoir déjà
+                            plus de vanité. Mais vous avez, à coup sûr, fait une œuvre, et c'est
+                            bien joli pour le temps qui court !</p>
+          <p style="txt_Normal">Aussi, c'est à vous que je m'adresse, dans ce journal
+                            où je reviens parler d'art et de littérature, comme en un de ces rares
+                            salons où l'on peut encore, sans ridicule, se passionner pour autre
+                            chose que le projet Floquet ou la combinaison Wilson, et c'est à vous
+                            que je crie de prendre garde et de ne pas tomber dans l'erreur commune à
+                            une bonne moitié de notre jeune génération lettrée.</p>
+          <p style="txt_Normal">Cette erreur, c'est de croire que la physiologie peut
+                            se substituer à l'art, du moins qu'elle peut en faire son esclave et que
+                            le romancier ou le dramaturge ont assez fait quand ils ont mis en beau
+                            style ou en tableaux pittoresques l'observation d'un cas médical. Il
+                            faut absolument que vous ou les rares qui, avec vous, ont reçu du ciel
+                            —comme disait Boileau, qui se montrait là aussi observateur que nos
+                            micrographes — il faut que vous échappiez à la littérature de carabin.</p>
+          <p style="txt_Normal">Savez-vous bien que si votre drame n'était pas très
+                            amusant, par le pittoresque, s'il n'avait pas la saveur exquise d'un
+                            album de croquis marins, brossés de main d'artiste, il serait, dirait la
+                            Palice, presque ennuyeux, par cela seul que vous avez laissé prendre un
+                            pan de votre blouse de<lb/>voyageur dans l'engrenage de nos prétendus
+                            savants ? Vous avez cru, vous aussi, ou vous avez laissé croire que la
+                            peinture d'un tempérament pouvait suppléer à l'étude d'un caractère.
+                            Cette confession est la plaie de l'art moderne. Le tempérament, que les
+                            siècles classiques n'ignoraient pas tant qu'on veut le dire, n'est qu'un
+                            des éléments d'un personnage. La liberté humaine, servie par mille
+                            influences occasionnelles, par les milieux sans cesse déplacés au hasard
+                            de la vie, est en réaction et en lutte constante contre le tempérament.
+                            Cette lutte, c'est la vie, c'est l'art ! Quand elle n'existe plus, le
+                            personnage n'est plus qu'un mort-vivant, une épave, une dépouille, une
+                            forme vaine.</p>
+          <p style="txt_Normal">Ce n'est plus, grand peintre de mer que vous êtes, la
+                            barque qui ouvre sa voile, tâche d'aller où elle doit aborder, lutte
+                            contre le flot et s'en sert, louvoie, triomphe ou s'engloutit, ne
+                            s'abandonnant jamais et, même dans l'ouragan, ayant son pilote noyé sous
+                            les embruns, mais l'œil aux étoiles ; c'est la coque, démâtée, laquelle
+                            en l'air, qui se laisse bêtement rouler par le flot. Quand le vieux
+                            Salluste, ce coquin de génie, que vous lisez en latin, savourant une
+                            langue puissante comme notre langue du seizième, dit, au début de son
+                            livre, que « l'homme est un corps et une âme », il nous donne une leçon
+                            de littérature. Traduisez « un tempérament et une volonté » et vous
+                            aurez une formule supérieure à celle de nos cliniciens de lettres. Car
+                            elle a un terme de plus, et vous n'êtes pas des nigauds qui pensent que
+                            les choses simples sont les plus parfaites.</p>
+          <p style="txt_Normal">Votre Glu est trop simple. Ce n'est pas une femme.
+                            C'est un vibrion, un estomac dans un tube ; avec une ouverture à chaque
+                            bout. Artiste jusqu'au bout des ongles, vous avez dissimulé, à force
+                            d'enjolivements, la pauvreté de cette conception médicale. Mais vous
+                            n'avez pu réussir à faire une amoureuse d'une nymphomane. Vous nous
+                            montrez la rivière qui déborde, un torrent d'hystérie, de mensonge, de
+                            perversité, de méchancetés qui vont jusqu'à la folie : mais quelle pluie
+                            a gonflé ce torrent ? mais de quelles larmes est-il fait ? mais quels
+                            obstacles ont arrêté et précipité tour à tour sa fureur ? Quel vent
+                            d'orage a rebroussé son cours ? Vous nous montrez l'effet, vous négligez
+                            la cause. Voilà le monstre ; Mais l'art et la science elle-même ne se
+                            contentent pas de le regarder. Le physiologiste remonte aux origines, et
+                            le poète est fait pour déchiffrer l'énigme des sphinx.</p>
+          <p style="txt_Normal">Vous pensez bien que je ne suis pas assez sot pour
+                            nier l'intervention de la science dans l'art. J'ignore ce que c'est que
+                            d'être « idéaliste », et je n'ambitionne pas la gloire de mériter, comme
+                            ce bon M. Louis Enault, le sobriquet de « la dernière guitare ! » Entre
+                            nous, quand je médis des carabins, je médis de moi-même, car j'ai été de
+                            la partie. Mais c'est justement parce que j'entends quelque chose à ces
+                            matières, que je m'inquiète d'une tendance qui ferait de M. Charcot
+                            l'Apollon définitif de notre Parnasse. Si nous n'y prenons pas garde,
+                            notre littérature ressemblera bientôt à un cahier d'observations, et,
+                            comme il arrive toujours quand les incompétents s'en mêlent, à un cahier
+                            d'observations mal faites. Si le travail n'était pas trop ardu pour être
+                            fait ici, où nous causons sans prétention à professer, je m'amuserais à
+                            prendre l'œuvre des naturalistes, et à relever les erreurs amusantes
+                            qu'elle contient ! Ceux qui ont du talent, malgré eux, échappent sans
+                            cesse à la vérité scientifique, qui n'est qu'une partie de la vérité
+                            dans l'art. Leurs malades ne sont même pas de vrais malades : leur
+                            fatalité héréditaire subit d'étonnants accrocs. Laissons donc les
+                            malades, et regardons les bien portants ! Laissons l'hôpital, et
+                            peignons la vie. Elle embrasse tout, et le tempérament et la volonté, et
+                            les maladies et les passions. Regardons le monde comme l'ont regardé les
+                            grands artistes, sans lunette, sans microscope, sans télescope. Il faut
+                            des mois, au laboratoire ou à l'observatoire, pour savoir se servir de
+                            ces instruments. Maladroitement employés, ils troublent toutes choses,
+                            sans compter qu'avec le verre grossissant, on regarde parfois le détail
+                            misérable ; et le détail exagéré, c'est le tableau perdu.</p>
+          <p style="txt_Normal">Vous le savez, vous, dont la plume est un pinceau.
+                            L'observation spécialisée du pathologiste remplaçant l'observation
+                            généralisée du philosophe, nous irions tout droit, en un rien de temps,
+                            à un art tout particulier dont quelques échantillons paraissent ici et
+                            là à la vitrine des libraires, et qui consiste tout simplement à
+                            raconter au monde des cochonneries sur un mode triste. C'était, au temps
+                            où j'étais carabin, une récréation de nos salles de garde d'improviser
+                            des fantaisies médico-littéraires : la fièvre typhoïde, sonnet, ou les
+                            vaso-moteurs, rondeau. Charges inoffensives de rapins du scalpel. Ces
+                            charges sont aujourd'hui prises au sérieux. On nous donne un volume de
+                            quatre cents pages, qui s'appelle je ne sais comment ou que je ne veux
+                            pas citer, pour nous ra conter l'existence d'un monsieur qui a de
+                            fâcheuses habitudes, auxquelles il sacrifie dans la solitude avec une
+                            monotonie regrettable. Encore, étant donné qu'on surmonte la répugnance
+                            que cause un tel sujet, si les raisons de cette dégradation physique et
+                            morale nous étaient dites, le livre pourrait trouver son utilité ou sa
+                            raison d'être. Mais non. Le fait est présenté dans sa nudité brutale ;
+                            l'homme est un simple dément. Comment voulez-vous qu'on trouve quelque
+                            intérêt à une observation pathologique, qui n'a d'ailleurs ni la
+                            précision ni l'austérité de la science ? Dans ces bas-fonds du
+                            naturalisme, — et il va de soi que je ne songe ici à aucun des maîtres
+                            qui ont touché à cette école, et restent des artistes dignes de respect,
+                            — dans cette littérature érotique sous un masque de science, je flaire à
+                            la fois mystification et spéculation. La spéculation est sûre, ancienne
+                            déjà : tous les libraires vous diront que certains livres d'anatomie se
+                            vendent, pour les figures qu'ils contiennent, à de vieux et jeunes
+                            priapiques dont le vice bête est pour faire pleurer Vénus.</p>
+          <p style="txt_Normal">Quant à la mystification, elle est faite d'hypocrisie,
+                            ce qui me la fait haïr. Eh ! mes amis, il n'est pas défendu de raconter
+                            de joyeuses ou tendres histoires d'amour ! Les récits passionnés ne me
+                            font pas peur davantage. Je suis un peu païen dans les moelles, et
+                            n'entends pas que la vie soit une pénitence. Qu'on nous montre tant
+                            qu'on voudra Eros faisant des siennes, même en costume mythologique.
+                            S'il est un peu leste avec les nymphes complaisantes, je sais bien qu'un
+                            jour aussi il versera une larme sur Psyché enfuie. Mais qu'on nous sauve
+                            de l'horrible vision d'Eros malade, atteint d'une myélite, escorté de
+                            médecins et à qui on a été obligé d'attacher les mains derrière le dos !</p>
+          <p style="txt_Normal">NESTOR.</p>
+          <p style="txt_Normal"/>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-12-09</term>
+        <term type="title">Lettres parisiennes du dimanche</term>
+        <term type="author">M.</term>
+        <term type="publisher">La Gironde</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">M., « Lettres parisiennes du dimanche », <hi style="typo_Italique" rend="italic">La Gironde</hi>, 9 décembre 1884, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Que vous dirai-je du nouveau canard relatif à la folie de Jean Richepin ? Une longue fréquentation du boulevard m’a rendu fort circonspect en pareille matière. Il va sans dire que je n’ai pas un seul instant cru un traître mot de la fausse nouvelle qui montrait l’auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> errant, tête rasée, dans les solitudes sahariennes comme un marabout des Batignolles ; mais je me garderai bien de rien affirmer en ce qui concerne l’origine du canard. Peut-être M. Jean Richepin en rit-il à belles dents dans sa barbe non rasée. La publicité qui en résulte est énorme, en effet, et cent mille francs n’eussent pu suffire à la payer. Vienne maintenant un nouveau volume et il se trouvera tout naturellement lancé. </p>
+          <p style="txt_Normal">Je lisais hier soir un livre de M. Félicien Champsaur intitulé <hi style="typo_Italique" rend="italic">les Massages</hi>, qui vient de paraître chez Dentu ; il contient justement de curieuses notes sur M. Jean Richepin. J’y vois que ce dernier est né à Médéah en 1848. Son père, un médecin militaire, l’envoya aux lycées Napoléon et Charlemagne. Il étudia la médecine ; puis, tournant court, il entra à l’Ecole normale et en sortit au mois d’août 1870. Pendant la guerre il fut successivement rédacteur en chef de l’Est, à Besançon, et franc-tireur sous Bourbaki. Après Ia guerre il vint à Paris et traversa une période de profonde détresse, écrivaillant un peu çà et là, donnant des leçons mal payées<hi style="typo_Italique" rend="italic">. La Chanson des Gueux</hi> le fit connaître et le conduisit en prison à Sainte-Pélagie où il écrivit les <hi style="typo_Italique" rend="italic">Morts bizarres</hi>. Puis il voyagea, publia les <hi style="typo_Italique" rend="italic">Caresses</hi> et <hi style="typo_Italique" rend="italic">Madame André</hi>.</p>
+          <p style="txt_Normal">« Comme j’arrivais à Paris, dit M. Champsaur, je connus Richepin rue de La-Rochefoucauld chez un musicien impressionniste du nom de Cabaner. Je le vois encore aussi chez un marchand de vin, près du Jardin des Plantes, avec Paul Bourget. A quatre heures du matin, Richepin était arrivé chez lui de Montmartre, seulement vêtu d’une robe de chambre et d'une paire de pantoufles. Il me montrait à moi, collégien échappé, sur un bras assez musculeux, Ies morsures de sa maîtresse avec qui il s’était battu. (Plus tard, Surdon disait après une visite chez Sarah Bernhardt : « Ça sentait les coups ! ». Il était parti, il l’aurait tuée. J’admirais. C’était beau, la littérature ! » M. Félicien Champsaur confirme le fait des pérégrinations de Jean Richepin au milieu d’une troupe de bohémiens.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

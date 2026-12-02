@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1885-05-22</term>
+        <term type="title">Théâtres</term>
+        <term type="author">Jennius</term>
+        <term type="publisher">La Liberté</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jennius, « Théâtres », <hi style="typo_Italique" rend="italic">La Liberté</hi>, 22 mai 1885, p.4</head>
+          <p style="txt_Normal">Nous recevons la lettre suivante, répondant à celle que M. Pénavaire nous avait prié d’insérer ; ce qui, pour nos lecteurs, doit clore l’incident :</p>
+          <p style="txt_Normal">« 5 mai 1885. </p>
+          <p style="txt_Normal">» Monsieur, </p>
+          <p style="txt_Normal">» Je ne connais en aucune façon les livrets inédits sur lesquels M. Pénavaire a pu travailler. M. Pénavaire ne connaît ma comédie que d’après un titre faux et une analyse inexacte, publiés à mon insu dans les journaux. Dès lors, que signifie sa réclamation ? Que signifie, surtout, la malveillante insinuation dont il l’accompagne ? Il a fait Monseigneur Scapin. J’ai fait Monsieur Scapin. Nous nous sommes rencontrés sur un nom qui ne nous appartient ni à l’un ni à l’autre. Molière seul a le droit de crier au voleur, et je ne pense pas que M. Pénavaire soit le représentant et l’héritier de ce grand homme.</p>
+          <p style="txt_Normal">» Veuillez agréer, monsieur, l’assurance de mes sentiments les plus distingués.</p>
+          <p style="txt_Normal">» Jean Richepin. »</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

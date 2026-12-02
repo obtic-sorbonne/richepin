@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-02-05</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">Maurice Guillemot</term>
+        <term type="publisher">L’Opinion nationale</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Guillemot, « Jean Richepin », <hi style="typo_Italique" rend="italic">L’Opinion nationale</hi>, 5
+                            février 1883, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">C’est un mâle, un puissant : grand, fort, solidement
+                            musclé, bien campé, un cou de taureau ancré dans des épaules larges, une
+                            tête étrange par sa rudesse et son échevelé, les lèvres épaisses et
+                            sensuelles, le nez épaté aux ailes frémissantes, les yeux brillants sous
+                            l’arc violemment indiqué des sourcils, la barbe et les cheveux d’un noir
+                            de jais et tout embroussaillés, tel est l’auteur de la « Glu » ; je me
+                            le rappelle un de ces matins d’hiver, en sa maisonnette, là-bas, au bout
+                            de l’avenue de Villiers, vêtu d’une ample robe de chambre entièrement
+                            rouge avec des Doutons d’acier, il semblait une sorte d’Othello
+                            magnifique : on a fait des portraits de célébrités « en robe de chambre
+                            », lest bien comme cela que je désirerais portraiturer Jean Richepin, si
+                            au lieu d’une plume, mes doigts tenaient un pinceau .</p>
+          <p style="txt_Normal">Il est né à Médéah, le 4 février 1849.</p>
+          <p style="txt_Normal">Emile Zola a prétendu rattacher le poète de la
+                            « Chanson des Gueux » à celui des « Fleurs du mal » : ce dernier
+                            n’est-il pas trop amer, trop désillusionné, trop corrosif, pour être la
+                            source de cette poésie gauloise, au rire franc et large, aux grands yeux
+                            ouverts, au nez bourgeonnant, qui a le verre en main et la gaudriole aux
+                            lèvres ! S’il fallait trouver un ancêtre à Jean Richepin (je ne parle
+                            pas de Raoul Ponchon qui est un contemporain) je remonterais bien plus
+                            loin que Beaudelaire, j’irais jusqu’au bon maître François Villon.</p>
+          <p style="txt_Normal">Roi des poètes en guenilles comme il l’appelle dans
+                            une de ses ballades: la bohème de l’un en effet est presque celle de
+                            l’autre, c’est celle aussi de Rabelais, le bohème des franches lippues
+                            et des grandes beuveries : nous ne sommes plus au temps des buveurs
+                            dodu, au temps de cette misère déguisée de Murger où traîne encore un
+                            lambeau de larmoiement byronien, où la sentimentalité raffinée existe
+                            attendrissante avec des créatures sympathiques comme Musette et
+                            Francine, non, cette Muse-ci « c’est une brave et gaillarde fille qui
+                            parle gras et qui gueule même, échevelée, un peu ivre, haute en couleur,
+                            dépoli tiraillée au grand air, salissant ses cotes hardies et ses pieds
+                            délurés dans la glu noire de la boue des faubourgs ou dans l’or chaud
+                            des fumiers paysans ... » ; ni pâleur ni chlorose, pas de mouchoir taché
+                            de sang pas de lèvres violettes pas de poitrines maigres et blanchâtres
+                            secouées par la toux et les sanglots , pas de feuilles d’automne
+                            jonchant les gazons roussis , non , la vie, toujours la vie, rien que la
+                            vie, — frère ! il faut vivre</p>
+          <p style="txt_Normal">Nous sommes vivants et très vivants, morbleu !</p>
+          <p style="txt_Normal">Nous trouvons le vin bon et les femmes bien faites.</p>
+          <p style="txt_Normal">Et nous ne voulons pas mettre un crêpe au ciel bleu...</p>
+          <p style="txt_Normal">Ces vers sont extraits d’une pièce dont la censure a
+                            cru devoir retrancher certains passages qu’elle jugeait immoraux ;
+                            ceux-là et quelques autres ont valu à l’auteur un procès et une
+                            condamnation. De ce reproche d’immoralité qui l’a envoyé on prison,
+                            l’auteur s’est défendu ainsi ; « La gauloiserie, les choses désignées
+                            par leur nom, la bonne blanquette d’un style en manches de chemise, la
+                            gueule populacière des termes propres, n’ont jamais dépravé personne.
+                            Cela n’offre pas plus de dangers que le nu de la peinture et de la
+                            statuaire, lequel ne paraît sale, qu’aux chercheurs de saletés. Ce qui
+                            trouble l’imagination, ce qui éveille les curiosités malsaines, ce qui
+                            peut corrompre, ce n’est pas le marbre, c’est la feuille de vigne cette
+                            feuille de vigne qui accroche les regards, cette feuille de vigne qui
+                            rend honteux et obscène ce que la nature a fait sacré. Mon livre n’a
+                            point de feuille de vigne et je m’en flatte ! »</p>
+          <p style="txt_Normal">Ce livre est la « Chanson des Gueux. »</p>
+          <p style="txt_Normal">Il est difficile de donner une idée résumée de ce
+                            recueil de poésies qui n’est pas comme « les Caresses », le mémorial
+                            d’une passion fougueuse, le journal d’un amour puissant, tour à tour
+                            gracieux idyllique et fauve, ou comme « les Blasphèmes » (un livre qui
+                            va paraître) une réunion de pièces philosophiques d’où dessert un code
+                            de doctrines, un ensemble do croyances ou de doutes, d’où l’on dégage la
+                            pensée de l’auteur synthétisée dans tel ou tel passage saillant ; la «
+                            Chanson des Gueux » est une sorte d’album ou le regard rencontre à
+                            chaque page, ici un croquis, là une eau forte, plus loin une aquarelle :
+                            la pensée générale de l’œuvre est évidemment une exaltation de
+                            l’artiste, du poète, du gueux mais si on la veut prendre par lo menu,
+                            c’est un album qu’on feuillette où il y a d’exquises choses ; à côté du
+                            « Bouc aux enfants, de vieille statue, du grand-père sans enfants, » qui
+                            semblent de délicieux bas-reliefs de Clodion, sa trouve comme une suite
+                            d’eaux-fortes poussées à la manière noire et violemment mordues, des
+                            odyssées de vagabonds, des morceaux de la vie hasardeuse des sans feu ni
+                            lieu, l’œil s’arrête sur des paysages de banlieue, gris et enfumés,
+                            ternes, des terrains vagues des talus dénudés qu’on croirait signés
+                            Raphaëlli, ou errent en haillons, à la recherche d’une croûte de pain
+                            pour se réconforter ou d’un trou écarté pour s'y étendre, de sordides
+                            loqueteux, des misérables, des truands, et l’on aperçoit se silhouettant
+                            sur le clair du ciel au-dessus de la lande dépouillée ces Thomas
+                            Virelocque qui déambulent...</p>
+          <p style="txt_Normal">Les vers sont empreints d'une grande mélancolie mêlée
+                            de tendresse, car le poète les aime, tous ces claque-patins, il a vécu
+                            leur vie, il les connaît, il les sait, et pour eux, il rime des ballades
+                            charitables et bonnes ; s’il rit parfois avec eux, s'il rigole même, il
+                            pleure aussi, il partage leurs peines comme leurs joies, il comprend
+                            jusqu’aux plus ténues délicatesses de leur âme, et il nous y initie
+                            comme dans « Larmes d’arsouille ».</p>
+          <p style="txt_Normal">Il a vécu leur vie — en effet, Jean Richepin, venu
+                            d’Algérie tout enfant, et gavroche de nos faubourgs, s’est trouvé, par
+                            le hasard des circonstances poussé dans ce milieu bizarre, étrange de «
+                            l’arrondi », et ces pièces entièrement écrites en argot qui déroutent le
+                            lecteur en certains endroits de la « Chanson des yeux », ont été
+                            récitées avec grand succès du reste par l’auteur à ceux-là même qui en
+                            fournissaient le sujet; et, quand Richepin, dans un affreux cabaret de
+                            Grenelle ou de Montparnasse disait, par exemple, ses vers, intitulés «
+                            j’suis dô » les assistants applaudissaient, enchantés, frappés de la
+                            ressemblance et se reconnaissant comme dans une glace.</p>
+          <p style="txt_Normal">Ce que j’en dis n’est pas pour exalter outre mesure
+                            cette mise en œuvre d’une langue fort colorée évidemment, mais trop
+                            incompréhensible pour la masse, mais bien pour laver l’autour de cette
+                            accusation fausse et absurde, d’avoir travaillé à coups de dictionnaires
+                            et do lexiques pour arriver à faire du tapage «je parle cette langue
+                            couramment &gt; a-t-il écrit quelque part, cet aveu ne suffirait-il pas
+                            à le justifier ?</p>
+          <p style="txt_Normal">Après le poète le romancier</p>
+          <p style="txt_Normal">(A suivre)</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

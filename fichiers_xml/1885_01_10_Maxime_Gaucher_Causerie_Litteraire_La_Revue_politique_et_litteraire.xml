@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1885-01-10</term>
+        <term type="title">Causerie Littéraire</term>
+        <term type="author">Maxime Gaucher</term>
+        <term type="publisher">La Revue politique et littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maxime Gaucher, « Causerie Littéraire », <hi style="typo_Italique" rend="italic">La Revue politique et littéraire</hi>, 10 janvier 1885, p. 61-62.</head>
+          <p style="txt_Normal">III. </p>
+          <p style="txt_Normal">M. Richepin, nous dit M. Alfred Dubout, est le lion, ce grand roi chevelu du désert ; moi, je suis la cigale cachée sous une touffe d’herbes, qui a crû par miracle au milieu des sables brûlants. Quand la voix du lion, un tonnerre, retentit, tout se tait, même chacals et hyènes ; seule, la cigale continue son chant aigrelet. Donc, tandis qu’en ce temps-là M. Richepin, le lion chevelu, non encore du désert comme aujourd’hui, mais du théâtre de la Porte Saint-Martin, rugissait ses <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, M. Dubout murmurait de petits hymnes en l'honneur de Dieu, de la famille, de la vertu. Il les publie aujourd’hui sous le titre significatif de <hi style="typo_Italique" rend="italic">Contre-Blasphèmes</hi> (2). Toute comparaison cloche, comme l’on sait-, il ne faut donc pas prendre à la rigueur celle-ci. Quand la cigale bruit, c’est sans prétendre répondre au lion ; sa petite chanson n’est pas une riposte et ne sent nullement la polémique. Tout au contraire celle de M. Dubout, qui s’en va en guerre contre M. Richepin. C’est un duel, et il n’est que juste d’honorer le courage de M. Dubout, qui combat à armes inégales. Après tout, qui sait ? David a bien tué Goliath. Et remarquez que, lorsque le petit David a attaqué le géant Goliath, on a aussitôt fait cercle autour d’eux. C’est bien sur cette curiosité sympathique que compte M. Dubout. La foule aurait pu laisser la cigale chanter tout l’été, et même l’automne et l’hiver, sans s’arrêter à l’écouter, la pauvrette ; mais quand elle annonce que sa petite voix frêle va faire taire les rugissements du lion, aussitôt on s’arrête et l’attroupement se forme. La cigale profile de l’occasion pour entremêler ses chansons guerrières de beaucoup d’autres tout à fait pacifiques, façon adroite de placer tout son répertoire. Je l’ai écoutée jusqu’au bout et ne le regrette pas. D'abord, dans ce duel, elle est le champion de toutes les bonnes causes ; puis sa voix, bien qu’un peu aigre et maigre, n’est pas désagréable à entendre. Quand le blasphémateur insulte en ricanant au dévouement, à l’amour, aux larmes :</p>
+          <quote rend="quotation" style="txt_Citation">Eau, sel soude, mucus et phosphate de chaux, </quote>
+          <quote rend="quotation" style="txt_Citation">O larmes, diamants du cœur !... laissez-moi rire ! </quote>
+          <p style="txt_Normal">David proteste par quelques petits mots qui en disent long à eux tout seuls : héros de Reischoffen, Roméo et Juliette, pleurs du soldat qui soutient son frère d’armes mourant. Et où les as-tu prises, Goliath, ces larmes que tu distilles dans ton alambic ?</p>
+          <p style="txt_Normal">Est-ce aux yeux de l’époux dont les larges épaules Tressaillent sur un lit où tout souffle s’est tu ? Est-ce aux yeux de l’enfant qui, le soir, en prière, Près de son père en deuil dit : « Jésus, pour ma mère ! » Est-ce au bord du petit cercueil jonché de fleurs D’où la mère en sanglots lentement se retire ?... Oui, poète, dis-nous où tu les pris, ces pleurs. Ensuite tu pourras recommencer à rire. Gentiment brui, cigale ! Quand vous voulez forcer la voix, arriver à la note vibrante, à l’ironie violente et, pour tout dire, imiter feu Veuillot — ainsi, lorsque vous nous montrez le blasphémateur tentant de monter jusqu’au ciel pour éteindre les étoiles et renverser Dieu de son trône, puis rebroussant chemin parce qu’il a la colique,</p>
+          <p style="txt_Normal">Et c’est ainsi que Dieu fut sauvé ce jour-là, alors, entre nous, je suis moins charmé. Heureusement ces accès de violence ne vous prennent que fort rarement. La note doucement émue est votre note ; restez dans la note doucement émue.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

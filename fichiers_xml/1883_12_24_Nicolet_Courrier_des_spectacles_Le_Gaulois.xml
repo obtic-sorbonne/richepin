@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-12-24</term>
+        <term type="title">Courrier des spectacles</term>
+        <term type="author">Nicolet</term>
+        <term type="publisher">Le Gaulois</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Nicolet, « Courrier des spectacles », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 24 décembre
+                            1883, p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves
+                            Jacq.</p>
+          <p style="txt_Normal">Si M. de Pène a vu juste en prédisant un succès
+                            colossal au <hi style="typo_Italique" rend="italic">Maître de Forges</hi>,
+                            il a vu juste également avec <hi style="typo_Italique" rend="italic">Nana
+                            Sahib</hi> dont l’insuccès n’est plus douteux. </p>
+          <p style="txt_Normal">Les chiffres sont pour cela la meilleure preuve.</p>
+          <p style="txt_Normal">A la seconde de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, la Porte-Saint Martin a fait 8,000
+                            fr., à la troisième au lieu de faire 10,000 fr. la pièce de M. Richepin
+                            n’a plus produit que 7,300 fr. et encore grâce à la location faire avant
+                            la pièce. </p>
+          <p style="txt_Normal">Heureusement, Mme Sarah Bernhardt-Damala n’a qu’à
+                            reprendre <hi style="typo_Italique" rend="italic">Froufrou</hi> ou la <hi style="typo_Italique" rend="italic">Dame aux Camélias</hi>, pour
+                            refaire bien vite de grosses recettes. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

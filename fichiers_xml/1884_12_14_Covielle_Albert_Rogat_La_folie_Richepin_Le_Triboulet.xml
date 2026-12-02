@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-12-14</term>
+        <term type="title">La folie Richepin</term>
+        <term type="author">Covielle [Albert Rogat]</term>
+        <term type="publisher">Le Triboulet</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Covielle [Albert Rogat], « La folie Richepin », <hi style="typo_Italique" rend="italic">Le Triboulet</hi>, 14 décembre 1884, p. 6.</head>
+          <p style="txt_Normal">Les trois personnages de ce temps les plus encombrants que je connaisse sont, dans des genres différents, MM. Déroulède, Paulus et Richepin.</p>
+          <p style="txt_Normal">Le premier fait des vers que ses amis et lui trouvent délicieux sans parvenir à faire partager cet opinion aux connaisseurs, et, en outre, il a monopolisé le patriotisme dans des conditions, telles qu’il paraît entendu que c’est à M. Déroulède qu’on devra, un de ces matins, la délivrance de l’Alsace et de la Lorraine ; ce qui est, d’ailleurs, la grâce que je nous souhaite.</p>
+          <p style="txt_Normal">On sait de reste la place que s’est faire dans les préoccupations de ses contemporains l’interprète de la <hi style="typo_Italique" rend="italic">Chaussée Clignancourt</hi>.</p>
+          <p style="txt_Normal">Quant à M. Richepin, grâce à la complicité de ses camarades de la presse et à la niaiserie des badauds du boulevard, il enroue furieusement les cent voix de la renommée. Il s’est construit une maison de verre, au milieu de laquelle il circule dans un état de nudité absolue et comme il s’y comporte en véritable touranien, ou mieux en simple gorille, il nous fait assister à d’étranges spectacles.</p>
+          <p style="txt_Normal">On ne sait pas grand-chose de la vie d’Homère, mais il n’y a pas une particularité de l’existence de M. Richepin qui ne soit archi-connue. Soit que ses amis nous le montrent trainant sur les bancs des brasseries en chemise très fine, mais sans empois, escorté de deux molosses et de plusieurs femmes qu’il traitait moins bien que ses chiens ; soit qu’on nous raconte les équipées au milieu d’une troupe de saltimbanques au milieu de laquelle il avait toutes les raisons du monde de ne pas se trouver déplacé.</p>
+          <p style="txt_Normal">S’il marche, il met le pied sur un pétard ; s’il écrit un livre, il tire un coup de pistolet. Il a écrit un livre absolument ignoble, et il s’est trouvé de bons jobards de lettres pour applaudir, prenant bonnement pour un feu d’artifice ces misérables explosions de globules méphitiques venant crever à la surface d’un dépotoir.</p>
+          <p style="txt_Normal">Des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, ces vociférations incohérentes ? Mais il n’y a pas de charretier ivre qui n’en fasse autant dans une forme moins curieuse, mais avec plus de sincérité. </p>
+          <p style="txt_Normal">Un beau jour, il s’éprend d’anatomie, et il s’en va faire des études sur un squelette célèbre. Là, par exemple, il avait son égal, en fait de réclame, la devise dudit squelette étant « un scandale par jour ». Tout Paris fut mis dans la confidence de cette liaison. On ne manquait pas de nous apprendre que pour satisfaire ce goût dépravé pour l’ostéologie, il avait abandonné femme et enfants ; ce qui était du dernier touranien.</p>
+          <p style="txt_Normal">Puis, le cliquetis des ossements décharnés ayant cessé de lui plaire, il fit savoir à l’univers qu’il passait les mers pour se soustraire à cette Calypso ; et l’autre, de son côté, informait ses contemporains qu’elle s’empoisonnait et qu’elle était inconsolable d’être abandonnée, comme si c’était la première fois que l’aventure lui arrivât.</p>
+          <p style="txt_Normal">À peine ce ragoût servi à la curiosité publique était-il dévoré, que M. Richepin donne un nouveau coup de tam-tam : il fait dire qu’il est devenu fou – devenu est bien drôle ; comme s’il n’avait pas pour excuse de l’avoir toujours été ! – qu’il s’est présenté aux trappistes d’Algérie qui l’ont envoyé promener, et qu’il s’est enfoncé dans le désert en proie à une lypémanie intense.</p>
+          <p style="txt_Normal">À peine nous remettions-nous de l’émotion d’une si grosse nouvelle que notre farceur nous fait dire qu’il n’a jamais été fou -pas même du squelette ? – et qu’il s’est raccommodé avec sa femme.</p>
+          <p style="txt_Normal">Franchement, est ce que n’en voilà pas assez ? Est-ce que Paris est décidément tombé à un état d’abrutissement tel, qu’il ne peut vivre sans savoir comment vit M. Richepin ? En vérité, on le croirait. Constatons d’ailleurs que M. Richepin sait bien ce qu’il fait avec sa réclame à outrance : on s’arrachera son prochain volume, et en empilant les écus dans son tiroir, cet excentrique à froid aura beau jeu pour se moquer de la bêtise contemporaine si savamment exploitée.</p>
+          <p style="txt_Normal">Covielle</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

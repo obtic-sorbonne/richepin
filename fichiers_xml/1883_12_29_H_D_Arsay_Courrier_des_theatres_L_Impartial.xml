@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-12-29</term>
+        <term type="title">Courrier des théâtres</term>
+        <term type="author">H. D’Arsay</term>
+        <term type="publisher">L’Impartial</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">H. D’Arsay, « Courrier des théâtres », <hi style="typo_Italique" rend="italic">L’Impartial</hi>, 29 décembre
+                            1883, p. 3.</head>
+          <p style="txt_Normal">Nana-Sahib a failli être arrêté en plein succès. M.
+                            Marais, très fatigué déjà le jour de la première représentation, s’est
+                            trouvé hier, au dernier moment, dans l'impossibilité de paraître en
+                            scène. D'aucuns prétendent, mais nous ne l’assurons point, que c’est à
+                            la suite d’une discussion violente avec la directrice que M. Marais
+                            aurait abandonné son rôle.</p>
+          <p style="txt_Normal">Que faire ? On allait rendre la recette, ce qui eut
+                            été vraiment fâcheux, car elle était très belle, quand l'auteur Jean
+                            Richepin, sur la demande de M. Derenbourg, accepta de prendre le rôle et
+                            sauva ainsi la situation.</p>
+          <p style="txt_Normal">Cet acte de dévouement a été récompensé par un grand
+                            succès. Aussi, M. Richepin continuera, jusqu’à nouvel ordre, à jouer le
+                            magnifique rôle de Nana-Sahib.</p>
+          <p style="txt_Normal">Puisque nous parlons de Nana-Sahib, annonçons que la
+                            pièce sera jouée dans quelques mois en Amérique, avec Mme Sarah
+                            Bernhardt dans le rôle qu’elle elle vient de créer d’une façon si
+                            pittoresque. Un traité vient d’être conclu à cet effet entre l'auteur et
+                            un imprésario américain.</p>
+          <p style="txt_Normal">Le splendide matériel de la Porte Saint-Martin sera
+                            expédié en Amérique, dès que le succès aura été épuisé à Paris.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

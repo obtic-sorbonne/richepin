@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-09-22</term>
+        <term type="title">Courrier des spectacles</term>
+        <term type="author">D. Miracle</term>
+        <term type="publisher">L’Opinion nationale</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">D. Miracle, « Courrier des spectacles », <hi style="typo_Italique" rend="italic">L’Opinion </hi>nationale, 22
+                            septembre 1883, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Lundi aura lieu, à la Porte-Saint-Martin, la lecture
+                            de « Nana-Sahib », cinq actes en vers de M. Jean Richepin.</p>
+          <p style="txt_Normal">Les rôles principaux seront joués par Mme Sarah
+                            Bernhardt, MM. Taillade et Marais. </p>
+          <p style="txt_Normal">Dans le cas où tout à fait improbable où « Froufrou »
+                            ne fournirait point de recettes suffisantes jusqu’à la première de
+                            « Nana-Sahib » Mme Sarah Bernhard jouerait « Mac Beth » avec M.
+                            Taillade.</p>
+          <p style="txt_Normal">Pour l’instant, on paraît avoir renoncé au Misanthrope
+                            et à « Zaire ».</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-01-30</term>
+        <term type="title">Les Brutalistes</term>
+        <term type="author">E. Lepelletier</term>
+        <term type="publisher">Le Réveil</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">E. Lepelletier, « Les Brutalistes », <hi style="typo_Italique" rend="italic">Le Réveil</hi>, 30 janvier 1883,
+                            p. 1.</head>
+          <p style="txt_Normal">Nous aimons beaucoup Richepin au <hi style="typo_Italique" rend="italic">Réveil</hi>, et personnellement
+                            j’applaudis des deux mains (comme si on pouvait applaudir d’une seule !)
+                            au succès de la <hi style="typo_Italique" rend="italic">Glu</hi>.</p>
+          <p style="txt_Normal">Mais il ne s’ensuit pas que l’école brutaliste soit à
+                            mes yeux l’idéal poétique, et que cette phalange de poètes qu’on a
+                            essayé de ridiculiser sous l’épithète de Parnassiens, qu’ils ont
+                            d’ailleurs relevée avec fierté des Gueux des Flandres, soit aussi finie,
+                            aussi démodée, aussi enfoncée dans le troisième dessous que le prétend
+                            mon collaborateur Alexis. </p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Chanson des
+                            Gueux</hi>, pour prendre l’œuvre principale du groupe brutaliste, malgré
+                            ses pages pleines d'une véritable poésie, et toutes imprégnées d'une
+                            saveur pénétrante rappelant Burns à travers Pierre Dupont, est une œuvre
+                            de jeunesse que l’auteur de la <hi style="typo_Italique" rend="italic">
+                            Glu</hi>, voué désormais aux ouvrages sérieusement conçus et sévèrement
+                            exécutés, ne désavouera sans doute pas, mais dont il ne procédera plus.
+                            Les diverses pièces de la <hi style="typo_Italique" rend="italic">
+                            Chanson</hi> qui se sont le plus rapidement gravées dans la mémoire,
+                            sont en général fort médiocres d'inspiration et choquantes par leur
+                            violence même. Il n’y aurait pas à revenir sur ces parodies singulières
+                            si on n’avait prétendu les ériger en monument et faire du poète bigorne
+                            un chef d’école, un innovateur, un fondateur de poétiques nouvelles.</p>
+          <p style="txt_Normal">L’argot tient véritablement trop de place dans ces
+                            poèmes pimentés, et la phraséologie macabre ou ordurière s’y étale avec
+                            un sans-façon qui n’est même plus pittoresque, C’est amusant parfois,
+                            c’est singulier toujours, mais ce n’est ni grand, ni passionnant, ni
+                            même <hi style="typo_Italique" rend="italic">écrit</hi>, ce qui est le
+                            comble. L’usage et même l’abus de l’apostrophe et de l’élision,
+                            tolérable au café-concert, sont insupportables dans le format de
+                            bibliothèque.</p>
+          <p style="txt_Normal">Est-ce que j'exagère ? Faut-il une citation ! Prenons
+                            celle-ci au hasard. C'est un gamin de Paris qui conte sa vie :</p>
+          <quote rend="quotation" style="txt_Citation">J’ai dix ans. Quoi ! ça vous
+                            épate ? </quote>
+          <quote rend="quotation" style="txt_Citation">Ben ! c’est comme ça, na !
+                            j’suis voyou, </quote>
+          <quote rend="quotation" style="txt_Citation">Et dans mon Paris j’carapate </quote>
+          <quote rend="quotation" style="txt_Citation">Comme un asticote dans un mou. </quote>
+          <p style="txt_Normal">Je ne suis pas un Prudhomme et n’entend point faire de
+                            procès à Richepin sur la portée plus ou moins morale de ses poèmes ; je
+                            ne traite ici que la question d’art. Mon ami Paul Alexis, dans son
+                            enthousiasme méridional, a prétendu ici même que la hiérarchie des
+                            genres n’existait pas en littérature, et il s’est emballé jusqu'à
+                            confondre la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>
+                            avec celle de Roland.</p>
+          <p style="txt_Normal">C'est là une hérésie qu'il m’est impossible
+                            d’accepter. Boileau que copie Alexis inconsciemment sans doute, avait
+                            déjà dit « qu'un sonnet sans défaut valait un poème ». Pur paradoxe ! Le
+                            sonnet d’Arvers, celui de Soulary sur le <hi style="typo_Italique" rend="italic">More</hi>, ou sur les <hi style="typo_Italique" rend="italic">deux cortèges</hi>, sont certainement sans défaut.
+                            Mettez-vous Soulary et Arvers au-dessus de Milton, de Gœthe ou de Victor
+                            Hugo ? Il y a des défauts cependant et d'énormes dans <hi style="typo_Italique" rend="italic">Paradis perdu</hi>, dans le <hi style="typo_Italique" rend="italic">Divan oriental</hi>, dans la <hi style="typo_Italique" rend="italic">Légende des Siècles</hi>,
+                            cependant quel critique serait assez fantaisiste pour renverser la juste
+                            échelle des admirations humaines envers ces divers auteurs. Il faut
+                            proportionner le respect des œuvres à la proportion de l’effort fourni
+                            et des beautés accumulées. J’ai connu au régiment un sergent-major qui
+                            découpait Notre-Dame-de-Paris dans un bouchon. Auriez-vous eu pour ce
+                            sculpteur en liège la même admiration que pour les puissants architectes
+                            du moyen-âge bâtisseurs de cathédrales en pierres ?</p>
+          <p style="txt_Normal">Aussi, tout en classant Richepin et ses amis à un très
+                            bon rang parmi les jeunes poètes odeurs et chercheurs de la seconde
+                            moitié du XIX<hi style="typo_Exposant" rend="sup">e</hi> siècle,
+                            serait-ce faire preuve d’une injustice criante et d’un défaut complet de
+                            goût en couchant aux pieds de l’école brutaliste tous les malheureux
+                            Parnassiens. Ceux-ci ont, même dans les plus prodigieux écarts de
+                            pensées, conservé la forme. Ils ont entraîné la Muse un peu partout,
+                            mais ils exigeaient que partout, même en retroussant sa jupe, elle
+                            conservât le respect de la langue et parlât français.</p>
+          <p style="txt_Normal">Certes, je trouve très curieuse la fameuse pièce de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> où
+                            Richepin décrit les misères d'un vagabond sans feu ni lieu, recevant
+                            l'averse glaciale par une nuit d’hiver.</p>
+          <p style="txt_Normal">Bon sang d’bon dieu ! quel turbin </p>
+          <quote rend="quotation" style="txt_Citation">J’vin d’mett’ mon pied dans une
+                            flaque : </quote>
+          <quote rend="quotation" style="txt_Citation">C’est l’hasard qui m'offre un
+                            bain. </quote>
+          <quote rend="quotation" style="txt_Citation">V’lan ! V'la l’vent qui m'fiche
+                            une claque, </quote>
+          <quote rend="quotation" style="txt_Citation">Fait vraiment un froid
+                            d'attaque. </quote>
+          <quote rend="quotation" style="txt_Citation">Quand j’pense que suis pas
+                            couvert. </quote>
+          <quote rend="quotation" style="txt_Citation">Et qu’j’ai pas de poils comme
+                            un braque ! </quote>
+          <quote rend="quotation" style="txt_Citation">C’est pas rigolo l’hiver. </quote>
+          <p style="txt_Normal">Je ne conteste pas qu’il n’y ait là une certaine
+                            vigueur de touche. Mais la poésie consiste-t-elle à paraphraser en
+                            termes argotiques des sentiments généraux et des souffrances
+                            universelles comme la misère, l'isolement, les intempéries des saisons
+                            subies durant de mortelles heures d’angoisses ?</p>
+          <p style="txt_Normal">François Villon, ce roi des gueux de Paris, avait lui
+                            aussi exprimé des sensations semblables, mais dans un langage autrement
+                            relevé. Les poètes de l'école brutaliste s’inspirent de Villon, c’est
+                            possible, mais au moment d’écrire, ils le confondent avec Charles
+                            Colmance, le chantre d'<hi style="typo_Italique" rend="italic">Ohé</hi>
+                            ! les petits agneaux et de ça vous coupe la gueule à quinze pas. C’est
+                            la lyre qui r’mue.</p>
+          <p style="txt_Normal">Sans ôter tout mérite à ces compositions en langue
+                            très vulgaire, Alexis ne m’empêchera pas de mettre le <hi style="typo_Italique" rend="italic">Vase brisé</hi> de
+                            Sully-Prudhomme ou le <hi style="typo_Italique" rend="italic">Banc</hi>
+                            de Coppée, dans un rang assez lointain, mais bien au-dessus de la <hi style="typo_Italique" rend="italic">Ballade des loupeurs</hi> ou des <hi style="typo_Italique" rend="italic">Fleurs de boisson</hi></p>
+          <p style="txt_Normal">Je suis peut-être très bourgeois, très pompier en
+                            osant écrire de pareilles énormités, mais j’ose quand même, il faut
+                            savoir dire la vérité à tout le monde, — même à Ponchon.</p>
+          <p style="txt_Normal">Ce jeune sous-chef de l’école brutaliste doit sa
+                            célébrité très grande dans quelques cafés du quartier latin à des
+                            dédicaces retentissantes de ses amis Richepin et Bouchor, et aussi à une
+                            pièce de vers très libres, d’une fantaisie un peu funèbre, qu’on
+                            psalmodiait il y a quelques années, vers deux heures du matin, sur un
+                            ton lugubre, dans les brasseries féminises ornées d’un piano.</p>
+          <p style="txt_Normal">Elle est trop connue pour que je la cite en entier.
+                            C'est la ballade de Montmartre qui commence ainsi :</p>
+          <quote rend="quotation" style="txt_Citation">Je l’ai rencontré par hasard </quote>
+          <quote rend="quotation" style="txt_Citation">A l’époque où les communards </quote>
+          <quote rend="quotation" style="txt_Citation">Sur Thomas commettaient des
+                            meurtres</quote>
+          <quote rend="quotation" style="txt_Citation">A Mont-meurtre... </quote>
+          <p style="txt_Normal">Cette poésie canaille, dans le genre de la <hi style="typo_Italique" rend="italic">Levrette en paletot </hi>de
+                            Châtillon, vaudra à elle seule les œuvres délicates, pénétrantes,
+                            profondes parfois et bien écrites toujours de ces infortunés Parnassiens
+                            ? <hi style="typo_Italique" rend="italic">A Montmartre</hi> doit-il
+                            faire oublier le reliquaire, les <hi style="typo_Italique" rend="italic">
+                            intimités</hi> de Coppée, les stances et poèmes les solitudes de
+                            Prudhomme, Verlaine, Mérat, Valade, Glatigny, d’Hervilly, Delthil,
+                            Catulle Mendès, Armand Silvestre et tous les poètes capricieux
+                            d’imagination mais sévères de style, et respectueux avant tout de leur
+                            art qui forment le groupe dit des Parnassiens ? Je ne le pense pas.</p>
+          <p style="txt_Normal">Qu’il me soit permis d’ajouter que les Parnassiens
+                            composaient eux aussi, mais en se moquant, des brutalités voulues ils
+                            avaient grand soin de garder pour un petit cercle ces fantaisies
+                            populacières qu’aujourd’hui on imprime sur vélin et qu’on livre au
+                            public toutes brochées sous cette rubrique effrontée : poésie :</p>
+          <p style="txt_Normal">Nous nous souvenons encore de cette cocasse
+                            élucubration : l’Ami de la Nature que Paul Verlaine l’auteur des <hi style="typo_Italique" rend="italic">poèmes satiriques</hi>, récitait
+                            en manière de blague et de parodie, et qui n’a jamais figuré dans ces
+                            œuvres :</p>
+          <quote rend="quotation" style="txt_Citation">J'crache pas sur Paris c’est
+                            rien chouette, </quote>
+          <quote rend="quotation" style="txt_Citation">Mais comm’ j’ai infâme d’poète, </quote>
+          <quote rend="quotation" style="txt_Citation">Tous les dimanches j'surs de ma
+                            boite,</quote>
+          <quote rend="quotation" style="txt_Citation">Et j’m’en vais avec ma compagne</quote>
+          <quote rend="quotation" style="txt_Citation">A la campagne ! </quote>
+          <quote rend="quotation" style="txt_Citation">Elle met sa robe d’la Reine
+                            Blanche... </quote>
+          <quote rend="quotation" style="txt_Citation">Etc., etc...</quote>
+          <p style="txt_Normal">Nous n’appelions pas cela de la poésie, nous autres,
+                            et nous réservions notre admiration pour ce qui était traînent beau,
+                            fort, puissant, délicat, raffiné ou subtil, — et l’ami Richepin, j’en
+                            suis sûr, partage encore au fond du cœur notre opinion.</p>
+          <p style="txt_Normal">J’en appelle de l’auteur poissard des odes à Ponchon
+                            au poète touchant et fort des stances à Adrien Juvigny, — ces vers
+                            superbes d’émotion et larges de facture qui apparaissent au milieu des
+                            dégueulades de la <hi style="typo_Italique" rend="italic">Chanson des
+                            gueux</hi> et autres cochonneries, comme une violette odorante et suave
+                            qu’un ivrogne poétique aurait, en se promenant dans les champs un soir
+                            d’été, planté négligemment sur un caca.</p>
+          <p style="txt_Normal">E. Lepelletier.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

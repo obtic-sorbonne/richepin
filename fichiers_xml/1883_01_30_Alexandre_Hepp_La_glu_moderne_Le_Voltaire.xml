@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-01-30</term>
+        <term type="title">La glu moderne</term>
+        <term type="author">Alexandre Hepp</term>
+        <term type="publisher">Le Voltaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Alexandre Hepp, « La glu moderne », <hi style="typo_Italique" rend="italic">Le Voltaire</hi>, 30 janvier
+                            1883, p. 1.</head>
+          <p style="txt_Normal">Voici qu’on nous parle encore de naturalisme à propos
+                            des cœurs de morgate, des crapauds de marais et des épatements de langue
+                            dont Jean Richepin a maîtrement ponctué son drame.</p>
+          <p style="txt_Normal">Simple naturalisme d’épithètes cependant, que le <hi style="typo_Italique" rend="italic">chroniqueur du pavé</hi>
+                            pratique en éminent académicien de l’argot.</p>
+          <p style="txt_Normal">Cette forme très naturaliste a profité du poivrier de
+                            Vallès, du savoureux jargon de la <hi style="typo_Italique" rend="italic">marée </hi>aux arrivages des Halles..., et des
+                            larmoiements de Dennery — quand elle ne rappelle pas, en quelques vers,
+                            le délicieux poète Richepin.</p>
+          <p style="txt_Normal">Au fond, rien de moins pris dans le vrai des passions
+                            de notre heure que cette <hi style="typo_Italique" rend="italic">Glu </hi>chiffe
+                            et vasque. Elle n’est qu’un héritage littéraire, le type de la femelle
+                            de convention, qui traîne depuis vingt ans sur les planches et dans
+                            l’imagination des petits Marie-Pierre de faubourg.</p>
+          <p style="txt_Normal">La <hi style="typo_Italique" rend="italic">Glu</hi> de
+                            Richepin a évoqué mille et un souvenirs ; le « monsieur qui a beaucoup
+                            lu » et le critique qui a vingt ans de fauteuil d’orchestre dans
+                            l’esprit, ont l’occasion belle de soigner un joli étalage d’érudition.</p>
+          <p style="txt_Normal">La Glu, c’est Circé, c’est la Dalila de Feuillet et la
+                            Dalila de l’Ancien Testament, c’est la Marco de Barrière et Nana avec le
+                            coup de soleil de l’Arlésienne. II y a sous cette Glu de l’Olympe
+                            d’Augier et de la <hi style="typo_Italique" rend="italic">Dame aux
+                            Camélias</hi>. Et que sais-je encore !</p>
+          <p style="txt_Normal">Le temps où nous sommes sourit quelque peu devant
+                            cette Glu romantique. C’est le vieux jeu du vice, c’est la tradition
+                            usée des goules, des femmes vampires, et des femmes pieuvre.</p>
+          <p style="txt_Normal">Cent feuilletons ont renvoyé sur ce monstre démodé
+                            leur suite au prochain numéro.</p>
+          <p style="txt_Normal">Ce très délicieux <hi style="typo_Italique" rend="italic">Qui s’y frotte s’y colle</hi> résume toute une
+                            hypertrophie littéraire, celle des vices et des instincts grossis.
+                            Longtemps écrivains et public se sont délectés de ces phénomènes en qui
+                            on veut incarner l’enfer de la chair, — la femme fatale.</p>
+          <p style="txt_Normal">Mais l’espèce en diminue. Aujourd’hui la Glu ne
+                            s’attache plus guère aux petits Bretons bretonnants, le long des
+                            falaises ; elle se met sur le beau ventre des propriétaires piriformes,
+                            elle se colle sur le grand livre et suce l’argent.</p>
+          <p style="txt_Normal">Sa science, ses fameux embrassements, ses ardeurs ne
+                            vont plus s’abattre sur les petits vierges de l’amour...</p>
+          <p style="txt_Normal">La Glu absorbe les roublards de la cote, elle réserve
+                            ses colles les plus chaudes au bon moineau, au bon pigeon — dont les
+                            plumes cachent des liasses sous l'aile.</p>
+          <p style="txt_Normal">Elle a l’hystérie docile. Ses impulsions la mènent
+                            rarement au bord d’un précipice. Rangée, discutant valeurs et coupons,
+                            elle n’est plus qu’une glu à gogos.</p>
+          <p style="txt_Normal">Ce type si utile au roman, disparaît insensiblement du
+                            train-train. La Glu n’opère plus pour la satisfaction de son instinct,
+                            on ne la voit guère démolir, semer ruines et hontes pour
+                            l’assouvissement d’un sang tourmenté de jouissances.</p>
+          <p style="txt_Normal">Elle n’a plus le vice sacré, — c’est la névrose de
+                            l’intérêt.</p>
+          <p style="txt_Normal">Le docteur Charcot a été inventé pour les cas où
+                            quelque sincérité se mêlerait à ses explosions. Immédiatement après
+                            qu’elle a senti le clou s’enfoncer dans son cerveau et la boule lui
+                            remonter à la gorge, elle court anxieuse, quai Manquais. Elle devient
+                            une banalité pathologique, l’amour mis en observations, — et sous la
+                            douche...</p>
+          <p style="txt_Normal">La Glu, riche, n’est plus alors qu’une bourgeoise bien
+                            en traitement : la Glu sans économies, le sujet entré d’office à la
+                            Salpêtrière, n’est plus que la pauvre fille, la pauvre enfant que tâte
+                            l’interne de service, en jouant avec sa grosse pelote à épingles.</p>
+          <p style="txt_Normal">La <hi style="typo_Italique" rend="italic">Gouine</hi>
+                            qui reconnaît son mal, se soigne, et jalousement. Elle a peur du béguin
+                            qui pourrait lui faire « perdre sa position, » elle ne veut pas
+                            s’emballer sur le petit. Elle a le cœur et le corps pratiques.</p>
+          <p style="txt_Normal">Si elle est maigre, elle prend du lait Mamilla ; si
+                            elle tousse, du fer ; si elle pâlit, du quinquina. Au lieu de courir les
+                            falaises pour arracher les <hi style="typo_Italique" rend="italic">gâs</hi>
+                            à leur mère, elle ne demande qu’à les déposer entre temps dans leur
+                            famille, comme dans un débarras.</p>
+          <p style="txt_Normal">Je vous jure que parmi les fouines parisiennes, bien
+                            peu ont le feu aux moelles. Tiens, cette bêtise, pourquoi faire ? Elles
+                            s’en soucient, — moins que d’un huissier !</p>
+          <p style="txt_Normal">D’ailleurs, dans ce faubourg où elles ont poussé, tout
+                            en elles s’est précocement jauni, énervé.</p>
+          <p style="txt_Normal">La sardine forcée a tué le désir, la frite a bourré le
+                            cœur.</p>
+          <p style="txt_Normal">Cette Glu terrible, cette femme d’amour, pour premiers
+                            tressautements de chair ou de tendresse — n’a eu que les crampes
+                            d’estomac.</p>
+          <p style="txt_Normal">C’est la faim, l’ennui, le dégoût qui la chassent du
+                            taudis où croupissent les parents, les petites sœurs et les frères. Le
+                            ruban rose que Nana se pique aux cheveux ne veut ni séduire ni donner,
+                            il est l’enseigne et il dit : à vendre.</p>
+          <p style="txt_Normal">C’est là aussi la fin d’une légende. Le tempérament,
+                            la fatalité, sont de moins en moins sous ces existences déroutées. Je ne
+                            crois plus à la Glu parisienne, — de Paris, — qui fuit l’atelier, le
+                            ménage, ou le carré de la grande maison, uniquement parce qu’elle aime,
+                            brûle et souffre d’une sourde inquiétude des sens.</p>
+          <p style="txt_Normal">Paris étreint ces natures sous son immense travail ;
+                            c’est une absorption de la passion et de l’instinct par la vie pleine de
+                            fièvres factices et de besoins âpres.</p>
+          <p style="txt_Normal">La soif du luxe chez les petites fouines domine la
+                            soif de l’amour ; Paris attire et perd surtout par le bien-être qu’il
+                            dispense : les bijoux de Faust l’emportent sur la jeunesse et la beauté
+                            de Roméo.</p>
+          <p style="txt_Normal">Ni chaumière ni cœur, — pas même en rêve !...</p>
+          <p style="txt_Normal">Un hôtel et un imbécile.</p>
+          <p style="txt_Normal">Il faudrait aller loin, dans la bonne province, pour
+                            trouver la vraie Glu. à cette heure.</p>
+          <p style="txt_Normal">La Glu qui aime l’amour pour l’amour le respire
+                            bruyamment, le hume — et s’en saoule.</p>
+          <p style="txt_Normal">Et plutôt encore une de ces paysannes de Millet, —
+                            belle et robuste bête, qu’une des brunes faucheuses de Breton, qui
+                            regardent trop le soleil se coucher en rouge du côté de Paris.</p>
+          <p style="txt_Normal">Sur le boulevard, la Glu. — la mauvaise femme dont les
+                            mères parlent tout bas, la Glu de profession qui empoigne les gosses
+                            sans se rassasier et se lasser, elle n’est plus. Même au théâtre, on
+                            voit la Glu se moquer de la Glu par excellence, la Glu de l’histoire, la
+                            Glu Marguerite de Bourgogne : elle ne comprend plus cette chasse à
+                            l’homme — pour l’homme.</p>
+          <p style="txt_Normal">Elle songe, gentiment, â devenir quelque jour une
+                            honnête vieille garde, adipeuse, souriante dans sa graisse à bourrelets,
+                            pot de bière ou pot à tabac. Elle aura fait son métier en conscience, —
+                            pas le plus petit sentiment, pas la moindre sensation troublante à se
+                            reprocher.</p>
+          <p style="txt_Normal">Elle dira encore, par habitude, comme la Barucci : Ze
+                            souis oune belle fille : une belle conserve, oui.</p>
+          <p style="txt_Normal">Avec des rentes, elle est assurée contre tout
+                            accident, et si, d’aventure, il lui faut une fin plus grave, elle
+                            épousera sagement un comédien en retraite — son type à elle, le type
+                            qu’elle avait entrevu un instant, gamine, et qu’elle n’a jamais pu
+                            s’offrir parce qu’il lui aurait mangé ses économies, — trop tôt !</p>
+          <p style="txt_Normal">La Glu d’aujourd’hui, c’est une réserve pour le prix
+                            Monthyon. Comptant ses amants à 1’<hi style="typo_Italique" rend="italic">Avoir</hi>, se tenant écartée de toute émotion, sans
+                            colères ni brûlaisons de cœur, ni tempêtes dans le verre d’eau placé sur
+                            sa table de nuit ; indifférente et passive, — telle l’observation nous
+                            montre la Glu contemporaine.</p>
+          <p style="txt_Normal">Elle ne mérite ni trop de mépris ni trop de haine. Un
+                            romantisme très lyrique pouvait seul nous faire passer pour des goules
+                            et des pieuvres ces femmes qui se laissent plus justement comparer à
+                            d’honnêtes cucurbitacés.</p>
+          <p style="txt_Normal">Il n’y a pas de danger à s’approcher de cette Glu
+                            moderne : <hi style="typo_Italique" rend="italic">Qui s’y frotte, s’en
+                            décolle !</hi></p>
+          <p style="txt_Normal">Alexandre Hepp</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

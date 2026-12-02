@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1882</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1882-04-30</term>
+        <term type="title">Bibliographie – Varia</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Beaumarchais</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-20">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Bibliographie – Varia », <hi style="typo_Italique" rend="italic">Beaumarchais</hi>, 30 avril 1882, p. 7.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Vient de paraître, chez Maurice Dreyfous, un livre curieux et mouvementé Titre : <hi style="typo_Italique" rend="italic">Quatre petits Romans </hi>: Un roman chrétien ; un roman psychologique; un roman d'aventures; un roman historique, c'est-à-dire les quatre grandes formes employées jusqu'à ce jour par les romanciers.</p>
+          <p style="txt_Normal">Une unité d'esprit plane sur l'ensemble du livre, et toutes les variétés, toutes les ressources de l'art d'écrire sont mises en œuvre par l'auteur ; poète, il a voulu plaire et émouvoir; artiste, il a voulu montrer aux gens curieux des choses de l'art, que les systèmes et les parti pris ne sont jamais que des preuves d'impuissance, que les soi-disant inventeurs modernes n'ont rien inventé du tout, et que tous les moyens sont bons pour intéresser et pour passionner.</p>
+          <p style="txt_Normal">L'œuvre capitale du livre est une savante et curieuse reconstitution de la cour des Borgia. C'est avec des documents précis que sont racontés, cette fois, les monstrueux incestes de cette famille papale.</p>
+          <p style="txt_Normal">Nous n'osons recommander aux jeunes filles la lecture de cette œuvre vraie, mais violente, de M. Jean Richepin – I Vol. : 3 fr. 50.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-12-07</term>
+        <term type="title">Courrier de Paris</term>
+        <term type="author">Albert Wolff</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Albert Wolff, « Courrier de Paris », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 7 décembre 1884, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">J'avais quitté Paris pour ne pas entendre parler de M. Richepin pendant une semaine, et à peine de retour dans ma bonne ville, voilà que cela recommence. Nous ne sommes qu'un tas de jobards et il n'y a pas sur la surface du globe de population pour supporter, je ne dirai pas avec résignation, mais avec un visible plaisir, les potins qui éclatent autour d'une personnalité en vue. Nous voici en pleine crise Richepin et, du train dont vont les choses, il est à croire que nous en aurons encore pendant un trimestre. Ce poète devient encombrant ; l'heure est venue de faire son bilan et d'arrêter le tintamarre. Il y a déjà trop longtemps que cela dure ! Le vieil Homère, Victor Hugo et Goethe ensemble n'ont jamais accaparé l'attention publique au même degré que le seul M. Richepin, bel homme, poète de talent, dramaturge et acteur ; sa vie privée n'a pas de secret pour nous ; on nous enseigne tout ce qu'il fait le jour et la nuit.</p>
+          <p style="txt_Normal">Aucun détail ne peut nous échapper. Si, à son lever, M. Richepin met par hasard une chaussette à l'envers, cela fait au moins trois bonnes colonnes dans six journaux dès lendemain ; encore un peu et nous aurions une rubrique spéciale : <hi style="typo_Italique" rend="italic">La Vie de Richepin</hi>, pour faire pendant à l'histoire parisienne que Parisis écrit au jour le jour ; peut-être bien le commissaire de la Bourse affichera-t-il un bulletin sur M. Richepin, chaque jour à trois heures, avant la clôture, pour que le marché ne soit pas troublé par les fausses nouvelles sur les derniers agissements de ce poète turlupinant et encombrant. Sera-ce tout ? Non ! Une fois lancé dans la folie furieuse, on ne s'arrête plus ; on me dirait que la semaine prochaine paraîtra un journal spécial : Le Richepin illustré, organe de toutes les folies, que je n'en serais point surpris.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">L'heure a sonné à l'horloge du bon sens de renvoyer M. Richepin à ses chères études ; nous y gagnerions quelques volumes de beaux vers, et on ne nous casserait plus à tout moment de la journée le tympan avec toutes sortes d'historiettes dont aucune autre ville du monde ne s'occuperait seulement un instant. Au-delà de la frontière, on doit nous prendre pour des fous. Cela ne ferait rien, si on n'avait pas raison de nous juger en démence. A nous le docteur Charcot, et que cela finisse !</p>
+          <p style="txt_Normal">Voilà plus d'un an que dure la crise Richepin : elle était d'abord à l'état latent dans les coulisses ; puis, le Richepin a envahi le théâtre ; il a voulu lui-même dire ses vers devant le public idolâtre et se faire saluer par la claque : trois salves d'applaudissements soutenus le recevaient à son entrée ; six salves l'accompagnaient à chaque rentrée dans les coulisses, et, dans les entr'actes, on criait : Orgeat, limonade, bière, demandez les dernières nouvelles de M. Richepin. Un public de gobeurs se précipita vers le théâtre de la Porte Saint-Martin. Molière, revenant rue Richelieu pour jouer son répertoire devant le public du mardi, n'eût pas causé une plus profonde sensation que ce poète qui mettait du fard sur son visage et de la pommade rose sur ses lèvres pour débiter en personne son œuvre. Les hommes y allaient par curiosité : un peu pour le poète, beaucoup pour Sarah à qui il donnait la réplique ; les femmes y couraient pour voir si Richepin était réellement si beau qu'on le disait : tous les succès et toutes les fleurs. Vive Richepin sous tous ses aspects !</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Ce ne fut encore rien ! Une fois sur la pente savonnée, la badauderie parisienne ne s'arrêta plus. Après avoir entendu les vers de M. Richepin et vu l'homme sous les riches costumes indiens, elle voulait pénétrer dans sa vie privée. Inutile de se donner beaucoup de mal pour cela : la tempête éclata un soir qu'on s'y attendait le moins ! Richepin l'avait quittée ou elle avait lâché Richepin ; l'histoire éclaircira un jour ce mystère ; elle s'enfuit et envoya ses plaintes à l'Océan, comme la Sapho de Gounod. A la vérité, cela manquait de musique, mais quand il s'agit d'une femme et d'une grande artiste, il convient de se montrer indulgent, même en présence des accès de folie furieuse !</p>
+          <p style="txt_Normal">Mais du côté de l'homme cela change. Et voilà le Richepin dans tous les journaux ; ceux qui ne savaient pas encore qu'il avait quitté femme et enfants l'apprennent maintenant. Aucune circonstance de la vie de ce génie ne doit être ignorée. Vous ne savez pas la nouvelle, mes enfants ? Depuis l'embarquement de Napoléon pour Sainte-Hélène, ce siècle n'a pas vu d'événement plus dramatique. Richepin s'exile : il est parti pour Terre-Neuve à la pêche de la morue, disent les uns. Non, s'écrient les autres, il va aux Indes chasser le tigre ! Vous faites erreur, exclame un troisième, Richepin est parti pour le Congo. Et les commentaires vont leur train. Un industriel prépare des images avec cette légende : « Cherchez Richepin ! » pour faire pendant à « Cherchez le chat ! » Bref, il est parti pour une destination inconnue. Les départs de Livingston, Stanley et M. de Brazza ont produit moins de sensation que celui de Richepin. Tous les matelots dans les vergues, le commandant saluant de l'épée cette grande infortune ; des larmes dans les yeux des vieux loups de mer ; quelle scène ! Enfin, le voilà parti, se dit-on. Tant mieux : on parlera d'autre chose !</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Ahl vous croyez cela ? Eh bien ! vous vous trompez. C'est qu'il n'est pas parti du tout, et le potin reprend de plus belle. Pour faire pendant à l'enfant prodigue, on nous dépeint le retour de Richepin. Il paraît que c'était le soir vers sept heures cinq minutes. Au lieu de monter à bord, Richepin a pris un fiacre ! Était-il de la Compagnie, ou bien une <hi style="typo_Italique" rend="italic">Urbaine</hi> a-t-elle eu la gloire de transporter Richepin ? Nous le saurons un jour ou l'autre ; enfin, depuis le fiacre qui a transporté l'Impératrice au 4 Septembre, aucun sapin n'avait vu de si près un si grand événement historique. Richepin est rentré chez lui, très pâle. Depuis lord Byron aucun poète n'a eu ce teint livide ; il poussa la porte : une lampe éclaira le salon, une simple lampe, quand la lumière électrique suffirait à peine pour éclairer cette scène colossale : Richepin rentrant chez lui ! Aucun poète égaré loin de son domicile n'a jamais regagné son logis avec plus de majesté ; il pavanée : le voyez-vous marcher ?</p>
+          <p style="txt_Normal">Ce n'est pas Alfred de Musset qui aurait mis une telle désespérance dans chaque pas. Je n'insiste pas autrement sur cette scène de famille, très respectable, parce qu'une femme qui a beaucoup souffert y-joue un rôle. Glissons. Enfin, se dit-on, nous voici débarrassés de Richepin : il va se mettre au travail, préparer quelque belle œuvre, car, certes, le fait de quitter le toit conjugal et de n'y rentrer qu'un an plus tard ne constitue pas un bagage de lettré qui pourrait nous faire oublier le reste !</p>
+          <p style="txt_Normal">Enfin, on a un moment de repos. Richepin est chez lui ; il s'est couché, il ronfle. Pour Dieu, ne le réveillons pas. Le vacarme recommencerait !</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Alors, au moment où ce Richepin promettait de nous laisser un instant tranquilles, il fait une rentrée dans les journaux ; il est fou comme Le Tasse, s'il vous plaît. On l'a vu sans cheveux ! Quelle histoire ! Depuis la coupe de cheveux de Samson, on n'a rien vu de pareil ! Il est en Afrique, à la recherche, dit-on, d'Abd-el-Kader, mort depuis longtemps et qu'il veut mettre en vers. A sa vue, le lion, épouvanté, regagne sa tanière et dit à ses enfants : « Voyez passer cet homme ; c'est ainsi que finissent ceux qui abusent de la passion de l'amour. » Richepin, l'œil hagard, les vêtements en lambeaux, se dirige vers le désert. Une caravane qui passe l'a vu, dit-on. Le simoun qui soufflait s'est apaisé devant ce spectacle un chacal en promenade a fui devant ce spectre. Que diable Richepin a-t-il fait de ses cheveux ? Les a-t-il vendus ou en a-t-il fait don au musée d'Alger ? Les deux suppositions sont admissibles ; tous les reporters sont sur les dents. On sait, de source certaine que Richepin a enfermé ses cheveux dans une bouteille et les a jetés dans la mer ; un billet dans la bouteille cachetée s'exprime ainsi : « Ne cherchez pas, c'est tout ce qui reste, du plus grand poète de ce siècle.»</p>
+          <p style="txt_Normal">Muse, pleure ! Tu viens de perdre le chantre qui, à lui seul, a fait plus de tapage que Musset, Lamartine, Leconte de Lisle, Coppée et même M. Manuel ensemble ; sur le boulevard, il n'est question que de la folie de Richepin. Pauvre homme, disent les attendris. Enfin, cela vaut encore mieux que de jouer la comédie à la Porte-Saint-Martin.</p>
+          <p style="txt_Normal">O ma tête, ô ma pauvre tête ! C'est encore une fausse alerte. Richepin n'est pas en démence ; on l'a vu à Alger rôtir au soleil. Un immense-panama couvrait sa tête garnie de tous ses cheveux. Ah ! vraiment ! c'est d'un bout à l'autre de l'Europe comme un cri de délivrance : Que nous importe le fléau 1 Que nous fait la crise. Tant que Richepin a. ses cheveux, il ne faut pas désespérer de l'avenir.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Qu'apprendrons-nous demain ? Dieu seul le sait. A l'heure où nous mettons sous presse, Richepin monte peut-être dans un ballon dirigeable de son invention : il traverse le désert, arrive au centre de l'Afrique, est proclamé Roi de quelque chose et mange les petits blancs en tournée dans ses Etats. Mais il se peut aussi que tout cela soit démenti le lendemain et que les reporters le découvrent au Bouillon-Duval entrain de noyer son incommensurable douleur dans la sauce d'un haricot de mouton. L'humanité s'enorgueillit de quelques poètes qui ont laissé des traces lumineuses. Mais à aucune époque on n'en a vu un qui ait à ce point abusé de l'attention publique, à qui on ait consacré plus d'articles, dont on ait commenté les prouesses avec une telle persévérance.</p>
+          <p style="txt_Normal">Il y a deux Richepin : l'un est un homme de talent, et je me contente de celui-ci ; l'autre est bien l'être le plus envahissant et le plus insupportable sous la calotte des cieux. Je comprends qu'on se passionne pour ou contre les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Mais qu'est-ce que cela peut bien nous faire que M. Richepin aime furieusement une grande artiste ou qu'il rentre dans son ménage, qu'il se fasse couper les cheveux ou qu'il se fasse coiffer chez Lespès, qu'il se promène au boulevard des Batignolles ou le long de la Méditerranée ? Si grand que soit le talent de M. Richepin, il ne l'est pas encore assez pour justifier l'infernal tapage qui, sous un prétexte ou un autre, se fait autour de ce personnage.</p>
+          <p style="txt_Normal">Pourvu que maintenant il ne s'éprenne pas d'une négresse, car alors tout serait à recommencer. De ce Richepin-là, de celui dont on trompette les amours dans les gazettes, dont la passion ou l'abandon envahissent à tout moment, dans nos journaux, une place que nous ferions mieux, de conserver à des choses plus intéressantes, de ce Richepin à coups de grosse caisse, j'en ai assez : il m'agace, il m'énerve, il me rend fou. Vous aussi ? Parbleu, je m'en doutais ! M. Richepin seul ne sait pas qu'on n'abuse pas avec une telle ténacité de l'attention publique, sans que, finalement, le bon sens pousse un cri de détresse. Allons, en voici assez ! Puisque M. Richepin est en Afrique, qu'il se retire dans le désert, et si, au bout de quelques années, il nous peut revenir avec une demi-douzaine de chefs-d’œuvre, nous lui ferons peut-être la place immense que, bien à tort, il accapare dans la vie contemporaine.</p>
+          <p style="txt_Normal">Albert Wolff.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

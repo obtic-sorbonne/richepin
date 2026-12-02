@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-05-30</term>
+        <term type="title">Disparate</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Petit Quotidien</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Disparate » <hi style="typo_Italique" rend="italic">Le Petit Quotidien,</hi> 30 mai 1884, p. 1.</head>
+          <p style="txt_Normal">L’éloignement de Paris confond-il d’une curieuse façon les Hommes et les choses ? Après tout, comme je ne sens aucun solécisme à rapprocher incidemment les noms de M. Raoul Duval et de M. Jean Richepin, je rapproche.</p>
+          <p style="txt_Normal">C’est que le succès électoral de M. Raoul Duval à Bernay et le succès de M. Jean Richepin à la Porte-Saint-Martin me reportent à une époque sur laquelle dix années bientôt auront passé Je veux parler de la Chambre des députés de 1876. M. Raoul Duval était des ténors de la Droite et M. Jean Richepin rédigeait alors un Courrier parlementaire pour le journal <hi style="typo_Italique" rend="italic">La Tribune</hi> où il signa, je crois, ses articles d’un pseudonyme populaire.</p>
+          <p style="txt_Normal">M. Raoul Duval savait son Parlement. Il avait pris une part importante aux débats de l’assemblée de Versailles. Il occupait une place un peu spéciale dans la Chambre de 1876 qui s’ouvrait aux représentants d’une nouvelle génération politique.</p>
+          <p style="txt_Normal">M. Raoul Duval faisait groupe avec les bonapartistes qui ne se proclamaient pas embrasés du beau feu nouveau de l’Eglise catholique. On le dit protestant. La tribune de la presse l’accueillait parce qu'il avait le don d’agacer M. Dufaure.</p>
+          <p style="txt_Normal">Il montrait à la tribune une figure de gros chat sauvage blond, paraissant avoir le front orné de deux canicules, comme le Moïse de Michel-Ange, et comme M. Raphaël Dutlos, dans le rôle du rébarbatif Barnabo de <hi style="typo_Italique" rend="italic">Severo Torelli.</hi></p>
+          <p style="txt_Normal">Il parlait rondement, gardant toujours dans sa main un crayon avec lequel il argumentait. Gambetta lui donna plus d’une fois des signes d'assentiment ; et se plaisait à le voir distribuer des coups de patte un peu lourds de ci, de là. Si je ne me trompe pas en relatant que M. Raoul Duval fut l'auteur du rapport qui livrait M. Arthur Ranc, député, au conseil de guerre. J’ajoute que Gambetta ne semblait pas lui témoigner une rancune particulière de ce fait.</p>
+          <p style="txt_Normal">M. Jean Richepin <hi style="typo_Italique" rend="italic">chambrier</hi> n’avait qu’une préoccupation, raisonnable du reste ; c’était d’avoir toujours terminé son compte rendu à l’heure où la séance était levée.</p>
+          <p style="txt_Normal">Il avait accepté la tâche parlementaire sans aucun enthousiasme. Alors, le plus tôt fini était naturellement le mieux. Il souhaitait pouvoir toujours écrire sa séance en vers, mais la poésie ne faisait pas le compte des lecteurs, qui auraient préféré de l’<hi style="typo_Italique" rend="italic">analytique</hi>.</p>
+          <p style="txt_Normal">L’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> se résignait à la prose. Car il était déjà l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Il devait à ce moment-là terminer <hi style="typo_Italique" rend="italic">Madame André</hi> il avait déjà porté des gilets fameux, des bagues éblouissantes d’où nous aurions dû tirer le pressentiment de la bijouterie de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, et rien ne lui semblait plus stupide et plus inutile que la cohue parlementaire qu'il allait fuiter pour se rendre à Sainte-Pélagie faire un mois de prison — pour ses vers. — Si M. Raoul Duval n’aimait pas M. Dufaure, et réciproquement. M Jean Richepin ne devait pas non plus porter dans son cœur le rugueux garde des sceaux. A supposer que ce ne soit pas précisément M. Dufaure qui ait ordonné des poursuites contre la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, on a mille chances pour une de ne pas se tromper en lui imputant cet exploit. Il n’aurait certes pas considéré comme une calomnie une erreur à ce sujet.</p>
+          <p style="txt_Normal">Ce n’est pas calomnier M. Jean Richepin que de lui prêter le ferme dessein, longtemps étudié, de lâcher un essaim de hannetons dans la salle des séances. Cette année-là manqua peut-être de hannetons, et nous fûmes privés de ce divertissement. Les hannetons durent être remplacés par un pierrot, et le pierrot finit par se transformer en pains à cacheter. La questure fit observer qu’à ce moment la presse cachetait énormément,</p>
+          <p style="txt_Normal">L’histoire peut assurer que M. Grévy n'a point surpris la course aérienne de ces pains à cacheter, habilement lancés entre le pouce et l’index, d’une pichenette.</p>
+          <p style="txt_Normal">Mais M. Bescherelle manifesta quelque étonnement de voir neiger des feuilles de nénuphar dans « le sein de la Chambre ».</p>
+          <p style="txt_Normal">Il ne connaissait pas la puissance créatrice et transformatrice des poètes, lui, poète, car il est pêcheur à la ligne !</p>
+          <p style="txt_Normal">Certainement la réapparition sur la scène apolitique de M. Raoul Duval n’a pas fait autant bruit que la <hi style="typo_Italique" rend="italic">Glu </hi>et les imprécations qu'il pourra lancer de la tribune au-dessus de laquelle sonne M. Brisson auront un retentissement moindre que les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>.</p>
+          <p style="txt_Normal">Aussi, la distribution des récompenses a-t-elle été proportionnée.</p>
+          <p style="txt_Normal">Laissez au député la semaine présente. Les journaux que nous ne lisons pas, et qui savent la politique, doivent à leurs lecteurs quelques commentaires sur l’élection du député intermittent qui remplace le léger Janvier de la Motte.</p>
+          <p style="txt_Normal">Donc, la semaine au politicien, mais au poète, le demi-siècle !</p>
+          <p style="txt_Normal">Epris du talent de M. Richepin, j’avoue pourtant que je n’imaginais pas avoir eu la chance de voisiner et de communier sous la forme du pain à cacheter vulgaire, avec un homme auquel on attribuerait le gouvernement d'un demi-siècle littéraire. Le dix-neuvième siècle n'est pas à plaindre. Il est dominé sur un versant par M. Victor Hugo, sur l’autre, par M. Jean Richepin. Nous savons bien que, pour certains critiques peinés d’avoir découvert un peu tard le poète de la <hi style="typo_Italique" rend="italic">Légende des Siècles</hi>, c’était encore le meilleur moyen de se rattraper que de saluer et de conserver dès son aurore le jeune maître des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Jusque vers 1875 on ignorait M. Victor Hugo, mais maintenant la lumière est faite, on proclame l’avènement de M Jean Richepin, et si l'on continue de s’éclairer, avec de la bonne volonté, vers 1899 ou après, l’on soupçonnera l'existence littéraire de Baudelaire.</p>
+          <p style="txt_Normal">Mais tant mieux, tant mieux pour les vivants.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

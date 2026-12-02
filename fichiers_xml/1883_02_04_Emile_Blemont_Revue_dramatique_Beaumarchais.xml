@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-02-04</term>
+        <term type="title">Revue dramatique</term>
+        <term type="author">Emile Blémont</term>
+        <term type="publisher">Beaumarchais</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Emile Blémont, « Revue dramatique », <hi style="typo_Italique" rend="italic">Beaumarchais</hi>, 4 février
+                            1883, p. 3-4.</head>
+          <p style="txt_Normal">La Glu, représentée samedi dernier à l'Ambigu, on
+                            plutôt à l'<hi style="typo_Italique" rend="italic">Ambiglu</hi>, comme
+                            disent les amis de l'auteur, est le début au théâtre de M. Richepin.</p>
+          <p style="txt_Normal">C'est <hi style="typo_Italique" rend="italic">Nana</hi>
+                            encadrée dans l’<hi style="typo_Italique" rend="italic">Arlésienne</hi>,
+                            compliquée de <hi style="typo_Italique" rend="italic">La Closerie des
+                            Genêts</hi> et couronnée par <hi style="typo_Italique" rend="italic">Le
+                            Mariage d'Olympe</hi>, ont immédiatement remarqué les critiques justes
+                            et sévères. Il y a de tout cela, en effet, dans <hi style="typo_Italique" rend="italic">La Glu</hi>. Il y a aussi des
+                            réminiscences d'un beau roman de Léon Cladel, <hi style="typo_Italique" rend="italic">Ompdrailles</hi>. J'y renvoie le lecteur et le
+                            spectateur ; comparer les textes et les idées serait long et fastidieux. <hi style="typo_Italique" rend="italic">Ompdrailles</hi> est d'ailleurs,
+                            une maîtresse œuvre qui vaut assurément le temps qu'on perdra à la lire
+                            ou à la relire.<lb/>Mais il y a autre chose encore que tout cela dans
+                            le nouveau mélodrame. Il y a le tempérament ou plutôt la manière de
+                            M. Richepin. C'est ce qu'il importe de juger. Si M. Richepin, avec des
+                            souvenirs de <hi style="typo_Italique" rend="italic">Ompdrailles</hi>,
+                            de <hi style="typo_Italique" rend="italic">l’Arlésienne</hi>, de <hi style="typo_Italique" rend="italic">Nana</hi>, de La Closerie, du <hi style="typo_Italique" rend="italic">Mariage d'Olympe</hi> et même
+                            d'autres œuvres encore, avait eu la force et la fortune de faire une
+                            créations supérieure, on ne saurait trop lui prodiguer les
+                            applaudissements. L'invention en art s'applique certainement au choix
+                            des matériaux employés par l'artiste, mais elle s'affirme surtout par
+                            l'idée et par l'émotion qu'il éprouve dans son travail et qu'il met dans
+                            son œuvre</p>
+          <p style="txt_Normal">On a inventé pour M. Richepin, ou peut-être il a
+                            inventé pour lui-même un mot qui le caractérise à tort ou à raison, le
+                            mot brutaliste. Tout un petit groupe, fort ambitieux et quelque peu
+                            tapageur, a pris cette qualification, les groupes réalistes et
+                            naturalistes lui paraissant perdus de fadeurs et de morbidesses.<lb/>De
+                            même que le naturalisme a été la caricature du romantisme, le brutalisme
+                            est devenu la charge du naturalisme. Que de mots en isme, dira-t on.
+                            Hélas ! je serais fort heureux de les remplacer tous par une rose, à la
+                            façon de Monselet. Mais ils ont envahi la critique ; et ces hannetons
+                            qui volent dans le cerveau de la Muse, il faut bien les attraper, pour
+                            que le public ne soit pas assourdi parleur bourdonnement.<lb/>L'histoire
+                            de notre littérature depuis trois siècles pourrait être résumée en peu
+                            de lignes. Avec les classiques de Louis XIV, prépondérance et bientôt
+                            tyrannie de l'esprit d'abstraction, de l'idée philosophique du type
+                            général et symbolique qui finit par se dépouiller si complètement de
+                            tout caractère individuel et de toute couleur locale, qu'il n'est plus
+                            qu'une âme sans corps, une âme en peine, un fantôme, un rien. Avec les
+                            romantiques, à l'aurore de notre siècle, restauration de la forme, de la
+                            force concrète, des manifestations plastiques. Phénomène analogue à
+                            celui de la Renaissance, après l'épuisement mystique du Moyen- Age.
+                            L'art restitue la substance, le corps, la vie, à la poésie ressuscitée.
+                            C'est un nouvel avril, c'est la floraison merveilleuse d'un printemps
+                            gonflé de sève jeune et féconde. Tout revêt les couleurs éclatantes et
+                            la plénitude harmonieuse des contours, qui annoncent la santé, la
+                            vigueur, l'énergie. Un équilibre superbe se fait entre la puissance
+                            intellectuelle et la puissance physique. L'âme heureuse de retrouver le
+                            corps, ne songe plus à l'asservir. Liberté pour toutes les facultés ; de
+                            l'homme. Revendication de tout ce qui le développe- l'élève, le
+                            complète, le fortifie, l'idéalise. Le poète a les pieds solidement
+                            appuyés sur la terre ferme et le- front dans les étoiles. Tout s'exalte
+                            et se divinise en un panthéisme inconscient. C'est le triomphe, c'est
+                            l'apothéose de l’école humaine.</p>
+          <p style="txt_Normal">***<lb/>Puis, arrivée au faite, la littérature du
+                            siècle aspire à redescendre. Le corps, la matière, cherchent à saisir le
+                            pouvoir despotique usurpé jadis par l'esprit. Le sentimentalisme fait
+                            une guerre acharnée à l'esprit philosophique aux idées hautes et
+                            générales. Le <hi style="typo_Italique" rend="italic">triumvirat</hi>,
+                            établi pendant quelques années de gloire entre le sens, le cœur et la
+                            raison, est violemment dénoncé.</p>
+          <p style="txt_Normal">L'école sentimentale livre bataille sur bataille, elle
+                            chante déjà victoire, quand, attaquée elle-même par l'école sensuelle,
+                            jusqu'alors sa suivante et son alliée, {4} elle voit son astre pâlir. De
+                            telle sorte qu'aujourd'hui nous voici échoués au bas de la pente, dans
+                            les marécages et les fondrières. Comme le XVIIIe siècle, après Rousseau
+                            et le culte de la nature, le XIXe siècle est entrainé, après Michelet et
+                            le naturalisme, aux dernières extrémités du monde matériel, aux
+                            exagérations ultimes de tout ce qu'il y a de bestial dans l'humanité.</p>
+          <p style="txt_Normal">Aux temps classiques, on ne se représentait
+                            généralement qu'en buste, suivant l'expression de Mme de Staël.
+                            Aujourd'hui, c'est le contraire. On supprimerait le buste volontiers. La
+                            partie supérieure disparaît. On ne considère plus que l'inférieur, le
+                            postérieur. Le cœur et le cerveau, rois jadis, sont exclus à présent.</p>
+          <p style="txt_Normal">Le ventre gouverne. « Frappe au ventre ! » dit, comme
+                            Agrippine, la Muse nouvelle aux petits Nérons à la mode. Et c'est
+                            pourquoi M. Richepin écrit La Glu. Car s'il s'est baptisé brutaliste, il
+                            n'est au fond ni brutal, ni naïf. Il y a certes, en lui, une certaine
+                            violence de tempérament. Mais je ne crois pas qu'il y ait une grande
+                            hardiesse d'esprit. Il veut frénétiquement être original ou passer pour
+                            tel ; mais l'originalité, jusqu'à présent, lui a presque toujours fait
+                            défaut.</p>
+          <p style="txt_Normal">Ce n'est pas un créateur. Il n'a rien inventé, il n'a
+                            même rien renouvelé ! Il a simplement exagéré, non les choses, mais les
+                            expressions.</p>
+          <p style="txt_Normal">On a prétendu qu'il réagissait contre l'école
+                            parnassienne. En réalité, il n'est autre chose qu'un parnassien déguisé
+                            en Couche-tout-nu, avec un maillot chair et un dictionnaire de l'argot
+                            dans la poche de son collant, et une petite fleur bourgeoise entre deux
+                            pages de son lexique. C'est un mouton, un mouton brun, très brun, qui se
+                            donne des airs de mouton enragé.</p>
+          <p style="txt_Normal">Rassurez-vous ; il n'a pas été mordu, et il ne mord
+                            pas. Pour varier son répertoire, il se revêt parfois de la peau d'un
+                            lion de l'Atlas, et bêle un rugissement terrible. On peut lui crier
+                            alors, comme on crie au personnage du Songe d'une nuit d'été : « Bien
+                            rugi ! lion ! » Mais on ne saurait frémir, et l'on ne se sent pas devant
+                            une force de la nature.</p>
+          <p style="txt_Normal">Avoir l'air très hardi, en restant très prudent, c'est
+                            très habile. Et les Philistins n'aiment rien tant qu'un Philistin comme
+                            eux qui ressemble à Samson, qui se laisse couper les cheveux par Dalila,
+                            mais qui ne renverse jamais, même quand sa chevelure est toute
+                            repoussée, les colonnes du temple sur les idoles et les idolâtres.</p>
+          <p style="txt_Normal"><lb/>Aussi, M. Prudhomme envisage-t-il avec assez de
+                            tendresse ce parnassien à rebrousse-poil, qui ne déchaîne l'animal que
+                            pour l'émasculer, qui ne tente des coups d'Etat littéraires que pour le
+                            bon motif, qui ne va de travers que pour rentrer dans le droit chemin,
+                            et qui ne s'enivre que pour servir d'Ilote à lui- même et aux autres. Il
+                            a beau descendre de la Courtille, on sait qu'il revient de l'Ecole
+                            normale et qu'il y retourne. On le sent à ses raffinements de naïveté, à
+                            ses ingénuités laborieuses, à ses préciosités bourrues. Il y a
+                            évidemment du vrai dans cet ancien aspirant au professorat, qui prêche
+                            le retour à l'état sauvage. Il fait son possible pour redevenir
+                            primitif, à l’instar des préraphaëlites anglais. Mais, comme dit son
+                            héros, <hi style="typo_Italique" rend="italic">il ne peut pas ! il ne
+                            peut pas </hi>! Ce n'est jamais qu'un Huron de la Sorbonne, encore qu'il
+                            se soit exercé à scalper dans ses moments perdus. Son <hi style="typo_Italique" rend="italic">p’tit gas</hi> reste toujours
+                            dans la peau d'un rhétoricien en rut, d'un normalien hystérique.</p>
+          <p style="txt_Normal">C'est un barbare, disent quelques-uns. Oui, mais un
+                            barbare seulement en apparence et pour la décoration, avec toutes les
+                            sciences et toutes les malices d'un concitoyen de Lucius Verus. La
+                            légende que Mme Agar déclame si bien au dernier acte de la Glu, marque à
+                            souhait ce double caractère. Ces vers ont la prétention d'être
+                            populaires, et on y reconnaît, à chaque mot, l'imitation faite de chic.
+                            Le refrain jure avec le couplet. C'est cherché, mais ce n'est pas
+                            trouvé.<lb/>Ce <hi style="typo_Italique" rend="italic">lon Ion laire</hi>
+                            et ce <hi style="typo_Italique" rend="italic">cœur saignant</hi> nous
+                            rappellent les petits Jésus coloriés, chers à l'imagerie religieuse,
+                            -qui ouvrent leur poitrine aux passants et montrent leur viscère percé
+                            de flèches. L'idée et l'expression sont également factices. C'est
+                            douceâtre et criard. Ce fait est tourné, ces sanglots détonnent.<lb/>Fleur
+                            des champs ou fleur des grèves, si l'on veut ; mais fleur artificielle
+                            et montée sur fil de fer ! Ne prenons pas des enfantillages vieillots
+                            pour le dernier mot de la poésie rustique ! En somme, la Glu a des
+                            qualités fort appréciables, avec ses défauts accentués. C'est une
+                            tentative faite en de bonnes conditions par un écrivain qui sait son
+                            métier ; et elle n'a pas été mal accueillie.<lb/>Je souhaite, de grand
+                            cœur, un grand succès pour le poète d'abord, puis pour Mme Sarah
+                            Bernhardt, qui a si bien monté ce drame, et pour ses interprètes qui
+                            sont excellents. Mes meilleures félicitations à Mlle Réjane, qui s'est
+                            mise au premier rang, et aussi à Naïk- Raynard. Tous mes compliments à
+                            MM. Decori, Richard, Petit. On ne pouvait mieux traduire l'idée de
+                            l'auteur. Et Mme Agar ! Quelle admirable comédienne !</p>
+          <p style="txt_Normal"><lb/>Quelle supériorité, quelle majesté, même dans
+                            cet humble rôle de vieille paysanne ! Et quel dommage qu'elle n'ait pas
+                            à s'affirmer en de plus hautes créations !</p>
+          <p style="txt_Normal">« Le besoin du vrai, si repoussant qu'il soit, a écrit
+                            Gautier, est un trait caractéristique de l'art espagnol ; l'idéal et la
+                            convention ne sont pas dans le génie de ce peuple, dénué complétement
+                            d'esthétique. » L'art naturaliste et brutaliste touche par là à l'art
+                            espagnol.</p>
+          <p style="txt_Normal"><lb/>Mais, faute d'idéal et d'esthétique, on arrive à
+                            adorer, comme en Espagne, des christs hideusement maquillés, des apôtres
+                            qui semblent sortir de la Cour des Miracles, et des saintes-vierges qui
+                            ne sont que des poupées. Prenons-y garde !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

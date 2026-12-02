@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-12-08</term>
+        <term type="title">Réclame</term>
+        <term type="author">Octave Mirbeau- « Réclame »</term>
+        <term type="publisher">Le Gaulois</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Octave Mirbeau- « Réclame », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 8 décembre 1884. p. 1.</head>
+          <p style="txt_Normal">Dès qu’on eut appris, sur le boulevard, la nouvelle de la folie de M. Jean Richepin, chacun s’écria, en esquissant un sourire : « Ce Richepin, quel malin ! ». Il ne vint à l’esprit de personne — même à ceux qui ne connaissent pas cette nature calculatrice et froide — que M. Jean Richepin pût être réellement fou, et tout le monde, au contraire, pensa que c’était M. Richepin lui-même qui, avec la complicité d’un ami — le poète Ponchon, peut-être — faisait ainsi courir, de par les cafés, le bruit de sa folie soudaine. On admirait surtout la mise en scène très ingénieuse, tout à fait nouvelle, qu’on eût dite réglée par M. Duquesnel, de ce drame empoignant : les trappistes refusant d’ouvrir la porte de leur cloître à l’auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, la malheureuse épouse partant à la poursuite du désespéré, et celui-ci, la saleté sur le corps et la révolte dans l’âme, s’enfonçant dans le désert, le désert mystérieux d’où nul n’est revenu, et où on nous le représentait déjà, aimé des panthères, domptant des lions et soulevant des peuplades errantes.</p>
+          <p style="txt_Normal">— Quelle superbe féerie, s’écria un jeune auteur dramatique, en avalant sa troisième absinthe. Je le vois. Il n’y a plus qu’à l’écrire… Et quels décors !... Le prologue se passe au Havre, à Sainte-Adresse… Violent, haletant, passionné… Ah ! les belles scènes, les rugissements terribles… et les coups de couteau, et du sang… Puis la mer, la mer furieuse, qui brise et gronde ; à l’arrière d’une barque fuyant à pleines voiles, Richepin, debout, dans la tempête, le poing tendu contre le ciel, tandis que, sur la jetée, une femme en noir s’évanouit dans les bras de Mme Guérard qui lui tape dans les mains et dit : « Nous le retrouverons, madame. » Maintenant, c’est le désert, tout rouge… Des touffes d’alfa, un palmier, un chameau, une autruche… La femme en noir, accompagnée de Mme Guérard et de M. Fernand Xau, un reporter que nous ferons très spirituel, comme il convient, entre, exténuée de fatigue. Elle s’assied sur le sable brûlant et se lamente. M. Fernand Xau, en préparant le repas du soir, se plaint vivement qu’il n’y ait ni cafés, ni bureaux télégraphiques dans le désert et se répand en plaisanteries gaies contre la routine de ces pays incomplètement civilisés. Tout à coup on entend un rugissement ; deux prunelles brillent dans l’ombre. C’est le lion qui rôde et qui a faim. Il va s’élancer sur les malheureuses femmes, quand un cavalier arabe, splendidement vêtu, arrive, descend de cheval, et, par des gestes farouches, fait reculer le roi du désert, qui se couche, rampe et, vaincu, vient lécher les pieds du cavalier. Ce cavalier, vous l’avez reconnu, c’est Richepin. Je passe sur mille péripéties émouvantes : la scène des deux femmes, ou trois, car l’épouse est partie aussi à la recherche du mari… Vous comprenez, je synthétise dans ces deux rôles la lutte du bien et du mal et j’ai trouvé des effets admirables… Enfin, au troisième acte, Richepin, devenu quelque chose comme le Mahdi, a soulevé tous les musulmans contre sa patrie. Il meurt tué, dans une bataille, par Ponchon, devenu capitaine de chasseurs d’Afrique et chez qui le patriotisme l’emporte sur l’amitié. Vous voyez le tableau d’ici : Richepin sur un monceau de cadavres ; à ses pieds, la femme en noir, poignard dans le cœur… et près d’elle, pleurant, Mme Guérard et M. Fernand Xau ; Ponchon, dans le fond, agitant le drapeau tricolore et criant : « Vive la France ! » et enfin, comme apothéose, l’épouse montant au ciel, soutenue par l’Espérance et la Résignation, aux ailes déployées…</p>
+          <p style="txt_Normal">Personne ne s’étonna, ni ne s’indigna. On résuma l’aventure par l’indulgente et boulevardière formule avec laquelle on résume tous les puffismes et les calembredaines de ce temps : « Elle est bien bonne ! » Puis on exprima cette idée que M. Richepin avait fait un livre ou achevé une pièce : « Il fait sa rentrée, ce garçon. » Comme on eût dit : « Il faut bien vivre ! » Cela paraissait tout naturel, qu’après un silence de quelques jours un homme de la taille de Richepin nous revînt, non point simplement, mais avec une histoire prodigieuse qui mît autour de son nom quelque chose comme du scandale et de la gloire de cirque, et donnât à son éditeur la chance de vendre quelques éditions de plus. Ce dont on s’étonne aujourd’hui, c’est qu’un auteur, pour faire de la réclame à son livre et lui assurer le succès, n’aille pas jusqu’au vol et à l’assassinat.</p>
+          <p style="txt_Normal">Le cas de M. Richepin — pour être le plus retentissant — n’est point un cas isolé, malheureusement. C’est le cas de presque tous les écrivains du moment. Chacun a son mode de publicité, sa petite agence personnelle, ses trucs pour lesquels, sans doute, il prend des brevets d’invention ; formidable concurrence aux agences connues et qui paient patente. L’un — comme s’il avait besoin de ces petites réclames périodiques — tous les huit jours, écrit dans les journaux que d’infâmes brigands usurpent son nom pour faire des dupes dans des hôtels de province, les casinos des stations thermales et même les maisons louches. Il y a des détails précis qui sont tout à son avantage, des anecdotes qui font rêver, des menaces qui donnent une crâne et terrible idée de l’écrivain. On fait appel au Procureur de la République, aux commissaires de police ; on met les juges d’instruction sur les dents, et, en fin de compte on ne trouve rien. Les quatre-vingt-six départements seront mis, de la sorte, à contribution. Naturellement, les journaux locaux s’emparent de la question, la discutent, jettent du « remarquable, de l’illustre, du génial » à la tête de l’auteur. Il en résulte une recrudescence dans la vente de ses livres, et c’est ce qu’on voulait. L’autre fait apitoyer tous les cœurs sur ses infortunes conjugales. Les histoires pleuvent, navrantes et scabreuses, qui excitent au plus haut point les curiosités malsaines et la pitié, amènent le désir et les larmes. D’autres rappellent leurs duels, leurs faillites, leurs bosses ; ils vont fouillant dans leur vie pour y trouver un ridicule, ou une honte, ou une malpropreté, ou une action d’éclat, et livrent tout cela en pâture à la voracité du public. Mensonge ou vérité, peu leur importe, pourvu qu’on parle, pourvu qu’on écrive, pourvu que le journal, le matin, aille porter à plus de cent mille lecteurs leur héroïsme ou leur infamie, dansant au haut de leur nom, l’enragé cancan de la publicité.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

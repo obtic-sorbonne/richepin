@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-12-29</term>
+        <term type="title">Les auteurs-acteurs</term>
+        <term type="author">Henri Second</term>
+        <term type="publisher">La France</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henri Second, « Les auteurs-acteurs », <hi style="typo_Italique" rend="italic">La France</hi>, 29 décembre
+                            1883, p. 3.</head>
+          <p style="txt_Normal">M. Jean Richepin, poète lyrique, auteur dramatique et
+                            romancier, vient d’ajouter une nouvelle corde à son arc. Il a débuté
+                            avant-hier au théâtre de la Porte-Saint Martin, dans le principal rôle
+                            de sa propre pièce. Est-ce bien un début, et le suppléant de M. Marais
+                            n’a-t-il pas déjà quelque peu « brûlé les planches » ? Les mauvaises
+                            langues vous diront que, la semaine dernière, le chansonnier des Gueux
+                            improvisai le mélodrame en chambre, alors que, un couteau de cuisine à
+                            la main, il se précipitait, à la suite de Mme Sarah Bernhard, dans un
+                            appartement habité. Les gens prétendument bien informés ajouteront que,
+                            bien avant cela, il battait la campagne avec des bohémiens, faisant la
+                            parade, interprétant des pantomimes, conviant et remerciant l’honorable <hi style="typo_Italique" rend="italic">socilliété</hi> dans les
+                            boniments de sa façon « tombant » au besoin l'amateur, avalant des
+                            sabres, jonglant avec des poignards, qui sait ? dansant peut-être sur la
+                            corde raide, avec ou sans balancier. Enfin, les rats de bibliothèque,
+                            les collectionneurs de vieux journaux, les gaillards qui, n’oubliant
+                            rien, savent tout et autre chose, vous rappellent que, bien avant tout
+                            cela encore, à une époque qui se perd dans la nuit des temps, M. Jean
+                            Richepin jouait lui-même, rue de La Tour d’Auvergne, un acte écrit en
+                            collaboration avec André Gill. </p>
+          <p style="txt_Normal">Nous n’aurons pas la cruauté de remonter jusque-là et
+                            de reprocher cette lointaine peccadille à notre auteur. D’ailleurs, tout
+                            le monde a, plus ou moins, passé par le petit théâtre de La
+                            Tour-d’Auvergne, et Paris est peuplé d’élèves de Talbot. Nous laisserons
+                            également de côté le roman comique en action attribué, à tort ou à
+                            raison, à un littérateur qui est aujourd’hui un parlait gentleman,
+                            généralement très correct d'attitudes et de manières. Et nous ne
+                            tiendrons dans la cause, comme on dit au Palais, que le fait éminemment
+                            parisien, absolument authentique, d’hier : l’apparition inopinée du M.
+                            Jean Richepin sur la scène de la Porte-Saint-Martin, dans la peau, ou
+                            tout au moins dans la pelure de Nana-Sahib.</p>
+          <p style="txt_Normal">Hâtons-nous de le reconnaître, le débutant a eu du
+                            succès. Plus qu’un succès de curiosité. Cela ne nous étonne pas. Il a
+                            assez de talent de reste, comme poète, pour en avoir un peu comme
+                            comédien. Ce succès l’encouragera sans doute à continuer. Et ainsi se
+                            trouvera définitivement constituée la grande trinité des
+                            auteurs-acteurs, interprétant eux-mêmes, devant le public, leurs
+                            chefs-d’œuvre. Il y avait Shakespeare et Molière ; il y aura Richepin.</p>
+          <p style="txt_Normal">Encore, pour ce qui concerne les deux premiers,
+                            faut-il faire quelques réserves. L’un et l’autre, en effet, effaçaient
+                            volontiers leur personnalité sur la scène qu’ils se contentaient de
+                            remplir de leur génie. Molière jouait généralement les tuteurs bafoués,
+                            les maris trompés, les Géronte et les Sganarelle, en un mot, les
+                            Ganaches. </p>
+          <p style="txt_Normal">La création du personnage d’Alceste est une exception
+                            dans sa carrière d’acteur. Quant à Shakespeare, il était moins exigeant
+                            encore. De véritables « pannes » lui suffisaient. Je me suis laissé
+                            conter par de vieux <hi style="typo_Italique" rend="italic">anas </hi>qu’il
+                            « faisait » le spectre dans <hi style="typo_Italique" rend="italic">
+                            Hamlet</hi>. Les « soiristes » du temps s’accordent même à constater
+                            qu’il le faisait avec un véritable <hi style="typo_Italique" rend="italic">esprit.</hi></p>
+          <p style="txt_Normal">M. Richepin, plus ambitieux que ses deux illustres
+                            prédécesseurs, vise aux grands jeunes premiers rôles. Quand on prend du
+                            galon… Et pourtant, bien franchement, toute plaisanterie mise de côté,
+                            ce galon-là ajoutera-t-il quelque chose à la couronne du poète ? Certes,
+                            il n’enlèvera rien à la dignité de l’homme ; le temps est passé ou les
+                            comédiens étaient traités en parias dans ce monde et en réprouvés dans
+                            l’autre.</p>
+          <p style="txt_Normal">Mais l’auteur dramatique ne ferait-il pas mieux de
+                            laisser sa pièce marcher toute seule et de ne point tolérer que sa
+                            personne serve de réclame à son œuvre ? Assurément, la réclame, très
+                            originale, doit réussir… au moins pendant quelques jours. Elle fera du
+                            bruit dans ce grand Landernau que les géographes appellent Paris, et
+                            elle attirera au théâtre la foule et les gros sous, l’une apportant les
+                            autres. Et puis, après ? Si l’on annonçait demain que M. Perrin va
+                            reprendre les <hi style="typo_Italique" rend="italic">Burgraves</hi>,
+                            avec Victor Hugo dans le rôle du trisaïeul, ou que, dorénavant, M. Emile
+                            Zola figurera dans <hi style="typo_Italique" rend="italic">Pot-Bouille</hi>,
+                            il y aurait tous les soirs, au Théâtre-Français et à l’Ambigu, quelques
+                            centaines de badauds de plus. Mais la gloire de Victor Hugo, la
+                            réputation littéraire de M. Zola n’en seraient guère rehaussées. Au
+                            contraire, sans être Boileau, il est permis de regretter que </p>
+          <quote rend="quotation" style="txt_Citation">…le sac ridicule, où Scapin
+                            l’enveloppe,</quote>
+          <quote rend="quotation" style="txt_Citation">Nous cache quelquefois l’auteur
+                            du <hi style="typo_Italique" rend="italic">Misanthrope</hi>.</quote>
+          <p style="txt_Normal">D’ailleurs, qui peut le plus ne peut pas toujours le
+                            moins. De très grands poètes auraient fait de pitoyables cabotins.
+                            Alfred de Musset, entre autres, lisait fort mal ses vers. Il
+                            bredouillait, mâchait la moitié de ses mots et avalait le reste. Le
+                            contraire se rencontre aussi quelquefois. M. Maurice Rollinat est,
+                            assure-t-on, un déclamateur de premier ordre. En somme, tout cela ne
+                            prouve pas que M. Richepin ait bien fait de monter, — ou plutôt de
+                            descendre, — sur les planches. Les heures qu’il passerait dans son
+                            cabinet de travail seraient, selon moi, mieux employées. Victor Hugo
+                            s’est adressé jadis un alexandrin dont tous les artistes
+                            producteurs : gens de lettres, compositeurs de musique, peintres
+                            pourraient faire leur profit : </p>
+          <quote rend="quotation" style="txt_Citation">Ami, cache ta vie et répands
+                            ton esprit. </quote>
+          <p style="txt_Normal">La vérité, la sagesse sont là. Je demande pardon à M.
+                            Richepin pour la liberté grande que je prends, moi, le premier venu, de
+                            lui donner un conseil. Mais c’est précisément parce qu’il émane du
+                            premier venu que ce conseil doit être pris en sérieuse considération. Il
+                            s’agit d’un poète dont j’aime et j'admire le talent. Je regrette de lui
+                            voir prendre une voie que je crois mauvaise, et je lui crie « casse-cou
+                            ». L’auteur dramatique est le général en chef, l’acteur est un soldat.
+                            La place du général en chef n’est pas aux avant-postes, surtout quand,
+                            au lieu de balles, il s’expose à y recevoir des pommes cuites. M.
+                            Richepin est auteur dramatique, qu’il reste auteur dramatique ; cela
+                            peut suffire à remplir la vie d’un homme. Qu’il fasse des pièces, qu’il
+                            tâche d’écrire des chefs d’œuvre et qu'il les laisse jouer par Mme Sarah
+                            Bernhardt et par M. Marais. Tout le monde y gagnera, M. Richepin plus
+                            que personne. A chacun son métier, les muses seront bien gardées. </p>
+          <p style="txt_Normal">Henri Second.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

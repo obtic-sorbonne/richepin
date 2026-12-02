@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-12-21</term>
+        <term type="title">Bataille de dames</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Petite République</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Bataille de dames », <hi style="typo_Italique" rend="italic">La Petite République</hi>, 21
+                            décembre 1883, p. 2.</head>
+          <p style="txt_Normal">Ce sont surtout les messieurs qui se sont battus ;
+                            mais il y avait des dames dans l’affaire, et si elles ne se sont pas…
+                            crêpé le chignon, c’est qu’on s’est jeté à temps entre les deux sœurs
+                            ennemies. </p>
+          <p style="txt_Normal">Voici la chose</p>
+          <p style="txt_Normal">Une actrice devenue bas-bleu, Mlle Marie Colombier,
+                            avait récemment fait paraître un livre intitulé : <hi style="typo_Italique" rend="italic">Sarah Barnum</hi>.</p>
+          <p style="txt_Normal">Titre transparent, n’est-ce pas, sous lequel il était
+                            facile de lire : Sarah-Bernhardt. D’autant plus facile que la directrice
+                            de la Porte-Saint-Martin était arrangée de la belle façon tout le long
+                            dudit volume.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Froufrou</hi>
+                            ne s’y est pas trompée, et mardi, munie d’une cravache, elle se rendait
+                            au domicile de Mlle Colombier. Avant, elle avait passé par le bureau de
+                            M. Clément, commissaire de police, pour lui demander aide et
+                            protection ; mais celui-ci lui avait fait comprendre que les choses n’en
+                            finiraient pas, si elle s’adressait à la justice. </p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Froufrou</hi>
+                            file donc comme une flèche chez son ennemie, monte quatre à quatre les
+                            étages, enfonce les portes, et, brandissant un poignard :</p>
+          <p style="txt_Normal">– Où est-elle, que je la tue, que je l’assomme, que je
+                            l’éventre !</p>
+          <p style="txt_Normal">Un monsieur Jehan Soudan, qui se trouvait là, se
+                            précipite ; il empêche une catastrophe ; mais, en même temps il est
+                            saisi lui-même par le champion de Mme Bernhardt, M. Jean Richepin, qui,
+                            lui, agite un couteau de cuisine en criant :</p>
+          <p style="txt_Normal">– Je te tire les boyaux du ventre !</p>
+          <p style="txt_Normal">Laissant les messieurs se débrouiller, les dames se
+                            pourchassent. Marie réussit à s’échapper par un escalier de service –
+                            comme le Trublot de <hi style="typo_Italique" rend="italic">Pot-Bouille</hi>.
+                            Furieuse, écumante, Sarah s’en prend alors aux bibelots chinois de
+                            l’appartement, qu’elle fauche comme un champ de blé. </p>
+          <p style="txt_Normal">En sortant, <hi style="typo_Italique" rend="italic">
+                            Froufrou</hi> a eu un mot épique. </p>
+          <p style="txt_Normal">Elle présente sa cravache au concierge de la maison :</p>
+          <p style="txt_Normal">– Elle me vient de maréchal Canrobert, mais je la
+                            donne à Mlle Colombier, comme souvenir !</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Dernière heure</hi>
+                            – M. Jean Richepin n’a pas tiré les boyaux du ventre de M. Jehan Soudan.</p>
+          <p style="txt_Normal">M. Richepin a même refusé de se mesurer en duel avec
+                            M. Soudan, qui, après l’incident, l’y avait provoqué.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

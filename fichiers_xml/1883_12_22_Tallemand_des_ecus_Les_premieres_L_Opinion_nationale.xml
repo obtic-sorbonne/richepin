@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-12-22</term>
+        <term type="title">Les premières</term>
+        <term type="author">Tallemand des écus</term>
+        <term type="publisher">L’Opinion nationale</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Tallemand des écus, « Les premières », <hi style="typo_Italique" rend="italic">L’Opinion nationale</hi>, 22
+                            décembre 1883, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Porte-Saint-Martin. – Première représentation de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, drame en cinq
+                            actes, sept tableaux, par M. Jean Richepin</p>
+          <p style="txt_Normal">M. Richepin fait partie du clan des jeunes écrivains
+                            dont il est convenu de dire qu'ils osent. <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> est donc la seconde audace théâtrale
+                            du poète de la Chanson, des Gueux. Et bien, en dépit de tout ce qu’on
+                            pourrait nous objecter, nous demeurons convaincu que pas plus <hi style="typo_Italique" rend="italic">La Glu</hi>, que le drame
+                            représenté hier à la Porte-Saint-Martin, ne feront faire un pas en avant
+                            à l’art dramatique. Cela nous amuse vraiment de voir piétiner, en
+                            marquant le pas, dans les sentiers battus de la convention, ceux qui ont
+                            la prétention de révolutionner le monde littéraire, et de créer de
+                            nouveaux moules avec les débris des anciens. Cela nous prouve une fois
+                            de plus qu’il n’y a rien de nouveaux sous le soleil, et que les poètes
+                            et les auteurs dramatiques se bercent d’illusions comme le reste des
+                            mortels.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Glu</hi>
+                            n’est en effet qu’un drame de Dennery. Il ne diffère des pièces de cet
+                            adroit dramaturge, que parce que celui-ci s’est toujours refusé à parler
+                            une langue que M. Richepin ne crains pas de faire passer sur ses lèvres.
+                            quant à <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, il nous
+                            semblait entendre le <hi style="typo_Italique" rend="italic">Tour du
+                            Monde en 80 jours</hi>, ou quelque autre fantaisie géographique de M.
+                            Verne qu’un poète de race se serait amusé à mettre en vers,</p>
+          <p style="txt_Normal">Ce n’est pas que le drame de M. Richepin soit sans
+                            mérite. II en est bourré au contraire. Il y règne à travers les scènes
+                            qui le composent un souffle poétique et un souffle dramatique de la plus
+                            exquise sincérité. Ce qui lui manque, c’est la mesure dans tout son
+                            ensemble, c’est l’équilibre, c’est la logique entre les diverses
+                            actions. Car il y a plusieurs actions dans ce drame qu’il est difficile
+                            de suivre d’un bout à l’autre, parce que les événements ne s’y
+                            enchaînent pas les uns aux autres, que l’auteur s’est dérobé à une
+                            exposition toujours nécessaire, et que bien des scènes inutiles, quoique
+                            admirables par elles-mêmes, tiennent en suspend l’attention du
+                            spectateur en le détachant de l’action principale.</p>
+          <p style="txt_Normal">Où est-elle cette action principale ? On croit à
+                            chaque instant l’avoir trouvée ; puis il ne s’agit plus de cela et il
+                            faut courir un autre lièvre. Ce qui a séduit M. Richepin, c’est le cadre
+                            grandiose du pays Hindou, c’est l’idée patriotique qu’il pouvait
+                            développer en ce cadre, plus qu’une intrigue dramatique proprement dite <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> est en effet la
+                            mise à la scène d’un épisode de la révolte des Cipayes, qu’eurent à
+                            réprimer les Anglais dans leur colonie des Indes, de 1857 à 1859 et
+                            Nana-Sahib n’est autre que le monstre avide de sang et de carnage devant
+                            qui les prisonniers ne trouvaient ni grâce, ni merci. Ce <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> pour mieux mener
+                            à bien ses secrets desseins, avait feint d’abord une soumission complète
+                            aux Anglais, encouragé par l’amour de Djamma, la fille du rajah
+                            Tippoo-Raï. Un esclave, un paria, Cimrou, a osé lever les yeux sur
+                            Djamma ; il demande sa- main en échange d’un secret qui doit mettre les
+                            révoltés en possession des trésors cachés de Siva. Repoussé et jeté dans
+                            les fers, il ne sera délivré qu’après que le bruit de la mort de
+                            Nana-Sahib aura été répandu après la défaite des Indiens. Les Anglais en
+                            effet, surpris une première fois, sont sauvés par la jalousie de Djamma,
+                            qui croit à l’amour de Nana-Sahib pour miss Ellen, la fille de lord
+                            Whisley et qui l’a fait évader. C’est la ruine de toutes les espérances
+                            de Nana-Sahib. Errant à travers le désert du Tigre, le Rajah que tout le
+                            monde croit mort, ne réparait à Cawnpore, sous les haillons d’un paria,
+                            que pour se dresser en face de Djamma, au moment où Cimrou va conduire à
+                            l’autel la fille de Tippoo-Raï, à qui il a promis de livrer les trésors
+                            secrets de Siva. Nana-Sahib n’échappe au supplice qui l’attend, que
+                            parce que personne ne veut reconnaître sous la vermine du mendiant, le
+                            puissant promoteur de la révolte du second tableau. Les sixième et
+                            septième tableau, nous conduisent par des chemins fantastiques dans le
+                            temple souterrain où gisent des richesses sans nombre. Tippoo-Raï et
+                            Djamma, guidés par Cimrou, ne tardent pas à y être rejoints par
+                            Nana-Sahib. Tous quatre y trouvent la mort. Nana Sahib et Djamma, dans
+                            les bras l’un de l'autre, après une scène d’agonie amoureuse, qui
+                            rappelle de très près le dernier acte de d’<hi style="typo_Italique" rend="italic">Hernani</hi> de Victor Hugo.</p>
+          <p style="txt_Normal">Tel est ce drame, qui ne comporte pas par lui-même
+                            l’originalité à laquelle il prétend, et qui procède de tous les
+                            mélodrames connus par la forme, sinon par la langue. Il est
+                            merveilleusement mis en scène. Si nous disons en effet, que les décors
+                            sont signés : Carpezac, Rubi, Chaperon et Robecchi, que les costumes ont
+                            été dessinés par Clairins, on comprendra la vérité de notre assertion.
+                            C’est un spectacle éblouissant. C'est l’Inde évoquée devant nous dans
+                            toute sa splendeur féerique, dans toute sa majesté orientale. Les deux
+                            dernières décorations, celles des chemins qui conduisent au temple
+                            souterrain surtout, sont d’un effet saisissant. Un divertissement pour
+                            lequel Massenet a écrit une musique très colorée et très pittoresque,
+                            ajoute à la beauté du spectacle.</p>
+          <p style="txt_Normal">Quant à l’interprétation elle est bien inégale. M.
+                            Marais est farouche jusqu’au paroxysme et pousse l’exagération au point
+                            de barbouiller les tirades réussies de M. Richepin. Le public s’est
+                            montré pour lui d’une froideur justifiée. Le succès masculin a été pour
+                            M. Volny, dans le rôle deCirnrou, et pour M. Laray, qui nus haillons
+                            d’un prophète mendiant, t’est fait souvent très justement applaudir.
+                            Arrivons à Mme Sarah Bernhardt qui rend supportable le mauvais rôle de
+                            Djamma, dans lequel elle a des élans de tendresse, de passion et de
+                            colère, quelle traduit avec cette voix merveilleuse que tout le monde a
+                            dans l’oreille et qui lui a valu depuis le premier vers jusqu'au
+                            dernier, un véritable triomphe.</p>
+          <p style="txt_Normal">Tallemant des Ecus.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

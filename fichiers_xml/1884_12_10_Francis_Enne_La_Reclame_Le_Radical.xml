@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-12-10</term>
+        <term type="title">La Réclame</term>
+        <term type="author">Francis Enne</term>
+        <term type="publisher">Le Radical</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Francis Enne, « La Réclame », <hi style="typo_Italique" rend="italic">Le Radical</hi>, 10 décembre 1884, p. 1.</head>
+          <p style="txt_Normal">— C'était une réclame, cette folie de Richepin !</p>
+          <p style="txt_Normal">Voilà ce que, définitivement, tout le monde se dit maintenant, voilà ce qu'on publie ; et, jamais on ne pourra persuader à qui que ce soit qu'il en peut être autrement.</p>
+          <p style="txt_Normal">Richepin, lui-même, écrirait avec son sang un poème entier pour prouver au public qu'il n'est en rien mêlé à cette « fumisterie » on ne le croirait pas.</p>
+          <p style="txt_Normal">Sarah Bernhardt, elle-même, irait dans toutes les cours chanter de sa voix d'or l'innocence de Richepin dans cette opération, qu'on ne lui jetterait pas un sou pour lui prouver qu'on est ému et qu'on croit à cette innocence.</p>
+          <p style="txt_Normal">J'avoue que ce procédé de publicité ne m'a guère amusé ; il est un peu trop simple, légèrement vieux jeu, et il n'est pas digne de l'auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, ni des amis qui l'entourent. Ce mode de réclame n'a ni la finesse gauloise des annonces de Vassy pour la fameuse bretelle, ni l'excentricité américaine des journalistes yankees ; il n'a même pas la goguenardise vantarde des Marseillais.</p>
+          <p style="txt_Normal">De tous temps, des gens se sont fait passer pour fous, afin qu'on s'occupe d'eux. Demandez des renseignements à un homme illustre : M. Gounod, l'auteur de <hi style="typo_Italique" rend="italic">Faust</hi>.</p>
+          <p style="txt_Normal">Il y en a même qui ont fait croire à leur mort.</p>
+          <p style="txt_Normal">Un de nos confrères de la presse réactionnaire, M. Mirbeau, relève le fait en question et se montre fort mécontent ; il est même un peu dur pour Richepin, car il fait remarquer que des hommes comme Barbey d'Aurevilly et Leconte de Lisle ont dédaigné l'emploi de pareils moyens pour se faire connaître, et n'en sont pas moins connus. Le parallèle, il me semble, est au moins impertinent.</p>
+          <p style="txt_Normal">M. Mirbeau, avec une véritable colère, réprouve l'emploi de pareils moyens, et trouve, avec raison, qu'on abaisse l'art et le talent quand on a recours à la réclame mystificatrice ainsi comprise.</p>
+          <p style="txt_Normal">Tout cela est fort juste, en effet. Je doute que l'œuvre prochaine de Richepin soit d'une valeur plus grande à cause de ce grand « potin », et la folie simulée ne pourra se changer subitement en hénie.</p>
+          <p style="txt_Normal">Cependant, faut-il beaucoup en vouloir aux poètes et aux gens de lettres de notre génération, quand, à l'instar des marchands de moutarde, ils osent se faire de la réclame avec impudence ?</p>
+          <p style="txt_Normal">Faut-il les considérer comme des honnêtes parce qu'ils cherchent à se donner une plus-value à l'aide du puffisme ?</p>
+          <p style="txt_Normal">Ce serait être bien sévère, en vérité.</p>
+          <p style="txt_Normal">Sans aller aussi loin que le poète dont il s'agit ici, on a certes le droit de se faire valoir, et je sais peu de mes confrères qui s'en privent.</p>
+          <p style="txt_Normal">Même les plus timides, les plus ambitieux sont forcés, aujourd'hui, de déployer une certaine activité, quand ils publient un livre auquel ils croient, qui leur a coûté des nuits sans sommeil pour pouvoir le faire annoncer et le faire critiquer dans les journaux.</p>
+          <p style="txt_Normal">Quand ils ont enfin décidé un éditeur à leur acheter le livre, à le mettre en vente, il faut qu'ils aillent eux-mêmes solliciter dix lignes par ici, un article là, une citation ailleurs ; et, disons la vérité : le mieux, c'est de faire son éloge soi-même et de le remettre à un confrère qui l'insère dans le journal avec d'autant plus de joie que c'est de la besogne toute faite.</p>
+          <p style="txt_Normal">Et, plus le siècle avance en âge, plus la réclame sera dévorante, plus on en aura besoin, plus l'artiste se verra obligé de s'identifier avec les finesses commerciales, plus il se verra obligé de délaisser son art afin de songer aux trucs nécessaires pour le mettre en lumière.</p>
+          <p style="txt_Normal">Et il n'est pas douteux qu'un homme plein de talent, s'il néglige ces détails ennuyeux et avilissants, ne parviendra jamais à sortir de l'obscurité.</p>
+          <p style="txt_Normal">Pour le poète, il ne s'agit pas comme jadis de « prendre son luth », il faut qu'il « courre l'annonce ». Il en est de même pour les romanciers, les philosophes, les auteurs dramatiques.</p>
+          <p style="txt_Normal">Il faut qu'on crie soi-même : « Je suis un grand homme » on finit par vous croire. C'est là ce qu'a très bien compris Jean Richepin, et ce qu'ont saisi aussi beaucoup de nos contemporains ; mais, véritablement, il en est qui vont un peu loin.</p>
+          <p style="txt_Normal">Il est bien certain qu'en fin de compte les grands ignorés, les simples, les modestes qui ont un véritable mérite seront connus quand même, plus tard, après leur mort. On leur rendra alors justice et on les plaindra d'avoir été méconnus ; ils seront classés sérieusement dans l'art du siècle où ils ont vécu et souffert ; on leur élèvera même des statues.</p>
+          <p style="txt_Normal">Tout cela est très beau, mais quel sera le bénéfice pour ces grands hommes ? Ils auront leur monument, leur gloire, et après ? Ils n'en seront pas moins pourriture et poussière, tandis que les hardis qui auront mis en œuvre la réclame durant leur existence, ceux-là auront mené joyeux train et se seront vus grands hommes et acclamés par leurs contemporains.</p>
+          <p style="txt_Normal">C'est vraiment plus pratique, la réclame, n'est-ce pas ?</p>
+          <p style="txt_Normal">FRANCIS ENNE</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

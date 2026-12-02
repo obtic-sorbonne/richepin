@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-06-09</term>
+        <term type="title">Courrier de la semaine</term>
+        <term type="author">Gérome</term>
+        <term type="publisher">Vert-Vert</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Gérome, « Courrier de la semaine », <hi style="typo_Italique" rend="italic">Vert-Vert</hi>, 9 juin 1884, p. 2.</head>
+          <p style="txt_Normal">Aimez-vous Sapho ? On l’a mise partout, partout en même temps, en opéra (et avec quel éclat, vous le savez), en roman (il est vrai que la Sapho de M. Daudet n’est, en réalité, qu’un modèle d’atelier qui posa pour la Sapho de Ciésinger) et en histoire. C’est le terrible M. Richepin qui a consenti à se faire le biographe de Sapho. On ne comprend guère une telle condescendance de la part d'un Touranien comme M. Jean Richepin. Car vous savez que M. Richepin est Touranien. Il se reconnaît tel, vous dit-il, à ses yeux de cuivre,</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Son</hi> torse d’écuyer et <hi style="typo_Italique" rend="italic">son</hi> mépris des lois ; </p>
+          <p style="txt_Normal">je ne discute pas le signalement, et j’accorde à M. Richepin une origine purement touranienne. J’hésite seulement à croire que cette particularité ethnique suffise à justifier le mépris subit et illimité que l’auteur des Blasphèmes éprouve pour tous les Indo-Européens. M. Richepin est dur pour nous, pauvres blancs, dont le sang bleu, dit-il, nous monte au cerveau. Il reproche aux Aryas d’être religieux, de respecter les vieillards et d’aimer les tentants. Ce sont là, pour un Touranien, de coupables faiblesses. A-t-il découvert que Sapho, de Lesbos, bascula Sapho, poétesse comme il est poète, était aussi Touranienne comme il est Touranien. Les Lesbiennes... Mais laissons ce sujet délicat et quittons Sapho pour lady Macbeth. Nous retrouvons encore chez elle M. Richepin.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">On sait que Rachel se préposait, dans ses derniers temps, de jouer ce rôle de Lady Macbeth que joue en ce moment Mme Sarah Bernhardt. Le souvenir de mistress Siddons la hantait. Comme on lui disait que l’actrice anglaise avait tout épuisé, surtout dans la scène de somnambulisme :</p>
+          <p style="txt_Normal">— Oh ! mais j’ai une idée, moi, répondit la tragédienne française. Je lécherai ma main.</p>
+          <p style="txt_Normal">Se lécher la main, c’était passer Shakespeare là même où il passe tous les autres génies, c’est-à-dire dans l’expression de l’instinct animal. On n’attendait pas sans doute une audace de ce genre chez la noble interprète de Corneille. Mme Sarah Bernhardt n'a pas cette audace. Elle ne lèche pas a ses mains, ces petites mains que tons les parfums de l’Arabie ne purifieraient pas ». Elle se contente d&lt;- h-s frotter désespérément. Je crois qu'elle fait bien et que la terrible scène de somnambulisme n’a rien à gagner à l’idée singulière de Rachel.</p>
+          <p style="txt_Normal">Puisque nous parlons de Macbeth, je vous con fierai que je le plains.</p>
+          <p style="txt_Normal">Je le plains non à cause de beaucoup de vilains mots que M. Jean Richepin lui fait dire, à lui et à sa femme, sans que l’exactitude de la traduction l’exige le moins du monde. Je le plains non pour <hi style="typo_Italique" rend="italic">ce poignard culotté</hi>, ces tétins, cette cervelle qui jute et autres choses moins shakespearienne que richepinesques dont on nous l’a gâté. Je le plains parce qu’il a été calomnié. Macbeth n’était pas ce que l’ont fait Shakespeare et la légende. Macbeth était bon, dit l’histoire.</p>
+          <p style="txt_Normal">« Elle peut dire tout ce qu’elle voudra, la pauvre histoire, s’écrie M. James Darmesteter à qui l’emprunte ces détails ; tant qu’il y aura une littérature européenne, tant que la tradition du génie vivra, Macbeth restera, de par Shakespeare, un des types sinistres de l’humanité, une des figures du groupe maudit dont Caïn fut la première »</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

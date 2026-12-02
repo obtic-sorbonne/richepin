@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-12-20</term>
+        <term type="title">L’affaire Sarah Bernhardt Marie Colombier</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Presse</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « L’affaire Sarah Bernhardt
+                            Marie Colombier »<hi style="typo_Italique" rend="italic">, La Presse</hi>,
+                            20 décembre 1883, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves
+                            Jacq.</p>
+          <p style="txt_Normal">Depuis vingt-quatre heures, le demi-monde parisien et
+                            le monde des cabootins sont agités par une monture tragi-comique. Le <hi style="typo_Italique" rend="italic">Figaro</hi> et quelques autres
+                            feuilles ont fait de cette aventure un récit fantaisiste, embelli pour
+                            la plus grande gloire de l'héroïne principale. Le <hi style="typo_Italique" rend="italic">Figaro</hi> est un maitre
+                            farceur. Voici, d’après le <hi style="typo_Italique" rend="italic">
+                            Clairon</hi>, le récit sincère des faits :</p>
+          <quote rend="quotation" style="txt_Citation">Une histoire bien parisienne
+                            est en train de se passer à l’heure qu’il est.</quote>
+          <quote rend="quotation" style="txt_Citation">Il y a quelques jours
+                            paraissait un volume signé par Mlle Marie Colombier, intitulé <hi style="typo_Italique" rend="italic">Sarah Barnum</hi>, et dans
+                            lequel Mme Sarah Bernhardt était, paraît-il, visée, égratignée, et même
+                            diffamée.</quote>
+          <quote rend="quotation" style="txt_Citation">Cet ouvrage est gros d’orages,
+                            il faut le croire, car il a eu pour premier résultat un duel entre M.
+                            Bonnetain, l’auteur de sa préface, et M. Mirbeau, qui l’avait apprécié
+                            sévèrement dans son journal. Au cours de la rencontre, M. Bonnetain a
+                            reçu un léger coup d’épée.</quote>
+          <quote rend="quotation" style="txt_Citation">Mais ce n’est pas tout. Mme
+                            Sarah Bernhardt n’étant pas défendue par les lois, a voulu se faire
+                            justice elle-même, comme Me Agar dans la <hi style="typo_Italique" rend="italic">Glu</hi>.</quote>
+          <quote rend="quotation" style="txt_Citation">Hier, à trois heures de
+                            l’après-midi, Mlle Marie Colombier recevait chez-elle, 9, rue de Thann,
+                            Mlle Marie Desfresnes, artiste dramatique, et M. Jehan Soudan, qui, à la
+                            veille de se rendre en Espagne, était venu faire une visite d’adieux.</quote>
+          <quote rend="quotation" style="txt_Citation">Tout d’un coup, la porte
+                            s’ouvre bruyamment, et M. Maurice Bernhardt apparaît, la canne à la
+                            main.</quote>
+          <quote rend="quotation" style="txt_Citation">Mlle Marie Colombier,
+                            interloquée, balbutie :</quote>
+          <quote rend="quotation" style="txt_Citation">-Que demandez-vous ? Quelle
+                            singulière façon de se présenter !</quote>
+          <quote rend="quotation" style="txt_Citation">Mademoiselle, vous n’êtes
+                            qu’une fille.</quote>
+          <quote rend="quotation" style="txt_Citation">-Monsieur, je répondrai à
+                            Madame votre mère ; mes démêlés avec Mme Sarah Bernhardt ne regardent
+                            qu’elle et moi ; vous n’avez pas à intervenir.</quote>
+          <quote rend="quotation" style="txt_Citation">Je vous répète que vous n’êtes
+                            qu’une fille. Je vous cravacherai à la première occasion.</quote>
+          <quote rend="quotation" style="txt_Citation">Sur ces entrefaites, MM. Ker
+                            Bernhardt, cousin de Mme Sarah Bernhardt, et Stevens, fils du peintre
+                            bien connu, apparaissent dans le salon, engagent M. Maurice Bernhardt à
+                            se retirer et l’emmènent</quote>
+          <quote rend="quotation" style="txt_Citation">Quelques minutes plus tard,
+                            Mlle Marie Colombier entend dans l’antichambre un bruit de voix. La
+                            camériste s’efforce de défendre l’accès des appartements de sa maîtresse
+                            à plusieurs personnes qui insistent avec énergie.</quote>
+          <quote rend="quotation" style="txt_Citation">Une violente altercation
+                            éclate, les pas se rapprochent, les voix résonnent, aigües et irritées.</quote>
+          <quote rend="quotation" style="txt_Citation">La porte s’ouvre une seconde
+                            fois avec fracas, et Mme Sarah Bernhardt elle-même, brandissant un
+                            poignard, M. Jean Richepin, armé d’un couteau de cuisine, M. Maurice
+                            Bernhardt, toujours avec sa canne, envahissent le salon.</quote>
+          <quote rend="quotation" style="txt_Citation">Une lutte homérique s’engage.
+                            Mlle Marie Colombier se défend comme elle peut, avec le parapluie de M.
+                            Jehan Soudan, qui, de son côté, s’efforce, des pieds et des pains, de
+                            repousser les assaillants.</quote>
+          <quote rend="quotation" style="txt_Citation">M. Jean Richepin, apercevant le
+                            dessin de Willette, qui est reproduit sur la couverture de <hi style="typo_Italique" rend="italic">Sarah-Barnum</hi>, fait voler le
+                            cadre en éclats et lacère l’œuvre du dessinateur.</quote>
+          <quote rend="quotation" style="txt_Citation">Puis il se retourne contre M.
+                            Jehan Soudan, et lui porte un coup de couteau qui l’atteint, peu
+                            gravement d’ailleurs, à la face antérieure du poignet droit.</quote>
+          <quote rend="quotation" style="txt_Citation">Cependant, Mlle Marie Colombier
+                            s’est échappée.</quote>
+          <quote rend="quotation" style="txt_Citation">Alors commence une poursuite
+                            indescriptible.</quote>
+          <quote rend="quotation" style="txt_Citation">Les justiciers courent et
+                            bondissent à travers l’appartement.</quote>
+          <quote rend="quotation" style="txt_Citation">D’un coup d’épaule, M. Jean
+                            Richepin fait sauter une porte.</quote>
+          <quote rend="quotation" style="txt_Citation">-Mille francs pour toi, dit-il,
+                            à la camériste morte de peur, si tu m’indiques la retraite de ta
+                            maîtresse. Où est-elle, que je lui ouvre les boyaux ?</quote>
+          <quote rend="quotation" style="txt_Citation">-Où est cette fille ? crie M.
+                            Maurice Bernhardt.</quote>
+          <quote rend="quotation" style="txt_Citation">Quant à <hi style="typo_Italique" rend="italic">Froufrou</hi>, elle assouvit sa
+                            rage dans le cabinet de toilette : elle met en lambeaux les robes et les
+                            jupes de son ennemie.</quote>
+          <quote rend="quotation" style="txt_Citation">La salle à manger est livrée au
+                            pillage : partout des bibelots en miettes, et des débris de vaisselle.</quote>
+          <quote rend="quotation" style="txt_Citation">Enfin, après avoir satisfait
+                            leur juste colère, Mme Sarah Bernhardt et ses défenseurs se sont
+                            retirés.</quote>
+          <quote rend="quotation" style="txt_Citation">Epilogue : M. Jehan soudan va
+                            envoyer ses témoins à M. Jean Richepin.</quote>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

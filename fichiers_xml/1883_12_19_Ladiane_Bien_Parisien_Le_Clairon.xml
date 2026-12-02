@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-12-19</term>
+        <term type="title">Bien Parisien !</term>
+        <term type="author">Ladiane</term>
+        <term type="publisher">Le Clairon</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Ladiane, « Bien Parisien ! », <hi style="typo_Italique" rend="italic">Le Clairon</hi>, 19 décembre
+                            1883, p. 1. </head>
+          <p style="txt_Normal">Une histoire bien parisienne est en train de se passer
+                            à l’heure qu’il est.</p>
+          <p style="txt_Normal">Il y a quelques jours paraissait un volume signé par
+                            Mlle Marie Colombier, intitulé <hi style="typo_Italique" rend="italic">Sarah
+                            Barnum</hi>, et dans lequel Mme Sarah Bernhardt était, paraît-il, visée,
+                            égratignée, et même diffamée.</p>
+          <p style="txt_Normal">Cet ouvrage est gros d’orages, il faut le croire, car
+                            il a eu pour premier résultat un duel entre M. Bonnetain, l’auteur de sa
+                            préface, et M. Mirbeau, qui l’avait apprécié sévèrement dans son
+                            journal. Au cours de la rencontre, M. Bonnetain a reçu un léger coup
+                            d’épée.</p>
+          <p style="txt_Normal">Mais ce n’est pas tout. Mme Sarah Bernhardt n’étant
+                            pas défendue par les lois, a voulu se faire justice elle-même, comme Me
+                            Agar dans la <hi style="typo_Italique" rend="italic">Glu</hi>.</p>
+          <p style="txt_Normal">Hier, à trois heures de l’après-midi, Mlle Marie
+                            Colombier recevait chez elle, 9, rue de Thann, Mlle Marie Desfresnes,
+                            artiste dramatique, et M. Jehan Soudan, qui, à la veille de se rendre en
+                            Espagne, était venu faire une visite d’adieux.</p>
+          <p style="txt_Normal">Tout d’un coup, la porte s’ouvre bruyamment, et M.
+                            Maurice Bernhardt apparaît, la canne à la main.</p>
+          <p style="txt_Normal">Mlle Marie Colombier, interloquée, balbutie :</p>
+          <p style="txt_Normal">-Que demandez-vous ? Quelle singulière façon de se
+                            présenter !</p>
+          <p style="txt_Normal">Mademoiselle, vous n’êtes qu’une fille.</p>
+          <p style="txt_Normal">-Monsieur, je répondrai à Madame votre mère ; mes
+                            démêlés avec Mme Sarah Bernhardt ne regardent qu’elle et moi ; vous
+                            n’avez pas à intervenir.</p>
+          <p style="txt_Normal">Je vous répète que vous n’êtes qu’une fille. Je vous
+                            cravacherai à la première occasion.</p>
+          <p style="txt_Normal">Sur ces entrefaites, MM. Ker Bernhardt, cousin de Mme
+                            Sarah Bernhardt, et Stevens, fils du peintre bien connu, apparaissent
+                            dans le salon, engagent M. Maurice Bernhardt à se retirer et l’emmènent</p>
+          <p style="txt_Normal">Quelques minutes plus tard, Mlle Marie Colombier
+                            entend dans l’antichambre un bruit de voix. La camériste s’efforce de
+                            défendre l’accès des appartements de sa maîtresse à plusieurs personnes
+                            qui insistent avec énergie.</p>
+          <p style="txt_Normal">Une violente altercation éclate, les pas se
+                            rapprochent, les voix résonnent, aigües et irritées.</p>
+          <p style="txt_Normal">La porte s’ouvre une seconde fois avec fracas, et Mme
+                            Sarah Bernhardt elle-même, brandissant un poignard, M. Jean Richepin,
+                            armé d’un couteau de cuisine, M. Maurice Bernhardt, toujours avec sa
+                            canne, envahissent le salon.</p>
+          <p style="txt_Normal">Une lutte homérique s’engage. Mlle Marie Colombier se
+                            défend comme elle peut, avec le parapluie de M. Jehan Soudan, qui, de
+                            son côté, s’efforce, des pieds et des pains, de repousser les
+                            assaillants.</p>
+          <p style="txt_Normal">M. Jean Richepin, apercevant le dessin de Willette,
+                            qui est reproduit sur la couverture de <hi style="typo_Italique" rend="italic">Sarah-Barnum</hi>, fait voler le cadre en éclats et
+                            lacère l’œuvre du dessinateur.</p>
+          <p style="txt_Normal">Puis il se retourne contre M. Jehan Soudan, et lui
+                            porte un coup de couteau qui l’atteint, peu gravement d’ailleurs, à la
+                            face antérieure du poignet droit.</p>
+          <p style="txt_Normal">Cependant, Mlle Marie Colombier s’est échappée.</p>
+          <p style="txt_Normal">Alors commence une poursuite indescriptible.</p>
+          <p style="txt_Normal">Les justiciers courent et bondissent à travers
+                            l’appartement.</p>
+          <p style="txt_Normal">D’un coup d’épaule, M. Jean Richepin fait sauter une
+                            porte.</p>
+          <p style="txt_Normal">-Mille francs pour toi, dit-il, à la camériste morte
+                            de peur, si tu m’indiques la retraite de ta maîtresse. Où est-elle, que
+                            je lui ouvre les boyaux ?</p>
+          <p style="txt_Normal">-Où est cette fille ? crie M. Maurice Bernhardt.</p>
+          <p style="txt_Normal">Quant à <hi style="typo_Italique" rend="italic">
+                            Froufrou</hi>, elle assouvit sa rage dans le cabinet de toilette : elle
+                            met en lambeaux les robes et les jupes de son ennemie.</p>
+          <p style="txt_Normal">La salle à manger est livrée au pillage : partout des
+                            bibelots en miettes, et des débris de vaisselle.</p>
+          <p style="txt_Normal">Enfin, après avoir satisfait leur juste colère, Mme
+                            Sarah Bernhardt et ses défenseurs se sont retirés.</p>
+          <p style="txt_Normal">Epilogue : M. Jehan soudan va envoyer ses témoins à M.
+                            Jean Richepin.</p>
+          <p style="txt_Normal">M. Prudhomme dirait que tout cela est très
+                            regrettable.</p>
+          <p style="txt_Normal">Mettons que c’est bien parisien, et n’en parlons plus.</p>
+          <p style="txt_Normal">LADIANE </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

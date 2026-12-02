@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-12-31</term>
+        <term type="title">Paris au jour le jour</term>
+        <term type="author">Adolphe Racot</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Adolphe Racot, « Paris au jour le jour », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 31 décembre
+                            1883, p. 4.</head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">L'apparition de M. Jean Richepin dans le rôle de
+                            Nana-Sahib, ne pouvait manquer de provoquer force chroniques
+                            rétrospectives sur les divers auteurs dramatiques qui, depuis l'origine
+                            du théâtre, ont joué eux-mêmes leurs pièces.</p>
+          <p style="txt_Normal">Je préfère, à ces souvenirs trop anciens, ceux, très
+                            personnels, que donne, dans la Liberté, M. Drumont, sur les
+                            commencements de M. Richepin. L'auteur de Nana-Sahib faisait, vers la
+                            fin de l'Empire, partie d'un petit cénacle littéraire, qui se tenait rue
+                            Visconti (ancienne rue des Marais-Saint Germain où VÉCUT Racine, et où
+                            Balzac fut imprimeur), chez M. Mario Proth, auteur de la brochure alors
+                            célèbre : Place aux jeunes.</p>
+          <quote rend="quotation" style="txt_Citation">Il ne venait pas là seulement
+                            des poètes, comme MM. Paul Arène et Ernest d'Hervilly. On y voyait aussi
+                            des peintres, des journalistes et même de futurs hommes politiques comme
+                            Yves Guyot et Sigismond Lacroix. Yves Guyot avait de l'esprit, du feu,
+                            des idées qui, d'ailleurs, étaient généralement fausses ; Sigismond
+                            Lacroix, terne et blafard, ne proférait jamais un mot. Un naïf se serait
+                            dit : « Le premier réussira, jouera un rôle, sera député de Paris. » Un
+                            bien avisé, au contraire, aurait prévu dès lors que c'était le
+                            silencieux et le terne qui devait avoir la bonne place.</quote>
+          <p style="txt_Normal">M. Richepin était l'un des habitués de ces réunions et
+                            M. Drumont, qui les fréquentait aussi, raconte quelles impressions
+                            exerçait, dès ce temps-là, le futur poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>.</p>
+          <p style="txt_Normal">A une certaine heure de la soirée, il récitait
+                            ordinairement la <hi style="typo_Italique" rend="italic">Guerre aux
+                            dieux</hi>. La Guerre aux dieux était une sorte d'imitation de Lucrèce,
+                            où les vers bien frappés n'étaient pas rares et où les dieux de toutes
+                            les théogonies étaient insultés, arrachés de leur autel et traînés dans
+                            la boue : Anubis, Siva, Brahma, Vishnou, Jupiter, Odin, tous y
+                            passaient. Le poète cinglait tous ces usurpateurs de ses hémistiches
+                            indignés en les invitant à sortir de leur nuage afin qu'il put les
+                            fouailler lotit à son aise.</p>
+          <p style="txt_Normal">Qu'avaient fait tous ces pauvres dieux à.' Richepin
+                            pour exciter tant de courroux ? On ne le- découvrira probablement jamais
+                            ; mais ce qui éveillait l'intérêt, c'était la façon de dire. Cette
+                            pièce, qui contenait un millier de vers, Richepin la disait, du
+                            commencement à la fin, sur un ton très haut, mais sans détonner, sans
+                            que la voix baissât une minute avec une continuité de violence d'un
+                            effet saisissant. Le geste, très rare, était d'une simplicité et d'une
+                            justesse absolues. Pour tous ceux qui étaient là, c'était un spectacle
+                            intéressant. Accoudé à la cheminée, les cheveux rejetés en arrière, le
+                            poète paraissait vraiment réaliser l'idéal de la beauté intelligente et
+                            virile, a Quel bel acteur ce serait ! » pensait-on. C'est probablement
+                            en ce temps-là que M. Richepin, à ce que raconte la Légende, s'amusait à
+                            coller sur sa une carte de visite ainsi libellée : « Richepin, athée. »
+                            On se figure les effarements des paisibles locataires voisins, devant
+                            cette excentricité à la Baudelaire.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

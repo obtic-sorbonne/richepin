@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-01-05</term>
+        <term type="title">L’homme aux tripes</term>
+        <term type="author">Léon Bloy</term>
+        <term type="publisher">Le Chat Noir</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Léon Bloy, « L’homme aux tripes », <hi style="typo_Italique" rend="italic">Le Chat Noir</hi>, 5 janvier 1884, p. 208.</head>
+          <p style="txt_Normal">Je me moquerais de tout le monde et de moi-même si je prétendais le désigner plus clairement, ce parfait drôle qui me disait un jour en présence de témoins que je pourrais nommer : « Je viens de <hi style="typo_Italique" rend="italic">forniquer</hi> avec Maman, Papa tenait la chandelle et trouvait ça très <hi style="typo_Italique" rend="italic">rigolo</hi>. »</p>
+          <p style="txt_Normal">Il y a six ans déjà. Il venait de publier son premier livre, <hi style="typo_Italique" rend="italic">la Chanson des gueux</hi>, œuvre de violent effort et d’imitation compliquée qui fit croire un instant à la plus puissante originalité poétique. Mais il ne recommença pas. Il n’avait absolument que cette note de crapaud dans le gosier et l’étalon superbe de la Renommée, pour avoir une seule fois sailli cette vieille jument à trompettes, fut éreinté du coup et vint s’atteler humblement à la charrette nocturne du journalisme.</p>
+          <p style="txt_Normal">La prétention la plus affichée de ce Richepin était alors de prolonger Villon et de renouveler la tradition des puissants goinfres dont Rabelais fut le prophète. Cette extrême nouveauté fit l’effet d’un coup de soleil du génie sur les têtes jeunes et le poète radieux, envahi d’un besoin subit de dénouement, se maria pour n’être pas seul à porter une aussi grande lyre.</p>
+          <p style="txt_Normal">Il se maria et devint un sot romancier. Triste fin ! Un seul rayon subsiste désormais de son ancienne rutilance : l’amour rabelaisien de la tripe, de ce qui remplit la tripe et de ce qui sort de la tripe. Il ne parle plus que de cela et quand il combat un géant corps à corps, il lui dit fièrement : « Je m’en vas mettre tes tripes au soleil. » La tripe est devenue le flambeau de son esprit.</p>
+          <p style="txt_Normal">Tous les peuples ont écouté en silence le récit de la scène grandiose de ces jours derniers où Richepin, de Sigisbé pacifique devenu souteneur sanguinaire, étripait un pauvre homme <hi style="typo_Italique" rend="italic">après le coucher du soleil</hi>, tandis qu’à la clarté rougeâtre d’une simple aurore boréale, le punais Bonnetain se battait avec Mirbeau. stupéfait de se trouver en tête-à-tête avec cet avorton.</p>
+          <p style="txt_Normal">Il fallait le tintamarre de cette <hi style="typo_Italique" rend="italic">réclame</hi> pour dignement préparer le début au théâtre de Jean Richepin, réalisant enfin sur le vrai tréteau le cabotinisme de ses anciens rêves. Je n’ai pas vu ce noble spectacle. Le théâtre me dégoûte invinciblement et ce n’est pas cette pièce de néant, <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, qui m’y pousserait. D’ailleurs, je connais suffisamment le faquin, type accompli de la plus idéale ignominie, dans une société patibulaire, abolisseuse de la potence.</p>
+          <p style="txt_Normal">Qu’on se représente un Carthaginois du bon temps des Mercenaires, devenu citoyen romain après les massacres et convoitant le patriciat pour banqueter avec le vertueux Caton. Physionomie à la fois ardente et impassible, bronzée et recuite au four de toutes les crapules, éclairée intérieurement d’on ne sait quelle sale lumière qui, débordant par deux yeux d’Indien jongleur, fait penser aux lampes symboliques des trois cents cruches de Gédéon. Caracalla par le front, Spartacus par le mufle, larbin <hi style="typo_Italique" rend="italic">à tout faire</hi> par tout le reste de sa personne, cette apparition met en miettes les inventions les plus caractérisées des romanciers.</p>
+          <p style="txt_Normal">Une pareille contradiction de tous les systèmes de physiognomonie ne s’imagine pas. Lorsque je vis pour la première fois cette remarquable brute, je crus que c’était un de ces communards suprêmes qui rêvent de se faire une paillasse de cadavres humains pour leurs immondes ébattements. Je pensai, naïf, qu’il y avait peut-être, sous « la bouillonnante écume de ténèbres » de ce front d’esclave, l’idiote croyance à l’égalité, puisque, après tout, cette doctrine jumelle de l’identité hégélienne a pour premier résultat pratique d’abriter l’orgueil de tous les Abjects réunis sous le panache d’insolence du premier imbécile venu. Doctrine tellement commode que la supériorité même d’un puissant esprit égaré dans cette métaphysique d’égoutier y trouve encore son compte, en ce sens qu’elle lui offre un refuge assuré contre toute loi d’obéissance, sans désespérer le moins du monde son inconsciente fringale de despotisme.</p>
+          <p style="txt_Normal">Mais non ! Richepin n’est pas un égalitaire, ni même un communard. Peut-être est-il simplement une chrysalide de bourgeois vertueux. Depuis, surtout, qu’il a pris l’habitude de jouer aux dominos avec madame Sarah Bernhardt, le diable seul pourrait dire ce qu’il est exactement. Il est, LUI, lui seul, et cela doit suffire. Il monte sur le canapé ou sur la borne, tend son biceps, piaffe comme s’il était la plus noble conquête de l’homme, trousse son derrière comme un gaillard qui trouve la vie très bonne et vous crie : regardez-moi, contemplez-moi, car je suis <hi style="typo_Italique" rend="italic">moi </hi>et j’ai inventé l’existence !</p>
+          <p style="txt_Normal">Voici, maintenant, une petite histoire qui donne sa mesure. Un jeune catholique des plus ingénus lui dit un jour qu’il tenait tous ses blasphèmes pour de viles fanfaronnades, que le fond de tout cela était une grande lâcheté et que les athées les plus impavides en apparence reculaient toujours devant une certaine chose à laquelle les plus acculantes provocations apostoliques étaient impuissantes à les déterminer. En d’autres termes, il paraissait impossible d’obtenir qu’un de ces audacieux se <hi style="typo_Italique" rend="italic">confessât</hi>, ne fût-ce qu’à titre d’expérience psychologique, et cela faisait grande pitié. Le catholique ajoutait qu’un pareil acte accompli comme l’Église entend qu’il le soit, si on pouvait y décider un athée, aurait pour résultat probable la <hi style="typo_Italique" rend="italic">conversion </hi>du personnage.</p>
+          <p style="txt_Normal">Richepin résolut aussitôt de tenter l’expérience. Il se confessa deux fois, pria, jeûna, s’abstint fort chrétiennement toute une semaine et, le dimanche suivant, jour de Pentecôte (1877), reçut la communion à Saint-Sulpice au milieu d’un groupe de dévotes édifiées.</p>
+          <p style="txt_Normal">Un chroniqueur inexact a raconté qu’en sortant de l’église, il aurait dit au jeune enthousiaste qui l’accompagnait : « Mon cher, le Dieu qui me fera rêver pourra se vanter d’être un rude lapin », — facile parodie d’un mot célèbre qui aurait eu pour résultat vraisemblablement immédiat une de ces raclées complètes que ce Capanée de caboulot a toujours soigneusement évitées.</p>
+          <p style="txt_Normal">Il fut, au contraire, sage et modeste et même, paraît-il, quelque peu troublé. Ce ne fut que quelques jours après qu’il avoua à son apôtre que cette communion ne lui avait rien fait du tout. Encore cet aveu fut-il assez pleutre, quant à l’expression, et nullement accompagné de sous-entendus ironiques ou insolents. Le drôle parlait sous la trique de Damoclès et sa prudence fut irréprochable.</p>
+          <p style="txt_Normal">Émile Goudeau qui écrit ici, à côté de moi et dont j’aime le talent, a jugé que le temps était enfin venu de se déshonorer quelque peu. Dans son dernier bulletin, il applaudit l’auteur de Nana-Sahib et déclare ne pouvoir contenir son admiration au spectacle d’un poète devenu saltimbanque. Émile Goudeau, qui est pourtant un caractère, pense que c’est une très bonne politique que de vautrer sa main dans la main de tout le monde et qu’il faut être extrêmement tendre pour les individus les plus dégoûtants, tels que M. Bonnetain, par exemple, le ramasseur des bouts de cigares de l’amour ou M. Champsaur, le collectionneur de tous les coups de pied au cul disponibles dont il conditionne sa célébrité et qu’il met pieusement sur son cœur.</p>
+          <p style="txt_Normal">Émile Goudeau ayant annoncé déjà qu’il se séparait absolument de moi, je n’ai pas le droit de trouver mauvais qu’il se prostitue comme bon lui semble. Seulement, je trouve un peu écœurant que le seul journal assez courageux pour dire la vérité sur tant de choses et tant de gens consacrés par la lâcheté universelle, verse, lui aussi, du côté de la réclame et de la réclame pour Richepin, l’homme aux tripes, le bourgeois étalon, le substitut de quarante alphonses, le cabotin idéal et définitif, — comme s’il n’y avait plus au monde un seul homme de talent obscur et désespéré que les Samaritains du journalisme pussent ramasser sous le couteau des aventuriers de lettres, et faire monter dans la lumière !</p>
+          <p style="txt_Normal">5 janvier 1884.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

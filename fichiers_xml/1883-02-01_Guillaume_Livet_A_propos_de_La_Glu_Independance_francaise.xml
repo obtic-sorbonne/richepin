@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1883-02-01</term>
+          <term type="title">A propos de « La Glu</term>
+          <term type="author">Guillaume Livet</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">», Indépendance française</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Guillaume Livet, « A propos de « La
+                            Glu » », <hi style="typo_Italique" rend="italic">Indépendance française,</hi>
+                            1<hi style="typo_Exposant" rend="sup">er</hi> février 1883, p. 2-3.</head>
+          <p style="txt_Normal">La première représentation de <hi style="typo_Italique" rend="italic">La Glu</hi>, de mon ami
+                            Richepin, a donné lieu aux commentaires les plus divers, et deux
+                            courants d’opinions bien distinctes se sont formés à son sujet.</p>
+          <p style="txt_Normal">L’âge, en particulier, a beaucoup influé sur les
+                            jugements ; pour les vieux critiques, la pièce est médiocre ; elle est
+                            superbe pour les jeunes : je ne veux pas entrer ici dans le détail et
+                            expliquer le pourquoi de ces divergences ; j’aborderai un point spécial.</p>
+          <p style="txt_Normal">Le caractère même de la Glu a été très discuté ; mon
+                            excellent confrère du <hi style="typo_Italique" rend="italic">Voltaire</hi>,
+                            M. A. Hepp, le regarde comme absolument faux d’un bout à l’autre : selon
+                            lui, la femme fatale est un type imaginé par la vieille école ; selon
+                            lui encore, le type n’existe plus, et « la gouine chiffe et visque (?) »
+                            de Richepin est une figure « poétique », c’est dire sortie armée de
+                            toutes pièces de l’imagination de l’auteur.</p>
+          <p style="txt_Normal">Pour quiconque a observé avec soin la vie parisienne,
+                            c’est là une erreur profonde qu’il importe de relever.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">La Glu existe, telle que l’a peinte Richepin, et elle
+                            n’a aucun point de ressemblance avec la femme fatale de M. Hepp.</p>
+          <p style="txt_Normal">Ah ! Cette femme fatale ! Elle a fait le sujet de cent
+                            feuilletons, de cent auteurs différents ; elle est si commode ! on la
+                            voit, on l’aime ; on s’en fait aimer ; on dépense pour elle toute sa
+                            fortune ; et, ruiné, dédaigné aussitôt par elle, on se tue. Le type a
+                            trop servi, il est usé ; M. Hepp le renvoie au musée des souvenirs, et
+                            il a raison.</p>
+          <p style="txt_Normal">Mais la Glu, qui nous a montré l’Ambigu, n’est-ce
+                            point un type nouveau, celui-là ? On ne peut la voir sans l’aimer ; elle
+                            vous charme ; elle vous attire ; pour elle vous faites mille folies ;
+                            et, quand un fois vous avez goûté ses baisers, vous ne pouvez plus la
+                            quitter ; vous avez faim de ses lèvres.</p>
+          <p style="txt_Normal">Elle connait son influence ; elle connaît la solidité
+                            des filets dans lesquels elle vous emprisonne ; elle ne vous lâche
+                            plus ; elle s’attache à votre argent quand vous vous collez à son
+                            corps ; elle vide {3} votre bourse jusqu’au fermoir, et vous êtes
+                            heureux de vous laisser faire.</p>
+          <p style="txt_Normal">Grâce à vous, elle possède un hôtel de deux millions,
+                            des chevaux de vingt mille francs la pièce ; des voitures superbes, un
+                            train de maison de deux cent mille francs l’an ; elle vous ruine, et dix
+                            imbéciles avec vous ; afin de ne pas vous user trop vite, elle demande
+                            ceci à l’un et cela à l’autre. ; celui-ci paie la modiste, celui-là la
+                            couturière ; cet autre l’écurie ; ce quatrième les domestiques ; ce
+                            cinquième la cuisine, et ce sixième « les sorties » !... Chacun a son
+                            rôle, et elle les peut mener de front, sans crainte ; par elle, ils se
+                            connaissent, se saluent, se serrent la main, au besoin, - dame, entre
+                            confrères ? – et ne songent point à réclamer ; si l’un d’eux s’avisait
+                            de dire : « Mais, quand je ne viens pas, tu me trompes !... » Elle a sa
+                            réponse toute prête :</p>
+          <p style="txt_Normal">- Qu’est-ce que cela te fait, puisque je t’aime quand
+                            tu es là ? Je te donne une heure seulement, c’est possible ; mais songe
+                            donc qu’il y a des gens qui se ruineraient pour avoir une heure de mon
+                            temps : tu as encore de la chance, va !</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Et cela est vrai ; et cela est certain que celui qui a
+                            l’honneur d’être admis par la Glu à jeter au travers des fenêtres des
+                            millions pour elle est un homme heureux ; s’il refusait, un autre
+                            prendrait sa place ; mais elle est si attachante qu’on préfère la
+                            partager que de ne l’avoir point.</p>
+          <p style="txt_Normal">C’est ainsi qu’est, à notre époque, la grande
+                            demi-mondaine ; je n’ai visé personne, cependant dix d’entre celles que
+                            Paris connait, que je connais, se reconnaitront ; ce qui complétera le
+                            portrait, c’est ce détail ajouté par Richepin : l’amant de cœur.La Glu
+                            tient un livre de comptes : sur la page des recettes sont inscrites avec
+                            soin les sommes versées par ses… protecteurs : M… X tant, et tant M. Z…
+                            L’argent a été aussitôt placé en bonnes rentes sur l’Etat ou en actions
+                            de rapport, car la Glu a de l’ordre et de l’économie ; elle ne dépense à
+                            son train de maison que juste assez d’argent pour attirer l’argent : -
+                            la poudre aux yeux. Elle a de l’ordre, dis-je, et de l’économie ; ses
+                            protecteurs sont des associés. Pour elle, elle est le fonds
+                            social : tout cela se règle comme une affaire financière. La
+                            demi-mondaine ignore la vie de bohème, elle songe à ses vieux jours et
+                            ne va cueillir les fraises dans les bois que si sa journée lui est
+                            payée : elle est fille de la Bourse ; son cœur est un capital dont une
+                            Société lui paie les intérêts.</p>
+          <p style="txt_Normal">Tout cela est exact, et M. Hepp n’a point tort de le
+                            laisser entendre ; seulement cette Glu nous dira toujours, parlant d’un
+                            de ses protecteurs : « je ne l’aime point ; je me donne à lui parce
+                            qu’il me paie ; je n’y éprouve aucun plaisir »</p>
+          <p style="txt_Normal">Poussez un peu la Glu à s’expliquer, elle ajoutera que
+                            ces hommes ne l’aiment point non plus ; qu’ils vont à elle, parce
+                            qu’elle est cotée, parce qu’elle classe un individu, par amour-propre,
+                            par vanité, et qu’alors elle a bien raison de leur faire payer cher le
+                            plaisir qu’ils se donnent et la satisfaction de leur égoïsme. Poussez-la
+                            davantage, elle vous racontera son roman ou ses romans.</p>
+          <p style="txt_Normal">Il est bien simple, ce roman, et toujours le même : La
+                            Glu, dans une circonstance fortuite, a rencontré un beau gars, un beau
+                            mâle, comme on dit : elle a pensé : « un homme comme cela doit rendre
+                            une femme bien heureuse ! » Les nerfs s’en sont mêlés, elle a fait des
+                            avances à l’homme, qui a répondu rudement peut-être, et elle n’a pas eu
+                            de cesse qu’elle ne l’aie amené dans ses bras ; elle a gouté avec lui
+                            toutes les joies de l’amour ; tandis qu’elle rudoyait ses protecteurs,
+                            elle a été pleine de caresses, d’attentions délicates pour lui.</p>
+          <p style="txt_Normal">Il n’est pas à Paris une demi-mondaine qui n’ait un
+                            mâle collé ; elle l’aime et tâche d’être aimée de lui ; il est sa
+                            satisfaction, à elle, comme elle est la satisfaction des financiers qui
+                            l’entretiennent.</p>
+          <p style="txt_Normal">Et c’est ainsi que la Glu, de Richepin, a aimé ce gars
+                            solide Marie-Pierre ; c’est ainsi que le type n’a été formé par le poète
+                            que sur des documents nombreux ; c’est ainsi que mon confrère Hepp se
+                            trompe en croyant qu’à côté de l’amour qu’elle vend, la demi-mondaine –
+                            la Glu enfin – ne cherche pas l’amour qu’elle accepte gratuitement, - au
+                            besoin qu’elle achète.</p>
+          <p style="txt_Normal">Guillaume Livet.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

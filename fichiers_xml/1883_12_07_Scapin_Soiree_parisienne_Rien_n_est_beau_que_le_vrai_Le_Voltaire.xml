@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-12-07</term>
+        <term type="title">Soirée parisienne – Rien n’est beau que le vrai</term>
+        <term type="author">Scapin</term>
+        <term type="publisher">Le Voltaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Scapin, « Soirée parisienne – Rien n’est
+                            beau que le vrai », <hi style="typo_Italique" rend="italic">Le Voltaire</hi>,
+                            7 décembre 1883, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Rien n’est beau que le vrai... C’est ce qu’a dû
+                            évidemment penser Mme Sarah Bernhardt en montant <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, car voici ce
+                            qu’on nous annonce à propos de l’ouvrage de Richepin.</p>
+          <p style="txt_Normal">Non contente de déployer pour ce drame tout le luxe
+                            oriental que peut comporter une mise en scène dont les échos de
+                            coulisses disent merveille, la co-directrice de la Porte Saint-Martin a
+                            tenu à soigner minutieusement l’exactitude des détails.</p>
+          <p style="txt_Normal">C’est ainsi qu’elle vient de s’assurer le concours
+                            d’une jeune fille mahratte — ô mahratte ! mahratte! dont le grand’père,
+                            cavalier partisan de Nana-Sahib, fut tué par les Anglais. Que
+                            voulez-vous, l'homme n’est pas parfait.</p>
+          <p style="txt_Normal">Or, un ami de M. Richepin, le capitaine Dor — c’est un
+                            beau rêve, ah ! ne l’éveillez pas—du navire <hi style="typo_Italique" rend="italic">la Louise</hi>, l’a amenée il y a quelques jours des
+                            Indes à Marseille et de Marseille à Paris.</p>
+          <p style="txt_Normal">Aussitôt Sarah Bernhardt avec ce coup d’œil d’aigle
+                            qui ne la quitte jamais, s’est immédiatement écriée : — Il me la faut !</p>
+          <p style="txt_Normal">Ce désir était un ordre ; ça n’était pas le Nicham ni
+                            le Venezuela, mais il suffisait à l’aimable et galant navigateur.</p>
+          <p style="txt_Normal">Une heure après, la jeune mahratte, —je me la dilate,
+                            — entrait au service de l’éminente comédienne, où de simple domestique
+                            elle se voyait promue au gradée de suivante, dans le drame qui va se
+                            dérouler comme un simple rouleau de papier peint.</p>
+          <p style="txt_Normal">La nouvelle recrue s’appelle Djamma, et c’est
+                            précisément son nom qui a été adopté pour l’héroïne de la pièce,
+                            interprétée par Sarah Bernhardt.</p>
+          <p style="txt_Normal">Seulement, comme on pense bien, ce n’était là qu’un
+                            avant-goût du travail auquel on résolut de se livrer pour que tout dans <hi style="typo_Italique" rend="italic">Nanah Sahib</hi> répondit à ce
+                            commencement de reconstitution et d’authenticité.</p>
+          <p style="txt_Normal">C’est ainsi que, pour les armes, le garçon
+                            d’accessoires de la Porte-Saint-Martin n’a pas hésité à se laisser
+                            enfermer un soir au musée d’artillerie, afin d’y chiper les sabres et
+                            les fusils damasquinés utiles à la pièce — lesquelles armes constituent
+                            ainsi un corps de Delhi.</p>
+          <p style="txt_Normal">Les uniformes anglais ont été commandés sur la mesure
+                            des combattants de 1857, à la fameuse maison aux voitures rouges : Old
+                            England.</p>
+          <p style="txt_Normal">Les vers du manuscrit ont été ciselés par l’auteur
+                            selon les plus beaux procédés orientaux.</p>
+          <p style="txt_Normal">L’action en est conduite d’après les meilleures
+                            traditions de Victor — du Gange.</p>
+          <p style="txt_Normal">On a emprunté les canons les plus foudroyants de
+                            l’Eglise et tous les soirs on attachera à leur gueule des figurants
+                            marrons d’Inde, chargés de représenter les cobayes et qui seront réduits
+                            en mille morceaux.</p>
+          <p style="txt_Normal">Le décor qui représentera la ville de Cawnpour sera
+                            peint avec de la véritable couleur locale fabriquée spécialement pour
+                            l’ouvrage.</p>
+          <p style="txt_Normal">Enfin M. Marais portera un justaucorps de Pau — et non
+                            pas de Gand, comme on en avait fait courir û bruit, pour Mlle Pierson —
+                            rapporté du pays par la Nana de Zola et le dessinateur Sahib.</p>
+          <p style="txt_Normal">Si après cela les spectateurs ne sont pas contents,
+                            ils prendront des cartes — et ils étudieront la topographie des Indes
+                            anglaises.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

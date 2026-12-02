@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-01-26</term>
+        <term type="title">Richepin</term>
+        <term type="author">Edmond Deschaumes</term>
+        <term type="publisher">Indépendance française</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Edmond Deschaumes, « Richepin », <hi style="typo_Italique" rend="italic">Indépendance française</hi>, 26
+                            janvier 1883, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">Ce n’est pas la première fois que le poète Jean
+                            Richepin tente la fortune au théâtre. Déjà, il y a pas mal de temps de
+                            cela, l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des
+                            gueux</hi> conviait la critique à venir entendre une piécette intitulée <hi style="typo_Italique" rend="italic">L’Étoile</hi>, dans laquelle il
+                            jouait lui-même le principal rôle. Son collaborateur était André Gill.
+                            Son théâtre était la Tour-d’Auvergne. Le collaborateur est fou ; le
+                            théâtre n’existe plus. D’ici quelques années, si la folie et la mort
+                            continuent à sévir, si le marteau des démolisseurs poursuit son œuvre
+                            destructive, les jeunes gens d’aujourd’hui ressembleront à des
+                            vieillards ; ils ne reconnaîtront ni un homme, ni une maison.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Richepin est une des figures les plus curieuses et les
+                            plus originales de notre époque. Depuis le succès et le retentissement
+                            de sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, il
+                            a lutté contre lui-même, en homme qui ne veut pas être écrasé sous le
+                            poids d’un premier succès. De là, des étapes dans sa vie littéraire, des
+                            hésitations, des essais. Qu’on lise l’œuvre déjà considérable de cet
+                            écrivain, qui n’a guère plus de trente-cinq ans : <hi style="typo_Italique" rend="italic">Les Morts bizarres, les
+                            Caresses, Madame André, Quatre Petits Romans, la Glu</hi>, on retrouvera
+                            toujours, chez Richepin, une dépense de force prodigieuse, un besoin
+                            d’échapper aux moules vulgaires, une haine puissante de la banalité. Il
+                            est évident que, dans cet aperçu sommaire, je ne puis ni analyser ni
+                            étudier les volumes, publiés par Richepin avec un succès mérité. Je me
+                            garderai encore plus d’un jugement rapide qui manquerait de considérants
+                            et qui semblerait prononcé à la légère.</p>
+          <p style="txt_Normal">Je fais ici besogne de chroniqueur, et non de
+                            critique. Je tiens donc simplement à présenter aux lecteurs de ce
+                            journal un écrivain de valeur qui est en même temps un confrère des plus
+                            sympathiques. J’entends ne pas sortir de ce rôle, tout en prétendant que
+                            ledit rôle ne consiste pas à instruire le public des heures auxquelles
+                            Richepin mange, travaille ou dort. Je ne me crois pas obligé par ma
+                            profession de raconter la composition de ses menus, ni l’emploi de ses
+                            journées. C’est un métier qui est à la mode, mais qui ne m’a pas encore
+                            séduit.</p>
+          <p style="txt_Normal">Ce que je voudrais faire toucher du doigt à tous les
+                            jeunes poètes ignorés qui rêvent d’être un jour la gloire radieuse de
+                            leur pays, c’est qu’il n’y a pas de couronne sans épines, de triomphe
+                            sans labeur et sans souffrance. S’il leur fallait passer par les
+                            épreuves qu’a traversées Jean Richepin, les poètes inédits briseraient
+                            leurs lyres avec transport et préfèreraient aux ivresses de l’art les
+                            joies pures de la quincaillerie.</p>
+          <p style="txt_Normal">On répète trop que rien n’est plus facile maintenant
+                            que de vivre de sa plume. Il y a des tas de malheureuses victimes qui
+                            croient ça comme parole d’évangile, et qui deviennent en quelques mois
+                            la chair à canon de Paris. Si on leur prouvait -clair comme le jour- que
+                            les plus favorisés ont souvent passé par des misères sans nom, les
+                            poètes et les écrivains de l’avenir entreraient dans la carrière avec
+                            des allures plus réservées.</p>
+          <p style="txt_Normal">Richepin n’était pas le premier venu. Il avait fait
+                            d’excellentes études et il avait passé une année à l’Ecole normale. Peu
+                            désireux de concourir à l’éducation des jeunes élèves de l’Université de
+                            France, Richepin jeta sa robe de professeur aux ronces du chemin et ne
+                            tarda pas à mener la dure et joyeuse vie de Bohème. Protégé d’André
+                            Gill, il forma un trio demeuré célèbre avec deux autres poètes qu’on
+                            voyait au Quartier-Latin : Maurice Bouchor et Raoul Ponchon. Un autre
+                            poète distingué, raffiné, qui s’est révélé depuis comme un critique de
+                            race, Paul Bourget, du <hi style="typo_Italique" rend="italic">Parlement</hi>,
+                            se montrait assez souvent dans ce groupe d’humeur joyeuse. Certaine
+                            pièce de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>,
+                            sévèrement intitulée : <hi style="typo_Italique" rend="italic">Maudissons
+                            Bourget ! </hi>prouve que Bourget n’avait pas tout à fait les mêmes
+                            habitudes ni le même régime que ses amis.</p>
+          <p style="txt_Normal">Au Quartier-Latin, Richepin vécut de cette vie
+                            fantaisiste, pleine d’imprévu, de sourires et de larmes, que nos
+                            débutants aujourd’hui traitent avec un injuste dédain.</p>
+          <p style="txt_Normal">Ce fut pourtant au milieu « de ces ballades
+                            joyeuses », de ces équipées folles, avec des alternatives d’opulence et
+                            de misère que le poète commença, poursuivit et paracheva la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, qui
+                            devait le mener à la notoriété et en police correctionnelle.</p>
+          <p style="txt_Normal">Gill s’était chargé de lui trouver un éditeur, et il
+                            l’avait emmené avec lui pour qu’il assistât à la lutte et à la victoire.
+                            Il va de soi que le poète était bien moins confiant dans le cabinet de
+                            l’éditeur, la tête haute, avec cet air de grandeur qui lui était
+                            familier. Il présenta Richepin, et déclara aussitôt que ce beau garçon
+                            avait dans la poche de son paletot un manuscrit capable de faire la
+                            fortune d’un éditeur ; mais dès que le caricaturiste eut avoué qu’il
+                            s’agissait de vers, l’éditeur s’agita dans son fauteuil comme un diable
+                            dans un bénitier, et répondit que les vers ne se vendaient plus.</p>
+          <p style="txt_Normal">On sait ce que c’est qu’un éditeur qui s’est mis en
+                            tête de ne point publier de volumes de vers. Il flanquerait Musset à la
+                            porte, si Musset revenait dans notre monde pour faire éditer quelques
+                            morceaux inédits. Il refuserait tout au moins de recevoir Victor Hugo,
+                            ou le prierait de repasser.</p>
+          <p style="txt_Normal">L’éditeur de Gill se défendit donc avec l’intrépidité
+                            que donne le désespoir. Mais son adversaire n’était pas homme à se
+                            laisser démonter :</p>
+          <p style="txt_Normal">-Ecoutez-le ! s’écria Gill. Quand vous l’aurez
+                            entendu, vous me remercierez et vous ne voudrez plus nous laisser
+                            partir.</p>
+          <p style="txt_Normal">-Qu’il soit fait comme vous l’exigez, soupira
+                            l’éditeur, qui se crut sauvé par cette suprême concession.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Richepin ne se le fit pas répéter deux fois. Il tira
+                            de sa poche le fameux manuscrit et lut coup sur coup plusieurs pièces de
+                            son volume.</p>
+          <p style="txt_Normal">Quand il eut terminé, l’éditeur était vaincu, et il
+                            gardait le manuscrit. On peut juger du bonheur de Richepin et de la
+                            folie de Gill. Ils durent s’embrasser dans l’escalier, lorsque la porte
+                            se fut refermée sur leurs talons.</p>
+          <p style="txt_Normal">Quand ils furent sortis, l’éditeur ne se dissimula
+                            point qu’il avait eu tort de capituler. A ce moment, la mode n’était
+                            pas, comme à présent, aux poètes et à la poésie ; et les malheureux
+                            volumes de vers jaunissent, sans trouver d’acheteurs, à la devanture des
+                            libraires. Seuls, quelques noms célèbres faisaient recette. Mais
+                            l’affaire était conclue, et il ne restait plus qu’à envoyer la copie à
+                            l’imprimeur. On remarqua bien, en corrigeant les épreuves, certaines
+                            pièces un peu hardies et décolletées, mais on les maintint sans y
+                            attacher d’autre importance.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Une fois paru, le volume justifia les prévisions de
+                            Gill. On l’acheta, on le lut ; les journaux le discutèrent. Le <hi style="typo_Italique" rend="italic">Charivari</hi> donna l’alarme.
+                            Le <hi style="typo_Italique" rend="italic">Charivari</hi> fit la prude
+                            et rougit jusqu’au blanc des yeux. Le journal, qui publie sans
+                            sourciller les légendes les plus pimentées de Grévin, se cabra devant
+                            l’argot du poète, poussa les hauts cris, prit feu, prit flammes, et
+                            s’indigna de la mollesse du parquet, qui laissait colporter de
+                            semblables infamies. Le livre de Richepin eut alors des partisans
+                            enthousiastes et des adversaires forcenés. Mais Richepin ne fut pas
+                            moins condamné à un mois de prison, et <hi style="typo_Italique" rend="italic">ses deux complices</hi> (l’éditeur et l’imprimeur)
+                            durent payer une amende de cinq cent francs. Quant à leurs droits
+                            politiques, ces trois grands coupables en furent naturellement privés.</p>
+          <p style="txt_Normal">La liberté de la presse a été violée une fois de plus
+                            ce jour-là. Il est vrai que la morale publique a été sauvée. S’en
+                            porte-t-elle mieux ? J’en doute fort.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Tels ont été les premiers pas de Richepin dans la
+                            littérature. Après cela, nous l’avons vu aborder tous les genres : le
+                            roman, le journalisme, sans abandonner pour cela la poésie. Le voilà qui
+                            s’essaie au théâtre. Cette tentative sera certainement curieuse, et nous
+                            n’avons point à craindre avec lui quelque piteuse tentative, selon les
+                            traditions usées. Il va nous montrer les vieille Marie-des-Anges la fine
+                            Naïk, le père Gillioury, Marie-Pierre, le docteur Cézambre et toutes ces
+                            figures énergiques et curieuses qu’il a groupées autour de la femme
+                            étrange dans laquelle il a personnifié la <hi style="typo_Italique" rend="italic">Glu.</hi> Nous les avions suivis avec curiosité dans
+                            le roman ; nous aurons un nouvel intérêt à les entendre parler et à les
+                            voir se mouvoir sur les planches de l’Ambigu</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Au moment fatal où le régisseur frappera les trois
+                            coups, si Richepin a le temps d’évoquer, en quelques secondes, son passé
+                            littéraire, le chemin parcouru depuis le jour où il se présentait pour
+                            la première fois chez un éditeur, au bras du pauvre Gill, le jeune et
+                            déjà célèbre poète pourra reconnaître qu’il n’a pas à se plaindre de sa
+                            destinée.</p>
+          <p style="txt_Normal">S’il n’a pas encore pris une place définitive, on sait
+                            qu’il est de taille à la prendre demain – si ce n’est pas aujourd’hui
+                            même. La critique la plus morose serait disposée à faire crédit à ce
+                            mâle et vigoureux talent.</p>
+          <p style="txt_Normal">Plus jeune que Richepin, ayant vécu avec la génération
+                            littéraire qui vient directement après la sienne, je suis heureux de lui
+                            tendre fraternellement la main, avant la bataille qu’il va livrer sur le
+                            théâtre, et de lui souhaiter bonne chance et succès. Il mérite l’un et
+                            l’autre, autant par son talent que par le rude labeur et les dures
+                            années de sa jeunesse difficile.</p>
+          <p style="txt_Normal">Edmond Deschaumes.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

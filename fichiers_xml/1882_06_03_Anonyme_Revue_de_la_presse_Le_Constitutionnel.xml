@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1882</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1882-06-03</term>
+        <term type="title">Revue de la presse</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Constitutionnel</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-20">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Revue de la presse », <hi style="typo_Italique" rend="italic">Le Constitutionnel</hi>, 3 juin 1882, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">– A propos de l'échauffourée des étudiants, M. Paul Bourget, le jeune et brillant chroniqueur du <hi style="typo_Italique" rend="italic">Parlement</hi>, jette un coup d'œil curieux sur le Quartier latin d'aujourd'hui : <hi style="typo_Italique" rend="italic">Quantum mutaius ab illo</hi> ! </p>
+          <p style="txt_Normal">Il constate le désaffectionnement marqué de la jeunesse d'aujourd'hui pour les choses de la politique, qui ont cédé la place aux préoccupations littéraires dans le goût de la jeunesse des Ecoles. </p>
+          <p style="txt_Normal">Sous l'influence de diverses réunions littéraires, où les étudiants se réunissent autour d'un malheureux piano dans quelque café transformé pour la circonstance en une manière de <hi style="typo_Italique" rend="italic">club</hi>, le Quartier latin est redevenu un centre littéraire, de second ordre, il est vrai. </p>
+          <p style="txt_Normal">Des poètes y grandissent qui s'y font une gloire. Des romanciers y prennent des notes. Des journalistes en sortent qui passent hardiment les ponts et forcent la porte des gazettes en vogue. Il semble que les idées esthétiques de tous ces jeunes gens soient très voisines du « naturalisme » pour employer un mot qui demain aura perdu tout à fait sa primitive signification. A lire leurs vers, — car ils les publient, — et leurs romans, — car ils les impriment, — le critique reconnaît un mélange très singulier de disciplines diverses. Baudelaire a inspiré la plupart des vers, mais il y a dans Baudelaire une tendresse triste et pure dont les nouveaux venus ne font pas grand cas. Ils ont pris au poète des <hi style="typo_Italique" rend="italic">Fleurs du Mal</hi> l'énergie, parfois brutale, de sa langue et son goût de l'horrible. Baudelaire a dit :</p>
+          <quote rend="quotation" style="txt_Citation">Les charmes de l'horreur n'enivrent que les forts !</quote>
+          <p style="txt_Normal">et la passion, j'allais écrire la manie de la force, ce paradoxe singulier de notre siècle fatigué, se reconnaît dans toutes les compositions qui, de ci de là, dans les journaux, révèlent au curieux de la petite anecdote littéraire les noms des écrivains encore inédits. En même temps le livre si neuf de Jean Richepin, <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi>, paraît avoir exercé une fascination sur tous ces chercheurs de leur propre originalité, qui volontiers emploient des termes d’argot et peignent des tableaux d'une couleur sombre. Mais si, en poésie, les maîtres sont peut-être différents, en prose il n'en va pas ainsi, et l'auteur de l'<hi style="typo_Italique" rend="italic">Assommoir</hi> semble dominer sans partage les imaginations de cette partie de la génération nouvelle. Son procédé de description leur est familier. Ils ont aussi le goût passionné du document. De, là cette abondance de romans à clefs dont je parlais plus haut. De là, dans leurs articles sur leurs amis ou sur leurs aînés, une profusion de détails biographiques... Mais n'est-ce pas là comme un raccourci de la littérature nouvelle, avec son absence d'idées générales, le positivisme acharné de son exactitude et ses préoccupations d'une forme raffinée jusqu'à la subtilité ? La doctrine qui se cause dans les cercles du quartier Latin résume les tendances momentanées qui entraînent toute la jeune génération.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-05-16</term>
+        <term type="title">Revue de la presse</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Sémaphore de Marseille</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Revue de la presse », <hi style="typo_Italique" rend="italic">Sémaphore de Marseille</hi>, 16
+                            mai 1883, p. 1</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">On ne peut pas toujours se nourrir de politique.
+                            D’autant que c’est souvent viande creuse. Certains journaux de Paris
+                            l’ont tellement bien compris qu’ils ont pris l’habitude, depuis quelque
+                            temps, de faire une assez large place à la littérature. Ainsi, il n’est
+                            pas de semaine que, dans le <hi style="typo_SC" rend="small-caps">
+                            Parlement</hi>, le <hi style="typo_SC" rend="small-caps">Temps</hi>, le <hi style="typo_SC" rend="small-caps">Jour</hi>, la <hi style="typo_SC" rend="small-caps">Justice</hi>, la <hi style="typo_SC" rend="small-caps">Liberte</hi>, le <hi style="typo_SC" rend="small-caps">Paris</hi>, etc, sans parler de <hi style="typo_SC" rend="small-caps">L’Evenement, </hi>du <hi style="typo_SC" rend="small-caps">Gaulois</hi> et autres journaux
+                            plus particulièrement boulevardiers, on ne trouve d’excellents travaux
+                            littéraires, de spirituels portraits à la plume, de piquantes
+                            fantaisies, des croquis de mœurs fort intéressants. Sous le titre : le
+                            Pavé, M. Jean Richepin – qui n’est pas un inconnu pour les Marseillais –
+                            s’est amusé précisément pendant plusieurs mois, dans le <hi style="typo_SC" rend="small-caps">Gil blas, </hi>à étudier les
+                            petits coins de Paris, à en noter les paysages de rues, les métiers
+                            inédits, les cris curieux et populaires. Toutes ces études réunies ont
+                            formé un volume plein de saveur, de sincérité et où semble éclater,
+                            comme dirait Baudelaire, une ribote de vitalité. Car, dans ce nouveau
+                            « Tableau de Paris », M. Richepin est un Sébastien Mercier sans apprêts,
+                            dédaignant les observations de chic, les notes puant le calepin. Il
+                            raconte délibérément ce qu’il voit et il le dit dans une langue vivante,
+                            remuante, hardie, où l’on retrouve parfois les morsures de l’eau-forte.
+                            Qu’on en juge par ce petit tableau de bal d’Auvergnats :</p>
+          <quote rend="quotation" style="txt_Citation">Ah ! certes, ce ne sont pas des
+                            figures de malandrins, des frimousses d’Alphonses, des museaux de dogue
+                            ou de fouine. Rien que de bonnes grosses faces rougeaudes qui sentent
+                            encore le soleil rude et l’âpre vent de là-bas. Pas d’yeux clignotants
+                            aux paupières rongées ; mais des regards simples et sains, bruns comme
+                            la peau des châtaignes ou bleus comme le ciel d’été. Pas de bouches aux
+                            lèvres minces, mais de franches lippes couleur de fraise. Pas de
+                            moustaches en pointes à crève-cœur, ni re rouflaquettes pommadées, mais
+                            des barbes de sapeur ou des favoris de matelot, et des tignasses
+                            hirsutes semblables à des broussailles, et parmi ces broussailles, ainsi
+                            qu’une églantine sauvage, la fleur épanouie de la gaîté, la large rose
+                            des joyeux éclats de rire. Et ces fortes filles qui, les poings sur les
+                            hanches, toutes droites, infatiguables, tricotant des jambes, ont l’air
+                            de danser une danse de guerre antique, et poussent des « yous » pareils
+                            à des hurlements d’amazones, qu’ont-elles donc de commun avec les pâles
+                            et mièvres rôdeuses de tarrières, avec ces gamines émaciées, perdues de
+                            chlorose et d’anémie plus encore que de vice. Pauvres spectres errants
+                            de la débauche précoce et de la misère perverse ? Ah ! les gigoteuses de
+                            cancan n’auraient pas beau jeu et tomberaient vite pâmées s’il leur
+                            fallait tenir tête aux sauteuses de bourrée, dont la gorge tendue se
+                            contente d’une brassière en guise de corset, dont les mollets sont plus
+                            durs que du chêne, dont les poumons ont été bronzés par la farouche
+                            baleine des montagnes.</quote>
+          <p style="txt_Normal">Le livre de M. Richepin fourmille de ces croquis pris
+                            sur le vif, enlevés avec crânerie et qui vous donnent la sensation toute
+                            chaude d’un Paris sincère et vécu. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-05-29</term>
+        <term type="title">Les Livres</term>
+        <term type="author">Z…</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Z…, « Les Livres », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 29 mai 1883,
+                            p. 3.</head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Et pour terminer, nous annoncerons — nous annoncerons
+                            simplement — que <hi style="typo_Italique" rend="italic">Miarka, la
+                            Fille à l'Ourse</hi>, vient de paraître en volume.</p>
+          <p style="txt_Normal">Jean Richepin continue son œuvre de romancier,
+                            commencée avec <hi style="typo_Italique" rend="italic">Madame André </hi>et
+                            la <hi style="typo_Italique" rend="italic">Glu</hi>. Il est superflu de
+                            rendre compte d'un ouvrage publié dans notre feuilleton. Sa recherche de <hi style="typo_Italique" rend="italic">Gil Blas</hi> dans le choix de
+                            ses romans nous dispense également de faire des compliments à l'auteur.
+                            Nous n'aurions qu'à répéter ceux que nous lui avons adressés, l'autre
+                            jour, en parlant du <hi style="typo_Italique" rend="italic">Pavé</hi>.
+                            Notre collaborateur nous saura gré, nous l’espérons, de ne point user à
+                            son égard du style de quatrième page. Nous y serions inhabiles, et nous
+                            estimons qu'il mérite mieux que de tels éloges.</p>
+          <p style="txt_Normal">Z.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

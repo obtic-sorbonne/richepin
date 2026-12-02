@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-06-22</term>
+        <term type="title">Les Blasphèmes, par Jean Richepin</term>
+        <term type="author">Covielle [A. Rogat]</term>
+        <term type="publisher">Le Triboulet</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Covielle [A. Rogat], « Les Blasphèmes, par Jean Richepin », <hi style="typo_Italique" rend="italic">Le Triboulet</hi>, 22 juin 1884, p. 4.</head>
+          <p style="txt_Normal">M. Jean Richepin s’étant fait tout à coup une grande situation dans le monde comme blasphémateur, Caillette s’est empressé d’aller l’interviewer. Voici le résultat de ce remarquable entretien.</p>
+          <p style="txt_Normal">Caillette – Monsieur Richepin ?...</p>
+          <p style="txt_Normal">Jean Richepin – C’est moi, monsieur.</p>
+          <p style="txt_Normal">Caillette – C’est bien au blasphémateur que j’ai l’honneur de parler ?</p>
+          <p style="txt_Normal">Jean Richepin – C’est à lui-même.</p>
+          <p style="txt_Normal">Caillette – Enchanté, monsieur, de faire votre connaissance. Vous devez être content du succès de votre livre ?</p>
+          <p style="txt_Normal">Jean Richepin – Enchanté !</p>
+          <p style="txt_Normal">Caillette – Le fait est que ça doit vous rapporter de la monnaie. Vous auriez fait un livre honnête, que vous n’auriez pas gagné de quoi payer votre boulanger.</p>
+          <p style="txt_Normal">Jean Richepin – Ce n’est pas douteux</p>
+          <p style="txt_Normal">Caillette – De sorte que vous avez atteint un double but : vous faire un joli sac et épater le bourgeois. Car enfin, c’est là, n’est-ce pas, entre nous, toute la portée de votre livre ? Vous avez repris un vieux jeu. Nier Dieu et l’insulter – ce qui est d’ailleurs parfaitement incohérent, - outrager les sentiments les plus naturels, cracher sur son père et sur sa mère ; nier l’amour, et aussi la foi et aussi la raison ; ne laisser subsister de l’homme qu’un animal immonde, c’est tout à fait affriolant.</p>
+          <p style="txt_Normal">Jean Richepin – Oui, il y a toujours un public pour ça. On se dit : Avez-vous lu les <hi style="typo_Italique" rend="italic">Blasphèmes ?</hi>... Il y a un sonnet d’un raide ! Et puis, ceci et cela ; jamais on n’avait écrit des cochonneries comme ça. Tout le monde veut l’avoir lu.</p>
+          <p style="txt_Normal">Caillette – Ah ! Vous êtes un malin. Il faut convenir que sans les ordures dont le parfum réveille, votre livre serait bien ennuyeux.</p>
+          <p style="txt_Normal">Jean Richepin – Oui, mais c’est là notre force, à nous autres, la jeune école ! Que vaudrait, je vous le demande, Zola sans les saletés ? C’est comme ça, cher monsieur, qu’on arrive en quelques semaines au soixantième mille.</p>
+          <p style="txt_Normal">Caillette – Admirons ensemble le progrès des mœurs. Dans vos <hi style="typo_Italique" rend="italic">Chansons des Gueux</hi>, où, entre parenthèses, vous avez refait tout le temps, avec le servieux en pis, la <hi style="typo_Italique" rend="italic">Levrette en pal’tot</hi>, de Châtillon ; dans vos <hi style="typo_Italique" rend="italic">Chansons des Gueux,</hi> dis-je, pour quelques vers indécents, on vous traduit en police correctionnelle, et vous attrapez un joli mois de prison. Vous faites <hi style="typo_Italique" rend="italic">les Blasphèmes, </hi>où les obscénités, et personne ne vous dit plus petit mot.</p>
+          <p style="txt_Normal">Jean Richepin – Il ne faudrait pas s’y fer : Marie Colombier a été salée.</p>
+          <p style="txt_Normal">Caillette – Peuh ! le <hi style="typo_Italique" rend="italic">Charlot s’amuse ! </hi>de Bonnetain, qui est dix fois plus malpropre que <hi style="typo_Italique" rend="italic">Sarah Barnum</hi>, n’a été l’objet d’aucune mesure de rigueur.</p>
+          <p style="txt_Normal">Jean Richepin – Que voulez-vous, cher monsieur, ce sont les risques du métier.</p>
+          <p style="txt_Normal">Caillette –Vous annoncez de nombreux volumes dans le même ordre d’idées ; j’ai peur que ce soit bien ennuyeux.</p>
+          <p style="txt_Normal">Jean Richepin – N’ayez crainte, je pimenterai !</p>
+          <p style="txt_Normal">Caillette – Oh ! alors, c’est fort bien. Continuez vos engueulades, pardon ! vos blasphèmes, et dans trois ans vous pourrez vous retirer des affaires après fortune faite. Mais, laissez-moi vous le dire, c’est ça qui donne une crâne idée d’un gouvernement, qu’un citoyen puisse bafouer tout ce que les hommes respectent, tout ce qui distingue une société humaine d’une réunion d’animaux, sans que ce gouvernement intervienne au nom des principes sociaux foulés aux pieds, sans que ce citoyen ait à répondre devant les tribunaux des méfaits de sa plume.</p>
+          <p style="txt_Normal">Jean Richepin -C’est précisément ce qui fait à mes yeux la supériorité de la République.</p>
+          <p style="txt_Normal">Caillette – Eh bien, monsieur Richepin, une grande prospérité je vous souhaite. Mais je voudrais bien voir votre tête de blasphémateur au moment de votre mort, alors qu’il semblera pour vous de rendre un compte moins agréable que ceux que vous avez avec votre éditeur.</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Covielle</hi>
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

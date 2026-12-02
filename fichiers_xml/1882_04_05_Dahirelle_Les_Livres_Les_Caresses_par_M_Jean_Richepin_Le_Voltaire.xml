@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1882</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1882-04-05</term>
+        <term type="title">Les Livres – Les Caresses, par M. Jean Richepin</term>
+        <term type="author">Dahirelle</term>
+        <term type="publisher">Le Voltaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-20">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Dahirelle, « Les Livres – <hi style="typo_Italique" rend="italic">Les Caresses</hi>, par M. Jean Richepin », <hi style="typo_Italique" rend="italic">Le Voltaire</hi>, 5 avril 1882, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">M. Jean Richepin vient de publier l’édition définitive de son recueil de vers intitulé les <hi style="typo_Italique" rend="italic">Caresses</hi>. C’est un livre à lire. Il ne s’y trouve ni crème fouettée, ni mousse de savon à la rose, ni cold-cream.</p>
+          <p style="txt_Normal">M. Jean Richepin n’est point de ceux qui riment volontiers des sonnets au clair de lune avec une plume idéale au béret, ou qui vont rêver au coucher du soleil dans les anfractuosités des promontoires.</p>
+          <p style="txt_Normal">C’est un poète jeune et vivace. Son vers a la souplesse et le brillant de l’acier. Il tranche aussi, comme l’acier.</p>
+          <p style="txt_Normal">M. Richepin ne me parait se rattacher à aucune école, c’est un irrégulier parmi les poètes, un franc-tireur, si l’on veut, mais qui soigne la forme, et tout autrement que Bridoison.</p>
+          <p style="txt_Normal">Il ne se fourvoie point volontiers dans les philosophies fuligineuses où l’esprit du lecteur a tant de peine à suivre parfois certains de nos lyriques nébuleux. Il n’est pas non plus un utilitaire et ne parait avoir cure d’enfermer des « enseignements » dans ses petits poèmes habilement ouvrés.</p>
+          <p style="txt_Normal">Il rime au gré de son humeur changeante, — merlans les Somnambules, printanier dans la <hi style="typo_Italique" rend="italic">Chanson des Chansons</hi>, fantasque dans la pièce qui commence par ces vers :</p>
+          <p style="txt_Normal">Sous son joug, las de ployer, De gros pleurs sous la paupière. Je dis : — Je vais me noyer. Elle dit : — Prends une pierre. Chez M. Jean Richepin, l’étrangeté ne paraît pas être le fruit d’un laborieux effort. C’est la manifestation d’un esprit vraiment original.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

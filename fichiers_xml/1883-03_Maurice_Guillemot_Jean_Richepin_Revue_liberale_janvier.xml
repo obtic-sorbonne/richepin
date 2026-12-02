@@ -1,0 +1,482 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1883-03</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">[Maurice] Guillemot</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Revue libérale, janvier-</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">[Maurice] Guillemot, « Jean Richepin », <hi style="typo_Italique" rend="italic">Revue libérale</hi>,
+                            janvier-mars 1883, p. 110-113.</head>
+          <p style="txt_Normal">C’est un puissant, et certes, parmi les derniers venus
+                            dans la littérature de notre temps, un des jeunes les plus rapidement
+                            arrivés, un de ceux qui ont été planter le plus haut l’étendard
+                            triomphant de l’Art.</p>
+          <p style="txt_Normal">Fils d’un médecin, enfant de l’Université, il est
+                            comme la résultante de ces deux influences primordiales et diverses,
+                            l’une lui ayant inculqué l’amour de la science exacte, de la donnée
+                            précise, du document vrai, l’autre celui de la forme extérieure et
+                            tangible de la pensée, le culte de la langue et du style et aussi
+                            l’érudition, ce bagage que l’écolier considère parfois comme bien lourd
+                            aux heures du collège et de l’École normale, mais que l’homme fait ne se
+                            prend jamais à regretter, y trouvant la raison de sa supériorité
+                            évidente sur le vulgaire et les trésors abondants où il lui est toujours
+                            loisible de puiser à pleines mains.</p>
+          <p style="txt_Normal">C’est dans le romancier surtout que cette première
+                            influence originaire se retrouve, et c’est là que nous la verrons
+                            s’affirmer. Le poète qui est en Jean Richepin ne relève et ne procède de
+                            personne, on peut le dire : c’est un talent original dans toute la force
+                            du mot, pareil à ces plantes qu’on voit tout à coup paraître dans un
+                            champ désert, y pousser leur tige et leurs feuilles, puis y fleurir,
+                            sans qu’on puisse expliquer comment la graine en a été apportée : Emile
+                            Zola a prétendu rattacher l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> à celui des <hi style="typo_Italique" rend="italic">Fleurs du mal</hi> ; ce dernier
+                            n’est-il {111} pas trop amer, trop désillusionné, trop âcre, trop
+                            corrosif, pour être la source de cette poésie gauloise au rire franc et
+                            large, aux grands yeux ouverts et scintillants, au nez bourgeonnant, qui
+                            a le verre en main et la gaudriole aux lèvres ? S’il fallait trouver un
+                            ancêtre à Jean Richepin, je remonterais certes bien plus loin que
+                            Baudelaire, j’irais jusqu’au bon maître François Villon,</p>
+          <quote rend="quotation" style="txt_Citation">Roi des poètes en guenilles,</quote>
+          <p style="txt_Normal">Comme il l’appelle dans une de ses ballades ; la
+                            bohème de l’un en effet, est presque celle de l’autre ; c’est celle
+                            aussi de Rabelais, la bohème des franches lippées et des grandes
+                            beuveries ; nous ne sommes plus au temps de ces buveurs d’eau, au temps
+                            de cette misère déguisée de Murger, où traîne encore un lambeau de
+                            larmoiement byronnien, où la sentimentalité raffinée existe
+                            attendrissante avec de douces créatures sympathiques comme Musette et
+                            Francine ; non ; cette muse-ci, « c’est une brave et gaillard fille, qui
+                            parle gras, et qui gueule même, échevelée, un peu ivre, haute en
+                            couleur, dépoitraillée au grand air, salissant ses cottes hardies et ses
+                            pieds délurés dans la glu noire de la boue des faubourgs ou dans l’or
+                            chaud des fumiers paysans… » ; ni pâleur, ni chlorose, pas de mouchoir
+                            tâché de sang, pas de lèvres violettes, pas de poitrines maigres et
+                            blanchâtres secouées par la toux et les sanglots, pas de feuilles
+                            d’automne jonchant les gazons roussis, non ; la vie, toujours la vie,
+                            rien que la vie : frère ! il faut vivre !</p>
+          <quote rend="quotation" style="txt_Citation">Nous, nous sommes vivants et
+                            très vivants morbleu !</quote>
+          <quote rend="quotation" style="txt_Citation">Nous trouvons le vin bon et les
+                            femmes bien faites,</quote>
+          <quote rend="quotation" style="txt_Citation">Et nous ne voulons pas mettre
+                            un crêpe au ciel bleu…</quote>
+          <p style="txt_Normal">Ces vers sont extraits d’une pièce dédiée à Raoul
+                            Ponchon et dont la censure a cru devoir retrancher certains passages
+                            quelle jugeait immoraux ; ceux-là et quelques autres ont valu à l’auteur
+                            un procès et une condamnation, qui prouvent, une fois de plus, combien
+                            la critique de Beaumarchais sur les juges est éternellement vraie ; et
+                            si l’auteur du <hi style="typo_Italique" rend="italic">Mariage de Figaro</hi>
+                            revoyait aujourd’hui sa pièce , pourrait-il hésiter à se croire au
+                            Théâtre-Français plutôt qu’à telle ou telle chambre du palais de
+                            justice ?</p>
+          <p style="txt_Normal">De ce reproche d’immoralité qui l’a privé de ses
+                            droits civils, grâce à la condamnation qui l’a suivi, l’auteur s’est
+                            défendu ainsi :</p>
+          <p style="txt_Normal">{112} </p>
+          <quote rend="quotation" style="txt_Citation">« La gauloiserie, les choses
+                            désignées par leur nom, la bonne franquette d’un style en manches de
+                            chemise, la gueulée populacière des termes propres, n’ont jamais dépravé
+                            personne. Cela n’offre pas plus de dangers que le nu de la peinture et
+                            de la statuaire, lequel ne paraît sale qu’aux chercheurs de saletés. Ce
+                            qui trouble l’imagination, ce qui éveille les curiosités malsaines, ce
+                            qui peut corrompre, ce n’est pas le marbre, c’est la feuille de vigne
+                            qu’on lui met, cette feuille de vigne qui raccroche les regards, cette
+                            feuille de vigne qui rend honteux et obscène ce que la nature a fait
+                            sacré. Mon livre n’a point de feuille de vigne et je m’en flatte. »</quote>
+          <p style="txt_Normal">Ce livre est la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>.</p>
+          <p style="txt_Normal">Il est difficile de donner une idée résumée de ce
+                            recueil de poésies qui n’est pas, comme les <hi style="typo_Italique" rend="italic">Caresses</hi>, le mémorial d’une passion fougueuse, le
+                            journal d’un amour puissant, tour à tour gracieux, idyllique et fauve,
+                            ou comme les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> (un
+                            livre qui va paraître), une réunion de pièces philosophiques d’où
+                            ressort un code de doctrines, un ensemble de croyances ou de doutes,
+                            d’où l’on dégage la pensée de l’auteur synthétisée dans tel ou tel
+                            passage saillant. La <hi style="typo_Italique" rend="italic">Chanson des
+                            gueux</hi> est une sorte d’album où le regard rencontre à chaque page,
+                            ici un croquis, là une eau-forte, plus loin une aquarelle ; la pensée
+                            générale de l’œuvre est évidemment une exaltation de l’artiste, du
+                            poète, du gueux, mais si on veut la prendre par le menu, c’est un album
+                            qu’on feuillette, et il y a là d’exquises choses, et qui plus est,
+                            toujours variées : à côté du <hi style="typo_Italique" rend="italic">Bouc
+                            aux enfants</hi>, de <hi style="typo_Italique" rend="italic">Vieille
+                            statue</hi>, du <hi style="typo_Italique" rend="italic">Grand-père sans
+                            enfants</hi>, qui semblent de délicieux bas-reliefs de Clodion, se
+                            trouvent, comme une suite d’eaux fortes poussées à la manière noire et
+                            violemment mordues, des odyssées de vagabonds, des morceaux de la vie
+                            hasardeuse des sans feu ni lieu ; l’œil s’arrête sur des paysages de
+                            banlieue gris et enfumés, ternes, des terrains vagues, des talus
+                            dénudés, qu’on croirais signés Raphaëlli, où errent en haillons, à la
+                            recherche d’une croûte de pain pour se réconforter ou d’un trou écarté
+                            pour s’y étendre, de sordides loqueteux, des misérables, des truands ;
+                            on aperçoit, se silhouettant sur le clair du ciel au-dessus de la lande
+                            dépouillée, ces Thomas Virelocque qui déambulent… Les vers sont
+                            empreints d’une grande mélancolie mêlée de tendresse, car le poète les
+                            aime, tous ces <hi style="typo_Italique" rend="italic">claque-patins</hi> ;
+                            il a vécu leur vie, il les connaît, il les sait, et pour eux il rime des
+                            ballades charitables et bonnes ; s’il rit parfois avec {113} eux, s’il
+                            rigole même, il pleure aussi, il partage leurs peines comme leurs
+                            joies ; il comprend jusqu’aux plus ténues délicatesses de leur âme et il
+                            nous y initie.</p>
+          <p style="txt_Normal">Il a vécu leur vie ; - en effet, Jean Richepin, enfant
+                            de Paris, gavroche de nos faubourgs, s’est trouvé, par les
+                            circonstances, poussé dans ce milieu bizarre, étrange, effrayant
+                            parfois, de l’<hi style="typo_Italique" rend="italic">argonji</hi>, et
+                            ces pièces entièrement écrites en argot qui déroutent le lecteur en
+                            certains endroits de la <hi style="typo_Italique" rend="italic">Chanson
+                            des gueux, </hi>ont été récitées, avec grand succès du reste, par
+                            l’auteur à ceux-là même qui en fournissaient le sujet ; et quand Jean
+                            Richepin, dans un affreux cabaret de Grenelle ou de Montparnasse, disait
+                            par exemple ses vers intitulés « <hi style="typo_Italique" rend="italic">J’suis
+                            dô</hi> », les assistants applaudissaient enchantés, frappés de la
+                            ressemblance, et se reconnaissant comme dans un miroir.</p>
+          <p style="txt_Normal">Ce que j’en dis, n’est pas pour exalter outre mesure
+                            cette mise en œuvre d’une langue, fort colorée évidemment, quoique trop
+                            incompréhensible pour la masse, mais bien pour laver l’auteur de cette
+                            accusation fausse et absurde, d’avoir travaillé à coups de dictionnaires
+                            et de lexique pour arriver à faire du tapage.</p>
+          <p style="txt_Normal">« Je parle cette langue couramment », a-t-il écrit
+                            quelque part ; cet aveu ne suffirait-il pas à le justifier ? Vivant dans
+                            ce monde-là, il en employait le langage usuel ; étant poète, il en vint
+                            à penser ses idées sous cette forme ; enfin, ayant fait ces poésies, il
+                            était tout naturel qu’il tint à les publier.</p>
+          <p style="txt_Normal">Je ne veux rien citer de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, bien que ce soit l’œuvre
+                            poétique la plus puissante de Jean Richepin, ou plutôt à cause de cela,
+                            car c’est aussi la plus connue : ce que les artistes seuls peut-être
+                            auraient flairé délectablement, est arrivé au nez de tout le monde,
+                            grâce au retentissement du procès ; la chose a pris un attrait de fruit
+                            défendu qui, à mon avis, a pour ainsi dire dévoyé le jugement et
+                            l’appréciation ; en effet, quoiqu’ait déjà fait et quoique puisse faire
+                            Jean Richepin, il est, pour bien des gens, l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, rien de
+                            plus. -Il est vrai que c’est déjà beaucoup.</p>
+          <p style="txt_Normal">Les <hi style="typo_Italique" rend="italic">Caresses, </hi>son
+                            second volume de vers, pourrait se passer de commentaires, car le titre
+                            indique suffisamment le sujet du livre ; c’est un ensemble de poèmes
+                            amoureux, tour à tour âpres et caressants, violents et doucereux,
+                            fougueux et délicats : <hi style="typo_Italique" rend="italic">Floréal,
+                            Messidor, Brumaire, Nivôse</hi>.</p>
+          <p style="txt_Normal">La première de ces divisions contient un bouquet de
+                            sonnets, un cadeau charmant envoyé par l’auteur à une femme, chaque
+                            sonnet est la peinture synthétique d’une époque, c’est exquisement fait
+                            comme les ciselures de Banville ; j’en citerai deux :</p>
+          <p style="txt_Normal">Sonnet moyen-âge</p>
+          <p style="txt_Normal"><lb/>Dans le décor de la tapisserie ancienne</p>
+          <p style="txt_Normal">La chatelaine est roide et son corsage est long.</p>
+          <p style="txt_Normal">Un grand voile de lin pend jusqu’à son talon</p>
+          <p style="txt_Normal">Du bout de son bonnet pointu de magicienne.</p>
+          <p style="txt_Normal">Aux accords d’un rebec la belle musicienne</p>
+          <p style="txt_Normal">Chante son chevalier, le fier preux au poil blond</p>
+          <p style="txt_Normal">Qui combat sans merci le Sarrazin félon.</p>
+          <p style="txt_Normal">Elle garde sa foi comme il garde la sienne.</p>
+          <p style="txt_Normal"><lb/>Il reviendra quand il aura bien mérité</p>
+          <p style="txt_Normal">De cueillir le lis blanc de sa virginité.</p>
+          <p style="txt_Normal">Peut-être il restera dix ans, vingt ans loin d’elle.</p>
+          <p style="txt_Normal">Et s’il ne revient pas, s’il périt aux lieux saints,</p>
+          <p style="txt_Normal">Elle mourra dans son serment, chaste et fidèle,</p>
+          <p style="txt_Normal">Et nul n’aura fondu la neige de ses seins.</p>
+          <p style="txt_Normal">Le sonnet moderne, peinture d’une autre époque et dont
+                            il nous est plus facile d’apprécier la ressemblance, a quelque chose du
+                            vivant des figurines de Grévin.</p>
+          <p style="txt_Normal">sonnet moderne</p>
+          <quote rend="quotation" style="txt_Citation"><lb/>Elle mit son plus beau
+                            chapeau, son chapeau bleu,</quote>
+          <quote rend="quotation" style="txt_Citation">Et la robe que nul encor n’a
+                            dégrafée,</quote>
+          <quote rend="quotation" style="txt_Citation">Puis elle releva la boucle
+                            ébouriffée</quote>
+          <quote rend="quotation" style="txt_Citation">Que sa voilette avait fait
+                            redescendre un peu.</quote>
+          <quote rend="quotation" style="txt_Citation"/>
+          <quote rend="quotation" style="txt_Citation">Elle se dit : « C’est mal,
+                            très-mal ! Et comme il pleut !</quote>
+          <quote rend="quotation" style="txt_Citation">Je serai faite, vrai, comme une
+                            vieille fée ! »</quote>
+          <quote rend="quotation" style="txt_Citation">Puis, avant de sortir, pour
+                            prendre une bouffée</quote>
+          <quote rend="quotation" style="txt_Citation">D’air chaud, elle allongea ses
+                            mains devant le feu.</quote>
+          <quote rend="quotation" style="txt_Citation"><lb/>Et sous son en-tout-cas
+                            la voilà qui trottine</quote>
+          <quote rend="quotation" style="txt_Citation">Dans la pluie. On ne voit
+                            d’elle que sa bottine</quote>
+          <quote rend="quotation" style="txt_Citation">Et sa croupe qui fait un pouf
+                            au waterproof.</quote>
+          <quote rend="quotation" style="txt_Citation">Elle arrive. « Mon Dieu ! que
+                            c’est haut le cinquième ! »</quote>
+          <quote rend="quotation" style="txt_Citation">La clef est sur la porte, elle
+                            entre, elle fait : Ouf !</quote>
+          <quote rend="quotation" style="txt_Citation">Et lui mouille le nez en lui
+                            disant : « Je t’aime. »</quote>
+          <p style="txt_Normal">Je ne puis résister à la tentation de citer encore,
+                            dans un ordre d’idées différent, une piécette délicatement tournée et
+                            fraîche comme une aquarelle de Ferdinand Heilbuth :</p>
+          <quote rend="quotation" style="txt_Citation">C’est le matin. A la fenêtre
+                            grande ouverte,</quote>
+          <quote rend="quotation" style="txt_Citation">Tu viens respirer l’air de la
+                            ramure verte</quote>
+          <quote rend="quotation" style="txt_Citation">Et tes yeux sont encore
+                            imprégnés de sommeil</quote>
+          <quote rend="quotation" style="txt_Citation">Aussi, pour les garder des
+                            baisers du soleil,</quote>
+          <quote rend="quotation" style="txt_Citation">As-tu mis sur ta tête un grand
+                            chapeau de paille,</quote>
+          <quote rend="quotation" style="txt_Citation">Quel chapeau merveilleux,
+                            étrange ! Une broussaille</quote>
+          <quote rend="quotation" style="txt_Citation">De rubans clairs, de fleurs
+                            folles, s’ébouriffant,</quote>
+          <quote rend="quotation" style="txt_Citation">Un nimbe de féérie à ton minois
+                            d’enfant. </quote>
+          <quote rend="quotation" style="txt_Citation">Pour goûter la fraicheur du
+                            jour, tu te recueilles. </quote>
+          <quote rend="quotation" style="txt_Citation">Tous les petits oiseaux dans
+                            leurs maisons de feuilles</quote>
+          <quote rend="quotation" style="txt_Citation">Redoublent de chansons et de
+                            cris éclatants,</quote>
+          <quote rend="quotation" style="txt_Citation">A voir s’épanouir en tout tout
+                            le printemps.</quote>
+          <quote rend="quotation" style="txt_Citation">Moi, j’admire dans la fenêtre
+                            grande ouverte</quote>
+          <quote rend="quotation" style="txt_Citation">Le bouquet chaud que mêle à la
+                            ramure verte</quote>
+          <quote rend="quotation" style="txt_Citation">Ton chapeau d’arc-en-ciel,
+                            jardin des sept couleurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Tout fleuri de rubans, tout
+                            rubanné de fleurs !</quote>
+          <p style="txt_Normal">A en croire ces derniers vers, tout, dans les <hi style="typo_Italique" rend="italic">Caresses</hi>, ne serait que lys
+                            et que roses ; ce serait mal juger ainsi le livre : à côté de ces
+                            douceurs, il y a l’amour violent ; à côté du soupir, le cri ; à côté de
+                            l’idylle, le rugissement.</p>
+          <p style="txt_Normal">J’ai appelé Jean Richepin poète ; je quitte le poète
+                            pour le romancier, comme plus tard il me faudra quitter le romancier
+                            pour l’auteur dramatique, car Jean Richepin est une nature trop
+                            puissamment douée, une intelligence trop forte pour se claquemurer dans
+                            l’étroitesse d’un genre ou d’une spécialité ; il peut et veut tout
+                            aborder.</p>
+          <p style="txt_Normal">En prose, il a débuté par des nouvelles, les <hi style="typo_Italique" rend="italic">Morts bizarres</hi>, pages <hi style="typo_Italique" rend="italic">bizarres</hi>, comme l’indique
+                            le titre, où l’on trouve beaucoup de sang, des choses hideuses, des
+                            sensations outrées ; rien de la poésie délicate des <hi style="typo_Italique" rend="italic">Contes du lundi</hi> ; nous
+                            sommes bien loin de l’auteur des <hi style="typo_Italique" rend="italic">Lettres
+                            de mon moulin</hi>, dans ce recueil plein d’horreur et de gaîté cocasse,
+                            de rires sonnant mal et de sanglots.</p>
+          <p style="txt_Normal">Son premier roman est <hi style="typo_Italique" rend="italic">Madame André</hi>, composition un peu touffue,
+                            manquant de cette unité indispensable à toute œuvre d’art, et dont le
+                            sujet peut se résumer par un seul mot : <hi style="typo_Italique" rend="italic">une liaison</hi>. Le personnage principal, Mme André,
+                            ne conquiert pas tout d’abord la sympathie du lecteur, mais cependant
+                            lui en inspire après coup. Cette femme a abandonné son enfant, c’est
+                            vrai ; mais, en présence du dévouement dont elle fait preuve envers
+                            Lucien, ce grand enfant qui demande des soins maternels, on lui pardonne
+                            cette monstruosité du début de sa vie pour ne plus voir que son
+                            admirable charité pour son amant, cet homme de lettres qu’elle fait
+                            sien. « A coup sûr, dit l’auteur en sa préface, Mme André est une
+                            exception, et rare ; mais elle n’est ni un être chimérique, ni même un
+                            monstre. Toute mauvaise mère qu’elle puisse sembler, elle est mère
+                            néanmoins ; seulement sa maternité est dévoyée. » Plus surchargée comme
+                            personnages que <hi style="typo_Italique" rend="italic">la Glui, </hi>un
+                            roman dont nous allons parler, <hi style="typo_Italique" rend="italic">Madame
+                            André</hi> présente cependant une intrigue relativement simple,
+                            circonscrite à Lucien et à sa maîtresse. Nargaud, le boute-en-train,
+                            l’éclat de rire paradoxal de l’œuvre, rappelle certain joyeux bon vivant
+                            fort drôle de Manette Salomon, les Fresson représentent ce côté mesquin,
+                            bourgeois ou épicier. Dans cette œuvre de début, Jean Richepin n’a pas
+                            encore complètement dans la main cet outil puissant dont il se servira
+                            pour écrire <hi style="typo_Italique" rend="italic">la Glu</hi> ; bien
+                            qu’à certains endroits la phrase s’emballe superbement, avec une énergie
+                            qui campe les personnages d’une façon supérieure, la coloration générale
+                            du style est dans une gamme ordinaire de tous moyens, avec çà et là, il
+                            est vrai, des rehauts violents, des coups de pinceau jetés de main de
+                            maître. En résumé, l’œuvre est faible en ce qu’elle pèche
+                            essentiellement par la base, la donnée première répugnant à l’esprit
+                            tout d’abord et pouvant presque être taxée d’invraisemblance. Au reste,
+                            pourquoi insister davantage ; l’auteur n’a-t-il pas fait cet aveu dans
+                            la préface à son fils : « Si l’œuvre était à refaire, je ne la referais
+                            pas comme cela… bien sûr qu’aujourd’hui si j’avais l’idée de ce livre,
+                            je ne pourrais concevoir cette mère abandonnant sa fille. »</p>
+          <p style="txt_Normal">Jean Richepin progresse et s’affirme avec <hi style="typo_Italique" rend="italic">la Glu</hi> ; c’est là un des
+                            romans les plus virils, les plus remarquables de notre temps ; je trouve
+                            dans un cahier de notes quelques lignes écrites immédiatement après la
+                            lecture du livre, sous l’impression encore toute chaude et toute
+                            fiévreuse de l’effet produit : -Roman d’une simplicité tragique qui fait
+                            songer aux pièces du théâtre grec ; intrigue crue et dramatique ; style
+                            osé, violent, âcre ; eau-forte bien mordue, farouchement arrangée. On
+                            sent un auteur plein de souffle, chez lequel le talent fait irruption,
+                            obligé parfois de se contenir pour ne pas laisser déborder le flot trop
+                            abondant ; un emploi ingénieux de termes populaires, de mots techniques,
+                            ajoute au pittoresque de l’œuvre. La narration brusque, en phrases
+                            courtes, hachées, scandées avec intention, fait image ; on songe aux
+                            fantastiques compositions de Goya, aux hallucinations étranges
+                            d’Hogarth. C’est âpre et farouche comme le paysage qui sert de décor,
+                            comme la tempête qui mugit sur la falaise, comme les flots qui viennent
+                            se briser sur les rochers du bord.</p>
+          <p style="txt_Normal">La lecture de <hi style="typo_Italique" rend="italic">la
+                            Glu</hi> laisse une impression de cauchemar : « C’est ce que j’ai voulu
+                            faire », me disait l’auteur à qui je faisais part de ce que j’avais
+                            éprouvé. Ce personnage de la mère, sacrifié dans madame André, mais
+                            exalté ici, grandit, démesurément à la réflexion ; cette pauvre vieille
+                            paysanne Marie-des-Anges, courant affolée dans les rochers en clamant
+                            des appels désespérés à son fils qui l’abandonne possédé par la Glu
+                            semble, avec ses cheveux défaits et ses mèches grises cinglant sa figure
+                            couturée de rides et sillonnée de pleurs, quelque personnage de ballade
+                            bretonne, que le voyageur attardé dans la lande croit distinguer dans
+                            les vapeurs grises qui s’élèvent des marais : c’est la nature dans toute
+                            sa sauvagerie et dans toute sa rudesse, comme la Glu, c’est la modernité
+                            dans toute sa hideur raffinée ; cette Nana, effrayante de puissance, est
+                            comme une sorte de pieuvre engluant tout ce qu’elle touche, retenant
+                            collé à son corps tout ce que ses tentacules peuvent atteindre ; c’est
+                            la chair, rien que la chair, avec la griserie de ses parfums capiteux,
+                            le relent de ses voluptés secrètes ; la femme, arrivée à cette
+                            puissance, confine au monstre, et elle doit disparaître, frappée par un
+                            coup de hache vengeur.</p>
+          <p style="txt_Normal">J’ai parlé de Richepin, auteur dramatique ; si l’on ne
+                            tient compte d’une pièce en un acte faite avec Gill, le pauvre grand
+                            artiste interné, et qui a été jouée, par l’auteur lui-même, au théâtre
+                            de la tour d’Auvergne jadis, c’est par <hi style="typo_Italique" rend="italic">la Glu</hi> que J. Richepin a affronté la scène pour
+                            la première fois. L’analyse du drame est simple comme celle du
+                            roman : l’amour maternel entre en lutte avec l’amour physique et
+                            passionnel et le terrassant ; la pièce, pour être prise à un roman,
+                            c’est pas une succession de tableaux plus ou moins bien découpés et
+                            coordonnés, mais la peinture, habilement graduée de mouvements
+                            excessifs, agitant des âmes spéciales ; s’il fallait rattacher jean
+                            Richepin à une école, évidemment il toucherait au naturalisme par cette
+                            théorie d’une pièce de théâtre sans intrigue. Au reste, nous verrons
+                            l’auteur critiqué par lui-même, car il est journaliste, et ici un
+                            scrupule me vient à parler de ce poëte faisant de la copie, comme il me
+                            déplairait, dans un ordre différent de choses, de noter chez un peintre
+                            les travaux essentiellement productifs du commerce. Sauf les <hi style="typo_Italique" rend="italic">Petites chroniques du pavé</hi>,
+                            qu leur auteur va réunir en volume, et qui se rattachent comme
+                            généalogie littéraire, aux si amusantes et si curieuses études de Privat
+                            d’Anglemont, je ne veux pas parler de Jean Richepin, journaliste, il
+                            n’est ni plus ni moins bon que les autres, supérieur seulement à la
+                            commune moyenne par son style puissant et vigoureux qui est, au reste,
+                            la marque indéniable de sa personnalité. Qu’il ne m’en veuille pas de
+                            laisser ainsi de côté les 400 ou 500 lignes qu’il donne chaque semaine
+                            au <hi style="typo_Italique" rend="italic">Gil Blas</hi>, comme
+                            chroniqueur, au <hi style="typo_Italique" rend="italic">Gaulois</hi>,
+                            comme critique théâtral ; je lui emprunterai la justification de mon
+                            silence, d’aucuns diraient mépris ; n’est-ce pas dans <hi style="typo_Italique" rend="italic">Madame André</hi> que Richepin
+                            fait dire au spirituel et original Nargaud :</p>
+          <quote rend="quotation" style="txt_Citation">« … Le journalisme, c’est le
+                            poison pour l’artiste. Tous ceux qui en ont bu en sont morts, même les
+                            plus robustes. Le journal est au livre ce que la glaise est au marbre.
+                            On s’y gâte la main dans la facilité d’un travail vulgaire. Etant forcé
+                            de parler quand même tous les jours, et sur toutes les choses, on prend
+                            l’habitude de parler pour ne rien dire. La poésie, l’art, c’est une
+                            autre paire de manches qu’un article broché sur commande à tant la
+                            ligne. On ne doit pas, on ne peut pas prendre l’hippogriphe à l’heure,
+                            comme un fiacre. Le poète et le journaliste, c’est le chanteur et
+                            l’avocat : tu vois d’ici la différence. L’un émet des notes, l’autre du
+                            bruit. L’abîme entre eux est encore plus grand que cela : je n’en dis
+                            pas assez. Les journalistes et nous, deux races qui n’ont rien de
+                            commun. Nous, les gentilshommes de l’esprit, voilà ! Eux, les bourgeois
+                            de la plume. Que dis-je ? Les nègres de la copie. Ils disent qu’ils font
+                            de la littérature. Ce n’est pas vrai. Ils en vendent au détail et
+                            d’occasion, de frelatée. Ils ne l’aiment pas. Ils ne la comprennent pas.
+                            Ils prétendent la vulgariser. Oui, au vrai sens du mot, en la rendant
+                            vulgaire. Ils se vantent de la mettre à la portée de tout le monde.
+                            Quelle gloire ! c’est ce qu’on fait d’une femme quand on la prostitue… »</quote>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Cette puissance et cette fougue que nous avons
+                            trouvées dans le poète, dans le romancier, nous les retrouvons dans
+                            l’homme : le tempérament de l’artiste et celui de l’homme ne font
+                            qu’un ; à voir ce splendide gars qu’est Jean Richepin, on devinerait les
+                            hardiesses et les ardeurs de son talent : grand, fort, solidement
+                            musclé, bien campé, un cou de taureau ancré dans des épaules larges, une
+                            tête étrange par sa rudesse et son échevelé, les lèvres épaisses et
+                            sensuelles, le nez épaté aux ailes frémissantes, les yeux brillants sous
+                            l’arc violemment indiqué des sourcils, la barbe et les cheveux
+                            embroussaillés, d’un noir de jais, le poète de <hi style="typo_Italique" rend="italic">la Chanson des gueux </hi>est un homme. Je me rappelle
+                            un de ces matins d’hiver, en sa petite maisonnette, là-bas, au bout de
+                            l’avenue de Villiers, vêtu d’une ample robe de chambre entièrement rouge
+                            avec des boutons d’acier, une sorte d’Othello magnifique : on a fait des
+                            portraits des célébrités « en robe de chambre », c’est bien comme cela
+                            que je désirerais portraiturer Jean Richepin si au lieu d’une plume mes
+                            doigts tenaient un pinceau.</p>
+          <p style="txt_Normal">Son écriture est épaisse, les lettres grosses,
+                            appuyées, rappelant celles de Zola, avec cependant moins de lourdeur,
+                            moins de rectitude pesante ; tandis que l’auteur de l’<hi style="typo_Italique" rend="italic">Assommoir </hi>va toujours d’un
+                            pas uniforme, ne traçant pas un mot plus vite que l’autre, avançant
+                            lentement, celui de <hi style="typo_Italique" rend="italic">la Glu</hi>
+                            a des emballements brusques, des emportements fiévreux qui hachent et
+                            brouillent les manuscrits.</p>
+          <p style="txt_Normal">J’ai dit comment Jean Richepin écrivait, dans le sens
+                            le plus terre-à-terre des choses ; je voudrais maintenant montrer ce
+                            qu’il écrit ; comme les croquis que l’on joint à une étude sur un
+                            peintre ou un sculpteur, ne puis je pas enchâsser ici à la fin de cet
+                            article, une phrase qui termine un des plus beaux chapitres de <hi style="typo_Italique" rend="italic">Madame André</hi>, et qui me
+                            revient à la mémoire dans tout son prestigieux éclat ; par ce, le
+                            lecteur se séparera de moi, sous le coup d’une bonne impression : </p>
+          <p style="txt_Normal">« … c’est l’instinct qui poussait madame André,
+                            l’instinct plus fort que la raison. Elle obéissait, aveugle, à une
+                            puissance inconnue. Elle ne se sentait pas libre de résister. Elle
+                            n’avait plus conscience d’elle-même. Grisée, effarée, éperdue, elle se
+                            ruait à l’amour avec rage, avec folie, comme ces cavales sans cavalier
+                            que ne modèrent plus la bride ni l’éperon, et qui galopent à corps perdu
+                            dans la bataille, sans rien voir, sans rien entendre, la crinière au
+                            vent, les étriers vides sonnant sur leurs flancs en sueur, les naseaux
+                            grands ouverts et soufflant du feu, et qui traversent la fumée, les
+                            balles, les coups de sabre, la mitraille, pour aller enfin, dans un
+                            dernier bond, se crever le poitrail contre un obus ou s’éventrer sur les
+                            baïonettes. »</p>
+          <p style="txt_Normal">Maurice Guillemot.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

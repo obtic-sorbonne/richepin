@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-05-12</term>
+        <term type="title">Le Livre du Désespoir</term>
+        <term type="author">Octave Robin</term>
+        <term type="publisher">Le Voltaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Octave Robin, « Le Livre du Désespoir », <hi style="typo_Italique" rend="italic">Le Voltaire</hi>, 12 mai 1884, p. 1. </head>
+          <p style="txt_Normal">Lassé, excédé de fades ou sottes lectures, j’ai ouvert les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, de Jean Richepin, et dès les premiers mots j’ai poussé un cri d’allégresse :</p>
+          <p style="txt_Normal">Enfin !... </p>
+          <p style="txt_Normal">Enfin, le voilà le livre attendu qui va nous arracher à la torpeur littéraire, au train-train des œuvres « <hi style="typo_Italique" rend="italic">vécues</hi> », aux études documentaires de la vie courante, dans lesquelles les petits Christophe Colomb du naturalisme nous expliquent, avec une candide proximité, ce que c’est que la terrasse d’un café des boulevards, ce qu’on y boit et ce qu’on y voit ; découverte sans prix.</p>
+          <p style="txt_Normal">Il y a belle lurette qu’elle nous fait bâiller, l’école des relents, des buées et des coups de lumière crue qui mettent comme des taches !...</p>
+          <p style="txt_Normal">Il va falloir songer à tirer d’une autre futaille, car on demande du nouveau, n’en fût-il plus au monde. Mon avis est qu’il n’y en a plus, mais il y a des façons de recommencer qui valent presque le vrai neuf.</p>
+          <p style="txt_Normal">C’est ainsi que M. Jean Richepin a repris pour son compte le romantisme le plus truculent ; il l’a fourbi, repeint de couleurs féroces. Il y a incrusté, en un précieux travail, des termes que 1830 ignora, et d’un seul coup, d’un bond prodigieux, il s’est élevé jusqu’aux étoiles d’un ciel également inconnu des astronomes et des compulseurs de théogonies, quelque chose comme l’empirée de la Désolation.</p>
+          <p style="txt_Normal">Son procédé est d’une simplicité extrême. Il a commencé par détruire (il nous en fait l’aveu) tout ce qui existe en ce monde et tout ce qu’on peut admettre, par hypothèse, dans les mondes extérieurs. Les croyances, la morale, la société, la famille, le droit, la propriété, le matérialisme, le positivisme, le spiritualisme sont tour à tour tombés sous ses coups.</p>
+          <p style="txt_Normal">Après avoir accompli ce formidable abattage, il s’est senti très seul au milieu du néant, dans les ténèbres qui couvraient la face de l’aime, et il a éprouvé le besoin de procéder à une nouvelle Création du ciel et de la terre ; mais le découragement ne l’a pas abandonné ; il s’est dit : A quoi bon ! ce serait toujours à recommencer, — et il s’est assis avec accablement sur son beau volume grand in-quarto.</p>
+          <p style="txt_Normal">Je ne me ferai pas tirer l’oreille pour reconnaître que cette effroyable démolition n’était point le fait d’une manette et qu’il fallait un ouvrier bien râblé pour s’en tirer congrûment.</p>
+          <p style="txt_Normal">Juger et condamner l’humanité, et écrire, en vers superbes, la Bible de l’anathème universel, c’était atteindre de prime saut aux dernières limites de l’extraordinaire.</p>
+          <p style="txt_Normal">Je me demande ce que M. Jean Richepin pourra bien écrire après cela sans déchoir.</p>
+          <p style="txt_Normal">Une tâche pareille n’allait point sans quelques difficultés. La première consiste à faire croire à la sincérité de ce déchaînement de malédictions lyriques contre tout ce qui est. M. Jean Richepin l’a senti et, dans une courte préface, il s’est porté au devant des critiques, les défiant, en jeune dieu que les faibles humains pourront braver un instant, mais devant lequel ils devront finir par courber leurs fronts humiliés !</p>
+          <p style="txt_Normal">— Je m’attends, dit-il, à tous les malentendus, volontaires ou non, et d’avance, je me croise les bras devant toutes les haines.</p>
+          <p style="txt_Normal">Eh ! mon cher Richepin, quelle mouche de l’Hymette vous a donc piqué au front ? Des haines ?... Toutes les haines ?... Connaîtriez-vous assez mal votre temps pour ignorer que les haines philosophiques ou littéraires sont éteintes — ce qui, du reste, est un malheur — et que tout au plus on court le risque de faire éclore des sourires si l’on s’avise de se croiser les bras, à l’instauré de Polyeucte, aux approches d’un martyre imaginaire.</p>
+          <p style="txt_Normal">Que pouvez-vous craindre, en réalité ?</p>
+          <p style="txt_Normal">Que des critiques naïfs retournent contre vous une partie des anathèmes que vous venez de lancer, en une gerbe de feu, sur la pauvre humanité ? Mais c’est là, je suppose, votre vœu le plus cher. Vous avez soif du martyre ; vous l’appelez de toutes les forces de votre âme tourmentée, et avec des rimes d’une richesse asiatique dont Nana-Sahib eût volontiers fait des colliers et des rivières pour parer son hiératique Djamma.</p>
+          <p style="txt_Normal">Déjà vous avez pu goûter la volupté du doux supplice. Dans leur feuille, « qui sent la crasse et non l’billet », les héritiers déshérités de Louis Veuillot proclament que vos <hi style="typo_Italique" rend="italic">Blasphèmes</hi> sont « le dernier terme de l'immonde et du démoniaque ! » Démoniaque ! Hein ?... Pas banal, ceci. Ab ! gourmand, vous vous en pourléchez avec délices.</p>
+          <p style="txt_Normal">— Je me demande, dites-vous, à qui ma sincérité ne sera pas désagréable.</p>
+          <p style="txt_Normal">A qui ? Mais à tous ceux qui aiment les beaux vers sonores, l’originalité puissante, et que ne fâche point la véhémence préméditée, quand elle s’accorde avec un art supérieur.</p>
+          <p style="txt_Normal">Ceux-là liront avec admiration votre magnifique prologue, qui se termine par la belle image du poète heurtant avec désespoir contre « l’ouvrable porte », contre « l’obstacle abhorré » ; ils rapprocheront de chefs-d’œuvre que je ne veux point désigner par égard pour votre modestie le merveilleux poème du <hi style="typo_Italique" rend="italic">Juif-Errant</hi> ; dans la <hi style="typo_Italique" rend="italic">Mort des dieux</hi> et dans la <hi style="typo_Italique" rend="italic">Chanson du sang</hi> ils choisiront pour les relire quelques pages d’une grandeur et d’une brutalité surprenantes, où vous avez accumulé tout ce qui pouvait provoquer la surprise et le holà ! </p>
+          <p style="txt_Normal">Au milieu de ce torrentueux débordement d’idées élevées, cyniques, profondes odieuses, ingénieuses, folles, gouailleuses, élégantes, triviales, émues, qui roulent pêle-mêle à grand fracas, entraînant dans leurs ondes la Raison à demi noyée, quelques humbles Philistins, dont je suis, resteront confondus devant cette musculeuse fantaisie d’un vigoureux artiste surmenant toutes les forces de son être pour parvenir à « épater le bourgeois ».</p>
+          <p style="txt_Normal">Si j’aimais moins le talent tout à fait exceptionnel de M. Jean Richepin, je ne m’attarderais pas à rechercher le secret mobile de ses fureurs contre toutes les choses humaines. Je me bornerais à signaler son livre et je dirais : « Voyez, cherchez là-dedans votre vie ; il y a de tout, sauf du calme et de cette vieillerie démodée qu’on appela : le bon sens. »</p>
+          <p style="txt_Normal">Mais depuis longtemps j’ai reconnu en ce poète une force peu commune, unie à une très subtile habileté. Quand il chanta la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, il traça clairement la voie qu’il allait suivre.</p>
+          <p style="txt_Normal">Faire simplement de beaux vers ? A quoi bon ? D’autres en ciselaient à volonté avec un art impeccable. Affiner encore le raffiné, repolir l’or bruni des rimes étincelantes, sertir avec plus d’exquise dextérité les pierres fines dans le plus pur métal, était une œuvre vaine : les maîtres lapidaires ne manquaient pas. Ce qu’il fallait pour ameuter la foule, c’était du violent, du brutal, de l’exaspéré, du farouche, le <hi style="typo_Italique" rend="italic">sacré-chien</hi> rimé, le poétique tord-boyaux. De là la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, puis les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, que voici.</p>
+          <p style="txt_Normal">Ces <hi style="typo_Italique" rend="italic">Blasphèmes</hi> sont l’œuvre rare ou tout concourt à étonner. C’est une négation emportée de toutes les conceptions humaines, qui se termine par une superbe invocation au <hi style="typo_Italique" rend="italic">Christ futur</hi>, à celui qui viendra, M. Jean Richepin en a la parfaite assurance. Il le lui dit sans le connaître, il l’appelle : le dernier né des dieux, et il lui promet la croix, non celle de la Légion d’honneur, dont il n’aurait que faire, mais celle d’un nouveau Golgotha qui terminera logiquement le grand et inutile apostolat.</p>
+          <p style="txt_Normal">Ce nouveau rédempteur retrouvera parmi les hommes le Doute (le fameux Doute de 1830), et il souffrira, lui aussi, sa passion : </p>
+          <quote rend="quotation" style="txt_Citation">Oui, oui, je te le dis, moi qui ne suis qu'un homme, </quote>
+          <quote rend="quotation" style="txt_Citation">De quelque nom sacré que l’avenir te nomme, </quote>
+          <quote rend="quotation" style="txt_Citation">Et quand même ce nom en cantiques fervents </quote>
+          <quote rend="quotation" style="txt_Citation">Aurait pour le chanter l’orgue des quatre vents, </quote>
+          <quote rend="quotation" style="txt_Citation">Oui, oui, je te le dis et je te le répète, </quote>
+          <quote rend="quotation" style="txt_Citation">Comme un coup de sifflet s'entend dans la tempête</quote>
+          <quote rend="quotation" style="txt_Citation">Et domine à lui seul les flots en hourvari, </quote>
+          <quote rend="quotation" style="txt_Citation">Dans ton triomphe tu n’entendra que mon cri ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et, maigre le troupeau des bedon les Madeleines </quote>
+          <quote rend="quotation" style="txt_Citation">T’enveloppant de leurs cheveux, de leurs haleines, </quote>
+          <quote rend="quotation" style="txt_Citation">Tu sentiras perler à ton front pâlissant </quote>
+          <quote rend="quotation" style="txt_Citation">Les horribles rubis de la sueur de sang. </quote>
+          <quote rend="quotation" style="txt_Citation">Oui, oui, tu souffriras tout ce qu’a souffert l’Autre ! </quote>
+          <quote rend="quotation" style="txt_Citation">Et c’est pourquoi dans mon blasphème je me vautre</quote>
+          <quote rend="quotation" style="txt_Citation">Comme un lion s’étend sur sa proie et la mord.</quote>
+          <p style="txt_Normal">Ainsi, plus d’espoir ; les Christs pourront succéder aux Christs sans que l’humanité retrouve sa foi à jamais perdue. C’est un triste avenir ; mais il faut s’en consoler en songeant que ce destin funeste aura du moins inspiré à M. Jean Richepin des vers de très haute valeur.</p>
+          <p style="txt_Normal">Au surplus, à quoi bon insister ? Le livre de M. Richepin est intitulé : les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> ; le poète ne nous a pas pris en traître ; mais, par Jupiter, voilà un mortel qui s’entend terriblement bien à blasphémer !</p>
+          <p style="txt_Normal">Octave Robin.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

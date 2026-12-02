@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1885-02-19</term>
+        <term type="title">Mon frère Yves – Miarka</term>
+        <term type="author">Francisque Sarcey</term>
+        <term type="publisher">Le xixe siècle</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Francisque Sarcey, « Mon frère Yves – Miarka » <hi style="typo_Italique" rend="italic">Le </hi><hi style="typo_" rend=" small-caps italic">xix</hi><hi style="typo_Exposant_Italic" rend="italic sup">e</hi><hi style="typo_Italique" rend="italic"> siècle</hi>, 19 février 1885, p. 2-3. </head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Je viens de lire également le dernier roman qu'a publié M. Richepin, il y a déjà quelques mois, et dont le nom vous paraîtra sans doute un peu singulier : <hi style="typo_Italique" rend="italic">Miarka, la fille à l'ourse</hi>.</p>
+          <p style="txt_Normal">Tout le monde sait que M. Richepin porte sur son visage, dans sa chevelure, dans sa manière d'être, et un peu peut-être aussi dans le tour de son imagination et de son esprit, des traces évidentes d'une hérédité exotique, tzigane probablement. Des tribus de Tziganes se sont, en effet, dans des ternes très anciens, fixées au pays d'où il est originaire : il est probable que quelques gouttes de ce sang lui ont été transmises, et que, par un bizarre effet d'atavisme, il a retrouvé dans son être quelques-unes des passions qui ont animé ces nomades et les ont poussés à des voyages sans fin à travers le monde civilisé.</p>
+          <p style="txt_Normal">Je ne veux pas toucher à des points qui me sont interdits. Je ne crois cependant pas sortir des convenances en disant que chez M. Richepin il y a toujours eu des instincts de bohème qui l'ont, à diverses reprises, emporté loin de la vie régulière : on sait notamment que durant quelques mois il a suivi une tribu de Tziganes et a vécu de sa vie, couchant sous la tente, apprenant quelques mots de leur langage et, peut-être aussi, faisant la cour à quelqu'une de ces belles filles chez qui il retrouvait comme le souvenir d'une vie antérieure.</p>
+          <p style="txt_Normal">C’est apparemment dans ce milieu étrange que M. Richepin a puisé les éléments de <hi style="typo_Italique" rend="italic">Miarka, la fille a l’Ourse</hi>.</p>
+          <p style="txt_Normal">Je disais tout à l'heure que <hi style="typo_Italique" rend="italic">Mon Frère Yves</hi> n'était pas un roman, mais une étude ; Miarka n'est pas un roman, mais un poème ; le poème de la vie libre et vagabonde, avec ses grandeurs pittoresques et ses navrantes misères, opposées au train bourgeois de la vie ordinaire d'un homme civilisé.</p>
+          <p style="txt_Normal">Le livre se divise en six chants : Miarka naît ; — Miarka grandit ; — Miarka s'instruit ; — Miarka n'aime pas ; — Miarka se défend ; — Miarka s'en va.</p>
+          <p style="txt_Normal">Miarka est la fille d'un prince tzigane qui a dérogé en épousant une fille blanche ; le père a été chassé de la tribu : il est mort, et il ne reste de lui qu'un enfant près de naître et sa mère, une vieille et terrible Tzigane qui avait rêvé de faire de son fils le roi de toutes les tribus et qui a reporté cette espérance sur l'enfant que la femme de son fils porte dans son sein. Cet enfant, c'est Miarka. La vieille l'arrache des entrailles de la mère à demi morte et lui donne pour nourrice l'ourse, qui était le seul gagne-pain de la famille. Chassée par ses congénères, elle a été obligée d'accepter, chez le maire d'un petit village, l'hospitalité d'un hangar en ruines. C'est là qu'elle élève Miarka, la fille à l'ourse ; elle l'imprègne de sa haine contre la civilisation, elle la nourrit dans l'amour et dans le respect des vieilles traditions tziganes, elle lui fait épeler les antiques livres nationaux dont elle a emporté le trésor en s'enfuyant. Mais, quoi qu'elle fasse, Miarka grandit dans un autre milieu, et tout l'intérêt de ce livre est dans l'étude de cette éducation farouche, dressée comme une barrière autour de la jeune fille, que des effluves plus doux pénètrent et amollissent.</p>
+          <p style="txt_Normal">Un beau jour, la vieille s'enfuit de ce lieu de perdition avec son ourse et un pauvre garçon, un innocent, car M. Richepin n'aime à peindre que les natures absolument élémentaires ; elle s'en va retrouver loin, bien loin, là-bas en Espagne, la tribu dont son fils a fait partie et qui doit reconnaître sa petite fille pour reine à de certains signes mystérieux.</p>
+          <p style="txt_Normal">Les voilà partis, traversant à pied, sous un ciel qui se fond en eau, les champs crayeux de la Champagne pouilleuse. Je vous prie de lire ces quarante pages, alors même que vous n'auriez pas le temps de prendre connaissance du volume ; je ne crois pas que jamais, dans la langue française, tableau plus saisissant ait été fait d'un voyage de pauvres diables à travers un pays morne.</p>
+          <p style="txt_Normal">L'averse crevait, torrentielle, épaisse, drue, dense, non plus en gouttes, mais en nappes. En moins de rien, les voyageurs furent trempés de la tête aux pieds, comme s'ils avaient passé sous une cataracte. L'eau leur coulait dans le cou, perçait leurs vêtements, ruisselait à même leur chair, lei pénétrait. Ils en avaient les cheveux collés aux joues, les oreilles bourdonnantes, le nez battu, les yeux aveuglés ; ils marchaient dans un tourbillon de pluie.</p>
+          <p style="txt_Normal">En même temps, sous leurs pas, la poussière s'était changée en une boue molle, en un blême mastic - de craie spongieuse où leurs semelles s'engluaient et glissaient tout à la lois, Gleude, écrasé du poids de sa hotte, avait peine à garder son équilibre.</p>
+          <p style="txt_Normal">Miarka et la Vougne (la grand'mère) s'accrochaient l'une à l'autre pour ne point tomber. L'ourse effarée s'arrêtait par moments se couchait, se vautrait, le ventre collé dans cette fange visqueuse, les poils du dos aplatis comme une chevelure de noyé. On ne voyait plus, on allait à tâtons ainsi que vont les plongeurs ; il fallut faire halte pour laisser passer la première violence de l'orage.</p>
+          <p style="txt_Normal">{3}</p>
+          <p style="txt_Normal">J'ai voulu donner ces lignes comme spécimen de la manière de M. Richepin ; il est impossible de mieux peindre avec les mots. M. Richepin a un dictionnaire très riche, trop riche même, j'oserai le dire, car il aime à créer lui-même des termes qu'il croit plus sonores et plus aptes à rendre sa pensée, ou il en va chercher d'anciens et d'inconnus soit dans les patois locaux, soit dans le lexique des vieux écrivains.</p>
+          <p style="txt_Normal">Il y a telle page où l'on pourrait citer jusqu'à huit ou dix mots qui seraient inintelligibles au gros des lecteurs et qui ne se trouvent dans aucun dictionnaire courant, pas même celui de Littré. J'ai vérifié moi-même le fait pour les trois premières pages. Mais quand M. Richepin veut bien s'en tenir à l'idiome des lettrés, en n'y joignant que les curiosités qui ne passent point leur intelligence, personne ne fait du mot un usage plus puissant et plus pittoresque. Ses descriptions peuvent être égalées aux plus belles de Théophile Gautier, et peut-être a-t-il plus que le maître, qui se pique d'être un impassible, la sensation intime et profonde des misères qu'il dépeint.</p>
+          <p style="txt_Normal">La fatigue du voyage ramène Miarka à son premier hangar ; elle y revient seule, car la grand'mère est morte en lui murmurant tout bas à l'oreille ces paroles prophétiques : « Tu seras reine ! » Elle attend donc, courtisée par Gleude l'innocent, par le maire du pays qui s'est laissé prendre à sa beauté étrange, mais ne songeant ni à l'un ni à l'autre, les yeux perdus dans l'infini de son rêve. Un jour elle est sur le pas de sa porte : des tambours retentissent, c'est un convoi de Tziganes qui passe ; elle a, de loin, reconnu les emblèmes de sa tribu ; elle revêt les habillements de reine qu'elle a hérités de sa grand'mère ; elle s'avance, en chantant une chanson en <hi style="typo_Italique" rend="italic">romané</hi>, vers le chariot en marche ; elle est reconnue du je ne prince que lui avaient promis les livres prophétiques ; elle monte dans la voiture et reprend sa course errante à travers l'Europe.</p>
+          <p style="txt_Normal">Et c'est ainsi que s'en alla Miarka, la fille à l'ours. Et c'est ainsi que se termine le poème de Richepin par une sorte d'apothéose.</p>
+          <p style="txt_Normal">FRANCISQUE SARCEY</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

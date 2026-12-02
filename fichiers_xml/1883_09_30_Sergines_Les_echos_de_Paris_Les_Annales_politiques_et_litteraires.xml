@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1883</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1883-09-30</term>
+        <term type="title">Les échos de Paris</term>
+        <term type="author">Sergines</term>
+        <term type="publisher">Les Annales politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Sergines, « Les échos de Paris », <hi style="typo_Italique" rend="italic">Les Annales politiques et
+                            littéraires</hi>, 30 septembre 1883, p. 212.</head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">M. Jean Richepin lira aux artistes de la
+                            Porte-Saint-Martin son <hi style="typo_Italique" rend="italic">
+                            Nana-Sahib</hi>, qui sera créé par Mme Sarah Bernhardt et MM. Marais et
+                            Tailhade. M. Richepin ne parait pas vouloir donner suite à son projet de
+                            jouer lui-même un rôle dans sa pièce, ce qui, d’ailleurs, ne serait pas
+                            un premier début. Il y a bien longtemps, bien longtemps, il créa à la
+                            Tour d’Auvergne un rôle dans une pièce en un acte en vers, l’<hi style="typo_Italique" rend="italic">Etoile</hi>, qu’il avait rimée
+                            avec ce pauvre André Gill. Ce théâtre a disparu ; André Gill aussi. On
+                            m’assure que ce dernier vient d’être rejoint dans l’asile d’aliénés où
+                            s’achève lugubrement sa vie par M. Gustave Fould, l’ancien député, qui
+                            fit aussi du journalisme et qui obtint un succès au Gymnase il y a sept
+                            ans, avec la <hi style="typo_Italique" rend="italic">Comtesse Romani</hi>,
+                            où Mme Pasca était bien belle. </p>
+          <p style="txt_Normal">Depuis quelques années, la carrière des lettres
+                            conduit autant de pensionnaires à l’asile Sainte-Anne que de candidats à
+                            l’Académie. </p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-11-08</term>
+        <term type="title">Chez Richepin</term>
+        <term type="author">Josy Marliott</term>
+        <term type="publisher">Le Chat noir</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Josy Marliott, « Chez Richepin », <hi style="typo_Italique" rend="italic">Le Chat noir</hi>, 8 novembre 1884, p. 384.</head>
+          <p style="txt_Normal">Nous avons envoyé notre reporter aux grands pieds, Josy Marliott, demander à M. Richepin la vérité, rien que la vérité, toute la vérité. Elle sortait du puits quand notre collaborateur a posé ses vastes pieds chez l’auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>.</p>
+          <p style="txt_Normal">Voici l’entretien :</p>
+          <p style="txt_Normal">Luy. – Bonjour.</p>
+          <p style="txt_Normal">Moy. – Je viens de la part du Chat Noir (espoir !).</p>
+          <p style="txt_Normal">Luy (brutalement). – Vous venez m’interviewez ?</p>
+          <p style="txt_Normal">Moy. – Oui.</p>
+          <p style="txt_Normal">Luy. – Vous venez fouiller ma vie privée ?</p>
+          <p style="txt_Normal">Moy. – Parfaitement.</p>
+          <p style="txt_Normal">Luy. - Compter mes spasmes ?</p>
+          <p style="txt_Normal">Moy. – Tu l’as dit !</p>
+          <p style="txt_Normal">Luy. – Analyser ma jouissance ?</p>
+          <p style="txt_Normal">Moy (<hi style="typo_Italique" rend="italic">à part</hi>). – Oùsqu’est mon fourneau ?</p>
+          <p style="txt_Normal">Luy. – Ce que vous faites là est infâme.</p>
+          <p style="txt_Normal">Moy. – Faut bien gagner sa pauvre vie !</p>
+          <p style="txt_Normal">Luy. – Vous avez un bien vilain métier.</p>
+          <p style="txt_Normal">Moy. – Si j’avais deux mille livres de rente, je collaborerais avec M. de Bornier.</p>
+          <p style="txt_Normal">Luy (<hi style="typo_Italique" rend="italic">à part</hi>). – Je vas l’casser ! J’ai été lutteur ! (<hi style="typo_Italique" rend="italic">haut</hi>) Dépêchez-vous . Votre visite me retarde. J’ai besoin de manger de la viande… Depuis que je mange des œufs sur le plat !</p>
+          <p style="txt_Normal">Moy. – Malgré votre dissimulation, je vois que la rupture de votre fil spécial a causé chez vous une grave perturbation. Vous êtes vêtu d’un blanc peignoir. Vous flottez dans la dentelle. M. Guérard, votre valet de chambre, a les ongles en deuil. Votre chaise longue a vue sur la mer.</p>
+          <p style="txt_Normal">Luy. – Ma situation n’est pas drôle. J’ai coupé le câble qui me retenait au bonheur.</p>
+          <p style="txt_Normal">Moy (<hi style="typo_Italique" rend="italic">finement</hi>). – Vous voulez dire au « Sarah Bonheur » ?</p>
+          <p style="txt_Normal">Luy. – M…</p>
+          <p style="txt_Normal">Moy. – Hein ?</p>
+          <p style="txt_Normal">Luy. – Monsieur !!!</p>
+          <p style="txt_Normal">Moy. – Que pensez-vous de M. Xau ?</p>
+          <p style="txt_Normal">Luy. – Rien.</p>
+          <p style="txt_Normal">Moy. – De Victor Hugo ?</p>
+          <p style="txt_Normal">Luy. – Rien.</p>
+          <p style="txt_Normal">Moy. – Des nouilles Ferrari ?</p>
+          <p style="txt_Normal">Luy. – Absolument rien.</p>
+          <p style="txt_Normal">Moy. – Merci, monsieur, ma mission est terminée. Le rédacteur du <hi style="typo_Italique" rend="italic">Chat Noir</hi> n’a pas perdu sa journée.</p>
+          <p style="txt_Normal">Luy (<hi style="typo_Italique" rend="italic">sévèrement</hi> ). – Moy, monsieur, à votre âge, je ne perdais pas mes nuits !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

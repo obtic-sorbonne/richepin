@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-06-07</term>
+        <term type="title">Un bâtard de Lucrèce</term>
+        <term type="author">Léon Bloy</term>
+        <term type="publisher">Le Chat noir</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Léon Bloy, « Un bâtard de Lucrèce », <hi style="typo_Italique" rend="italic">Le Chat noir</hi>, 7 Juin 1884, p. 294-296.</head>
+          <p style="txt_Normal">C’est Jean Richepin, <hi style="typo_Italique" rend="italic">Jules</hi> de son vrai nom, mais qui a voulu qu’on l’appelât Jean, en haine du latin et des races occidentales.</p>
+          <p style="txt_Normal">La prétention très chère de cet <hi style="typo_Italique" rend="italic">évangéliste</hi> retourné qui nous offre aujourd’hui les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, c’est d’être <hi style="typo_Italique" rend="italic">Touranien</hi>, c’est-à-dire ennemi mortel des <hi style="typo_Italique" rend="italic">Aryas</hi>, lesquels représentent toute civilisation, tout spiritualisme, tout idéal, toute loi.</p>
+          <p style="txt_Normal">Personne ne pensait aux Touraniens et aux Aryas, sinon quelques saliveux pédants qui les avaient inventés. Il paraît que l’histoire humaine n’est autre chose que l’antagonisme sempiternel de ces deux races. Cela remonte probablement à Abel et à Caïn. Les fils d’Abel adorent le Seigneur Dieu, cultivent la terre et s’occupent de littérature. Ceux de Caïn, au contraire, ont pour spécialité de tuer, de piller, d’être nomades, de ne croire à aucun Dieu et d’avoir</p>
+          <quote rend="quotation" style="txt_Citation">L’horreur de l’Idéal et la soif du Néant.</quote>
+          <p style="txt_Normal">Richepin nous affirme qu’il est leur bâtard et que leur sang bout dans ses veines :</p>
+          <quote rend="quotation" style="txt_Citation">Oui, ce sont mes aïeux, à moi, car j’ai beau vivre</quote>
+          <quote rend="quotation" style="txt_Citation">En France, je ne suis ni Latin, ni Gaulois ;</quote>
+          <quote rend="quotation" style="txt_Citation">J’ai les os fins, la peau jaune, des yeux de cuivre,</quote>
+          <quote rend="quotation" style="txt_Citation">Un torse d’écuyer et le mépris des lois.</quote>
+          <p style="txt_Normal">En tenant pour vraie cette commode et rudimentaire démarcation ethnographique par laquelle tout est simplifié, il saute aux yeux que le premier venu peut toujours se recommander imperturbablement de l’une ou l’autre de ces deux maîtresses branches du vieil arbre humain, et Richepin, en particulier, a bien le droit de se passer cette innocente fantaisie.</p>
+          <p style="txt_Normal">Malheureusement le désir <hi style="typo_Italique" rend="italic">littéraire</hi> d’être du vilain côté de la fourche l’aveugle ici d’une cruelle sorte. Je veux bien que l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et le cabotin raté de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> soit le bâtard de quelqu’un, mais non pas de ces gens équestres qu’il nous dépeint, réfractaires à toute poésie et dévorant la chaire pantelante de leurs amis et de leurs proches.</p>
+          <p style="txt_Normal">Richepin, au contraire, aime la bonne cuisine, quoique goinfre, et les beaux vers, quoique saltimbanque et, certes, il n’y a rien de plus occidental et de plus latin que cela. Qu’il ait, en même temps, un cœur ignoble, des instincts de proxénète ou de montreur d’ours, c’est fort possible et cela s’est vu. Mais il ne s’ensuit pas rigoureusement qu’on soit Touranien plutôt qu’Arya. Cela ferait une trop inégale répartition de la graine humaine.</p>
+          <p style="txt_Normal">Pour moi, je croirais plutôt volontiers qu’il est le bâtard de Lucrèce, l’épicurien athée auquel il ressemble par tant de points, ce que je supplie mes lecteurs de ne pas considérer comme une médiocre louange. Quoiqu’il ait beaucoup imité Hugo dont il suça longtemps la mamelle épique, il est évident pour tout homme ayant du frottement littéraire que Lucrèce est de tous les poètes connus celui dont il se rapproche davantage par la forme de sa pensée et la couleur de son expression. Certaines pièces des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> sont d’un <hi style="typo_Italique" rend="italic">atavisme </hi>Lucrétien à faire crier.</p>
+          <p style="txt_Normal">Il est donc bâtard de ce père et voici comment : « Vous avez beau faire, disait aux sophistes de son temps l’absolu Donoso Cortès, vous ne parviendrez jamais qu’à être de mauvais catholiques. » Le monde, depuis deux mille ans, a été saturé de spiritualisme chrétien à de telles profondeurs qu’il est impossible de s’en dégager tout à fait, quelque volonté qu’on y emploie, et l’<hi style="typo_Italique" rend="italic">impavide</hi> Richepin n’a pas échappé à la loi commune. Il a beau écrire :</p>
+          <quote rend="quotation" style="txt_Citation">Je suis un porc repu, le groin dans son auge,</quote>
+          <p style="txt_Normal">c’est une pure coquetterie d’artiste, une vanterie de poète. En réalité, il n’est pas <hi style="typo_Italique" rend="italic">repu</hi> du tout et c’est là précisément ce dont il enrage. C’est un catholique infiniment détestable, mais c’est un catholique et voilà ce qui le sépare de Lucrèce, lequel était un brave païen d’Arya, contempteur du polythéisme bestial de son siècle, il est vrai, mais nullement en guerre avec les lois et qui eût été peut-être un ardent adorateur de la Croix, s’il fût venu deux cents ans plus tard.</p>
+          <p style="txt_Normal">Richepin déclare que son cœur « est trempé de fiel par le besoin de voir l’invisible Substance », que « le désir de l’Infini le soutient autant qu’il l’accable et que sa vie est faite de ce désir ». Après cet aveu d’un éclat d’âme si peu extraordinaire, que deviennent les beuglements enragés du poète contre un Absolu dont il {296} avoue qu’il est affamé, que devient l’étiquette de <hi style="typo_Italique" rend="italic">Bible de l’athéisme</hi> dont il affuble son livre, et, surtout, que reste-t-il de cette médiocre facétie d’une origine Touranienne pour se donner le droit d’affirmer insolemment que la Propriété, la Famille, la Société, la Morale, etc. ne peuvent être défendues que par des sots et des hypocrites ?</p>
+          <p style="txt_Normal">Pour donner une idée du désordre inouï de cette tête cloisonnée, incapable de tout effort synthétique, il faut lire son <hi style="typo_Italique" rend="italic">Apologie du Diable</hi>, dans laquelle ce <hi style="typo_Italique" rend="italic">nomade</hi> grossier et indomptable s’agenouille devant le <hi style="typo_Italique" rend="italic">Maudit</hi> pour lui rendre grâce des bienfaits dont il accable le genre humain :</p>
+          <quote rend="quotation" style="txt_Citation">C’est toi, Maudit, c’est toi que j’aime et que j’adore,</quote>
+          <quote rend="quotation" style="txt_Citation">Salut, consolateur béni des pauvres gens,</quote>
+          <quote rend="quotation" style="txt_Citation">Bon nourricier, donneur de pain aux indigents,</quote>
+          <quote rend="quotation" style="txt_Citation">Semeur d’espoirs qui nous font prendre patience,</quote>
+          <quote rend="quotation" style="txt_Citation">Inventeur des plaisirs, des <hi style="typo_Italique" rend="italic">arts</hi>, de la science,</quote>
+          <quote rend="quotation" style="txt_Citation">Accoucheur des esprits !</quote>
+          <p style="txt_Normal">Ces vers ont peut-être la beauté du diable, mais enfin c’est là une étrange attitude pour l’anthropophage qu’on voudrait paraître et, Dieu pour Dieu, si l’on prend le démon, il est vraiment un peu ridicule de faire tant d’étalage d’un athéisme prétendu qui ne porte que sur des formules et qui n’est, au fond, qu’une préférence.</p>
+          <p style="txt_Normal">Cette vieille Gorgone de Mme Ackermann a plus de virilité. Son athéisme, éloquent et imprécatoire autant que peut l’être celui de Richepin, est infiniment plus net et n’a pas une minute de défaillance</p>
+          <p style="txt_Normal">C’est un athéisme philosophique et rectangulaire sur lequel on peut compter. Celui de Richepin est une simple <hi style="typo_Italique" rend="italic">fumisterie</hi> de cabot, exécutée avec une sorte de génie, j’en conviens. La série de pièces intitulée <hi style="typo_Italique" rend="italic">la Chanson du sang</hi>, par exemple, malgré l’empreinte du vieil Hugo, est une chose vraiment puissante et originale.</p>
+          <p style="txt_Normal">Ils ont pourtant un pauvre syllogisme commun, ces deux poètes si différents. – Dieu doit être bon, or le monde est plein de douleur, donc Dieu n’est pas. – Seulement, chez Mme Ackermann, cette sottise, savetée par tous les imbéciles et tous les lâches de l’univers, est un monstre solitaire qui a tout dévoré autour de lui et, chez Richepin, c’est une volaille inoffensive qu’il engraisse avec cinquante autres pour l’entretien de sa popularité.</p>
+          <p style="txt_Normal">En somme, j’ai retrouvé le Richepin que je connaissais depuis longtemps, brute glorieuse et sonore, téméraire avec prudence, aussi incapable d’héroïsme que de désespoir, et toujours prêt à tout accomplir de ce que tolèrent les lois pénales, en vue d’obtenir les deux seules récompenses qu’il lui soit donné d’ambitionner : un peu de bruit pour sa vilaine âme et de malpropres jouissances pour ses appétits de gladiateur.</p>
+          <p style="txt_Normal">J’ai déjà fait, ici même, le portrait physique et moral de Richepin. Je n’ai pas à y revenir et je n’aurais même rien dit des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> sans l’énorme et scandaleuse réclame qu’on leur fait depuis deux semaines. Le personnage m’inspire un tel mépris que sa triomphante vanterie d’arsouille n’a même plus le pouvoir de me donner de l’indignation.</p>
+          <p style="txt_Normal">Si je voulais prendre la peine de discuter son misérable livre, je pourrais remarquer aussi bien que le premier venu la sottise <hi style="typo_Italique" rend="italic">essentielle</hi> d’un athéisme de chie-en-lit qui montre le poing à Rien-du-tout et qui a besoin de dix mille vers pour affirmer qu’il déteste de tout son cœur <hi style="typo_Italique" rend="italic">ce qui n’existe pas.</hi></p>
+          <p style="txt_Normal">Je pourrais tout comme un autre exhiber les sordides ficelles de ce Guignol du Nihilisme qui attache les casseroles et les bassinoires de la rengaine anti-cléricale au tronçon de queue du chien classique d’Alcibiade.</p>
+          <p style="txt_Normal">Je pourrais, à la suite de tous les journaux informés, relever, tout aussi vainement qu’eux d‘ailleurs, l’impudente sérénité du plagiaire qui ne permet pas qu’on le confonde avec la multitude vile des poètes sans tréteau, tels que M. Paul Marrot ou Baudelaire, qu’il a daigné dépouiller.</p>
+          <p style="txt_Normal">Je pourrais encore et surtout souligner l’intense ridicule d’un matassin poétique, qui croit que son instrument est le réservoir de la foudre, et qui déclare en vers octosyllabiques que son blasphème s’en va percer tous les siècles pour atteindre et <hi style="typo_Italique" rend="italic">reclouer</hi> un jour, définitivement, le <hi style="typo_Italique" rend="italic">Christ futur</hi>.</p>
+          <p style="txt_Normal">Je me tiendrai sobrement à ce que j’ai déjà dit à propos d’un autre voyou que j’honorais du nom de chacal. L’Eglise est gisante et désarmée et c’est pour cela que tout le monde se rue sur elle. Sans doute le bourgeois trouve très courageux de traiter Dieu de <hi style="typo_Italique" rend="italic">vieille crapule</hi> et de parler de son « auréole à trois points ». Mais cet héroïsme se refroidirait bien soudainement si quelque répressif pouvoir existait encore pour châtier les Stercoraires accroupis au pied de l’autel.</p>
+          <p style="txt_Normal">Si j’avais l’honneur d’être ce pouvoir, Richepin n’obtiendrait pas de moi la palme du <hi style="typo_Italique" rend="italic">martyre</hi>. Je ne voudrais pas pour lui d’un châtiment que les dévots du matérialisme pussent inscrire avec orgueil sur leurs breneux diptyques. Je déciderais, sereinement, de déshonorer son supplice.</p>
+          <p style="txt_Normal">Je convoquerais, par exemple, un nombre indéterminé de bottés vidangeurs qui battraient la semelle à tour de rôle sur son impénitent derrière, aux sons d’une musique céleste, jusqu’à ce que la plus sale mort qu’on puisse rêver fût le digne terme d’une existence dont l’ignobilité idéale ne pourra jamais être surpassée.</p>
+          <p style="txt_Normal">LÉON BLOY.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

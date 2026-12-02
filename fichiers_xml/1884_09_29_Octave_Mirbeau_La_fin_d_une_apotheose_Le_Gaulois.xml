@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1884</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1884-09-29</term>
+        <term type="title">La fin d’une apothéose</term>
+        <term type="author">Octave Mirbeau</term>
+        <term type="publisher">Le Gaulois</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Octave Mirbeau, « La fin d’une apothéose », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 29 septembre 1884, p. 1. </head>
+          <p style="txt_Normal">Les nouvellistes nous apprennent qu'aujourd'hui le commissaire-priseur, l'huissier, le syndic et tout ce qu'une faillite jette sur la maison maudite de gens à barbe crottée et a mine louche, ainsi que la puanteur attire autour des charognes le vol lourd des corbeaux et le troupeau des chiens maigres, seront en train d'<hi style="typo_Italique" rend="italic">opérer</hi>, chez Mme Sarah Bernhardt. Tout va disparaître sous la trombe des enchères, meubles, tableaux, souvenirs, têtes de mort japonaises, cercueils capitonnés, robes et bottines. Demain, - à moins de ces retours imprévus qui sont fréquents dans sa vie - en ce petit hôtel, où les fenêtres semblaient autant de trompettes immenses, soufflant sur le monde le bruit enragé de la renommée éphémère et de la vaine réclame, il ne restera que les murs nus et que la poussière qu'y auront laissés les tapis décloués et le pas des visiteurs indifférents. Il n'y a pas un an Mlle Marie Colombier publiait contre Mme Sarah Bernhardt un livre abominable, on se souvient du beau tapage. Aujourd'hui Mlle Colombier, poursuivie par la justice, fait ses malles pour Saint-Lazare, et Mme Sarah Bernhardt, poursuivie par la faillite, va fuir de garnis en garnis... jusqu'où ? Est-ce qu'on sait ? Ça n'est pas gai ? Ah dame on ne peut pas toujours rire.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Les malheurs des comédiennes n'ont pas le don de m'émouvoir et je réserve les larmes pour les vraies infortunes et les nobles douleurs. La situation que la bêtise et les instincts dépravés du public font aux comédiennes, quand elles sont jeunes et qu'elles ont du succès, est déjà bien assez exorbitante comme cela. Nous les comblons d'honneurs et d'argent. Chaque jour, dans nos journaux, nous vantons leur talent, leur génie, leur beauté. Nous chantons leur gloire, sur tous les modes connus. Nous leur bâtissons des monuments tels qu'on en n'élève pas à nos plus grands poètes, à nos plus grands savants. Fortune, succès, acclamations, elles ont tout. Quand elles sont vieilles et que l'argent gagné a été englouti, on ignore au fond de quels gouffres, gentiment nous les comblons de charités. Ce n'est pas assez des millions dont nous avons couvert leur succès, il nous faut encore jeter les gros sous à leurs pauvretés. Nous refusons souvent l'aumône au mendiant de la rue qui l'implore en pleurant, mais nous la donnons toujours à la comédienne qui la réclame en se moquant de nous. Dès qu'une actrice, qui a passé dans la vie, éparpillant des fortunes à tous les coups de vent de sa fantaisie, ne peut plus se payer des robes de deux mille francs, tenir table ouverte, entretenir des gens dans son antichambre et des chevaux dans son écurie, vingt journaux se réunissent, dix patronages d'hommes puissants s'offrent aussitôt, pour organiser des représentations à son bénéfice. On nous corne aux oreilles, en des articles apitoyés, que c'est généreux de s'y associer, que c'est indispensable, que c'est patriotique. Elle vous a fait rire, un soir, ou elle vous a fait pleurer, nous dit-on. Eh bien, ne l'avons-nous pas payée, comme on paye les comédiens ? Après l'avoir gorgée, pour ce plaisir d'un moment, et qui passe et ne laisse rien, sommes-nous donc chargés de continuer son luxe par surcroît ? </p>
+          <p style="txt_Normal">En voilà assez de ces charités cabotines, dont le monde seul du théâtre est appelé à recueillir les fruits. Si les comédiennes meurent pauvres, c'est qu'il leur a plu d'être pauvres. Elles ont gagné dans leur carrière assez d'argent pour se faire une vieillesse tranquille, à l'abri du besoin et des aumônes du public. Elles seront comme les camarades. N'y a-t-il pas des bureaux de bienfaisance pour les nécessiteux, des hôpitaux pour les infirmes, des places d'ouvreuses pour les femmes, de marchands de programme pour les hommes ! Le temps n'est pas toujours aux triomphes et aux couronnes de laurier d'or.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Il n'est encore question de rien de pareil pour Mme Sarah Bernhardt, mais je ne serais pas surpris que l'idée d'une fête monstre, et qui prendrait les proportions d'une manifestation nationale vint à quelques bonnes âmes, afin d'adoucir ses malheurs et payer ses dettes. Ce qui arrive à cette pauvre femme devait fatalement lui arriver, un jour on l'autre. La vie a une logique impitoyable. Elle n'aime pas qu'on porte aussi audacieusement le défi a sa morale, à sa raison, à son but. La fantaisie n'est point sa régie exclusive, l'irrégularité et le désordre, sa seule poésie elle rend coup pour coup, blessure pour blessure, et c'est ce qui console les pauvres de leurs misères, les souffrants de leurs douleurs, les honnêtes de leurs vertus. Aucune femme ne s'est élevée, en dehors de ses devoirs, plus haut que Mme Sarah Bernhardt, et par cette loi fatale de la vie, aucune ne sera précipitée plus bas. La chute commence aujourd'hui, elle ne s'arrêtera pas là, malheureusement.</p>
+          <p style="txt_Normal">Qui ne connaît l'histoire de Mme Sarah Bernhardt, ses débuts tourmentés, hagards, flottants, ses premiers succès à l'Odéon, dans le <hi style="typo_Italique" rend="italic">Passant</hi> où elle conquiert le public par le charme tendre de sa voix et aussi, faut-il le dire, par l'ambiguïté troublante de ses formes. Elle entre à la Comédie-Française, et voilà le tapage qui vient. On lui fait fête, on l'acclame. Certes, elle a du talent, une manière à elle, séduisante, une attitude harmonieuse et qui étonne. Mais, elle a la chance d'arriver, en un moment, où il n'y a plus de grandes comédiennes, et où cinq ou six vieux fidèles seulement ont gardé dans l'oreille et dans le cœur les souvenirs de celles qui furent Rachel et Augustine Brohan. Sarah Bernhardt ! Ce nom circule, grandit, emplit bientôt Paris, la province, l’étranger. On ne parle plus que d'elle, On la peint, on la sculpte, on la chante, jamais simplement. Chacun s'efforce de créer autour de cette physionomie qui se veut étrange, une atmosphère d'étrangetés voulues. On la représente avec des enroulements de serpent, des fantaisies macabres, des fonds terribles où des choses se tordent. Ses toilettes sont énigmatiques. Le moindre de ses gestes contient un mystère au fond duquel on a peur de pénétrer. Ses cheveux ont des folies communicatives, ses fleurs des poisons dont on croit mourir. Elle reçoit et son salon se remplit de tous les noms fameux. Les rois de la terre s'inclinent devant cette reine du caprice. Elle monte en ballon et les âmes se suspendent à la nacelle qui l'emporte ; elle écrit des livres que les éditeurs s'arrachent, elle fait des statues qu’on admire et des tableaux devant lesquels on se pâme. On dirait que son cerveau éclate sous la poussée de l'inspiration, que son âme est secouée par toutes les fièvres de création. Tout cela a un détachement, un désintéressement, un charme suggestif, qu'on célèbre.</p>
+          <p style="txt_Normal">Puis, tout d'un coup, on apprend qu'elle a quitté la Comédie-Française, on ne sait pourquoi, et qu'elle court le monde. On suit son passage à travers les peuples, par les applaudissements et les incidents diplomatiques qu'elle soulève. Elle est en Amérique, en Russie, en Suède, en Italie, partout à la fois, jonglant avec les millions. Et comme elle n'a pas fini d'étonner l'univers et de s'étonner elle-même, elle se marie, se démarie, achète tous les théâtres qui lui tombent sous la main, les abandonne, s'engage avec celui-ci, se dégage avec celui-là, désorganise tout ce qu'elle touche, et, pourchassée par les procès, tombant de ventes en saisies, trainant dans les plis de ses jupes une armée de créanciers auxquels, un jour, elle échappe, et qui, le lendemain, plus nombreux et plus colères la poursuivent de nouveau et la serrent de plus près, elle succombe enfin.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Je sais des gens qui la plaignent et prétendent que c'est la folie de l'idéal qui a perdu Mme Sarah Bernhardt. Ils disent, pour amortir sa chute sur une couche de poésie consolatrice, qu'en ce temps de métier corrupteur, elle s'est toujours consacrée à l'art pur et c'est pour avoir voulu relever le théâtre embourbé dans l'industrialisme où elle meurt du théâtre. Je ne vois rien de pareil dans la vie de Mme Sarah Bernhardt j'y vois, au contraire, M. Catulle Mendès et M. Richepin, j'y vois beaucoup de calcul, et beaucoup de folie ; mais de folie froide, de folie calculée ; j'y vois surtout, la passion de l'argent. Il n'est pas un acte de Mme Sarah Bernhardt qui n'ait eu l'argent pour mobile impérieux. Elle-même sentait le gouffre qui était en elle et qui toujours s'élargissait, et elle voulait les monceaux d'or nécessaires pour le remplir ce gouffre des Danaïdes. La passion de l'argent est aveugle et sourde ; elle vous perd et vous ruine aussi sûrement que les autres. C'est elle qui l'obligea à quitter brusquement la Comédie-Française ; c'est elle qui lui conseilla toutes les extravagances qui suivirent, et qu'elle fit sans hésitation, parce que c'était de la réclame pour elle, et la réclame de l'argent.</p>
+          <p style="txt_Normal">Elle a dépassé la mesure permise, même à ces enfants gâtés et prodigues, qu'on appelle des artistes, à qui pourtant on pardonne bien des choses pour les- quelles on condamne les simples mortels. Elle a fatigué l'indulgence, la réclame et le succès, et maintenant elle lutte contre l'impossible.</p>
+          <p style="txt_Normal">Que va-t-elle devenir ? Je suis de ceux qui pensent qu'une existence, si compromise qu'elle soit et de quelque manière qu'elle le soit, n'est jamais irrémédiablement perdue avec du courage et de la volonté. On m'a conté l'histoire d'êtres tombés plus bas encore et qui se sont relevés. Mais pour s'engager dans une vie nouvelle, rebutante et difficile, il faut des vertus et des énergies que bien souvent les femmes n'ont pas il faut, surtout, rompre avec le passé, si brillant qu'il ait été, et si obscur que se présente l'avenir. Elles aiment mieux rouler à l'abime définitif, plutôt que de déchirer leurs mains et d'ensanglanter leur corps aux aspérités des chemins que l'on remonte. Mme Sarah Bernhardt n'a que quarante-trois ans, elle est donc jeune encore elle possède toujours du talent. C'est beaucoup. Sera-t-elle donc l'impénitente éternelle.</p>
+          <p style="txt_Normal">Pourtant, Mme Sarah Bernhardt, retirée dans une petite maison, vivant obscurément, modeste et toute simple, comme une bourgeoise, ce serait si étrange et si imprévu, que je la crois capable de faire encore cette dernière surprise à ses contemporains.</p>
+          <p style="txt_Normal"><lb/>OCTAVE MIRBEAU</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
