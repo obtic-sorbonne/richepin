@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1879</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1879-01-28</term>
+        <term type="title">Un nouveau venu</term>
+        <term type="author">Paul Perret</term>
+        <term type="publisher">Le Moniteur universel</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Paul Perret, « Un nouveau venu », <hi style="typo_Italique" rend="italic">Le Moniteur universel</hi>, 28 janvier 1879, p. 1-2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">II</p>
+          <p style="txt_Normal">M. Jean Richepin fit, il y a quelques années, dans les lettres, un début qui ne fut point remarqué que des liseurs. Son premier livre, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, a été épuré par commandement de justice. Je suis de ceux qui pensent que la liberté est le bien le plus nécessaire à un grand peuple, et j’estime que la liberté littéraire est la plus précieuse de toutes les libertés. Cependant j’avoue que ce grand peuple n’a pas moins besoin d’être gouverné que d’être libre, et mon chétif esprit n'a pu s’élever encore jusqu’à la conception d’une société qui n’aurait ni administrateurs, ni juges, ni gendarmes. Je ne m’aviserai donc jamais, et en ce moment moins qu’en aucun autre, de discuter la chose jugée. Tout au plus présenterai-je une observation timide sur la malheureuse situation des juges en face de ces délits, si particulièrement spéciaux, qui se commettent par la plume. Ils ne peuvent connaître que de ceux qui leur sont déférés, et il est, au moins, permis de dire que les personnes chargées de ce soin y apportent des recherches toujours impartiales, mais quelquefois inégalement attentives. On n’a pas les cent yeux d'Argus ; et d’ailleurs les aurait-on qu’une si grande abondance de luminaires ne servirait de rien, si de cent quatre-vingt-dix-neuf étaient endormis, qu’un seul demeurât ouvert, et ne regardât, sur quelque avertissement discret, que d’un seul côté, sans songer même à se tourner ailleurs. Nos lecteurs voudront peut-être se souvenir des considérations — toujours honnêtes — que j’osai bien développer naguère, ici même, à ce sujet, quand des poursuites inexplicables, en présence de certaines indulgences antérieures ou coïncidantes, furent dirigées contre l’un des livres les plus curieux et les plus vigoureux de ce temps, les
+                        <hi style="typo_Italique" rend="italic">Diaboliques</hi>, par M. Barbey d’Aurevilly. Cette <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> contenait des rimes un peu vives, et nous devons même croire que c’étaient de grandes coupables, puisqu’on les a bannies du livre. On voit dans l’édition nouvelle la place qu’elles occupaient marquée parties lignes de points. Voilà ce qui reste de ces folles exilées ! Le lecteur, s'aidant des passages subsistants, peut s’essayer à rétablir les passages supprimés. Ce sera vraiment un jeu littéraire sans trop de difficultés, l’imagination étant passablement échauffée sur ce qu’on a lu parce qu’on viendra de lire. On devinera tout d’abord que la sévérité des magistrats a trouvé surtout à reprendre à certains accents trop crus de la passion amoureuse. Oserai-je faire la critique d’un arrêt si évidemment rendu en l’honneur de la morale ? Point du tout. Mais... </p>
+          <p style="txt_Normal">Mais, il y a d’autres peintures du même genre, qui, n'étant pas moins crues, sont plus répugnantes parce qu’elles sont moins franches. Si le tempérament n’excuse point les écarts qui se commettent dans la vie, il faut avouer que les mêmes écarts produits par la même cause en littérature rencontrent chez les vrais amateurs — et les plus délicats une complaisance — indigne, sans doute. C’est une chose si rare, de nos jours qu’un tempérament littéraire ! Or, cette première des qualités éclate dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. On demeure étonné en ouvrant le livre, de cette touche robuste et prompte ; et, tout de suite, sans discuter, on se laisse aller au charme âcre parfois, mais vivant de ces courts tableaux. On est remué par ce remuement de toutes choses. On suit avec un plaisir croissant la course des « gueux » à travers la grande nature animée : les blés, les bois, le bord des eaux ; puis à travers la ville grouillante, car cette première partie du livre se compose de deux parties : les
+                        <hi style="typo_Italique" rend="italic">Gueux de Paris</hi>, {2} les <hi style="typo_Italique" rend="italic">Gueux des champs</hi>. De ces deux peintures, combien la dernière est la plus neuve ; je ne connais rien dans la littérature moderne de comparable à cet essai, qui, d’ailleurs, n’a d’étrange que la forme quelquefois. Tout y respire, tout y a parfum ou saveur, tout y coule de source avec des rencontres d’un bonheur surprenant. Le vers d’une grande souplesse et d’une solidité remarquable se prête sans effort aux jeux hardis ou savants du poète ; —car j’ai cru d’abord sur la foi de ces perfides on-dit qui nous égarent si souvent, que M. Jean Richepin était une sorte de bohème harmonieux, et rien de plus. J’ai lu son livre. Dès la première page, j’ai reconnu un lettré. </p>
+          <p style="txt_Normal">Ce sera peut-être son malheur, puis que nous avons bien l'air de vivre en un temps où les lettres ne sont plus qu’un bagage inutile, embarrassant et même un peu ridicule. C’est le progrès qui a fait cela ! Cependant cette culture littéraire qui se trahit à tout moment sous la plume délurée du jeune écrivain, fait naître au tour de lui un nouveau problème. Il a plus d’audace que quiconque, et il a des ressources que presque personne n’a plus on moins parmi les jeunes. Comment va-t-il se servir de cette supériorité ? Elle lui fera des ennemis. L’homme ne me paraît point être de ceux qui s’effarent pour ces misères. Il est libre d’allures, il a le ton haut, l’humeur allègre, mais on devine aussi sous quelques-uns de ses vers un esprit rude et cassant. Et comme le for Intérieur de chacun en ce temps est, au demeurant, une petite Babel, il y a bien encore dans cet esprit-là quelque peu de confusion entre des choses qui paraissent contraires. Je dirai tout à l’heure comment ce rimeur alerte a composé des nouvelles en prose qui virent au sombre. Je n’en suis encore arrivé qu’à ses vers et je dois d’abord faire entrer en ligne un second volume de poésies qui a suivi la
+                            <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>. Les<hi style="typo_Italique" rend="italic"> Caresses</hi> ont été tout d’abord une réponse aux reproches qu’avait attirés à M. Richepin le premier de ses ouvrages. On lui avait fait un crime en quelques endroits austères d’avoir employé l’argot ou la langue populaire et rustique ; il a voulu montrer que c’était un péché volontaire ; il a écrit sa deuxième œuvre en langage paré. Les Caresses sont-elles un livre neuf ? Je n’hésite pas à répondre que non. C’est le livre éternel, c’est l’hymne que tout poète a composé depuis qu’il y a des femmes au monde pour dompter et inspirer les poètes : 
+                        </p>
+          <quote rend="quotation" style="txt_Citation">Un mot de ta lèvre rose</quote>
+          <quote rend="quotation" style="txt_Citation">Voilà ma bible et ma foi. </quote>
+          <quote rend="quotation" style="txt_Citation">Je suis ton bien et ta chose, </quote>
+          <quote rend="quotation" style="txt_Citation">Mais aussi je sais pourquoi !</quote>
+          <quote rend="quotation" style="txt_Citation">El quand je courbe la tête </quote>
+          <quote rend="quotation" style="txt_Citation">Je me dis tout en rampant </quote>
+          <quote rend="quotation" style="txt_Citation">— Patience ! — Le poëte </quote>
+          <quote rend="quotation" style="txt_Citation">Est un charmeur de serpent. </quote>
+          <p style="txt_Normal">Beaucoup de passion, — de la plus violente, de la plus âcre, ce qui ne gâte rien d’ailleurs, qu’aux yeux de cette morale dont les juges, encore une fois, se sont montrés assez bons et empressés gardiens, — cela est bien sans doute ; ce n’est point tout à fait du nouveau. L’amour et le mépris de la femme vont quelquefois assez bien ensemble dans les vers et dans la vie ; la sensualité offrira toujours des tableaux délectables ; mais ces tableaux, cette sensualité, ce choc des sentiments les plus tendres et les plus amers se rencontrent dans d’autres poëmes. En celui-ci, je l’ai déjà dit, il y a beaucoup de parure, même de la plus riche. Quelques endroits sont sans reproche, beaucoup sont délicieux. Là, pourtant, n’est point le vrai mérite. Je le vois surtout en ceci qu’un lettré, digne de ce nom, ouvrant les <hi style="typo_Italique" rend="italic">Caresses</hi>, n’avait point trouvé de nom d’auteur sur la couverture, mais ayant auparavant lu la
+                        <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, reconnaîtrait tout de suite la même main. Cependant, il arrive qu’elle se déduise, que le poète se joue à l’imitation des maîtres. Alors même, il reste lui. Ce n’est pas ici un petit éloge. M. Jean Richepin a été et est encore un écrivain personnel. Le demeurerait-il ? C’est là précisément qu’est le problème. Il est visible que l’extrême facilité de sa plume est un piège, et que cette aptitude à pasticher de grands modèles, est un péril. J’ai dit qu’il s’en est fait un jeu, et cela est vrai ; mais seulement quand il écrit en vers. Ce n’est pas un aussi habile ni un aussi ferme ouvrier de la prose, et cette inégalité ressort clairement dans un recueil de nouvelles qu’il a publiées sous ce titre fait pour plaire surtout aux hypocondres : les <hi style="typo_Italique" rend="italic">Morts bizarres</hi>. Ici, je retrouve l’inspiration directe de Baudelaire, mais sans la forme magistrale et glacée de cet écrivain. Je relève même de ci de là de singulières négligences de style ; je crains qu’elles ne soient voulues, et que M. Richepin ne sacrifie à la trivialité, parce qu’il croit y voir la force. Baudelaire s’il vivait, s’il n’avait pas eu lui-même une de ces morts bizarres que son disciple a racontées, lui dirait que l’incorrection n’est souvent qu’une ruse de la faiblesse, et que le défaut d’élégance est la crasse pure. Il était terriblement correct, et il détestait du fond du cœur tout ce qui est plébéien, ce dandy des tavernes. Pourtant, je ne voudrais point faire à M. Richepin une chicane de pédant sur le choix des mots, et je me hâte de reconnaître ce qui le rapproche de Baudelaire ; j'oublie ce qui l’en éloigne. Je constate qu’ils se sont rencontrés surtout en Edgar Poê, dont le
+                        <hi style="typo_Italique" rend="italic">Chef-d'œuvre du crime</hi>, la meilleure nouvelle, la plus vigoureuse assurément du volume, est une imitation, un déguisement. Cela est fort bon de chercher les causes fatales, et de poursuivre et de serrer l’analyse mathématique sur les traces du grand conteur américain ; mais quand on a l’heure et l'honneur d'avoir, « un tempérament », rien n’est meilleur que de le suivre. Que si maintenant on me demande quelle est mon humble conclusion, je répondrai en renvoyant le lecteur aux lignes qui précèdent dans cette même étude. J’ai dit que M. Jean Richepin était un écrivain personnel, et que, là, je voyais son mérite. Il en a les inconvénients, et, pour employer une expression courante, les défauts de ses qualités : plus de force réfléchie que d’abondance naturelle, ce qui n’est point fâcheux pour son avenir. Je ne crois pas que son invention doive être aussi variée que son instrument est souple ; il ne paraît pas, enfin, devoir produire beaucoup de livres, mais il en produira de frappants et d’excellents s’il en cherche le sujet et la trame en lui-même. A cette condition-là seulement.
+                    </p>
+          <p style="txt_Normal">III</p>
+          <p style="txt_Normal">Sur ce terrain, l’écrivain avait à prendre une revanche des <hi style="typo_Italique" rend="italic">Morts bizarres</hi> ; il l’a prise et pourtant je ne jurerais pas que ce fût une bataille déjà gagnée ; mais c’est une victoire sûre. Je ne sais si <hi style="typo_Italique" rend="italic">Madame André</hi> a paru aujourd’hui chez les libraires ou paraîtra demain. J’en ai vu les bonnes feuilles ; il ne s’agit plus d’un recueil de nouvelles, mais d’un bon et vrai et solide roman, dans lequel la critique sévère signalera peut-être des inexpériences et des lacunes ; le public ne ratifiera point ce jugement, le monde littéraire en appellera : c’est que pour le public le livre contiendra les tableaux qu’il aime à cette heure et qu’il en fera venir d’autres non moins attachants au petit clan des batailleurs de lettres ou des simples et obscurs politiciens. Quelques-uns pourront même y rencontrer un miroir où ils se reconnaîtraient sans peine ; mais vous verrez qu’ils ne le voudront point. L'auteur a précisément placé dans son roman une scène de ce genre. Lucien Ferdolle, son héros, a écrit un livre dans la belliqueuse et peu charitable intention de clouer au pilori ses ennemis et ses détracteurs, car Ferdolle aussi est un poète et un romancier. L’ouvrage s’appelle tout honnêtement, tout pacifiquement ;
+                        <hi style="typo_Italique" rend="italic">les Coquins de lettres</hi>. Et tous ces « coquins » voyant leur portrait, au lieu de se fâcher, « remercient leur photographe. » Car le livre a du succès. C’est bien ici l’occasion de rappeler que dans le tempérament de M. Richepin — don si précieux de la nature — il n’y a que fort peu de douceur ; mais il y a vraiment une énergie passionnelle très rare. Je ne raconterai point, je n’analyserai pas <hi style="typo_Italique" rend="italic">Madame André</hi>. Encore une fois, j’aurais peur de devancer l’histoire, — c’est-à-dire le libraire. Au reste, je ne crois point que sous la forme que je viens d’employer l’éloge déplaise à l’écrivain. J'en serai donc charmé, puisqu’il le mérite. La recherche de ces effets robustes de la passion est évidemment ce qui le tourmente ; dans <hi style="typo_Italique" rend="italic">Madame André</hi>, il atteint ce qu’il poursuit, et par des moyens d’une simplicité nouvelle qui font mesurer tout le progrès accompli depuis les
+                        <hi style="typo_Italique" rend="italic">Morts bizarres</hi>. On peut reprocher encore à M. Richepin de « faire trop long » : est-ce qu’il n’a point le loisir de faire court ou qu’il n'en a pas la volonté ? Son recueil de nouvelles prouve clairement qu’il est capable de se réduire. Il s’est plu dans
+                        <hi style="typo_Italique" rend="italic">Madame André</hi> à revenir souvent aux mêmes tableaux. Il n’en doit point coûter au critique d’avouer que ces tableaux sont, d’ailleurs, variés dans le détail, et que, bien que l’auteur leur fasse peut-être boire un peu bien souvent les joies de la vie, ses deux principaux personnages montrent toujours sur les bords de cette terrible coupe des lèvres frémissantes. Ils vivent fort et vite et devraient promptement cesser de vivre pour cette raison là même. Pourtant, ils continuent — et de plus belle. Est-il utile d'ajouter qu’un de ces deux personnages est celui d'une femme, de celle qui a donné son nom au livre, de Madame André ? C'est même sur le portrait fort délicatement touché de l’héroïne qu’on peut là mieux observer l'indépendance de l’écrivain et le soin qu’il apporte à ne pas sortir de ce qu’on peut appeler le réel vrai. Puisque M. Richepin n’a point jugé à propos de faire de ce type caressé une courtisane triomphante, ni une basse coquine du monde prétendu régulier, ce n’est pas un naturaliste. Il ne cède ni à l’appât d’une vogue désormais trop facile, ni au désir de marcher en sous-officier docile au milieu d’une phalange dont les colonels ne sont que médiocrement enclins à céder leurs grades et leurs galons. Il veut rester lui et cette belle résolution qui semblait l’avoir quelque petitement abandonné dans
+                        <hi style="typo_Italique" rend="italic">les Morts bizarres</hi>, a certainement dicté <hi style="typo_Italique" rend="italic">Madame André</hi>. Il faut l’en louer grandement et reconnaître ici d'heureux présages. Sacré comme poète depuis quelques années, recherché des curieux, ayant reçu des lettrés sincères une bienvenue cordiale, M. Richepin s’ouvre aujourd’hui par le roman une voie nouvelle. Les jeunes qui donnent des promesses de grand talent sont rares. Il ne faudrait pas seulement, pour le bien des lettres, que M. Richepin fût un victorieux ; il faudrait aussi qu'il fût un précurseur. Il y a peut-être quelque part dans un coin obscur un Messie littéraire de vingt-cinq ans. </p>
+          <p style="txt_Normal">PAUL PERRET. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

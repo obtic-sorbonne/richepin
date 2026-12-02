@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1881</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1881-11-04</term>
+        <term type="title">Chronique</term>
+        <term type="author">Jules Vallès</term>
+        <term type="publisher">Le Réveil</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jules Vallès, « Chronique », <hi style="typo_Italique" rend="italic">Le Réveil</hi>, 4 novembre 1881, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Quelques camarades étaient présents, l’autre matin, quand on vint demander, pour l’imprimerie, l’article sur Gill, celui-là même qui vient de soulever l’indignation d’un chroniqueur sentimental.</p>
+          <p style="txt_Normal">De ces camarades, l’un était le plus ancien ami du pauvre fou, les deux autres ses admirateurs convaincus. Je leur lus les feuillets avant de les livrer. Personne ne trouva un mot à changer. Il est vrai que les juges étaient, non des littérateurs de métier, mais des écrivains de combat. Ils trouvaient la thèse utile ; M. Richepin a trouvé l’avocat cruel.</p>
+          <p style="txt_Normal">J’ai dit ce que je pensais et je ne m’en repens pas !</p>
+          <p style="txt_Normal">Je ne crains pas d’être blâmé par ceux qui se connaissent, non pas en phraséologie, mais en choses de cœur. Ceux-là ont bien vu dans ma colère contre le mal la preuve irréfutable de mon chagrin. En tout cas, personne ne croira que j’abandonne Gill. Tandis que certains pleureurs littéraires versaient leurs larmes dans leur encrier et songeaient d’abord à la copie, je courais vers lui, à la première nouvelle du malheur, elle ramenais, comme un enfant, avec moi.</p>
+          <p style="txt_Normal">Pendant quinze ans, il m’appela son ami, son maître même. Mais je devais cette amitié et ce titre à l’estime qu’il avait pour ma façon résolue d’attaquer les idées par le haut, le taureau par les cornes.</p>
+          <p style="txt_Normal">Devant Gill perdu, j'ai gardé cette façon !</p>
+          <p style="txt_Normal">Et je l’ai pris, lui-même, pour servir une théorie que je crois juste.</p>
+          <p style="txt_Normal">L'article dénoncé défend les idées qu’il m’entendit éternellement soutenir, au temps où sa raison vivait.</p>
+          <p style="txt_Normal">Tout ce que j'ai écrit, tout ce dont M. Richepin s’attriste ou s’irrite, je l’ai crié à Gill sous l’empire, pendant la guerre, du fond de l'exil, depuis l’amnistie, et, si Gill ressuscitait, il vous le crierait à son tour !</p>
+          <p style="txt_Normal">Soldat de l'idée sociale, croyant à la relation souterraine des douleurs et des malheurs humains, je me suis cru le droit de profiter de ce crime du hasard, pour signaler le danger aux autres. J'ai ramassé le fou étendu terre et je Fai planté contre le mur, comme un épouvantail pour ceux qui veulent s’isoler dans la fantaisie et dans le rêve. Ma brutalité même a été un hommage arraché au souvenir d’une grande force inutilement perdue.</p>
+          <p style="txt_Normal">Devant le public qui nous regarde et nous écoute, nous avons mandat de chercher les causes des blessures des hommes et d’en découvrir les remèdes, quitte bousculer les malades pendant la visite et, pour appeler la foule à la clinique, il faut saisir le moment tout chaud, quand la curiosité sert de cloche, quand le cas est célèbre et que la sympathie fait cercle autour du blessé.</p>
+          <p style="txt_Normal">Je l’ai fait.</p>
+          <p style="txt_Normal">Certains ne l’ont pas compris. Mais mieux vaut encore qu’on m’ait mal jugé, qu’on ait calomnié mon cœur et que quelques-uns de la race de Gill aient été sommés de réfléchir avant de s’engager dans le chemin qu’il a suivi. Sans compter qu’en dehors du monde des arts et des lettres, a des infortunés par centaines — des ouvriers, des obscurs, des simples, qui, depuis des mois, ont crevé la faim et qui commencent à mourir de froid ! Il est bon que ces pauvres sachent que nous ne limitons pas au pays du journal nos souvenirs et nos tendresses. Et j’ai voulu, à propos d’un des hommes que j’ai le plus aimés démontrer la nécessité de la grande solidarité sociale. Si généreuse que soit une corporation, eût-elle à son service le tambour de la presse et le casque de Bélisaire qui traîne dans les ateliers, cette corporation est impuissante à faire longtemps le bien.</p>
+          <p style="txt_Normal">Il a fallu aller demander la charité d’une bourse au ministère ; avant la catastrophe, le pauvre Gill, lui-même, n’avait-il pas dû courber l'échine dans ces antichambres pour essayer d’obtenir des commandes qui ne sont pas venues.</p>
+          <p style="txt_Normal">Le mot d’aumône vous a révoltés ; comment appellerez-vous cela ?</p>
+          <p style="txt_Normal">Ayez donc, pour une fois, le courage douloureux de dire, avec moi, que la misère étant la compagne nue ou masquée de quiconque n’a pas une fortune de patrimoine ou de hasard, les artistes, plus que tous autres, sont obligés de s’agenouiller levant l’Etat pour avoir du pain et du travail.</p>
+          <p style="txt_Normal">Voilà ce que j’avais à répondre à M. Richepin.</p>
+          <p style="txt_Normal">Je crains bien qu’il n’y ait, chez lui, plus d’universitarisme inconscient que de désespoir vrai. Ce n’est peut-être qu’une guerre de synonymes entre lui et moi. J’ai dit que nous étions forcés de « mendier » pour le fou. J’aurais dû écrire « quêter » et le normalien eût moins souffert.</p>
+          <p style="txt_Normal">Question de high-life aussi. Dans le monde que fréquente maintenant monsieur Richepin, le malheur d’un artiste peut servir d’affiche aux belles manières comme aux bons sentiments, près des lettrés et des dames. J’aurais dû mettre des gants. Au lieu de cela, je parle de sébile, la gamelle à charité des pauvres, alors que le chroniqueur rêvait sans doute d’aumônières à glands d’or tendues par des femmes en robes de velours.</p>
+          <p style="txt_Normal">L'auteur des <hi style="typo_Italique" rend="italic">Etapes d’un réfractaire</hi> n’est pas le premier venu pour moi. Il paraît qu’il m’a aimé ; il annonce qu’il ne m’aime plus. Il se contentera, dit-il, de m’admirer sans me comprendre. Je crois peu à son admiration, mais je souhaiterais, pour lui, qu’il me comprît davantage.</p>
+          <p style="txt_Normal">Je lui expliquerais comment tel garçon, qui a paru original à ses débuts et s’est cru chef de cénacle, a compromis son talent pour n’avoir songé qu’à réussir et qu’à briller. Je lui dirais qu’il ne suffit pas de mettre sa muse au chaud sur les cendres des gueux de Baudelaire, de poivrer ses romans avec les épiças de d’Aurevilly, de renverser dans ses chroniques la salière de Bergerat, et de puiser à pleines mains dans ma pauvre rhétorique de cinquante mots dont la monotonie le désespère.</p>
+          <p style="txt_Normal">Si je suis réellement si peu riche que cela, il est vraiment mal à M. Richepin de m’avoir tant emprunté, pour si peu rendre, alors qu'il n’avait que le choix dans la foule de ses créanciers.</p>
+          <p style="txt_Normal">Ceci, pour rire un peu, après avoir parlé de choses tristes. Tout « cuirassé d’orgueil » qu’il me représente, quelque « superbe de haine » que je sois, paraît-il, j’ai gardé l’amour des ménageries et me plais à voir pleurer les crocodiles.</p>
+          <p style="txt_Normal">La conclusion de tout cela, le dernier mot que j’en veuille dire, est que ceux qui ont véritablement aimé Gill savent bien que je n’oublierai pas celui qui est prisonnier là-bas.</p>
+          <p style="txt_Normal">Depuis longtemps, ceux qui m’accusent auront désappris le chemin de l’asile, alors que, moi, je ferai encore le voyage, et j’irai, seul, porter à notre grand enfant des images et des oranges.</p>
+          <p style="txt_Normal">JULES VALLÈS.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

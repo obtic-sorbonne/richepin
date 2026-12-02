@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1881</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1881-05-28</term>
+        <term type="title">Causerie littéraire</term>
+        <term type="author">Maxime Gaucher</term>
+        <term type="publisher">La Revue politique et littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maxime Gaucher, « Causerie littéraire », <hi style="typo_Italique" rend="italic">La Revue politique et littéraire</hi>, 28 Mai 1881, p. 698.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">V.</p>
+          <p style="txt_Normal">Si vous cherchez dans un roman de brillants effets de style, de la poésie, de la couleur, des contrastes à effet, de grandes images, et, plus que cela encore, des passions qui vibrent, des cris éloquents, cris du cœur ou cris de la chair, lisez <hi style="typo_Italique" rend="italic">le Roi vierge</hi> (1) de M. Catulle Mendès. Si vous cherchez une intrigue suivie, des événements qui s’enchaînent, une action fortement nouée, l’intérêt dramatique en un mot, ne le lisez pas. C'est une œuvre étrange et hardie, si hardie qu’il me serait difficile de l’analyser ici ; mais c’est l’œuvre d’un écrivain de grand talent.</p>
+          <p style="txt_Normal">Je ne suis guère moins embarrassé avec le roman de M. Jean Richepin, <hi style="typo_Italique" rend="italic">la Glu</hi> (2). La Glu, c’est le nom de guerre d'une Parisienne en villégiature à Guérande. Elle a pour devise sur son cachet : <hi style="typo_Italique" rend="italic">Qui s’y frotte s'y colle</hi>. Vous aurez maintenant une idée de l’action si j’ajoute que trois oiseaux se sont englués. Un pauvre petit serin, maigre et chétif ; un serin décrépit et déplumé, aïeul du premier ; enfin un jeune émouche sauvage. Très vigoureusement peint, l’émouche, avec ses ardeurs farouches et obstinées. Les trois oiseaux sont finalement sauvés par un bon coup de merlin qu’assène une poigne rustique sur le crâne de l’étrangère. Morte la bête, mort le venin. Bien bizarre, lui aussi, ce roman, dont je ne puis parler davantage, bien décousu, plein d’invraisemblables ; mais quelle vigueur de touche et quel coloris ! Il y a là des coins de tableau où l'on sent la main d’un maître.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

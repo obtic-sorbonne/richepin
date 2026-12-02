@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1881</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1881-07-16</term>
+        <term type="title">Bibliographie</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Voltaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Bibliographie », <hi style="typo_Italique" rend="italic">Le Voltaire</hi>, 16 juillet 1881, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">L’éditeur-bibliophile Henry Kistemaeckers, 25, rue Royale, à Bruxelles, vient de nous restituer, dans une plaquette soignée, les pièces supprimées dans l’édition de Paris. Ce sont : Idylles de pauvres, Fils de fille, Voyou, Frère, il faut vivre, Ballade de joyeuse vie. C’est une bonne fortune pour les amis des pièces rares. </p>
+          <p style="txt_Normal">Jean Richepin a écrit pour la plaquette un avertissement très digne dans une langue fière et brève : « Je signe, dit-il, l’acte de naissance de ces poèmes et me proclame leur père, crânement et le front haut. »</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

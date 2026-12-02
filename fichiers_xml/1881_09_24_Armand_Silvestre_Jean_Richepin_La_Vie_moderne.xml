@@ -1,0 +1,165 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1881</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1881-09-24</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">Armand Silvestre</term>
+        <term type="publisher">La Vie moderne</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Armand Silvestre, « Jean Richepin », <hi style="typo_Italique" rend="italic">La Vie moderne</hi>, 24 septembre 1881, p. 621-622.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Dans la pléiade des jeunes écrivains qui, depuis moins de dix ans, ont conquis mieux que leur place au soleil, il convient de citer M. Jean Richepin. Il était à peine entré dans le monde des lettres qu'il s’y était fait un nom, et un nom de bon aloi, celui d'un poète. Dans son premier livre de vers dont le succès s’était affirmé chez tous les connaisseurs avant qu’un scandale judiciaire le confirmât pour le public tout entier, il avait brillamment rompu avec les traditions du groupe de poètes dont François Coppée, José Maria de Heredia et Sully-Prud'homme sont demeurés les représentants. Je ne prononce pas ici le nom de Parnassiens, qui n’a jamais voulu rien dire. Le groupe dont je parle avait pour idéal de rendre au vers la majesté rythmique, la rime riche, la musique et la couleur, suivant en cela la trace glorieuse de Victor Hugo, de Théodore de Banville et de Leconte de Lisle. A ce point de vue, Jean Richepin lui appartient absolument puisque c’est un rieur châtié et un écrivain particulièrement scrupuleux de la forme. C’est surtout par la nature nouvelle des sujets que la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> se présentait avec un aspect vraiment original et nouveau. Un petit-fils de Villon s'était révélé en plein XIX<hi style="typo_Exposant" rend="sup">e</hi> siècle. Châtillon et Gustave Mathieu se découvraient un frère, ayant sur eux l'incontestable supériorité de parler une langue vraiment divine.</p>
+          <p style="txt_Normal">Après ce beau début, Jean Richepin se montra tour à tour romancier curieusement psychologique dans <hi style="typo_Italique" rend="italic">Madame André</hi>, romancier audacieux dans <hi style="typo_Italique" rend="italic">la Glu</hi>, chroniqueur vigoureux au <hi style="typo_Italique" rend="italic">Gaulois</hi> et au <hi style="typo_Italique" rend="italic">Gil Blas</hi>. Il est donc peu de genres auxquels il n’ait touché, apportant dans tous la grande éducation de styliste qu’il doit à l’Ecole normale, et un tempérament très personnel qui lui permet d'en tirer parti en demeurant constamment lui-même. Mais il me pardonnera de voir surtout en lui le poète et de consacrer à ses vers la plus grande partie de cette rapide étude, en donnant dans son œuvre la meilleure place à la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et aux <hi style="typo_Italique" rend="italic">Caresses</hi>.</p>
+          <p style="txt_Normal">J’ai prononcé le nom de François Villon à propos du premier de ces recueils. La ballade du Roi des gueux qui ouvre ce volume, ne lui semble-t-elle pas dédiée ?</p>
+          <quote rend="quotation" style="txt_Citation">Venez à moi, claquepatins, </quote>
+          <quote rend="quotation" style="txt_Citation">Loqueteux, joueurs de musettes, </quote>
+          <quote rend="quotation" style="txt_Citation">Clampins, soupeurs, voyous, catins, </quote>
+          <quote rend="quotation" style="txt_Citation">Et marmousets et marmousettes, </quote>
+          <quote rend="quotation" style="txt_Citation">Tas de traine-cul les houssettes</quote>
+          <quote rend="quotation" style="txt_Citation">Race d'indépendants fougueux, </quote>
+          <quote rend="quotation" style="txt_Citation">Je suis du pays d’où vous êtes : </quote>
+          <quote rend="quotation" style="txt_Citation">Le poète est le Roi des gueux.</quote>
+          <p style="txt_Normal">Ne sont-ils pas tous compris dans cette brillante énumération, les « crieurs de saule verte », comme les appelait Rabelais ? Gueux des champs ! Gueux de Paris ! Autres gueux ! — Nous autres ! — Ils sont tous là, gueux humains et gueux fraternels des autres races, hommes et bêtes, rimeurs crevant de faim et animaux décriés ? — C’est une note charmante jetée dans ce livre que tout ce qui y parle des êtres dont la vie entoure la nôtre, sans s’y mêler jamais. Voyez plutôt ce poème touchant des <hi style="typo_Italique" rend="italic">Vieux Papillons</hi> :</p>
+          <quote rend="quotation" style="txt_Citation">Un mois s’ensauve, un autre arrive. </quote>
+          <quote rend="quotation" style="txt_Citation">Le temps court comme un lévrier.</quote>
+          <quote rend="quotation" style="txt_Citation">Déjà le roux genévrier</quote>
+          <quote rend="quotation" style="txt_Citation">A grisé la première grive. </quote>
+          <quote rend="quotation" style="txt_Citation">Bon soleil, laissez vous prier.</quote>
+          <quote rend="quotation" style="txt_Citation">Faites l'aumône ! </quote>
+          <quote rend="quotation" style="txt_Citation">Donnez pour un sou de rayons.</quote>
+          <quote rend="quotation" style="txt_Citation">Faites l'aumône</quote>
+          <quote rend="quotation" style="txt_Citation">A deux pauvres vieux papillons. </quote>
+          <quote rend="quotation" style="txt_Citation">La poudre d’or qui nous décore </quote>
+          <quote rend="quotation" style="txt_Citation">N'a pas perdu toutes couleurs, </quote>
+          <quote rend="quotation" style="txt_Citation">Et malgré l’averse et ses pleurs. </quote>
+          <quote rend="quotation" style="txt_Citation">Nous aimerions à faire encore </quote>
+          <quote rend="quotation" style="txt_Citation">Un petit tour parmi les fleurs.</quote>
+          <quote rend="quotation" style="txt_Citation">Faites l’aumône ! Donnez pour un sou de rayons.</quote>
+          <quote rend="quotation" style="txt_Citation">Faites l’aumône A deux pauvres vieux papillons !</quote>
+          <quote rend="quotation" style="txt_Citation">Mais, hélas ! les vents ironiques </quote>
+          <quote rend="quotation" style="txt_Citation">Emportent notre aile en lambeaux.</quote>
+          <quote rend="quotation" style="txt_Citation">Ah ! du moins, loin des escargots,</quote>
+          <quote rend="quotation" style="txt_Citation">O violettes, véroniques,</quote>
+          <quote rend="quotation" style="txt_Citation">Servez à nos cœurs de tombeaux !</quote>
+          <quote rend="quotation" style="txt_Citation">Faites l’aumône</quote>
+          <quote rend="quotation" style="txt_Citation">A deux pauvres vieux papillons</quote>
+          <p style="txt_Normal">Emue comme du Pierre Dupont et ciselée comme du Banville, j’avoue que cette pièce me ravit absolument.</p>
+          <p style="txt_Normal">Dans les Gueux de Paris, j’en trouve une, entre cent, d'un tout autre genre, et que je ne puis m’empêcher d’en rapprocher, pour faire apprécier l’extrême diversité d’aspect du talent de Jean Richepin. Celle-ci est une poésie bigorne, comme le poète appelle celles qui sont écrites dans la langue des escarpes et des malingreux de ce temps.</p>
+          <p style="txt_Normal">POIVROT.</p>
+          <quote rend="quotation" style="txt_Citation">Eh ben ! oui, j’ suis bu. </quote>
+          <quote rend="quotation" style="txt_Citation">Et puis, quoi ?</quote>
+          <quote rend="quotation" style="txt_Citation">Que qu’vous m’voulez, messieurs d’la rousse ?</quote>
+          <quote rend="quotation" style="txt_Citation">Est-ç’ que vous n’aimez pas comm’ moi</quote>
+          <quote rend="quotation" style="txt_Citation">À vous rincer la gargarousse ?</quote>
+          <quote rend="quotation" style="txt_Citation">Voyez-vous, frangins, eh ! sergots,</quote>
+          <quote rend="quotation" style="txt_Citation">Faut êt’ bon pour l’espèce humaine.</quote>
+          <quote rend="quotation" style="txt_Citation">D’vant l’pivois les homm’s sont égaux.</quote>
+          <quote rend="quotation" style="txt_Citation">D’ailleurs j’ai massé tout’ la s’maine.</quote>
+          <quote rend="quotation" style="txt_Citation">(Tu sais, j’ dis ça à ton copain,</quote>
+          <quote rend="quotation" style="txt_Citation">Pa’ç’que j’vois qu’ c’est un gonç’ qui boude.</quote>
+          <quote rend="quotation" style="txt_Citation">Mais entre nous, mon vieux lapin,</quote>
+          <quote rend="quotation" style="txt_Citation">J’ai jamais massé qu’à l’ver l’coude.)</quote>
+          <quote rend="quotation" style="txt_Citation">Après six jours entiers d’turbin,</quote>
+          <quote rend="quotation" style="txt_Citation">J’ me sentais la gueule un peu sale.</quote>
+          <quote rend="quotation" style="txt_Citation">Vrai, j’avais besoin d’ prend’ un bain ;</quote>
+          <quote rend="quotation" style="txt_Citation">Seul’ment j’l’ai pris par l’amygdale.</quote>
+          <quote rend="quotation" style="txt_Citation">J’ sais ben c’ que vous m’ dit’s : qu’il est tard,</quote>
+          <quote rend="quotation" style="txt_Citation">Que j’ baloche et que j’ vagabonde.</quote>
+          <quote rend="quotation" style="txt_Citation">Mais j’ suis tranquill’ j’ fais pas d’pétard.</quote>
+          <quote rend="quotation" style="txt_Citation">Et j’ crois qu’ la rue est à tout l’ monde.</quote>
+          <quote rend="quotation" style="txt_Citation">Les pant’s sont couchés dans leurs pieux,</quote>
+          <quote rend="quotation" style="txt_Citation">Par conséquent je n’ gên’ personne.</quote>
+          <quote rend="quotation" style="txt_Citation">Laissez-moi donc ! j’ suis un pauv’ vieux.</quote>
+          <quote rend="quotation" style="txt_Citation">Où qu’ vous m’emm’nez, messieurs d’la sonne ?</quote>
+          <quote rend="quotation" style="txt_Citation">Quoi ? vrai! vous allez m’ ramasser ?</quote>
+          <quote rend="quotation" style="txt_Citation">Ah ! c’est muf! Mais quoi qu’on y gagne !</quote>
+          <quote rend="quotation" style="txt_Citation">J’m’en vas vous empêcher d’pioncer.</quote>
+          <quote rend="quotation" style="txt_Citation">J’ ronfle comme un’ toupi’ d’All’magne.</quote>
+          <p style="txt_Normal">Que pensez-vous de ce « document humain », comme dit M. Émile Zola ? Moi je trouve ce petit morceau d’une perfection rare dans sa brutalité savante, et je devais le citer comme un échantillon des fantaisies populaires de ce recueil, fantaisies qui se recommandent par un singulier caractère de réalité dans les mots.</p>
+          <p style="txt_Normal">Le second livre de vers de Jean Richepin marque peut-être encore un progrès dans la forme. Les <hi style="typo_Italique" rend="italic">Caresses</hi> font penser à Catulle, le poète romain, dont elles égalent souvent l’intensité passionnelle et la fièvre amoureuse. Ce poème en quatre chants, portant du latin emprunté au calendrier républicain : Vendémiaire, Thermidor, Brumaire et Nivôse, est tout entier écrit à la gloire de la femme. Il contient des morceaux vraiment parfaits au point de vue de la plastique du vers et dont le rythme savant a l’harmonieuse élégance des maîtres décadents, témoin ce sonnet romain :</p>
+          <quote rend="quotation" style="txt_Citation">La belle Julia languissamment s'étale</quote>
+          <quote rend="quotation" style="txt_Citation">Sur les gradins du cirque, assise au premier rang </quote>
+          <quote rend="quotation" style="txt_Citation">Sans voir l'œil inquiet du Samnite mourant </quote>
+          <quote rend="quotation" style="txt_Citation">Dont la vie est pendue à son doigt de vestale.</quote>
+          <quote rend="quotation" style="txt_Citation">La vierge songe bien à la clameur brutale </quote>
+          <quote rend="quotation" style="txt_Citation">De la plèbe, au vaincu qu'un vain espoir reprend</quote>
+          <quote rend="quotation" style="txt_Citation">Elle songe, rêveuse et le cœur soupirant. </quote>
+          <quote rend="quotation" style="txt_Citation">Au beau prêtre de la Vénus Orientale,</quote>
+          <p style="txt_Normal">{622}</p>
+          <quote rend="quotation" style="txt_Citation">Au Syrien frisé qui sait les chants d’amour,</quote>
+          <quote rend="quotation" style="txt_Citation">Et qui, le soir, marie aux sanglots du tambour,</quote>
+          <quote rend="quotation" style="txt_Citation">Sur un rythme voilé, sa voix chaude et lascive.</quote>
+          <quote rend="quotation" style="txt_Citation">Et la vierge, qui sent tressaillir son sein nu,</quote>
+          <quote rend="quotation" style="txt_Citation">Se ferait avec joie enterrer toute vive,</quote>
+          <quote rend="quotation" style="txt_Citation">Pour connaître avec lui le mystère inconnu.</quote>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Morituri te salutant</hi> est, n’est-ce pas, bien ingénieusement commenté dans ce morceau d’une irréprochable exécution. On est toujours le fils de quelqu’un, dit sagement Beaumarchais. Si je cherchais l’influence qui domine dans ce nouveau recueil, je la trouverais, je crois, en rapprochant un certain nombre de ces pièces le livre de Baudelaire. De pareilles parentés n’impliquent nullement l’imitation servile, encore moins le plagiat. Dans la vie d’un poète qui, comme celui qui nous occupe, vit incontestablement de lui-même, elles ne sont que les témoignages fugitifs d’une admiration inconsciente dans ses manifestations. Il faut être d’ailleurs bien profondément poète pour faire penser, même de loin, à l’auteur des <hi style="typo_Italique" rend="italic">Fleurs du mal</hi>. C’est donc un éloge que j’adresse ici à Jean Richepin, en signalant le parfum qu’il semble avoir gardé de leur lecture dans des pièces comme le <hi style="typo_Italique" rend="italic">Violon</hi>, dont je citerai simplement les quatre premiers vers qui sont vraiment délicieux, et évoquent également le souvenir d’un petit poème merveilleux de Paul Verlaine :</p>
+          <quote rend="quotation" style="txt_Citation">Mon cœur est un violon</quote>
+          <quote rend="quotation" style="txt_Citation">Sur lequel ton archet joue</quote>
+          <quote rend="quotation" style="txt_Citation">Et qui vibre tout du long,</quote>
+          <quote rend="quotation" style="txt_Citation">Appuyé contre ta joue.</quote>
+          <quote rend="quotation" style="txt_Citation">Tant l’air est vif et gai</quote>
+          <quote rend="quotation" style="txt_Citation">Comme un refrain de folie,</quote>
+          <quote rend="quotation" style="txt_Citation">Tantôt le son fatigué</quote>
+          <quote rend="quotation" style="txt_Citation">Traîne avec mélancolie.</quote>
+          <p style="txt_Normal">Exquis, n’est-ce pas ?</p>
+          <p style="txt_Normal">Le violon gémit comme un cœur qu’on afflige.</p>
+          <p style="txt_Normal">A écrit Baudelaire, et cette poésie charmante aurait pu prendre pour épigraphe ce vers merveilleux. Ce n’est qu’en les citant qu’on parle des poètes. Décrit-on, en effet, la poudre impalpable qui veloute l’aile des papillons ? Non, certes ; pas plus que la poussière d’or qui s’attache aux étamines du lys. Plus fragile encore est l’essence même de la poésie. C’est d’elle qu’on pourrait dire ce que les conservateurs de musées mettent sur les vitrines des objets précieux : « Regardez, mais ne touchez pas ! » Je ne me flatte pas d’avoir donné une idée complète des vers de Jean Richepin. Mais tout au moins ai-je dû inspirer à ceux qui ne les connaissent pas, le désir de les lire, et à ceux qui les connaissent mal, celui de les revoir. C’est là mon seul but.</p>
+          <p style="txt_Normal">Comme prosateur, il est dans toutes les mains. <hi style="typo_Italique" rend="italic">Madame André</hi> et la <hi style="typo_Italique" rend="italic">Glu</hi> ont été deux romans à succès. J’ai oublié de signaler un volume de nouvelles très osées qui mérite aussi une place dans toutes les bibliothèques de lettrés : <hi style="typo_Italique" rend="italic">les Morts bizarres</hi>. Je me suis attaché surtout au poète, et j’en ai dit la raison. Les vers de Richepin sont encore, à mon avis, son premier et son plus beau titre à la renommée, et ceux qui aiment son talent vigoureux et sain, pittoresque et pur à la fois, attendent de lui un nouveau volume de poésies où s’affirmera, dans une forme immortelle, la maturité de son esprit.</p>
+          <p style="txt_Normal">Armand Silvestre</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

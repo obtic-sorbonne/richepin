@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1881</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1881-02-23</term>
+        <term type="title">Tablettes parisiennes</term>
+        <term type="author">The Devil</term>
+        <term type="publisher">Le Globe</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">The Devil, « Tablettes parisiennes », <hi style="typo_Italique" rend="italic">Le Globe</hi>, 23 février 1881, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Salle des Conférences. — M. Jean Richepin : <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>.</p>
+          <p style="txt_Normal">L’événement du jour est l’apparition, aux vitrines des libraires de l’édition définitive de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, de M. Jean Richepin. Jean Richepin ! ce nom tonna, il y a quatre ans, comme une fanfare au milieu du vacarme assourdissant provoqué par sa première œuvre. Inconnu la veille, il s’imposait le lendemain a l’oreille de tous les Parisiens qui, depuis, ne l’ont point oublié. C’est qu’il a grandi d’année en année et qu’on salue aujourd'hui dans celui qui le porte un des maîtres de la chronique, un des meilleurs écrivains de la jeune génération. </p>
+          <p style="txt_Normal">Arrivé rapidement à la réputation, M. Richepin a pris à cœur de réhabiliter l'œuvre qui l’avait signalé au public en le privant de ses droits politiques. De là l’édition nouvelle avec sa préface étincelante comme une page de Théophile Gautier ; de là aussi la conférence qu’il faisait hier à la salle du boulevard des Capucines.</p>
+          <p style="txt_Normal">A huit heures et demie, M. Jean Richepin prenait place à la tribune, salué par les applaudissements d’un auditoire de choix, où s'étaient pourtant perdue quelques étrangers et quelques étrangères qui seraient fort embarrassés sans doute à cette heure de dire ce qu'ils pensent des Gueux. Vous peindrai-je l’orateur, un fort beau garçon, ma foi ! Non. Vous achèterez le livre. Il est orné d'une remarquable eau-forte de Liphart, plus expressive et plus fine que ma plume ne pourrait l’être. Après avoir avalé le tiers du verre d’eau qu’une administration généreuse lui avait offert, — sacrifice méritoire pour un poète qui a maudit notre ami Bourget, coupable de l’avoir privé de vin à déjeuner, — M Richepin a tenu à ses auditeurs à peu près le petit discours qu’on va lire. Il ne diffère de l’original que par le tour, l’esprit et la diction ; en comme, par ce qui en faisait le charme. A cela près, il est fidèle.</p>
+          <p style="txt_Normal">« Mesdames et Messieurs, Ce n'est pas sans un certain sentiment de honte que je prends ici la parole. Il y a quatre ans, malgré, l’émotion inséparable d’un premier début, j’aurais eu plus de courage. C’est qu’alors je me croyais un homme valant à peu près autant que vous, messieurs ; et j’ose le dire, à peu près autant que vous, mesdames, malgré, toutes les qualités charmantes dont vous êtes douces. Alors, j'étais un citoyen, j’avais le droit de déposer un petit carré de papier blanc dans une boite également blanche, décorée pour la circonstance du beau nom d’urne électorale. Alors aussi, ayant le droit de me faire représenter, j’avais le droit d’être représentant moi-même, puis qu'on France tout électeur a en lui l’étoffe d’un député, comme tout soldat porte dans sa giberne le bâton du maréchal de France. Aujourd’hui, il n’en est plus de même. Bien que je n’ai pas l’air d’un repris de justice ou d'un confrère de Jean Hiroux, j’ai été condamné à trente jours de prison, que j’ai bel et bien faits, et je suis privé pour le restant de mes jours de mes droits politiques. La devise Liberté, Égalité, Fraternité n’est donc plus faite pour moi. Liberté ! on m’en a privé pendant un mois ! Égalité ! Fraternité ! Je ne puis me considérer ni comme l’égal, ni comme le frère de ceux qui me sont supérieurs par leurs droits. Je veux cependant vous conter mon histoire et celle de mon livre.</p>
+          <p style="txt_Normal">C’était en 1876. J’avais publié la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, et, par une bonne fortune dont je me réjouissais à bon droit, avec mon éditeur, parce qu’elle est rare pour un volume de vers, l’édition avait été enlevée en trois semaines. Ce succès était d’un bon augure, et aussi ces trois semaines écoulées semblaient nous mettre à l’abri des susceptibilités du parquet que certains mots crus, certaines audaces de style qui seraient de bien petite bière à côté de ce qu’on imprime aujourd’hui, pouvaient, disait-on, éveiller. Mais un concert de clabanderies contre mon œuvre s’éleva soudain dans la presse. J’avais fait, à en croire certains de nos confrères, un mauvais livre et une mauvaise action. Pour ceux-ci j’avais fait l’apologie de l’ivrognerie ; pour ceux-là, j’avais calomnié le peuple. Les uns et les autres étaient dans l’erreur. J’avais peint ce que j’avais vu ; des gueux, pas davantage. Cependant, ce vacarme éveilla la justice ; le livre fut saisi chez le brocheur et chez le libraire, et je reçus un matin un petit papier qui m’appelait chez le juge d’instruction. Si je vous raconte mon entretien avec cet honorable magistrat, c’est que j’ai complètement oublié son nom.</p>
+          <p style="txt_Normal">Je dirai tout d’abord (M. Richepin met la main sur son cœur) que je vénère profondément la magistrature. Mais ce juge, ayant l’habitude d’interroger des individus qui renâclaient devant l’accusation, crut devoir employer à mon égard les mêmes procédés. </p>
+          <p style="txt_Normal">— Êtes-vous bien l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> ?</p>
+          <p style="txt_Normal">— Sans doute.</p>
+          <p style="txt_Normal">— Quel âge avez-vous ? </p>
+          <p style="txt_Normal">— Je suis né en 1849. </p>
+          <p style="txt_Normal">— Pardon, reprit le juge avec un petit air fin qui prétendait me troubler, je vous demande votre âge. </p>
+          <p style="txt_Normal">— Né en 1849, vivant en 1876, il me semble que cela me donne 27 ans. — Bien, dit-il avec un air de plus en plus fin. En quelle année êtes-vous né ? </p>
+          <p style="txt_Normal">— En 1849 (j’avoue que je commençais à perdre le respect de la magistrature, persuadé que le juge me montait une scie et je voulus y répondre par une scie du même genre). </p>
+          <p style="txt_Normal">— Quel est le nom de votre père ? </p>
+          <p style="txt_Normal">— Richepin. </p>
+          <p style="txt_Normal">— Quel est le nom de votre mère ? </p>
+          <p style="txt_Normal">— Mme Richepin. </p>
+          <p style="txt_Normal">— Pardon, je vous demande le nom qu’elle portait étant demoiselle. </p>
+          <p style="txt_Normal">— A cette époque, Monsieur, je n’avais point encore l’honneur de la connaître. </p>
+          <p style="txt_Normal">Voilà une partie de ce ridicule interrogatoire que le greffier n’a point noté.</p>
+          <p style="txt_Normal">Il me semblait difficile qu’une pareille fumisterie put aboutir à une poursuite, et j’étais à Guernesey quand une dépêche m’appela sans retard à Paris. J’arrivai le samedi matin pour être jugé dans l’après-midi. Je pris place au tribunal sur un banc ou avaient passé avant moi trois ivrognes récalcitrants et quelques-uns de ces aimables filous qui font le mouchoir de leurs contemporains. Le président recommença les questions que m’avait posées le juge d'instruction. J’allais y répondre quand mon éditeur, me tirant par le pan de mon habit, me dit tout bas ; « Taisez-vous, ou vous en avez pour six mois, et mon amende est doublée. » Il avait raison, en fait, et cependant je regrettai d'avoir dit ; « Je m’en rapporte à ce que dira mon avocat, » car cela me valut d’entendre le plus étrange plaidoyer qu’on puisse imaginer.</p>
+          <p style="txt_Normal">Mon avocat, — je ne voudrais pas lui faire de peine, car il parait que son discours fut excellent selon ses confrères, — mon avocat se leva, gesticula avec force et partit tout d’un trait : « Eh ! messieurs, imaginez un jeune homme arrivant à Paris, rêvant la gloire de Victor Hugo et de Musset. Les portes des journaux lui sont fermées, malgré son talent ; les portes des théâtres lui sont aussi fermées... elles le sont pour tout le monde. Alors, ce jeune homme, qui ne trouve ni la gloire ni la fortune, ni même le morceau de pain qui lui est nécessaire, ce jeune homme s’enferme un soir dans sa chambre, et se dit : « Ça ne peut pas durer plus longtemps comme ça. » Il s’enferme, il écrit, les vers filent sous sa plume. Il ne s'occupe guère si les mots sont crus ou obscènes. Il va toujours et voilà comment il produit les 4,000 vers de la Chanson des gueux. » Voilà ma défense. J’ai été défendu comme si j’avais volé un pain. </p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Après ce remarquable plaidoyer, les trois juges se penchèrent l’un vers l’autre : ils firent <hi style="typo_Italique" rend="italic">niam ! niam !</hi> pendant une minute et de ce long colloque il résulta un jugement de six grandes pages qui me condamnait à un mois de prison. Je fis ces trente jours de captivité à Sainte-Pélagie, où je passai mon temps à écrire <hi style="typo_Italique" rend="italic">Les morts bizarres</hi>. J’avais en un moment l’idée de composer immédiatement un plaidoyer. Je préférai me laisser le loisir de la réflexion. Ce loisir a duré quatre ans, et mon plaidoyer est la préface de mon édition nouvelle. (Nous en donnerons demain quelques extraits.)</p>
+          <p style="txt_Normal">Après ma préface, que je vous remercie d’applaudir, je vous lirai quelques-uns de mes poèmes, non pascaux que la justice a supprimés, ceux-là ne pourront être rétablis que par la contrefaçon belge, mais quelques-uns de ceux qui donnent une idée des trois parties de mon livre : <hi style="typo_Italique" rend="italic">Les gueux des champs</hi>, <hi style="typo_Italique" rend="italic">Les gueux de Paris</hi> et <hi style="typo_Italique" rend="italic">Nous autres gueux</hi>. Les gueux vivent en dehors de la société ; peu sympathiques, souvent par la nature même de leur vie et les moyens qui la soutiennent, mais intéressants par leurs qualités et même par leurs vices.</p>
+          <p style="txt_Normal">M. Richepin a lu, comme il sait lire, trois pièces tirées des <hi style="typo_Italique" rend="italic">Gueux des champs</hi>, le <hi style="typo_Italique" rend="italic">Bouc aux enfants</hi>, <hi style="typo_Italique" rend="italic">Nativité</hi>, un <hi style="typo_Italique" rend="italic">Vieux lapin</hi> et trois pièces des <hi style="typo_Italique" rend="italic">Gueux de Paris</hi>, la <hi style="typo_Italique" rend="italic">Neige est drôle</hi>, la <hi style="typo_Italique" rend="italic">Neige est triste</hi>, la Neige est blanche. Puis, à propos des Gueux de Paris, il a fait un tableau intéressant de la bohème telle qu’elle est, moins poétique que celle de Murger, moins stérile que celle de Jules Vallès, mais riche d’espérances, féconde en talents qui arrivent à maturité, malgré toutes les victimes qu’elle sème sur sa route. Il nous faudrait trop d’espace encore pour reproduire cette éloquente partie de sa conférence et nous devons terminer en répétant que le succès de l’orateur et du poète a été complet. M. Richepin nous doit une conférence nouvelle où il nous racontera en détail la vie de bohème en ces dernières années et interprétera quelques-uns de ces poèmes en argot qu’il n’a pas voulu lire hier. Dans quelques jours, tout Paris aura lu son livre, tout Paris saura le glossaire argotique qu’il y a joint et il pourra parler sans craindre de n’être pas compris. </p>
+          <p style="txt_Normal">The Devil.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

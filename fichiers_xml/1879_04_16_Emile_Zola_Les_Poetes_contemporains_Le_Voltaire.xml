@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1879</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1879-04-16</term>
+        <term type="title">Les Poètes contemporains</term>
+        <term type="author">Émile Zola</term>
+        <term type="publisher">Le Voltaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Émile Zola, « Les Poètes contemporains », <hi style="typo_Italique" rend="italic">Le Voltaire</hi>, 16 avril 1879, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Paris, janvier 1877.</p>
+          <p style="txt_Normal">I</p>
+          <p style="txt_Normal">Les romanciers tiennent à cette heure le haut du pavé littéraire. Mais les poètes, pour mener moins de bruit et avoir une place plus restreinte dans la faveur publique, ont ceci d'intéressant qu'ils occupent presque tous des situations nettes, et qu'ils sont faciles à classer. En les étudiant, on étudie le mouvement de la poésie française depuis le commencement du siècle.</p>
+          <p style="txt_Normal">Le caractère général des poètes actuels, je parle des poètes qui ont entre trente et quarante ans, est en effet de manquer d'originalité. Tous sont des reflets de leurs aînés ; c'est à peine si quelques-uns ont apporté une note qui leur appartienne. Le romantisme se prolonge démesurément en eux ; ils en restent la queue attardée. On sait quelle évolution s'est produite dans le roman. A la suite de Balzac, les jeunes romanciers se sont lancés dans l'enquête universelle, et chacun d'eux a fait des découvertes pour son compte, en se servant du même outil, l'analyse exacte. Aussi sommes-nous singulièrement loin de Notre-Dame de Paris et des autres romans de la période romantique. Pour des causes qu'il est aisé de dire, la poésie au contraire est restée stationnaire ; nous en sommes toujours au lendemain <hi style="typo_Italique" rend="italic">des Feuilles d'automne</hi> et des <hi style="typo_Italique" rend="italic">Orientales</hi>.</p>
+          <p style="txt_Normal">Qu'on songe un instant au merveilleux éclat que jetèrent à leur apparition les vers de Victor Hugo. C'était comme un épanouissement nouveau dans notre littérature nationale. Le lyrisme nous était inconnu, nous n'avions que les chœurs de Racine et les odes de Jean-Baptiste Rousseau, qui aujourd'hui nous semblent si froids et si guindés. Aussi la secousse reçue par la jeunesse lettrée fut-elle immense, et cette secousse persiste-t-elle encore. Il paraît impossible que d'ici à longtemps aucune plante nouvelle pousse dans notre sol littéraire, à l'ombre du chêne immense que Victor Hugo a planté. Ce chêne du lyrisme romantique étend ses branches à l'infini, mange toute la terre, emplit le ciel, et il n'est pas un poète qui ne soit venu rêver sous lui, et qui n'ait emporté dans l'oreille la musique de ses oiseaux. Fatalement, toutes les voix qui s'essayent répètent cette musique. Il n'y a pas place pour d'autres chants dans l'air. On croirait, depuis quarante ans, que la seule langue poétique est la langue de Victor Hugo. Lorsqu'une époque a reçu une empreinte si profonde, les générations qui suivent en souffrent et font de longs efforts avant de pouvoir se dégager et retrouver le libre usage de leurs facultés créatrices.</p>
+          <p style="txt_Normal">C'est uniquement dans la poésie, je le répète, que Victor Hugo règne ainsi en maître souverain. Il est lui-même exclusivement poète lyrique ; c'est là son génie, son titre d'éternelle gloire. D'ailleurs, si la prose a une souplesse qui lui permet de devenir l'outil par excellence de nos civilisations modernes, la poésie est d'essence stationnaire. En dehors des deux formules connues, la formule classique et la formule romantique, on ignore encore ce qu'elle pourrait être. C'est ce qui assure le long règne de Victor Hugo. On ne peut guère revenir aux vers pompeux et froids de la tragédie, on préfère rester dans la fantaisie superbe de l'ode. Et c'est à peine si quelques dissidents cherchent des sentiers, pour s'échapper du cortège qui suit docilement l'auteur de la <hi style="typo_Italique" rend="italic">Légende des siècles</hi>.
+                    </p>
+          <p style="txt_Normal">Cependant, il serait faux de croire que l'influence de Victor Hugo agit seule et avec une autorité incontestée. Alfred de Musset, lui aussi, a des fervents. Je ne parle pas des lecteurs, mais des disciples. On sait quel succès obtinrent les poésies d'Alfred de Musset, il y a une vingtaine d'années, après la mort du poète. De son vivant, il était surtout connu des délicats. Plus tard, ce fut parmi les femmes et les jeunes gens comme une révélation. La vente des Premières poésies et des Poésies nouvelles fut énorme. En province surtout, dans les plus petites villes, il n'y eut pas une jeune femme ni un échappé de collège qui ne possédât ces deux volumes. On comprend quelle dut être la popularité du poète : il répondait à un état d'esprit général, à un besoin de vivre et d'aimer. Les personnes qu'inquiétaient les solennités et les perpétuels grossissements de Victor Hugo, trouvaient dans Alfred de Musset un écho charmant et profond des drames de leur cœur ; et je ne parle point ici du génie si finement français du poète, de son bon sens attendri, ni de ses sanglots si vrais et si simples. Cependant, les disciples furent rares. Victor Hugo, alors en exil, sur le piédestal gigantesque de son rocher de Guernesey, l'emportait. On lisait beaucoup Musset, on l'imitait peu. Ce fut seulement plus tard que des disciples de Musset plantèrent leur drapeau en face de l'étendard des disciples d'Hugo. Aujourd'hui, le champ clos est ouvert.</p>
+          <p style="txt_Normal">Un de mes étonnements est l'oubli où, peu à peu, Lamartine semble tomber tout entier. Lui, était venu le premier. Lorsque les <hi style="typo_Italique" rend="italic">Méditations</hi> parurent, il sembla qu'une voix descendait du ciel. Véritablement, la poésie romantique date de ce jour. Il était le précurseur, le vrai générateur. Et quel enthousiasme ! Je n'ai qu'à évoquer mes souvenirs de jeunesse pour retrouver la place que Lamartine occupait dans les cœurs. Il y était le bien-aimé, celui avec lequel on rêvait. On admirait Hugo, mais on aimait Lamartine. Il avait pour lui toutes les femmes ; on le laissait même entrer dans les pensionnats et dans les maisons religieuses. Il couchait sous l'oreiller, ouvrait aux âmes les plus honnêtes le ciel des amours idéales. Son nom même, si doux aux lèvres, paraissait être une caresse. On peut dire qu'il a été de moitié dans tous les amours de son temps, car il avait créé une façon de rêver et d'aimer, et les amants de l'époque se servaient de ses vers comme d'interprètes. Eh bien ! c'est cet homme qu'on ne lit presque plus. Lui qui semblait si profondément entré dans le cœur de la nation, il en est sorti en moins de trente ans ; un peu chaque jour, si insensiblement, qu'on éprouve une véritable surprise à constater le fait. J'ignore s'il a conservé la tendresse des toutes jeunes filles, dans les pensions et les familles ; il n'y a pas dix ans, son nom s'était réfugié là, il avait encore des autels dans des coins d'innocence ; mais je soupçonne qu'aujourd'hui il a même perdu ces asiles. Il n'est plus dans les conversations littéraires, je ne lis pas une fois en un mois son nom dans les journaux, ses livres enfin se vendent très mal. Je ne fais que constater, je ne juge pas cette ingratitude du public. D'ailleurs, cet oubli s'explique. La poésie de Lamartine était simplement une musique, une phrase mélodique qui coulait de source. Cela berçait et charmait. Au fond, il n'apportait qu'une plainte, une désespérance résignée, au lendemain du grand bouleversement de la Révolution et des guerres du premier empire. On sent combien cette musique dut toucher les contemporains. Seulement, les temps ont changé, on est entré dans une époque d'action ; aussi n'est-il pas étonnant qu'on ne goûte plus aujourd'hui la rêverie flottante de ses vers. Il est trop loin de nous, trop perdu dans son nuage ; en un mot, il ne correspond plus à notre état d'esprit. De là le silence qui se fait sur son nom et sur ses œuvres. Je ne lui connais pas de disciples.</p>
+          <p style="txt_Normal">Voilà donc les trois grands générateurs. Cependant, avant de conclure, je veux dire un mot des autres poètes qui ont jeté un éclat dans la première moitié du siècle. Alfred de Vigny est pour sûr oublié autant que Lamartine. Ses vers, si travaillés et si purs, ne se lisent plus que très peu. On a repris dernièrement à la Comédie-Française son drame de <hi style="typo_Italique" rend="italic">Chatterton</hi> et cette reprise a été accueillie d'une façon glaciale ; le drame est en prose, il est vrai, mais je cite le fait comme un simple indice. Nous comprenons difficilement, à cette heure, cette production de 1830, dont les amertumes byroniennes, les mélancolies romantiques, les élans vers un idéal qui n'est plus le nôtre, nous déroutent et nous blessent. J'ajouterai que, d'ailleurs, Alfred de Vigny n'est jamais allé à la foule. On sait que son rêve était de s'enfermer dans une tour d'ivoire ; il s'y est enfermé véritablement, et il y restera.</p>
+          <p style="txt_Normal">Je nommerai seulement Auguste Barbier, l'auteur des <hi style="typo_Italique" rend="italic">Iambes</hi> qui vit encore, dans un fauteuil de l'Académie. Ce poète, qui eut un éclair de génie dans son existence et qui tomba ensuite à une production médiocre, est un des cas caractéristiques de notre littérature. Beaucoup de personnes s'imaginent que l'auteur de la <hi style="typo_Italique" rend="italic">Curée</hi> et de <hi style="typo_Italique" rend="italic">l'Idole</hi> est mort depuis longtemps ; et il est mort, en effet, bien qu'Auguste Barbier vive toujours.</p>
+          <p style="txt_Normal">Mais un cas plus caractéristique encore est le silence qui s'est fait autour du nom de Béranger. S'il fut un poète populaire, c'est bien celui-là. Dans ma jeunesse, pendant les dernières années du règne de Louis-Philippe, je me rappelle qu'on chantait ses chansons partout. Sous le second empire, cette mode vieillit, et aujourd'hui elle est complètement passée. Il est évident que cela devait arriver, car les chansons de Béranger ont presque toutes été rimées sur des actualités, et il était fatal qu'elles disparussent avec l'époque qui les avait fait naître. Mais ce qui est plus étonnant, c'est que Béranger n'ait pas laissé d'élèves. Après lui, nous avons eu Pierre Dupont, qui n'a pas duré. Puis, la lignée des chansonniers s'est brusquement interrompue. De nos jours, la chanson est aux mains de vaudevillistes, de faiseurs, qui ne savent même pas l'orthographe. Cela explique la qualité de nos refrains populaires. Toute la bêtise de Paris s'y étale.</p>
+          <p style="txt_Normal">Ainsi donc, il n'y a que trois générateurs : Lamartine, Victor Hugo et Musset. Ce sont les trois astres de notre ciel poétique, toute lumière leur est fatalement empruntée. Mais il faut distinguer. Lamartine n'exerce plus aucune influence appréciable, tandis que Victor Hugo continue à être le souverain maître de la jeune génération. La royauté ne lui est disputée que par Musset, qui compte quelques disciples fervents. C'est justement les petits-fils de ces poètes que je veux étudier, ce qui me permettra d'indiquer nettement le mouvement de la poésie en France, pendant ces vingt dernières années.</p>
+          <p style="txt_Normal">On remarquera que le romantisme, même avec les disciples de Musset, règne dans l'école. Sans doute, Musset a plaisanté les romantiques, et son scepticisme plein de bon sens le sauvait des ridicules de 1830. Mais il n'en a pas moins respiré les souffles lyriques de cette époque, et aujourd'hui encore les poètes qui procèdent de lui, tiennent quand même et malgré eux à la queue romantique. Peut-on espérer que bientôt une {2} nouvelle formule poétique se développera ? C'est ce que j'examinerai dans la conclusion de cette étude, après avoir constaté les diverses tentatives de poésie moderne que l'on a fait dernièrement.
+                    </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

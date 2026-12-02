@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1879</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1879-04-19</term>
+        <term type="title">Les Poètes contemporains</term>
+        <term type="author">Emile Zola</term>
+        <term type="publisher">Le Voltaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Emile Zola, « Les Poètes contemporains », <hi style="typo_Italique" rend="italic">Le Voltaire</hi>, 19 Avril 1879, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Cependant, en 1867, – il avait alors vingt-cinq ans, – M. Coppée publia son premier recueil de vers, <hi style="typo_Italique" rend="italic">le Reliquaire</hi>. Ce recueil portait cette dédicace : "A mon cher maître Leconte de Lisle, je dédie mes premiers vers." De plus, dans la première pièce intitulée : Prologue, le poète disait dédaigner "la douleur vulgaire qui pousse des cris superflus". C'était là l'étiquette que lui imposaient ses amitiés littéraires. Mais, pour un critique sagace, il était déjà facile de deviner, en lisant le livre, que le poète n'aurait jamais un cœur d'impassible. Des larmes, des plaintes, toute une souffrance humaine imprégnaient les moindres pièces d'un frisson amoureux. On y sentait une âme catholique, élevée dans une famille qui pratiquait sa religion, mais une âme troublée aussi par l'adoration de la femme, une adoration sensuelle préparait au poète de grandes joies, de grandes mélancolies.</p>
+          <p style="txt_Normal">Une année plus tard M. Coppée s'affirme tout à fait dans un nouveau recueil : <hi style="typo_Italique" rend="italic">les Intimités</hi>. Dès lors, le Parnassien a presque complètement disparu, l'amant seul demeure, un amant que la volupté brise et qui aime avec tous les raffinements des tendresses modernes. C'est là qu'il se compare à un page de douze ans, assis sur un coussin, aux pieds d'une princesse souffrante. On sent par moments que ce sont ses propres amours qu'il nous raconte. Il se plaint, à chaque vers, d'avoir été pris trop jeune par la passion, de mourir d'amour, de goûter à aimer "une mort exquise et lente". Rien ne saurait être plus maladif ni plus charmant. Tout l'amour efféminé et passif de l'époque se trouve résumé dans ces vers.</p>
+          <p style="txt_Normal">Mais ce ne fut vraiment qu'après le grand succès du <hi style="typo_Italique" rend="italic">Passant,</hi> à l'Odéon, que M. François Coppée rompit avec les Parnassiens. Sur la demande de la tragédienne Agar, il avait écrit un petit acte qu'elle devait jouer une seule fois, à un bénéfice. Or, ce petit acte assura la fortune du poète. Acclamé le premier soir, il est resté comme un bijou littéraire. C'est une simple scène à deux personnages, une conversation d'amour entre la courtisane Sylvia, qui rêve sur le perron de son château, et le chanteur Zanetto, qui passe par hasard dans le parc. On était alors en 1869, à la veille de l'écroulement de l'empire. Toute cette société française, qui avait bafoué la poésie, fut ravie et se grisa en écoutant ces quelques vers. Du coup, M. Coppée fut connu. Les premiers recueils, restés chez le libraire, se vendirent. On le reçut à la cour, l'empereur daigna causer cinq minutes avec lui. Jamais un succès ne fut si prompt.
+                    </p>
+          <p style="txt_Normal">Naturellement, les Parnassiens voyaient d'un œil inquiet ce compagnon séduire ainsi le public. Je ne les accuse point de jalousie, certes. Je veux dire seulement qu'ils flairaient un faux frère, dans cet amoureux dont la chair frémissait avec de pareils cris de tendresse. Sylvia et Zanetto leur semblaient beaucoup trop humains. D'ailleurs, l'abîme devait se creuser de plus en plus. M. François Coppée, jetant tous les voiles, en était arrivé à s'intéresser à la vie moderne, aux humbles personnages qu'il coudoyait tous les jours. La scission était complète, le groupe de M. Catulle Mendès n'avait plus qu'à pleurer cette trahison. Ils s'en vengèrent en traitant M. Coppée de bourgeois. Je rappellerai ici la pièce de vers qui ameuta les Parnassiens et même une partie du public. Cette pièce, qui se trouve dans le recueil des <hi style="typo_Italique" rend="italic">Humbles</hi>, est intitulée : <hi style="typo_Italique" rend="italic">le Petit Epicier</hi>. Elle est restée, jusqu'à ce jour, le drapeau du naturalisme en poésie ; en la lisant, on est loin de la Charogne de Baudelaire, et des vers bibliques de M. Leconte de Lisle. C'est là une note nouvelle, un écho du roman contemporain. Et l'on aurait tort de croire que la tentative était facile à faire. On ne saurait s'imaginer quelle somme de difficultés vaincues il y a dans cette pièce. Il fallait l'outil si souple et si simple de M. Coppée pour réussir. Rien n'est plus malaisé que d'employer dans nos vers français, les mots d'un usage courant ; la pompe classique et le lyrisme romantique nous ont habitués à une langue poétique particulière, dont les poètes ne peuvent guère sortir, sans risquer le ridicule.
+                    </p>
+          <p style="txt_Normal">Selon moi, ce qui distingue M. Coppée, c'est justement le merveilleux outil qu'il emploie. On dirait qu'il n'a passé par le groupe parnassien que pour exercer sa forme et la rompre à toutes les difficultés. Il est le seul qu'aucun mot n'embarrasse ; il fait tout entrer dans son vers. Il a des trouvailles de simplicité adorables, il descend sans platitude aux détails réputés jusqu'ici les moins poétiques.</p>
+          <p style="txt_Normal">Sans doute, je voudrais lui voir un peu plus d'énergie et de virilité. Ce qui lui manque, c'est la force. Il s'est trop longtemps oublié dans les plaintes amoureuses, dans des tendresses souffrantes, dont il paraît être sorti épuisé. Je sais bien que les poètes aiment à laisser croire que les femmes ont bu leur vie. Aussi ne veux-je pas conclure. M. Coppée travaille avec facilité, et je crois pouvoir dire qu'il rêve quelque grand poème moderne, où il tâcherait de faire tenir toute la vie actuelle. Lui seul, en ce moment, peut conduire une pareille entreprise à bonne fin. Il est maître de son métier, il n'a qu'à vouloir.</p>
+          <p style="txt_Normal">Je n'ai pas cité toutes les œuvres de M. Coppée. Il n'a guère que trente-six ans et il a publié plus de dix mille vers. Aux recueils que j'ai déjà nommés, il faut joindre les Poèmes modernes, le Cahier rouge, Olivier, poème, et des pièces détachées : la Grève des forgerons, Plus de sang, etc. Au théâtre, le Passant a été son seul grand succès. D'autres pièces, les Deux Douleurs, l'Abandonnée, le Rendez-vous, n'ont pas réussi. Pourtant, l'année dernière, au Théâtre-Français, on a vivement applaudi un acte : le Luthier de Crémone.</p>
+          <p style="txt_Normal">V</p>
+          <p style="txt_Normal">La dissidence de M. Coppée ne suffisait pas. D'autres poètes allaient affirmer la passion et la vie, des poètes grandis en dehors du groupe parnassien, inconnus hier et déjà célèbres aujourd'hui. Je nommerai surtout M. Maurice Bouchor et M. Jean Richepin.</p>
+          <p style="txt_Normal">C'est en 1874 qu'a paru le premier recueil de vers de M. Maurice Bouchor. Un artiste de la Comédie-Française récita à l'éditeur Georges Charpentier quelques pièces d'une facture charmante et facile, qui frappèrent beaucoup celui-ci. L'artiste apporta d'autres pièces, finit par fournir la matière d'un volume, et nomma l'auteur, un tout jeune homme qui n'avait pas vingt ans. Personne ne connaissait encore M. Bouchor ; je crois même qu'il n'avait pas donné un seul vers aux journaux ; en tout cas, il était profondément ignoré. Le volume fut mis en vente, et du jour au lendemain M. Bouchor était connu.</p>
+          <p style="txt_Normal">Ce prompt succès est aisé à expliquer. Le nouveau poète, au milieu des imitateurs de M. Leconte de Lisle, parmi ces rimeurs glacés qui se faisaient honneur de ne pas rire et de ne pas pleurer, apportait son cœur grand ouvert, riait et pleurait en montrant ses passions saignantes. On entendait enfin un homme, on sentait un frère, on échappait à l'ennui solennel de ces ciseleurs de pierres précieuses. M. Bouchor tenait surtout de Musset. En face de l'école triomphante de Victor Hugo, il continuait la tradition française, Régnier, La Fontaine, Musset. Et il avait le charmant débraillé du poète des Nuits, il rimait au petit bonheur, il buvait et mêlait des larmes d'amour à son vin. Le titre même de son premier recueil fut une trouvaille.</p>
+          <p style="txt_Normal">J'ai dit que M. Bouchor n'avait pas vingt ans. Il en a au plus vingt-trois aujourd'hui. C'est un grand garçon d'allure anglaise, qui appartient à une riche famille. Il vagabonde, presque toujours en voyage. Il affecte des vices qu'il n'a pas ; mais c'est là une forfanterie de jeunesse qui passera avec l'âge. Sa grande passion est Shakespeare. Au fond, je lui soupçonne une médiocre tendresse pour le monde moderne. Il ne faut voir, je crois, dans ses vers libres que la réaction d'un fantaisiste, amoureux avant tout de la vie. L'inquiétant, c'est qu'il a une grande facilité. Il fait, dit-on, ses vers un peu partout, excepté dans un cabinet de travail. L'abondance est à craindre à son âge. Son second volume : <hi style="typo_Italique" rend="italic">les Poèmes de l'amour et de la mer</hi>, a été moins bien accueilli.</p>
+          <p style="txt_Normal">Plus récemment encore, l'année dernière, un recueil de vers fit aussi un grand bruit. On connaissait déjà l'auteur, M. Jean Richepin, comme journaliste et comme prosateur. Mais on ne s'attendait pas à la verdeur de sa muse, et le scandale fut tel, que le parquet s'émut et saisit son livre. Il y eut jugement, quelques pièces durent disparaître ; seulement, la vente du livre doubla. Ce livre, la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> est, en somme, très remarquable. Le poète s'y affirme comme un réaliste audacieux, qui ne mâche pas les mots crus, et qui appelle les choses laides par leurs noms. Certains morceaux sont même entièrement écrits en argot. Je dois dire que ce sont ceux qui me plaisent le moins. Il me semble que M. Richepin fait un effort trop visible pour s'encanailler. Quand on peint le peuple, il faut surtout de la bonhomie. Rien n'est criard comme une note tapageuse, placée dans un tableau dont toutes les parties ne sont pas équilibrées. On sent que les détails canailles, chez M. Richepin, ne sont pas vécus, qu'il les a plantés là pour faire de l'effet. Les peintres ont une expression qui exprime nettement la chose : c'est fait de chic, c'est une fantaisie qui joue la nature, mais qui n'a pas été copiée sur elle.
+                    </p>
+          <p style="txt_Normal">Le grand danger est là. Dans le mouvement naturaliste qui s'opère, en prend trop souvent l'audace pour la vérité. Une note crue n'est pas quand même une note vraie. Il faut au contraire un grand talent pour garder de la mesure et de l'harmonie, lorsqu'on descend à la peinture des classes d'en bas. Ainsi, M. Richepin, qui se pose en réaliste, me paraît être romantique plus encore. Ses gueux sont des gueux de Callot, et non des gueux contemporains, tels qu'on en rencontre dans les coins noirs de Paris. Cela vient de ce qu'il a forcé les ombres et les lumières de ses figures, de ce qu'il ne s'est pas asservi à une analyse patiente de ses modèles.</p>
+          <p style="txt_Normal">Au fond, chez M. Richepin, l'imitation de Baudelaire est très visible. Il diffère de Baudelaire en ce qu'il est moins puriste et qu'il risque tout. D'autre part, il est plus bruyant, d'une ivresse bavarde et gasconne. J'aimerais mieux, je le répète, un souci de la note juste. On s'en tire toujours, lorsqu'au bout d'une strophe on plante le plumet du lyrisme.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

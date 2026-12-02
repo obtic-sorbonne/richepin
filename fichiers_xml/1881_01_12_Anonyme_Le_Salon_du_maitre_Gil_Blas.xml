@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1881</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1881-01-12</term>
+        <term type="title">Le Salon du maître</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Le Salon du maître », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 12 janvier 1881, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Que de personnages encore, parmi ce Tout-Paris intellectuel qui vient chez Victor Hugo rendre hommage au génie, nous resteraient à signaler !</p>
+          <p style="txt_Normal">Voici d'abord ERNEST RENAN. L'auteur de la <hi style="typo_Italique" rend="italic">Vie de Jésus</hi> ressemble un peu aux animaux en baudruche qu'en voit pendus passage de l'Opéra. Mais quel causeur captivant, érudit et subtil ! Ne vient jamais sans MADAME RENAN, la bonté et l'esprit mêmes. Aime tant son mari qu'elle lui ressemble un peu — en mieux bien entendu.</p>
+          <p style="txt_Normal">Le comte LÉOPOLD HUGO. Neveu du poète. Un savant. Porte plusieurs pince-nez bleus superposés. A la manie de raconter les nouvelles à la main des journaux de 1845 et de faire des calembours.</p>
+          <p style="txt_Normal">JEAN RICHEPIN. On n'aperçoit, il est vrai, chez le Maître, qu'à de rares intervalles, sa belle tête de Lucius Verus. Doué d'une mémoire curieuse. A retenu immédiatement trente vers inédits que Victor Hugo récitait un soir.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

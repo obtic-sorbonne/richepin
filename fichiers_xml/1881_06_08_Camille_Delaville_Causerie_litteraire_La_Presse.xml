@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1881</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1881-06-08</term>
+        <term type="title">Causerie littéraire</term>
+        <term type="author">Camille Delaville</term>
+        <term type="publisher">La Presse</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Camille Delaville, « Causerie littéraire », <hi style="typo_Italique" rend="italic">La Presse</hi>, 8 juin 1881, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Le poète le plus crânement moderne de notre époque, Jean Richepin, a fait peu de prose en dehors de ses articles de journaux, qui ne sont pas toujours dignes de son nom, il faut l'avouer ; un seul roman de lui est connu de ceux qui ont un culte particulier pour l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des rues</hi>, car le public des machines à sensation en sait à peine le titre. Ce roman, c'est <hi style="typo_Italique" rend="italic">Madame André</hi>, à mon avis, un véritable chef-d'œuvre. </p>
+          <p style="txt_Normal">Dans la préface de <hi style="typo_Italique" rend="italic">La Glu</hi>, qui vient de paraître en volume, après avoir fourni, je crois, un feuilleton au <hi style="typo_Italique" rend="italic">Gil-Blas</hi>, Richepin, s'adressant à son baby, un mioche de quatorze mois, s'excuse d'avoir écrit le premier livre, dans lequel une femme, profondément et superbement amoureuse, écarte son enfant pour plaire à son amant, et être tout à lui. </p>
+          <p style="txt_Normal">En vérité, point n'était besoin de s'excuser. <hi style="typo_Italique" rend="italic">Mme André</hi> est un livre admirable, admirablement écrit et dans lequel les passions humaines chantent leurs notes les plus justes ; mais ce n'est point une apologie des mères qui délaissent leurs enfants ; c'est un récit. Nous avons tous vu ces choses fort tristes elles existent plus fréquentes que les crimes odieux dont on fait tous les jours des romans, pourquoi ne pas les peindre ? <hi style="typo_Italique" rend="italic">Mme André</hi> est même avec <hi style="typo_Italique" rend="italic">Marianna</hi>, de Jules Sandeau un des rares livres qui peut sauver une femme à la veille d'une chute. </p>
+          <p style="txt_Normal">Mme André, qui a donné bien plus que sa vie à son amant, qui lui a donné son talent anonyme, ce qui est le comble du sacrifice, est abandonnée par lui après douze ans d'intimité, pour la cause la plus vulgaire : un mariage bourgeois ; et elle meurt écrasée petit à petit par un désespoir morne. La mère est donc largement punie par le supplice de l'amante. Tout cela est parfaitement juste, il n'y a rien à redire ; c'est ainsi que cela se passe et que cela doit se passer. Le mariage le plus banal avec la jeune fille la moins intéressante aura toujours raison d'une liaison illégitime qui a duré quelques années ; l'homme dût-il à cette femme son bonheur, sa vie ou sa fortune, et eût-elle le génie de Corinne et la beauté de Vénus, Astarté. Dans chaque cas particulier, le spectateur peut être révolté ; mais en considérant l'ensemble des faits, on est obligé de reconnaître que c'est heureux, car, sans cet équilibre qui se rétablit fatalement, la société deviendrait un véritable gâchis. Richepin a donc, tout jeune, produit un livre parfaitement observé et digne de nos plus grands romanciers. </p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Glu</hi>, au contraire, qu'il a écrit sept ou huit ans plus tard, ayant eu le temps de beaucoup voir et de beaucoup retenir, me paraît tout à fait une œuvre d'imagination sans la moindre portée sociale ou philosophique. Le thème est celui-ci : Une cocotte abominablement vicieuse s'en va passer une saison au Croisic ; seule momentanément, elle s'ennuie, et ayant aperçu un jeune pêcheur tout à fait fruste, non débarbouillé, sentant l'huile, pas beau en somme et pas propre, elle le met dans son lit par un caprice, bestial et ne le rend à la mère du pauv gas que lorsqu'il n'a plus que la peau sur les os et qu'il est à peu près idiot. Cette fable donne matière à un réalisme qui fera beaucoup lire le roman, — je n'appuie pas, mais elle n'a aucune vraisemblance. — Les Glus s'éprennent d'un cabotin, d'un coiffeur, voire même d'un garçon de restaurant, tous gens qui emploient du savon, sont rasés de près et portent du linge blanc et des parfums plus ou moins fins ; mais pas d'un paysan sale, quelque paysannes qu'elles aient pu être elles-mêmes, parce que le contact de ce primitif ne leur cause rait aucun agrément. Ensuite comment dire cela ?... Eh bien ! un gas de vingt ans, un enfant du littoral, élevé à travers l'eau salée et les brises de l'Océan, nourri de poissons et de coquillages et n'ayant jamais voyagé au pays du Tendre, ne devient pas malade à mourir, et idiot parce qu'il a passé un mois chez une jolie fille. Il est incontestable que Mme André est supérieure à la Glu, mais ce dernier ouvrage n'en contient pas moins des passages très saisissants, entre autres ceux ayant trait à la mère du pêcheur énamouré, qui pleure et reprend son fils avec des cris de fauve. Quant au titre c'est une trouvaille, et il aidera au succès du livre. Du reste, en fait de titre, il est impossible de prévoir où s'arrêteront les romanciers, ils sont sur une pente très raide, et glissent vers les gros mots avec une rapidité déplorable.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

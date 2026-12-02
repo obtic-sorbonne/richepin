@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1879</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1879-02-09</term>
+        <term type="title">Madame André, par Jean Richepin</term>
+        <term type="author">Georges Nazim</term>
+        <term type="publisher">Le Tintamarre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Nazim, « Madame André, par Jean Richepin », <hi style="typo_Italique" rend="italic">Le Tintamarre</hi>, 9 février 1879, p. 6.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal" rend="ad_local_justifié_italique">« C’était une étude psychologique, un récit sans beaucoup de péripéties romanesques, et qui ne valait que par l’analyse des sentiments et le son du style »</p>
+          <p style="txt_Normal">Cette appréciation, que fait M. Richepin dans son livre du premier roman de son héros Lucien Ferdolle peut parfaitement s'appliquer à son premier roman à lui.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Madame André</hi> est, en effet, une étude bien fouillée, écrite dans une langue excellente et personnelle ; mais le sujet est discutable. Cette liaison de Lucien Ferdolle avec une femme qui pourrait être sa mère, répugne, de quelques beaux et surhumains sentiments que cherche à l'entourer M. Richepin. Cette madame André, sacrifiant sa fille à son jeune amant, est profondément antipathique. La maternité est le rachat de toutes les fautes pour toutes les femmes. Celles qui sacrifient ce sentiment à leur passion, ne sont plus des femmes, mais des bêtes en rut. Rien n’est moins intéressant.</p>
+          <p style="txt_Normal">La répulsion instinctive que nous avons toujours éprouvée pour ces sortes d’accouplements nous entraîne peut-être à une trop grande sévérité pour un cas qui malheureusement ne se présente que trop souvent.</p>
+          <p style="txt_Normal">Mais nous aurions aimé voir un jeune du talent de M. Richepin chercher à stigmatiser ces faiblesses plutôt qu’à les idéaliser.</p>
+          <p style="txt_Normal">L'intérieur provincial du médecin Fresson est bien peint, quelques types de la bohème littéraire parisienne on ne peut mieux campés.</p>
+          <p style="txt_Normal">Bref, M. Richepin a prouvé qu'il pouvait faire du roman comme il a su faire de la poésie, en jeune maître.</p>
+          <p style="txt_Normal">Nous l'attendons avec impatience dans une autre œuvre dont le sujet sera plus sympathique et plus juvénilement choisi.</p>
+          <p style="txt_Normal">GEORGES NAZIM.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

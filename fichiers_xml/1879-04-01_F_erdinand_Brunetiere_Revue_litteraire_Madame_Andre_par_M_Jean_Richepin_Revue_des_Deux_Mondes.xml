@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1879</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1879-04-01</term>
+          <term type="title">Revue littéraire – Madame André, par M. Jean Richepin</term>
+          <term type="author">F[erdinand] Brunetière</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Revue des Deux Mondes</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">F[erdinand] Brunetière, « Revue littéraire – <hi style="typo_Italique" rend="italic">Madame André</hi>, par M. Jean Richepin », <hi style="typo_Italique" rend="italic">Revue des Deux Mondes</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> avril 1879, p. 692-698.</head>
+          <p style="txt_Normal">« prenez, disait un habile homme, une tempête, un songe, cinq ou six batailles, trois sacrifices, des jeux funèbres, une douzaine de dieux,… et remuez le tout jusqu’à ce que l’on voie mousser l’écume du grand style : » c’est Pope, je crois, qui donne quelque part cette recette pour brasser un poème épique, à moins encore que ce ne soit Jonathan Swift en son savant traité sur <hi style="typo_Italique" rend="italic">l’Art de couler bas en poésie</hi>. Que ce soit Swift ou Pope, ou peut-être un troisième, toujours est-il qu’en changeant quelques mots et rajeunissant quelques détails, comme qui dirait en mettant la tempête sous un crâne, on aurait la formule d’un assez bon nombre de nos romans contemporains. Et c’est là pourquoi sans doute, lorsqu’on vient de lire quelques douzaines de romans à la mode, – j’entends romans de haut goût, romans qui se vendent, comme dit M. Zola, – il n’est pas facile de résister à l’exemple du doyen de Saint-Patrick et d’éloigner de soi la tentation d’écrire un traité sur l’art de couler bas dans le roman. Le beau sujet, l’admirable matière, et comme il semble que les noms, que les titres en foule se multiplieraient sous la plume ! Ou si l’on prenait la question plus sérieusement, de plus haut, de plus loin, et que, voulant sonder la profondeur du mal, on essayât de montrer d’abord ce que depuis cinquante ans il a fait de progrès, la triste mais curieuse étude que l’on pourrait tracer de la dégradation des types dans le roman ! La conception de l’amour, d’année presque en année s’abaissant, s’avilissant, se ravalant et ces folles passions d’autrefois devenues dans notre temps une débauche de l’imagination d’abord, puis un bestial appétit des sens, un cas pathologique enfin ; – les Indiana, les Valentine, les Fernande métamorphosées en Emma Bovary, la demi-paysanne, demi-bourgeoise d’Yonville transformée {693} puis en Germinie Lacerteux, et celle-ci descendant à son tour d’un degré dans la personne de Gervaise Coupeau ; – le cadre cependant s’assortissant aux héroïnes, la résignation du lecteur promenée, des poétiques paysages que traçait le pinceau de George Sand, dans la boutique du pharmacien Homais, de ce capharnaüm de village dans les antichambres de la valetaille, et des antichambres de la « crèmerie » dans les « garnis » du boulevard extérieur ou dans les « assommoirs » de barrière ; – et la langue, elle aussi, devenant la complice de ces monstrueuses erreurs du goût contemporain, cette langue française, si claire, si limpide jadis et si pure, entraînant désormais dans son cours l’argot de tous les mauvais lieux qu’elle traverse, déshonorée, salie, boueuse, et de toutes les fanges sur lesquelles on l’a fait passer retenant et respirant l’insupportable odeur ; – n’y aurait-il pas là , dans cette rapide histoire de la décadence et de la corruption d’un genre, un raccourci d’histoire de toute une grande révolution du goût, de la langue et des mœurs ?</p>
+          <p style="txt_Normal">L’occasion serait tentante, et d’autant plus que, pour être juste, il conviendrait de reconnaître et de montrer qu’on a dépensé dans cet art de dégrader le roman plus de talent peut-être qu’il n’en eût fallu pour écrire des chefs-d’œuvre. On nous excusera d’y faillir. Les œuvres manqueraient cette année pour nous soutenir. Les maîtres du genre se reposent ; ni M. Flaubert, ni M. de Goncourt, ni M. Zola, ne nous ont rien donné. Sans doute on nous a promis <hi style="typo_Italique" rend="italic">les Frères Zemganno</hi>, et Saint-Petersbourg attend impatiemment <hi style="typo_Italique" rend="italic">Nana</hi>, mais enfin ni <hi style="typo_Italique" rend="italic">Nana</hi>, ni <hi style="typo_Italique" rend="italic">les Frères Zemganno </hi>n’ont paru. Et vraiment nous ne voudrions pas jouer le vilain tour à MM. Jean Richepin, Louis Ulbach et Jules Claretie d’étouffer leurs romans sous le poids de cette grosse question. </p>
+          <p style="txt_Normal">Faisons la part belle à M. Richepin. M. Richepin a du talent, du talent et de l’originalité. Je ne dirai pas qu’il soit encore quelqu’un, mais il est déjà lui. Poète, il ne s’est pas mis à la remorque de M. Leconte de Lisle ou de M. Sully Prudhomme ; romancier, je constate qu’il ne s’est fait le caudataire de personne et qu’il n’a pas même demandé de lettre-préface à M. Zola : c’est beaucoup. En parlant du romancier, nous aurons des réserves à faire : commençons donc par louer le poète. Il y a deux ou trois ans, M. Richepin débuta par un volume de vers. Il y avait dans <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi> (1) quelques petites drôleries, tout un dictionnaire de langue verte et des refrains <hi style="typo_Italique" rend="italic">canaille </hi>; c’en était assez pour qu’il se fit autour du nom de M. Richepin quelque bruit, voire un commencement de scandale. Tout cela d’ailleurs vivait, débordait de jeunesse et de fougue. M. Richepin trouvait le vin bon, les filles belles et la vie joyeuse. Mais il eût pu dire sans tant de gros mots et sans {694} tant se soucier d’enrichir le vocabulaire de la poésie du langage des halles. Du milieu cependant de ces pièces un peu tapageuses, comme <hi style="typo_Italique" rend="italic">la Ballade du rôdeur des champs</hi> ou <hi style="typo_Italique" rend="italic">la Ballade du rôdeur de Paris</hi>, quelques pièces se détachaient, comme <hi style="typo_Italique" rend="italic">le Bouc aux enfants</hi>, qui faisaient rêver de ces bas-reliefs que les bergers de Virgile sculptaient sur une coupe de hêtre pour leurs Amaryllis.</p>
+          <quote rend="quotation" style="txt_Citation">Sous bois, dans le pré vert dont il a brouté l'herbe,</quote>
+          <quote rend="quotation" style="txt_Citation">Un grand bouc est couché, pacifique et superbe.</quote>
+          <quote rend="quotation" style="txt_Citation">De ses cornes en pointe, aux noeuds superposés,</quote>
+          <quote rend="quotation" style="txt_Citation">La base est forte et large et les bouts sont usés ;</quote>
+          <quote rend="quotation" style="txt_Citation">Car le combat jadis était son habitude.</quote>
+          <quote rend="quotation" style="txt_Citation">Le poil, soyeux à l'oeil, mais au toucher plus rude,</quote>
+          <quote rend="quotation" style="txt_Citation">Noir tout le long du dos, blanc au ventre, à flots fins</quote>
+          <quote rend="quotation" style="txt_Citation">Couvre sans les cacher les deux flancs amaigris.</quote>
+          <quote rend="quotation" style="txt_Citation">Et les genoux calleux et la jambe tortue,</quote>
+          <quote rend="quotation" style="txt_Citation">La croupe en pente abrupte et l'échine pointue,</quote>
+          <quote rend="quotation" style="txt_Citation">La barbe raide et blanche et les grands cils des yeux</quote>
+          <quote rend="quotation" style="txt_Citation">Et le nez long, font voir que ce bouc est très vieux.</quote>
+          <quote rend="quotation" style="txt_Citation">Aussi, connaissant bien que la vieillesse est douce,</quote>
+          <quote rend="quotation" style="txt_Citation">Deux petits mendiants s'approchent, sur la mousse,</quote>
+          <quote rend="quotation" style="txt_Citation">Du dormeur qui, l'oeil clos, semble ne pas les voir.</quote>
+          <quote rend="quotation" style="txt_Citation">Des cornes doucement ils touchent le bout noir.</quote>
+          <quote rend="quotation" style="txt_Citation">Puis, bientôt enhardis et certains qu'il sommeille,</quote>
+          <quote rend="quotation" style="txt_Citation">Ils lui tirent la barbe en riant. Lui, s'éveille,</quote>
+          <quote rend="quotation" style="txt_Citation">Se dresse lentement sur ses jarrets noueux,</quote>
+          <quote rend="quotation" style="txt_Citation">Et les regarde rire, et rit presque avec eux.</quote>
+          <quote rend="quotation" style="txt_Citation">De feuilles et de fleurs ornant sa tête blanche,</quote>
+          <quote rend="quotation" style="txt_Citation">Ils lui mettent un mors taillé dans une branche,</quote>
+          <quote rend="quotation" style="txt_Citation">Et chassent devant eux à grands coups de rameau</quote>
+          <quote rend="quotation" style="txt_Citation">Le vénérable chef des chèvres du hameau.</quote>
+          <quote rend="quotation" style="txt_Citation">Avec les sarments verts d'une vigne sauvage</quote>
+          <quote rend="quotation" style="txt_Citation">Ils ajustent au mors des rênes de feuillage.</quote>
+          <quote rend="quotation" style="txt_Citation">Puis, non contents, malgré les pointes de ses os,</quote>
+          <quote rend="quotation" style="txt_Citation">Ils montent tous les deux à cheval sur son dos,</quote>
+          <quote rend="quotation" style="txt_Citation">Et se tiennent aux poils, et de leurs jambes nues</quote>
+          <quote rend="quotation" style="txt_Citation">Font sonner les talons sur ses côtes velues.</quote>
+          <quote rend="quotation" style="txt_Citation">On entend dans le bois, de plus en plus lointains,</quote>
+          <quote rend="quotation" style="txt_Citation">Les voix, les cris peureux, les rires argentins ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et l'on voit, quand ils vont passer sous une branche,</quote>
+          <quote rend="quotation" style="txt_Citation">Vers la tête du bouc leur tête qui se penche,</quote>
+          <quote rend="quotation" style="txt_Citation">Tandis que sous leurs coups et sans presser son pas</quote>
+          <quote rend="quotation" style="txt_Citation">Lui va tout doucement pour qu'ils ne tombent pas.</quote>
+          <p style="txt_Normal">Il ne manquerait à cette pèce que d’être un peu plus courte. Elle eût gagné beaucoup si M. Richepin avait eu l’art de la resserrer en dix-huit ou vingt vers. Mais c’est un art encore qui se perd que celui de resserrer la pensée, de peindre d’un trait, de dire en peu de mots beaucoup de choses. On préfère aujourd’hui l’art de dire avec beaucoup de mots très peu de choses. Nous aurions cité volontiers d’autres fragments ; {695} trois ou quatre pièces par exemple, tout inspirées de ce mépris du <hi style="typo_Italique" rend="italic">bourgeois</hi> qui ne messied pas à la jeunesse, d’une belle poésie, d’une langue vigoureuse et saine. Mais il n’est pas facile de citer M. Richepin. </p>
+          <p style="txt_Normal">Fort heureusement pour M. Richepin, le bourgeois est bon homme. Il pardonne beaucoup au talent. Aujourd’hui comme jadis, en pleine saison du naturalisme comme aux beaux jours du romantisme, il lui plaît assez d’être battu. On lui dit qu’il n’entend goutte aux choses d’art ni de poésie, il en rit et il achète. On le traite de haut en bas, comme un indigne de dénouer seulement les cordons de souliers du gueux, il s’épanouit la rate et il enlève l’édition. Rien de mieux, mais il faut savoir s’arrêter à propos. Autrement, par excès de haine d’une prétendue convention, il arrive que l’on tombe insensiblement soi-même dans l’artificiel et dans le convenu. C’est-à-dire le vrai, s’il est permis au début, et surtout quand on écrit en vers, d’avoir contre la bêtise humaine de généreux accents d’indignation, il n’est permis ni de vivre longtemps ni de voir beaucoup sans trouver les excellentes, les honnêtes, les respectables raisons des choses dont on se moquait le plus, avec le plus de verve et d’amertume. Pour ne citer qu’un seul exemple, on passera volontiers cette strophe au poète, et vingt autres semblables : </p>
+          <quote rend="quotation" style="txt_Citation">– Ils disent, en se rengorgeant :</quote>
+          <quote rend="quotation" style="txt_Citation">« Vous n’êtes pas de ma famille,</quote>
+          <quote rend="quotation" style="txt_Citation">Sans-le-sou, voyez mon argent,</quote>
+          <quote rend="quotation" style="txt_Citation">Tope, vous n’aurez pas ma fille. »</quote>
+          <p style="txt_Normal">Mais on pardonnera moins aisément au romancier de n’avoir que des railleries pour cette vertu de l’épargne, si française, garantie de l’indépendance, sauvegarde de la dignité, et qui tant de fois déjà dans notre histoire nationale n’a pas été moins qu’un instrument de patriotisme et de liberté. M. Richepin n’aurait-il pas encore ouvert les yeux à cette évidence ? On serait tenté de le croire quand on sort de lire <hi style="typo_Italique" rend="italic">Madame André</hi> (1). Sa prose ne vaut pas ses vers, son roman ne vaut pas sa <hi style="typo_Italique" rend="italic">Chanson. </hi></p>
+          <p style="txt_Normal">Lorsqu’on veut donner au lecteur quelque idée d’un roman, d’ordinaire on commence par en débrouiller l’intrigue et l’on ne parle guère qu’en dernier lieu du style et de la manière de l’écrivain. Renversons une fois le procédé. Commençons par étudier ce genre de style. Il n’est pas nouveau, mais il est le genre de toute une jeune école où l’on apprend à écrire d’abord, et plus tard, ou jamais, à penser. Si l’on y fait des vers, ce n’est pas qu’en effet on ait quelque chose à chanter, c’est pour s’exercer au maniement des mots, des rimes et des rythmes, et si l’on écrit un roman, ce n’est pas que l’on ait rencontré sur sa route un {696} personnage de roman, c’est que l’on a de certaines façons de dire à placer et que l’on est maître d’un certain nombre de procédés dont on veut essayer l’effet. Que M. Richepin y prenne garde : en prose comme en vers, tel est le commencement de l’artifice, et c’est ainsi qu’à la longue, ayant débuté par faire de l’art, on finit par faire du métier. Le procédé coutumier de M. Richepin est l’abus de la métaphore. M. Richepin, pour imiter le style dont il se sert, est un <hi style="typo_Italique" rend="italic">outrancier</hi> de la synecdoche et un <hi style="typo_Italique" rend="italic">paroxyste</hi> de la catachrèse. « C’était, dira-t-il d’un de ses personnages, un merveilleux causeur… Le corps tout en gestes, il jouait ses conversations en cabriolant sur le tremplin des phrases. » Il tracera plus loin un portrait : « Sa femme, vieille fille à la figure enluminée de couperose, faisait penser à un cierge tombé dans de la confiture. » Ou bien encore, parlant d’un roman que son héros vient d’achever, il écrira : « Pour être sûr d’un placement immédiat dans les journaux, ces bouillons Duval du roman, Lucien aurait dû brasser une grosse ratatouille, tandis qu’il avait assaisonné un plat fin qui ne pouvait se servir que dans les revues, ces cabinets particuliers du journalisme. » Passons les figures outrées, les journalistes « embusqués dans les maquis de la petite presse, » laissons les gens de lettres qui « s’ouvrent le crâne pour arracher avec leurs doigts une idée de leur cerveau ; » n’essayons pas de pénétrer l’incompréhensible, ces femmes étranges « à la fois déesses et enfants, incarnations de la nature nimbées d’innocence comme de petites filles. » Évidemment il y a là deux choses : une grande habileté de main, et dans l’avenir, je l’espère, le don de trouver, de créer l’expression. Mais il faudrait, pour que ces qualités eussent vraiment leur prix, que la préoccupation de les produire ne fût pas, comme elle l’est dans <hi style="typo_Italique" rend="italic">Madame André</hi>, par trop évidente : il faudrait surtout que ce souci de l’effet et de l’image ne dictât pas au romancier des pages entières aussi complètement étrangères à son sujet qu’au bon goût. A la vérité, si l’on décrit une maladie, rien de plus naturel que de comparer à une bataille la lutte acharnée du médecin contre les approches de la mort. Je ne m’étonnerai donc pas que M. Richepin écrive : « On eût dit une bataille souterraine où la maladie poussait des mines que le docteur contre-minait. » Mais au moins que l’on s’arrête, que l’on ne continue pas, deux pages durant, la description, que l’on ne poursuive pas la métaphore impitoyablement et que l’on ne termine pas sur ces lignes bizarres : « On arrivait au soir de la bataille, quand le retraite se change en déroute, mais aussi quand la victoire se gagne par une charge de cavalerie. Le docteur commanda la charge et lança cette vieille garde des remèdes, les stimulans. La fièvre fut sabrée à coups de toniques, par les éthers, le xérès amontillado au quinquina, le musc, l’esprit de mindererus. En quarante-huit heures on emporta la position. » Des remèdes qui sont une charge de cavalerie, la cavalerie qui {697} devient de l’infanterie, la fièvre qui est sabrée, le malade qui est une position que l’on emporte, c’est le procédé romantique. Voici maintenant le procédé classique, le mauvais procédé classique, celui de Saint-Lambert et de l’abbé Delille. M. Richepin décrit une partie de baccarat. Ne croyez pas qu’il vous fasse grâce d’une carte : « Voici les rois pansus et barbus qui s’avancent, bus qui s’avancent, Alexandre, Charles et David, l’un portant son sceptre, l’autre sa harpe, l’autre son glaive, et le quatrième, César, ne portant rien comme dans la chanson de Marlborough. Et les femmes, fées visibles celles-ci. C’est la subtile Argine, les mains sous sa robe, pourquoi ? Puis Rachel, face de poupée ; Judith la blonde… et la brune dame de pique… » Otez de là quelques plaisanteries vulgaires de parti pris ou quelques expressions brutales de propos délibéré, c’est du pur Delille ou du Pope. Cela est construit, voulu, calculé : rien n’y manque, ni les valets, ni « les piques brutaux, » ni les « cœurs saoûls, » ni les « carreaux féroces, » ni les « <hi style="typo_Italique" rend="italic">dix </hi>gras, ni les « <hi style="typo_Italique" rend="italic">trois</hi> maigres. » C’est la description de rhétorique dans la splendeur de sa naïveté, la description selon la formule, par énumération des parties, l’épithète accompagnant son substantif, et de ci, de là, par concession à l’esprit moderne, pour toute nouveauté, un placage d’expressions bizarres et de locutions tourmentées. M. Richepin serait digne d’écrire plus simplement et de comprendre cette leçon de Voltaire, que, quand on recherche si curieusement ses mots, on est toujours suspect de manquer d’idées.</p>
+          <p style="txt_Normal">Dans un cadre ainsi tracé, M. Richepin ne pouvait guère mettre, en guise de personnages et de caractères, que des abstractions de rhétorique. Au premier abord, comme il y a de l’originalité dans le détail et de la verve dans l’ensemble, on croirait que les personnages de M. Richepin parlent et agissent comme ils doivent agir, comme ils doivent parler. Ce serait une illusion. Ils parlent comme l’auteur a voulu les faire parler ; ils servent, selon l’expression de Diderot, de « sarbacanes » à M. Richepin L’un, Aristide Fresson, n’est inventé que pour étaler en sa personne toute la triomphante sottise avec l’inconsciente férocité de l’égoïsme bourgeois. L’autre, Jacques Nargaud, n’est imaginé que pour soutenir, sous leur forme la plus paradoxale, d’étranges théories littéraires dont on craint par instants que M. Richepin ne soit homme à revendiquer la solidarité. Aussi sont-ils tout d’une pièce, droits et raides, sans articulations ni jointures. Ils jouent un rôle, ils ne vivent pas. Tout au plus le héros du roman est-il de chair et d’os, presque vivant et presque vrai. Lucien Ferdolle est un homme de lettres qui trouve l’inspiration dans l’amour, ou plutôt dans la collaboration d’une sorte de muse. Toute l’intrigue est là, dans cette simplicité d’action, hardiment dégagée de toute complication d’épisodes. Mais à cette muse, {698} pourquoi donc avoir donné cette physionomie charnelle, pourquoi donc à ce poète cette sensualité débordante ? On ne se l’explique guère, à moins que ce ne soit pour esquiver l’analyse et la psychologie de la situation. Puisqu’en effet Lucien Ferdolle n’a jamais rencontré l’inspiration que dans l’amour et puisque, selon la donnée du roman, il finit par trahir la maîtresse et la muse pour épouser bourgeoisement une beauté de Landry-la-Ville, il fallait nous le montrer perdant avec son amour ce qu’il appelait autrefois son talent. Là était le vrai sujet, et M. Richepin l’étrangle en quatre lignes. Il fallait nous le montrer dans son ménage de province essayant de se ressaisir, et, malgré les efforts de son désespoir, ne se retrouvant pas. Il fallait nous montrer au contraire M<hi style="typo_Exposant" rend="sup">me</hi> André… mais si je dis bien ce qu’il fallait faire, M. Richepin va m’inviter à récrire le roman. Je n’y aurais nul goût : je n’en ai pas moins le sentiment très net que M. Richepin a passé très près d’une très belle situation sans la traiter, – qu’il avait cependant ce qu’il faut pour la traiter, y ayant, dans <hi style="typo_Italique" rend="italic">Madame André</hi> des parties d’observation psychologique très fine et très déliée ; – qu’enfin, s’il a fait défaut cette fois à l’occasion, c’est surtout, c’est seulement peut-être, pour avoir pris son sujet par le dehors, moins préoccupé du fond que de la forme, et puisqu’on a tant fait que de mettre ce mauvais mot à la mode, moins en romancier qu’en « styliste. »</p>
+          <p style="txt_Normal">Un autre « styliste, » dans un genre différence, c’est M. Louis Ulbach, l’un des plus féconds, comme on sait, et d’ailleurs l’un des plus irritables de nos romanciers contemporains.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

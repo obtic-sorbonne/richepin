@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1881</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1881-02-27</term>
+        <term type="title">Les Gueux</term>
+        <term type="author">André Monselet</term>
+        <term type="publisher">L’Étoile française</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">André Monselet, « Les Gueux », <hi style="typo_Italique" rend="italic">L’Étoile française,</hi> 27 février 1881, p. 1. </head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jean Richepin exploite <hi style="typo_Italique" rend="italic">les Gueux</hi>, il me semble : la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, ce volume qui valut à l'auteur sa renommée et un mois de prison, n’est pas cependant un bouquin déjà oublié, comme beaucoup, mais le <hi style="typo_Italique" rend="italic">gueux</hi> d’auteur, — c’est en bonne part, — désire seulement raréfier la première édition en faisant tirer cinq cents volumes — revus, corrigés et augmentés avec son portrait en cheveux, et une nouvelle préface. L’éditeur Dreyfous a trouvé que la préface — c’est la troisième — ne suffisait pas et Richepin a promis alors une conférence qui ferait certainement du bruit — comme la grosse caisse, et aiderait à écouler la quatrième édition — tirée sur papier de Hollande ou Watman, pour les amateurs.</p>
+          <p style="txt_Normal">L’auteur est donc venu parler de lui — par modestie — et de son ouvrage à la salle des Capucines : l’auditoire était convenable ; peu de dames cependant, c'est bizarre car elles savent que Jean est joli garçon. — Au surplus, figurez-vous une chevelure de mérinos surmontant une barbe qu’aurait enviée un roi d’Assyrie. — Sa biographie défie un peu l’écrivain ; j’emprunte à Coquelin cadet-Pirouette les quelques lignes suivantes :</p>
+          <p style="txt_Normal">« Nous avons joué ensemble la comédie à Rennes, il a appris en une nuit un rôle très important qu’il a joué le lendemain en amoureux du Gymnase.</p>
+          <p style="txt_Normal">» Boxe, savate, escrime, équitation, lutte à mains plates, natation, musique (il adore Bach), clownerie, bâton, prestidigitation, latin, grec, anglais, saut de carpe, il sait tout. Il a été professeur et a dû renoncer à l’enseignement parce qu’il s’oubliait trop souvent dans les baraques de la foire à défier Arpin le terrible Savoyard. La légende raconte qu’il a été portefaix à Bordeaux. »</p>
+          <p style="txt_Normal">Maintenant le <hi style="typo_Italique" rend="italic">gueux </hi>— toujours en bonne part — est en habit noir, bien soigné ; sa main blanche et grassouillette porte à l’annuaire un diamant qu’il remue à plaisir ; — c’est ainsi qu’il raconte son passage sur les bancs de la correctionnelle pour avoir eu trop d’esprit avant l’heure, rappelant ce souvenir pour conter ensuite la vie de bohème qu’il a vécu et glorifiant cette bohème toujours vivante où se recrutent les <hi style="typo_Italique" rend="italic">maréchaux</hi> de la littérature.</p>
+          <p style="txt_Normal">Nenni. La pauvre fille est morte. Finissons-en donc avec la bohème dont on a ri et qui a fait pleurer. Murger l’a faite gaie, Vallès l’rendue misérable ; Jean Richepin croit l’avoir vue du bon côté, insouciante et folle. Elle est tout cela à la fois : elle rit de son rire jeune quand elle a une pièce dans sa poche et l’autre reçue à l'Odéon, elle pleure au cabaret quand elle a bu et qu’elle n’a pas le sou pour payer, elle est insouciante quand au milieu d'elle se trouve quelqu'un à exploiter.</p>
+          <p style="txt_Normal">Il y a eu trois fournées de ces bohémiens : les premiers s’appelaient Henry Murger, Privat d’Anglemont, Auguste Vitu, Théodore de Banville, Schan, Faucher, Gustave Vallon, etc., etc., ce sont ceux de 1848 ; — dix ans après, leurs cadets se sent appelés Amédée Rolland, Ch. Bataille, Potrel, Detouches, du Boys, Davyl, etc., etc.;— en 1868, les jeunes bohèmes — les derniers — étaient Jean Richepin, Paul Arène, André Gill, E. d'Hervilly, Maurice Bouchor, Raoul Ponchon, etc., etc Mais la bohème est morte et le mot bohème incorporé comme substantif masculin dans la syntaxe française désigne aujourd’hui un de ces médiocres dorés — à cheveux gris.</p>
+          <p style="txt_Normal">Et quand après avoir végété, en guise d’apprentissage, quand un beau jour, on est parvenu à se faire une place — à coups de coude — dans le camp des littérateurs et des artistes, on se rappelle les temps heureux, on regrette, soi-disant, la vie de bohème, les jours où l’on se grise en habit noir : — le souvenir revient des bons moments, on oublie les moments d’amertume ; c’est si drôle à raconter les farces d'autrefois, en les grossissant un peu pour qu’elles portent bien, pour <hi style="typo_Italique" rend="italic">épater </hi>son public.</p>
+          <p style="txt_Normal">Et puis on en sort toujours de cette bohème à moins de rester dans l’ornière. Murger a raconté l’histoire de ceux qui s’en tirent, Vallès nous a peint ceux qui tombent, (les deux ont été sincères dans le dénouement de leurs culbutes) Richepin est survenu forçant les deux notes, mais n’a rien découvert. Chacun des trois a mis dans sa prose son caractère propre, le troisième a remué les grelots de sa folie et, précédant Emile Zola dans l’étude de la boue, a enseigné la façon des vers naturalistes.</p>
+          <p style="txt_Normal">Richepin, qui faites le prêcheur, si vous rencontriez aujourd’hui une bande de <hi style="typo_Italique" rend="italic">jeunes</hi>, au chapeau pointu ou au béret à glands, vous les traiteriez de <hi style="typo_Italique" rend="italic">calicots</hi>, dans votre dédain de parvenu, ne dites pas non — et vous auriez un peu raison — donc, quand vous parlerez de la défunte bohème, n’en causez qu’à coudes sur la table, entre deux candélabres qui s’en vont languissant, et à travers la fumée bleue de gros cigares, au moment de raconter des anecdotes pour faire rire et pour faire boire. Alors même, forcez la note, ce n’en sera que plus drôle, faites vos repas à cinquante sous qui durent six heures plus pantagruéliques encore, imaginez des habits aussi ridicules qu’il est possible, vos feutres plus larges, vos redingotes traînant à terre, vos gilets jaunes ou rouges, mais ne venez pas en frac et cravate blanche, apprêté, ganté, parfumé, si vous voulez paraître sincère, raconter vos prouesses de joli garçon et vos orgies de pochard — en avalant délicatement de temps à autre quelques gorgées d’eau pure.</p>
+          <p style="txt_Normal">On sourit quand vous traitez de Philistins et d’épiciers tous ceux qui n’ont pas été des bohèmes, on sourit, car le marchand de pruneaux a fait ses farces, lui aussi, avant de s’enfoncer dans son comptoir, — et vous l’êtes devenu, épicier, aujourd’hui. Vous ne pouvez plus chanter :</p>
+          <quote rend="quotation" style="txt_Citation">Les Gueux, les Gueux </quote>
+          <quote rend="quotation" style="txt_Citation">Sont des gens heureux, </quote>
+          <p style="txt_Normal">essayez plutôt de fredonner ce couplet en recherchant l’air ; — c’est comme si ce riche industriel qui vient de mourir — le traitiez-vous d’épicier, celui-là ? — s’était mis à gambader, un soir de réception, dans les salons de l’avenue Van Dyck et à murmurer :</p>
+          <quote rend="quotation" style="txt_Citation">Ils vivent entre eux </quote>
+          <quote rend="quotation" style="txt_Citation">Vivent les gueux. </quote>
+          <p style="txt_Normal">On aurait été tenté de le reconduire à Charenton plutôt qu’à Noisiel ; il en est de même de vous, qui êtes aujourd’hui un élégant et un homme d’esprit, gardez vos petites histoires pour le dessert, pour l’intimité.</p>
+          <p style="txt_Normal">Dans ces danses macabres au sommet du quartier latin ou autour de la butte Montmartre, il faisait soif quelquefois et l'on aurait sauté moins haut si, dans le gousset de Maurice B., on n’avait pas entendu le joyeux carillon des louis d’or. — Maurice B. était le caissier de ces noces tziganes, à preuve l'aventure de ce pauvre Raoul P. qui perdit pendant trois jours son camarade et s’écria le troisième soir, sur l’invitation d’un ami : Mais, s. n. d. D. depuis trois jours qu’on m’offre des mazagrans, je n'ai pas pris autre chose.</p>
+          <p style="txt_Normal">Raoul P. est devenu plus heureux, Richepin a payé ses dettes et Maurice B. est à présent un aimable poète et un littérateur à la hauteur de <hi style="typo_Italique" rend="italic">ceux qui ont le sac</hi>.</p>
+          <p style="txt_Normal">La bohème ne peut plus exister par la force des choses ; — on <hi style="typo_Italique" rend="italic">n’arrive plus à Paris en sabots</hi> avec la ferme volonté de réussir pour toute monnaie et protection. Le mastroquet qui fait crédit disparaît peu à peu de la circulation : le père Laveur est mort, là-bas au Boul’ Mich’ et la Grand’ Pinte, ce cabaret capitonné de peluche fait payer aux consommateurs ses meubles ancien modèle. Et puis tout se paye, surtout les dettes de restaurant, exemple la créance de Dinochau, rachetée par <hi style="typo_Italique" rend="italic">feu</hi> M. de Villemessant qui, à l’instauré d'un huissier, réclama aux littérateurs leurs déjeuners à la fourchette avec additions semblables.</p>
+          <p style="txt_Normal">La bohème est une belle chose qui a conduit M. Murger à la maison Dubois, J. Vallès au conseil de guerre et Jean Richepin... au <hi style="typo_Italique" rend="italic">Gil Blas</hi>. la bohème d’aujourd’hui n’a pas vingt ans, elle en a cinquante, elle n’est plus drôle et n’a plus besoin de chanson, on croirait au chant du cygne.</p>
+          <p style="txt_Normal">Un peu moins de bière et d’absinthe aurait pu faire quelques-uns de ces ratés des gens célèbres comme bien d’autres, ils le savent d'ailleurs et ne m’en voudront pas de le dire, ceux-là dont Alphonse Daudet a parlé cyniquement : — Pour eux <hi style="typo_Italique" rend="italic">la vie n’est pas un roman</hi> ; en effet, c’est une équation du second degré dont l’inconnue est le beefsteak de demain ; cela peut se résoudre, heureusement !</p>
+          <p style="txt_Normal">Quant aux <hi style="typo_Italique" rend="italic">bébés</hi> de la littérature et des arts, le jardin de la vie où ils promènent leurs vingt-deux ans, est planté d’arbres de science qui ont des racines grecques. Les Normaliens sont logés, nourris, puis placés, et les élèves du Conservatoire répètent leur rôle devant l’armoire à glace de leur maman, — armoire à trois battants avec glace biseautée</p>
+          <p style="txt_Normal">Il serait également impossible aux peintres et aux étudiants d’entreprendre sans ressources l’école de Droit ou l’école des Beaux-Arts,</p>
+          <p style="txt_Normal">Enfin M. Richepin, délaissez le fauteuil de conférencier, abandonnez-le encore aux vénérables antiques ; — quand vous lisez au public un livre qui a cinq ans de date et qu’il connaît par cœur — à votre grande gloire, on est tenté de dire : ça, c’est de la réclame.</p>
+          <p style="txt_Normal">ANDRÉ MONSELET</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

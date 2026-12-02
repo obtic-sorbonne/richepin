@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1878</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1878-03-09</term>
+        <term type="title">Lettres parisiennes de M. Emile Zola</term>
+        <term type="author">Arvède Barine</term>
+        <term type="publisher">La Revue politique et littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Arvède Barine, « Lettres parisiennes de
+                            M. Emile Zola », <hi style="typo_Italique" rend="italic">La Revue
+                            politique et littéraire</hi>, 9 mars 1878, p. 849-853.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">{852}</p>
+          <p style="txt_Normal">A la suite de M. Coppée et dans la même direction, M.
+                            Zola place deux des derniers venus parmi les jeunes poêtes, M. Maurice
+                            Bouchor, qu’il met en garde contre sa trop grande facilité, et M. Jean
+                            Richepin, qui lui inspire les curieuses réflexions qu’on va lire sur
+                            l’emploi de l'argot et les expressions brutales :</p>
+          <p style="txt_Normal">« Le livre (de M. Richepin), <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi>, est au fond
+                            très-remarquable. Richepin s’y montre réaliste déterminé, ne reculant
+                            pas devant les mots crus et appelant les choses laides par leur nom.
+                            Quelques pièces sont même écrites, par places, en argot. Je dois dire
+                            que ce sont celles qui me plaisent le moins. Il me semble que Richepin
+                            se donne trop de peine pour être peuple.</p>
+          <p style="txt_Normal">« Pour peindre le peuple, il faut avant tout de la
+                            bonhomie. Il est trop clair que chez Richepin les détails grossiers ne
+                            découlent pas du fond même du sujet ; ils sont introduits pour l’effet.</p>
+          <p style="txt_Normal">« Là est le danger pour l’école réaliste. Dans le
+                            mouvement naturaliste qui est en train de s’accomplir, on prend souvent
+                            la grossièreté pour la vérité. Une note criarde n’est pas toujours une
+                            note juste. Au contraire, pour peindre nos classes inférieures, il faut
+                            beaucoup de mesure et d’harmonie. C’est pourquoi Richepin, qui se donne
+                            pour un réaliste, me fait plutôt l'effet d’un romantique. Ses « gueux »
+                            appartiennent à Callot plus qu’à la vie contemporaine... Je voudrais lui
+                            voir plus de souci de la vérité. »</p>
+          <p style="txt_Normal">On sait à présent à quoi s’en tenir sur ce que M. Zola
+                            ne veut pas. Ce qui suit explique non moins clairement ce qu’il {853}
+                            veut et ce qu’il attend avec confiance, en dépit des quelques phrases
+                            pessimistes que nous avons relevées au début :</p>
+          <p style="txt_Normal">« La vie réelle commence visiblement à fournir aux
+                            poètes une nouvelle poésie, C’est une grande faute de penser que poésie
+                            signifie mensonge. Je suis convaincu qu’il surgira un mute qui extraira
+                            du milieu contemporain une large formule poétique. Une blanchisseuse sur
+                            son radeau ; un jardin public rempli de promeneurs ; un forgeron, là où
+                            résonne le bruit du marteau ; le départ d’un train de chemin de fer, et
+                            jusqu’à un marché, avec ses marchandes et ses revendeuses à la toilette,
+                            — tout ce qui vit, tout ce qui nous entoure peut devenir un sujet de
+                            poésie. Pour accomplir cette transformation, il suffira qu’un poête de
+                            génie invente une nouvelle langue poétique. La forme paraît être
+                            l’obstacle à surmonter. Actuellement, on ne s’est pas encore décidé à
+                            employer certains mots. Coppée est trop timide, et Richepin trop hardi.
+                            Quand l’instrument sera trouvé, la poésie réaliste triomphera. »</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

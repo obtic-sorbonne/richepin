@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1881</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1881-02-24</term>
+        <term type="title">Soirée parisienne – Conférence de Jean Richepin</term>
+        <term type="author">Scipion</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Scipion, « Soirée parisienne – Conférence de Jean Richepin », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 24 février 1881, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Notre excellent ami Richepin doit être bien fier et bien heureux du beau succès qu'il a remporté hier soir, et, en constatant ce succès, je n'entends pas parler seulement des vigoureux applaudissements qui l'ont interrompu à plusieurs reprises, mais encore, mais surtout, de l'affluence du public qui s'était empressé d'accourir à l'annonce d'une conférence faite sur la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> par l'auteur lui-même. </p>
+          <p style="txt_Normal">Et quel public ! des artistes ! des lettrés ! des mondains et des mondaines ! Oui, mesdames, des mondaines, et vous étonnerai-je beaucoup en vous disant qu'au premier rang j'ai vu la baronne de Poilly donner souvent le signal des applaudissements ?</p>
+          <p style="txt_Normal">Richepin ne débutait pas comme conférencier : il a déjà fait une conférence il y a quatre ans environ et sur cette même <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Mais quatre ans c'est déjà si éloigné de nous et, puis, comme il l'a dit avec tant de talent dans sa chronique de <hi style="typo_Italique" rend="italic">Gil Blas</hi> d'hier matin, à cette époque il n'avait pas encore passé par la correctionnelle, et il n'était point indigne. </p>
+          <p style="txt_Normal">Aussi il s'excuse de se présenter flétri, déshonoré, et il raconte avec une bonhomie charmante les odyssées, de cette poursuite légendaire. La première édition du livre est enlevée en trois semaines ; l'éditeur et l'auteur sont enchantés quelques bruits mauvais circulent bien dans l'air, des journaux attaquent l'œuvre ; d'autres la défendent, mais un article dénonciateur du <hi style="typo_Italique" rend="italic">Charivari </hi>fait tout éclater, et Richepin reçoit un petit carré de papier l'invitant à se présenter devant un juge d'instruction.</p>
+          <p style="txt_Normal">« Je ne me souviens plus du nom de ce magistrat, dit-il avec simplicité ; je me trouve bien à l'aise vis-à-vis de lui et je puis en toute liberté raconter certains détails de l'interrogatoire qu'il me fit subir.</p>
+          <p style="txt_Normal">Personne plus que moi ne vénère la magistrature, continue-t-il, mais ce jugé d'instruction prenait vraiment trop son métier à cœur, et, habitué à exercer son talent contre des criminels qui se déclaraient innocents, il ne comprenait pas que j'osasse me déclarer l'auteur de mon livre ; aussi essaye-t-il de m'entortiller par des questions insidieuses de ce genre :</p>
+          <p style="txt_Normal">– Votre âge </p>
+          <p style="txt_Normal">– Je suis né en 1849. </p>
+          <p style="txt_Normal">– Pardon, reprit-il, vous ne répondez pas à ma question je vous demande quel âge vous avez ?</p>
+          <p style="txt_Normal">– Vingt-sept ans (la scène se passait en 1876).</p>
+          <p style="txt_Normal">– Bien ; maintenant dites-moi en quelle année vous êtes né.</p>
+          <p style="txt_Normal">– 1849.</p>
+          <p style="txt_Normal">– Comment s'appelait monsieur votre père.</p>
+          <p style="txt_Normal">– M. Richepin.</p>
+          <p style="txt_Normal">– Et madame votre mère,</p>
+          <p style="txt_Normal">– Madame Richepin. </p>
+          <p style="txt_Normal">– Je sais, dit le magistrat, que madame votre mère se nomme Mme Richepin, mais son nom de demoiselle ?</p>
+          <p style="txt_Normal">– Mon Dieu, monsieur, répond le poète, n'ayant pas eu l'honneur de connaître ma mère lorsqu'elle était demoiselle, je ne me souviens plus de son nom.</p>
+          <p style="txt_Normal">Bien persuadé que l'affaire ne peut avoir de suite, Richepin s'en va à Guernesey, lorsqu'il reçoit une dépêche l'invitant à comparaître le samedi suivant. Il arrive à Paris le matin même du jour où il est cité ; il se présente devant trois juges qui viennent de condamner des ivrognes, des filous, des gens du troisième sexe. On l'interroge dix minutes ; son avocat prend la parole, le défend comme un repris de justice ; les juges se font <hi style="typo_Italique" rend="italic">miam</hi>, <hi style="typo_Italique" rend="italic">miam</hi>, <hi style="typo_Italique" rend="italic">miam</hi>, à l'oreille, et le président lit un jugement de six pages, le condamnant à trente jours de prison et cinq cents francs d'amende.</p>
+          <p style="txt_Normal">Il faut voir Richepin racontant toute cette scène avec gestes, imitant son défenseur ; c'est d'un comique inouï.</p>
+          <p style="txt_Normal">J'ai insisté beaucoup sur cette partie de la conférence, car elle est inconnue ; la seconde partie a été consacrée à la lecture de la préface qui accompagne la nouvelle édition de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et à la récitation de quelques places de poésie. </p>
+          <p style="txt_Normal">Mes lecteurs en achetant le volume pourront s'en rendre compte. Ils n'entendront pas ! l'auteur disant de sa belle voix chaude, bien pleine, accompagnant chaque mot d'un geste gracieux et explicatif ; mais ils comprendront tout de même, en lisant l'œuvre, ce que cela doit être lorsque Richepin interprète lui-même ses vers.</p>
+          <p style="txt_Normal">Scipion.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

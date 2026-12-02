@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1881</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1881-10-21</term>
+        <term type="title">André Gill</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Presse</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « André Gill », <hi style="typo_Italique" rend="italic">La Presse</hi>, 21 octobre 1881, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Gill a quitté hier l'hospice d'Evère, où sa femme et Jules Vallès sont allés le chercher. Tous trois sont partis à une heure pour Paris.</p>
+          <p style="txt_Normal">Le malheureux a été relativement calme pendant son séjour dans la maison. C'est dans la nuit de samedi à dimanche qu'il avait été enfermé à l'<hi style="typo_Italique" rend="italic">Amigo</hi> de Bruxelles, puis conduit par la police à Evère. Il était sans argent et avait pris une voiture après avoir longtemps erré dans la campagne.</p>
+          <p style="txt_Normal">Il est arrivé à Paris dans un état assez satisfaisant. Le soir, il s'est assis à la terrasse d'un café du boulevard, en compagnie de quelques amis, avec lesquels il s'est entretenu sans que sa conversation trahît aucun dérangement d'esprit.</p>
+          <p style="txt_Normal">Il voulait assister à la représentation des Nouveautés et l'on a eu beaucoup de peine à l'en empêcher.</p>
+          <p style="txt_Normal">D'après le diagnostic des médecins, Gill serait atteint d'une paralysie progressive du cerveau. On craint qu'il ne soit incurable.</p>
+          <p style="txt_Normal">Nous avons dit que pendant son voyage à Bruxelles, il avait écrit un sonnet sur le champ de bataille de Waterloo. Voici cette pièce de vers :</p>
+          <quote rend="quotation" style="txt_Citation">Ce n'est plus aujourd'hui qu'une très morne plaine,</quote>
+          <quote rend="quotation" style="txt_Citation">Où le rare passant, d'histoire halluciné,</quote>
+          <quote rend="quotation" style="txt_Citation">Trouvant la terre grasse et gluante, étonne,</quote>
+          <quote rend="quotation" style="txt_Citation">S'imagine enfoncer dans de la chair humaine.</quote>
+          <quote rend="quotation" style="txt_Citation">Des corbeaux, des champs ras. Un guide suranné</quote>
+          <quote rend="quotation" style="txt_Citation">Qui vous parle de Thiers et de Hugo, qui trame</quote>
+          <quote rend="quotation" style="txt_Citation">Un bâton, de cent sous pour l'Anglais, mais donné</quote>
+          <quote rend="quotation" style="txt_Citation">Pour dix à nous, Français, qui n'eûmes pas déveine.</quote>
+          <quote rend="quotation" style="txt_Citation">Un lion bête. Au loin, une ferme où picore</quote>
+          <quote rend="quotation" style="txt_Citation">Une poule. Du vent, des pas, peut-être encore</quote>
+          <quote rend="quotation" style="txt_Citation">Le musée où l'on voit, sous un casque fendu,</quote>
+          <quote rend="quotation" style="txt_Citation">Rire les dents d'un mort broyé dans la tourmente.</quote>
+          <quote rend="quotation" style="txt_Citation">Par trois fois j'ai crié, d'une voix éclatante :</quote>
+          <quote rend="quotation" style="txt_Citation">Napoléon ! L'écho ne m'a pas répondu,</quote>
+          <p style="txt_Normal">Nous avons dit que le poète-caricaturiste était atteint de la folie des grandeurs. Le malheureux ne songeait qu'à une chose : être riche.</p>
+          <p style="txt_Normal">De son véritable nom, Gill s'appelle Gosset de Guines. Son atelier, où se réunissaient autant de littérateurs que de peintres Richepin, Vallès, Bouchor, Valabrëgue, d'Hervitly, Nadar, Mahalin, Paul Arène, est situé boulevard Denfert-Rochereau.</p>
+          <p style="txt_Normal">Gill vivait là, depuis quelque temps, assez retiré, avec sa femme et son enfant. Le pauvre petit mourut récemment et ce fut encore un grand chagrin qui vint s'ajouter aux déceptions éprouvées par le malheureux caricaturiste.</p>
+          <p style="txt_Normal">Un de nos confrères se demande s'il n'y aurait pas un peu de contagion dans sa folie.</p>
+          <p style="txt_Normal">Dans les premières années de sa vie , Gill a fréquenté des hommes de son âge qui, presque tous, ont été touchés avant lui par cette terrible folie des grandeurs.</p>
+          <p style="txt_Normal">Il a eu pour ami d'abord Charles Baudelaire, l'auteur des <hi style="typo_Italique" rend="italic">Fleurs du Mal</hi>, qui perdit, lui aussi, la raison pendant un voyage en Belgique.</p>
+          <p style="txt_Normal">Il a vécu dans l'intimité de Charles Bataille, lequel fut frappé de démence en 1868, parce qu'on ne l'avait pas décoré.</p>
+          <p style="txt_Normal">Il a enfin travaillé pendant quatre ans de suite avec Auguste Polo, le fondateur de la <hi style="typo_Italique" rend="italic">Lune</hi>, mort pendant le siège de Paris à la suite d'une attaque de satyriasis et d'un désir immodéré de faire une grande fortune.</p>
+          <p style="txt_Normal">Gill n'aurait-il pas, en effet, ressenti quelque chose de ces fréquentations ?</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

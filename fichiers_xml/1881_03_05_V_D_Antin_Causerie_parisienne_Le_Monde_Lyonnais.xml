@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1881</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1881-03-05</term>
+        <term type="title">Causerie parisienne</term>
+        <term type="author">V. D’Antin</term>
+        <term type="publisher">Le Monde Lyonnais</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">V. D’Antin, « Causerie parisienne », <hi style="typo_Italique" rend="italic">Le Monde Lyonnais</hi>, 5 mars 1881, p. 210</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Fonds Yves Jacq.</p>
+          <p style="txt_Normal">[…] </p>
+          <p style="txt_Normal">Après ces ovations, vous entretiendrai-je d’une nouveauté ?</p>
+          <p style="txt_Normal">Nouveauté, je me trompe, reprise d’une œuvre consacrée, il y a cinq ans, par un succès de tapage.</p>
+          <p style="txt_Normal">Pas ordinaire, cette <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, qui valut à M. Jean Richepin une cabine peu confortable à Sainte-Pélagie. La note bohême, la note misérable y sonnait d’or : après les fantaisies de Murger, les âpretés de Vallès.</p>
+          <p style="txt_Normal">M. Maurice Dreyfous édite de nouveau ce curieux volume. Édition pimentée d’une préface. Bien mieux, le poète endosse le frac du conférencier, et devant un public bien nourri, il explique, sans l’atténuer, son péché. Je m’attendais à voir comparaître un monsieur amer, hirsute. Pas du tout. Une barbe peignée descend de joues fraîches. Sur une tête douce la chevelure s’ébouriffe avec un désordre voulu. Sous un elbeuf solide le plastron bombe, piqué de trois boutons riches. Une pierre miroite à un doigt sorti du lavabo. L’œil est clair : la diction caressante, parisienne…</p>
+          <p style="txt_Normal">Ah çà ! aurions-nous affaire à un simple farceur ? Tout beau ! Bourgeois irascibles ! Les énormités amputées par Anastasie, littérature, littérature pure. En aucun temps M. Richepin n’a demandé un asile aux <hi style="typo_Italique" rend="italic">workhouses</hi> de ses modèles ; le haillon ne pendit jamais à sa charpente robuste, mesurée par un Dusautoy quelconque. Le gentleman ramasse de la poésie sur le talus d’un trottoir, sur le bord d’un chemin. Qu’importe, si le diamant est serti, si le couplet est ému ! Chanter les misérables, c’est encore leur faire l’aumône.</p>
+          <p style="txt_Normal">Nous sommes avec M. Richepin lorsque, au nom de l’art vrai, il revendique le droit de tout dire. Que la police balaye la vitrine et le kiosque des ordures pornographiques, le travail est bon ; on ne dépose que des fleurs sur le socle du Beau. Mais que le peintre consciencieux ait ses franchises. Qu’on ne traîne plus en prison une muse dont Rabelais fut le parrain. Oui, le péplum se dérange parfois, mais la chair est sainte autant que savoureuse. Si le Lubin ne l’asperge pas, si un rire quelque peu hardi sort de ses lèvres empourprées, au moins cette chair condamne par sa virginité nos corruptions faisandées.</p>
+          <p style="txt_Normal">Voilà ce que notre Gaulois démontre dans une préface bien lue. Ajoutons : si l’art et la morale sont distincts, l’art n’est haut, l’art n’est prestigieux que lorsque la morale, la grande, celle qui vit d’amour et de pudeur, jette un reflet sur son manteau.</p>
+          <p style="txt_Normal">V. D’Antin</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

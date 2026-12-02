@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1879</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1879-03-14</term>
+        <term type="title">Livres</term>
+        <term type="author">Fabrice W. « Livres »</term>
+        <term type="publisher">La République française</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Fabrice W. « Livres », <hi style="typo_Italique" rend="italic">La République française</hi>, 14 mars 1879, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Madame André, </hi>par Jean Richepin, troisième édition, 1 vol. in-18, Dreyfous.</p>
+          <p style="txt_Normal">Quand parurent les premières poésies de M. Richepin, qui ont eu le succès bruyant qu’on se rappelle, il était assez aisé aux connaisseurs de juger qu’il y avait deux parts à faire dans ce succès : celle produite par la surprise des expressions crues dont le lecteur se scandalisait et dont, à tort ou à raison, la dignité publique s’était alarmée, et celle qui revenait au talent de l’auteur, à la souplesse, à l’originalité de sa langue poétique. Personnellement nous pensions que cette dernière était suffisante pour donner tout le succès auquel un livre de vers puisse prétendre ; nous nous disions que l’auteur avait été trop modeste devers lui-même en croyant nécessaire d’attacher à son livre ces banderoles rouge vif pour irriter le public, ce taureau indolent. </p>
+          <p style="txt_Normal">Nous avons fait à peu près la même réflexion en lisant <hi style="typo_Italique" rend="italic">Madame André</hi> qui est, en prose, un début presque aussi remarquable que <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi> en fut un en vers. Un vétéran du roman n’eût certainement pas plus exactement analysé les lassitudes, les bonheurs calmes ou les phases tourmentées de cette passion du poëte Lucien Ferdolle pour une femme de quatorze ans plus âgée que lui. Dire cette différence d’âge, c’est indiquer toutes les difficultés, tous les écueils du sujet. L’auteur, en les surmontant, a fait preuve d’une précocité rare dans l’art de présenter les faits psychologiques avec adresse, clarté et sang-froid. Nous appuyons sur ces derniers mots, malgré les quelques pages ultra-violentes semées dans le récit, et où l’auteur semble emporté par un fougueux délire, tandis que le choix curieux des mots, le recherché des images prouvent un écrivain qui se possède, un lyrique qui se surveille avec soin. Mettons au nombre de ces pages rutilantes celles où il peint les rêves de convoitise voluptueuse de Lucien, ivre devant une table de baccarat, et encore celles où le poëte, après un succès littéraire, se livre à une orgie d’amour effréné. La tonalité de ces morceaux diffère de la tonalité générale du livre. Un, surtout, fait l’effet d’une grande cavatine païenne dans un oratorio. Nous ne faisons pas fi de ces morceaux-là ; ils ont de l’éclat, du mouvement ; ils sont de l’art. Ce qui nous les gâte seulement, c’est la pensée que l’auteur ait pu les croire nécessaires, malgré leur disparate, au succès de son roman. Eh ! non, la nature complexe de votre poëte étant bien établie, quelques lignes suffisaient pour nous traduire ses impressions, ses emportements en telles circonstances physiques et morales. </p>
+          <p style="txt_Normal">Nous regrettons le dénouement ; il met en relief la belle figure de Mme André, mais il est trop cruel pour Lucien. Le jeune homme, malgré tout, nous intéresse plus que la femme. Si ses romans ne sont pas de lui, ses aspirations nobles, son amour de la gloire, son aversion pour le bas métier en littérature, son admiration, sa reconnaissance pour sa maîtresse sont bien de lui : ses retours vers celle qui lui fait une réputation et un nom sans réclamer d’autre prix de sa peine que l’amour, sont accompagnés d’élans qui le rendent on ne peut plus sympathique. Comment, par le fait de vulgaires égoïstes, peut-il un seul instant être entraîné à trahir Madame André ? Comment, ayant vécu de l’âme et de la pensée de cette belle passionnée, peut-il, quand elle n’est plus, vivre de la vulgaire affection de cette poupée bourgeoise à la dot volumineuse, qu’il a consenti à épouser ?</p>
+          <p style="txt_Normal">Les personnages secondaires du roman, Nargaud, le <hi style="typo_Italique" rend="italic">paroxiste</hi>, Pérignat et Denuizet, les confrères hostiles, Fresson, le prudhomme jeune, l’égoïste féroce, sont pris sur nature. M. Richepin connaît déjà à fond l’art de meubler les second et troisième plans.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

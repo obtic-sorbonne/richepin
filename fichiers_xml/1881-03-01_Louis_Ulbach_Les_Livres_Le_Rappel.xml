@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1881</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1881-03-01</term>
+          <term type="title">Les Livres</term>
+          <term type="author">Louis Ulbach</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Rappel</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Louis Ulbach, « Les Livres », <hi style="typo_Italique" rend="italic">Le Rappel</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mars 1881, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">M. Jean Richepin est un vrai poète, en prose autant qu'en vers ; ce qui est la démonstration la meilleure du sentiment poétique ; ce qui prouve que celui-ci n'est pas une illusion musicale produite par la rime.</p>
+          <p style="txt_Normal">La <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, dont l'auteur nous donne une édition revue, augmentée, définitive, a eu des malheurs jadis en police correctionnelle, et, provisoirement, jusqu'à ce qu'une amnistie permette à un bon poète d'exercer ses droits de bon citoyen, M. Richepin est exclu de la République. Il y rentrera bientôt, je l'espère.</p>
+          <p style="txt_Normal">En attendant, son <hi style="typo_Italique" rend="italic">Super flumina Babylonis</hi> ne manque pas d'ironie, et il se console gaiment dans une préface qui le venge.</p>
+          <p style="txt_Normal">Je n'ai pas besoin de prévenir que les attentats condamnés sont soigneusement absents de ce joli volume. Il n’outrage plus que la routine et le lieu commun.</p>
+          <p style="txt_Normal">Pour être absolument sincère, j'avouerai qu'un peu plus de lieu commun me plairait dans ce recueil.</p>
+          <p style="txt_Normal">J'entends par là que les poètes ont surtout à prouver qu'ils savent comprendre, traduire, faire comprendre et faire aimer ces banalités inépuisables et sublimes, la nature, l'amour, la famille, la patrie. Ils n'ont pas tant à se défendre des idées générales, qu'à les agrandir et à les élever, et c'est surtout quand ils chantent le peuple, qu'ils doivent tenir un beau langage, un peu convenu, mais au moins universel. Le secret de la poésie, c'est le don d'émouvoir, beaucoup plus que celui d'étonner.</p>
+          <p style="txt_Normal">M. Richepin a voulu faire à la fois une œuvre de chercheur, d'observateur précis, de savant en argot, de peintre naïf et pourtant de poète délicat. J'aimerais mieux la séparation absolue des tableaux.</p>
+          <p style="txt_Normal">Ce mélange de tons qui se heurtent harasse l’attention.</p>
+          <p style="txt_Normal">Ces réserves faites contre le grotesque qui violente la rêverie, je me rends au talent du poète.</p>
+          <p style="txt_Normal">Dans la partie du livre intitulée les <hi style="typo_Italique" rend="italic">Gueux des champs</hi>, combien de croquis fins, habiles dans leur finesse qui paraît ingénue ! Dans les <hi style="typo_Italique" rend="italic">Gueux de Paris</hi>, combien de caricatures presque tragiques comme celles de Daumier ! et dans <hi style="typo_Italique" rend="italic">Nous autres gueux</hi>, combien de couplets d'âpre amertume, de désespoir éloquent ? J'aime, entre toutes, dans la première partie, une petite pièce de seize vers, qui me paraît excellente de sentiment, parfaite de forme et qui me servira de moralité finale. C'est la Flûte :</p>
+          <quote rend="quotation" style="txt_Citation">Je n'étais qu'une plante inutile, un roseau.</quote>
+          <quote rend="quotation" style="txt_Citation">Aussi je végétais, si frêle qu'un oiseau En se posant sur moi pouvait briser ma vie.</quote>
+          <quote rend="quotation" style="txt_Citation">Maintenant, je suis flûte et l'on me porte envie.</quote>
+          <quote rend="quotation" style="txt_Citation">Car un vieux vagabond, voyant que je pleurais,</quote>
+          <quote rend="quotation" style="txt_Citation">Un matin, en passant, m'arracha du marais,</quote>
+          <quote rend="quotation" style="txt_Citation">De mon cœur, qu'il vida, fit un tuyau sonore,</quote>
+          <quote rend="quotation" style="txt_Citation">Le mit sécher un an, puis le perçant encore,</quote>
+          <quote rend="quotation" style="txt_Citation">Il y fixa la gamme avec huit trous égaux ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et depuis, quand sa lèvre, aux souffles musicaux, </quote>
+          <quote rend="quotation" style="txt_Citation">Eveille les chansons au creux de mon silence,</quote>
+          <quote rend="quotation" style="txt_Citation">Je tressaille, je vibre, et la note s'élance ;</quote>
+          <quote rend="quotation" style="txt_Citation">Le chapelet des sons va s'égrenant dans l'air ;</quote>
+          <quote rend="quotation" style="txt_Citation">On dirait le babil d'une source au flot clair ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et dans ce flot chantant qu'un vague écho répète </quote>
+          <quote rend="quotation" style="txt_Citation">Je sais noyer le cœur de l'homme et de la bête.</quote>
+          <p style="txt_Normal">Comme le poète a raison ! Comme le roseau dit vrai ! Au lieu des bruits inutiles qu'on recueille, en se laissant vivre sur ses racines, au lieu de répéter seulement le secret du barbier du roi Midas, en se balançant sur soi-même, ne vaut-il pas mieux cent fois, se laisser percer le cœur, brûler sa moelle pour servir aux bruits sonores, aux frémissements de l'inspiration ; pour chanter l'hymne qui appelle à la lutte, la mélodie qui console des défaites, pour jeter à tous les échos le secret de la vie universelle ?</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

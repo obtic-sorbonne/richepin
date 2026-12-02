@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1879</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1879-04-20</term>
+        <term type="title">Les Poètes contemporains</term>
+        <term type="author">Emile Zola</term>
+        <term type="publisher">Le Voltaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Emile Zola, « Les Poètes contemporains », <hi style="typo_Italique" rend="italic">Le Voltaire</hi>, 20 Avril 1879, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Certes, je n'en reconnais pas moins le grand talent de M. Richepin. Son recueil est très curieux et rendra le service d'habituer le public aux audaces. Jusqu'à ce jour, on n'a point fait de tentative plus risquée. Le poète est très jeune, et il a tout le temps de comprendre que, lorsqu'on a l'amour du monde moderne, il faut avoir la patience de l'étudier avant de le peindre. En tout cas, nous voilà bien loin des Parnassiens. C'est évidemment une nouvelle évolution poétique qui commence.</p>
+          <p style="txt_Normal">D'ailleurs, certains symptômes ne sauraient mentir. M. Maurice Bouchor et M. Jean Richepin se connaissent et font bande à part ; je pourrais encore nommer M. Paul Bourget, un de leurs compagnons, qui vient de terminer un grand poème moderne. Il y a donc là un groupe en formation. Mais ce n'est point tout. D'autres poètes poussent isolément. En parcourant les rares journaux littéraires qui publient des vers, je lis parfois des pièces très caractéristiques, annonçant une tendance naturaliste chez beaucoup de débutants. C'est ainsi que je parlerai du poème d'un jeune homme, M. Guy de Maupassant. Ce poème, intitulé : <hi style="typo_Italique" rend="italic">Au bord de l'eau</hi>, est simplement l'histoire des amours d'une blanchisseuse, rencontrée un soir par un jeune homme, et qui épuise son amant sous ses baisers. La donnée est un peu risquée, mais j'ai rarement vu un tableau plus magistral et d'une vérité plus vraie.</p>
+          <p style="txt_Normal">Qui ne comprend que la réalité apporte aux poètes une poésie nouvelle ? Un poète naîtra qui dégagera du milieu moderne une formule poétique d'une très grande largeur. Une blanchisseuse se rendant au lavoir, un jardin public empli de promeneurs, une forge retentissant du bruit des marteaux, un départ en chemin de fer, un marché même avec la vie grouillante des vendeuses, tout ce qui vit, tout ce qui nous entoure, peut être porté dans les vers et y prendre un charme très grand. Pour accomplir cette évolution, il suffit qu'un poète de génie invente la nouvelle langue poétique. L'obstacle est la forme à trouver. Aujourd'hui, on n'ose pas encore risquer certains sujets. M. Coppée reste timide, et M. Richepin est trop hardi. C'est une harmonie à régler.</p>
+          <p style="txt_Normal"/>
+          <p style="txt_Normal">VI</p>
+          <p style="txt_Normal">On peut prévoir déjà quelle sera ma conclusion. Mais, avant de la donner, il me reste à parler de deux poètes qu'il ne m'a pas été permis de faire entrer dans ma classification. Il s'agit de M. Alphonse Daudet et de M. Sully-Prudhomme.</p>
+          <p style="txt_Normal">Tous deux ont grandi à part ; on ne saurait les rattacher à aucun groupe. Je dois ajouter, pour M. Daudet, qu'il ne fait plus de vers depuis longtemps. Il rimait, et d'une façon fort aimable, lorsqu'il courait encore la bohème, dans le printemps de son âge. On sait quelle place il a su se faire depuis cette époque, déjà lointaine. Il a commencé par des contes délicieux ; il a continué par des romans, dans lesquels il a de plus en plus élargi son cadre ; enfin, il en est arrivé à son dernier volume, le Nabab, l'œuvre la plus forte qui soit sortie de sa plume, et qui est une étude parisienne d'une grande largeur. Aujourd'hui, le romancier écrase le poète.</p>
+          <p style="txt_Normal">Mais M. Daudet, je le sais, aime à se rappeler le poète qu'il a été. Sans doute, sa place dans la poésie contemporaine est modeste, et ce n'est pas moi qui me plaindrai de le voir s'enfermer dans la prose. Mais il n'en a pas moins été un poète très fin, très délicat, et il mérite, en somme, qu'on ne l'oublie pas.</p>
+          <p style="txt_Normal">A cette époque, il marchait en pleine fantaisie. L'amour du Paris moderne, des tableaux de la vie contemporaine, ne l'avait pas encore pris tout entier. Il rêvait aux étoiles, buvait de la rosée, se montrait tendre pour les fleurs et les papillons. Tout frais débarqué de la Provence, avec un rayon de soleil dans les yeux, il n'avait certes pas deux idées esthétiques dans la tête. La note attendrie surtout lui plaisait. Il aimait les vers trempés d'une larme et d'un sourire. On n'aurait pas trouvé en lui une seule des poses olympiennes des Parnassiens, pas plus qu'il ne se serait laissé aller aux crudités et aux joyeuses soûleries de MM. Richepin et Bouchor. Il jouait d'une flûte aux sons purs et un peu grêles, qui lui appartenait bien en propre.</p>
+          <p style="txt_Normal">D'ailleurs, il n'a pas écrit plus d'un millier de vers. Il les a tous réunis sous le titre général : les Amoureuses. Même, pour compléter le volume, on a dû ajouter quelques contes en prose. Les titres des pièces diront suffisamment le caractère tout fantaisiste de ce recueil : la Vierge à la crèche, les Bottines, Clairette, le Rouge-gorge, les Aventures d'un papillon et d'une bête à bon Dieu. Mais il y a surtout une pièce qui est célèbre. Je veux parler des Prunes, une suite de triolets que des comédiens ont dits certainement dans tous les salons de Paris. Cette pièce est charmante, et pour connaître M. Daudet poète, il suffit de la lire.</p>
+          <p style="txt_Normal">M. Sully-Prudhomme est d'un tempérament tout opposé. On fait un grand cas de lui, il est regardé comme le poète le plus remarquable que nous ayons eu depuis Baudelaire et M. Leconte de Lisle. Seulement, comme il n'appartient à aucune chapelle littéraire, il n'a point la célébrité qu'il mérite. Ce qui le caractérise surtout, c'est une préoccupation des grands problèmes philosophiques. Plus il va, et plus il avance dans l'abstraction, plus il entre dans les formules métaphysiques. De la poésie il tend à la philosophie.</p>
+          <p style="txt_Normal">Certes, c'est là une marche périlleuse. On sait combien la philosophie s'accommode mal des images, ou plutôt combien elle prête peu aux images. Aussi les vers de M. Sully-Prudhomme, si solides et si forts, deviennent-ils plus nus et de couleur plus sévère, à mesure que la tension de son esprit est plus grande. On lui reproche donc de nuire au magnifique poète qu'il y a en lui. Mais si, en effet, ses derniers vers sentent l'effort, pour arriver à exprimer des idées qui sont à peu près intraduisibles en poésie, il faut ajouter qu'il y a eu un moment d'une maturité splendide dans son talent. Son besoin de précision, son esprit tourné vers les études graves, ont donné à quelques-unes de ses pièces une solidité incomparable, une correction inconnue depuis notre période classique. Personne mieux que lui n'a enfermé une pensée simple et saisissante dans la forme difficile et compliquée d'un sonnet. Il ne cherche pas l'éclat, le lyrisme, l'imprévu des couleurs étranges et des rimes riches ; il lui suffit de mettre son idée dans une lumière éclatante, si bien qu'on ne saurait plus l'oublier. Dans ce genre, son chef-d'œuvre est la pièce intitulée : le Vase brisé. Ce sont des strophes célèbres entre toutes, que chacun sait par cœur, et qui donnent une idée exacte de la manière de M. Sully-Prudhomme.
+                    </p>
+          <p style="txt_Normal">Il est fâcheux, sans doute, que M. Sully-Prudhomme se perde dans des recherches, dans des efforts où il compromet son don de poète. Mais je suis très frappé de l'obsession que produisent en lui les idées philosophiques, et je vois là le travail sourd de l'esprit moderne. Il ne faut point s'y tromper, la poésie aura un jour à compter avec la science ; j'oserai même dire que la grande poésie de ce siècle, c'est la science, avec son épanouissement merveilleux de découvertes, sa conquête de la matière, les ailes qu'elle donne à l'homme pour quintupler son activité. M. Sully-Prudhomme est donc pour moi le poète touché par la science, et qui en meurt. Il s'agite en pleine évolution naturaliste.
+                    </p>
+          <p style="txt_Normal">Ai-je besoin de conclure, maintenant ? J'ai montré le romantisme triomphant. Nous en avons encore pour cent ans, avant de nous débarrasser complètement de cette lèpre, qui s'est attachée à notre littérature et qui a dévoyé notre génie national. Jusqu'à ce jour, ce sont les disciples de Victor Hugo qui tiennent le haut du pavé, les disciples immédiats, tels que Gautier et Baudelaire, MM. de Banville et Leconte de Lisle, et les disciples de deuxième main tels que M. Catulle Mendès et tous les jeunes poètes qui se sont groupés autour de lui. Il est vrai que l'influence de Musset semble vouloir s'étendre aujourd'hui et que M. Bouchor est en train d'opposer un nouveau groupe au groupe parnassien. Il y a là une réaction fatale des poètes passionnistes contre les poètes impassibles. Mais, comme je l'ai dit, ce ne sera qu'une autre forme de la queue romantique. Notre époque continuera à copier 1830. M. Coppée reste malheureusement trop à l'écart du mouvement naturaliste ; son outil poétique paraît trop délicat pour la grosse et lourde besogne qu'il y aurait à faire. D'un autre côté, M. Richepin n'est guère bon qu'à effrayer les bourgeois, avec ses crudités inutiles et ses poèmes modernes violemment éclairés à la Rembrandt. L'homme attendu ne semble pas né.
+                        </p>
+          <p style="txt_Normal">En poésie, aucun véritable créateur ne s'est produit depuis Lamartine, Hugo et Musset. Tous nos poètes, sans exception, vivent sur ces trois ancêtres. On n'a rien inventé en dehors d'eux. Il y a là un fait qu'il faut constater. C'est pourquoi j'imagine que le grand poète de demain devra commencer par faire table rase de toutes les esthétiques qui courent les rues à cette heure. Je crois qu'il sera profondément moderne, qu'il apportera la note naturaliste dans toute son intensité. Il exprimera notre monde, grâce à une langue nouvelle qu'il créera. Et j'espère qu'il ne tardera pas [20. April, S. *2] à venir, car les efforts tentés par les jeunes poètes actuels pour se dégager des formes connues montrent tout le travail sourd qui s'accomplit. Nous voyons là les précurseurs ; peut-être le maître est-il parmi eux, encore ignoré.
+                    </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

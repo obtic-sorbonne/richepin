@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1879</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1879-01-01</term>
+          <term type="title">Bibliographie</term>
+          <term type="author">W.R.</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Panthéon de l’industrie</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">W.R., « Bibliographie », <hi style="typo_Italique" rend="italic">Le Panthéon de l’industrie</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> janvier 1879, p. 192.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq</p>
+          <p style="txt_Normal"><hi style="typo_gras" rend="bold">Les Morts bizarres, </hi>par Jean Richepin. C’est de la plus audacieuse, et elle n’en est pas moins naturelle, à force de talent. M. Richepin est le Zola de la poésie. </p>
+          <p style="txt_Normal">Mais voici de sa prose. Elle n’a rien d’exagéré ni de bizarre, malgré le titre du volume, et n’a pas le cachet de ses vers.</p>
+          <p style="txt_Normal">Le fond seul est excentrique, <hi style="typo_Italique" rend="italic">bizarre</hi>, puisque c’est le mot.</p>
+          <p style="txt_Normal">Chacune de ces petites nouvelles (et il y en a quatorze) renferme une idée, presque toujours une idée fixe, l’idée de mourir d’une manière bizarre.</p>
+          <p style="txt_Normal">Ce volume est un Charenton en miniature renfermant les plus grandes folies du monde. </p>
+          <p style="txt_Normal">Dans <hi style="typo_Italique" rend="italic">Constant Guignard</hi>, c’est un fou de bienfaisance qu’on guillotine innocent ; dans la <hi style="typo_Italique" rend="italic">Uhlane</hi>, une vengeance de guerre ; dans le <hi style="typo_Italique" rend="italic">Disséqué</hi>, un étudiant qui dissèque sa poitrine pour saisir le jeu de la vie ; dans la <hi style="typo_Italique" rend="italic">Paille humide</hi>, un prisonnier qui se suicide en avalant sa couche ; dans le
+                        <hi style="typo_Italique" rend="italic">Chef-d’œuvre du crime</hi>, le plus étrange de tous, un fou de gloire, dans la <hi style="typo_Italique" rend="italic">Machine à métaphysique</hi>, un fou philosophe, etc.
+                    </p>
+          <p style="txt_Normal">Mais le volume est fort amusant à lire, surtout l’histoire touchante des deux saltimbanques dans une <hi style="typo_Italique" rend="italic">Histoire de l’autre monde. </hi></p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

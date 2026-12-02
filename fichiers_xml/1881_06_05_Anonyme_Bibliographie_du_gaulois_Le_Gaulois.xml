@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1881</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1881-06-05</term>
+        <term type="title">Bibliographie du gaulois</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Gaulois</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Bibliographie du gaulois », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 5 juin 1881, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Voici un livre hardi et puissant, et tel que l'on pouvait l'attendre de l'auteur des <hi style="typo_Italique" rend="italic">Caresses</hi> et de la<hi style="typo_Italique" rend="italic"> Chanson des gueux</hi>. Le sujet en est des plus simples et tient facilement en quelques lignes. Une Parisienne surnommée la Glu, si vicieuse et pervertie que Madame Marneffe, auprès d'elle, a l'air d'une petite pensionnaire, vit au Croisic, depuis un mois dans une maison isolée. Un jour, sur la grève, elle fait rencontre de Marie Pierre, un gars trapu, suant l'huile des lubines et des chiens de mer dont il est nourri, et voilà que par caprice elle le prend, et que commence la tragique histoire des amours de cette perverse, au corps de qui logent bien plus de sept démons, avec le gars affolé et possédé. Un tel sujet si extrême et violent convenait parfaitement bien aux qualités maîtresses de M. Richepin, à son style solide à la fois et retentissant, et à cet instinct d'agencement dramatique dont il avait déjà fait preuve dans <hi style="typo_Italique" rend="italic">Madame André</hi>. Cette sorte de Caliban, ce monstre rude et mal léché, obéissant à cette sorcière au nez en éventail, à la tignasse blonde et à falbalas, nous a fait penser, le dirons-nous ? à la <hi style="typo_Italique" rend="italic">Béatrix</hi> de <hi style="typo_Italique" rend="italic">Balzac</hi>, cette autre cruelle Parisienne, et au beau Calixte de Guérande, tremblant et rampant devant elle comme le gars tremble devant la Glu. A coup sûr, M. Richepin n'a pas songé une minute à ce roman du maître, et il n'y eut jamais livres plus dissemblables que Béatrix et que la Glu, quoique nés de la même idée mais pourquoi s'étonner de cela, puisque dans la multitude infinie des feuilles des bois il n'en est pas une de semblable à l'autre ?</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
