@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1889</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1889-05-16</term>
+        <term type="title">Le Flibustier</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Paix</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Le Flibustier », <hi style="typo_Italique" rend="italic">La Paix</hi>, 16 mai 1889, p. 1-2.</head>
+          <p style="txt_Normal">M. Jean Richepin est, de tous les poètes de la jeune génération, celui dont le vers convient le mieux au théâtre. Plénitude, sonorité, relief, ce vers a toutes les qualités indispensables pour franchir la rampe. De plus, il est dramatique, en ce sens que la pensée ou le sentiment s’y condense naturellement en une synthèse expressive. Le jour où M. Richepin mettra ce remarquable instrument au service d’une conception théâtrale habilement déduite, il remportera un succès de premier ordre.</p>
+          <p style="txt_Normal">Ce succès, il l’a presque atteint avec <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, un drame vigoureux où la fougue de son tempérament avait pu prendre une libre carrière. Il en resta plus loin avec <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, un caprice de virtuosité littéraire dont le cadre un peu étroit risquait d’emprisonner sa verve. Il avait plus de chances d’y parvenir avec <hi style="typo_Italique" rend="italic">Le Flibustier</hi>, dont le sujet, par la somme de passion qui semblait devoir y trouver place, paraissait convenir mieux qu’aucun autre à la forme énergique et vibrante de son talent. S’il ne l’a pas absolument et pleinement atteint, cela tient à une raison que nous essaierons de mettre en lumière.</p>
+          <p style="txt_Normal">Sa fable du drame est des plus simples. Dans une maison campée au bord de la mer, vit avec sa bru Marie-Anne et sa petite fille Janik, un vieux marin, Legoëz, fanatique de la mer, où il a passé son existence. De sa famille, jadis nombreuse, c’est tout ce qui lui reste. A moins que son autre petit-fils, Pierre, cousin-germain de Janik, ne revienne d’un voyage pour lequel il est parti depuis bien des années. </p>
+          <p style="txt_Normal">Mais, voilà, Pierre reviendra-t-il ? Sans qu’on s’en ouvre trop au grand-père, on commence à craindre que non. Il y a si longtemps qu’on est sans nouvelles de l’absent !... Justement, tandis que le vieux est dehors, un inconnu survient. C’est un compagnon de Pierre, qui a couru la mer avec lui, sous tous les climats et à travers tous les dangers. Il vient dire que Pierre est mort. La mer l’a pris un jour de bagarre et ne l’a pas rendu ; bien que personne n’ait revu son corps, sa perte est certaine.</p>
+          <p style="txt_Normal">Marie-Anne s’est trouvée seule à recevoir le coup de la fatale nouvelle. A la vue du vieux Legoëz qui rentre, une idée, pieuse autant qu’imprudente, lui traverse l’esprit : épargner au grand-père une émotion qui pourrait le terrasser. Et elle improvise un mensonge dont, malgré lui, le compagnon du défunt se trouve être complice. C’est Pierre qui est revenu ; c’est Pierre qui est là… Le premier choc est paré. Plus tard, à loisir, elle amènera le vieux à connaître la vérité. Le faux Pierre s’en ira, ne reparaîtra plus et le moment viendra où, sans danger, elle pourra avouer sa supercherie.</p>
+          <p style="txt_Normal">Le faux Pierre ne s’en va pas, retenu par l’aïeul, trop heureux d’avoir retrouvé son gars. Janik aussi est trop heureuse, car Pierre était son fiancé. Elle l’aimait {3} sans presque le connaître. Elle l’aime maintenant qu’elle l’a vu. La situation de Jacquemin ­ – c’est le nom du faux Pierre – devient cruelle. Forcé, par pitié pour le vieux de prolonger son erreur, il a le remords de cette affection qu’il vole et, plus encor peut-être, de cette tendresse qui s’égare sur lui. Que faire, pourtant ? Prisonnier de son mensonge, il ne trouve d’autre issue que la franchise d’un brusque aveu. Cet aveu, il le fait à Janik, avec d’autant plus de douleur que, cette enfant, il a appris à l’aimer lui-même. Il va le faire au grand-père lorsque Pierre, le vrai Pierre, sauvé jadis par miracle et bien vivant, reparaît.</p>
+          <p style="txt_Normal">La stupeur qui accueille son arrivée le déconcerte et l’irrite. Qu’y a-t-il là-dessous ? Un mot l’éclaire. Jacquemin est un traître qui a pris sa place. Et, sans avoir le temps de s’expliquer, Jacquemin est chassé par le petit-fils et l’aïeul indignés.</p>
+          <p style="txt_Normal">Il revient, pourtant, vers celle qu’il aime et dont il se sait aimé. Il revient lui dire adieu, tristement, et il s’en va, en brave garçon qu’il est, lorsque Pierre et Legoëz reviennent. Pierre sait tout ; il répare ses torts en tendant la main à son ami. Le vieux sait tout aussi ; mais il garde encore au fond du cœur un reste de rancune. Ce n’est pourtant pas de lui que vient le dernier à-coup, mais de Pierre, surpris par la révélation soudaine de l’amour qui unit Janik et Jacquemin. Peu s’en faut qu’il ne voie là le fait d’une trahison. La raison reprend pourtant ses droits et il renonce à ses droits de fiancé, tandis que le vieux Legoëz, heureux de trouver en Jacquemin un fin matelot, consent d’autant plus volontiers au mariage que Pierre, devenu chercheur d’or en Amérique, a cessé d’être un vrai marin. </p>
+          <p style="txt_Normal">Le principal défaut de cette pièce est que les trois quarts de l’action résultent d’une erreur sans laquelle il n’y aurait ni drame ni comédie ; et ce défaut devient plus sensible encore lorsqu’à plusieurs reprises le mot qui dissiperait cette erreur est attendu, presque nécessaire et n’est pas dit ou n’est prononcé qu’à moitié. Un second défaut est que le drame ou la comédie qui pourrait être le développement de cette action ne se dessine pas avec une entière franchise. Les deux genres sont amalgamés en un mélange parfois décevant.</p>
+          <p style="txt_Normal">C’est ainsi qu’au moment où le vieux Legoëz consent à l’union de Jacquemin et de Janik, on aimerait le voir se décider par des raisons un peu moins superficielles que celle de son goût pour les vrais marins ; ou du moins on est tenté de regretter que ce moyen épisodique et de pure comédie ait pris la place d’un ressort plus sérieux que l’analyse psychologique eût pu fournir.</p>
+          <p style="txt_Normal">Cette réserve faite, nous sommes heureux de pouvoir louer sans restriction la force et la pureté d’une langue excellente et la facture d’un artiste passé maître en l’art de forger le métal sonore du vers.</p>
+          <p style="txt_Normal">M. Got a composé le rôle du vieux Legoëz avec une autorité et un sentiment du pittoresque absolument remarquables. M. Worms, dans le personnage de Jacquemin, arrive à l’émotion par des moyens très sobres. La sobriété n’est pas ce qui manque à M. Laroche ; mais elle se double chez lui d’une sécheresse qui en compromet les effets. Mme Barretta est une Janik très touchante et Mme Pauline Granger tire du rôle effacé et ingrat de Marie-Anne un honorable parti. </p>
+          <p style="txt_Normal">En même temps que <hi style="typo_Italique" rend="italic">Le Flibustier</hi>, la Comédie-Française nous a donné <hi style="typo_Italique" rend="italic">Le Baiser</hi>, un acte de M. Théodore de Banville. C’est une fantaisie dialoguée, où, sous prétexte de s’unir en des noces d’ailleurs aussi platoniques que chimériques, Pierrot et la fée Urzèle débitent les plus invraisemblables et les plus délicieuses sornettes. Mlle Reichemberg et M. Coquelin cadet s’acquittent à merveille de leurs rôles, qui consistent à secouer dans l’azur du caprice les grelots en or pur d’une exquise et chimérique marotte.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

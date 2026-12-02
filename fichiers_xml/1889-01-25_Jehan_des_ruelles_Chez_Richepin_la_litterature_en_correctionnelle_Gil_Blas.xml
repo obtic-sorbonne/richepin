@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1889_6</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">25/01/1889</term>
+          <term type="title">Chez Richepin – la littérature en correctionnelle</term>
+          <term type="author">Jehan des ruelles</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jehan des ruelles, « Chez Richepin – <hi style="typo_SC" rend="small-caps">la littérature en correctionnelle</hi> », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 25 janvier 1889, p. 2-3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Il y a quelques semaines, M. Camille Lemonnier, notre collaborateur, était condamné à mille francs d'amende pour avoir outragé la morale publique dans un article, <hi style="typo_Italique" rend="italic">L’Enfant du Crapaud</hi>.</p>
+          <p style="txt_Normal">Aujourd'hui, c'est notre ami Jules Roques, directeur du Courrier Français, qui vient de voir confirmer en appel un jugement lui infligeant quatre mois de prison.</p>
+          <p style="txt_Normal">Les chroniqueurs ont été sévères pour les magistrats chargés de juger les littérateurs et les artistes : on se souvient de l'indignation avec laquelle la presse protesta, toute entière, contre la condamnation de M. Camille Lemonnier, nous n'avons donc pas à revenir sur cette question déjà traitée.</p>
+          <p style="txt_Normal">Ce que nous voulions, c'est raconter la visite que nous avons faite hier à Richepin, qui, lui aussi, a été jadis condamné à de l'amende et à de la prison pour certains passages de sa <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>.</p>
+          <p style="txt_Normal">Comme nous lui demandions de faire appel à ses souvenirs et de nous dire l'impression qu'il avait conservée de ses démêles avec la justice de son pays, Richepin a bien voulu nous satisfaire, et il nous a dit ce qui suit : </p>
+          <p style="txt_Normal">—Je me souviendrai toute ma vie des trois juges devant lesquels je comparus et du jeune substitut qui occupait le siège du ministère public… celui-ci s'appelait Bloch, je crois, et il eut, dans ce qui lui servit de réquisitoire des aperçus inénarrables.</p>
+          <p style="txt_Normal">« De mème le président était bien bizarre avec sa façon de diriger les débats : il me traitait comme un malfaiteur des plus dangereux, et, à certains moments, le mépris avec lequel il me parlait était accablant. Pensez donc ! j’étais prévenu d'outrages aux mœurs ! Quelle honte pour le digne homme obligé de m'interroger !</p>
+          <p style="txt_Normal">» Il eut, ce président, un mot bien remarquable :</p>
+          <p style="txt_Normal">- Il est bien entendu, me dit-il, qu'il y a préméditation. En écrivant les passages incriminés de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> vous aviez l'intention arrêtée d'offenser la morale publique…</p>
+          <p style="txt_Normal">« Ah ! je faillis lui sauter à la figure à ce juge. Aujourd'hui, je vois les choses avec plus de calme, mais alors, j'étais plus jeune, plus violent, et dame ! Si on ne m'avait retenu, je crois bien qu'il aurait passé un mauvais quart d'heure.</p>
+          <p style="txt_Normal">— Tenez-vous donc tranquille, ne cessait de me répéter Decaux, mon éditeur, qui assis à côté de moi, était poursuivi comme complice… tenez-vous donc tranquille, vous n'aurez que six mois tandis que si vous injuriez le tribunal…</p>
+          <p style="txt_Normal">« Je fus condamné. On m'envoya à la Santé et on voulut m'y interner dans la section des pédérastes, sous prétexte que j'avais outragé les mœurs. J'eus beaucoup de peine à obtenir d'être envoyé à Sainte-Pélagie.</p>
+          <p style="txt_Normal">{3}</p>
+          <p style="txt_Normal">» Voyez-vous ! je ne reconnais pas à un tribunal ordinaire le droit de se prononcer sur les questions d'art ou de littérature. Je reconnais que, parfois, des pénalités sont nécessaires et que, sous le prétexte de respecter les droits de l'écrivain, on ne peut laisser le champ libre aux malheureux qui spéculent sur le goût de certaines gens pour certaines polissonneries ; – mais je prétends que ce sont les hommes de lettres qui doivent être chargés du soin de faire la différence.</p>
+          <p style="txt_Normal">» Et tenez pour certain que, quelles que soient les jalousies, les envies, les inimitiés, les rancunes qui existent dans notre profession, nous serions toujours mieux jugés, avec plus d'équité, plus d’impartialité que par les magistrats ordinaires des tribunaux correctionnels.</p>
+          <p style="txt_Normal">» Et puis ! qu'est-ce que cela veut dire !... On a un casier judiciaire ! Un écrivain, à ses débuts est condamné pour ses écrits. S'il devient célèbre la chose n'a qu'une importance relative...</p>
+          <p style="txt_Normal">Tout le monde connaît les motifs qui lui ont valu les rigueurs judiciaires, mais s'il demeure obscur... oh ! alors il traînera avec lui une condamnation dont les causes seront mal connues.</p>
+          <p style="txt_Normal">Et les gens, ignorants de sa vie, diront volontiers que c'est après avoir été cueilli, certain soir, dans un endroit obscur, qu'il a été condamné pour outrage aux mœurs</p>
+          <p style="txt_Normal">» Avec cela, on est privé de ses droits civiques…</p>
+          <p style="txt_Normal">» Pour moi, cela m'est bien égal…. Mais pourtant supposons que, quelque jour, je sois piqué de la tarentule de la politique ? Impossible d'écrire un article sans qu'un confrère ne réplique : toi, tu n'as pas le droit de parler.</p>
+          <p style="txt_Normal">» Eh ! non, je n'ai pas le droit de parler. C'est ce que je vais répondre à un journal qui m'écrit pour me demander si je crois que l'intérêt et la dignité de la France exigent que l'on vote pour le général Boulanger. Il parait que la question a été posée à d'autres. Mais moi, je ne peux pas donner mon avis, je ne suis pas électeur.</p>
+          <p style="txt_Normal">» Je ne suis pas électeur ! Songez, nous dit Richepin, en souriant, aux difficultés que cela soulèverait si jamais on avait l'idée, en Algérie, mon pays, de me nommer député.</p>
+          <p style="txt_Normal">» Mais, je le répète, cela m'est égal, et la politique m'est indifférente.</p>
+          <p style="txt_Normal">» De même, je ne tiens pas aux honneurs littéraires, et c'est heureux, car il m'est interdit d'entrer à l'Académie.</p>
+          <p style="txt_Normal">Il y a sous la coupole, de vieux messieurs auxquels il est désagréable de s'asseoir à côté d'un homme qui a passé en correctionnelle et qui a un casier judiciaire.</p>
+          <p style="txt_Normal">» On m'a dit que l'an dernier il avait été question de me donner la croix.</p>
+          <p style="txt_Normal">J'ignore si cela est exact, mais, dans tous les cas, il est très admissible que ma condamnation ait été un empêchement.</p>
+          <p style="txt_Normal">–Vous pouvez être réhabilité.</p>
+          <p style="txt_Normal">– Je n'y consentirais que si la justice, reconnaissant qu'il y a eu maldonne, m'autorisait à réintégrer dans la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> les passages qui en ont été enlevés à la suite de ma condamnation. Mais croyez-vous que jamais la justice confesse son erreur ?</p>
+          <p style="txt_Normal">« Le plus curieux, c’est que les passages, mis à l'index par les juges, étaient moins raides que ceux que j'ai ajoutés dans une nouvelle édition parue après le jugement.</p>
+          <p style="txt_Normal">» Non ! je n'accepterai de réhabilitation que si on m'autorise à rétablir les textes primitifs. </p>
+          <p style="txt_Normal">— Pourquoi ne prenez-vous pas sur vous de les rétablir ?... La justice fermerait les yeux…</p>
+          <p style="txt_Normal">— Je vous avouerai que j'en ai eu l'idée, mais mon éditeur n'a pas osé.</p>
+          <p style="txt_Normal">» Je le comprends assez, car on risque gros… ; il suffirait qu'au parquet quelqu'un s'aperçût de la chose pour que des poursuites me fussent intentées auxquelles personne ne pourrait me soustraire.</p>
+          <p style="txt_Normal">» Et les conséquences ! désastreuses !... récidive, infraction au jugement qui ordonne la suppression des passages condamnés… y pensez-vous !</p>
+          <p style="txt_Normal">» Mais puisque nous évoquons ces souvenirs, je vais vous montrer quelque chose d'assez curieux. »</p>
+          <p style="txt_Normal">Et Richepin, dans sa bibliothèque, prend un volume : c'est l'exemplaire de <hi style="typo_Italique" rend="italic">la Chanson des gueux</hi> qui a servi pour instruire l'affaire ; ce volume a été dérobé au greffier, longtemps après l'audience, par un étudiant. Il a passé de main en main mais son authenticité est incontestable : au milieu on voit le trou qu'a fait l'aiguille lorsqu'on a attaché les différentes pièces du dossier.</p>
+          <p style="txt_Normal">Le livre est annoté au crayon bleu, et, chose curieuse ! des vers sont incriminés pour lesquels le ministère public n'a pas demandé de condamnation.</p>
+          <p style="txt_Normal">C'est que le juge, sa moisson d'horreurs une fois faite, a pensé qu’elle était trop considérable. Il a élagué : cela a dû lui coûter beaucoup, mais il a été contraint de s'y résoudre.</p>
+          <p style="txt_Normal">Trois vers dans lesquels Richepin, après avoir comparé la terre à une mère, parle de « testons » et de « matrice » ont été soulignés par le vertueux juge.</p>
+          <p style="txt_Normal">Mais où l'indignation du magistrat pudique a éclaté, c'est devant ces deux vers :</p>
+          <quote rend="quotation" style="txt_Citation">….Le vent sur les collets</quote>
+          <quote rend="quotation" style="txt_Citation">Des messieurs boutonnés soufflent des cents d'épingles.</quote>
+          <p style="txt_Normal">Deux coups de crayon !</p>
+          <p style="txt_Normal">— Ce passage à l'audience n'a pas été incriminé, nous explique Richepin, et je le comprends, car on aurait eu bien du mal à prouver qu'en les écrivant j'avais outragé la morale.</p>
+          <p style="txt_Normal">« N'importe ! le juge d'instruction était un raffiné, les épingles dans le cou ! cela devait lui faire passer des frissons, lui rappeler des souvenirs profanes. Ah ! ces magistrats ! ils connaissent les bons endroits, ils savent ce qu'on obtient avec des épingles dans le cou.</p>
+          <p style="txt_Normal">» Mais moi, je ne le sais pas, vous non plus, j'en suis sûr et je trouve, n'est-ce pas votre avis ? que les juges sont bien égoïstes en gardant pour eux et pour leurs collègues de pareils secrets... »</p>
+          <p style="txt_Normal">Plus loin, Richepin nous montre la grande tirade du prêtre qui a fait les frais du réquisitoire… en travers de la page, un NON s'étale avec un point d'exclamation.</p>
+          <p style="txt_Normal">— Et ne vous y trompez pas, nous dit-il ; cela ne veut pas dire qu'il n'y a pas lieu à poursuites. Bien au contraire, c'est le NON indigné de l'homme qui se dit : « Inutile de lire davantage, on ne saurait aller plus loin dans l'obscénité. »</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">JEHAN DES RUELLES.</hi>
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

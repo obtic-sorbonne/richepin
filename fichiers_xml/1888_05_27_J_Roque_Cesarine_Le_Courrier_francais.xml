@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1888</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1888-05-27</term>
+        <term type="title">Césarine</term>
+        <term type="author">J. Roque</term>
+        <term type="publisher">Le Courrier français</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">J. Roque, « Césarine », <hi style="typo_Italique" rend="italic">Le Courrier français</hi>, 27 mai 1888, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jean Richepin est, sans contredit, l’un des écrivains les plus doués de notre époque : lui seul est capable de mener de front plusieurs travaux à la fois et de se montrer supérieur dans chacun. Causerie, roman, opéra-comique, poème philosophique, pantomime, etc., il met tout en même temps sur le chantier, et l’on sait d’ailleurs quel succès a accueilli ses œuvres précédentes.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Césarine</hi>, le roman qu’il publie aujourd’hui chez Maurice Dreyfous, ne fera pas mentir sa réputation, et prendra la place qui lui est due auprès de <hi style="typo_Italique" rend="italic">Madame André</hi>, la <hi style="typo_Italique" rend="italic">Glu</hi>, <hi style="typo_Italique" rend="italic">Miarka, la fille à l’ourse</hi>, <hi style="typo_Italique" rend="italic">Braves Gens</hi>, etc.</p>
+          <p style="txt_Normal">Césarine est une vieille fille, non sans quelque lien de parenté avec M<hi style="typo_Exposant" rend="sup">me </hi>André, qui s’attache à un jeune homme, Paul de Roncieux, lui donne les preuves les plus généreuses de son dévouement et de son amour, et meurt, frappée pendant la Commune insurrectionnelle de Paris, pour ne pas être séparée, même dans la tombe, de celui à qui elle a tout sacrifié.</p>
+          <p style="txt_Normal">Caractère étrange et superbe, donnant prise aux doutes les plus motivés et à l’admiration la plus loyale, très romanesque dans sa passion, très prosaïque dans les soins dont elle entour l’objet ; ayant, sous les apparences d’une inconduite avouée, toutes les pudeurs d’une instinctive chasteté.</p>
+          <p style="txt_Normal">Paul de Roncieux, au contraire, est un faible, un malade ; ayant laissé se développer chez l’homme ce qui n’était que l’affection vague et mal définie du collégien ; il s’abandonne, lui qui a été sevré par son père de toute affection, il s’abandonne à cette tendresse si désintéressée qui berce son mal physique et console avec tant d’exquise sollicitude sa pauvre âme meurtrie.</p>
+          <p style="txt_Normal">A côté de cette idylle, qui s’achève par une double tuerie, nous suivons la farouche existence du père de Paul, le capitaine de Roncieux. Celui-ci est un homme d’un autre temps, ayant sur les devoirs d’époux, de père et de soldat, des idées avec lesquelles l’impeccabilité de sa conduite ne lui permet pas de transiger.</p>
+          <p style="txt_Normal">Lieutenant et marié, il a soupçonné sa femme de trahir son honneur avec un chef d’escadron dont il était le subordonné. Sans reculer devant aucune conséquence de l’acte qu’il allait commettre, devant aucun souvenir de bonheur passé et d’amour, estimant son honneur plus que tout au monde, il a démissionné, blessé mortellement l’amant de sa femme dans un duel, et tué sa femme. L’enfant qu’il avait, et qu’il croyait être le fruit de ce commerce adultère, il l’a maudit et il le poursuit de sa haine, jusqu’à l’heure où il ne rencontre plus qu’un cadavre dans celui qu’il renie comme son fils.</p>
+          <p style="txt_Normal">Cette figure du capitaine Roncieux est certainement l’une des plus puissantes qu’ait conçues l’éminent écrivain. Il y a, dans cette double vengeance qui n’a pas effacé l’amour, et dans cette haine qui est encore de l’amour, je ne sais quoi d’âpre et de vécu qui vous remue profondément.</p>
+          <p style="txt_Normal">A côté de ces trois personnages, il y en a d’autres, de moindre importance, qui tous cependant ont un rôle bien défini dans l’œuvre et se présentent avec une physionomie pleine de vivante originalité.</p>
+          <p style="txt_Normal">Du reste, comme plusieurs critiques l’ont déjà remarqué, et particulièrement notre ami Roger-Milès, dans une récente étude, Richepin semble moins préoccupé dans ses romans de la charpente elle-même que des êtres qui s’y meuvent. Dans son nouveau livre, il y a des types qui ont la même envergure d’inspiration que Tombre, des <hi style="typo_Italique" rend="italic">Braves Gens</hi>, que M<hi style="typo_Exposant" rend="sup">me</hi> André, que la vieille mère, dans la <hi style="typo_Italique" rend="italic">Glu</hi>, que sœur Doctrouvé, etc.</p>
+          <p style="txt_Normal">Peut-être reprochera-t-on à Richepin de s’être laissé entrainer, dans <hi style="typo_Italique" rend="italic">Césarine</hi>, à une tristesse trop continue ; ce n’est là qu’une appréciation et non une critique. Pour nous, et pour tous ceux qui aiment les problèmes difficiles de la psychologie discutés par une âme élevée, ce roman sera un livre de chevet, car l’auteur y oppose, avec son grand talent de penseur et d’écrivain et dans la langue superbe qu’il est accoutumé de parler, l’étroitesse des conventions sociales et l’insondable mystère des passions humaines. </p>
+          <p style="txt_Normal">J. Roques.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

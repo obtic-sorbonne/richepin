@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1889_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1889</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Adrien Marx</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Silhouettes de mon temps, Librairie de la société des gens de lettres</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1"><field:fieldmark-start xmlns:field="urn:openoffice:names:experimental:ooo-ms-interop:xmlns:field:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" text:name="Bookmark" field:type="vnd.oasis.opendocument.field.UNHANDLED"><field:param field:name="vnd.oasis.opendocument.field.code" field:value="ADDIN ZOTERO_ITEM CSL_CITATION {&quot;citationID&quot;:&quot;Ul39wXyf&quot;,&quot;properties&quot;:{&quot;formattedCitation&quot;:&quot;Adrien Marx, \\uc0\\u171{}\\uc0\\u160{}Jean Richepin\\uc0\\u160{}\\uc0\\u187{}, in {\\i{}Silhouettes de mon temps}, Librairie de la soci\\uc0\\u233{}t\\uc0\\u233{} des gens de lettres (Paris, 1889), 155.&quot;,&quot;plainCitation&quot;:&quot;Adrien Marx, « Jean Richepin », in Silhouettes de mon temps, Librairie de la société des gens de lettres (Paris, 1889), 155.&quot;,&quot;noteIndex&quot;:0},&quot;citationItems&quot;:[{&quot;id&quot;:2466,&quot;uris&quot;:[&quot;http://zotero.org/users/5298572/items/QGH6TNAU&quot;],&quot;itemData&quot;:{&quot;id&quot;:2466,&quot;type&quot;:&quot;chapter&quot;,&quot;container-title&quot;:&quot;Silhouettes de mon temps&quot;,&quot;edition&quot;:&quot;Librairie de la société des gens de lettres&quot;,&quot;event-place&quot;:&quot;Paris&quot;,&quot;page&quot;:&quot;149-164&quot;,&quot;publisher-place&quot;:&quot;Paris&quot;,&quot;title&quot;:&quot;Jean Richepin&quot;,&quot;author&quot;:[{&quot;family&quot;:&quot;Marx&quot;,&quot;given&quot;:&quot;Adrien&quot;}],&quot;issued&quot;:{&quot;date-parts&quot;:[[&quot;1889&quot;]]}},&quot;locator&quot;:&quot;155&quot;,&quot;label&quot;:&quot;page&quot;}],&quot;schema&quot;:&quot;https://github.com/citation-style-language/schema/raw/master/csl-citation.json&quot;}"/></field:fieldmark-start>Adrien Marx, « Jean Richepin », <hi style="typo_Italique" rend="italic">Silhouettes de mon temps</hi>, Librairie de la société des gens de lettres, 1889, p. 151-163.<field:fieldmark-end xmlns:field="urn:openoffice:names:experimental:ooo-ms-interop:xmlns:field:1.0"/>
+					</head>
+          <p style="txt_Normal"/>
+          <p style="txt_Normal">Il y a cinq ou six ans, on jouait à l'Odéon je ne sais quel drame altérant, et ma gorge desséchée réclamait les apaisements d'un breuvage quelconque. Je profitai d'un entr'acte pour les aller chercher dans une taverne voisine. A peine étais-je attablé que la porte s'ouvrit avec fracas un homme parut - qui ne pouvait passer inaperçu, car son costume attirait l'attention tout d'abord. Il était coiffé d'un feutre gris de forme pointue et ceint, à sa base, d'une ganse terminée par deux pompons- rouges. Sa chemise de toile fine et non empesée débordait sur le cold e son veston de velours en un flot de plis d'une blancheur éblouissante. Son pantalon collant disparaissait dans les tiges vernies de ses bottes molles qui, chaussaient {152} admirablement des pieds d'une exiguïté aristocratique. </p>
+          <p style="txt_Normal">Cet étrange personnage tenait à la fois de Fra-Diavolo, d'Othello et de Porthos. Puissant et musclé, sans être massif, il portait sur des épaules d'athlète une tête superbe, une tête d'antique - la tête d'un centurion, retour des guerres Puniques. Son teint basané soulignait la farouche énergie de ses traits, et son front, ombragé par une frange de cheveux noirs et bouclés, trahissait la volonté poussée jusqu'à l'entêtement. Quand il parlait, ses lèvres rouges découvraient des dents de carnivore et son menton agitait le double éventail de sa barbe bifurquée. Enfin, sa parole était brève et vibrante, et sa voix, malgré sa rudesse cuivrée, avait des intonations mélodiques et pénétrantes.</p>
+          <p style="txt_Normal">Il n'était pas seul une femme et un chien l'accompagnaient. Il rudoyait la femme et caressait le chien. C'était un animal superbe, haut comme un âne et doux comme un mouton - un Danois colossal, couleur gris de fer, dont les mâchoires, armées de crocs terrifiants, broyaient avec fracas les os de jambonneaux jetés sous les tables par les clients.</p>
+          <p style="txt_Normal">Un consommateur assis à mes côtés avait serré la main du maître de ce molosse. Je m’informai : il me nomma Jean Richepin, que {153} la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> et ses suites judiciaires avaient déjà rendu fameux.</p>
+          <p style="txt_Normal">– Ce garçon, continu a-t-il, n'a pas vingt-huit ans, et je ne sache pas de héros de roman dont l'existence ait été plus mouvementée.</p>
+          <p style="txt_Normal">– Contez-moi ça. </p>
+          <p style="txt_Normal">–Volontiers</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">J'appris ainsi que Jean Richepin, fils d'un médecin militaire, est né en Afrique, à Médéah, où les hasards de garnison avaient conduit son père. Un ancien zouave, devenu prêtre, l'a baptisé ; un capitaine d'état-major, faisant fonction de maire, l'a inscrit à l'état civil. S'il faut en croire les recherches auxquelles il s'est lui-même livré avec une opiniâtreté curieuse, Richepin descendrait de ces bohémiens vagabonds qui vont par le monde, dans une carriole misérable, vivant au jour le jour, de la vente des paniers qu'ils tressent avec une habileté singulière. Et ce qui corrobore cette légende, c'est le relief typique de son visage, l'habitude asiatique de son corps et son penchant prononcé pour l'excentrique et l'en-dehors.</p>
+          <p style="txt_Normal">Durant la guerre de Crimée, il habitait {154} Belleville avec sa mère et affirmait à peine âgé de cinq ans un ardent amour de l'étude. Toujours premier dans les compositions, il jouait à la fin des distributions des prix, dont il était le héros acclamé la comédie de rigueur avec une aisance et un talent qui trahissaient déjà l’interprète étonnant de Nana Saïb. Son père ; revenu de Russie, le prit avec lui le petit Jean roula de caserne en caserne, de lycée en lycée, charmant les loisirs de ses classes par des distractions essentiellement militaires. Il apprit ainsi le tambour, qu'il manie supérieurement et qui, à cette heure encore, est un de ses délassements favoris. Richepin bat la caisse pour se détendre les nerfs comme d'autres martyrisent un piano ou scient un violon, avec cette différence que ses <hi style="typo_Italique" rend="italic">ras</hi> et ses <hi style="typo_Italique" rend="italic">flas</hi> sont le suprême du genre.</p>
+          <p style="txt_Normal">Ses études étaient finies à 16 ans, après des triomphes dont le lycée Napoléon a gardé le souvenir, car Richepin était ce qu'on appelle une bête à concours. Ses succès universitaires eurent, d'ailleurs, leur consécration dans son admission à l'Ecole normale, où il fut reçu le premier. Lorsqu'il en sortit, il eut une hallucination qui le jeta dans le sentier des réfractaires. Il se vit besogneux et ignoré, professeur de troisième dans une, bourgade gagnant moins qu'un valet de chambre de bonne maison et {155} administrant des pensums à des morveux indisciplinés il jeta la toque et la robe aux orties.</p>
+          <p style="txt_Normal">Ainsi qu'il advient en pareil cas, sa famille le maudit, lui coupa les vivres et le poussa plus avant, par ses rigueurs, dans la voie dont ses instincts d'irrégulier et de trouvère ne lui avaient montré que les enchantements. Il dut en rabattre. Mais, plutôt que de céder à son père, il essuya toutes les privations, tous les déboires. Il connut les longs jeûnes et les âpres tribulations. Ce qui ne l'empêchait pas de rire et de promener sa fière indépendance dans les brasseries, où il trompait la faim et la soif par de rares choucroutes et des bocks intermittents. Encore fallait-il des sous pour les payer, ces maigres repas, qui se dressaient chaque matin devant son chevet comme des sphynx implacables. Richepin donna des leçons de latin, de grec, de français, de mathématiques, de tout, même de tenue de livres et d'arpentage qu'il ignorait absolument !</p>
+          <p style="txt_Normal">Quand les élèves manquaient et que les répétitions s'envolaient avec la déveine et l'époque des vacances, le sang du bohémien pour qui sont bons tous les métiers qui apaisent les fringales bouillait dans ses veines et prenait le dessus. L'ex-fort en thème se souvenait qu'il avait des mollets de fer et des reins indomptés, {156} et il entrait, en qualité de lutteur appointé, dans les baraques foraines. Il eut, comme tombeur d'hommes, des heures demeurées célèbres dans les fastes du caleçon. Les journaux chantèrent ses muscles et racontèrent ses biceps. Ses parents, désolés d'avoir engendré un Hercule alors qu'ils pensaient avoir mis au monde un savant, versaient des larmes le croyant perdu pour les lettres, et maudissant sa robustesse qui le condamnait à mourir dans le maillot du saltimbanque. </p>
+          <p style="txt_Normal">Mais nul métier ne retenait ce fantasque. Ses instincts de poète l'attirent vers la mer. L'amant des infinis horizons s'engagea mousse ou matelot à bord d'un voilier qui allait de Nantes à Bordeaux, et là il exerça les rudes fonctions de portefaix, embarquant et débarquant des ballots qu'il enlevait comme des plumes sur ses omoplates noueuses. Tout d'un coup, je ne sais quelle bouffée de vagabondage lui monta à la tête. Le pont du navire lui parut étroit. Le dégoût de l'embrun le saisit. Il allait s'embarquer pour l'Amérique du Sud, quand le hasard le poussa sous la tente d'une troupe de bohémiens ; qui chantaient dans les villages devant des rustres ébahis. L'ancien élève de l'Ecole normale dégoisa <hi style="typo_Italique" rend="italic">l’Amant d'Amanda</hi> non sans brio. Il eût préféré soupirer à son public les {157} mélopées originales des Tziganes que le chef murmurait le soir, après la représentation, en grattant une guitare poussive, mais ces cantilènes de saveur spéciale ne faisaient point d'argent ! Le paysan préférait les morceaux de café-concert. Les czardas les plus entraînantes le laissaient insensible, alors que les Bottes à Bastien le ravissaient Cependant la sœur du patron de ces virtuoses dépenaillés s'était enamourée de Richepin. Elle lui offrit sa main en termes nets un refus, c'était un coup de couteau. Richepin n'hésita pas au lieu de casser la cruche que lui tendait l'Esmeralda sans chèvre il prit la clef des champs et s'évada du mariage, comme d'autres d'une prison, pour revenir à Paris.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">L'odyssée de misère touchait à sa fin. Quelques journaux trans-séquaniens publiaient ses articles. Ce n'était pas l'aisance, mais les déjeuners et les dîners sortaient des steppes de l'hypothèse pour entrer dans l'oasis de la réalité. Richepin gagnait non-seulement, sa vie, mais parfois aussi celle de joyeux compagnons, bohèmes comme lui, sans souci du lendemain, Rêvant à la lune, narguant l’éditeur et soupant à l’occasion.</p>
+          <p style="txt_Normal">{158}</p>
+          <p style="txt_Normal">Le spectacle était curieux de ces drilles - tous lettrés - mâchant dans les brasseries plus d'esthétique que de beefsteak ; choisissant pour bases de leur causerie les thèmes les plus ardus, discutant beaux-arts, philosophie, médecine avec une faconde, une exubérance et un éclat qui sidéraient les servantes du d'Harcourt. Les Claras et les Marthes de cet estaminet légendaire en laissaient tomber la vaisselle de stupeur et oubliaient parfois de réclamer le prix des absinthes.</p>
+          <p style="txt_Normal">Une fois saouls de controverses et… de fine champagne, les compères quittaient la place… Ils menaient alors, par les rues, un tapage d'escholiers en goguette et hurlaient les hourvaris d'une basoche affolée, se consolant de ne pas rosser le guet en éteignant les réverbères et en décrochant les enseignes. Leurs extravagances avaient pour accompagnement ordinaire quelque refrain grivois dont ils scandaient la prosodie fantaisiste par des claquements de main et des éclats de gosier qui faisaient tressauter les bourgeois dans leur lit. La phalange ne se composait pas toujours des mêmes soldats, car Richepin frayait avec plusieurs bandes ; celle qui l'attirait le plus comptait dans ses rangs des rimeurs incompris et pourtant pleins de talent :</p>
+          <p style="txt_Normal">J'en citerai quelques-uns :</p>
+          <p style="txt_Normal">{159}</p>
+          <p style="txt_Normal">Maurice Bouchor, qui ressemblait alors à Rubens, a publié, à 18 ans, un volume de vers exquis, intitulé <hi style="typo_Italique" rend="italic">les Chansons joyeuses</hi>. Léon Tanzi, peintre sec et moustachu comme don Quichotte, gymnasiarque hors ligne et vélocipédiste primé. Raoul Ponchon, ex-Absalon - qui n'a pas gardé ses cheveux, mais a conservé son goût pour les gilets cramoisis. Paul Bourget, qui tranchait déjà sur ses complices par des penchants de raffiné (Bourget buvait du thé. Quel chic, messeigneurs !) N'oublions pas Fenimore Fougère, mulâtre, superbe, taillé en colosse, aujourd'hui médecin en chef des révoltés de la mère-patrie. J'en passe, comme Dupont, peintre décédé un Mardi-Gras, et Juvigny, mort chez les Carmes delà rue de Vaugirard.</p>
+          <p style="txt_Normal">Ils dévalèrent tous, un matin, boulevard Clichy, dans certaine brasserie, où l'on débitait aux appétits impérieux des aliments que des autruches n'eussent pas digérés. Ils se mirent à table à midi, et six heures sonnaient qu'ils n'avaient pas encore demandé les cure-dents ! Chacun avait consommé sept déjeuners de suite ! Les habitués faisaient cercle autour de ces gargantuas, qui engloutirent pour 76 francs de portions… La portion coûtait dix sous !</p>
+          <p style="txt_Normal">Richepin a fait aussi partie, au quartier Latin, de deux autres bandes l'une de Bretons qui {160} érigeaient la beuverie en religion, et l'autre de Haïtiens, qui n'admettaient que des compatriotes dans leurs rangs. La toison crépue et le cuir bronzé de Richepin leur fit croire sans doute qu'il était des leurs, car il obtint facilement l'accès de leurs réunions. Ils étaient tous plus noirs que les Belzébuths et bâtis comme des gladiateurs. Fougueuses, emportées, les discussions dégénéraient parfois en disputes. </p>
+          <p style="txt_Normal">– Penez gade - disait alors le controversé dans la langue coloniale – mô fai mil huit cent quat’ su' vous. Mil huit cent quatre est la date du grand massacre des blancs par les nègres, en Haïti. La menace était catégorique et l'on se la tenait pour dite. C'est à cette époque que, en manière de distraction, Richepin courait les fêtes, où son poing cassait les dynamomètres, et les bals, où son plaisir favori consistait à chercher querelle aux casquettes à trois ponts.</p>
+          <p style="txt_Normal">Ai-je parlé de ses fugues hors de France ? de son hivernage à Guernesey avec Bouchor et Ponchon, de ses voyages à Londres, durant lesquels il visitait les bouges affrontant, pour satisfaire sa dangereuse curiosité et sa fièvre d'observation, des dangers qui décourageaient les policemen, buvant des pintes de gin et feignant l'ivresse afin de ne pas devenir suspect et {161} de n'être pas obligé de jouer du couteau ! Voilà comment il apprit à fond la langue anglaise langue dont il possède tous les dialectes anciens et modernes. Cette érudition spéciale lui a permis de nous montrer le Macbeth littéral qu'a représenté le théâtre de la Porte-Saint-Martin.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Le Richepin d'aujourd'hui, poète arrivé et populaire, auteur à primes, rival des dramaturges à recettes, est resté le garçon fier, secourable, violent et bon d'autrefois. Il n'a plus de chapeau en cône, ni de pourpoint, ni de panache, de manchettes, mais il est toujours possédé par l'amour des bêtes.</p>
+          <p style="txt_Normal">Les enfants, les chiens, les vers, voilà ses « dominantes ». S'il rencontre un toutou ou un baby, il s'arrêtera, et l'on verra ce bronze florentin s'attendrir et se pâmer. Petit mangeur, sobre comme un ermite ; en dépit de ses odes aux « ventrées » et de ses hymnes aux cuites », il se montre convive frugal et réservé. Il avait à peine effleuré, l'autre jour, le poulet qu'on lui servit dans un diner la dame du lieu, faisant allusion il son faciès et à sa structure de cannibale, lui dit en souriant :</p>
+          <p style="txt_Normal">{162}</p>
+          <p style="txt_Normal">Vous préférez la volaille crue et vivante, peut-être ?</p>
+          <p style="txt_Normal">-S'il était ainsi, répliqua Richepin, je vous demanderais de l'emporter et de l'élever chez moi, où elle mourrait de vieillesse !</p>
+          <p style="txt_Normal">Le jeune poète médite ses œuvres et ne les écrit qu'après une longue incubation. Sa prodigieuse mémoire, qui lui a valu d'apprendre facilement trois langues vivantes, de s'assimiler le contenu des bibliothèques classiques et de retenir 23,000 mots, lui permet de composer tout un poème sans en tracer un vers. Son dernier volume a été écrit d'une seule traite. Je ne m’aviserai point d'analyser les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, car je ne fais pas œuvre de critique dans ce recueil je ne puis cependant m'empêcher de constater que la vogue de cet ouvrage est un signe des temps. </p>
+          <p style="txt_Normal">Imaginez que demain paraisse, en librairie, un recueil de vers où Dieu et les enseignements de la morale chrétienne soient glorifiés – où les sublimes croyances qui servent d'assises aux théories sociales soient chantés en strophes harmonieuses – où la poésie la plus correcte mette au service des naïves légendes qui ont bercé nos jeunes sommeils ses accents les plus ailés et ses plus suaves harmonies, vous n'en saurez absolument rien. Et l'éditeur de ce volume verra tristement s'empiler sur ses rayons une œuvre qui {163} jadis eût partagé peut-être avec celle de Lamartine l'honneur, la gloire et les profits des grands retentissements littéraires. On a changé tout cela. Pareilles aux estomacs affadis et dépravés qui ne digèrent que les salmis pimentés et les ragouts incendiaires, nos cervelles blasées n'acceptent et n'adoptent que des paradoxes, formulés en termes violents. Les papilles de notre intellect sont insensibles au sirop des vieilles vérités le seul acide des négations les réveille. Rengainez, messieurs les nourrissons des muses, rengainez vos périodes caressantes il nous faut des tableaux qui bouleversent, des mots qui griffent, des phrases qui écorchent. Le doute, qui était une douleur, est devenu une jouissance. On se prend à sourire devant des écroulements qui autrefois eussent fait pleurer. On ridiculise l'admis, on blague le pur. C'est l'iconoclasme érigé en principe. Je me demande chez quel sculpteur, chez quel marbrier on taille à cette heure les idoles destinées à remplacer celles que Jean Richepin a si magistralement malmenées ?</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

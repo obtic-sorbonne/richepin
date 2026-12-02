@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1888_4</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">27/05/1888</term>
+          <term type="title">Chez Jean Richepin</term>
+          <term type="author">Artiste Dody</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Constitutionnel</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Artiste Dody, « Chez Jean Richepin », <hi style="typo_Italique" rend="italic">Le Constitutionnel</hi>, 27 Mai 1888, p. 1.</head>
+          <p style="txt_Normal">Je veux parler à nos lecteurs du poète de la « <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> » de l'auteur puissant et original du « flibustier ». Richepin est, certes, l'une des physionomies originales de ce temps-ci. Il est lui, profondément lui, on sent dans la nature de l'homme et du poète cet individualisme énergique qui est la marque spéciale et pour ainsi dire la raison d'être de notre vieille race gauloise, si agissante et si vivante, si généreuse et si humaine jusqu'en ses défaillances.</p>
+          <p style="txt_Normal">Richepin vit six mois aux Ternes dans une jolie villa de la rue Galvani, à deux pas des fortifications. C'est paisible et recueilli, c'est bien un « home » tranquille de travailleur et d'artiste. </p>
+          <p style="txt_Normal">L'été, il vit de soleil et d'air salin en pleine grève, là-bas, sur la côte bretonne de Saint-Jacut. Ah comme le poète de la mer a dû vivre en bonne intelligence avec elle dans l'intimité et la caresse des vagues sur ce pan de Bretagne déchiqueté par les colères jalouses des tempêtes de N. -0 ! </p>
+          <p style="txt_Normal">— Je voulais vous parler de votre pièce lui ai-je dit en entrant, elle m'intéresse fort parce qu'elle est de vous, c'est-à-dire d'un artiste personnel, d'un créateur fier et viril, vous êtes de la veine gauloise savez-vous ? De celle qu'a produit François Villon, Rabelais, Montaigne, Molière, La Fontaine, Diderot, Beaumarchais, Paul Louis Courier, Musset, ce n'est pas la moins riche il me semble, mais ce qui me séduit en votre œuvre indépendamment de la question d'art c'est que l'action reproduit fidèlement et note justement la manière d'être des gens de la côte, vos voisins de là-bas. </p>
+          <p style="txt_Normal">— J'aime ce pays-là, il est rude et sincère, les rochers ne sont point des rochers d'Opéra-Comique, les femmes n'y ont rien de mièvre et d'artificiel, c'est fécond et robuste, ça vous fait des enfants comme d'autres vous chantent une romance. Si vous les voyiez entrer dans la mer jambes nues en plein hiver, les solides pêcheuses de Goëmon ! Ça vous a des hanches à porter de fiers matelots pour l'avenir, figurez-vous la Vénus de Milo en chair et en os, mais au fait, vous les connaissez puisque vous êtes de ces pays-là. </p>
+          <p style="txt_Normal">Pendant qu'il parlait dans le jour qui venait de la croisée, au dehors montait la symphonie des moineaux et la cadence flûtée des merles, dans les grands arbres du parc. — Ce qui m'étonne lui dis-je, c'est que vous, le poète des grands drames de la nature vous avez si complètement l'instinct et la science de cet art de convention qui règne sur les planches au milieu d'un paysage de toile peinte et sous un soleil électrique laissez-moi vous demander, cher maître, quelles sont vos œuvres en prépa ration. </p>
+          <p style="txt_Normal">— J'avais un grand drame reçu à correction à la Comédie-Française, je l'ai laissé dormir et maintenant je le retouche, on juge mieux une œuvre quand on l'a laissée refroidir. J'y travaille maintenant et je corrige les épreuves du « flibustier ». J'aurai aussi un volume de vers le « Paradis du Diable », puis un roman « l'Impénitent ». Vous voyez que je travaille, je viens de faire paraître chez Dreyfus un livre de souvenirs de l'année terrible, vous me permettrez de vous en offrir un exemplaire. Nous avons encore parlé de bien des choses et de bien des êtres lointains déjà dans le souvenir de Pelleport le disciple cher à Hugo, - mort avant le maître, du maître lui -même, mort il y a trois ans, Richepin m'a dit : — J'ai voulu le voir une fois pour que cela me restât dans la mémoire. J’ai quitté Richepin, il m'a reconduit jusqu’à sa porte et je n'ai pu m'empêcher de retourner la tête pour voir une fois de plus cette vivante et virile stature de poète jeune, ce fier type d'ancien homme d’arme en plein <hi style="typo_SC" rend="small-caps">xix</hi>
+							<hi style="typo_Exposant" rend="sup">e</hi> siècle.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

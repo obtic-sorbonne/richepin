@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1889</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1889-06-01</term>
+          <term type="title">Un classique</term>
+          <term type="author">Henri Lapierre</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Progrès de la Côte d’Or</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henri Lapierre, « Un classique » <hi style="typo_Italique" rend="italic">Le Progrès de la Côte d’Or</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> juin 1889, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Je n’ai pas osé écrire en tête de cet article le nom redoutable de Jean Richepin. Un certain nombre d’abonnés auraient probablement plié aussi tôt le journal avec des gestes de terreur et de dégoût. Une légende effroyable s’est créée, en effet, autour de l’auteur condamné de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Nous ne le voyons plus que, très loin, avec des cheveux hérissés comme des serpents, un profil d’empereur romain et des yeux étincelants. Il dévore à déjeuner trois ou quatre philistins, autant à dîner, et se vautre complaisamment dans le sang de ses malheureux contemporains. — C’est Richepin ! — Aussitôt les mères de famille se signent avec effroi et bouchent, de leurs mains tremblantes, les oreilles des jeunes demoiselles. Les titres des livres édités chez Dreyfous apparaissent au milieu de lueurs sanglantes : <hi style="typo_Italique" rend="italic">la Glu, les Blasphèmes, la Mer</hi>. On entend un rugissement. C’est le poète qui manifeste sa redoutable présence. Sauvons-nous. <hi style="typo_Italique" rend="italic">Vade retro</hi>. C’est le diable lui-même. Et Richepin, satisfait de l’effet produit, rit dans sa barbe d'ébène. Il se frotte les mains, s’installe devant sa table de travail et se met courageusement à piocher un nouveau chef d’œuvre. La terreur qu’il inspire lui cause assurément des joies profondes et des satisfactions ineffables. </p>
+          <p style="txt_Normal">Nous continuons cependant à ne voir dans l’auteur de : <hi style="typo_Italique" rend="italic">Les blasphèmes</hi> qu’une espèce de monstre, une fleur malsaine éclose dans la pourriture de notre littérature décadente. L’homme est aussi bizarre que l’œuvre. Il s'éprend follement d’une grande actrice, pour elle se couvre de vêtements éclatants et récite des vers sur un théâtre, devant les badauds stupéfaits. Il crée même des drames dans la vie réelle, se précipite, à la suite de Sarah, dans les maisons paisibles, menaçant « d’arracher les boyaux du ventre » à tous les gens qu’il rencontre. Il fait voir ses dents de carnassier et va mordre. Mais, soudain, il abandonne ses allures de tigre qui a brisé ses barreaux, lâche son théâtre et sa cabotine et rentre paisiblement dans la bergerie. Car Richepin est tout à fait marié, devant le maire et le curé. Il a un intérieur paisible et honnête, tout comme le débitant de denrées coloniales du coin. Ce mangeur de petits enfants en possède un ou deux qu’il adore et pour lesquels il écrit des dédicaces morales, en tête de ses romans. Nana-Sahib n’a jamais massacré les bataillons anglais ; « l’athée » n’a pas brisé les croix de pierre aux angles des carrefours des routes départementales ; le « gueux » passe ses étés au bord de la mer, ainsi qu’un banquier, et ses hivers dans une maison bien chaude, les pieds sur les chenêts, en fumant du tabac étiqueté par la régie. </p>
+          <p style="txt_Normal">Les mères de famille n’ont donc pas besoin de faire le signe de la croix et de vite sauvegarder leurs filles en entendant vibrer les syllabes sonores du nom du réprouvé. Ce diable est bon enfant. Le littérateur prend des poses excentriques et se donne des airs de sauvage prêt à dévorer des lapins vivants. Mais grattez le sauvage, vous ne tarderez pas à trouver le classique.</p>
+          <p style="txt_Normal">Un classique, oui. M. Jean Richepin est classique toujours, par la forme ; il est de ces auteurs qui, comme dirait M. Jules Lemaître, on fait d’excellentes humanités. Il est parfait, correct malgré tout, impeccable au point de vue du style. En outre, « il a au plus haut point l’art de la composition, l’art de tout subordonner à quelque chose d’essentiel, à une idée, à une situation, en sorte que d’abord tout la prépare, et que tout ensuite contribue à la rendre plus singulière et plus frappante et à en épuiser les effets. » Il est doué d’une forte santé littéraire et ne se complaît point dans ces digressions nuageuses, ces études psychologiques maladives qui font le bonheur des « sensitifs ». Oui, M. Richepin est un classique avec la désinvolture cynique d’un Mathurin Régnier, les hardiesses d’un Rabelais et la force d’un Corneille. Son vers se coule dans un moule d'une admirable perfection et sort ensuite de la prison où il a été forgé superbe à voir, brillant et sonore. On ne trouve dans le style du poète de la <hi style="typo_Italique" rend="italic">Mer</hi> et des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> aucune de ces mièvreries voulues, aucune de ces « déliquescences » que les rimeurs atteints de maladies nerveuses nous donnent aujourd'hui comme le dernier mot de l’art. Le forgeron de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> ne se soigne pas au bromure de potassium : il a les muscles solides et l’estomac bien portant ; il abhorre les médicaments, mais ne déteste pas de boire plusieurs verres d’un vin capiteux dont les fumées ne lui font pas tourner la tête. </p>
+          <p style="txt_Normal">Richepin est un classique qui se débauche. Il aime à faire des farces — des farces terribles pour épouvanter les bons bourgeois. Mais il est enchaîné par les lois de la grammaire, et les règles de la syntaxe l’entourent comme des fortifications. A tout propos, il est enchanté de tirer sur sa chaîne et de faire des cabrioles sur ses fortifications. Il choisit quelque mot bien cru, quelque adjectif scandaleux ou quel que verbe à la robe retroussée et le lance comme un lazzi au nez de ceux qui l’admirent. Rien de ce qui est dans le dictionnaire ne l’épouvante ; il saisit les expressions canailles et, classique malgré tout, s’empare de toutes celles que peuvent lui fournir les glossaires argotiques afin de les piquer dans ses poèmes impeccables, comme on pique des gousses d’ail dans un gigot, pour en relever le goût. </p>
+          <p style="txt_Normal">Richepin est un normalien exaspéré ! Il a sur le dos une robe de Nessus, une robe de professeur qui lui brûle les épaules. Ne pouvant pas s’en débarrasser, il prend un plaisir enfantin à la maculer et à la souiller. Il la relève à tout propos, cette toge noire et solennelle, et prend des attitudes obscènes. Il se débraille, défait le collet de sa chemise, ricane, gouaille, crie et chante d’une voix avinée. Mais la robe souillée, maculée, déchirée, ne cède pas et reste attachée au poète qui, fatigué par tant d’excentricités, doit se résigner à rester paisible. C’est alors que Nana Sahib abandonne Sarah Bernhardt et regagne le foyer familial. </p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Et cependant ! </p>
+          <p style="txt_Normal">Vous avez assurément lu, cher lecteur, — ou vu jouer, colporté en province par les troupes de passage, un drame tendre : <hi style="typo_Italique" rend="italic">Le Flibustier</hi>, dont M. Got enlevait magistralement le principal rôle. </p>
+          <p style="txt_Normal">Richepin-Berquin. </p>
+          <p style="txt_Normal">Maintenant on joue — depuis quinze jours — le <hi style="typo_Italique" rend="italic">Chien de garde</hi>, du même Richepin, au théâtre des Menus-Plaisirs. Et devinez ce qu’est ce <hi style="typo_Italique" rend="italic">Chien de garde</hi>. Un mélo, mes frères, un bon vieux mélo du boulevard du Crime. Je ne vous en conterai pas le sujet. Mais il y a là-dedans toutes les bonnes vieilles ficelles classiques : le forçat innocent, la croix de ma mère, le serviteur sublime qui se dévoue et le reste. </p>
+          <p style="txt_Normal">Richepin — Xavier de Montépin — D’Ennery, etc., etc... </p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Or cessons de rire et de railler. Richepin restera une des figures les plus puissantes et les plus originales de ce temps. Il est parmi nous comme un fou sublime, auquel nous pardonnons volontiers toutes ses folies, quand il nous apparaît, les yeux trempés de larmes, ému, grandiose et qu’il nous chante quelqu’un de ces poèmes de doute, d’amour ou de haine qui font tressaillir les plus intimes fibres de notre âme. Nous restons alors, muets, savourant les mélodies divines qui vibrent sur ses lèvres sacrées. Nous oublions tout : les réclames malsaines, les folies, les cabotinages déshonorants. Nous aimons Richepin ; nous l’admirons et nous at tendons toujours avec impatience les œuvres qu’il prépare. </p>
+          <p style="txt_Normal">Que va-t-il nous donner demain ? </p>
+          <p style="txt_Normal">Qui sait ? Quelque excentricité peut-être. Mais alors nous nous permettrons, philistins exigeants, de faire remarquer au poète qu’il y a déjà longtemps qu’il n’a pas produit un chef-d'œuvre. </p>
+          <p style="txt_Normal">Henri Lapierre.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

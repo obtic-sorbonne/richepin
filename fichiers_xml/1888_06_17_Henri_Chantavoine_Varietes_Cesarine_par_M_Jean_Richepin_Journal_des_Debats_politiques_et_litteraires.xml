@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1888</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1888-06-17</term>
+        <term type="title">Variétés – Césarine, par M. Jean Richepin</term>
+        <term type="author">Henri Chantavoine</term>
+        <term type="publisher">Journal des Débats politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henri Chantavoine, « Variétés – Césarine, par M. Jean Richepin », <hi style="typo_Italique" rend="italic">Journal des Débats politiques et littéraires</hi>, 17 juin 1888, p. **.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">L’année a été bonne pour M. Richepin. Il a fait applaudir le <hi style="typo_Italique" rend="italic">Flibustier</hi> au Théâtre-Français, et il a publié <hi style="typo_Italique" rend="italic">Césarine </hi>dans la <hi style="typo_Italique" rend="italic">Nouvelle Revue</hi>. J’aime encore mieux sa pièce que son roman, mais son livre, original et coloré, ne manque ni de puissance ni d’intérêt. Je le donne en dix à ceux qui parlent de Jean Richepin prosateur et romancier avec cet air contraint et ce sourire jaune qui sont la marque d’une âme généreuse que le succès d’un confrère et surtout d’un camarade incline vaguement aux petites malpropretés.</p>
+          <p style="txt_Normal">Ah ! Dupont, qu’il est doux de tout déprécier !</p>
+          <p style="txt_Normal">Pour un esprit mort-né, convaincu d’impuissance,</p>
+          <p style="txt_Normal">Qu’il est doux d’être un sot et d’en tirer vengeance !</p>
+          <p style="txt_Normal">Hélas, je crains qu’à l’heure actuelle la littérature n’ait ses Durand, comme la politique a ses Dupont. Mais Jean Richepin a pris le bon parti, de même qu’il a reçu la meilleure part : rêvant et rimant, il va son chemin, fait son œuvre et laisse dire.</p>
+          <p style="txt_Normal">A dire vrai, la fable et les deux personnages principaux de Césarine sont un peu étranges. On peut douter pourtant que cette triste et sombre histoire ne soit pas vraie, au moins en partie, et que ces « vivans bizarres » n’aient point vécu. Jean Richepin a dû retrouver dans un coin de sa mémoire, qui est excellente, quelques détails de sa jeunesse, quelque fragment de drame, autrefois conté peut-être quelques traits de types jadis entrevus, et il les a replacés, en les retouchant, dans ce cadre du quartier Latin, qui a été le premier quartier du talent lunatique et aventureux de ce Bohémien. Comment Césarine, la fille du père Miklos, un vieux hongrois légendaire et trébuchant, la Muse des mathématiques pour les « taupins » du lycée Henri IV qui vont l’entrevoir avidement dans son cabinet littéraire de la rue Toullier et dont elle traverse les équations, devient-elle la Béatrice, puis l’amie et la maîtresse de Paul de Roncieux, un pauvre garçon martyrisé par son père et achevé par la vie, dont le sort douloureux l’a touchée et avec qui elle finit par se faire tuer, pendant la Commune, autant par charité que par amour : c’est ce que vous trouverez dans les pages, toujours vives, toujours françaises et souvent émues, que l’auteur consacre au développement de l’intrigue, au récit des faits ou à l’analyse des caractères et des passions.</p>
+          <p style="txt_Normal">Là d’ailleurs n’est pas le plus grand attrait ni le plus sérieux mérite de son livre. <hi style="typo_Italique" rend="italic">Césarine</hi> est avant tout l’œuvre d’un dramaturge et d’un coloriste qui excelle dans la mise en scène et qui brosse d’une main rapide et vigoureuse des tableaux pleins de lumière et de mouvement. Ainsi, au début du livre, le tableau de la retraite de l’armée de l’Est, les scènes de la vie de collège, le « petit caboulot » de la rue Cujas, le cabinet littéraire de la rue Toullier, et, dans la seconde partie du roman, la peinture de la Commune au quartier Latin, puis celle de l’entrée des troupes de Versailles victorieuses de l’émeute, sont des morceaux narratifs et pittoresques où le décor et les personnes, les êtres et les choses, qui sont des êtres à leur façon, nous passent et nous restent devant les yeux, tant la vision nette et ardente de l’auteur nous fait voir à notre tout et nous empêche d’oublier ce qu’il a saisi. Cette prose colorée, qui n’est, grâce à Dieu ! de la prose poétique, est vraiment la prose d’un poète qui sait la magie des mots. C’est là qu’on reconnaît l’écrivain. Donnez-lui le vocabulaire de tout le monde. Sans procédés – car une manière n’est pas tant un procédé qu’un don naturel, développé et exercé, pour écrire ou pour peindre autrement que les autres, – sans luxe d’adjectifs et sans artifice de métier, avec quelques termes sonores et lumineux, placés où il faut, il rend notre oreille plus contente, notre regard plus satisfait, notre impression plus profonde et plus durable ; il nous laisse plus que personne l’idée de la vie, parce que la vie lui a d’abord parlé à lui-même en termes plus expressifs et avec un accent qu’il retrouve lorsqu’il la traduit. Voilà donc surtout ce que je goûte, pour ma part, dans <hi style="typo_Italique" rend="italic">Césarine </hi>: le mouvement et la couleur, la vie enfin. Vous me direz que tout ce qui est vivant n’est pas immortel. Eh ! sans doute ! Mais c’est déjà beaucoup pour une œuvre, même inégale, que d’être vivante : il y en a tant qui sont mortes, en venant au monde !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

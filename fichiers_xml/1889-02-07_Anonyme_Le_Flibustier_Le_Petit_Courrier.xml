@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1889_8</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">07/02/1889</term>
+        <term type="title">Le Flibustier</term>
+        <term type="author">Anonyme</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Petit Courrier</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Anonyme, « Le Flibustier » <hi style="typo_Italique" rend="italic">Le Petit Courrier</hi>, 7 février 1889, p. 3-4.</head>
+  <p style="txt_Normal">Peut-être est-il bien tard pour parler du <hi style="typo_Italique" rend="italic">Flibustier</hi>, mais nous nous reprocherions, en n’en disant pas un mot, de nous faire complice de l'indifférence du public angevin. C'est en effet, devant une salle à moitié vide, qu’on a joué et très bien joué l’excellente comédie de Jean Richepin.</p>
+  <p style="txt_Normal">Était-ce bien indifférence ? Ne se défiait-on pas plutôt systématiquement de l’illustre blasphémateur ? Au reste il n’importe. Rien n’est indifférent de ce que produit Richepin, — et nous ne comprendrions guère qu’on lui gardât rancune de ses Blasphèmes brutalement proférés dans une langue superbe, à lui qui a fait les Marches Touraniennes, à lui qui a jeté le sauvage et sublime cri de révolte des Parias, à lui qui s’est élevé dans la Requête aux étoiles jusqu'à la plus pure poésie.</p>
+  <p style="txt_Normal">Ce serait se faire de Jean Richepin une idée fausse et injuste, que de voir seulement en lui un blasphémateur de génie. Il sait plier à tous les genres son immense talent, dont la souplesse, n’est égale qu'à la sauvage et mâle énergie. Ceux-là peuvent être surpris, qui vont entendre le <hi style="typo_Italique" rend="italic">Flibustier</hi> avec une idée préconçue : dans cette comédie on ne reconnaît l’auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> qu’à son amour pour la mer, qu'il a déjà chantée, au relief étonnant du vers, au coloris puissant de la phrase et à la magie du style. </p>
+  <p style="txt_Normal">On a pu critiquer la manière dont l’action est conduite : il nous a semblé néanmoins que l’intérêt ne languissait pas un seul instant. Si la cause en est dans l’art merveilleux du poète, dont le vers étincelant nous tient sans cesse sous le charme, le but n’en est pas moins atteint, et l’on est assez mal venu à discuter le procédé.</p>
+  <p style="txt_Normal">Qu'importe aussi l’invraisemblable du point de départ de l’intrigue ? Il est assez étrange sans doute que Legoez, fût-ce après de longues années, reconnaisse dans Jacquemin son petit-fils Pierre. Mais avec quelle adresse cette erreur est ménagée. Et puis, le point de départ d’une pièce est chose bien accessoire : au théâtre ce sont des situations dramatiques qu’il faut, et elles ne manquent pas dans le <hi style="typo_Italique" rend="italic">Flibustier</hi>.</p>
+  <p style="txt_Normal">Au reste ce qui fait l’incontestable supériorité de cette comédie, c’est l’exquise poésie, dont elle est empreinte, c’est la couleur locale qui la rehausse, c’est le sentiment intense de la nature dont elle imprégnée. Certes en écrivant ce vers :</p>
+  <p style="txt_Normal">Nature, je te hais, pour t'avoir trop aimée. </p>
+  <p style="txt_Normal">Richepin se trompait, et la seconde partie de sa phrase était la seule vraie. C’est son {4} propre amour de la mer qu’il fait exprimer au vieux Legoez et à Janik.</p>
+  <p style="txt_Normal">Il semble qu’il a pris à tâche de rendre dans son <hi style="typo_Italique" rend="italic">Flibustier </hi>tous les sentiments dont il avait fait jadis si bon marché. Certaines gens n’ont pas laissé de s’en étonner ; quelques critiques en ont été presque déconcertés et l’ont même écrit. Pour nous, s’il faut considérer le <hi style="typo_Italique" rend="italic">Flibustier</hi>, non pas en lui-même, mais par rapport aux ouvrages qui l’ont précédé, nous avouons ne lui trouver que plus de charmes, émanant de l’auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Il a d’abord ainsi tout l’attrait d’une surprise. Et puis c’est un grand plaisir (pour les seuls sceptiques, il est vrai) de constater qu’un auteur a su être, ou, ce qui revient au même, a su paraître sincère, dans l’expression de sentiments et d’idées qui semblent aux partisans entêtés de la logique de voir réciproquement s’exclure.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
+

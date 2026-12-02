@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1889</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1889-11-16</term>
+        <term type="title">Les Types de Paris</term>
+        <term type="author">Henri Laujol</term>
+        <term type="publisher">La Revue politique et littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henri Laujol, « Les Types de Paris », <hi style="typo_Italique" rend="italic">La Revue politique et littéraire</hi>, 16 novembre 1889, p. 638.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Voici un charmant livre, en manière d’album, où Paris est célébré par des Parisiens. Et quels Parisiens, s’il vous plaît ! Ce sont, pour ne citer que les plus illustres, deux Provençaux, MM. Alphonse Daudet et Émile Zola ; c’est un Normand, Guy de Maupassant ; puis, M. Paul Bourget, un fils de l’Auvergne, et M. Jean Richepin, qui vient on ne sait d’où. Mais qu’importe leur pays d’origine ? Il est fort rare que les Parisiens véritables naissent à Paris, et quand bien même ils y naîtraient, cela ne prouverait rien. Naître Parisien, tout bonnement et sans plus d’efforts, ce serait en vérité trop facile ! Disons qu’on le devient, si l’on en est digne. Or les vingt auteurs de ce volume ont tous mérité de le devenir, ils le prouvent en aimant Paris jusque dans ses verrues, comme disait l’autre, jusque dans ses camelots, dans ses pâtres et dans ses cochers, jusque dans les libres citoyens qui le balayent, jusque dans les nobles étrangers qui y font la fête. Je signale ce dernier trait, parce que j’y vois le triomphe de 1’amour quand même et l’aveu de la passion qui a abdiqué.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

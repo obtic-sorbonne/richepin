@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1888</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1888</term>
+          <term type="title">Comédie-Française : le Flibustier, comédie en trois actes en vers, par M. Jean Richepin</term>
+          <term type="author">Louis Ganderax</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Revue des Deux Mondes, 3e période, tome 87</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Louis Ganderax, « Comédie-Française : <hi style="typo_Italique" rend="italic">le Flibustier</hi>, comédie en trois actes en vers, par M. Jean Richepin », <hi style="typo_Italique" rend="italic">Revue des Deux Mondes</hi>, 3<hi style="typo_Exposant" rend="sup">e</hi> période, tome 87, 1888, p. 931-938.</head>
+          <p style="txt_Normal">Le Flibustier, par Jean Richepin… Oh ! c’est horrible, évidemment ! On ferme les yeux pour ne pas Voir ce drame de sac et de corde. Et, sur le voile obscur des paupières, une hallucination éclate en broderie de feu.</p>
+          <p style="txt_Normal">Au bastingage d’un navire une bande forcenée grimpe et s’accroche : des regards furieux, des coutelas serres entre des dents féroces, des tranchans de haches parmi des loques bizarres… A la force des poignets, ces enragés sautent sur le pont : et voici les coutelas dardés, les haches qui tournoient, et le vomissement de flamme des espingoles. Dieu ! quels jets de sang, et quels ruisseaux ! .. Mais à l’odeur de la poudre, à l’odeur de cette boucherie, se mêlent à présent celles de l’eau-de-vie et du rhum. Au milieu des imprécations jaillissent des cris aigus : il y avait des femmes à bord ! Après le massacre, avec le pillage, c’est l’orgie et le viol. Quoi encore ? Ils sont échappés, ces truands, des arsenaux de l’enfer : ils pratiquent des scélératesses et des voluptés que n’inventeraient pas les hommes. Pour donner une suprême secousse à leurs nerfs dans le délire de l’ivresse et dans l’extase bestiale, pour se lancer d’un seul coup jusqu’à l’autre monde et y remporter leur butin, ils vont au moins faire sauter le navire ! C’est le capitaine de ces démons, le plus terrible d’entre eux et aussi de plus beau, qui approche de la soute une mèche flamboyante… Avec sa « peau jaune » et ses « yeux de cuivre » et son « mépris des lois, » n’est-il pas vrai qu’il ressemble, cet écumeur de mer, à l’auteur de la Chanson des gueux, à l’auteur des Blasphèmes ? .. Il plonge la mèche : ah ! bouchons-nous les oreilles !</p>
+          <p style="txt_Normal">… Rien, on n’entend rien ; .. on écarte un peu les paumes, et puis on ouvre un œil, prudemment ; et voici ce qu’on aperçoit.</p>
+          <p style="txt_Normal">Pour décor : l’honnête logis d’une famille bretonne, au bord de l’Océan ; pour acteurs : le chef de cette famille, « ancien patron au cabotage, » sa bru, sa petite-fille, son petit-fils (cousin de sa petite-fille), un ami de son petit-fils. Le vieux marin est un patriarche, la bru est une excellente dame, la petite-fille une jouvencelle adorable : où donc est le flibustier ? C’est l’ami, c’est le petit-fils lui-même qui prennent ce titre ; mais ces braves garçons, apparemment, n’ont souscrit « le pacte de flibuste » que pour s’engager l’un envers l’autre à des devoirs particuliers, dont l’étroitesse renforcera l’intérêt de l’action : ils ne sont « frères de la côte » que pour être frères d’armes avant de se trouver rivaux.</p>
+          <p style="txt_Normal">Mon Dieu ! comme c’est donc timide, un flibustier !</p>
+          <p style="txt_Normal">Ainsi murmure la gentille héroïne. Et l’on se demande si M. Richepin lui-même, pour présenter au public des flibustiers pareils, serait devenu timide, par miracle.</p>
+          <p style="txt_Normal"/>
+          <p style="txt_Normal">Non pas ! mais il est avisé. Parce qu’il a chanté les vagabonds, le croyez-vous extravagant ? Parce qu’il a déblatéré contre Dieu, le croyez-vous possédé ? Il est sain d’esprit et lucide ; il a toute sa tête, qui est une tête française. « Touranien, » soit ! il est Touranien de Touraine. Pour l’équilibre moral, il en remontrerait à un Flamand ; pour la finesse, à un Gascon. Pensiez-vous sérieusement qu’il produisit sur la scène des héros scandaleux, qu’il leur commandât des tours extraordinaires ? Pas si bête ! Il sait bien que nos amateurs de spectacles ne veulent pas être inquiétés ni même étonnés. D’ailleurs, il est poète : il n’aborde le théâtre qu’avec une singulière défiance ; il s’oblige plus strictement qu’un autre à respecter la coutume de l’endroit. Bon vieillard, bonne fillette, bons flibustiers, je veux dire bons jeunes gens, amoureux et rivaux, n’offenseront et ne surprendront personne… A l’heure même où il les pose sur les planches, M. Richepin lâche dans le roman (Césanne) des créatures autrement curieuses, il leur permet des aventures autrement violentes !</p>
+          <p style="txt_Normal">Ici, à la Comédie-Française, le grand-père attend le retour de son petit-fils, parti depuis quinze ans et fiancé à sa petite-fille. Il espère tous les jours le voir entrer dans le port, et la douce enfant flatte sa manie. Tandis que la bru, plus raisonnable et plus décourageante, garde la maison, un matelot inconnu se présente ; il demande si son ami Pierre n’est pas revenu. Non ? Alors, c’est que Pierre est mort. Jacquemin, — c’est le nom du matelot, — rapporte un chapelet et quelques ustensiles que le camarade lui avait confiés ; il les pose, comme par hasard, sur une table. — Que diriez-vous si Janik, la petite cousine, et le bonhomme Legoëz, le grand-père, à l’aspect de ces objets familiers, s’écriaient : « Pierre est vivant ! » et s’ils prenaient Jacquemin pour Pierre ? Que diriez-vous si la bru soufflait à l’oreille de l’étranger : « Tant pis ! Ne les détrompez pas : le vieux en mourrait ! » Que diriez-vous si Janik s’éprenait de Jacquemin, croyant aimer son fiancé ? Ensuite, au moment où l’on allait se passer de lui le mieux du monde, que diriez-vous si Pierre débarquait ? Si les deux amis s’affrontaient avec colère ? Si le dernier venu, enfin, récompensait par sa générosité les scrupules qu’avait montrés d’abord le premier ; s’il emportait à son tour le prix de délicatesse, et n’emportait que cela en Amérique, retournant à ses affaires et laissant la jeune fille au Sosie malgré lui ?</p>
+          <p style="txt_Normal">Vous diriez que tout cela est conforme à l’usage du théâtre ; vous diriez même, si vous aviez l’érudition taquine et chicanière, que Scribe a conté jadis une histoire de ce genre : Théobald ou le Retour de Russie… A quoi M. Richepin répondrait sans doute qu’il n’en savait rien, mais que depuis le siècle des Νόστοι (Nostoi) jusqu’à celui de Théobald, la nature a fourni aux rhapsodes et aux vaudevillistes plus d’un exemple de ce cas : après beaucoup d’années, il n’est pas merveilleux qu’un homme soit pris pour un autre par des yeux que le cœur aide à se tromper. Vous pourriez répliquer, il est vrai, que M. Richepin est plus ingénieux que Scribe, et surtout que la nature. Théobald, naguère, était pris pour un frère, non pour un cousin ni pour un fiancé ; quand la tendresse de sa prétendue sœur s’animait un peu trop (on voit que la matière était délicate ! ), il ne devenait rival que de lui-même : c’est lui, en effet, lui Théobald, que la jeune fille avait commencé d’aimer, sur la foi du portrait que son véritable frère, dans une série de lettres, lui avait tracé de ce parfait ami. Ainsi Oreste et Pylade n’en venaient point aux prises ; le badinage ne tournait pas au drame. Notez qu’il ne se trouvait là personne pour abréger le malentendu : à quoi bon, d’ailleurs ? A moins que l’ingénue n’acceptât l’idée d’un inceste, il ne pouvait avoir de méchante conséquence. Ici, au contraire, la mère de Janik est auprès d’elle : il semblerait qu’elle dût la tirer d’erreur, et le plus tôt possible. Qu’elle berce le vieillard de ce pieux mensonge, soit ; mais la jeune fille ! Comment prolonge-t-elle sa méprise ? On se récrierait volontiers contre la vraisemblance de cet artifice ; et volontiers aussi on se plaindrait qu’on est gêné, pour être ému, de ce quiproquo sur lequel est fondée l’action pathétique.</p>
+          <p style="txt_Normal">Mais il advient que l’artiste, ayant ramassé sur la place publique une muscade usée par trop d’escamoteurs, la cisèle délicatement. C’est un morceau de subtile et charmante psychologie que l’examen de conscience de Janik, après que l’honnête Jacquemin l’a détrompée : or il fallait bien, pour qu’elle éprouvât ces divers sentimens, qu’elle fût détrompée trop tard ! Elle est infidèle à son fiancé, elle a laissé un intrus surprendre son âme… Et, de bonne foi, à présent, ce n’est pas le fiancé mort qu’elle pleure, mais l’intrus qui s’en va… Au fait, n’est-ce pas celui-ci, réellement, qu’elle aime, et ne l’aime-t-elle pas avec loyauté ?</p>
+          <p style="txt_Normal">Sainte vierge ! à mon vœu je ne fais pas injure,..</p>
+          <p style="txt_Normal">Puisqu’on l’aimant ainsi c’est Pierre que j’aimais !</p>
+          <p style="txt_Normal">Et de sa première tendresse à la nouvelle, Janik fait bravement la différence :</p>
+          <p style="txt_Normal">Ah ! mon amour d’hier n’était qu’amour de rêve ! ..</p>
+          <p style="txt_Normal">Elle sait nous intéresser davantage à celui d’aujourd’hui, plus solide et plus vivant ; et pour peu que le poète imagine un joli moyen d’en assurer le bonheur, nous serons satisfaits.</p>
+          <p style="txt_Normal">Nous le sommes donc ! .. Le père Legoëz, vieux marin, est toujours épris de la mer. Elle a dévoré tour à tour ses quatre fils, sans compter ses trois gendres ; n’importe :</p>
+          <p style="txt_Normal"/>
+          <p style="txt_Normal">Quoique fasse la vague,</p>
+          <p style="txt_Normal">C’est le nom du Seigneur qu’elle chante en passant !</p>
+          <p style="txt_Normal">Legoëz méprise un tantinet sa bru, il la réprimande vertement, parce qu’elle est « terrienne » de race et de cœur, parce qu’elle reproche à « cette chose » traîtresse, l’Océan, la mort de son mari et de son fils. Legoëz, pour première règle de conduite, impose cette loi à sa petite-fille :</p>
+          <p style="txt_Normal">Ne dis jamais du mal de Dieu ni de la mer !</p>
+          <p style="txt_Normal">S’il se remémore la figure de son petit-fils, il s’écrie : « Quels yeux, quand il guignait le flot ! » Il trouve bon que l’enfant soit parti ; car on ne devient marin qu’à force de « humer la mer. » Et lui-même, tous les jours, il faut que Janik aille le chercher sur le quai, — sinon,</p>
+          <p style="txt_Normal">à cligner des paupières,</p>
+          <p style="txt_Normal">Vers le large, il prendrait racine dans les pierres.</p>
+          <p style="txt_Normal">Eh bien ! Jacquemin est un fin matelot : en le voyant sous le nom de Pierre, Legoëz n’a pas eu de peine à reconnaître son sang. Il le pousse joyeusement vers sa petite-fille ; et comme Jacquemin, résistant à son propre cœur, se rejette en arrière, le bonhomme le gronde et l’encourage encore :</p>
+          <p style="txt_Normal">Ah ! mon gaillard, comment te les faut-il,</p>
+          <p style="txt_Normal">Si devant ces yeux-là, plus clairs que des étoiles,</p>
+          <p style="txt_Normal">Tu n’as pas l’âme en fête et du vent dans les voiles !</p>
+          <p style="txt_Normal">Or, quand survient le véritable Pierre, Legoëz peut bien mettre l’imposteur à la porte, et d’abord choyer son gars ; mais il a changé, en Amérique, le véritable Pierre ! De flibustier, il s’est fait chercheur d’or. Sous la terre, oui vraiment, c’est là qu’il a poursuivi et atteint la fortune. — « Sale métier ! » grogne le grand-père. — Autre chose : il veut emmener la famille là-bas, dans son domaine, à vingt jours de la mer ; même du plus fin haut de la montagne, on ne la voit pas. — « Triste endroit ! Hein, Janik ? » — Ce n’est pas Janik, assurément, qui va dire le contraire. Et, comme son cousin l’assure, avec un peu de moquerie, que, pour se consoler d’avoir perdu la mer, dans ce pays nouveau elle aura de larges fleuves, Legoëz l’interrompt :</p>
+          <p style="txt_Normal">Les fleuves ! Oui, je sais, ça coule à la dérive.</p>
+          <p style="txt_Normal">Sans doute, c’est de l’eau, de l’eau qui marche ; mais</p>
+          <p style="txt_Normal">Elle s’en va toujours et ne revient jamais.</p>
+          <p style="txt_Normal">Ce n’est pas comme ici. La marée est fidèle,</p>
+          <p style="txt_Normal">Elle a beau s’en aller au diable, on est sûr d’elle :</p>
+          <p style="txt_Normal">Au revoir ! au revoir ! dit-elle en se sauvant,</p>
+          <p style="txt_Normal">Car elle parle, car c’est quelqu’un de vivant.</p>
+          <p style="txt_Normal">Et tout ce qu’elle crie, et tout ce qu’elle chante,</p>
+          <p style="txt_Normal">La mer, selon qu’elle est d’humeur douce ou méchante !</p>
+          <p style="txt_Normal">Et tous les souvenirs des amis d’autrefois,</p>
+          <p style="txt_Normal">Dont la voix de ses flots a l’air d’être la voix !</p>
+          <p style="txt_Normal">Et les beaux jours vécus sur elle à pleines voiles !</p>
+          <p style="txt_Normal">Et les nuits où l’on croit cingler vers les étoiles !</p>
+          <p style="txt_Normal">Ah ! mon Pierre, mon gars, tout ça, ce n’est donc rien ?</p>
+          <p style="txt_Normal">Maudit soit le pays qui t’a rendu terrien !</p>
+          <p style="txt_Normal">Il peut être plein d’or ; je n’en ai pas envie.</p>
+          <p style="txt_Normal">Certes, je n’irai pas y terminer ma vie.</p>
+          <p style="txt_Normal">Pour moi, tout vent qui vient de terre est mauvais vent.</p>
+          <p style="txt_Normal">Un vrai marin, ça meurt sur la mer, — ou devant.</p>
+          <p style="txt_Normal">Après cela, il suffira que le bonhomme revoie Jacquemin et qu’il se rappelle</p>
+          <p style="txt_Normal">Sa façon d’être gai quand il parle du flot.</p>
+          <p style="txt_Normal">il approuvera sans peine le sacrifice de Pierre : n’est-ce pas la mer elle-même qui a fiancé Janik et Jacquemin ?</p>
+          <p style="txt_Normal">La mer ! On a dit que le principal personnage d’Athalie était Dieu ; le principal personnage du Flibustier, c’est la mer. Elle ramène un absent, puis l’autre, selon l’ordre établi par sa préférence, qui déconcerte les projets des hommes ; elle gouverne l’âme de l’aïeul, elle lie et délie les cœurs des jeunes gens. Elle est aussi le personnage le plus original. Ce n’est pas une toile de fond, cette « chose » bleue qu’on voit par la fenêtre ouverte, ce n’est pas un décor emprunté au magasin du vaudeville ou de l’opéra-comique ou même de la tragédie ; ou plutôt ce n’est pas une « chose, » mais, comme dit le vieux marin, « c’est quelqu’un de vivant, » et dont la vie est, pour la première fois peut-être, exprimée sur le théâtre.</p>
+          <p style="txt_Normal">C’est que M. Richepin y croit fermement, à cette force de la nature, c’est qu’il l’a sentie, qu’il l’a aimée : s’il n’est plus le poète de la Chanson des Gueux ni des Blasphèmes, — ni, d’ailleurs, en cette pure histoire de fiançailles, celui des Caresses, — il est toujours le poète de la Mer. Pour qu’elle fût célébrée sur la scène, et célébrée avec vraisemblance, avec convenance, il a communiqué un peu de sa foi, un peu de sa passion à ces héros de comédie. Sans doute, c’est M. Richepin qui l’inspire, mais c’est le père Legoëz ou bien Janik ou Jacquemin qui parle. Elles vivent donc, à leur tour, ces figures humaines : elles vivent pour l’amour de la mer et par sa vertu, elles vivent plus ou moins selon qu’elles ressentent sa puissance et l’honorent avec plus ou moins d’énergie. Pas plus que je ne doute de l’existence de la mer, je ne saurais douter de l’existence du père Legoëz.</p>
+          <p style="txt_Normal">Il y a une raison encore pour que ces braves gens, même employés à nouer et à dénouer une action de vaudeville pathétique, ne me paraissent pas des fantoches : c’est qu’ils jasent comme des personnes naturelles ! S’il apparaît que, pour la raison, pour le bon sens et même la malice, M. Richepin est Français, il l’est plus encore, on s’en doutait déjà, pour la langue et pour le don d’exprimer en vers la réalité la plus humble. Il prête à ces héros tout simples un vocabulaire, un style, j’allais dire une prosodie, je dirai au moins un rythme, qui peuvent être les leurs, et qui sont d’un poète. Les mots sont drus, la phrase alerte, le vers a de l’assurance et de l’aisance : il a de la tenue, et fait cependant les mouvemens qu’il faut pour s’accommoder au discours et au dialogue. Ce n’est point un saltimbanque, désarticulé à plaisir et pour émerveiller les badauds, mais un « gars » dont les muscles roulent librement pour mener à bien quelque utile besogne. La sobriété, la couleur de cette poésie, sont admirables. Et que parlais-je de vaudeville pathétique ? Je regardais, sans doute, et n’écoutais pas : je n’entends, je ne vois plus qu’une idylle héroïque. J’oublie Théobald ou le Retour de Russie pour me souvenir plutôt du poème de Tennyson : Enoch Arden. Auprès du chef-d’œuvre anglais, l’œuvre française a sa noblesse, plus simple ou du moins plus franchement populaire. A je ne sais quelle saveur, on la reconnaît plus proche de la terre et du flot : Enoch Arden, c’est du pain blanc ; le Flibustier, c’est du pain bis, excellemment salé, selon l’usage de la côte, par quelques gouttes d’eau de mer.</p>
+          <p style="txt_Normal">Enfin, pour aider à l’illusion dramatique, pour donner à ces personnages, s’il en était besoin, un suprême vernis d’humanité, ces comédiens étaient là : M. Got, M. Worms, Mme Worms-Barretta et leurs camarades.</p>
+          <p style="txt_Normal">M. Laroche ne pouvait que sauver le rôle de Pierre : il l’a sauvé, en effet. Mme Pauline Granger, même avec moins de sécheresse, avec une physionomie moins bourgeoise et plus campagnarde, n’aurait pas fait de Marie-Anne, la mère de Janik, une figure bien intéressante. Représenter ces terriens, dans cette comédie marine, ce n’était pas avoir la meilleure part. Mais les éloges nous manquent pour Mme Worms-Barretta, pour son mari et pour le doyen de la maison. Elle a incarné, cette jeune femme, le type rêvé par le poète : « bon air, bon cœur, l’esprit subtil, » évidemment elle a tout cela. Elle respire la santé, la vertu, mais la fine santé, la vertu gentille ; elle respire l’esprit, la malice, mais l’esprit sensé, la malice honnête : elle est d’abord la bienvenue. Elle ouvre la bouche : elle a précisément la voix de son visage et de sa taille, ni trop considérable ni trop mince, et fraîche et souple à ravir. Et sa diction et ses attitudes, elles sont justement les siennes : toute sagesse et tout charme. Savez-vous que, par l’accord de ces dons et de ce talent, voilà une comédienne vraiment unique ? Voilà, au théâtre, un parfait exemplaire d’une aimable espèce de Française : pendant l’exposition de 1889, je voudrais que Mme Worms-Barretta parût souvent sur la scène ; elle donnerait aux étrangers une juste et bonne idée de la nation. — Pour ce Jacquemin, d’autre part, on est bien aise qu’il l’épouse à la fin de la pièce, et même qu’il s’en aille avec elle après le spectacle : il s’opère, dans l’imagination du public, une fusion intime du personnage et de l’acteur, et l’on se réjouit, voyant cette jeune femme, de penser que celui-ci est son homme. Un homme ; en effet ! Ses yeux et sa voix le jurent ; et c’est bien le cœur d’un mâle qui fait vibrer sa poitrine. La vigueur et la précision de son art, la ferveur et la mesure de son jeu, autant que des beautés, paraissent des vertus viriles. Aussi quelle sympathie ! On brûle, on souffre avec lui, quand il commence d’aimer Janik et s’efforce d’étouffer son amour ; on suit son discours, à perdre haleine, quand il révèle désespérément à la jeune fille qu’il n’est pas son fiancé ; on s’indigne, on se révolte, on éclate en prenant feu à sa colère, sous les outrages de son rival ; on se croit l’âme aussi généreuse, la gorge aussi sonore, la parole aussi nette, la mimique aussi tranchante et aussi touchante que la sienne, et l’on s’applaudit ! — Mais comment, pour qui ne l’a pas vu, évoquer M. Got ? Il est marin et vieux marin, depuis le bonnet jusqu’aux semelles. Ses épaules se sont voûtées dans l’entrepont, ses jambes se sont arquées au bercement du roulis. Dans son œil clair, d’une franchise enjouée, c’est le flot qui brille. C’est du sel déposé par les vents que son poil de loup de mer est blanchi et raidi. C’est la brise qui a fortifié ses cordes vocales et leur a donné ce beau timbre. Quand il remue, quand il parle, on reçoit par bouffées dans la salle une bonne senteur de marée ! Dans tout cela point de simagrée, point d’artifice : en vérité, ce vieillard a l’âme d’un marin, l’âme de la mer. Où donc aurait-il pris cette bonhomie et cette puissance, tant de simplicité alliée à tant de grandeur ? Il met dans l’idylle, sans la troubler aucunement, une figure d’épopée.</p>
+          <p style="txt_Normal">Le public de la Comédie-Française avait mangé son pain bis ou son pain blanc le premier ; il a été surpris ensuite par le goût d’un singulier petit gâteau qu’on avait demandé pour lui à M. Théodore de Banville… Un cri d’admiration était parti, cet hiver, du Théâtre-Libre : « Un chef-d’œuvre nous est né, un mignon chef-d’œuvre ! » On s’est empressé, rue Richelieu, d’adopter cette merveille : peu s’en faut, une fois là, qu’elle n’ait causé un scandale.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

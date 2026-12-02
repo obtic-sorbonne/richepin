@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1888_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">27/05/1888</term>
+          <term type="title">Théâtre Français – Le Flibustier, 3 actes en vers, par Jean Richepin</term>
+          <term type="author">L. Roger-Milès</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Courrier français</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">L. Roger-Milès, « Théâtre Français – Le Flibustier, 3 actes en vers, par Jean Richepin », <hi style="typo_Italique" rend="italic">Le Courrier français</hi>, 27 mai 1888, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La pièce que la Comédie-Française vient de représenter, et qui a été pour Richepin l’occasion d’un succès retentissant, est comme un dernier chapitre ajouté à son beau livre de <hi style="typo_Italique" rend="italic">la Mer</hi>. Dans le poème, Richepin a célébré <hi style="typo_Italique" rend="italic">l’infiniment bleue</hi>, et les gas, qui meurent d’elle et pour elle : dans la pièce, il a sacrifié aux mêmes héros, car la mer aussi y a beau rôle. Pour une fois, elle a été clémente, et elle a rendu, même plus, ce qu’elle avait pris. Le sujet est bien simple et il demeure avec une importance dramatique suffisante pour permettre aux caractères créés par le poète de se développer dans toute leur force, toute leur puissance.</p>
+          <p style="txt_Normal">C’est Legoëz, le vieux marin, qui veut mourir devant les flots délicieusement perfides, parce qu’il a passé l’âge de mourir sur eux ; c’est Pierre, le petit mousse parti depuis quinze ans, et qui, jeté sur une côte lointaine, est devenu terrien, chercheur d’or et bourgeois de fortune ; c’est Jacquemin, le flibustier qui, lui, ne renie pas le rude métier de la mer ; c’est Janik, la douce et fidèle promise, dont un quiproquo change l’amour ; c’est Marie-Anne, la mère que toutes les angoisses souffertes laissent sans volonté, terrienne, pour qui la vie est une continuelle tempête. Jamais le vers de Richepin n’a été plus superbe, plus large que dans cette nouvelle œuvre, et l’on ne peut qu’admirer cette langue qui vous transporte et qui vous remplit l’âme de ses vibrantes sonorités. Celui qui écrit de telles pages est, lui aussi, un gas.</p>
+          <p style="txt_Normal">L’interprétation a été fort remarquable : MM. Got et Worms, Mme Barretta-Worms ne méritent que des éloges. Je ferai quelques réserves pour M. Laroche, qui n’a pas dessiné avec assez de vérité le difficile personnage de Pierre, et pour Mme P. Granger, qui prête à Marie-Anne une allure un peu monotone.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

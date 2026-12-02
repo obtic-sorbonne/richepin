@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1890</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1890-03-01</term>
+          <term type="title">Une souscription</term>
+          <term type="author">André Maurel</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Annales politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">André Maurel, « Une souscription », <hi style="typo_Italique" rend="italic">Annales politiques et littéraires</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mars 1890, p. 286-287.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Ce n’est pas la première fois que M. Paul Verlaine entre à l’hôpital, et ce n’est pas non plus la première fois que ses amis se cotisent pour lui fournir les moyens, sinon de sortir de la maison de santé, car on en sort toujours, du moins de ne pas échouer à l’asile de nuit, une fois la porte de Bichat franchie.</p>
+          <p style="txt_Normal">Mais c’est peut-être la première fois qu’un appel public est fait à tous les lettrés en faveur du poète saturnien, de celui que toute notre génération admire et pour lequel, entre vingt autres, elle a un culte passionné, contrairement à ce que disait l’autre jour un de nos aînés, qui nous reprochait de ne pas avoir le respect et l’adoration des gloires littéraires.</p>
+          <p style="txt_Normal">M. Léon Deschamps reçoit depuis quinze jours les adhésions de tous ceux qui ont vingt ans et croient à l’art moderne, et, à en juger par le nombre des souscripteurs, le reproche qui était fait dernièrement par un critique ordinairement plus indulgent et moins passionné n’a pas toute la vigueur de la justice et de la vérité. A peine, en effet, avait-on fait savoir dans les journaux que M. Deschamps recevait des souscriptions de 3, 5 et 20 francs pour un volume de Paul Verlaine, à peine la jeunesse littéraire sut-elle qu’elle avait là l’occasion de montrer combien elle aimait — et cela sans tapage — son maître vénéré, que les lettres affluèrent, 30, boulevard Arago. Si c’est là dédain des ancêtres et respect du talent, où donc trouverons-nous l’hommage et la déférence ?</p>
+          <p style="txt_Normal">Et puisque l’occasion m’en est offerte à propos de cette souscription, je vais essayer d’établir nettement les rapports du poète de Sagesse avec ceux, jeunes et vieux, qui ont vécu et vivent avec lui en ces dernières années.</p>
+          <p style="txt_Normal">Il est fort possible et même fort probable — pour ne pas dire certain — que la génération qui précède la nôtre, c’est-à-dire celle des hommes de trente-cinq à cinquante ans, ait {287} pour M. Verlaine le plus profond respect et la plus grande admiration. Mais à part un ou deux des maîtres — tout au moins des « installés » — de notre époque, il n’en est guère qui aient fait preuve publique de leur vénération pour le « pauvre Lélian ».</p>
+          <p style="txt_Normal">Même parmi ses plus contemporains, ceux qui fréquentèrent avec lui les cénacles du Parnasse, bien peu se plurent à reconnaître en lui leur maître. Où sont les hommages, le pieux agenouillent intellectuel des pannassions qui furent ses amis et ses compagnons ? Seul peut-être parmi ceux-ci M. Anatole France proclame aujourd’hui la grandeur de Paul Verlaine, qui, l’autre jour encore, lançait un si beau cri d’amour, si tendre et si touchant, vers son ami, parce que, lui aussi, est de ceux qui s’attendrissent aux émotions et aux idées des hommes. Les autres suivirent la fortune de MM. Coppée et Mendès et, à la faveur des quinze années d’absence de leur frère de lettres, l’oublièrent.</p>
+          <p style="txt_Normal">Lorsque le poète de <hi style="typo_Italique" rend="italic">Jadis et Naguère</hi> reparut, publiant des vers qui effarèrent ceux qui le croyaient resté à la poétique des <hi style="typo_Italique" rend="italic">Poèmes saturniens</hi> et de la <hi style="typo_Italique" rend="italic">Bonne Chanson</hi>, lorsque Paul Verlaine donna <hi style="typo_Italique" rend="italic">Sagesse </hi>et <hi style="typo_Italique" rend="italic">Parallèlement</hi>, l’oubli s’accentua... Et plus jamais on ne parla de Paul Verlaine que comme d’une pauvre âme de poète ayant donné des espérances, mais que la vie avait brisée. Verlaine devenait un souvenir tendre pour ses contemporains, il n’était plus un maître.</p>
+          <p style="txt_Normal">Pouvait-il l’être, en effet ? Devenu poète ému et sensitif, n’étant plus le parnasses d’autrefois, mais un maître vraiment moderne, un poète idéaliste et mystique, naïf et tendre, bref abjurant tout son passé d’impassible pour être la voix rythmée qui exprimait le tourment et la joie des âmes vibrantes et troublées, pouvait-il rester ami aux parnassiens ? Seul, M. Anatole France se souvint de son compagnon, et Verlaine eût peut-être été oublié, ou presque, si son état d’âme n’était venu justement correspondre, en précurseur, au mouvement littéraire qui s’affirme aujourd'hui.</p>
+          <p style="txt_Normal">De tous nos poètes, en effet, M. Paul Verlaine est celui dont l’âme correspond le plus à l’âme littéraire moderne. Le respect de la forme, hérité des Goncourt en particulier, le fait bien davantage le poète des psychologues que M. Sully Prudhomme, dont la philosophie nous satisfait cependant si complètement. Parcourez ses derniers volumes : <hi style="typo_Italique" rend="italic">Sagesse, Parallèlement, Amour</hi>, et ce <hi style="typo_Italique" rend="italic">Bonheur </hi>dont nous connaissons déjà des fragments, vous y trouverez cette sincérité d’accent, cette complaisance à l’analyse intime, cet amour du détail idéaliste, ces inquiétudes et ces tressaillements qui sont le résultat d’un cœur tourmenté, soumis à toutes les inflexions d’idées, ce dilettantisme, ce vague dans l’opinion, cet échappement continuel de la certitude qui ne permet pas l’affirmation, cette acuité nerveuse dans la sensation, ce mysticisme rayonnant, cette mélancolie douce —- si douce qu’elle sourit souvent — toutes ces qualités qui sont la marque de Paul Verlaine. Elles sont aussi celle de la génération qui grandit... Qualités ?... Défauts ?...</p>
+          <p style="txt_Normal">« Laisse, laisse, ô mon âme, flotter l’image, » dit Amaury dans Volupté. Et Verlaine, avec les modernes, laisse flotter l’image, car tout n’est qu’imagé, que rêve berceur de la vie, que flottante illusion.</p>
+          <p style="txt_Normal">Je ne sais si M. Verlaine, dans son lit de Bichat, parcourt les quelques opuscules ou revues où la jeunesse littéraire lui rend ses devoirs. Peut-être ses habitudes extérieures n’ont-elles pas changé avec son âme et s’en tient-il encore, pour ses lectures, aux brochures d’autrefois. Qu’importe ! S’il n’a pas la consolation de se voir universellement admiré par la foule des jeunes qu’il ne connaît pas, ceux-ci ont du moins la joie et l’orgueil légitime de se réclamer de leur père vénéré. Il n’est pas, je crois, un seul des jeunes hommes de lettres qui ne lui ait rendu ses devoirs avec piété ; je ne citerai, pour mémoire, que la belle étude de Jules Tellier, dans laquelle se résument les sentiments de tous ceux qui vibrèrent avec lui... Dans l’avenir, lorsque les historiens classeront les imaginatifs, Verlaine sera placé en tête du mouvement actuel. Et l’on dira alors qu’ils furent bien partagés ceux qui mirent en lui leur foi, et que peut-être, dans le Parnasse, Paul Verlaine eut la meilleure part, parce qu’il sut — comme le fit d’ailleurs aussi M. Anatole France descendre de sa colonne de jaspe pour se mouler à la vie, aimer, se réjouir et souffrir.</p>
+          <p style="txt_Normal">Que les modernes laissent donc passer les amertumes des aînés. Ils ont pour eux le plus bel apanage, qu’on leur envie : la jeunesse. Et quoi qu’on dise, ils ont toujours l’amour du beau. Peut-on réellement leur reprocher de préférer, parmi leurs maîtres, ceux qui répondent plus exactement à leurs goûts ? Le succès de la souscription est là pour prouver que l’on sait encore aujourd’hui être enthousiaste et naïf.</p>
+          <p style="txt_Normal">André Maurel.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

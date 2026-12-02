@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1889_14</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">09/11/1889</term>
+        <term type="title">L’exposition décennale du roman français – Jean Richepin</term>
+        <term type="author">F***</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Figaro, supplément littéraire du dimanche</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">F***, « L’exposition décennale du roman français – Jean Richepin » <hi style="typo_Italique" rend="italic">Figaro, supplément littéraire du dimanche</hi>, 9 novembre 1889, p. 178.</head>
+  <p style="txt_Normal">C'est chose vraiment curieuse que cette façon dont le public s'obstine à ne vouloir estimer un écrivain que dans le genre spécial où il s'est illustré tout d'abord. Longtemps, on ne voulut admirer en Balzac que « l'auteur d'Eugénie Grandet », et lui, qui avait enfanté tant d'autres œuvres magnifiques, pensait mourir de rage chaque fois qu'on le saluait de ce compliment abhorré ; pour quantité de gens, François Coppée est demeuré « l'auteur du <hi style="typo_Italique" rend="italic">Passant</hi> », Sully Prudhomme, « le poète du Vase Brisé », et le nom glorieux de Leconte de Lisle n'évoque, pour beaucoup, d'autre souvenir que celui de la pièce, trop fameuse à son gré, des <hi style="typo_Italique" rend="italic">Poèmes Antiques </hi>:</p>
+  <quote rend="quotation" style="txt_Citation">Midi, roi des étés, épandu sur la plaine.</quote>
+  <p style="txt_Normal">Cette façon de, spécialiser de force un écrivain, de vouloir le contraindre à ne pas changer sa manière, est passablement tyrannique et injuste. M. Jean Richepin en a souffert plus que tout autre son cas est même particulièrement instructif à ce point de vue.</p>
+  <p style="txt_Normal">***</p>
+  <p style="txt_Normal">Depuis le gros tapage que fit, à son apparition, <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>, on a bien consenti à considérer Richepin comme un maître poète, à discuter avec passion et, plus tard, à admirer d'enthousiasme <hi style="typo_Italique" rend="italic">Les Caresses</hi>, <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi> et <hi style="typo_Italique" rend="italic">La Mer</hi>. Même, on lui concéda qu'il savait écrire pour le théâtre, charpenter un drame solide, violemment tragique ou délicatement idyllique, et qu'il possédait le secret des éloquentes tirades, en vers ardents, sonores, aux beaux rythmes, aux rimes superbes. Mais dès qu'il eut l'audace étrange de vouloir écrire un roman, il fut a priori décidé qu'il ne saurait pas s'en tirer, et, l'œuvre faite, beaucoup, sans daigner la lire, furent d'accord à la juger dénuée d'intérêt.</p>
+  <p style="txt_Normal">C'est aller, croyons-nous, un peu vite en besogne.</p>
+  <p style="txt_Normal">La France est, en ce moment-ci, follement riche en romanciers de talent en tout autre pays ou à tout autre époque, celui qui a écrit <hi style="typo_Italique" rend="italic">Madame André</hi> ou <hi style="typo_Italique" rend="italic">Miarka la fille à l'Ourse</hi>, serait considéré comme un maître du genre ; même si Richepin avait débuté par la prose, il serait vraisemblablement l'un des cinq ou six prosateurs les plus lus de ce temps, car ses livres sont faits à la fois pour plaire au grand public et pour enchanter les lettrés.</p>
+  <p style="txt_Normal">Ils sont mouvementés, intéressants et dramatiques, presque comme des {179} romans d'aventure ; la belle poésie les emplit, et l'amour, l'amour terrible ou l'amour charmant ; ils sont pétris de bonne pitié pour ceux qui souffrent, pour les pauvres, pour les faibles surtout, faciles à l'espoir, prompts au découragement, condamnés par avance à ne jamais édifier une œuvre ; presque toujours, la donnée de ces livres repose sur quelque belle idée philosophique profondément humaine et vraie ils sont enfin merveilleusement bien écrits, par un styliste infiniment habile pour qui l'art n'a point de secrets. </p>
+  <p style="txt_Normal">Voilà, n'est-il pas vrai, de quoi présager un copieux succès ! Et notez que ces qualités ne passent pas inaperçues nous ne sommes pas les premiers à les signaler ; chaque année, de nombreux critiques les constatent, de nombreux lettrés s'en régalent, et à leur suite une bonne partie du public ; mais le gros des lecteurs ne parait pas s'en émouvoir autant qu'il conviendrait en bonne justice.</p>
+  <p style="txt_Normal">***</p>
+  <p style="txt_Normal">Voyons ! vous qui dites admirer ses volumes devers, consentez donc, pour une fois, à dominer votre chère paresse, assez pour lire ses romans ils en valent vraiment la peine, et vous ne serez pas déçus, nous vous le promettons. D'abord, cela vous changera de vos lectures ordinaires, car, en dépit de ses violences, de ses révoltes, de ses passagères brutalités de mots, Jean Richepin n'appartient pas du tout à l'école réaliste ou naturaliste. Il est, avant tout, et demeure un poète infiniment intelligent, certes, et possédant le sens du beau moderne mais un rêveur mettant en scène des êtres symboliques plutôt que des créatures vivantes, mêlant volontiers aux observations vraies les fastueuses fantaisies de son imagination, dédaignant quelque peu l'analyse minutieuse et patiente, s'attachant de préférence à décrire des êtres exceptionnellement bons ou méchants.</p>
+  <p style="txt_Normal">On peut encore lui faire ce reproche d'avoir trop d'esprit dans son dialogue, trop d'aisance à trouver d'heureuses phrases riches et sonores, imagées et charmantes il écrit trop habilement, car l'intérêt purement artistique de sa prose nuit peut-être un peu à l'intensité de son œuvre, à l'illusion de la vie. On sent qu'il ne dit pas toujours la vérité, et qu'il demeure un peu trop épris de théorie, en philosophie, et de rhétorique en littérature.</p>
+  <p style="txt_Normal">***</p>
+  <p style="txt_Normal">Mais, ces réserves faites, il faut admirer pleinement.</p>
+  <p style="txt_Normal">La maternité déviée de <hi style="typo_Italique" rend="italic">Madame André</hi> reste dans nos mémoires comme l'un de nos plus charmants souvenirs littéraires ; moins vivante, moins vraie, moins immédiatement tangible que Nana, La Glu est une belle apparition tragique, admirablement théâtrale et qui donc n'a pas tressailli d'émotion profonde à lire ou à écouter la chanson qui finit le livre ? Le cas très curieux de Césarine, la série des Morts bizarres, les Quatre petits romans, dont le dernier est une magnifique reconstitution historique, la succession de tableaux du <hi style="typo_Italique" rend="italic">Pavé</hi>, où nous signalons un petit chef-d'œuvre qui a pour titre Les trois Cartes, sont autant d'œuvres très remarquables qu'il n'est pas pardonnable de laisser dans l'oubli. </p>
+  <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Braves Gens</hi> est un récit charmant, foncièrement honnête et tout à fait recommandable au point de vue moral. Pourtant, ce livre plein de talent n'est pas de ceux que nous préférons dans l'œuvre de Richepin, parce que ce roman, d'accord avec ses plus récentes comédies, nous montre un Richepin nouveau s'appliquant refréner la belle fougue un peu brutale, un peu bohème, qui lui allait si bien. Nous croyons -bien sincèrement que le tempérament de ce poète n'a rien de mièvre ni de mignonnement sentimental : le barde des Gueux est plus mâle, plus spontané, moins aimable et plus haut que cela nous sommes persuadés qu'il reviendra bien- tôt à sa première manière qui a fait sa notoriété, et qui fera sa gloire, s'il le veut.</p>
+  <p style="txt_Normal">F***</p>
+  <p style="txt_Normal">Œuvres parues depuis dix ans</p>
+  <p style="txt_Normal">
+    <hi style="typo_Italique" rend="italic">Madame André. </hi>
+  </p>
+  <p style="txt_Normal">
+    <hi style="typo_Italique" rend="italic">Les Morts bizarres.</hi>
+  </p>
+  <p style="txt_Normal">
+    <hi style="typo_Italique" rend="italic">Là Glu.</hi>
+  </p>
+  <p style="txt_Normal">
+    <hi style="typo_Italique" rend="italic">Quatre petits romans.</hi>
+  </p>
+  <p style="txt_Normal">
+    <hi style="typo_Italique" rend="italic">Braves Gens.</hi>
+  </p>
+  <p style="txt_Normal">
+    <hi style="typo_Italique" rend="italic">Miarka la fille à l'Ourse.</hi>
+  </p>
+  <p style="txt_Normal">
+    <hi style="typo_Italique" rend="italic">Césarine </hi>
+  </p>
+  <p style="txt_Normal">
+    <hi style="typo_Italique" rend="italic">Le Pavé.</hi>
+  </p>
+  <p style="txt_Normal">
+    <hi style="typo_Italique" rend="italic">L'Impénitent.</hi>
+  </p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
+

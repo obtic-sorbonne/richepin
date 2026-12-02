@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1888</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1888-05-19</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Dépêche de Brest</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Jean Richepin », <hi style="typo_Italique" rend="italic">La Dépêche de Brest</hi>, 19 mai 1888, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Nous résumions l’autre jour la dernière œuvre de Richepin, le <hi style="typo_Italique" rend="italic">Flibustier</hi>, joué à la Comédie-Française. Après l’œuvre, le poète. Aussi bien, cette physionomie originale doit-elle intéresser, dans un pays de marins amoureux des aventures, car Richepin en connaît les émotions, car il fut un peu marin aussi, lui qui a magnifiquement chanté la mer.</p>
+          <p style="txt_Normal">M. Richepin père, dit M. Hugues Le Roux, dans sa chronique du <hi style="typo_Italique" rend="italic">Temps</hi>, destinait son fils au bonnet carré. Mais essayez d’apprendre à tâter le pouls et à rédiger raisonnablement une ordonnance à un garçon qui ne pense qu’en vers et qui va les yeux levés sur la lune !</p>
+          <p style="txt_Normal">– Au moins, dit un brave homme de professeur, qui avait maintes fois surpris l’écolier en flagrant délit de « sonner », s’il est vrai que la vocation de Jean Richepin soit irrésistible, envoyez-le toujours à l’école normale. Il s’y nourrira de la pure moelle des bons auteurs – et puis c’est trois années de gagnées !</p>
+          <p style="txt_Normal">Ainsi fut fait, et, sur sa seizième année, Jean Richepin entra à l’école normale à son corps défendant. Bien des gens, entre autres M. Jules Tellier qui, dans un livre critique, original et tout à fait curieux, <hi style="typo_Italique" rend="italic">Nos Poètes</hi>, où il passe la revue du Parnasse contemporain, traite avec quelque rigueur l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, pensent que ce passage à la rue d’Ulm fut un malheur irréparable pour l’artiste. Ce n’est point l’avis de Richepin lui-même. J’ai eu l’occasion de l’entendre s’expliquer là-dessus. Il estime que l’école normale fut pour lui ce qu’est le séminaire pour les jeunes gens qu’on y pousse par contrainte et qui y vivent avec la volonté ferme de se défroquer : une excitation à l’indépendance de l’esprit. Il bénit l’école pour les loisirs bénédictins qu’elle lui a procurés, pour les substantielles lectures dont elle l’a nourri et dont jamais son indépendance ne se serait fortifiée, pour l’initimité où elle lui a permis de vivre avec Bossuet et Juvénal.</p>
+          <p style="txt_Normal">Ce fut d’ailleurs l’affaire de deux années. La guerre éclatait. Le Touranien affranchi laissa là ses livres et courut s’engager dans un corps franc de l’armée de l’Est. Vous pourrez lire demain, dans <hi style="typo_Italique" rend="italic">Césarine</hi>, le nouveau roman de Richepin, les souvenirs de cette année tragique, guerre et Commune, car, curieux de « voir une révolution », le jeune franc-tireur vint s’enfermer à Paris le 20 mars. Sa surprise fut extrême. Il sortait des désastres et des misères de l’armée de l’Est, il tombe dans une Commune gaie, une espèce de kermesse, avec des cuisines en plein vent, des chansons, du vin frais coulant à plein tonneau. Mais ce n’était que la préface. Tout d’un coup, changement à vue : la bataille commence, l’incendie s’allume. </p>
+          <p style="txt_Normal">Monté sur le toit de sa maison, le jeune homme regardait le cercle de feu se former autour de Paris, et sans doute il eut comme nous tous, à ce moment-là, l’impression que c’était la fin du monde. </p>
+          <p style="txt_Normal">Les cendres refroidissent vite. Voici que la vie reprend. On se relève. La guerre a fait partout des vides, dans le journalisme plus qu’ailleurs ; une nouvelle génération d’écrivains se glisse par ces brèches. Richepin est au premier rang. Il travaille dans les journaux de Portalis, mais il reste toujours franc-tireur. Il n’y a pas moyen de l’enrôler, de le discipliner, dès qu’il a quelques pièces d’or en poche, il disparaît pour des mois, il va vers la campagne et vers la mer. Il est aussi souvent à Londres qu’à Paris. L’amoureux de vie, qu’il est, se passionne pour la grande ville anglaise. </p>
+          <p style="txt_Normal">Au milieu de tous ces gens uniquement préoccupés de mouvement et de lutte, sans souci de pitié ni d’art, il a la sensation d’habiter une autre planète. Il boit dans les bars ; quand il n’a plus le sou, il couche dans des garnis ; quand il est riche, il donne, à raison de six pence la pièce, des coups de point sur la mâchoire des Irlandais, pour essayer sa force musculaire. Puis il se rabat sur la France. Il parcourt les îles normandes.</p>
+          <p style="txt_Normal">Il va s’embarquer à Nantes sur un bateau marchand comme débardeur, afin de payer son passage. Il compose sur des rythmes de manœuvre des complaintes de marin qui figureront un jour dans son poème de la <hi style="typo_Italique" rend="italic">Mer</hi> et que l’on chante encore sur les plages de l’Océan. Entre temps, il tient son quartier général à Montmarte, dans des cabarets où ne fréquentent point encore les gens du monde, et, pour la joie des buveurs de vin au saladier, il improvise, au jour le jour, des chansons en argot, qui font la joie de la « butte ».</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

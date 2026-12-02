@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1889</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1889-10-26</term>
+        <term type="title">Dix ans après</term>
+        <term type="author">Félicien Champsaur</term>
+        <term type="publisher">Le Figaro, supplément littéraire du dimanche</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Félicien Champsaur, « Dix ans après », <hi style="typo_Italique" rend="italic">Le Figaro, supplément littéraire du dimanche</hi>, 26 octobre 1889, p. 2-3</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq</p>
+          <p style="txt_Normal">« Ce siècle a encore vingt ans avant de faire place à un autre. C'est entre 1779 et 1800 qu'a grandi Napoléon. Lorsque Hugo, le plus tard possible, sera couché dans la tombe, quel est celui qui apparaitra ? Les vieux s'en vont, et, chaque jour presque, une fosse s'en tr'ouvre, où les jeunes étendent un homme qui fut leur maître, artiste, écrivain, politicien, orateur. N'est-ce pas l'heure de regarder ceux qui grandissent ? »</p>
+          <p style="txt_Normal">Telles sont les lignes qui terminaient une étude sur le quartier Latin, et que je publiai, il y a dix ans déjà, hélas ! (Figaro, 8, octobre ,1879). <hi style="typo_Italique" rend="italic">Eheu, fugaces, Postume, lahuntur anni</hi>. Et cette esquisse littéraire finissait ainsi « Avant dix ans même, il sera curieux de noter ceux qui, de cette ombre, auront émergé, se seront placés dans la notoriété publique, et, peut-être, auront des lueurs de gloire. » L'heure est venue, l'heure qui, alors, apparaissait très lointaine; et il a paru curieux au rédacteur en chef de ce journal de faire passer une revue, après ces dix ans de bataille.</p>
+          <p style="txt_Normal">Il y a des morts, des disparus de toute sorte, dans la province, dans la tombe (Charles Cros et Fernand Icres) ou dans la folie (Gill, Vast et Sapeck). Les autres, ce sont Paul Bourget, Rollinat, Georges Lorin, Charles Lomon, Goudeau, Moynet, Jules Jouy, Charles Leroy, Vast et Ricouard, Emile Cohl, le caricaturiste Georges Laguerre, Pichon, Mermeix, Fragerolle, Georges Berry, Taboureux, Luigi Loir, Charles Frémine, Le Bargy, Paul Mounet, Galipaux.Grenet-Dancourt, Louis de Gramont, Eugène Le Mouel, Jean Floux, Alphonse Allais, Rodenbach, Harry Alis, Massiac, Paul Vivien, Deschaumes. Voilà les noms cités dans cet article d'alors aujourd'hui, comme on voit, un certain nombre sont des noms de victorieux.</p>
+          <p style="txt_Normal">Il y a dix ans, au quartier Latin, de jeunes plumes s'aiguisaient, des presses étaient en mouvement, des journalistes et des poètes s'essayaient dans leurs journaux éphémères. Ils se réunissaient, le soir, dans leur club le club des Hydropathes pour dire des vers, entendre des musiques. Si, à présent, on avait encore, sur la rive gauche, des réunions de ce genre, elles arracheraient, de-ci, de-là, aux fascinations des serveuses de brasserie un grand nombre de jeunes gens qui, égarés par l'orgie facile, traînent dans le sillage de ces jupes banales les souvenirs du toit natal et la confuse poésie de leur cœur. De la morale. Serait-ce l'âge, les trente ans qui viennent de sonner ?</p>
+          <p style="txt_Normal">Le quartier Latin ?</p>
+          <p style="txt_Normal">D'aucuns assurent qu'il n'existe plus. Les étudiants de 1830 et de 1848 faisaient des barricades. La plupart de ceux de maintenant font des femmes. Dans les dernières agitations politiques qui signalèrent la fin de l'Empire, les casse-têtes corses rencontrèrent par aventure, sur les boulevards, quelques individus qui se disaient étudiants, mais ne purent jamais le prouver. Le chardonneret de Rose Pompon tourne au serin, et les tramways qui sillonnent incessamment les boulevards Michel et Germain passent, au son des trompes triomphantes, sur les tronçons mutilés de ce qu'on appela le quartier Latin. Voilà ce que d'aucuns assurent; ce sont les louangeurs du temps passé. Mais le Quartier existe toujours et la jeunesse y est aussi ardente qu'elle pût être jamais.</p>
+          <p style="txt_Normal">Il y a des jeunes, aujourd'hui, comme nous étions il- y s. dix ans. Ils. fourmillent. Troupe frémissante, ils décrivent autour des bureaux de journaux ou de revues, autour des théâtres, des cercles concentriques tous, un manuscrit au poing, enflammés de leur œuvre future, n'ayant peut-être jusqu'ici que de la confiance et de l'audace, mais décidés à les pousser jusqu'au talent ou au génie.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Un soir d'hiver, j'étais dans l'atelier de Gill, rue d'Enfer (Denfert, nouvelle orthographe). La neige tombait au dehors, et le poêle était rouge. Gill, inquiet, pris de mélancolie à voir les flocons tourbillonnant dans le crépuscule, se mit à parler sur la vieillesse, la mort, le néant. Il comparait la vie à une</p>
+          <p style="txt_Normal">montagne. Lorsqu'on commence la route, on ne voit pas de l'autre côté, on est heureux. On a vingt ans. Les chemins sont bordés d'aubépines et d'églantiers. </p>
+          <p style="txt_Normal">Ah ! qu'il était, mon chat botté, </p>
+          <p style="txt_Normal">Luisant d'amour et de gaité,</p>
+          <p style="txt_Normal">Quand, chat d'audace,</p>
+          <p style="txt_Normal">Avec ses airs exorbitants,</p>
+          <p style="txt_Normal">Il précédait mes beaux vingt ans,</p>
+          <p style="txt_Normal">En criant Place I</p>
+          <p style="txt_Normal">« Lorsqu’on arrive à la cime de la montagne, vers la quarantième année, disait Gill, rêveur, comme s'adressant à lui seul, on voit la descente rapide, et au bout. » Au bout, ce fut pour lui une cellule d'aliéné, puis un trou dans le cimetière de Charenton, où il repose. Pauvre Gill ce fut un mélange de timidité et de vanité puérile, d'orgueil d'autant plus affirmé qu'à la fin il appréhendait le ratage de sa vie. « Est-ce que tu as des frères ? » » lui demandait une de ses amies. Oui, mais ils sont en marbre. Je te les présenterai au Louvre. » Des phrases, alors amusantes, deviennent lamentables et caractéristiques quand celui qui les prononçait sérieusement est devenu fou. Ne songeons qu'aux charges du grand caricaturiste et à quelques poésies de lui, d'un sentiment intense et pénétrant.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Gill était une célébrité de ce club des Hydropathes, aujourd'hui oublié sans doute. Les Hydropathes disparus, vinrent les Hirsutes. Les Hirsutes, c'étaient des jeunes gens qui avaient des cheveux,</p>
+          <p style="txt_Normal">Tellement de cheveux qu'ils pouvaient les vendre nettoyés aux coiffeurs comme cheveux pour dames. Hydropathes ou Hirsutes, la nichée s'est envolée de tous côtés. Les étudiants en droit sont devenus avocats, magistrats, notaires, députés, les carabins sont devenus médecins on ne sait où. C'est la foule. Quant aux bohèmes de vocation, traversant la Seine, ils campèrent une année à Montmartre, dans le pittoresque et extraordinaire cabaret le Chat Noir. Salis, un des plus merveilleux bonimenteurs du siècle, criait à la porte</p>
+          <p style="txt_Normal">– Entrez, entrez, mesdames et messieurs ! La séance va commencer 1 Mais que les bourgeois, les épiciers, les parpaillots se gardent bien de franchir cette porte, s'ils ne veulent pas mourir de male mort !</p>
+          <p style="txt_Normal">Goudeau, qui fut le leader des Hydropathes, celui des Hirsutes, puis le hâbleur de Montmartre, au début de cette auberge d'où, comme des passereaux, point effarouchés, s'envolent toujours sur Paris des vers et des airs modernes,</p>
+          <p style="txt_Normal">Goudeau clamait :</p>
+          <p style="txt_Normal">Hautainement et pleins d'ivresse, nous tiendrons</p>
+          <p style="txt_Normal">Nos verres trente fois plus vastes que des urnes,</p>
+          <p style="txt_Normal">Et, malgré les Satans et les dieux taciturnes,</p>
+          <p style="txt_Normal">Invinciblement nous boirons.</p>
+          <p style="txt_Normal">Poète de la saine race gauloise, il a pour ancêtres littéraires François Villon et Mathurin Régnier, dans les poèmes que ses camarades applaudissaient, au temps de leur première jeunesse. Assez récemment, il a publié un livre de souvenirs, <hi style="typo_Italique" rend="italic">Dix ans de bohème</hi>. Et il est toujours l'auteur de sa fameuse poésie <hi style="typo_Italique" rend="italic">la</hi></p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Revanche des bêtes et des fleurs.–</hi> Lorin, qui publia autrefois un joli livre de fantaisies, <hi style="typo_Italique" rend="italic">Paris Rose</hi>, s'enferme et s'isole sans doute en son rêve de pige-lune. M. Charles Lomon, après avoir fait jouer, avec du retentissement coquelinesque, un drame en vers, Jean Dacier, à la Comédie- Française, puis un autre drame en vers, moins heureux, à l'Odéon, n'a plus rien produit ; il s'est marié, et c'est tout. M. Maurice Rollinat, réfugié à la campagne, dans la Creuse, parachève, dans le recueillement et la solitude, un pendant on peut l'espérer sûrement d'un art pittoresque à son recueil <hi style="typo_Italique" rend="italic">les Névroses</hi>, qui eut un si rapide succès, à la suite d'une célèbre chronique de Wolff. Vast, le demi-romancier, est fou, et son collaborateur Ricouard est mort.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Un fou encore, Sapeck, qu'on vient d'enfermer il y a quelques jours. Les « fumisteries » de Sapeck sont célèbres. En voici une que Paul Bourget ne m'en voudra pas de faire connaître. Bourget avait conté, certain soir, avec sa façon ordinaire de dandy, qu'il se levait pour travailler, à minuit, s'il s'était couché de bonne heure, et qu'il écrivait jusqu'au matin quand même, s'il était rentré tard. Sapeck, aussitôt, heureux de réaliser une économie de loyer, lui proposa, puisqu'il n'usait pas de son lit, de le lui céder à minuit. Ce fut convenu. Pendant une semaine, Sapeck rentra très exactement et dormit jusqu'à sept heures sonnantes du matin, car alors Bourget devait se reposer jusqu'à neuf. Seulement, Bourget était</p>
+          <p style="txt_Normal">abattu, dans la journée, par d'invincibles somnolences. Aussi le huitième jour, il n'ouvrit pas, à minuit, quand Sapeck arriva, carillonna le neuvième jour, Bourget dut fourrer du coton dans sa sonnette. Comme au premier étage c'était rue Guy-de-la-Brosse, dans ce paisible quartier du Jardin des Plantes</p>
+          <p style="txt_Normal">si balzaciennement décrit dans les premières pages de ce très magistral roman: <hi style="typo_Italique" rend="italic">le Disciple</hi> habitait un député, M. Paul Bert, je crois, dont la voiture restait ordinairement dans la cour, Sapeck s'y réfugia pour attendre l'aube en fumant des cigares et, par mégarde, vers deux heures du matin, il enflamma du foin qui se trouvait à côté. Toute la maison fut réveillée à cette lueur, et le futur académicien, qui n'en pouvait mais, reçut du concierge irrité son congé ; c'est la légende. (Mettons qu'elle est fausse.)</p>
+          <p style="txt_Normal">Bourget est de la génération précédente, du groupe Bouchor, Ponchon,Richepin, Sapeck ; il avait déjà publié deux volumes de poésie: <hi style="typo_Italique" rend="italic">la Vie inquiète, Edel</hi>, et tous ses camarades présageaient son élégante et haute destinée littéraire. Paul Bourget avait alors, parmi ceux qui le suivaient déjà, un poète, Victor</p>
+          <p style="txt_Normal">Zay, dont je vois toujours la tête fine avec la barbe en pointe, les yeux bleus et songeurs, le chapeau marron coupé d'un ruban de velours noir. Un soir, il nous dit un sonnet qui me parut un chef-d'oeuvre, et dont je ne me souviens plus: <hi style="typo_Italique" rend="italic">les Foins</hi>. Encore un mort, Victor Zay le sonnet qui sentait si bon est mort aussi sans doute. Paul Mounet, alors étudiant en médecine, depuis un admirable tragédien, aux côtés de son frère aîné, se souvient-il d'avoir fait savourer ce sonnet– <hi style="typo_Italique" rend="italic">les Foins</hi> dans une brasserie de la rue Cujas, dans ce même endroit où, avec Le Bargy, aujourd'hui le distingué comédien de la rue Richelieu, chacun drapé, en guise de peplum, dans un drap de lit, il jouait du Corneille ou du Racine ? Galipaux, ensuite, nous égayait de ses spirituelles galipettes et monologuait originalement Coquelin cadet applaudissait et monologuait à son tour. Il y avait là, d'ailleurs, Charles Cros, le père du monologue. Un mort encore. </p>
+          <p style="txt_Normal">On a fait à Charles Cros une étrange auréole il la mérite un peu. On a dit qu'à seize ans il professait l'hébreu et le sanscrit que, le 30 août 1876, un an avant qu'Edison prît son brevet, il remettait à l'Académie des sciences un pli cacheté contenant la description du phonographe qu'il produisait artificiellement des améthystes, des saphirs, des rubis, des topazes, et qu'enfin il trouva presque la photographie des couleurs. S'il créa des améthystes, des rubis, des topazes, ce sont, je pense, seulement, les poèmes de son livre d'une imagination imprévue et fantasque, bien à lui <hi style="typo_Italique" rend="italic">le Coffret de santal</hi>. Comme monologue, ses plus connus sont le Hareng saur, l'Obsession, le Bilboquet. Nombre de fois, voyant des comédiens, dans les soirées, applaudis pour leur esprit et leur fantaisie avec les</p>
+          <p style="txt_Normal">Inventions amusantes, les trouvailles drôles de Cros, sans jamais son nom rappelé, j'évoquai le poète qui les créa, dans le bruit des bravos et des mains gantées qui fêtaient l'interprète, mon souvenir apercevait le visage étrange, triangulaire et basané, de Charles Cros, sa chevelure d'un noir d'ébène, ébouriffée rayée au milieu, et sous la barre de sa petite moustache noire et rude, son sourire de résignation et d'ironie. Grenet-Dancourt, qui jouait alors un bout de rôle de héraut d'armes, à l'Odéon, dans je ne sais plus quelle tragédie, disait aussi des monologues, et {3} Geoges Moynet lui succédait sur l’estrade avec de désopilantes charges d’atelier, depuis réunies dans un volume plein de rire : <hi style="typo_Italique" rend="italic">Entre Garçons</hi>. Moynet a écrit encore un roman de mœurs bourgeoisesencore un roman de moeurs bourgeoises</p>
+          <p style="txt_Normal">où est, dans une exacte et malpropre</p>
+          <p style="txt_Normal">étude contemporaine,toute la bonne humeur</p>
+          <p style="txt_Normal">de Paul de Kock; aujourd'hui, il</p>
+          <p style="txt_Normal">rédige des bulletins financiers. Un dur</p>
+          <p style="txt_Normal">métier, celui d'artiste beaucoup s'y découragènt.-</p>
+          <p style="txt_Normal">Quant à Grenet-Dancourt, il</p>
+          <p style="txt_Normal">a trouvé un nid aux oeufs d'or Trois</p>
+          <p style="txt_Normal">Femmes pour un mari. Lorsqu'un directeur</p>
+          <p style="txt_Normal">malade veut gagner de l'argent,</p>
+          <p style="txt_Normal">il reprend cette farce si drôle. Charles</p>
+          <p style="txt_Normal">Leroy, encore, débitait des soliloques,</p>
+          <p style="txt_Normal">ceux de son héros le colonel Ramollot.</p>
+          <p style="txt_Normal">Il en a usé et abusé pendant quelques</p>
+          <p style="txt_Normal">années. A présent, plus rien.</p>
+          <p style="txt_Normal">Qu'est-il devenu? « Tant qu'on recrutera</p>
+          <p style="txt_Normal">l'armée dans le civil. » c'est la</p>
+          <p style="txt_Normal">plaisanterie la plus drôle.. Comment</p>
+          <p style="txt_Normal">d'honnêtes gens s'arrangent-ils pour ridiculiser</p>
+          <p style="txt_Normal">gaiementnos officiers etrevëndiquer,</p>
+          <p style="txt_Normal">en môrn^e temps, de très bonne</p>
+          <p style="txt_Normal">foi, les bords du Rhin perdus?'l</p>
+          <p style="txt_Normal">La génération d'alors s'est- manifestée</p>
+          <p style="txt_Normal">en tous sens. MM. Georges Laguerre,</p>
+          <p style="txt_Normal">Pichon, Mermeix sont tous les trois députés</p>
+          <p style="txt_Normal">de la Seine deux sont boulangistes,</p>
+          <p style="txt_Normal">Pichon.ne l'est pas. Georges Berry,</p>
+          <p style="txt_Normal">le conseiller municipal adoré du quartier</p>
+          <p style="txt_Normal">de l'Opéra, est de cette époque;</p>
+          <p style="txt_Normal">alors il tenait pour les jeunes poètes une</p>
+          <p style="txt_Normal">sorte de bureau de placement pour leurs</p>
+          <p style="txt_Normal">vers le Parnasse, Insertion moyennant</p>
+          <p style="txt_Normal">indemnité. Aujourd'hui Berry a grossi</p>
+          <p style="txt_Normal">encore. Pichon et Mermeix sont tous</p>
+          <p style="txt_Normal">deux, malgré leurs opinions différentes,</p>
+          <p style="txt_Normal">prédestinés aux bons avenirs. Pour Laguerre,</p>
+          <p style="txt_Normal">qui semble un vétéran tellement</p>
+          <p style="txt_Normal">son énergie fut active et ses luttes furent</p>
+          <p style="txt_Normal">ardentes, il est installé dans l'opinion</p>
+          <p style="txt_Normal">publique, quelque sentiment qu'on ait à</p>
+          <p style="txt_Normal">son égard, comme un orateur de premier</p>
+          <p style="txt_Normal">ordre (et dans la note moderne qui veut</p>
+          <p style="txt_Normal">non du pathos, mais de la netteté, de la</p>
+          <p style="txt_Normal">logique, de la claire et fine langue française).</p>
+          <p style="txt_Normal">Georges Laguerre, une tête de</p>
+          <p style="txt_Normal">gouvernement, qui sait? à un moment</p>
+          <p style="txt_Normal">donné .de notre histoire.</p>
+          <p style="txt_Normal">Puisque nous causons politique, voici</p>
+          <p style="txt_Normal">Jules Jouy qui siffle. Ce gavroche semble,</p>
+          <p style="txt_Normal">avec sa barbiche et sa houppe, réduction une de Rochefort, le vieux pam- phlétaire. A-t-on mémoire d'une chanson</p>
+          <p style="txt_Normal">de Jouy chantée par Paulus, Derrière ï omnibus V (En effet, longtemps Jules</p>
+          <p style="txt_Normal">Jouy a couru après le coche.) Maintenant,</p>
+          <p style="txt_Normal">il a trouvé un genre; il est le pre- mier chansonnierdeParis,auxdépensdu</p>
+          <p style="txt_Normal">général Boulanger, aujourd'hui vaincu.</p>
+          <p style="txt_Normal">Le général Boulanger? Il y a dix ans, Laguerre, Jules Jouy, Pichon, Mermeix</p>
+          <p style="txt_Normal">l'ignoraient aujourd'hui, cet inconnu</p>
+          <p style="txt_Normal">les a fait ennemis. Un autre est là,</p>
+          <p style="txt_Normal">dans l'ombre, peut-être, qui surgira sou- dain et que nous ignorons.</p>
+          <p style="txt_Normal">Il faut aller vite. Celui-ci, Louis de Gramont,</p>
+          <p style="txt_Normal">mon camarade dans les journaux</p>
+          <p style="txt_Normal">d'André Gill la Lune rousse, la Petite Lune a eu grand succès, cet été, comme librettiste de l'opéra du poète musicien Massenet Esclarmonde. Celui-là, Harry Alis, travaille sans relâche et augmente sans souci de réclame son œuvre remarquable Reine Soleil, Petite Ville, Quelques fous. Guy Tomel, que je citais dans mon article d'il y a dix ans, est aujourd'hui négociant de vins, en Algérie. Ah !</p>
+          <p style="txt_Normal">les disparus Eugène Le Mouël dessine, d'un trait caricatural, naïf et observé,, les habitants de sa petite ville et un recueil de ses poésies, Bonnes gens de Bretagne, est exquisement typique : il a la mélancolie et le charme des landes de là-bas. Pierre de Lano a vu ses qualités d'écrivain chaque jour plus appréciées. Son roman, Jules Fabien, a des pages très poignantes, douloureusement humaines ; et la préface dédiée d'un récent livre, Après l'amour, montre son honnêteté littéraire et sa verve critique. Charles Frémine a mis, dans ses poèmes, la grâce jolie du pommieren fleurs et la beauté plantureusement épanouie du paysage normand Guillaume Livet, Théodore Massiac journalisent bien Edmond Deschaumes rajeunit la chronique ancienne ; Georges Fragerolle chante lui-même, d'une voix chaude et sympathique, ses musiques d'une allure personnelle : Paul Vivien, l'ancien directeur du journal l'Hydropathe, plaide et gagne ses causeries ; Georges Rodenbach a affirmé son originalité en de coquettes, de languissantes proses sur les villes mortes flamandes.</p>
+          <p style="txt_Normal">Un autre, Louis Morin, s'est fait une place bien particulière par deux exquis volumes d'histoires d'autrefois. Le premier <hi style="typo_Italique" rend="italic">Jeannik</hi>. Le second, <hi style="typo_Italique" rend="italic">le Cabaret du puits sans vin</hi>, a été couronné par l'Académie</p>
+          <p style="txt_Normal">Française. Et M. Louis Morin vient de faire aux lettrés, aux artistes qui apprécient, mieux qui admirent son talent naïf et savant, la surprise d'un troisième volume de ces plaisantes histoires</p>
+          <p style="txt_Normal">de jadis, variations délicieuses sur des thèmes anciens <hi style="typo_Italique" rend="italic">les Amours de Gilles</hi>. Toute la vie italienne au dernier siècle y est évoquée, par un récit plein de souriants détails bien observés, par une coquette et jeune aventure qui émeut et à travers laquelle rient, aiment, pleurent, se grisent ravissamment tous les, personnages de la fameuse commedia del arte » l'illusion est complète d'un voyage au joli et fripon siècle passé, par la multitude de dessins ingénus et raffinés, dont Louis Morin, un petit maître tout à fait personnel et original, sème son écriture.</p>
+          <p style="txt_Normal">Un poète encore, et je l'oubliais Fernand Icres, dont le déplorable comédien Antoinejoua, l'an dernier, une pièce en vers naturalistes <hi style="typo_Italique" rend="italic">les Bouchers</hi>. Il y a de beaux vers dans son premier livre</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">les Fauves</hi>. Fernand Icres est mort son nom s'ajoute à la liste noire. Ah ! de tous ceux qui viennent de défiler, combien existeront encore dans cinquante ans ? Même, qu'est-ce qui subsistera de ce qui fut leur pensée ? Ce doit être triste, la vie dépeuplée à mesure des compagnons des premières batailles.</p>
+          <p style="txt_Normal">Arsène Houssaye, dont l'esprit toujours étincelle, nous contait, un soir, que, dînant chez Victor Hugo, tout à coup le vieux Maître, les yeux emplis de larmes, se leva, quittant la table gaie de</p>
+          <p style="txt_Normal">nombreux invités et de quelques sourires de femmes. Chacun regarde. Que se passe-t-il ? Voilà que Victor Hugo, sans prononcer un mot, sans rien expliquer, étreint Houssaye dans ses bras, puis il monte lentement dans sa chambre. « Personne n'a compris, disait Arsène Houssaye ; mais, moi, j'ai deviné. Victor Hugo, soudain, a eu la vision plus nette de ces visages nouveaux dans sa vie il s'est trouvé seul, et il a senti la mort passer. Alors, troublé, il n'a pu retenir son émotion, il s'est jeté dans mes bras. Seulement, ce n'est pas moi qu'il a embrassé, c'est un peu de sa jeunesse.» Mais on ne parle plus de Hugo, aujourd'hui, à ce qu'il paraît on délaisse ce Charlemagne dans sa tombe, au Panthéon, et les capitaines se partagent l'empire.</p>
+          <p style="txt_Normal">Félicien Champsaur.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

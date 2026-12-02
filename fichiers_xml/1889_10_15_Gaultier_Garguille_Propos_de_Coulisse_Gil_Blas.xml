@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1889</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1889-10-15</term>
+        <term type="title">Propos de Coulisse</term>
+        <term type="author">Gaultier-Garguille</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Gaultier-Garguille, « Propos de Coulisse », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 15 octobre 1889, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">M. Massenet, en ce moment, termine la partition du <hi style="typo_Italique" rend="italic">Mage</hi>, l'opéra en quatre actes dont M. Jean Richepin a écrit le poème.</p>
+          <p style="txt_Normal">On sait que l'auteur a eu l'idée de faire revivre au théâtre l'époque de Zoroastre. Aussi son œuvre prête-t-elle à la plus magnifique et plus somptueuse mise en scène.</p>
+          <p style="txt_Normal">La première de cet ouvrage nous sera donnée à l'Opéra dans le courant de l'hiver prochain, 90, 91.</p>
+          <p style="txt_Normal">X</p>
+          <p style="txt_Normal">Cet hiver il se pourrait que M. Richepin eût une œuvre jouée à l'Opéra-Comique.</p>
+          <p style="txt_Normal">Le poète, en effet, se propose de porter ces jours-ci à M. Paravey le <hi style="typo_Italique" rend="italic">Flibustier</hi> qui a été mis en musique par un compositeur russe de grand talent, M. César Cui. </p>
+          <p style="txt_Normal">Ce dernier est une personnalité marquante et justement appréciée dans son pays. Il appartient à l'armée ; il est général, et général réputé pour sa science. Aussi le czar l'a-t-il nommé tout à la fois professeur de fortification à l'Ecole d'état-major, et précepteur de ses fils. Mais le général César Cui est un mélomane acharné. Et mettant à profit ses instants de loisir il s'est fait une réputation de critique musical et aussi de compositeur.</p>
+          <p style="txt_Normal">X</p>
+          <p style="txt_Normal">Donc, séduit par la belle œuvre dramatique de M. Jean Richepin, M. César Cui écrivit à l'auteur son dessein de la mettre en musique telle quelle. On traita par correspondance et les deux collaborateurs, qui ne se connaissaient pas et déjà étaient amis, pour parer à cet inconvénient échangèrent leurs photographies ainsi que deux fiancés.</p>
+          <p style="txt_Normal">Cela leur permit plus tard d'aller l'un au devant de l'autre et de se tendre la main, sans s'être jamais vus jusque là, le jour, où M. Richepin, mandé par son collaborateur, alors en Belgique, descendit à la gare de Liège. </p>
+          <p style="txt_Normal">Ils eurent vite fait connaissance, et s'entendirent aussi vite. La musique était faite. Deux chœurs à rimer, quelques riens à retoucher et ce fut tout. Maintenant la partition est chez l'éditeur qui a été séduit par une musique remarquable. Nous l'entendrons, du reste, et probablement cet hiver, à la place du Châtelet.</p>
+          <p style="txt_Normal">X</p>
+          <p style="txt_Normal">Vous dirais-je que je connais encore d'autres secrets, concernant l'auteur des <hi style="typo_Italique" rend="italic">Blasphèmes </hi>?</p>
+          <p style="txt_Normal">Eh bien ! il retouche le grand drame en cinq actes et sept tableaux qu'avait reçu la Comédie-Française, mais à correction ! Ces corrections, le poète les fait, et dans quelques semaines il lira de nouveau le drame au Comité.</p>
+          <p style="txt_Normal">Le titre provisoire est <hi style="typo_Italique" rend="italic">Sacrifice</hi>.</p>
+          <p style="txt_Normal">Enfin, il y a aussi dans les cartons du poète, Sita, la pièce que madame Jeanne Hading devait créer aux Menus-Plaisirs.</p>
+          <p style="txt_Normal">Mais le scénario seulement est fait. Vienne une occasion (car l'écrivain se refuse à chercher et Sita nous sera donnée sans retard.</p>
+          <p style="txt_Normal">Voilà, je l'espère, de quoi rassurer et aussi allécher les admirateurs du beau talent de M. Jean Richepin.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

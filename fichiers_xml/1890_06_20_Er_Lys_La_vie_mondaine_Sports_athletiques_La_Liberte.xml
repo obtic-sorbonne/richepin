@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1890</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1890-06-20</term>
+        <term type="title">La vie mondaine – Sports athlétiques</term>
+        <term type="author">Er. Lys</term>
+        <term type="publisher">La Liberté</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Er. Lys, « La vie mondaine – Sports athlétiques », <hi style="typo_Italique" rend="italic">La Liberté</hi>, 20 juin 1890, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Vous vous souvenez qu’après la première représentation du cirque privé de la rue Bénouville, des censeurs austères poussèrent des exclamations indignées. Songez donc ! des gens du monde faisant exercices d’acrobates ! Quelle déchéance !</p>
+          <p style="txt_Normal">Pour convertir ces austères, je les voudrais emmener là-bas, s’il pouvait rester une place pour eux dans ce décor d’opéra-comique (car, au cirque Molier, où tout est original, ce sont les spectateurs et spectatrices qui sont dans le décor), ils y comprendraient tout ce qu’a d’élevé la culture physique de l’adresse et de la force, quand on la pousse à ce degré.</p>
+          <p style="txt_Normal">Ils convient dans leurs salons des poètes qui récitent des vers. Il y a souvent plus d’harmonie dans une série de mouvements athlétiques bien combinés que dans les strophes les mieux cadencées. D’ailleurs, les uns n’empêchent pas les autres. Demandez plutôt au poète Jean Richepin.</p>
+          <p style="txt_Normal">Vous savez s’il est un prestigieux jongleur de rimes et un dramaturge vigoureux. Eh bien ! il vous montrera qu’il jongle de même avec les bouteilles, les assiettes ou les poids. Et l’auteur des <hi style="typo_Italique" rend="italic">Caresses</hi> de la mer, de la Glu et du Flibustier n’est pas moins fier d’une situation scénique tragiquement dénouée que d’un « Rétablissement » savamment exécuté.</p>
+          <p style="txt_Normal">Le temps est fini des « rêveurs à nacelles, des amants de la nuit, des lacs, des cascatelles », trop débiles pour emporter dans leurs bras la bien-aimée, au-dessus d’un ruisseau. La guerre nous apprit qu’il faut autant de muscles que de science pour assurer la vie d’un peuple.</p>
+          <p style="txt_Normal">La vigueur physique est remise en honneur. Le lendit et le volontariat lui ont été de puissants auxiliaires. Quand le volontariat fut inauguré, quelles sont les mères qui ne se rappellent la transformation de leurs fils ?</p>
+          <p style="txt_Normal">Quel chétif enfant elles avaient cm, brassé au seuil de la caserne ! Le teint était blême, la gorge sensible au froid, au chaud. Quelles précautions recommandées, quelles flanelles et quels foulards ! Quelle angoisse au moindre accès de toux !</p>
+          <p style="txt_Normal">Au bout de l’année, quelle surprise devant le gaillard que rendait régiment ! On avait peine à le reconnaître avec sa tête rasée court, son visage hâle, le pas solide et retentissant que lui faisaient les basanes et l’éperon. Mais aussi quelle étreinte sur sa poitrine plus large, entre ses bras plus forts ! L’enfant était un homme.</p>
+          <p style="txt_Normal">Au fond, madame, vous vous êtes retrouvée fière, en votre émotion, du soldat carré, robuste, résolu que vous aviez couvé avec vos menus soins, vos appellations de bébé, vos diminutifs. Comme la poule étonne, apeurée d’abord, vous avez été reconnaissante à votre hanneton de s’être si bravement jeté à l’eau et d’en sortir ainsi ruisselant, brillant et gai.</p>
+          <p style="txt_Normal">C’est ainsi qu’il pourra, plus longtemps et mieux, vous choyer à son tour</p>
+          <p style="txt_Normal">Er. Lys.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

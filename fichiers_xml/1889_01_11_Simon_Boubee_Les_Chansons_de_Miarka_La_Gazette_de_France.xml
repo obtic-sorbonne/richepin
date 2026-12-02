@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1889</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1889-01-11</term>
+        <term type="title">Les Chansons de Miarka</term>
+        <term type="author">Simon Boubée</term>
+        <term type="publisher">La Gazette de France</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Simon Boubée, « Les Chansons de Miarka », <hi style="typo_Italique" rend="italic">La Gazette de France</hi>, 11 janvier 1889, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Les hommes étranges que l’on nomme en France des bohémiens, en Espagne les gitanos et en Hongrie des tziganes, ont, de tout temps, préoccupé les littérateurs et les artistes ; mais, M. Jean Richepin ne se contente pas de s’intéresser à eux, i1 prétend être de leur race. </p>
+          <p style="txt_Normal">Je ne sais trop comment il établit cette généalogie et je crains fort que ce ne soit comme celle du personnage de Gondinet — qui prétendait descendre de Philippe-Auguste — Avec quelques <hi style="typo_Italique" rend="italic">soudures</hi>, mais je n’aurai certes pas le cœur le reprocher cette petite turlutaine à un poète d’une valeur extraordinaire qui, malheureusement, a eu des toquades moins inoffensives. </p>
+          <p style="txt_Normal">En sa qualité de descendant des tziganes, M. Jean Richepin les a chantés dans un roman intitulé : <hi style="typo_Italique" rend="italic">Miarka, la fille à l'ourse</hi>, paru il y a quelques années. Ce n’est pas le chef-d’œuvre du jeune maître ; mais, ce roman bizarre de propos très délibéré, a eu le mérite de donner lieu à une des œuvres musicales les plus saisissantes, les plus originales et les plus curieuses de ces derniers temps. <hi style="typo_Italique" rend="italic">Miarka, la fille à l'ourse</hi> contenait un certain nombre de chansons bohémiennes en vers blancs, ou non rimés, d’un caractère singulièrement pittoresque ; un jeune et très distingué compositeur, M. Alexandre Georges, a eu l’idée de les mettre en musique et de les réunir dans un album édité chez Enoch et Costallat. Malgré l’extrême difficulté qu’ont aujourd’hui les musiciens à se faire apprécier, M. Alexandre Georges est très connu et très admiré dans le monde des arts. C’est un aimable et galant homme, très moderne comme compositeur, mais conservant, dans sa vie toute de travail et d’honneur, les pures et nobles traditions des artistes d’un autre âge. Du reste, avec sa grande taille, sa figure énergique et douce, son œil lumineux, ses cheveux et sa barbe d’or, ses manières simples et cordiales, il rappelle tout à fait ces musiciens flamands du quinzième siècle qui initiaient l’Europe aux secrets de l’harmonie, science relativement nouvelle. ; Cet homme de talent et de cœur, qui me fait la grâce d’avoir quelque amitié pour moi, m’a envoyé son album et j’ai dû étudier de nouveau cette œuvre remarquable que d’ailleurs je connaissais déjà.</p>
+          <p style="txt_Normal">L’album contient 14 numéros, dont voici les titres : </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Hymne à la rivière, Hymne au soleil, les Deux baisers, Marche romane, le Savoir, l’Eau qui court, la Parole, Nuages ! la Poussière, la Pluie, Hymne des morts, Fête nuptiale, Cantique d'amour, Miarka s'en va. </hi>
+          </p>
+          <p style="txt_Normal">Ces chansons sont de M. Richepin, c’est dire qu’elles ne sont pas spécialement dédiées aux jeunes filles ; cependant, je me hâte de dire qu’elles ne contiennent rien qui puisse blesser l’oreille ou la conscience des <hi style="typo_Italique" rend="italic">honnestes</hi> gens. </p>
+          <p style="txt_Normal">M. Richepin a voulu rendre le caractère ardent et sauvage qu’il prête aux bohémiens — je dis qu’il prête, car il est tombé dans l’erreur des nombreux littérateurs qui veulent voir, dans les bohémiens, des barbares amoureux et indomptables. Mérimée nous a ainsi présenté une Carmen toute de convention ; mais, du moins, Mérimée n’avait pas la prétention d’être de race bohémienne. La vérité vraie est que les bohémiens, — enfants d’une tribu hindoue déchue et errante — sont de parfaits sceptiques, suivant, sans aucune espèce de conviction, la religion des pays qu’ils habitent, exerçant le métier de sorcier sans croire le moins du monde à la sorcellerie, très peu portés aux passions amoureuses, nullement violents, très peu susceptibles d’attachement même entre eux, menteurs impudents et acharnés, voleurs par nécessité et par vocations, intelligents, et bien doués pour les arts, dénués de sens moral et très sales, surtout par suite de cette paresse, qui est un de leurs caractères les plus saillants. La Carmen de Mérimée, qui se fait poignarder par son amant parce qu’elle ne veut pas lui mentir et lui cacher qu’elle ne l’aime plus, est une amoureuse de bohème, purement conventionnelle. Ceux qui ont habité l’Espagne savent bien que les <hi style="typo_Italique" rend="italic">gitanas</hi> sont de complexion très peu amoureuse et exercent plus habilement le métier de proxénète que celui de courtisane.</p>
+          <p style="txt_Normal">A franchement parler, la tzigane de M. Richepin n’est pas moins conventionnelle que la gitana de Mérimée ; mais cette convention est tellement admise, que l’auteur de Miarka a peut-être bien fait de s’y conformer.</p>
+          <p style="txt_Normal">Voulez-vous avoir une idée de sa poésie sans rimes ? Voici la chanson des <hi style="typo_Italique" rend="italic">Nuages</hi> : </p>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, que vous êtes loin ! </quote>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, que je suis las ! </quote>
+          <quote rend="quotation" style="txt_Citation">Et sur vos seins, à la peau blanche </quote>
+          <quote rend="quotation" style="txt_Citation">Je voudrais tant me reposer !</quote>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, que je vous aime </quote>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, que vous êtes beaux !</quote>
+          <quote rend="quotation" style="txt_Citation">Pour qui donc mettez-vous ces robes </quote>
+          <quote rend="quotation" style="txt_Citation">De satin vert, de velours rose ? </quote>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, que vous allez vite </quote>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, que vous ai-je fait ? </quote>
+          <quote rend="quotation" style="txt_Citation">Vous fuyez en vous cachant la face </quote>
+          <quote rend="quotation" style="txt_Citation">Dans un grand voile de laine noire. </quote>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, que dites-vous ? </quote>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, qu’avez-vous ? </quote>
+          <quote rend="quotation" style="txt_Citation">Voici que vous grondez sourdement </quote>
+          <quote rend="quotation" style="txt_Citation">Comme une ourse qui se met en colère </quote>
+          <quote rend="quotation" style="txt_Citation"/>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, que vous êtes méchants ! </quote>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, que vous m’aimez peu </quote>
+          <quote rend="quotation" style="txt_Citation">Vos regards me jettent des éclairs </quote>
+          <quote rend="quotation" style="txt_Citation">Qui me font mal jusqu'au fond des yeux. </quote>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, que vous êtes bons ! </quote>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, que vous m’aimez ! </quote>
+          <quote rend="quotation" style="txt_Citation">Vous avez vu que Je pleurais </quote>
+          <quote rend="quotation" style="txt_Citation">Et vous pleurez aussi, car il pleut. </quote>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, que vous êtes loin ! </quote>
+          <quote rend="quotation" style="txt_Citation">Nuages, nuages, que vous allez vite ! </quote>
+          <quote rend="quotation" style="txt_Citation">Mais je vous suivrai quand même, </quote>
+          <quote rend="quotation" style="txt_Citation">Et mes rêves dormiront sur vous.</quote>
+          <p style="txt_Normal">La musique de M. Alexandre Georges rend à merveille l’esprit tout particulier qui domine dans ces petits poèmes bohémiens. Notre nouvelle école, très influencée par Berlioz, abuse volontiers du pittoresque en musique. Le pittoresque à tout propos et hors de propos, menace même de devenir un des plus terribles fléaux de l’harmonie moderne, car ce n’est pas impunément que l’on veut demander à un art plus qu’il ne peut donner et le détourner de sa destination véritable sous prétexte de le faire progresser ; mais, là, c’était bien le cas d’écrire de la musique pittoresque. La poésie de M. Richepin évoque plutôt des images que des idées : la série de chansons de M. Alexandre Georges est donc une suite de tableaux d’un dessin vigoureux et parfois un peu tourmenté, d’une couleur suave ou éclatante — quelquefois truculente, d’une composition hardie, mais habile et délicate. </p>
+          <p style="txt_Normal">Tout en suivant scrupuleusement les pensées ou plutôt les images de M. Richepin, M. Alexandre Georges a écrit une musique très personnelle. Son dessin mélodique garde une grâce toute particulière, bien que la ligne soit quelquefois comme brusquement brisée ; son harmonie est savante, riche, un peu précieuse par moments ; il ne faut pas oublier que M. Alexandre Georges est d’une école que l’élégance simple et facile ne séduit pas outre mesure, et qui aime mieux fortement étonner que charmer doucement. Parmi les « numéros » qui m’ont le plus séduit, je citerai ; la Marche romani qui donne bien l’idée d’une course perpétuelle et libre, quoique fatale, à travers le monde ; les <hi style="typo_Italique" rend="italic">Nuages</hi>, d’une poésie intense et nerveuse, ou même névrosée ; <hi style="typo_Italique" rend="italic">la Pluie</hi>, d’un pittoresque délicieux et le <hi style="typo_Italique" rend="italic">Cantique d'amour</hi>, le plus beau morceau de toute la partition, une vraie trouvaille, un chef-d’œuvre de musique expressive, d’un accent extraordinairement passionné, et qui donne la si rare sensation d’une saveur mélodique inattendue et nouvelle. </p>
+          <p style="txt_Normal">L’œuvre de M. Alexandre Georges n’est pas de celles dont on dit qu’elles « seront bientôt sur tous les pianos » L’artiste regarderait cet éloge comme une injure. Il ne suffit pas de savoir ta per sur des touches d'ivoire et émettre correctement quelques sons pour apprécier et rendre les <hi style="typo_Italique" rend="italic">Chansons de Miarka</hi>. Les vrais amis de l’art goûteront cette partition pleine de mérite, intéressante dans ses défauts mêmes, d’une belle inspiration et d’un travail aussi curieux que consciencieux. </p>
+          <p style="txt_Normal">Simon Boubée.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

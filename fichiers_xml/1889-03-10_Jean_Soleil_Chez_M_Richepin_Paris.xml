@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1889_9</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">10/03/1889</term>
+          <term type="title">Chez M. Richepin</term>
+          <term type="author">Jean Soleil</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Paris</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Soleil, « Chez M. Richepin », <hi style="typo_Italique" rend="italic">Paris</hi>, 10 mars 1889, p. 2.</head>
+          <p style="txt_Normal">Deux nouveaux livres. — <hi style="typo_Italique" rend="italic">L'Impénitent </hi>et le <hi style="typo_Italique" rend="italic">Paradis du Diable</hi>. </p>
+          <p style="txt_Normal">N’avez-vous pas observé la persistante régularité avec laquelle se succèdent à tour de rôle et dans le même ordre les nouvelles œuvres des trois maîtres romanciers, Daudet, Zola et Richepin ? <hi style="typo_Italique" rend="italic">L’Immortel</hi> inaugure la série de 1888, quelques mois après c’est le <hi style="typo_Italique" rend="italic">Rêve </hi>que nous donne l’hôte de Médan, et voici maintenant la trilogie complétée par un prochain ouvrage de M. Jean Richepin. Après la poésie philosophique, le théâtre semblait cependant avoir absorbé l’auteur de la <hi style="typo_Italique" rend="italic">Glu</hi> ; depuis qu’il avait pris rang parmi les fournisseurs ordinaires de la Comédie-Française, tout juste entre MM. Meilhac et Pailleron, il laissait dormir dans ses cartons les romans ébauchés ; <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> lui prenait tout un hiver, le <hi style="typo_Italique" rend="italic">Flibustier</hi> tout un été, le <hi style="typo_Italique" rend="italic">Chien de garde</hi>, que la Maison n’a pas agréé, coûtait au poète le travail d’une automne, Ne voilà-t-il pas qu’on le disait occupé à une pièce nouvelle, demandée cette fois par les pensionnaires de la Comédie ! </p>
+          <p style="txt_Normal">Allions-nous donc attendre une année encore avant d’avoir un pendant aux <hi style="typo_Italique" rend="italic">Braves Gens </hi>! Le nouveau livre de M. Zola, sur les chemins de fer et la magistrature, verrait-il le jour avant l’œuvre dont M. Richepin nous avait, il y a de longs mois, promis la prochaine apparition ? </p>
+          <p style="txt_Normal">Indiscret par profession, curieux par goût, un peu dépité de ne point apercevoir le moindre feuillet de l’œuvre que nous avions annoncée, dans <hi style="typo_Italique" rend="italic">Paris</hi> même, j’ai voulu cette fois en avoir le cœur net. M. Richepin m’avait écrit de l’aller voir. Vous pensez si j’ai pris, comme on dit, mes jambes à mon cou. </p>
+          <p style="txt_Normal">La petite maison qu’habite le poète, tout là-haut vers les fortifications pelées, en un coin de province parisienne, presque aux portes de Levallois-Perret, vous la connaissez assez pour que je ne re commence pas à vous la décrire. On vous a peint le jardinet retentissant du gazouillis des oiseaux et des enfants, le cabinet de travail tout tendu de rouge, rempli d’armes bizarres et de cuivres fantastiques, on vous a fait à maintes reprises le portrait du poète crépu, très haut, très « aryen » dans sa pelisse pourpre. Rien n'a changé ; la maisonnette a gardé son bon aspect familial, la chambre où Richepin passe de longues heures à rêver ou à écrire fait toujours songer à quelque harem des pays bleus, et dans le jardin, grand comme un tout petit mouchoir de poche, enfants et oiseaux continuent à jeter au vent le joyeux écho de leur babil. </p>
+          <p style="txt_Normal">— Eh bien ! parlons-en de mon nouveau roman, puisque vous le désirez, me dit M. Richepin en me tendant la main. C’est peut-être bien tôt, le livre ne devant guère être publié avant le milieu d’avril ; mais ma foi, indiscret avant ou après, autant vaut l’être tout de suite. Mon prochain ouvrage aura pour titre <hi style="typo_Italique" rend="italic">l’Impénitent </hi>et sera surtout une étude psychologique. J'ai voulu analyser l’état d’esprit du criminel inconscient de ses crimes, de l'homme qui trompe, vole, pollue et finit par tuer sans le moindre remords, sans la moindre révolte de sa conscience. </p>
+          <p style="txt_Normal">Mon héros, Amable Randon de Doraval, est une sorte de hobereau orgueilleux, ambitieux, rongé d’appétits malsains, prêt à toutes les audaces, à toutes les infamies pour satisfaire son insatiable besoin de jouissances. Lassé de la vie rurale, il vient à Paris dans l’espoir d’y arracher un lambeau de renommée, mais obstinément les portes se ferment devant lui ; ses efforts demeurent stériles; vaincu toujours, il s’enrage vainement à galvaniser son impuissance, tous les moyens lui sont bons, et pourtant aucun ne lui réussit; rien ne 1’effraye et tout l’arrête; il s’entête dans la défaite, plus ambitieux, plus tenace à chaque déconvenue et, vieilli, usé, rancunier contre tous les heureux, regagne à la fin ce village qu’il exècre pour y vivre au foyer, à la table de son frère, une vie de colères sourdes et de révoltes inassouvies. </p>
+          <p style="txt_Normal">Ce frère, il est riche, il est bon, il est aimé ; sa fortune, sa générosité, l’estime dont il jouit exaspèrent Amable, et lentement l’idée du meurtre germe en son cerveau. Il résiste cependant. Non par conscience. N’a-t-il pas droit de se venger du bonheur de cet homme ? Mais pourquoi le tuer quand la vengeance peut être plus longue, plus profitable, plus douce pour celui qui se croit un justicier ? S’il était marié, « le riche », s’il avait une femme qu'il aimât, il la lui prendrait, cette femme, il en ferait sa maîtresse, dans la maison même de l’époux, du frère, et l’inceste, ne serait-ce pas alors la suprême des jouissances ? </p>
+          <p style="txt_Normal">Dès cet instant, Amable n’a plus de cesse que son frère Désiré ne soit marié. Confiant et faible, ce dernier se laisse prendre aux hypocrites exhortations de celui qu’il considère comme son meilleur conseiller et il épouse une fille chlorotique, pâle fleur de confessionnal, qu’Amable s’étudie à corrompre, à gangrener, jusqu’au moment où elle s'abandonnera follement à lui. Mais quand il possède la femme, c’est l’argent qu’il veut. Quand il s’est repu dans l’adultère et dans l’inceste, c’est l’horrible jalousie qui le torture. Sa haine grandit, s’exaspère, devient terrible, l'obsession du meurtre se remet à le hanter, il est pris d’un inconscient besoin de tuer et il assassine son frère, palpitant de joie, rasséréné comme s’il venait d’accomplir quelque éclatante besogne de justice. Le remords, il ne le connaît point. Calme, heureux, impuni, Amable jouit ensuite de la vie à pleine coupe et meurt impénitent sans avoir jamais eu la vision du sang versé.</p>
+          <p style="txt_Normal">C’est là tout mon roman, continua M Richepin, et, vous le voyez, j’en ai fait surtout une œuvre d’intime psychologie. Ce que j'ai voulu décrire, analyser, c'est précisément celle béate inconscience du criminel, légitimant ses crimes, ignorant les révoltes de la conscience et les affres du remords. C’est aussi la corruption lente d’une âme molle, comme celle de l’épouse incestueuse, par un être plus fort, plus énergique qu’elle. Je me suis plu à disséquer, pour ainsi dire, toutes les péripéties de cette chute, à suivre cette femme à travers ses luttes, ses hésitations, ses abandons. J’ai synthétisé, dans ce caractère, toutes les faiblesses, toutes les turpitudes, tous les héroïsmes féminins qu'on ne connaît ni ne devine, et je crois y avoir réussi, grâce aux révélations d’un prêtre — un ami d’enfance — que mes blasphèmes n’ont pas éloigné de ma demeure. Maintenant vous connaissez toute la genèse de l'impénitent, vous savez ce que sera le livre, que voulez-vous de plus ? </p>
+          <p style="txt_Normal">— Un feuillet de ce cahier que vous tenez caché là-bas, dans cette biblio thèque. </p>
+          <p style="txt_Normal">— Comment ! une pièce de vers de mon prochain ouvrage de poésie ! Un morceau de mon futur Paradis du diable ! </p>
+          <p style="txt_Normal">— Tout juste ! </p>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Paradis du diable</hi>, tel doit être en effet le titre du prochain poème que publiera M. Richepin. Le mot poème est-il exact ? Je ne sais, mais peut-on appeler autrement une œuvre dont toutes les parties tendront à la démonstration de cette thèse unique ; le Paradis est sur la terre, à chaque pas nous le rencontrons. Pour être heureux il ne faut pas s’y arrêter, mais marcher toujours à la recherche de quelque autre Paradis, en jouir autant qu’on peut et recommencer jusqu’au dernier souffle, jusqu'au dernier Paradis humain. </p>
+          <p style="txt_Normal">En insistant un peu j’ai été assez heureux pour avoir la primeur d’une des ballades qui composeront la seconde partie du livre. La voici : </p>
+          <p style="txt_Normal">BALLADE DE LA FAIM </p>
+          <quote rend="quotation" style="txt_Citation">Oui, mange à ta faim, mange en paix </quote>
+          <quote rend="quotation" style="txt_Citation">Ta chair a droit d’être nourrie, </quote>
+          <quote rend="quotation" style="txt_Citation">Fais ton devoir et la repais, </quote>
+          <quote rend="quotation" style="txt_Citation">Pourtant, vois qu’en la bergerie </quote>
+          <quote rend="quotation" style="txt_Citation">Par trop de luzerne fleurie </quote>
+          <quote rend="quotation" style="txt_Citation">Les moutons crèvent du carreau. </quote>
+          <quote rend="quotation" style="txt_Citation">Mange donc, mais sans goinfrerie </quote>
+          <quote rend="quotation" style="txt_Citation">Préfère la lame au fourreau ! </quote>
+          <quote rend="quotation" style="txt_Citation">Songe que si tu t’entripais, </quote>
+          <quote rend="quotation" style="txt_Citation">Ton sang vermeil, par de scorie, </quote>
+          <quote rend="quotation" style="txt_Citation">Deviendrait un liquide épais </quote>
+          <quote rend="quotation" style="txt_Citation">Pareil à cette glu nourrie </quote>
+          <quote rend="quotation" style="txt_Citation">Qui s’encharognera la voirie. </quote>
+          <quote rend="quotation" style="txt_Citation">Qu'il soit char et non tombereau, </quote>
+          <quote rend="quotation" style="txt_Citation">C’est du fer qu’il faut qu’il charrie. </quote>
+          <quote rend="quotation" style="txt_Citation">Préfère la lame au fourreau ! </quote>
+          <quote rend="quotation" style="txt_Citation">Les crânes des gens à toupets </quote>
+          <quote rend="quotation" style="txt_Citation">Sont les maigres. Leur chair meurtrie </quote>
+          <quote rend="quotation" style="txt_Citation">Se tale au dos des parapets. </quote>
+          <quote rend="quotation" style="txt_Citation">Quelque vague charcuterie, </quote>
+          <quote rend="quotation" style="txt_Citation">Voilà leur meilleure prairie, </quote>
+          <quote rend="quotation" style="txt_Citation">Mais ils risquent bagne et bourreau, </quote>
+          <quote rend="quotation" style="txt_Citation">Les gueux seuls ont l’âme aguerrie. </quote>
+          <quote rend="quotation" style="txt_Citation">Préfère la lame au fourreau !</quote>
+          <quote rend="quotation" style="txt_Citation">ENVOI </quote>
+          <quote rend="quotation" style="txt_Citation">Prince, ceux dont le ventre crie </quote>
+          <quote rend="quotation" style="txt_Citation">Voient rouge. Sois comme eux, taureau !</quote>
+          <quote rend="quotation" style="txt_Citation">Va, pour frapper dans la tuerie, </quote>
+          <quote rend="quotation" style="txt_Citation">Préfère la lame au fourreau ! </quote>
+          <p style="txt_Normal"/>
+          <p style="txt_Normal">Et maintenant, attendons octobre pour connaître ce <hi style="typo_Italique" rend="italic">Paradis du Diable</hi> qui peut-être ne s’appellera plus ainsi, car on dit M. Richepin difficile sur le choix de ses titres. Il se pourrait en effet que l’œuvre parût sous quelque autre nom, le<hi style="typo_Italique" rend="italic"> Paradis de l'Athée</hi> ou les <hi style="typo_Italique" rend="italic">Chemins du Paradis</hi>. Quoi qu'il en soit, nous devons force gratitude au poète pour nous avoir ainsi réservé l’un des plus intéressants feuillets d’un livre qui certainement excitera le même intérêt que les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> dont il sera, nous a dit M. Richepin, le complément philosophique. </p>
+          <p style="txt_Normal">Jean Soleil.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

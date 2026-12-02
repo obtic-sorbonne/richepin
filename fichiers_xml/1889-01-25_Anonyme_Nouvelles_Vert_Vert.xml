@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1889_7</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">25/01/1889</term>
+          <term type="title">Nouvelles</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Vert-Vert</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Nouvelles », <hi style="typo_Italique" rend="italic">Vert-Vert, </hi>25 janvier 1889, p. 2-3. </head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Extrait de la conversation que M. Richepin a eue avec un de nos confrères, à propos du <hi style="typo_Italique" rend="italic">Chien de garde</hi> :</p>
+          <p style="txt_Normal">« Il est regrettable, a dit 1’auteur de <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, que le comité de la rue Richelieu ait cru devoir repousser la pièce que j’avais eu l’honneur de lui soumettre, A mon avis, c’était une tentative curieuse, originale, un drame rempli d’épisodes, plein de psychologie et conçu dans une forme très littéraire. Jusqu’à présent, la Comédie-Française s'est bornée à nous faire voir le paysan ou l’ouvrier sous des formes poétiques. Le <hi style="typo_Italique" rend="italic">Chien de garde</hi> renferme, au contraire, de simples soldats, des gens du peuple, qui parlent un langage rude, parfois brutal, mais qui ne dépasse pas les limites permises sur une scène telle que la Comédie-Française.</p>
+          <p style="txt_Normal">» Cette pièce n’exige pas un grand luxe de mise en scène ni une grande quantité de personnages. Quelques soldats, et c’est tout. </p>
+          <p style="txt_Normal">» Actuellement, plusieurs combinaisons se présentent à mon esprit, notamment le Vaudeville avec Dupuis comme principal personnage. Cet excellent comédien serait très bien dans un rôle de vieux sergent grognon, quoique très bon enfant. Mais, jusqu'ici, aucune solution n’est survenue. »</p>
+          <p style="txt_Normal">Ajoutons que le <hi style="typo_Italique" rend="italic">Chien de garde</hi> se passe sous le Directoire et au commencement de la Restauration.</p>
+          <p style="txt_Normal">Le premier acte représente un camp. Des tentes sont plantées à droite et à gauche.</p>
+          <p style="txt_Normal">On sait que la Comédie-Française possède depuis deux ans, dans ses cartons, une autre pièce de M. Jean Richepin intitulée : <hi style="typo_Italique" rend="italic">Sacrifiée</hi>, qui a été reçue à correction et dont on n’a plus entendu parler. »</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

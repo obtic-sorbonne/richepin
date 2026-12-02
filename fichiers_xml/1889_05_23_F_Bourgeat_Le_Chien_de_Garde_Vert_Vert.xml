@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1889</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1889-05-23</term>
+        <term type="title">Le Chien de Garde</term>
+        <term type="author">F. Bourgeat</term>
+        <term type="publisher">Vert-Vert</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">F. Bourgeat, « Le Chien de Garde », <hi style="typo_Italique" rend="italic">Vert-Vert, </hi>23 mai 1889, p. 2.</head>
+          <p style="txt_Normal">Drame en cinq actes, en prose, de M. Jean Richepin. </p>
+          <p style="txt_Normal">Un succès immense, net, décisif, sans restriction, un succès enthousiaste et mérité, a accueilli le beau drame de M. Jean Richepin, que M. Derenbourg, l'intelligent et actif directeur des Menus-Plaisirs, a eu la bonne idée de monter avec un soin et un tact artistique digne des plus grands éloges.</p>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Chien de garde</hi> est un drame intéressant, rempli de situations poignantes, et faisant vibrer dans le cœur des spectateurs les plus beaux, les meilleurs, les plus nobles sentiments.</p>
+          <p style="txt_Normal">Et M. Derenbourg a confié l'interprétation de cette œuvre exceptionnelle à des artistes de premier ordre. Le principal rôle est tenu par Taillade qui plus que jamais, s’est montré grand comédien. Il est impossible de pousser plus loin l’art d’émotionner le public par des moyens plus vrais, plus sincères, plus admirables. Diction, attitude, composition, tout est parfait dans la façon dont Taillade a compris et joué le superbe rôle du vieux grognard, impeccable gardien de l’honneur du nom de son général, car le « chien de garde ». C’est lui. Le général Renaud, comte d’Olmûtz, en mourant, a convié au sergent Pérou et à sa digne épouse, la lavandière Jacqueline, le soin d’élever son fils Paul, encore enfant.</p>
+          <p style="txt_Normal">Tué dans la déroute qui a suivi la bataille de Leipzig, le général a recommandé à Férou de veiller à ce que le jeune Paul ne compromette jamais l'honneur du nom glorieux qu’il lui laisse pour tout héritage.</p>
+          <p style="txt_Normal">Et Férou jure de « garder » intact cet honneur et de le défendre par tous les moyens.</p>
+          <p style="txt_Normal">C’est que Paul est l’enfant naturel du général : sa mère était une créature sans respect pour rien. I1 y a à craindre, de la part de cet enfant, des faiblesses terribles...</p>
+          <p style="txt_Normal">En effet, dès le second acte, Paul, qui est alors âgé de dix-neuf ans et est devenu caissier chez son parrain, mène une existence de désœuvré et de viveur. Il a pour maîtresse une actrice, Julia, qui l’aime sincèrement, mais qu'il veut entourer de luxe et, pour cela, entrai né par des jeunes g ns sans conduite, il joue... Il se laisse aller jusqu’à puiser dans la caisse de son patron. Il sait bien que celui-ci lui pardonnera, car il doit lui laisser toute sa fortune.</p>
+          <p style="txt_Normal">Malheureusement le parrain meurt subitement et sans avoir fait de testament. Les parents éloignés qui héritent font poser les scellés ; un déficit de 20,000 francs va être découvert. </p>
+          <p style="txt_Normal">Paul avoue sa faute à Férou, et celui-ci, poussant son dévouement de « chien de garde » jusqu’au sublime, aime mieux se faire condamner en s’accusant lui-même du vol, que de laisser salir le nom de son cher général.</p>
+          <p style="txt_Normal">Mais il fait jurer à Paul de ne plus revoir Julia. Pendant que Férou est au bagne, Paul vit avec la vieille Jacqueline ; bien entendu, il ne cesse de fréquenter sa Julia qui s'occupe de faire gracier Férou.</p>
+          <p style="txt_Normal">Celui-ci s’évade du bagne et revient inopinément. Paul lui avoue qu’il revoit Julia.</p>
+          <p style="txt_Normal">Le vieux sergent est furieux, mais il pardonne au jeune homme quand celui-ci lui avoue qu’il est allié à une conspiration en faveur de « son Empereur ».</p>
+          <p style="txt_Normal">Cette conspiration est, du reste, découverte par la police. Un inspecteur vient réclamer Paul chez Julia et lui déclare qu'il y va pour lui de la peine de mort, mais que, si Paul consent à livrer à la justice certaines lettres compromettantes d’un maréchal, pair de France, qui est à la tête du complot, il sera remis en liberté.</p>
+          <p style="txt_Normal">Paul repousse avec indignation cette proposition et, quand il est seul avec Julia, il la charge d’aller chercher les lettres en question et de les détruire.</p>
+          <p style="txt_Normal">Julia, folle de terreur, et pour sauver la tête de celui qu’elle aime, ne détruit pas les lettres et les livre à la police.</p>
+          <p style="txt_Normal">Quand elle vient chez Férou et avoue ce quelle elle a fait, le vieux soldat est sur le point de la tuer : tout le monde croira que c’est Paul, le fils du général Renaud, qui a trahi son chef par terreur, par lâcheté...</p>
+          <p style="txt_Normal">Pérou ordonne à Paul de se tuer pour que la calomnie ne puisse l’atteindre, il lui donne un pistolet et l’envoie dans sa chambre faire son devoir...</p>
+          <p style="txt_Normal">Resté seul, Férou attend vainement le bruit du pistolet, il devient presque fou, il a une vision : son général lui apparaît et lui crie : « Souviens-toi. Férou, que tu as juré de garder mon honneur par tous les moyens ! »</p>
+          <p style="txt_Normal">Alors, il entre dans la chambre de Paul et c'est lui qui lui fait sauter la cervelle.</p>
+          <p style="txt_Normal">Et quand il revient auprès de Jacqueline terrifiée, il lui dit : « Personne ne saura que le fils du général Renaud, comte d’Olmutz, était un jeanfoutre ! »</p>
+          <p style="txt_Normal">Nous avons dit combien Taillade était admirable dans le rôle du sergent Férou. I1 est juste d’ajouter que tous les autres interprètes ont été à la hauteur de leur tâche respective.</p>
+          <p style="txt_Normal">Mlle Marthold a joué le rôle de Jacqueline de façon à rappeler Mme Marie-Laurent dans ses plus belles créations ; Mme de Fehl, déjà remarquée dans Rolande, a remarquablement tenu celui de Julia ; M. Claude Berton s’est tiré à merveille du rôle très difficile de Paul et M. Lacroix a montré un talent supérieur dans celui d'un agent de police retors et cauteleux, très bien imaginé.</p>
+          <p style="txt_Normal">MM. Petit, Kéraval, Rosambeau, etc., etc. ont eu leur part dans le grand succès de la soirée.</p>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Chien de garde</hi> attirera longtemps la foule aux Menus-Plaisirs. C’est une œuvre qui, devant les étrangers si nombreux à Paris en ce moment, fera honneur à la littérature dramatique de notre pays et de notre temps.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

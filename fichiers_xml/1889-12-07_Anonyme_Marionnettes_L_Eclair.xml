@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1889_16</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">07/12/1889</term>
+          <term type="title">Marionnettes</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Eclair</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Marionnettes », <hi style="typo_Italique" rend="italic">L’Eclair,</hi> 7 décembre 1889, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Il existe un petit théâtre où les acteurs, au lieu d’être en chair et en os, sont en bois, ce qui est d’un grand avantage pour le directeur. Ces marionnettes ne sont pas des marionnettes vulgaires, jouant des féeries abracadabrantes ou des comédies-bouffes. Elles se respectent trop pour cela, et sont aux marionnettes de Thomas Holden ce que les artistes du Théâtre-Français sont aux artistes du Théâtre-Cluny. Elles n’interprètent que les auteurs en renom, anciens ou modernes, et le plus souvent parlent entre elles le langage des dieux ! La pièce qu’elles ont l’honneur de jouer devant le public, en ce moment, a nom <hi style="typo_Italique" rend="italic">Tobie</hi>, légende biblique en vers, en cinq tableaux, du poète Maurice Bouchor.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">L’Eclair</hi> en a donné le compte rendu, en actualité, lors de la première représentation ; mais ce qu’il était intéressant de voir, ce sont les coulisses, la façon de faire manœuvrer ces petites marionnettes : « Venez nous rendre visite, nous avait dit Jean Richepin, vous ne le regretterez pas. » Nous n’avons eu garde de manquer à l'invitation.</p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">Sur la scène </p>
+          <p style="txt_Normal">Cela se passe au théâtre de la Galerie-Vivienne. Nour arrivons avant le lever du rideau. Tous les acteurs, les actrices en bois, sont dans la coulisse, attendant, sans aucune impatience, le moment d'entrer en scène : « Me voilà moi, nous dit Richepin, nous montrant un archange habillé de soie lamé d’or, une abondante chevelure blonde tombant en cascade sur ses épaules, car, ainsi que nous le verrons tout à l’heure, tandis que la marionnette est en scène, l'acteur chargé du rôle se tient dans la coulisse et récite tout en suivant les mouvements de la poupée. A côté de l’archange Gabriel-Richepin, se tient Ragouël dont le rôle est échu à Raoul Ponchon.</p>
+          <p style="txt_Normal">Il a la mine rougeaude, Ragouël, tout comme Raoul Ronchon ; plus on regarde la marionnette et plus on trouve que Ragouël ressemble à Ponchon et Ronchon à Ragouël. Vis-à-vis, l’air timide, se tient le jeune Tobie qui a cour interprète l’auteur lui-même, Maurice Bouchor, Tobie est imberbe et Bouchor a une barbe de fleuve. Tobie, dans son petit coin, baisse les yeux, le pauvre innocent ; Bouchor, un grand gaillard, n’a pas froid aux siens.</p>
+          <p style="txt_Normal">— A qui revient l'idée, demandons-nous à Richepin, de faire jouer des œuvres sérieuses à des marionnettes ?</p>
+          <p style="txt_Normal">— C’est à notre directeur et ami, M. Signoret. Le voici, comme ça se trouve ! il va pouvoir vous donner tous les renseignements désirables au sujet de ses pensionnaires. — Et tandis que les machinistes qui ne sont autres que des amis de Maurice Bouchor, de jeunes peintres dévoués au Petit-Théâtre, font la toilette des poupées, M. Signoret nous conte l’historique de son petit théâtre. </p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">L'histoire des Marionnettes </p>
+          <p style="txt_Normal">Je songeais un jour avec tristesse, nous dit-il, que nombre d’œuvres, je puis même ajouter de chefs-d’œuvre, sont totalement inconnus du public, et les autres, les comédies ou les drames anciens qui ont été mis à la scène, l’ont été d’une façon peu satisfaisante. L’œuvre de Shakespeare, par exemple, a toujours été mal interprétée.</p>
+          <p style="txt_Normal">Comment faire pour réaliser ce rêve, donner des représentations parfaites des pièces anciennes et des pièces des poètes modernes ?</p>
+          <p style="txt_Normal">Trouver une salle, c'est très simple, mais des acteurs, c’est plus difficile. De mauvais, je n’en voulais pas ; quant aux bons, ils tirent la couverture à eux, au détriment de l’œuvre qu’ils représentent. Il arrive alors ceci, que le public accourt voir jouer, non la pièce, mais M. X... ou M. Y... Donc, pas d’acteurs.</p>
+          <p style="txt_Normal">Par quoi les remplacer ? C'est alors que me vint l'idée des Marionnettes.</p>
+          <p style="txt_Normal">Mes Marionnettes, pensai-je, auront la voix que je voudrai leur donner, des gestes qui seront à nous et non à elles, que nous ferons manouvrier à notre guise Puis, toujours à notre disposition, nos artistes en bois, dociles, n’ayant jamais aucun besoin de repos, ni de congé pour aller faire une tournée en Amérique. Le sort en est jeté ! Allons pour les Marionnettes !</p>
+          <p style="txt_Normal">Je lis part seulement alors de mon projet à mes amis Maurice Bouchor, Jean Richepin et Raoul Ponchon.</p>
+          <p style="txt_Normal">— Je ferai les traductions nécessaires, dit Bouchor enthousiasmé. » — « Nous nous engageons dans votre troupe ! » s’écrièrent en même temps Jean Richepin et Raoul Ponchon.</p>
+          <p style="txt_Normal">Le Petit-Théâtre, en principe, était créé. Restait à mettre notre projet à exécution. La chose n’était pas aussi aisée qu’elle paraissait l’être de prime abord, mais chacun y mit du sien et l’affaire marcha rondement.</p>
+          <p style="txt_Normal">Des sculpteurs de talent nous promirent leur concours pour la fabrication des marionnettes, de jeunes peintres pour le brossage dos décors, et, chose admirable, tous ont tenu parole.</p>
+          <p style="txt_Normal">Rochegrosse, Lerolle, Rieder, Doucet, sont les décorateurs ordinaires du Petit Théâtre, et nous ont donné déjà des merveilles.</p>
+          <p style="txt_Normal">Le sculpteur J. Belloc a sculpté nos poupées, qui sont plus jolies de près que de loin peut-être. Leur visage est d'une finesse extraordinaire. Il les a toutes modelées avec l’aide d’Armand ; Maillol les a peintes ensuite.</p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">Les poupées </p>
+          <p style="txt_Normal">— Comment sont faites vos poupées ?</p>
+          <p style="txt_Normal">— D’une façon bien simple. Une tige en fer traversant un socle creux supporte une planchette en bois à laquelle sont adaptés des bras, des jambes que font mouvoir des ficelles aboutissant à des pédales situées au bas du socle. Le machiniste n'a qu’à appuyer sur les pédales, comme s’il jouait du piano et tes mouvements s’exécutent. Il y a les mouvements de tête, de bras, de l’avant-bras, des genoux, etc...</p>
+          <p style="txt_Normal">Le corps de la poupée est fait de feuilles de papier collées les unes sur les autres et formant cartonnage. Le cartonnage est appliqué sur la planche. La poupée est fabriquée ainsi, il n’y a plus qu’à lui donner les vêtements nécessaires et que l’on change à volonté. Les pieds, les mains et la tête ne sont pas adhérents à la poupée. Comme le corps, la tête est faite en carton-pâte.</p>
+          <p style="txt_Normal">Quant au petit théâtre qui est placé, comme vous pouvez le voir, sur la scène, il est l’œuvre d’un élève de l’Ecole des beaux-arts, M. Léon Baille.</p>
+          <p style="txt_Normal">Mais je vous quitte ; il est heure de « frapper les trois coups ».</p>
+          <p style="txt_Normal">Les trois coups sont frappés. Aussitôt chacun prend son poste. Les acteurs qui récitent le rôle se placent du côté de leur marionnette, dans la coulisse. Les machinistes chargés de faire exécuter les mouvements descendent dans les dessous. Regardons-les opérer.</p>
+          <p style="txt_Normal">Le milieu de la scène est à jour, c’est-à-dire qu’une espèce de tranchée a été faite. C’est dans cette tranchée que se trouvent les machinistes. Une planche à coulisse relie les bords de cette tranchée. Un met la poupée sur cette planche que le machiniste fait avancer ou reculer à son gré. Ça n’est pas plus compliqué que cela.</p>
+          <p style="txt_Normal">Si la poupée doit rester en place, le machiniste la prend et la met sur le devant de la scène, laissant ainsi la planche libre pour l’autre marionnette qui tout à l’heure fera son entrée.</p>
+          <p style="txt_Normal">Le public, lui, ne voit pas le socle qui supporte la poupée. L’illusion est des plus complètes. Chaque poupée a son machiniste. L’important est que les mouvements correspondent bien aux paroles. Pour cela, le machiniste suit sur la brochure. A tel mot, il doit faire tel mouvement. Le travail a été arrêté aux répétitions.</p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">L’âme des marionnettes </p>
+          <p style="txt_Normal">Voyez-vous d’ici le théâtre maintenant ? <hi style="typo_Italique" rend="italic">Tobie</hi> entre en scène. Maurice Bouchor dans la coulisse, du côté de sa poupée, imite la voix d’enfant de lobée, et le machiniste, appuyant sur les pédales, fait exécuter à Tobie les mouvements convenus. Lorsque Tobie fait place à l’archange, sur la scène, Bouchor lait place à Richepin dans la coulisse. Le-va-et vient des lecteurs est le même que le va-et-vient des marionnettes. Ce qui est très amusant, c’est que les lecteurs font presque exactement, sans y penser, les gestes exécutés par les marionnettes.</p>
+          <p style="txt_Normal">Richepin, tête nue, joue dans la coulisse absolument comme s’il était en scène. I1 est à son rôle, complètement. I1 le dit, il le joue, levant les bras, l’air inspiré, comme l’archange Gabriel. — Chapeau sur l’oreille, Ronchon, d’une voix pleine, lance les tirades (le Ragouël, dont il représente bien le personnage. Quand il dit ces vers :</p>
+          <p style="txt_Normal">Puis viendra le poisson que j’agrémenterais </p>
+          <p style="txt_Normal">De girofle, d'anis et de poivre bien frais. </p>
+          <p style="txt_Normal">Quelques oignons farcis ne sont pas pour déplaire ; </p>
+          <p style="txt_Normal">Mais quelle aimable odeur est celle que je flaire ! </p>
+          <p style="txt_Normal">On apporte l’agneau. J’en bave de plaisir. </p>
+          <p style="txt_Normal">Et, ma parole, on le voit baver, le brave Ponchon, tant il est dans la peau de son personnage !</p>
+          <p style="txt_Normal">Et, quand le rideau baisse, au milieu des applaudissements, les acteurs en bois se retirent modestement, tandis que les lecteurs s’interpellent comme s'ils sortaient de scène : « Tu as été très bien, Ponchon, tu es en voix. » — « En revanche, ta langue a fourché, mon vieux Richepin ; un peu plus et le vers faux y était ! » Pendant ce temps, l’on change les décors et l’on apporte les acteurs qui sont de l’acte prochain.</p>
+          <p style="txt_Normal">— Et vous vous astreignez à venir trois fois par semaine, lire votre rôle ? demandons-nous à Richepin.</p>
+          <p style="txt_Normal">— Je ne manque aucune représentation, ni les autres d’ailleurs. Nous venons régulièrement, comme si nous avions signé un engagement avec Signoret !</p>
+          <p style="txt_Normal">C’est la vérité, tous sont dévoués à leur Petit-Théâtre, tous, mais en particulier Raoul Ponchon. Pour lui, l’Opéra n’existe pas, la Comédie-Française non plus. Il n’est qu’un théâtre au monde, celui des Marionnettes !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

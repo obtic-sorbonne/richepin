@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1889_1</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1889</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Philippe Gille</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Bataille littéraire</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Philippe Gille, « Jean Richepin », <hi style="typo_Italique" rend="italic">La Bataille littéraire. Troisième série (1883-1886)</hi>, Victor-Havard, Éditeur, 1889. p. 29-34.</head>
+          <p style="txt_Normal">Les Blasphèmes. – 1884</p>
+          <p style="txt_Normal"><lb/>Clément Laurier « qui n'était point un rêveur » avait, lui aussi, fait des vers dans sa jeunesse. Je possède encore dans mes papiers une assez volumineuse correspondance de ce pauvre ami, et j'y trouve perdus dans beaucoup de prose ces deux vers médiocres</p>
+          <quote rend="quotation" style="txt_Citation"><lb/>...Je ne sais qu'une chose</quote>
+          <quote rend="quotation" style="txt_Citation">C'est qu'en somme un poète est un homme qui pose.</quote>
+          <p style="txt_Normal"><lb/>C'est probablement après avoir bien retourné cette pensée qu'il s'est jeté dans la politique et dans la finance. Tout homme d'esprit qu'il était, il ignorait que le métier de poète un métier comme un autre et qu'on peut gagner aussi, à réunir des {30} hémistiches, fortune et honneurs. Le tout est de savoir s'y prendre.</p>
+          <p style="txt_Normal">Nous avons le poète qui passe sa vie à réciter ses vers dans un salon en se grillant les mollets au feu de la cheminée celui-là est parfois élégiaque, mais généralement c'est un révolté, un farouche, un homme à ïambes arrivé du fin fond du Midi pour faire fortune à Paris, il commence par « lui dire ses vérités » ; il l'appelle immense égout, immonde cloaque, amas d'ordures, etc., etc., même s'il y a des dames; son avenir est vite assuré; peu à peu il s'adoucit et quand ses vers paraissent dans une re- vue, c'est un mouton, de tigre qu'il était. Alors il est bien plus redoutable, il produit ! et les éditeurs n'ont qu'à bien se tenir ; il ira fouiller dans tous les replis de sa mémoire, il y retrouvera ses amours, ses pensées intimes, et bien vite il les recopiera^ pour aller les vendre au plus enchérissant. Combien il est heureux d'avoir été trompé par une jeune personne des Bouffes-Parisiens et d'avoir écrit là-dessus des vers éplorés ! la souffrance a du bon, et comme le musc qui ne produit son parfum que sous les coups de bâton, le poète n'est vraiment éloquent que quand il a reçu quelques bons horions de la nature.</p>
+          <p style="txt_Normal">Mais pourquoi tout cela ? Pourquoi cet accès de rancune ? Parce que j'ai trop de volumes de vers à examiner aujourd'hui, et que j'y trouve trop de valeur pour les accueillir avec des louanges banales {31} et rapides, et que je n'en puis parler à la légère.</p>
+          <p style="txt_Normal">M. Jean Richepin est le lion du jour, je lui sacrifierai donc des gens de talent réel aussi, comme M. Maxime Rude, dont les Gouges de Sang, un recueil de poésies pleines de charme et de vigueur, eussent mérité un plus long examen. De même pour <hi style="typo_Italique" rend="italic">l'Ame inquiète</hi>, de M. Gaston de Raimes (chez Lemerre) <hi style="typo_Italique" rend="italic">A tire d'Aile</hi>, de Jacques Normand (chez Calmann Lévy), qui contient le <hi style="typo_Italique" rend="italic">Billet de faire-part</hi>, un des succès de Coquelin ; <hi style="typo_Italique" rend="italic">Les Violettes</hi>, si bien dites par Mlle Bartet ; <hi style="typo_Italique" rend="italic">Les Tentations d'Antoine</hi>, etc. J'en oublie bien d'autres, comme <hi style="typo_Italique" rend="italic">M. Rodenbach</hi>, mais j'ai hâte d'arriver à l'œuvre de M. Richepin.</p>
+          <p style="txt_Normal">Cette fois, l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> (chez Dreyfous) a agrandi son horizon ; il ne s'agit plus d'étudier tel ou tel coin de la société, c'est de l'humanité entière, de ses rêves, de ses croyances que le poète va s'occuper. Les tyrans aussi, les rois de la terre (pauvres tyrans, où êtes-vous ?) les rois du ciel, les dieux (pauvres dieux !) Jéhovah, Jupiter, Jésus, Mahomet, la libre-pensée elle-même, tout va défiler devant lui. Debout, comme jadis les débardeurs de Gavarni, aux couloirs, à l'Opéra, il « engueulera » tous les masques qui passeront, et comme le livre est intitulé Blasphèmes, on pense bien que les jurons ne manqueront point à ses apostrophes ; l'argot, lui-même, viendra se mêler à la belle langue qu'il sait parler, et malheur à ceux qu'il « aguichera » !</p>
+          <p style="txt_Normal">{32}</p>
+          <p style="txt_Normal">Le programme de M. Richepin tient dans une préface de quelques pages ; sa conclusion est que le livre pourrait justement être intitulé la <hi style="typo_Italique" rend="italic">Bible de l'athéisme</hi>. Soit, mais il n'y gagnerait rien, et sous tous ces mots furibonds, sous ces phrases qui veulent tout démolir, je sens comme un regret des croyances du passé ; l'insouciance philosophique et athée n'a ni ces rages ni ces fureurs.</p>
+          <quote rend="quotation" style="txt_Citation">Regrettez-vous le temps où le ciel sur la terre,</quote>
+          <quote rend="quotation" style="txt_Citation">Vivait et respirait en un peuple de dieux ?</quote>
+          <p style="txt_Normal">Qu'on se rappelle ce chef-d'œuvre de Musset ; c'est au fond, tout l'esprit du prologue des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Le sentiment qui l'a dicté se retrouve sous toutes les formes à l'insu de l'écrivain. Dans les <hi style="typo_Italique" rend="italic">Sonnets amers</hi>, <hi style="typo_Italique" rend="italic">Le Carnaval</hi>, <hi style="typo_Italique" rend="italic">Le Juif Errant</hi>, <hi style="typo_Italique" rend="italic">La mort du Diable</hi>, <hi style="typo_Italique" rend="italic">Les vieux Astre</hi>s, la même incessante pensée se fait jour à travers les magnifiques strophes tachées de gros mots, et cela volontairement ; j'ajouterai, à ce propos, qu'on dirait de la gageure d'un Benvenuto Cellini, qui aurait juré de sertir des excréments dans ses merveilleux ornements d'or et d'argent; il semble parfois que M. Richepin ait voulu défendre à la mémoire du lecteur de retenir, pour la réciter, une seule pièce de ses beaux vers, et je, le sens d'autant mieux qu'il m'est impossible, malgré toute ma bonne volonté, d'en reproduire une ici dans son entier. Est-ce à dire que le livre ne soit {33} pas à lire ? non pas, et c'est l'œuvre très virile d'un véritable artiste. La forme est belle et puissante, et c'est d'elle que les Blasphèmes tiennent leur véritable valeur. Car, de la philosophie athée qui y est prodiguée, je crois qu'il n'en faut pas tenir grand compte, je la sens plutôt voulue, forcée, cherchée, que naturelle et spontanée. Quand M. Richepin crie à Dieu Tu n'existes pas ! il me rappelle involontairement l'enfant que son frère avait enfermé un jour par surprise dans une armoire et qui, ne voulant pas reconnaître cette petite humiliation, lui criait : « Paul, je sais bien que tu n'es pas là, mais ouvre-moi tout de même ! » Paul a dû finir par ouvrir. Je ne veux pas préjuger, par cette historiette, de ce qui se passera entre Dieu et M. Richepin.</p>
+          <p style="txt_Normal">Tout ce que je sais, c'est que cette nature exceptionnelle qui l'a poussé à être marin, poète, artiste en toutes choses, qui l'a fait comédien, pourrait bien lui réserver quelques surprises, ne serait-ce que celle de nous donner quelque jour un beau livre, qui ne soit pas moins que celui-ci une œuvre d'art, et qui dise exactement le contraire de ce qui est écrit dans les Blasphèmes. « Après avoir été frapper à la porte de la Scala pour y chanter les rôles de ténor, Je comte vint frapper à la porte du couvent des bénédictins de pareilles oppositions sont toutes naturelles. » C'est Stendhal qui a écrit cela, et je ne vois pas pourquoi ce qui est {34} arrivé tout à fait au mondain de l'auteur de Rouge et noir n'arriverait pas un peu à M. Richepin. Cependant j'avoue que j'ai plus de plaisir à lui voir faire de beaux vers que j'aime bien, tout en en blâmant les tendances, qu'à le savoir enfermé pour fabriquer de la bénédictine, que j'aime moins.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

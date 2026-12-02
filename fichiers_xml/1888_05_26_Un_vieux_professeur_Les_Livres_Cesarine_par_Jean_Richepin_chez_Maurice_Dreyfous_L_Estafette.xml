@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1888</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1888-05-26</term>
+        <term type="title">Les Livres – Césarine, par Jean Richepin, chez Maurice Dreyfous</term>
+        <term type="author">Un vieux professeur</term>
+        <term type="publisher">L’Estafette</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Un vieux professeur, « Les Livres – Césarine, par Jean Richepin, chez Maurice Dreyfous », <hi style="typo_Italique" rend="italic">L’Estafette</hi>, 26 mai 1888, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Une histoire bien simple et qui, racontée par un écrivain ordinaire, n’aurait pas grand intérêt. Mais une histoire qui devient étrange et palpitante sous la plume de Richepin. Ce n’est point qu’il ait cherché des effets de style. Au contraire, c’est un des grands mérites du livre que d’être simplement écrit ; si l’effet est produit, il n’a pas l’air d’avoir été préparé.</p>
+          <p style="txt_Normal">Il y a, sur la guerre de 1870-71 et la retraite de l’armée de l’Est, des pages saisissantes. On a beaucoup écrit sur ce sujet, mais la note de Richepin est toute nouvelle. Nul n’a mieux expliqué les souffrances, les anéantissements de la retraite. </p>
+          <quote rend="quotation" style="txt_Citation">On eût dit que le cerveau, engourdi de froid, abruti de fatigue, anémié d’inanition, n’avait plus la lucidité nécessaire à la perception de ces douleurs distinguées l’une de l’autre, et qu’il les buvait toutes à la fois comme une éponge incessamment pressée et sursaturée. Et cela vous donnait la sensation alternative, tantôt d’une confuse pesanteur d’ivresse qui vous accablait, tantôt d’un vide où il semblait que tout l’être allait se fondre… Puis, ces vagues perceptions s’éteignirent elles mêmes et mon corps continua tout seul, sans que mon cerveau de somnambule en eût connaissance, à marcher dans les ténèbres. Et cela dura jusqu’au petit jour, si bien qu’à mon dernier réveil, je crus tout d’abord qu’au lieu d’arriver nous partions.</quote>
+          <p style="txt_Normal">Je tiens également à signaler dans Césarine les tableaux de la Commune. En somme, c’est un livre à relire et à mettre en bonne place sur le rayon des romans à garder.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
