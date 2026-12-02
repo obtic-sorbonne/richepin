@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1887</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1887-02-07</term>
+        <term type="title">Quelques romans</term>
+        <term type="author">Charles Canivet</term>
+        <term type="publisher">Le Soleil</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Charles Canivet, « Quelques romans », <hi style="typo_Italique" rend="italic">Le Soleil</hi>, 7 février 1887, p. 3.</head>
+          <p style="txt_Normal">Braves gens, par Jean Richepin, 1 vol. à la librairie Maurice Dreyfous. Institution de demoiselles, par Albert Cim, à la librairie Savine. Madeleine, par Emile Gonot, à la librairie académique Perrin. Jeanne Avril, par Robert de Bonnières, à la librairie Paul Ollendorff. Fleur d'oranger, par Gustave Toudouze. Le Fils et l'Amant, par Saint-Juirs, à la librairie Victor Bavard. Pceuf, par Léon Hennique, à la librairie Tresse et Stock. Nouveautés. </p>
+          <p style="txt_Normal">Les romans sont nombreux depuis quelques semaines. Ils attendent, pour revenir au jour, que les livres d’étrennes soient rentrés dans les magasins. Nous en avons quelques-uns à revoir, de ceux qui s’étaient présentés à un mauvais moment, et qui se sont, pour ainsi dire, trouvés noyés dans le déluge des livres de fin d’année.</p>
+          <p style="txt_Normal">C’est ainsi qu'il me reste un compte à régler avec M. Jean Richepin, mais un bon compte. Le poète hardi des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> et le romancier fougueux de <hi style="typo_Italique" rend="italic">Miarka, la fille à l’Ourse</hi>, s’est calmé. Je veux dire qu’il a choisi d’autres milieux. Le roman, jusqu’alors, n’avait point semblé son fait : <hi style="typo_Italique" rend="italic">Madame André</hi>, une sorte d’autobiographie ; <hi style="typo_Italique" rend="italic">Miarka</hi>, un poème. Le nouveau livre de Jean Richepin, <hi style="typo_Italique" rend="italic">Braves gens</hi>, est un livre charmant, je dirais presque éttonnant, pour qui connaît le tempérament de l’auteur. Il n’y est point question de personnages épiques ; à moins que des héros honnêtes, pris en plein milieu de la vie ordinaire, ne tiennent par quelque lien à l’épopée. Et cela peut être vrai. L'homme qui, dans une situation très médiocre, se tient pour satisfait, et trouve moyen de se dévouer pour les autres, est, dans son genre, un héros. Le bien est généralement chose facile à faire, et les riches n’y auraient pas grand mérite s’il ne s'agissait pour eux de donner l’exemple. Jean Richepin a cherché ses personnages parmi les simples, et son livre respire un véritable parfum de douceur et de tendresse, tout ce qu’il y a de plus appréciable en littérature quand les esprits sont fatigués, sinon écœurés, par ce qu’on appelle les moyens dramatiques, autant de choses cherchées à grands efforts, et qui, dans la plupart des cas, n’offrent rien de naturel. Cette œuvre, très douce, n’est cependant point une idylle, dans toute l’acception du mot ; les personnages quelle met en scène souffrent et pleurent ; mais, chose à remarquer, jeunes et enthousiastes, fanatiques de l’art qu’ils ont choisi, ils n’ont ni aigreur, ni rancunes. Ne serait-ce pas une leçon que Jean Richepin a voulu donner à tant d’adolescents à peine sortis du maillot, et qui, sachant tout juste parler et écrire leur langue, se croient en possession de la formule définitive de l’art ? Ce livre est une manifestation extrêmement curieuse du talent complexe de Jean Richepin. Il m’est arrivé souvent de ne pas me trouver d’accord avec lui à propos même de son roman, la <hi style="typo_Italique" rend="italic">Glu</hi>, où l’imagination du poète l’emportait évidemment sur l’observation du romancier. Le théâtre m’a donné tort, en apparence, puisque le roman, transporté à la scène, a rencontré un grand succès. Mais, ces fortunes littéraires ne sont pas pour être désagréables aux amis des lettres, et il n’y a rien d’extraordinaire à ce que le talent du poète fasse tenir, pour vivants, des personnages qui ne sont pas de ce monde. Il reste bien aussi quelque poésie, dans ces <hi style="typo_Italique" rend="italic">Braves Gens</hi>, un livre sans thèse, sans théorie, et dont la petite part de monotonie, si monotonie il y a, serait tout entière imputable au parti-pris de ne montrer que des acteurs honnêtes et qui croient au bien.</p>
+          <p style="txt_Normal">Je ne serai pas le seul à savoir gré à M. Jean Richepin de ce livre charmant et— que l’on me pardonne d’écrire cela, — intéressant et dramatique, quoique charmant. L’auteur éminemment lyrique de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> a fait là œuvre simple mais en même temps émue, d’une émotion communicative, qui ne frappe pas brutalement, mais qui touche, ce qui vaut beaucoup mieux. J’ajoute que la donnée est aussi très originale, ce qui devient chose de plus en plus rare, grâce à l'abondance même des romans. Que de sujets identiques traités, avec talent assurément, mais aussi avec monotonie ! Le roman parisien a tout envahi et vient encore en bon rang, sur la place. Mais ceux-là sont peu nombreux cependant, qui savent y apporter quelque élément nouveau. Il est bien rare de n’y point mettre, pour solliciter le lecteur, quelque pointe de scandale et quelques condiments pimentés</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

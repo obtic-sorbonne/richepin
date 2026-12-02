@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885_7</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">17/04/1885</term>
+          <term type="title">La jeune littérature</term>
+          <term type="author">Emile Goudeau</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Presse</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Emile Goudeau, « La jeune littérature », <hi style="typo_Italique" rend="italic">La Presse</hi>, 17 avril 1885, p. 1.</head>
+          <p style="txt_Normal">Je vais raconter l'histoire littéraire de ces dix dernières années, non point l'histoire des célèbres, des arrivés, des puissants ; mais celle des débutants, des lutteurs, des petits, destinés à devenir grands à leur tour. Pour mener à bien cette narration, je profiterai de la liberté absolue que le directeur de la <hi style="typo_Italique" rend="italic">Presse</hi> veut bien laisser à un sincère ami du paradoxe tel que moi, tout en se réservant, comme il convient, de me faire supporter l’entière responsabilité de mes dires. </p>
+          <p style="txt_Normal">Mais avant d'entamer cette campagne, où il y aura plus de malédictions à recevoir que de poignées de mains à gagner, je tiens à élucider un grave point de l'histoire littéraire, en définissant une fois pour toutes ce que l'on entend par ce mot agaçant : <hi style="typo_Italique" rend="italic">les jeunes</hi> ! Axiome : on est jeune tant que l'on n'est pas arrivé. </p>
+          <p style="txt_Normal">Mes amis et moi, vous pensez bien, repoussent avec énergie ce titre ridicule, et l'appliquent au contraire à leurs aînés, à ceux qui avant la guerre de 70 étaient déjà jeunes et qui fatiguent le monde de leur jeunesse déjà antédiluvienne. Car l'Invasion et la Commune peuvent à juste titre passer pour un déluge de feu, de sang et d'idées. </p>
+          <p style="txt_Normal">Ces aînés sont, du reste, en train de manger le plat de lentilles de la célébrité ou du rotage, selon leurs diverses fortunes. Nous regardons ces Esaüs avec tranquillité, s'emplir benoîtement le ventre, tandis que, riant sous cape, nous autres, Jacob nouveaux, nous attendons l'heure prochaine où nous recueillerons l'héritage des ancêtres qui nous est dû. </p>
+          <p style="txt_Normal">Mais un peu de préface, plus ou moins philosophique est ici nécessaire. </p>
+          <p style="txt_Normal">Le romantisme, déjà agonisant aux derniers jours de l'Empire, a épuisé ses ultimes forces vivantes en ces dix années. De multiples causes, dont la présence du vénéré maître Hugo parmi nous n'était pas la moindre, ont contribué à ce résultat inattendu, d’une survie ajoutée à une existence déjà glorieuse. </p>
+          <p style="txt_Normal">C'était pourtant sa défaite morale que le triomphe de la force, portant le drapeau germain, jusqu'aux chevaux de Marly. </p>
+          <p style="txt_Normal">D'où nous vient le romantisme sinon de cette croyance que la race littéraire gauloise était épuisée, et qu'il était nécessaire de lui infuser le sang germain ? Mme de Staël, dans son livre de l'Allemagne, découvrit Goethe, Schiller et Lessing ; les philosophes Kant, Hegel suivirent par la brèche, et furent mis au point par l'éclectique Victor Cousin. De là naquit cette école, plus étrangère que française ; plus cosmopolite ou terrestre que patriote, plus anglomane, hispanophile, ou italogobe, que franchement franque : l'école de 1830. </p>
+          <p style="txt_Normal">Je ne parle, bien entendu, que pour le fond. Dans la forme, — grammaire, dictionnaire ou prosodie, — les romantiques rendirent la liberté aux vocables que les monarchies tenaient en chartre privée, et furent véritablement les héritiers littéraires de la Révolution de 89. Mais, oubliant qu'une race ne peut vivre qu'à la condition de garder sa raison d'être, et conservant autour d'elles des frontières sacrées, ils laissèrent couler à plein bord leur cosmopolitisme littéraire, qui, aboutissant à la fadaise ridicule, si bien chantée par les naïfs de 48 : </p>
+          <p style="txt_Normal">Les peuples sont pour nous des frères (bis), </p>
+          <p style="txt_Normal">devait amener, comme contre-partie fatale, les boulets des lecteurs de Gœthe et de Schiller sur le Panthéon où la patrie française a couché Voltaire. </p>
+          <p style="txt_Normal">Ça été, certes, une merveilleuse adaptation, imposée avec un singulier génie par une pléiade étonnante, que celle du génie anglo-allemand à notre race littéraire, un peu trop scepticisée, émaciée, anémiée par l'abus de l'esprit voltairien. Il y a eu de belles heures de rêverie humanitaire durant ce mouvement philosophique, et Victor Hugo a dû prendre une attitude de véritable géant du Progrès le jour où, comme il l'écrit dans le <hi style="typo_Italique" rend="italic">Rhin</hi>, il cria : <hi style="typo_Italique" rend="italic">Salve Germania mater</hi>, aux étudiants tudesques qui passaient, et qui lui répondirent — ô ironie des casques à pointes ! – <hi style="typo_Italique" rend="italic">Salve Gallia soror </hi>! </p>
+          <p style="txt_Normal">Bien que le grandissime poète Henri Heine fût venu exprès de Cologne à Paris, pour clamer : Méfiez-vous ! les incorrigibles romantiques tournèrent toujours vers le vent d'Est leurs visages convulsés d'admiration, et le vent d'Est qui jetait des strophes, des sonates, des symphonies ; finit par apporter des canons jusque sur la butte de Châtillon, près Paris la grand'Ville. Ce ne fut pas, pour les romantiques, une raison de maudire cette horde gothique, puisque le chef, vieux et vénérable tout en se coiffant d'un képi, adressait aux assaillants des paroles de paix, des proclamations qui rappelaient à s'y méprendre le refrain de 48 : </p>
+          <p style="txt_Normal">Les peuples sont pour nous des frères (ter). </p>
+          <p style="txt_Normal">Ce n'est donc pas de la queue du romantisme qu'il s'agira ici, ni, je le dis tout de suite, des violents patriotes, qui oublient les lois de la césure ou les immuables règles de la prosodie en se couvrant du drapeau national. Une autre œuvre est à accomplir à l'heure actuelle : resouder la France littéraire nouvelle à l'ancienne France ; revenir, comme des enfants prodigues, à la table gauloise trop longtemps désertée au profit des elfes germaniques ou des sorcières de Macbeth. </p>
+          <p style="txt_Normal">Profiter du mouvement grammatico-prosodique qu'a produit le romantisme et jeter par-dessus bord toute la ferblanterie d'au-delà les frontières, tel était, à vrai dire, le programme des jeunes-jeunes à la suite de l'effondrement produit par la guerre. Savoir qui l'a suivi ou qui l'a trahi depuis, en ces dix années, tel est le programme que je m'impose et auquel s'ajoutera, comme condiment indispensable, la série d'anecdotes et la liste de noms propres que les circonstances amèneront au bout de ma plume. Les lignes qui précèdent sont à peine une préface, ou avertissement, pour que les lecteurs ne soient pas absolument étonnés d'opinions qui pourraient leur paraître hétéroclites au premier abord. </p>
+          <p style="txt_Normal">Un lecteur averti en vaut deux.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

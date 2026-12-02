@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885_20</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">10/07/1885</term>
+          <term type="title">Un revenant</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Matin</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Un revenant », <hi style="typo_Italique" rend="italic">Le Matin</hi>, 10 juillet 1885, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Un peu plus loin que la place Pereire, à cent pas des fortifications, au milieu d'un enchevêtrement de vieilles ruelles, où les hôtels modernes des artistes jurent à côté des masures lézardées, se trouve la rue Galvani, une voie très courte bordée de maisons bourgeoises et de jardins. </p>
+          <p style="txt_Normal">C'est là que Richepin a planté sa tente. L'auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> a choisi pour ermitage une toute petite maison entre deux jardins, loin du bruit des voitures, et des passions volcaniques.</p>
+          <p style="txt_Normal">A peine entrés, nous le voyons venir à nous la main tendue, avec sa cordialité et sa bonne humeur ordinaires. Il apparaît dans un complet de flanelle d'un rouge superbe à affoler tous les taureaux de la Navarre et à faire damner le préfet de police. Le poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> est un peu changé depuis un an ; il a toujours cette tête étrange de prêtre hindou, éclairée par des yeux de gavroche et encadrée de cheveux touffus dont les frisures décrivent sur son front les arabesques les plus bizarres, mais il y a de nombreux fils d'argent dans les mèches noires. Enfin Richepin a beaucoup maigri. Le robuste athlète est devenu presque svelte comme au temps où nous le voyions jouer l'<hi style="typo_Italique" rend="italic">Etoile</hi> au théâtre national de la Tour-d'Auvergne. </p>
+          <p style="txt_Normal">– Vous avez remporté aujourd'hui une belle victoire ! a demandé le rédacteur du <hi style="typo_Italique" rend="italic">Matin</hi>.</p>
+          <p style="txt_Normal">En effet, je suis très heureux de ma journée. J'ai lu ma pièce devant le comité de la Comédie-Française avec un plein succès. <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> ou la <hi style="typo_Italique" rend="italic">Vieillesse de Scapin</hi>, le titre n'est pas définitif, a été acceptée à l'unanimité. Je suis même très fier. On a ri pendant la lecture, ce qui n'est pas dans les traditions. </p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">La nouvelle pièce </p>
+          <p style="txt_Normal">– <hi style="typo_Italique" rend="italic">La Vieillesse de Scapin</hi> comprend trois actes en vers, n'est-ce pas ? Voudriez-vous me dire, à grande '&lt; traits, ce qu'est cette nouvelle œuvre ? </p>
+          <p style="txt_Normal">– Volontiers. J'ai pris Scapin vingt ans après Molière. Le vieux valet fourbe est devenu un honnête bourgeois très cossu. Il a épousé Dorine, la servante madrée, et, de cette union est née une fille que Scapin garde et surveille avec d'autant plus de soin qu'il sait tous les mauvais tours qu'on peut lui jouer et qu'il a beaucoup de méfiance.</p>
+          <p style="txt_Normal">Scapin, bourgeois rangé, veut que sa descendante entre dans la famille honorable d'un notaire et il l'a fiancée au rejeton d'un tabellion, mais la jeune fille se soucie bien du gratte-papier ! elle aime un joli cadet, et celui-ci a pour allié un brave valet rusé de la bonne école, celle de Scapin.</p>
+          <p style="txt_Normal">Tous deux pleins de respect pour les grandes traditions laissées par l'illustre fourbe, n'engagent la lutte qu'avec modération – A proprement parler, Scapin n'est même en but à aucune supercherie – L'amoureux au contraire ne se sert que des événements, et il dit la vérité, prouvant que le fils du tabellion est un drôle et un débauché.</p>
+          <p style="txt_Normal">Mais Scapin ne veut rien entendre. A tout il répond</p>
+          <p style="txt_Normal">« Je la connais, celle-là. C'est moi qui l'ai inventée. »</p>
+          <p style="txt_Normal">Enfin, Scapin est vaincu par l'esprit et l'originalité de ses adversaires qui trouvent un tour nouveau. </p>
+          <p style="txt_Normal">Scapin rend les armes et donne sa fille à l'amoureux qui a été assez adroit pour la conquérir.</p>
+          <p style="txt_Normal">– Et quand espérez-vous que votre pièce sera jouée ?</p>
+          <p style="txt_Normal">– Bientôt, j'espère, peut-être à la rentrée, mais la date ne peut être encore fixée.</p>
+          <p style="txt_Normal">– Et la distribution ?</p>
+          <p style="txt_Normal">– Coquelin ainé et Coquelin Cadet joueront, l’un Scapin, l'autre l'amoureux, élève de Scapin…</p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">Plusieurs mois de solitude.</p>
+          <p style="txt_Normal">– Ainsi donc, vous voilà rentrant de plein pied dans la vie parisienne, après votre <hi style="typo_Italique" rend="italic">fameuse fuite au désert</hi> !</p>
+          <p style="txt_Normal">– Oui, j'ai beaucoup voyagé ; j'ai été en Algérie revoir le pays où je suis né, puis j'ai passé huit semaines dans les montagnes d'Auvergne tout seul avec des paysans.</p>
+          <p style="txt_Normal">– Vous avez alors beaucoup travaillé ?</p>
+          <p style="txt_Normal">– Je n'ai rien fait du tout : je vivais comme une brute, chassant toute la journée et ne rentrant qu'exténué de fatigue pour dormir. Du reste, je suis un paresseux intermittent. Je m'accommode fort bien de rester six mois à ne rien faire ; puis, quand la fièvre du travail me prend, j’écris volontiers pendant douze ou quatorze heures de suite.</p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">Les œuvres futures.</p>
+          <p style="txt_Normal">– Et qu'allez-vous faire. Reverrons-nous Richepin chroniqueur ? </p>
+          <p style="txt_Normal">– Ce n'est pas probable. Je pars demain pour Saint-Hénogat. Là je vais terminer le volume de vers que j'ai commencé sur la <hi style="typo_Italique" rend="italic">Mer</hi>, puis je ferai un roman. </p>
+          <p style="txt_Normal">–Quel roman ?</p>
+          <p style="txt_Normal">– Ma foi, je vais reprendre une forme vieillie et presque abandonnée. Je vais prendre la forme des mémoires ! mon héros faisant lui-même sa biographie.</p>
+          <p style="txt_Normal">– Est-ce une auto-biographie ?</p>
+          <p style="txt_Normal">– Non, ce serait trop intéressant. Mais je décrirai bien des choses que j'ai vues.</p>
+          <p style="txt_Normal">Sur ce dernier mot, nous primes congé du jeune poète, lui souhaitant cordialement, pour son prochain volume de vers, le succès des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

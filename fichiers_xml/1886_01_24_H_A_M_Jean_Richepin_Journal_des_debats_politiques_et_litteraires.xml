@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1886-01-24</term>
+        <term type="title">M. Jean Richepin</term>
+        <term type="author">H.A</term>
+        <term type="publisher">Journal des débats politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">H.A, « M. Jean Richepin », <hi style="typo_Italique" rend="italic">Journal des débats politiques et littéraires</hi>, 24 janvier 1886, p. 2. </head>
+          <p style="txt_Normal">A l'exemple de quelques prosateurs lamentables, la poésie de notre temps tend à se faire décadente et philosophique. Les poètes lyriques et dramatiques sont rares et parmi eux il n'en est guère d'illustres. C'est peut-être là la cause principale du succès de M. Richepin, qu'une certaine presse a récemment consacré grand homme. Quoi qu'il en soit, il peut être intéressant de révéler aux lecteurs du <hi style="typo_Italique" rend="italic">Journal des Débats</hi> la biographie de cet écrivain devenu notoire. </p>
+          <p style="txt_Normal">M. Richepin, qui doit être âgé de trente-cinq ans environ, n'est pas, comme on pourrait le croire, issu de souche asiatique : son père était un brave médecin militaire retraité, exerçant la médecine dans sa petite ville. Il envoya son fils au collège de Sainte-Barbe où, ses études terminées, celui-ci passa avec succès l'examen d'admission à l'Ecole normale supérieure. M. Jean Richepin ne continua pas pourtant dans la voie qui lui était ouverte : il préféra mener au quartier Latin l'existence habituellement hasardeuse des futurs hommes de lettres. On s'occupait alors beaucoup de littérature, dans un certain nombre de « tables d'hôte » de la rive gauche. Un groupe de poètes s'était formé, qui comprenait, outre M. Richepin, un bohème étrange, R. Ponchon, auteur de poésies curieuses qu'on se transmet par tradition, car elles n'ont jamais été éditées ; M. Maurice Bouchor, qui a publié, depuis, plusieurs volumes de vers ; M. Emile Goudeau, auteur de <hi style="typo_Italique" rend="italic">Fleurs de bitume</hi>, créateur de la mémorable Société des hydropathes. On peut ajouter à ces écrivains le caricaturiste Sapeck, devenu conseiller de préfecture, après avoir été le plus remarquable mystificateur de ce temps-ci. Un autre poète qui s'est révélé depuis, M. Maurice Rollinat, les fréquentait sans être intimement lié avec eux. Autour de ces gloires naissantes gravitaient déjà des cercles d'admirateurs, qui ont assurément contribué au succès de plusieurs d'entre eux. Dans ce milieu vivant et passionné, M. Richepin, avant d'avoir rien publié, s'était déjà fait une réputation, par la lecture de ses vers, et plus encore par sa tête énergique, son verbe haut, son geste truculent. La grande préoccupation des jeunes poètes était la recherche de l'éditeur. Ce fut M. Richepin qui trouva le premier, et, par une chance inespérée, son volume de vers, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, fut poursuivi, c'était à l'époque du 24 Mai, et lui valut quinze jours de prison. Cela mit comme une auréole de martyre autour de sa tête brune embroussaillée. Le quartier Latin, pris d’enthousiasme, fit un triomphe à son poète. Dès sa sortie de Sainte-Pélagie, M. Richepin, exalté par son succès, conçut la pensée qu'il était d'autre race que les vulgaires aryens. Il sentit remuer en lui le sang touranien et se prépara aux grandes choses. On racontait alors sur le poète les choses les plus extraordinaires : tantôt, M. Richepin se promenait avec un bracelet et une bague unis par une chaînette d'or, à la façon des Romains de la décadence ; tantôt, il s'engageait dans des troupes de bohémiens. Le plus souvent ces aventures étaient imaginaires ; la vigueur et l'exaltation quittaient dans ce robuste garçon s'échappaient en déclamations ou en simulacres, et les amours romantiques, les voyages, les hauts faits, les vagabondages se résumaient en la vie bohémienne et quelque peu hasardeuse du quartier Latin. Vers cette époque, M. Richepin écrivit une sorte de roman intitulé : <hi style="typo_Italique" rend="italic">Madame André</hi>. Ce livre original et sincèrement conçu méritait d'être connu. Il est, de même que le suivant : les <hi style="typo_Italique" rend="italic">Morts bizarres</hi>, demeuré à peu près dans l'oubli. Ces nouvelles, où se révèle bien le tempérament de l'auteur, renferment des données véritablement curieuses. A cette époque, l'inquiétude, le désir d'aventures romantiques, qui étaient dans l'esprit du poète, se traduisirent enfin par un acte : il s'engagea à Nantes, en qualité de matelot, sur un navire marchand et débarqua à Bordeaux, où il travailla sur le quai. Le métier était dur. Aussi M. Richepin, que rien ne forçait à l'exercer, en tirait-il de beaux effets de rhétorique. On retrouve à chaque instant dans ses vers la trace de misères de cette sorte. Après quelque temps de vagabondage, M. Richepin se décida à revenir à Paris, où y collabora à divers journaux, et finalement au <hi style="typo_Italique" rend="italic">Gil Blas</hi> qui venait d'être créé. Il y écrivit des « Chroniques du pavé », des portraits littéraires. Il obtint peu de succès : les lecteurs ne prenaient au sérieux ni ses plaintes relatives à l'injustice de sa condamnation, ni les allusions à ses cruels malheurs. A côté de lui, Jules Vallès élevait, sans émouvoir davantage, ses petites barricades hebdomadaires. Ce n'est pas sans intention que nous faisons ce rapprochement. Jules Vallès et M. Richepin avaient, en effet, des genres différents, mais également factices, également déclamatoires. Seulement, M. Richepin exprimait moins de réelle amertume, plus de redondance et d'admiration pour lui-même. Un roman, <hi style="typo_Italique" rend="italic">la Glu</hi>, plein d'une poésie singulière quoique mélodramatique, fut accueilli favorablement. On remarqua moins un nouveau volume de vers<hi style="typo_Italique" rend="italic">, les Caresses</hi>. Autour de M. Richepin, le bruit s'éteignait. Il s'était marié : le roman, <hi style="typo_Italique" rend="italic">la Glu </hi>est même dédié à son fils. On pouvait croire apaisées les aspirations touraniennes, les tendances aux grands coups d'éclat. Mais le poète allait avoir la dangereuse consécration du théâtre. Mme Sarah Bernhardt, qui dirigeait alors deux théâtres, s'éprit de <hi style="typo_Italique" rend="italic">la Glu</hi> et fit monter à l'Ambigu cette aventure arrangée en pièce. La rencontre de deux personnalités aussi bruyantes ne pouvait se passer sans tapage. La chronique théâtrale organisa une réclame permanente autour de la pièce qui se distinguait par une absence totale de charpente, une succession de scènes mélodramatiques, enfin, une touchante poésie bretonne admirablement dite par Mme Agar. Le public, un peu dérouté, goûta pourtant la réelle poésie qui était dans <hi style="typo_Italique" rend="italic">la Glu</hi>. M. Richepin choisit ce moment pour frapper un grand coup : il publia les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, recueil de vers terribles, attendu depuis sept ans au quartier Latin. Le poète dialoguait avec les étoiles, déclarait la guerre à Dieu, revendiquait au milieu des arias son origine touranienne. Il exprimait, en des vers parfois magnifiques, une philosophie enfantine qui se résume dans un morceau destiné à démontrer la non-existence de Dieu : « Je défie Dieu de me tuer. Il ne me tue pas. Donc il n'existe pas », dit en somme le poète. Toutefois, <hi style="typo_Italique" rend="italic">les Blasphèmes</hi> furent sacrés chef-d’œuvre par les chroniques du boulevard. On déclara en termes fort nets à M. Richepin qu'il était un homme de génie et qu'il ne tenait qu'à lui d'incarner la fin du siècle. Est-ce cette admiration des gazettes, qui excita l'enthousiasme de Mme Sarah Bernhardt, quelque peu touranienne, elle aussi ? Elle monta magnifiquement, à la Porte-Saint Martin, un drame en vers, que venait d'achever M. Richepin : <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>. Le public eut le loisir de satisfaire sa curiosité et M. Richepin, toujours obsédé par la pensée d'étonner ses contemporains, joua lui-même le principal rôle de son drame et y donna la réplique à Mme Sarah Bernhardt. La presse n'a laissé ignorer aucune des intrigues qui se jouèrent alors sur la scène et dans la coulisse. On conta les succès de M. Richepin et sa disparition subite ; le télégraphe signala sa présence à Alger, puis à la Trappe... Le poète touranien, de nouveau résigné à la simple vie des aryens, reparaît aujourd'hui avec un nouveau volume de vers : <hi style="typo_Italique" rend="italic">la Mer</hi>. Ce n’est pas sans bruit, comme bien on pense, qu'on a annoncé ce livre où un sujet si grandiose est résumé en quelques petits vers. A côté de beaux vers nous constatons la même affectation de puissance, la tonitruance des mots, renforcée par l'argot, visant à remplacer la grandeur des impressions ou l'éloquence d'un cœur sincèrement ému. Ce n'est pas certes, comme on l'a dit méchamment, « la mer vue par un pêcheur à la ligne » ; mais c'est une grande chose rapetissée par un écrivain qui a la préoccupation visible de se hausser en face d'elle et de l'égaler, d'opposer à l'immensité des flots la silhouette robuste d'un matelot touranien. Ces tendances singulières se révèlent d'ailleurs dans cette préface : </p>
+          <quote rend="quotation" style="txt_Citation">Et d'abord, sache bien à ma louange, ami, </quote>
+          <quote rend="quotation" style="txt_Citation">Que je ne suis pas, comme on dit, marin d'eau douce </quote>
+          <quote rend="quotation" style="txt_Citation">De tanguer et rouler j'ai connu la secousse. </quote>
+          <quote rend="quotation" style="txt_Citation">Sur un pont que les flots balayaient, j'ai blêmi. </quote>
+          <quote rend="quotation" style="txt_Citation">J'ai travaillé, mangé, gagné mon pain parmi </quote>
+          <quote rend="quotation" style="txt_Citation">Des gaillards à trois brins qui me traitaient en mousse </quote>
+          <quote rend="quotation" style="txt_Citation">Je me suis avec eux suifé la gargarousse. </quote>
+          <quote rend="quotation" style="txt_Citation">Dans leurs hamacs, et dans leurs bocarts, j'ai dormi. </quote>
+          <quote rend="quotation" style="txt_Citation">J'ai vu les ouvriers du large et ses bohèmes. </quote>
+          <quote rend="quotation" style="txt_Citation">J'ai chanté leurs refrains et vécu leurs poèmes. </quote>
+          <quote rend="quotation" style="txt_Citation">Et tu verras ici des vers, en main endroit, </quote>
+          <quote rend="quotation" style="txt_Citation">Lesquels turent rythmés au claquement des voiles, </quote>
+          <quote rend="quotation" style="txt_Citation">Cependant que j'étais de quart sous mon suroît, </quote>
+          <quote rend="quotation" style="txt_Citation">Le dos contre la barre et l'œil dans les étoiles. </quote>
+          <p style="txt_Normal">Dans les 150 vers qui suivent revient trois fois la rime en ribotte, fraternellement associée à l'inévitable boite. Ribotte, voilà un de ces vocables chers à M. Richepin et qui lui semblent suffisants pour remplacer l'énergie des pensées et l'intensité des impressions. N'en déplaise aux chroniqueurs enthousiastes, <hi style="typo_Italique" rend="italic">la Mer</hi> n'est pas encore le chef-d'œuvre attendu. Mais M. Richepin nous promet prochainement une pièce au Théâtre-Français. Il faut attendre et espérer. </p>
+          <p style="txt_Normal">H-A.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885_13</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">12/05/1885</term>
+          <term type="title">La jeune littérature</term>
+          <term type="author">Emile Goudeau</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Presse</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Emile Goudeau, « La jeune littérature », <hi style="typo_Italique" rend="italic">La Presse</hi>, 12 mai 1885, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">La Chanson des Gueux</p>
+          <p style="txt_Normal">Pour ceux qui avaient encore dans l'œil la lueur des incendies de la Commune, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, de Jean Richepin, éditée enfin par Dreyfous, apparut vite comme le chant du <hi style="typo_Italique" rend="italic">Coq rouge</hi>, qui se serait subitement réveillé dans les broussailles, enchevêtrées sur les ruines des Tuileries et du palais de la Cour des comptes </p>
+          <quote rend="quotation" style="txt_Citation">Ouvrez la porte </quote>
+          <quote rend="quotation" style="txt_Citation">Aux petiotsqui ont bien froid, </quote>
+          <quote rend="quotation" style="txt_Citation">Les petiots claquent des dents. </quote>
+          <quote rend="quotation" style="txt_Citation">Ohé! ils vous écoutent ! </quote>
+          <quote rend="quotation" style="txt_Citation">S'il fait chaud là-dedans, </quote>
+          <quote rend="quotation" style="txt_Citation">Bonnes gens, </quote>
+          <quote rend="quotation" style="txt_Citation">Il fait froid sur la route...</quote>
+          <quote rend="quotation" style="txt_Citation">Ouvrez la porte </quote>
+          <quote rend="quotation" style="txt_Citation">Aux petiots qui ont bien faim. </quote>
+          <quote rend="quotation" style="txt_Citation">Les petiots claquent des dents. </quote>
+          <quote rend="quotation" style="txt_Citation">Ohé ! il faut qu'ils entrent ! </quote>
+          <quote rend="quotation" style="txt_Citation">Vous mangez là-dedans, </quote>
+          <quote rend="quotation" style="txt_Citation">Bonnes gens, </quote>
+          <quote rend="quotation" style="txt_Citation">Eux n'ont rien dans le ventre. </quote>
+          <quote rend="quotation" style="txt_Citation">Ouvrez la porte . .</quote>
+          <quote rend="quotation" style="txt_Citation">Aux petiots qui ont sommeil,</quote>
+          <quote rend="quotation" style="txt_Citation">Les petiots claquent des dents.. </quote>
+          <quote rend="quotation" style="txt_Citation">Ohé ! leur faut la grange ! </quote>
+          <quote rend="quotation" style="txt_Citation">Vous dormez là-dedans,</quote>
+          <quote rend="quotation" style="txt_Citation">Bonnes gens, </quote>
+          <quote rend="quotation" style="txt_Citation">Eux, les yeux leur démangent. </quote>
+          <quote rend="quotation" style="txt_Citation">Ouvrez la porte </quote>
+          <quote rend="quotation" style="txt_Citation">Aux petiots qu'ont un briquet. </quote>
+          <quote rend="quotation" style="txt_Citation">Les petiots grincent des dents. </quote>
+          <quote rend="quotation" style="txt_Citation">Ohé ! les durs d'oreilles ! Nous verrons là-dedans, </quote>
+          <quote rend="quotation" style="txt_Citation">Bonnes gens, Si le feu vous réveille.</quote>
+          <p style="txt_Normal">Pour caractériser cette poésie haute en couleur, le surnom choisi par Maurice Bouchor : les <hi style="typo_Italique" rend="italic">Vivants</hi>, ne semblait pas devoir suffire, Jean Richepin inventa le <hi style="typo_Italique" rend="italic">brutalisme</hi> : Non plus seulement la vie en poésie, mais la violence. A la place du chant doucement modulé des derniers enfants de chœurs qui servaient la messe romantique, les cris de la place publique, les refrains désordonnés de la horde des gueux : gueux des champs et grands chemins, gueux des villes et des hôtels garnis (plus ou moins garnis), gueux populaires et gueux poétiques. </p>
+          <quote rend="quotation" style="txt_Citation">Venez à moi, claquepatins, </quote>
+          <quote rend="quotation" style="txt_Citation">Loqueteux, joueurs de musettes, </quote>
+          <quote rend="quotation" style="txt_Citation">Clampins, loupeurs, voyous, catins, </quote>
+          <quote rend="quotation" style="txt_Citation">Et marmousets et marmousettes, </quote>
+          <quote rend="quotation" style="txt_Citation">Tas de traîne-cul-les housettes. </quote>
+          <quote rend="quotation" style="txt_Citation">Race d'indépendants fougueux ! </quote>
+          <quote rend="quotation" style="txt_Citation">Je suis du pays dont vous êtes : </quote>
+          <quote rend="quotation" style="txt_Citation">Le poète est le Roi des Gueux. </quote>
+          <p style="txt_Normal">Laissant le clan bourgeois pour la pure bohème, le poète Jean Richepin se sacrait Roi des Truands. Il portait alors comme marque distinctive de cette dignité étrange, un bracelet porte-bonheur au poignet gauche, pour couronne il se coiffait d'un chapeau de forme spéciale. Ce fut même, entre le pauvre André Gill, et Jean Riche pin, une lutte épique, une pacifique querelle à qui dénicherait, chez les divers chapeliers de Paris, le plus bizarre couvre-chef. Tantôt Gill avait l'avantage ; mais souvent Richepin l'emportait. L'illustre Sapeck jugeait en dernier ressort, et offrait la palme au vainqueur. </p>
+          <p style="txt_Normal">Ce n'était donc un point funèbre poète que Jean Richepin. La philosophie de ses gueux brutalistes n'apparaît pas toujours aussi féroce que celle des <hi style="typo_Italique" rend="italic">petiots</hi> armés du briquet. Non. Ils sont plutôt railleurs, donnant l'exemple de la belle humeur : ainsi celui qui chante, en regardant travailler les paysans qui s'échinent. </p>
+          <quote rend="quotation" style="txt_Citation">Qui qu'est gueux ? </quote>
+          <quote rend="quotation" style="txt_Citation">C'est-il nous </quote>
+          <quote rend="quotation" style="txt_Citation">Ou ben ceux</quote>
+          <quote rend="quotation" style="txt_Citation">Qu'a des sous ? </quote>
+          <quote rend="quotation" style="txt_Citation">Quel travail à grand orchestre ! </quote>
+          <quote rend="quotation" style="txt_Citation">C'est pas fait pour les envier. </quote>
+          <quote rend="quotation" style="txt_Citation">Ça va depuis 1' premier d'janvier </quote>
+          <quote rend="quotation" style="txt_Citation">Jusqu'au soir de Saint-Sylvestre. </quote>
+          <quote rend="quotation" style="txt_Citation">Ce spectateur finaud conclut : </quote>
+          <quote rend="quotation" style="txt_Citation">Allez, allez dans la terre, </quote>
+          <quote rend="quotation" style="txt_Citation">J'tez vot'blé ! Mais quel guignon ! </quote>
+          <quote rend="quotation" style="txt_Citation">Faudra m'couper mon quignon </quote>
+          <quote rend="quotation" style="txt_Citation">Dans vot' pain d'propriétaire. </quote>
+          <quote rend="quotation" style="txt_Citation">Qui qu'est gueux ? </quote>
+          <quote rend="quotation" style="txt_Citation">C’est-il nous </quote>
+          <quote rend="quotation" style="txt_Citation">Ou ben ceux</quote>
+          <quote rend="quotation" style="txt_Citation">Qu'a des sous. </quote>
+          <p style="txt_Normal">C'est surtout dans la pièce intitulée : les <hi style="typo_Italique" rend="italic">Oiseaux de passage</hi>, que se montre le pur ; dédain des gueux, libres et fiers de leurs soucis, envers les oiseaux de basse-cour, dont la vie platement heureuse n'est pas faite pour séduire les aventureux oiseaux de passage. </p>
+          <quote rend="quotation" style="txt_Citation">Ce dindon a toujours béni sa destinée. </quote>
+          <quote rend="quotation" style="txt_Citation">Et quand vient le moment de mourir il faut voir </quote>
+          <quote rend="quotation" style="txt_Citation">Cette jeune oie en pleurs : « C'est là que je suis née, </quote>
+          <quote rend="quotation" style="txt_Citation">Je meurs près de ma mère et j'ai fait mon devoir. » </quote>
+          <p style="txt_Normal">Seulement la Société, représentée par les juges de la police correctionnelle, se vengea cruellement du poète : un mois de prison pour attentat aux mœurs, privation des droits civils et politiques, etc. Ah ! tu es roi des gueux, attend ! tu ne seras jamais, là, jamais de la vie, conseiller municipal. </p>
+          <p style="txt_Normal">Le poète des gueux fit son mois de prison à Sainte-Pélagie. Le soir de la sortie, des étudiants enthousiastes, le portèrent en triomphe au bal Bullier. André Gill ; qui, lui, n'avait jamais été porté en triomphe, se contenta de déclamer avec cet accent inimitable, où l'on ne savait démêler si le dessinateur se moquait de ses auditeurs ou bien parlait sérieusement : Moi ! si j’entrais dans Paris sur un cheval blanc, on me nommerait empereur ! </p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Chanson des Gueux </hi>avait été poursuivie et condamnée pour deux ou trois pièces, dans lesquelles le poète abordait carrément certaines réalités dont, tous les jours, il est parlé dans les faits divers, et le compte rendu des tribunaux d'une multitude de journaux.</p>
+          <p style="txt_Normal">Mais, chut ! la thèse n’est pas ici en son lieu ; en cette occurrence, je m'en réfère plutôt à la sagesse de Jean Richepin ; dans la préface de la dernière édition, il écrit : </p>
+          <p style="txt_Normal">« Pour ce qui touche à la justice, tu me permettras (ami lecteur), d'imiter le bon soldat qui, au dire de M. Scribe, doit souffrir et se taire sans murmure. » </p>
+          <p style="txt_Normal">Seulement, il s'insurge avec raison contre le procédé peu confraternel du journal qui l'avait dénoncé au parquet. Ce journal, c'était — le croirait-on ? — le <hi style="typo_Italique" rend="italic">Charivari</hi>. Au nom de quelle esthétique, de quelles lois morales, de quelle religion particulière, de quelle divinité ou de quelle pagode, ce prédicateur, inattendu fulminait-il l'anathème contre un poète ? C'est un mystère. Une des critiques les plus bizarres qui fut alors adressée à Richepin, c'était d'avoir employé des apostrophes comme suit : </p>
+          <quote rend="quotation" style="txt_Citation">Avoir l'air d'un mâl' v'ià c'quej'gobe. </quote>
+          <p style="txt_Normal">Mince querelle ! Il faisait parler ses personnages comme il les avait entendus chanter, avec des hiatus et de l'argot. Il y a des gueux qui ne savent pas l'orthographe ; et dans ce livre complexe chacun devait avoir sa place. En revanche, écoutez comme Jean Richepin change de ton lorsqu'il s'adresse au poète, roi des espaces lumineux. </p>
+          <quote rend="quotation" style="txt_Citation">Que tes cheveux soient une queue</quote>
+          <quote rend="quotation" style="txt_Citation">De comète, et royalement </quote>
+          <quote rend="quotation" style="txt_Citation">Ouvre au vent ta bannière bleue </quote>
+          <quote rend="quotation" style="txt_Citation">Découpée en plein firmament. </quote>
+          <quote rend="quotation" style="txt_Citation">Monte plus haut, comme un grand aigle</quote>
+          <quote rend="quotation" style="txt_Citation">, Plus haut toujours, comme un condor ; </quote>
+          <quote rend="quotation" style="txt_Citation">Monte sans frein, sans loi, sans règle, </quote>
+          <quote rend="quotation" style="txt_Citation">Et perds-toi dans le couchant d'or. </quote>
+          <quote rend="quotation" style="txt_Citation">Et vogue enfin à pleines voiles. </quote>
+          <quote rend="quotation" style="txt_Citation">Loin du monde, loin de céans ; </quote>
+          <quote rend="quotation" style="txt_Citation">Que tes larmes soient des étoiles, </quote>
+          <quote rend="quotation" style="txt_Citation">Et tes sueurs des océans. </quote>
+          <quote rend="quotation" style="txt_Citation">Et là-haut, dans le libre espace, </quote>
+          <quote rend="quotation" style="txt_Citation">Sur ton corps glorieux et beau,</quote>
+          <quote rend="quotation" style="txt_Citation">Si tu vois qu'il reste une trace </quote>
+          <quote rend="quotation" style="txt_Citation">De la bataille ou du tréteau. </quote>
+          <quote rend="quotation" style="txt_Citation">Sur ton front si tu vois encore </quote>
+          <quote rend="quotation" style="txt_Citation">De la boue et du sang vermeil, </quote>
+          <quote rend="quotation" style="txt_Citation">Débarbouille-toi dans l'aurore</quote>
+          <quote rend="quotation" style="txt_Citation">Et sèche-toi dans le soleil. </quote>
+          <p style="txt_Normal">Afin de se sécher dans du soleil, on allait alors en Orient. L'Orient, avec une gracieuseté dont nous ne saurions trop lui savoir gré, se sentant trop loin des poètes parisiens, trop loin, là-bas, vers l'Asie-Mineure et les Archipels, s'était transporté rue Monsieur-le-Prince, sous la forme d'un restaurant turco-grec. On y venait déjeuner de sisquebah, manger des gâteaux bizarres et des confitures de roses envoyées de Smyrne ; on y buvait du raki et du zwicka. Il y avait deux palrons, l'un grave, servant le café turc avec une majesté ottomane, l'autre vif et pétulant, portant toujours caché dans sa longue manche un long stylet que nous appelions le kandjar du palikare. Ohé ! roi des montagnes ! </p>
+          <p style="txt_Normal">C'est de là que partit un soir pour ne plus revenir, un jeune Valaque, qui faisait parfois des vers. Ce suicide fut perpétré d'une façon extrêmement digne, avec un parfait dandysme. D..., revêtu d'habits neufs, des bouquets plein les mains, se présenta à la caisse, et, gracieux, orna de fleurs le comptoir et le corsage de la caissière. Puis, s'adressant à un étudiant en médecine, il lui dit nonchalamment : Mon cher, j'ai fait le pari que la petite pointe du cœur se trouve ici entre ces deux côtes. Et il désignait un point sur son gilet collant. </p>
+          <p style="txt_Normal">— Pas du tout, reprit l'autre, c'est plus bas. Là ! </p>
+          <p style="txt_Normal">— J'ai donc perdu. se contenta de répondre D. </p>
+          <p style="txt_Normal">Il fit venir un fiacre et donna l'ordre de le conduire vers l'Arc de Triomphe. </p>
+          <p style="txt_Normal">Quand le cocher, arrivé au bout des Champs-Elysées, ouvrit la portière, il ne trouva plus qu'un cadavre sur les coussins. D... s'était tiré un coup de revolver en plein cœur. </p>
+          <p style="txt_Normal">Comme on l'emportait, une jeune femme qui était descendue de son coupé remarqua que les bottines du mort n'avaient point servi ; pas un atome de poussière sur les semelles jaunes.</p>
+          <p style="txt_Normal">Les gens corrects ou non ne sont pas toujours des gens heureux. </p>
+          <p style="txt_Normal">— Encore un verre de racki, monsieur le patron. </p>
+          <p style="txt_Normal">Emile Goudeau</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

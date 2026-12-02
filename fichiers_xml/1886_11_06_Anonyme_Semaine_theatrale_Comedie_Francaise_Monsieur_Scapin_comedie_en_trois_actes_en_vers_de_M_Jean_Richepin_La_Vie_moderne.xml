@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1886-11-06</term>
+        <term type="title">Semaine théâtrale – Comédie-Française. – Monsieur Scapin, comédie en trois actes, en vers, de M. Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Vie moderne</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Semaine théâtrale – Comédie-Française. – <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, comédie en trois actes, en vers, de M. Jean Richepin », <hi style="typo_Italique" rend="italic">La Vie moderne</hi>, 6 novembre 1886, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">M. Jean Richepin n’a encore donné à la scène que deux pièces originales : <hi style="typo_Italique" rend="italic">la Glu</hi> et <hi style="typo_Italique" rend="italic">Nana Saïb</hi>, toutes deux ont parcouru une assez courte carrière.</p>
+          <p style="txt_Normal">Nous attendions plus et mieux de la part du poète qui a composé la <hi style="typo_Italique" rend="italic">Chanson des gueux.</hi> La traduction de <hi style="typo_Italique" rend="italic">Macbeth</hi> nous a plu modérément, et nous attendions avec impatience le moment où M. Richepin, l'homme de toutes les hardiesses, aborderait franchement le drame ou la comédie moderne ; on nous annonce enfin, que M. Richepin a fait recevoir Théâtre-Français, une pièce en trois actes, et c’est... un pastiche, c’est <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>.</p>
+          <p style="txt_Normal">M. Jean Richepin ne se croit donc pas mûr pour un grand ouvrage ; inclinons-nous devant cette louable modestie.</p>
+          <p style="txt_Normal">Mais il nous semble que son nom et sa renommée interdisent à M. Richepin de continuer à suivre cette voie : traduction et pastiche n'ajouteraient rien à sa gloire.</p>
+          <p style="txt_Normal">Monsieur Scapin a pris avec l’âge du ventre, et de la raison, c’est aujourd’hui un bourgeois renforcé, il est quinteux et despotique. Placez en face sa femme, douce compagne qui se souvient des mauvais jours gaiement traversés, et sa jeune fille, espiègle et délurée créatures chez qui le père retrouvera ses défauts et ses qualités d’antan, vous connaîtrez la famille Scapin.</p>
+          <p style="txt_Normal">Monsieur suit les errements des barbons des pères Cassandres auxquels il a fait si longtemps la nique, et non content de gourmander sa femme, il veut marier sa tille Suzette à un clerc sournois et débauché dont le père a des écus.</p>
+          <p style="txt_Normal">Suzette est une commère entêtée comme monsieur son père, elle refuse d’associer son existence à celle du mauvais drôle, pour lequel elle ne ressent que de l’aversion, et elle aime d’un amour follement partagé, le joli Florisel, l’amoureux de la comédie italienne.</p>
+          <p style="txt_Normal">Les deux amants seraient fort en peine de vaincre la résistance obstinée de Scapin, sans l’intervention du valet Tristan, qui cherche à séduire le redoutable père de famille, en se déclarant son admirateur et son guide. Tristan a découvert la véritable position du malencontreux Antoine, le prétendu imposé à Suzette, il sait que le père de ce basochien est un brelandier fieffé, dont les ressources ont fondu dans les tripots, et dont le but est de mettre la main sur une dot pour la partager avec son fils. Antoine se prête à la combinaison, par amour pour Rufla, la courtisane, dont il ne peut satisfaire les coûteux caprices.</p>
+          <p style="txt_Normal">Tristan explique la chose à Scapin ; mais celui-ci ne voit plus que les personnages de la comédie, il connaît l’intrigue et le dénouement, on le prend pour un Géronte; mais, à d’autres !</p>
+          <p style="txt_Normal">L’affaire se corse, Rufla tenue au courant des projets matrimoniaux de Scapin, lui jette sur les bras le Matamore, sous la figure d’Esplandias, faux capitaine et faux oncle de la demoiselle.</p>
+          <p style="txt_Normal">Scapin tient vaillamment tête à Esplandias : ne connaît-il pas la grimace ? Mais Esplandias va si loin que Scapin commence à trembler, n’est-il plus un personnage de la comédie ?</p>
+          <p style="txt_Normal">Esplandias sent fléchir son adversaire, mais comme Scapin a revêtu prudemment la livrée de Tristan, c’est sur le dos du valet que le farouche matador exerce sa grande rapière ; Tristan passe la jambe à son ennemi et l’envoie rouler dans la poussière.</p>
+          <p style="txt_Normal">La scène est très amusante ; elle a contribué pour sa bonne part au succès du second acte.</p>
+          <p style="txt_Normal">J’ai vraiment plaisir à m’arrêter sur celle partie de l’ouvrage ; le premier acte est plus littéraire et plus fin que le second, mais le second a l'allure plus libre, le vers plus éclatant, la fantaisie s’y déploie avec un luxe d’expressions pittoresques, ou de détails charmants, où la personnalité de l’auteur se dégage et s’affirme.</p>
+          <p style="txt_Normal">L’entrevue secrète de Florisel et de Suzette dans la maison du notaire Barnabe, est tout simplement charmante ; j’y note le délicieux couplet de Florisel :</p>
+          <p style="txt_Normal">Suzette. Un secret î Vous avez un secret ? Lequel est-ce ?</p>
+          <p style="txt_Normal">Florizel. Oh île le même, tu sais, le même que je laisse S’exhaler de mon cœur partout où nous passons,</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">Suzette</p>
+          <quote rend="quotation" style="txt_Citation">Un secret ! Vous avez un secret ? Lequel est-ce ?</quote>
+          <p style="txt_Normal" rend="ad_local_centre_gras">Florisel</p>
+          <quote rend="quotation" style="txt_Citation">Oh ! le même, tu sais, le même, que je laisse</quote>
+          <quote rend="quotation" style="txt_Citation">S’exhaler de mon cœur partout où nous passons,</quote>
+          <quote rend="quotation" style="txt_Citation">Que je confie à tout, et de mille façons,</quote>
+          <quote rend="quotation" style="txt_Citation">***********************************</quote>
+          <quote rend="quotation" style="txt_Citation">Secret de mon bonheur, secret de mon martyre,</quote>
+          <quote rend="quotation" style="txt_Citation">Que je t’ai dit cent fois, jamais las de le dire,</quote>
+          <quote rend="quotation" style="txt_Citation">Que je disais hier, que je dirai demain,</quote>
+          <quote rend="quotation" style="txt_Citation">A tes yeux, à ta joue adorable, à ta main ;</quote>
+          <quote rend="quotation" style="txt_Citation">Secret que je voudrais enfin, ô ma farouche,</quote>
+          <quote rend="quotation" style="txt_Citation">Faire chanter par mes deux lèvres sur ta bouche.</quote>
+          <p style="txt_Normal">La dispute d’Esplandias et de Scapin dont j’ai parlé plus haut, serait tout entière à citer, la force comique y éclaite à chaque trait. </p>
+          <p style="txt_Normal">Témoin ce morceau :</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Esplandias</p>
+          <quote rend="quotation" style="txt_Citation">Je sortis le dernier au sac de Pampelune.</quote>
+          <quote rend="quotation" style="txt_Citation">Scapin</quote>
+          <quote rend="quotation" style="txt_Citation">Et moi, je suis entré le premier dans la lune</quote>
+          <quote rend="quotation" style="txt_Citation">… Dans la lune, oui.</quote>
+          <quote rend="quotation" style="txt_Citation">Ne me regardez pas de cet œil ébloui,</quote>
+          <quote rend="quotation" style="txt_Citation">Parce que vous n’avez, vous, couru que la terre,</quote>
+          <quote rend="quotation" style="txt_Citation">Preuve que vous étiez un piètre militaire.</quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Esplandias.</p>
+          <quote rend="quotation" style="txt_Citation">Pardon ! Vous m’insultez, je crois. Etes-vous fol ? </quote>
+          <quote rend="quotation" style="txt_Citation">Je suis Espagnol.</quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Scapin</p>
+          <quote rend="quotation" style="txt_Citation">Ah ! Vous n’êtes qu’Espagnol ?</quote>
+          <quote rend="quotation" style="txt_Citation">Moi, monsieur, je suis fils d’un pays chimérique,</quote>
+          <quote rend="quotation" style="txt_Citation">Encor non découvert, dans la tierce Amérique</quote>
+          <quote rend="quotation" style="txt_Citation">Où les roquets sont gros comme des oriflans,</quote>
+          <quote rend="quotation" style="txt_Citation">Où la tulipe est bleue, où les merles sont blancs,</quote>
+          <quote rend="quotation" style="txt_Citation">Où toujours les jeudis sont quatre par semaine,</quote>
+          <quote rend="quotation" style="txt_Citation">Où c’est Dieu qui s’agite et l’homme qui le mène,</quote>
+          <quote rend="quotation" style="txt_Citation">Si bien que les enfants, même avant d’être nés</quote>
+          <quote rend="quotation" style="txt_Citation">Ont leurs trente-deux dents et du poil sous le nez</quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Esplandias</p>
+          <quote rend="quotation" style="txt_Citation">Mais vous n’en avez pas.</quote>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Scapin.</p>
+          <quote rend="quotation" style="txt_Citation">Moi, monsieur, je le coupe, </quote>
+          <quote rend="quotation" style="txt_Citation">Pour ne pas, comme vous, le tremper dans la soupe.</quote>
+          <p style="txt_Normal">La saine gaîté de la pièce avait mis le public en belle disposition, et certes il avait pardonné à l’auteur d’avoir brodé sur un canevas un peu mince d aussi brillantes arabesques, quand le troisième acte nous a conduits dans un milieu presque sinistre, nous forçant à entendre le trio de coquins, Barnabé, Antoine et Rufa, qui jusque-là restaient au second plan. Prise au sérieux, la pièce devient pénible, et malgré tout son talent, M. Richepin n’est pas parvenu à dissiper le malaise du public ; ce n’est qu'au dénouement que nous avons été soulagés.</p>
+          <p style="txt_Normal">Suzette épouse Florisel, comme il convient; Scapin renonce à la lutte : </p>
+          <quote rend="quotation" style="txt_Citation">Car on perd, à coup sûr, si bien qu’on si connaisse, </quote>
+          <quote rend="quotation" style="txt_Citation">Quand on a contre soi l’amour et la jeunesse. </quote>
+          <p style="txt_Normal">Je résume mon opinion en deux mots, si M. Richepin n’est pas encore un maître dans l’art dramatique, c’est toujours un grand poète.</p>
+          <p style="txt_Normal">Nous n’avons pas perdu notre soirée. M. Coquelin interprète le personnage de Scapin avec un art supérieur ; il unit à une complète intelligence du rôle, des moyens d’exécution remarquables.</p>
+          <p style="txt_Normal">A côté de lui, M. Coquelin-Cadet (Tristan), a fait une excellente création.</p>
+          <p style="txt_Normal">M. Le Bargy est un amoureux transi, il dit joliment les vers.</p>
+          <p style="txt_Normal">MM. Truffier, Laugier et Gravollet complètent un parfait ensemble.</p>
+          <p style="txt_Normal">Il y a dans Monsieur Scapin quatre rôles de femmes : Dorine, c’est Mme Montaland, elle a de l’autorité et du mordant.</p>
+          <p style="txt_Normal">Mme Samary représente la courtisane Ruffa, c est un assez mauvais rôle.</p>
+          <p style="txt_Normal">L’auteur de <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> a dessiné avec un relief surprenant la charmante figure de Suzette. Il suffisait à l'artiste chargée du rôle d’avoir le physique de l'emploi, et quelque expérience du métier, pour y produire de l'effet.</p>
+          <p style="txt_Normal">M"° Muller satisfait entièrement à ces deux conditions, et elle a pleinement réussi.</p>
+          <p style="txt_Normal">Mme Fayolle a esquissé la physionomie caricaturale de Mme Barnabé.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1886-10-31</term>
+        <term type="title">Hommes et choses — Jean Richepin</term>
+        <term type="author">Louis Gaillard</term>
+        <term type="publisher">Le Constitutionnel</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Louis <hi style="typo_SC" rend="small-caps">G</hi>aillard, « Hommes et choses — Jean Richepin », <hi style="typo_Italique" rend="italic">Le Constitutionnel</hi>, 31 octobre 1886, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La toile est tombée sur <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>.</p>
+          <p style="txt_Normal">La toile est tombée sur un succès.</p>
+          <p style="txt_Normal">Jean Richepin joué à la Comédie-Française ! L’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> mis au rang des Molière, et des Regnard ! C’est à n’y pas croire ! Et le bon public, celui qui juge, Monsieur, le bon public d’ouvrir les yeux, d’écarquiller les paupières devant l’affiche ; et, voyant qu’il a bien lu, de rester soucieux et de gémir sur la démoralisation de cette fin de siècle. </p>
+          <p style="txt_Normal">Où allons-nous ? dit-il en se rappelant <hi style="typo_Italique" rend="italic">les Blasphèmes</hi> Louis Gaillard, « Hommes et choses — Jean Richepin », <hi style="typo_Italique" rend="italic">Le Constitutionnel</hi>, 31 octobre 1886, et n’osant, <hi style="typo_Italique" rend="italic">proh pudor </hi>! se rappeler <hi style="typo_Italique" rend="italic">les Caresses</hi>. Mais qu’il se détrompe, le public, et qu’il aille à <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, et là il oubliera bien vite <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Qu’il se détrompe et qu’il efface surtout de sa mémoire le Richepin d’antan, le Richepin jouant <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, le Richepin aux folles équipées, le Richepin bohème, enfin !</p>
+          <p style="txt_Normal">La bohème, Jean Richepin ne l’a que côtoyé, il ne s’est pas attardé sur ce chemin « bordé, selon Henry Murger, de deux gouffres : la misère et le doute. »</p>
+          <p style="txt_Normal">Mais entre ces deux gouffres, a dit encore Mürger, il y a du moins « un chemin menant à un but que les bohémiens peuvent toucher du regard en attendant qu’ils le touchent du doigt. »</p>
+          <p style="txt_Normal">Ce but, Richepin l’a atteint. </p>
+          <p style="txt_Normal">Il est peut-être le seul de toute la pléiade des noctambules montmartrais, de toute la bande de <hi style="typo_Italique" rend="italic">Jeunes</hi>, qui pérorait dans les cabarets artistiques. </p>
+          <p style="txt_Normal">Où s’en sont allés, les combattants d’hier ? André Gill, il est mort ; le pauvre Joë, mort tristement ; Robert Caze, Clément Privé, morts aussi, et bien d’autres encore, disparus, oubliés !</p>
+          <p style="txt_Normal">On vieillit vite dans le monde artistique à Paris, et il faut se hâter de faire acte de présence dans la vie, si l’on ne veut pas sombrer sous le flot des médiocrités qui paraissent et disparaissent chaque jour. </p>
+          <p style="txt_Normal">La <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, les <hi style="typo_Italique" rend="italic">Caresses, </hi>mais c’était en quelque sorte la gourme de son talent que Richepin avait jetée à la pâture du public ; c’était le trop plein de son exubérante jeunesse.</p>
+          <p style="txt_Normal">Richepin n’est plus le bruyant poète des cabarets et des cercles : c’est l’auteur applaudi à la Comédie-Française. </p>
+          <p style="txt_Normal">Les promenades nocturnes sont loin. Il habite maintenant un charmant hôtel entre deux jardins. Une cloche, comme à une porte de château, annonce un visiteur</p>
+          <p style="txt_Normal">Un jeune chien vient passer dans les jambes de l’importun ou de l’ami, on le caresse, et il regagne, joyeux, sa niche peinte en rouge ; on pénètre dans un vestibule tendu de rouge ; on monte un escalier toujours en rouge ; et ce poète, le blâmé d’hier, l’applaudi d’aujourd’hui, le glorifié de demain, vous reçoit, affable, très accueillant, et vous fait entrer dans son cabinet de travail. Il vous raconte ses commencements, sa pièce ; sa voix chaude e sympathique vous empoigne, on ne se croit plus dans un cabinet de travail, chez un poète, il semble que l’on se trouve dans un temple, chez un Dieu. </p>
+          <p style="txt_Normal">Il est vrai qu’en son costume tout rouge, ayant l’air d’un prêtre de Bouddha ou du dieu Vichnou, il ajoute beaucoup à l’illusion. </p>
+          <p style="txt_Normal">Mais l’on revient bien vite à la réalité en apercevant par la fenêtre un cheval mécanique piteusement échoué au fond du jardin. </p>
+          <p style="txt_Normal">C’est le cheval du petit Tiarcko.</p>
+          <p style="txt_Normal">Tiarcko ? Tiarcko Richepin, parbleu ! Cela peint bien le Richepin d’a présent, qui doit être bon père, car il est bon fils. Oui, l’auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> est bon fils ; et que l’on nous permette de citer le fait suivant qui nous a été conté :</p>
+          <p style="txt_Normal">A l’époque de l’édition d’un de ses livres, Richepin apprend que son père, habitant la Fere, est on ne peut plus mal. </p>
+          <p style="txt_Normal">Tout quitter et partir fut l’affaire d’un instant.</p>
+          <p style="txt_Normal">S’il n’a pas toujours été compris par la foule, en revanche, les artistes, ses frères, ont toujours été enthousiastes de lui, et à Montmartre il existe un de ces cénacles qui se font rares maintenant ; cela s’appelle « La Butte ». Il ne se passe pas de réunions littéraires de cette société où l’on ne dise du « Richepin » ; car il y a ses fervents. </p>
+          <p style="txt_Normal">Pour nous, nous croyons fermement que le poète, sans se départir de l’observation exacte de la vie, s’applique dès maintenant à faire éclore des œuvres moins brutales, avec plus de sentiments, plus poétiques en un mot. </p>
+          <p style="txt_Normal">Cette tendance s’accusait déjà dans les <hi style="typo_Italique" rend="italic">Litanies</hi>, extrait de la <hi style="typo_Italique" rend="italic">Mer</hi>, admirable de grandeur. </p>
+          <p style="txt_Normal">Cette tendance s’accuse davantage dans <hi style="typo_Italique" rend="italic">les Braves Gens</hi>, son roman en cours de publication dans <hi style="typo_Italique" rend="italic">le Figaro</hi>.</p>
+          <p style="txt_Normal">Dans ce roman, se trouvent des pages d’une émotion sincère, d’une sentimentalité exquise, à côté de théories artistiques d’une hardiesse sublime. </p>
+          <p style="txt_Normal">Son <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> montre son talent sous une nouvelle face. C’est de la gaîté saine qu’il n’aurait pas pu trouver à l’époque de la <hi style="typo_Italique" rend="italic">Chanson des Gueux </hi>;</p>
+          <p style="txt_Normal">C’est donc près de son feu, tout en haut de son petit hôtel, dans son <hi style="typo_Italique" rend="italic">home</hi>, entouré d’une foule de bibelots, là-bas dans un coin de Paris, menant une vie tranquille, en oubliant les jours tristes, qu’il a écrit cette œuvre, qui n’est, nous l’espérons, que le commencement d’une suite d’œuvres sainement pensées et écrites dans cette langue riche et variée qui n’appartient qu’à lui.</p>
+          <p style="txt_Normal">Qui sait ? les lauriers récoltés à la Comédie-Française se métamorphoseront peut-être plus tard en palmes. </p>
+          <p style="txt_Normal">Cela ferait très bien, le vert, sur le costume rouge de Richepin.</p>
+          <p style="txt_Normal">La théorie des couleurs complémentaires, quoi ! Qu’en dites-vous, M. Chevreul ?</p>
+          <p style="txt_Normal">Louis G<hi style="typo_SC" rend="small-caps">aillard</hi></p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

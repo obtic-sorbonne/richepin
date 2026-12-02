@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1887</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1887-11-17</term>
+        <term type="title">Les Premières</term>
+        <term type="author">R.G</term>
+        <term type="publisher">Le Constitutionnel</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">R.G, « Les Premières »<hi style="typo_Italique" rend="italic">, Le Constitutionnel</hi>, 17 novembre 1887, p. 3.</head>
+          <p style="txt_Normal" rend="ad_local_normal_gras">Opéra-Comique. – <hi style="typo_Italique" rend="italic">Le roi malgré lui</hi>, de MM. Burani et Richepin, musique de M. Emmanuel Chabrié</p>
+          <p style="txt_Normal">L’incendie de l’Opéra-comique avait détruit décors et costumes de l’œuvre de M. Chabrié, œuvre qui n’avait eu que trois représentations et dont il était même à peu près impossible de prévoir la destinée.</p>
+          <p style="txt_Normal">Cette <hi style="typo_Italique" rend="italic">seconde première </hi>semble avoir consacré définitivement le succès.</p>
+          <p style="txt_Normal">Les morceaux les plus applaudis sont au premier acte, l'air de M. Fugère et celui de M. Bouvet : Chère France ; au second acte, les couplets tsiganes de Mlle Isaac ; au troisième acte, l'air et le duo que l'excellente artiste a chantés à ravir. La pièce, malgré ses complications par fois étranges, a amusé. Nous lui souhaitons longue prospérité. R. G.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

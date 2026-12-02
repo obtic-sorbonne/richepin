@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1887</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1887-05-25</term>
+        <term type="title">Chronique littéraire : La Mer</term>
+        <term type="author">J. Pradelle</term>
+        <term type="publisher">Le Sémaphore de Marseille</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">J. Pradelle, « Chronique littéraire : La Mer », <hi style="typo_Italique" rend="italic">Le Sémaphore de Marseille</hi>, 25 mai 1887, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Un pareil sujet devait tenter l'audace de M. Jean Richepin. Il en connait l'inépuisable fécondité, la magie, la traîtrise, l'inévitable danger des comparaisons qu’il évoque. Il l’a tenté cependant. Ainsi qu’il l’a très bien dit : « Elle est à tout le monde en étant à personne. »</p>
+          <p style="txt_Normal">Avant lui, les poètes l’ont chantée. Après lui d’autres poètes, innombrables aussi, la chanteront. Elle est à tout le monde, comme le firmarnent, comme le soleil, comme la nature entière.</p>
+          <p style="txt_Normal">Le tout, est de faire jaillir de ses « orgues vertes » des mélodies ou des harmonies nouvelles, des poèmes d'où sortira un profond écho de entrailles humaines, le frisson d’humanité que nous aimons à retrouver dans l’âme électrique des vers.</p>
+          <p style="txt_Normal">La mer est un domaine infini. La poésie de tous les âges, de toutes les nations, y puise à pleines mains. Elle en a tiré des images, des couleurs, des idées, des merveilles sans nombre. Celle enchanteresse a rajeuni, fortifié ceux qui sont allés vers elle. Aussi, depuis Homère, tous l’ont-ils célébrée, magnifiée, avec une surprenante et lumineuse magnificence de tons. Tous l’ont approchée, courtisée, pour lui dérober la grâce, la puissance, l'allégresse ou l’enivrement de son rythme berceur ; pour prendre d’elle un don, un prestige, un sourire. Personne, avant M. J. Richepin, ne l’a prise complètement dans ses bras, entièrement pour elle, pour en faire le sujet et l’objet de ses adorations, et, comme à une maîtresse unique, lui vouer un culte absolu.</p>
+          <p style="txt_Normal">Michelet l’a essayé en prose ; M. Richepin, le premier, l'a tenté en vers.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Le poète de la "<hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>", des "Caresses", des Blasphèmes", n'a renié dans la “Mer” aucune des dénégations hautaines dont se glorifie son lyrisme révolutionnaire.</p>
+          <p style="txt_Normal">C'est la même horreur de tout idéal métaphysique ou divin, le même sang révolté, la même explosion d’ivresses matérialistes. La beauté classique, convenue, moins que jamais est la sienne. Ce nihilisme forcené est doué d'une logique quasi scientifique. Ce démolisseur frénétique poursuit son œuvre avec une implacable rigueur ; et son idéal, un idéal retourné, à chaque application nouvelle, se prouve et s’exalte avec une conscience progressive que rien n’entame.</p>
+          <p style="txt_Normal">Son inspiration tourne le dos aux sources soi-disant éternelles, au Bon comme au Bien, au juste comme au divin, et elle fleurit, fleur splendide et vermeille, sur des ruines, sur des haillons, sur des spasmes, sur des blasphèmes. En elle sourit, fermente et gronde la sève montante de toute une civilisation nouvelle, tout un monde nouveau, qui vient à la vie esthétique malgré les préjugés séculaires, malgré les codes, malgré les bibles. C’est la poésie de la science qui vient prendre sa place au soleil, et qui s'affirme en atteignant d’un vol jusqu'aux cimes inaccessibles des effets et des causes, n’ayant au front aucune auréole céleste, mais pour flamme, l’impassible concertée la libre pensée.</p>
+          <p style="txt_Normal">Etrange, cette poésie réfractaire et puissante surtout de la puissance étourdissante de la science et de la conscience !</p>
+          <p style="txt_Normal">On dit : « C’est une poseuse ! C’est une baladine ! C’est une acrobate ! Elle travaille pour la galerie ! » Eh quoi ! posait pour la galerie, elle faisait des tours de force ou d’adresse avec les "Les petiots", “Les oiseaux de passage", "Un vieux lapin", "Fils de filles". "Le soleil riche", "Révolte", "Les somnambules" ? elle jonglait avec la "Requête aux étoiles", avec le "Juif Errant" ? elle épatait le vulgaire avec la "Chanson du sang", le "Christ futur" ? Soit. Mais elle a trouvé une émotion, une lumière, un verbe. Inconnus avant elle. Elle a incontestablement démontré par la vertu de l’exemple, que la poésie est absolument indépendante du sujet, de l’idéal, des conventions légendaires des académies ; qu’il n’y a pas de loi, de règles, d’obstacles, contre l’irrésistible poussée de sa sève, et que la poésie, semblable au soleil, éclate et fait resplendir sur tout ce qu’elle touche.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">M. Richepin a traité son vaste et fourmillant sujet avec l’esprit d’incrédulité et de despotisme scientifique dont ses livres précédents avaient été les produits.</p>
+          <p style="txt_Normal">Sa pensée claire, froide comme l’acier, son verbe coloré, grondant comme l’airain, flambant comme un incendie, sa volonté âpre et tenace, ont déshabillé la Mer de la pourpre subjective dont l’avait revêtu l’ancien idéal, ont mis à nu sa réalité chimique cl cosmique, ont fait saillir sous toutes les faces son originale et concrète beauté. Il a expliqué sa destination filiale dans l’évolution des êtres et des choses ; il a dévoilé en elle le mystère impénétré d’Isis ; il a montré comment elle est à la fois le principe et la fin de l’organisme terrestre.</p>
+          <p style="txt_Normal">Il a fait cela avec la belle superbe de santé cérébrale, la stupéfiante et vibrante netteté de style qu’on lui connaît, avec une magnificence de magicien et de peintre, urge patience de savant et une âme de poète. Dans catho démonstration aride, dans ce duel avec l’impossible, je ne dirai pas qu’il ait été vainqueur, mais il n’a pas ôté toujours vaincu :</p>
+          <p style="txt_Normal">***</p>
+          <quote rend="quotation" style="txt_Citation">Soit ! Nul à cette bataille</quote>
+          <quote rend="quotation" style="txt_Citation">N’est de taille,</quote>
+          <quote rend="quotation" style="txt_Citation">L’impossible m’a hanté !</quote>
+          <quote rend="quotation" style="txt_Citation">Mais de semblables défaites</quote>
+          <quote rend="quotation" style="txt_Citation">Sont des fêtes</quote>
+          <quote rend="quotation" style="txt_Citation">Pour un cœur de ma fierté ;</quote>
+          <quote rend="quotation" style="txt_Citation"/>
+          <quote rend="quotation" style="txt_Citation">Et je sors l’âme sereine</quote>
+          <quote rend="quotation" style="txt_Citation">De l’arène</quote>
+          <quote rend="quotation" style="txt_Citation">Puisque ma témérité</quote>
+          <quote rend="quotation" style="txt_Citation">En elle a sa récompense,</quote>
+          <quote rend="quotation" style="txt_Citation">Quand je pense</quote>
+          <quote rend="quotation" style="txt_Citation">Que ce duel je l’ai tenté.</quote>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Il l’a tenté, non sans gloire assurément, même dans les élaborations chimiques où il a contraint sa muse à s’identifier.</p>
+          <p style="txt_Normal">La gageure qu'il a tenue contre l’ancien et moderne idéalisme, il l'a plus souvent et pins incontestablement gagnée aux parties de sou livre où l’art, U fantaisie, le rêve et la réalité, dénuaient un plus libre essor à son imagination effrénée.</p>
+          <p style="txt_Normal">Dans la "Chanson des gueux", il avait fait chatoyer les feux du diamant divin dans l'âme des ruisseaux, sur la poussière des chemins. Dans les "Caresses", il avait, au nez de la tradition, exalté les épices de l’amour moderne, célébré les joies et les tortures de la passion qui tord les âmes et tes mollies de cette fin de siècle, et cela une incomparable chaleur d'accent. La poésie a jailli des "Caresses" comme une gerbe de crépitantes étincelles. Dans les "Blasphèmes" il s’est emporté jusqu’aux plus frémissantes envolées du lyrisme, niant Dieu et les dieux, l’âme, tous les mythes spiritualistes ou matérialistes, et, dans cette œuvre d’athéisme où rien ne semblait devoir germer que cendre et pourriture, a fleuri la plasôclataute.la plus originale lueur de poésie qui se soit épanouie eu firmament du ciel, depuis que les grands Dieux sont partis.</p>
+          <p style="txt_Normal">M. J. Richepin a poursuivi dans "La Mer" sa mission réfractaire. Nous verrons comment et avec quel succès.</p>
+          <p style="txt_Normal">J. Pradelle</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

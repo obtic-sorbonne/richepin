@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1886-11-06</term>
+        <term type="title">Revue de la presse</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Sémaphore de Marseille</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Revue de la presse », <hi style="typo_Italique" rend="italic">Le Sémaphore de Marseille</hi>, 6 novembre 1886, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">On sait le légitime succès que vient d’obtenir au Théâtre Français « Monsieur Scapin », la comédie de M. Jean Richepin. Tous les critiques du lundi ont été unanimes pour louer la facture et la richesse du vers. M. Jules Lemaître, le fin critique des <hi style="typo_SC" rend="small-caps">Debats, </hi>saisit cette occasion pour révéler à ses lecteurs qu’au temps où il était régent de rhétorique, il jouait les Richepin dans sa classe :</p>
+          <quote rend="quotation" style="txt_Citation">Quand j’étais régent de rhétorique (ah ! le bon temps que celui où j’exerçais cette profession surannée !), une de mes principales préoccupations était de trouver, pour mes élèves, des « matières » intéressantes de composition française. Or, j’avais découvert — non pas le premier, j’imagine — un filon à peu près inépuisable. J’inventais des « suites » à tous les chefs-d’œuvre du théâtre classique. Par exemple, je dictais à mes doux collégiens les lignes suivantes : « Vous supposerez que, après la dernière scène des <hi style="typo_Italique" rend="italic">Précieuses ridicules</hi>, Cathos et Madelon, restées seules, tout abîmées de confusion, reconnaissent leur sottise et jurent de se corriger ; et que, M. Gorgibus rentrant en cet instant, elles lui font part de leurs bonnes résolutions et le supplient d’aller trouver La Grange et La Thorillière et de raccommoder les choses. Vous imiterez, autant qu’il vous sera possible, la langue de Molière et le tour de son dialogue. » Et je tâchais d’exciter sur ce dénouement optimiste et moral les huit bancs somnolents (il y en avait huit) où s’alignaient les boules rases ou chevelues, les tuniques fatiguées des internes, les vestons et les cravates à pois des externes riches, les tailles dégingandées, les mains rouges, et les bonnes têtes pas jolies, aux traits ébauchés et comme transitoires, des adolescents en plein âge ingrat. Ou bien je leur dictais cette « matière » plus intéressante encore (et l’un d’eux répétait le dernier mot de chaque bout de phrase dicté… l’un d’eux, c’est-à-dire le bon garçon raisonnable, obligeant, pénétré en venant au monde du respect de l’autorité, qui, dans chaque classe, ramasse les copies et est chargé de tenir le « cahier de textes », et, qui, plus tard, sera sûrement bon père de famille, officier ministériel ou fonctionnaire) … Donc, je dictais aux huit bancs : « Lettre de Philinte à Alceste, dix ans après le dénouement du <hi style="typo_Italique" rend="italic">Misanthrope.</hi> Alceste vit tout seul, comme il l’a annoncé, à la campagne, dans une retraite profonde. Philinte lui écrit pour lui donner des nouvelles de tous les personnages de la comédie à laquelle ils ont été mêlés. Il a épousé, lui Philinte, la bonne et sincère Eliante. Ils sont heureux ; ils continuent de pratiquer leur douce philosophie ; ils voient souvent Mme de La Fayette et Mme de Sévigné, etc. Célimène, à mesure que l’âge est venu, a vu s’éloigner d’elle tous ses adorateurs et, de dépit, s’est faite prude, tout comme Arsinoé. Cela était inévitable. Arsinoé s’est fait épouser {254} par Oronte en louant ses petits vers. Elle est horriblement jalouse de son mari. Pour Acaste et Clitandre…, cherchez ce qu’ils ont pu devenir. » C’est ainsi que je faisais, comme Fabre d’Eglantine, mais dans un esprit moins paradoxal, ma <hi style="typo_Italique" rend="italic">Suite du Misanthrope</hi>. C’était un exercice innocent et agréable.</quote>
+          <p style="txt_Normal">L’anecdote est d’autant plus intéressante, que M. Jean Richepin, s’il n’a pas été régent de rhétorique, aurait pu l’être, attendu qu’il a passé, tout comme M. Jules Lemaître, par l’Ecole normale supérieure, que M. J-J. Weiss appelait un jour « la province du didactique ». </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1885-06-11</term>
+        <term type="title">Chronique – M. Jean Richepin</term>
+        <term type="author">Pradelle</term>
+        <term type="publisher">Le Sémaphore de Marseille</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pradelle, « Chronique – M. Jean Richepin », <hi style="typo_Italique" rend="italic">Le Sémaphore de Marseille, </hi>11 Juin 1885, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">I.</p>
+          <p style="txt_Normal">Il faut en prendre son parti ; la curiosité publique a fait bascule.</p>
+          <p style="txt_Normal">Au XVII<hi style="typo_Exposant" rend="sup">e</hi> siècle, la France n’avait d'autre modèle, d'autre culte, d'autre religion que le roi et la cour. Au XVIII<hi style="typo_Exposant" rend="sup">e</hi>, l’aristocratie s’avise de s'émanciper de l'adoration royale, et, après elle, la bourgeoisie. Il y a des mœurs, des caractères, des passions, des sujets d’étude, en dehors de la cour. Manon est une fille, mais Des Grieux est chevalier.</p>
+          <p style="txt_Normal">Diderot, le premier, ose analyser la ville. Le XIX<hi style="typo_Exposant" rend="sup">e</hi> siècle, analytique par excellence, en toutes les branches des connaissances humaines, se lance avec une profondeur d’étude incroyable dans l'observation patiente et sincère de l'homme et de la société. Jetant à bas l’ancien absolu, l’ancien ordre, l'ancien respect, avec Michelet, avec Stendhal, avec Balzac, avec Hugo, avec Comte, avec Proudhon, avec Taine, il a recherché la vérité, la nature, la vie, en histoire, en critique philosophique et littéraire, en poésie.</p>
+          <p style="txt_Normal">Des classes supérieures, l'esprit critique est descendu, peu à peu, en pleine bourgeoisie, Puis, de degrés en degrés, lentement, comme sans secousse, avec une dégradation scientifique, il est arrivé au peuple, puis à la sainte canaille, a dit Barbier. Nous touchons maintenant à la canaille, pas sainte, à un monde multiple qui a aussi « sa cour et sa ville » et dans lequel M. Jean Richepin a trouvé sa "<hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>” (I)</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">D'aucuns se sont gravement scandalisés de voir la poésie s'avancer intrépidement, j'allais dire angéliquement, dans les bas-fonds de l’humanité et se perdre dans les bouges où grouillent la misère et le vice. Je suis moins effarouché.</p>
+          <p style="txt_Normal">J'estime que comme l’Histoire, comme la Critique, comme le Roman, comme la Science, la Poésie a son champ naturel partout où il y a de l'air et des hommes. Bien plus infinie, bien plus vaste, bien plus souveraine que les diverses applications du génie humain, il n'est rien, absolument rien, qui échappe à sa merveilleuse puissance d’évocation, à sa souplesse d’idée, à sa profondeur d'analyse et de synthèse. Elle est universelle, et, de toutes 1es facultés de l'âme, c’est celle dont le domaine échappe le mieux à toute circonscription.</p>
+          <p style="txt_Normal">Je trouve légitime que la poésie se démocratise, avec nos lois, avec nos mœurs, avec vous-même ; elle entre en plein dans nos joies, dans nos alarmes, dans nos passions, dans nos épouvantes : qu'elle prenne sur le vif l’âme palpitante du prolétariat, ses haines, ses naïvetés et ses vices. Je ne lui demande que de rester toujours elle-même, c'est-à-dire l’harmonie, le rythme, le nombre, la pondération musicale et plastique du fond et de la forme ; car, avant tout, avant la morale, avant la vertu, avant le progrès, la première fonction de la poésie, inéluctable absolue, est de faire de beaux vers.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Je ne chercherai donc pas chicane à M. Jean Richepin d’avoir mené la muse dans les rues, aux champs, dans les terrains vaques des banlieues, de lui avoir donné pour compagnons de pâles voyous et de jaunes pierreuses. Je ne me montrerai pas plus délicat que la Muse, qui s'est éprise avec lui de ces déshérités, de ces faméliques, de ces loqueteux, de la grande famille humaine.</p>
+          <p style="txt_Normal">La “Chanson des gueux” a été chantée par Maître François Villon, par Mathurin Régnier, par Béranger. De siècle en siècle, le peuple lui-même a grossi cet interminable rosaire de désespérance et de foi, dont les grains marquent les étapes d’ahan de Jacques Bonhomme dans sa marche douloureuse à travers l'humanité. Elle se 1’attache à la complainte, à la lugubre et triste lamentation gît sort du sillon, de la forge, du cabaret, du grand chemin, du ruisseau, et elle remonte en se traînant jusqu’à la Ballade de François Villon. Cette gueuse descend d'une lignée, une lignée de misère qui a son blason : la belle étoile sur champ d'azur ; depuis un temps très éloigné, elle a la crainte de Dieu Monsieur ! et des sergents ; quoique en haillons, quoique humée par la bise et le soleil, et martyrisée par le temps et la vie, elle a toujours la beauté du diable, l’âcre saveur d’un sauvageon.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Il va sans dire que les gueux de M. Jean Richepin ne sont pas de sucre candi, ni en carton-pâte.</p>
+          <p style="txt_Normal">Le poète est un observateur rigide, pénétrant et sévère ; il voit, il scrute, il sonde les âmes et les choses. A la façon de Gavarni, des de Goncourt, de Félicien Rops. Il étudie ses modèles, il les comprend. Il les sait par cœur, il les aime, n'ayez crainte qu’il farde la réalité ou qu’il triche avec la vérité. Il les pose d'après nature, avec la laideur du vice ou du geste, avec l'Imprévu de l'attitude ou de l’accent il les présente tels quels, et ils vivent, ils parlent, ils geignent avec une intensité d'action si aigue, si patente, si pittoresque, qu’en les voyant, vous diriez que J. Richepin a emprunté à Gavarni, à Grevin, à Rops, aux Goncourt leur objectif, cette critique qui mort comme une eau-forte.</p>
+          <p style="txt_Normal">Le poète l’emporte sur l’artiste et sur le romancier par une sympathie contenue, intrinsèque, involontaire, qui se dégage malgré lui, de la froide impersonnalité de son œuvre.</p>
+          <p style="txt_Normal">Ces vauriens, ces filles, ces filous, ces mendiantes, ces petits va-nu-pieds, vivent effrontément, leur misérable, leur lamentable existence. Le poète n'a garde de nous les peindre en beau, de plaider les circonstances atténuantes ou de gueuser un siège de député sur leur vermine; il se contente de les mettre devant nous dans leur impitoyable nudité d'âme et de corps, il montre l'os et la moelle ; pas un pli de sa lèvre, ou de sa paupière ne trahit l’émotion, mais elle perce, elle jaillit de l’implacable et impersonnelle mise en scène, et, par le prestige d’une poésie pittoresque, robuste et nerveuse, il arrive à l’émotion, ce but direct ou indirect de tout œuvre d’art.</p>
+          <p style="txt_Normal">Je me souviens du vers final des “Oiseaux de passage” ; </p>
+          <quote rend="quotation" style="txt_Citation">Les bourgeois sont troublés de voir passer les gueux ! </quote>
+          <p style="txt_Normal">Je le crois bien ; on le serait à moins. On digère mal après avoir entendu cette chanson. </p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">On a beaucoup discuté sur la convenance d’un tel sujet et sur l'inconvenance de la forme.</p>
+          <p style="txt_Normal">Les journalistes et les critiques ont jeté de hauts cris. La morale publique a apaisé la pudeur de la presse avec un mois de prison. Il y a dix ou douze ans, la morale publique avait besoin de pareils ménagements. Aujourd’hui les juges doivent avoir des remords ; la morale publique en a entendu bien d’autres sans piailler, et nos mœurs ne sont certes pas pires.</p>
+          <p style="txt_Normal">Nous n'avons à nous occuper ici que du goût, c'est le seul tribunal dont soit justiciable la “Chanson des gueux". Nous n'avons pas la bégueulerie facile ; nos âmes, on le sait, ne se blessent pas aussi complaisamment que celle de Tartuffe. « Je hais les mots grossiers, ce n'est pas ma manière ». dit Monna Belcolore. Cette fille est de l'école de Tartuffe. Nous avons plus de tolérance ; nous savons, nous prisons le pouvoir d'un mot mis à sa place, mais, avec la Belcolore de Musset, nous voudrions que M. Jean Richepin, quand il ne lui faut qu'un, n'en dit jamais deux.</p>
+          <p style="txt_Normal">Il en dit souvent trois, quatre, dix. Et c'est là que notre goût est choqué. Nous allons nous en expliquer.</p>
+          <p style="txt_Normal">J. Pradelle.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

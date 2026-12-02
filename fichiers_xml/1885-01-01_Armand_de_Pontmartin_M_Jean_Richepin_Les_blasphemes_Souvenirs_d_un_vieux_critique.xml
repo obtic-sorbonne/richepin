@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885_1</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">01/01/1885</term>
+          <term type="title">M. Jean Richepin – Les blasphèmes</term>
+          <term type="author">Armand de Pontmartin</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Souvenirs d’un vieux critique</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Armand de Pontmartin, « M. Jean Richepin – Les blasphèmes », <hi style="typo_Italique" rend="italic">Souvenirs d’un vieux critique</hi>, Calmann Lévy, éditeur, 1885, p. 177-191.</head>
+          <p style="txt_Normal">Lorsqu'on se trouve en présence d'un casseur de vitres et de vitraux, d'assiettes et de calices, rien ne serait plus maladroit que la colère. C'est tout ce que demande l'auteur d'un livre à scandale. Comme il est sûr d'avoir pour lui l'énorme cohue des libres penseurs, des curieux, des pourceaux d'Épicure et des moutons de Panurge, rien ne manque à son succès, si les gens assez arriérés pour croire en Dieu ajoutent à ce bruit l'explosion de leurs anathèmes. Mais sa gloire n'a plus de bornes et sa joie fait peur, si les défenseurs — ou soi-disant tels — de la religion et de la morale donnent à leurs protestations et à leurs critiques l'expression mélancolique d'une admiration plaintive, et copient en gémissant le mot de M. de Fontanes à propos du retour de l'île d'Elbe : « C'est abominable, et, ce qu'il y a de pire, c'est que c'est admirable ! »</p>
+          <p style="txt_Normal">Je viens de lire avec moins d'horreur que de {178} dégoût les <hi style="typo_Italique" rend="italic">Blasphèmes </hi>de M. Jean Richepin, et je crois pouvoir prouver que ce prétendu génie n'est qu'une médiocrité tapageuse, gonflée de toutes les vanités de l'homme de théâtre ; que cet athéisme n'est pas athée ; que cette bravoure n'est pas brave ; que cette poésie n'est pas poétique ; que cette originalité n'est pas originale.</p>
+          <p style="txt_Normal">On a eu le courage d'évoquer les noms de Lamartine, d'Alfred de Musset, de Victor Hugo, et d'affirmer que ce livre hideux serait une date mémorable dans l'histoire de la poésie contemporaine ; que, grâce à ce livre, et en rayant d'un trait de plume Coppée, Sully-Prudhomme, Leconte de Lisle, Brizeux, Laprade, Banville, Gautier, Déroulède, etc., etc., notre siècle poétique allait finir presque aussi bien qu'il avait commencé. Je ferai d'abord remarquer qu'on en disait autant, il y a quinze mois, des <hi style="typo_Italique" rend="italic">Névroses</hi> de M. Maurice Rollinat, aujourd'hui parfaitement oublié. Puis je vous dirai : je suppose que vous savez par cœur <hi style="typo_Italique" rend="italic">le Vallon</hi>, <hi style="typo_Italique" rend="italic">l'Hymne de l'enfant à son réveil</hi>, <hi style="typo_Italique" rend="italic">la Prière pour tous</hi>, <hi style="typo_Italique" rend="italic">la Tristesse d'Olympio</hi>, l<hi style="typo_Italique" rend="italic">'Espoir en Dieu</hi>, <hi style="typo_Italique" rend="italic">l'Epitre à Lamartine</hi>, les <hi style="typo_Italique" rend="italic">Nuits</hi>... Eh bien, répétez-les tout bas, dans le clair-obscur de votre mémoire ; ensuite, à ces vers délicieux opposez... Non, c'est impossible, et voilà la force de ces gens-là ! On ne les attaque que dans les journaux qui se respectent, qui respectent leurs lecteurs, et dès lors, en les critiquant, on se sent désarmé ; impossible de les citer, et, par conséquent, {179} d'employer le plus irrécusable des arguments. Les journaux vous parlent sans cesse des affaires d'attentats aux mœurs, qui se qui se jugent à huis clos. La justice humaine, la vindicte publique n'en demandent pas davantage. Mais le huis clos neutralise la critique ; il paralyse aussi l'éloge. Je constate en passant, comme un trait caractéristique, que, dans les articles écrits par des plumes habituellement convenables en l'honneur de ces <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, il n'y a pas une citation. Singulier génie, bizarre chef-d’œuvre, que l'on ne peut goûter qu'en commençant par écarter les jeunes gens, les jeunes filles, les hommes et les femmes de bonne compagnie, ou, en d'autres termes, le véritable public des poètes !</p>
+          <p style="txt_Normal">Essayons pourtant ; prenons nos plus longues pincettes ; fouillons dans le tas (c'est un des mots favoris de M. Richepin), et cherchons quelques vers que l'on puisse transcrire sans trop de nausées :</p>
+          <quote rend="quotation" style="txt_Citation"><lb/>DIAGNOSTIC<lb/>« Le front est balafré de plis, les yeux ardents </quote>
+          <quote rend="quotation" style="txt_Citation">Flambant de fièvre et tout noyés de pleurs ; la bouche </quote>
+          <quote rend="quotation" style="txt_Citation">Fait un trou noir béant, plein de bave et farouche, </quote>
+          <quote rend="quotation" style="txt_Citation">Où ballotte la langue, où se cognent les dents ; </quote>
+          <quote rend="quotation" style="txt_Citation">Le ventre convulsé s’enfle, rentre en dedans, </quote>
+          <quote rend="quotation" style="txt_Citation">Luis ressort bossué en nœuds comme une souche, </quote>
+          <quote rend="quotation" style="txt_Citation">Et les poumons crachant le spasme qui les bouche, </quote>
+          <quote rend="quotation" style="txt_Citation">S'essoufflent par la gorge en cris durs et stridents... </quote>
+          <quote rend="quotation" style="txt_Citation">Mais quel est donc ce mal, ce coup d’épilepsie, </quote>
+          <quote rend="quotation" style="txt_Citation">Où l’on râle écumant, la cervelle épaissie, </quote>
+          <quote rend="quotation" style="txt_Citation">Les muscles brisés, les sens perdus, où la chair </quote>
+          <p style="txt_Normal">{180}</p>
+          <quote rend="quotation" style="txt_Citation">Semble un poisson dans une poêle à frire ? </quote>
+          <quote rend="quotation" style="txt_Citation">Hélas ! ce mal c’est notre ami, c’est le plus cher, </quote>
+          <quote rend="quotation" style="txt_Citation">C’est le consolateur des hommes ! c’est le... Rire »</quote>
+          <p style="txt_Normal"><lb/>Voilà le plus décent de ces sonnets, dont la plupart – le premier, par exemple, <hi style="typo_Italique" rend="italic">Tes père et mère</hi>, — sont si immondes, que, même après les avoir lus, on ne parvient pas à y croire, et que l'on se demande comment de pareilles ordures ne suffisent pas à déclasser tellement un livre, que la littérature en fasse immédiatement cadeau à la police. Néanmoins, ne craignez pas de me voir recourir aux grands mots de cauchemar, de mauvais rêve, de vision satanique, d'archange rebelle, de Titan foudroyé, d'Ajax révolté contre Jupiter. M. Richepin rirait, et il vient de nous dire en trop beaux vers ce que le Rire fait d'une face humaine, pour que nous ayons envie de gâter par ce <hi style="typo_Italique" rend="italic">coup d'épilepsie</hi>, par ce <hi style="typo_Italique" rend="italic">trou noir plein de bave</hi>, par ce <hi style="typo_Italique" rend="italic">ventre bossué</hi>, par ce <hi style="typo_Italique" rend="italic">spasme des poumons</hi>, la superbe prestance et la tête de grand premier rôle que nous admirions naguère à travers les hurlements de Nana-Sahib. Non ! Je me contenterai d'une métaphore plus modeste à propos de tant d'immodesties. Je suppose que ma mauvaise étoile m'égare, passé minuit, dans un quartier mal famé, et me fasse rencontrer une bande d'ivrognes, de souteneurs, de récidivistes et de filles de trottoir qui, naturellement, me cribleront des plus riches onomatopées de leur répertoire. Voilà l'impression exacte. M. Jean {180} Richepin est à Lamartine, à Victor Hugo, à Musset, à Coppée, à Sully-Prudhomme, ce que M. Gambetta était à Berryer, ce que M. Paul Bert est à Victor Cousin, ce que M. Rochefort est à Prévost-Paradol, ce que Thérésa est à madame Malibran, ce que Clairville est à Molière, ce que Thibaudin est à Canrobert, ce que l'argot est à la langue, ce que la courtisane est aux marquises et aux duchesses du faubourg Saint-Germain, ce que M. Grévy est à Washington, et, pour tout dire, ce que la République de. 1884 est au gouvernement regretté, désiré et espéré par les honnêtes gens. La République de 1884 ! Elle seule — et c’est là un de ses innombrables bienfaits, — a pu rendre possibles l'incubation, l’impunité et le succès d'un pareil livre !</p>
+          <p style="txt_Normal">Une des qualités essentielles du génie, c'est la spontanéité ; c'est que nous sentions, en l'approchant, qu'il ne pouvait pas ne pas être ce qu'il est. Or rien de moins spontané que ces <hi style="typo_Italique" rend="italic">Blasphèmes</hi> ; rien de moins vécu. Tout y est voulu, calculé, artificiel, postiche. L'auteur joue les athées, les échevelés, les révoltés, les blasphémateurs, comme Bocage jouait les Antony, comme Frédérick-Lemaître jouait les Robert-Macaire, comme lui-même il jouerait tel ou, tel drame de la Porte- Saint-Martin pour rendre service à madame Sarah Bernhardt. L'athéisme n'a pas coulé de ses veines avec le sang de ses blessures ; il s’est posé sur ses joues à l'aide d'une patte de lièvre et d'un pot de rouge. Personne, plus que M. Richepin, n'a été {182} infecté de ce virus théâtral qui est une des maladies régnantes de notre époque, que l'on retrouve chez le politicien, chez le tribun, chez le beau parleur de café, chez le journaliste intransigeant, chez l'orateur de la salle Graffard, chez le peintre impressionniste, chez l'artiste <hi style="typo_Italique" rend="italic">raté</hi>, chez le boulevardier refusé, chez le débitant de drogues socialistes, chez le outlaw, chez le héros de cour d'assises: tous charlatans ou cabotins, tous fanfarons de civisme, d'impiété, de vice, de sacrilège ou de crime !...</p>
+          <p style="txt_Normal">Vous, un athée, un athée <hi style="typo_Italique" rend="italic">pour de bon ?</hi> dirai-je volontiers à M. Richepin. Allons donc ! Vous, un démon ? Mensonge ! Un diable d'opéra ou de féerie tout au plus, habillé et équipé par le costumier de l'Ambigu.</p>
+          <p style="txt_Normal">« Jean Richepin se trompe, il n'est pas si coupable ! » </p>
+          <p style="txt_Normal">I1 a fait graver sur ses cartes et clouer sur sa porte : « JEAN RICHEPIN, ATHÉE » — à peu près comme les faux nobles qui font peindre sur les panneaux de leurs voitures une couronne de marquis ou de comte, pour se persuader qu'ils sont gentils-hommes. Où a-t-on jamais vu un athée plus inquiet, plus agité, plus troublé, plus bourrelé, qu'un croyant en état de péché mortel ? Que penser d'un <hi style="typo_Italique" rend="italic">nihiliste</hi>, c'est-à-dire, j'imagine, d'un sectateur du rien, cherchant, interrogeant, <hi style="typo_Italique" rend="italic">cognant du poing et du cerveau</hi> (<hi style="typo_Italique" rend="italic">sic</hi>) à la porte de l'infini, pour savoir si, derrière cette porte, il n'y a pas quelque chose ? Vous niez {183} l'existence de Dieu ; soit ! mais alors, si Dieu n'existe pas, pourquoi lui lancer, en style de voyou aviné, d'infâmes injures ? Insulte-t-on le néant ? Outrage- t-on le vide ? Tant de colère, tant de bruit, non pas pour rien, mais contre rien ! Vous répondrez que vous vous vengez sur ce <hi style="typo_Italique" rend="italic">Dieu-Zéro</hi> des crimes que l'on a commis, des torrents de sang que l'on a versés en son nom : Prenez garde ! Sans doute, les passions religieuses ont fait couler le sang comme les passions politiques, comme les passions populaires, les querelles de peuple à peuple, l'esprit de con- quête, les discordes civiles, etc., etc... Mais voyons ! A qui persuaderez-vous que les tyrans les plus sanguinaires de l'antiquité la plus reculée ou des pays les plus lointains, les Tamerlan, les Gengis-Kan, les Nabuchodonosor, les Pharaons, les Phalaris, les Mézence, et, plus près de nous, les Tibère, les Caligula, les Néron, les Domitien, se soient préoccupés de l'idée de Dieu en multipliant les exécutions les plus atroces, les plus épouvantables supplices ? Est-ce que l'idée de Dieu a guidé les massacreurs de Septembre, les pourvoyeurs de l'échafaud, les assassins des otages ? Lorsque la Convention guillotinait Louis XVI et que Louis XVI pardonnait à ses bourreaux, de quel côté était l'idée de Dieu ? De quel côté était-elle, lorsque Raoul Rigault faisait fusiller l’archevêque de Paris et que l'archevêque bénissait ses meurtriers ? Et, dans d'autres cadres, croyez-vous que Napoléon Bonaparte et ses généraux aient souvent pensé à Dieu en couvrant de cadavres des centaines {184} de champs de bataille ? Croyez-vous que M. Gambetta — dont un républicain vient de faire bonne et décisive justice, — se soit agenouillé devant un autel quelconque — même chinois ou hindou, — quand, pour le bon plaisir de son ambition et de son orgueil, il envoyait à une mort certaine et inutile des milliers de soldats, de conscrits et de mobiles ?</p>
+          <p style="txt_Normal">C'est pourtant là le fond de la plupart de ces <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. C'est, notamment le texte de la grosse pièce, intitulée <hi style="typo_Italique" rend="italic">la Mort des Dieux</hi>, sur laquelle je reviendrai tout à l'heure, et qui est évidemment le morceau de choix dans ce monstrueux étalage. <hi style="typo_Italique" rend="italic">La Mort des Dieux</hi> est une sorte de poème apocalyptique, encore plus inintelligible que l'Apocalypse ; — une hallucination teinte en rouge, où l'auteur se met en scène, c'est son tic, — enfourche son dada, cheval fourbu qui a l'air étique, et aperçoit les dieux mourants, figurés par un soleil sang de bœuf, qui se couche au fond d 'un horizon livide et qui, avant de se coucher, s'amuse à compter ses victimes, chiffrées par autant de milliards que notre budget républicain. Voici quelques petits échantillons de cette poésie macabre, qui doit détrôner, non seulement tous les dieux, mais tous les poètes :</p>
+          <quote rend="quotation" style="txt_Citation">« Et le soleil roulait, toujours, plein de furie, </quote>
+          <quote rend="quotation" style="txt_Citation">Satisfait du viol, joyeux de la tuerie ;</quote>
+          <quote rend="quotation" style="txt_Citation">Féroce, il se léchait les lèvres en riant... »</quote>
+          <p style="txt_Normal">Un soleil qui se lèche les lèvres ! il faut vraiment {185} prendre langue avant de savourer de semblables merveilles !</p>
+          <quote rend="quotation" style="txt_Citation"><lb/>« Derrière lui, criblé de flèches, l'Orient</quote>
+          <quote rend="quotation" style="txt_Citation">Flambait comme un brasier dans un poêle de cuivre.</quote>
+          <quote rend="quotation" style="txt_Citation">Devant lui, sur le grand chemin qu'il allait suivre... »</quote>
+          <p style="txt_Normal"><lb/>Mais alors il ne se couchait pas ? Mystère…</p>
+          <quote rend="quotation" style="txt_Citation">« Une averse de <hi style="typo_Italique" rend="italic">pourpre</hi> en <hi style="typo_Italique" rend="italic">flux</hi> torrentiel</quote>
+          <quote rend="quotation" style="txt_Citation">Mettait un <hi style="typo_Italique" rend="italic">tapis rouge</hi> au <hi style="typo_Italique" rend="italic">pavé bleu</hi> du ciel ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et lui, noyé dans cette atmosphère <hi style="typo_Italique" rend="italic">écarlate</hi>
+					</quote>
+          <quote rend="quotation" style="txt_Citation">Qui servait d'auréole à sa figure <hi style="typo_Italique" rend="italic">plate</hi>,</quote>
+          <quote rend="quotation" style="txt_Citation">Semblait un assassin ivre se prélassant</quote>
+          <quote rend="quotation" style="txt_Citation">Dans un lit d'incendie aux <hi style="typo_Italique" rend="italic">oreillers de sang</hi>... »</quote>
+          <p style="txt_Normal">Ouf ! que dites-vous de ce galimatias ? Tout le poème, qui a cinquante pages, est de ce ton. Nous avons même mieux que cela à vous offrir, Athéniens du café Bignon et de la Librairie nouvelle ! Mais, ici, je vous prie de me pardonner en songeant que, ayant l'embarras d'un choix immense entre des infamies, des blasphèmes et des saletés, je ne puis choisir que les saletés :</p>
+          <quote rend="quotation" style="txt_Citation"><lb/>« Des colosses d'airain, chauffés à blanc, le ventre</quote>
+          <quote rend="quotation" style="txt_Citation">Raide et tendu, la gueule ouverte comme un antre,</quote>
+          <quote rend="quotation" style="txt_Citation">Piétinaient un bûcher croulant, monstre vaincu,</quote>
+          <quote rend="quotation" style="txt_Citation">Qui leur léchait les pieds et leur baisait le... (de sac ou de lampe, à la volonté des personnes.)</quote>
+          <quote rend="quotation" style="txt_Citation">Et, bourrés de vivants qui flambaient comme paille,</quote>
+          <quote rend="quotation" style="txt_Citation">Gavés, ils digéraient en ronflant leur ripaille,</quote>
+          <quote rend="quotation" style="txt_Citation">Buvant une fumée épaisse entre leurs crocs</quote>
+          <quote rend="quotation" style="txt_Citation">Dans des mugissements entrecoupés de <hi style="typo_Italique" rend="italic">rots</hi>... » </quote>
+          <p style="txt_Normal">{186}</p>
+          <p style="txt_Normal">Pour la rime, il faudrait <hi style="typo_Italique" rend="italic">rocs </hi>; mais l'effet serait moins suave pour les lecteurs aristocrates qui, dit-on font queue à la porte du libraire et achètent, par brassées, cet aimable volume. C'est plus beau, n'est-ce pas, que les <hi style="typo_Italique" rend="italic">Préludes</hi> et que les <hi style="typo_Italique" rend="italic">Fantômes ?</hi> A bas le romantisme ! vive le naturalisme ! Richepin <hi style="typo_Italique" rend="italic">for ever</hi> — et surtout très fort en vers !</p>
+          <p style="txt_Normal">Que serait-ce, si je vous racontais <hi style="typo_Italique" rend="italic">le Cyclope</hi>, et la façon dont Polyphème imite le tonnerre pour prouver qu'il se moque de Jupiter tonnant ? Mais assez de concessions pantagruéliques. Restons dans les généralités. Cela sent moins mauvais.</p>
+          <p style="txt_Normal">J'ai dit que cette bravoure n'était pas brave. Hélas ! la date du livre peut me dispenser de commentaires. Aujourd'hui, sous le régime que subit la France -ci- devant chrétienne, ce qui serait bravé, ce qui serait hardi, ce serait de déclarer, en vers ou en prose, que l'on croit en Dieu, que l'on est catholique, que l'on fait sa prière, que l'on va à la messe. Là serait l’audace ; car, avec ce programme, on aurait contre soi toutes les puissances de la terre, tous les distributeurs de récompenses nationales, tous les arbitres des succès a grands tirages, et même — ô douleur î — on risquerait d'être laissé dans l'ombre par ceux qui, disposant d'une publicité bruyante, en font profiter la littérature du mal, et se croient quittes envers les gendarmes quand ils ont dit aux malfaiteurs ; « Quel dommage ! Vous êtes si gentils ! Pourquoi faire de la peine à petit papa ? » — Voilà la hardiesse de M. Richepin devant les hommes. Quant à sa témérité {187} devant Dieu, je vous ai dit ce que l'on doit en penser. M. Richepin ressemble à ces poltrons qui, à l'approche du danger, chantent à plein gosier ou crient à tue- tête, pour persuader qu'ils n'ont pas peur.</p>
+          <p style="txt_Normal">Cette poésie n'est pas poétique ; comment le serait-elle ? La poésie a des sources, et vous les tarissez toutes. Vous dites au printemps dans votre langue exquise :</p>
+          <quote rend="quotation" style="txt_Citation">Ah ! ne me parlez pas du printemps ! Zut ! Assez !</quote>
+          <quote rend="quotation" style="txt_Citation">……………………. Comme c’est drôle</quote>
+          <quote rend="quotation" style="txt_Citation">De revoir ce ténor en <hi style="typo_Italique" rend="italic">culottes d'azur !</hi>
+					</quote>
+          <p style="txt_Normal"><lb/>L'amour ? Musset, dans une de ses boutades, l'a traité d'<hi style="typo_Italique" rend="italic">exécrable folie </hi>; vous, vous le condamnez à se vautrer dans un matérialisme infect qui le déshonore et qui le tue. La jeunesse ? lorsque, endoctrinée par vos vers, elle ne voudra plus ni rien aimer, ni rien espérer, ni rien croire, elle n'aura plus vingt ans, elle en aura soixante. Les riantes fictions de la mythologie antique ? vous les enveloppez dans la même haine que le christianisme, ou plutôt vous flagellez tous les dieux afin d'avoir un prétexte pour frapper plus fort sur le nôtre. Le passé ? vous le supprimez, puisque rien n'a existé avant le 89 poétique dont vous êtes tout ensemble le Mirabeau, le Danton et le Marat. L'avenir ? dans votre épilogue, vous vous acharnez à lui interdire même une foi nouvelle sur les ruines des anciennes croyances. La famille ? ah ! l'on peut voir ce que vous en faites par ce hideux sonnet que vous appelez <hi style="typo_Italique" rend="italic">Tes père et mère</hi>. La religion {188} enfin, quelle qu'elle soit, d'Homère ou d'Eschyle, de Sophocle ou de Virgile, de Dante ou de Milton, de Calderon ou de Shakespeare, de Racine ou de Lamartine ? vous la représentez comme la pourvoyeuse des bûchers, des échafauds, des charniers, des gigantesques boucheries humaines, comme l'inspiratrice de tous les grands scélérats, de tous les effroyables tueurs d'hommes, en si bons termes avec la mort, que, dans une dernière embrassade, la mort a fini par l'étouffer. Que reste-t-il à votre poésie et à vous ? rien. Voltaire lui-même, Voltaire avait dit :</p>
+          <quote rend="quotation" style="txt_Citation">Si Dieu n'existait pas, il faudrait l'inventer.</quote>
+          <p style="txt_Normal">Vous criez, vous : « Dieu n'existe pas, et, s'il existait, il faudrait le maudire ! » Réduite à cette extrémité, votre poésie n'est qu'une fantasmagorie au feu de Bengale, une curiosité colossale comme la femme géante, une manière de <hi style="typo_Italique" rend="italic">great attraction</hi>, plus pimentée que les autres, et, à ce titre, ameutant plus de badauds que n'en a jamais harangués Mangin. Vos Muses, ces nobles Muses, qu'ont respectées les Grecs eux-mêmes malgré leurs complaisances érotiques, sont des êtres sans sexe, sans cœur et sans nom : Furies, Messalines de lupanar, poissardes de la halle, ou bien sorcières de ce Macbeth, que vous venez de traduire si médiocrement en prose, dédaignant - comme vous dédaignez les dieux, — l'admirable traduction de M. Jules Lacroix !</p>
+          <p style="txt_Normal">L'originalité de M. Jean Richepin est ce que je {189} connais de moins original. Schopenhauer, Max Stirner, Feuerbach, Proudhon, voilà les apôtres de son Évangile, voilà les Pères de son église. Madame Ackermann nous avait déjà seriné la poésie de l'athéisme ; mais comme sa tenue était plus correcte, son langage plus sérieux, son accent plus sincère ! Quant à la forme, au procédé, au chic, c'est du Victor Hugo, pénultième et dernière manière. Cette pièce de gros calibre, — <hi style="typo_Italique" rend="italic">la Mort des Dieux</hi>, — je la retrouve éparse dans les <hi style="typo_Italique" rend="italic">Châtiments</hi>, — « IL NEIGEAIT... » — dans <hi style="typo_Italique" rend="italic">l'Ane</hi>, dans <hi style="typo_Italique" rend="italic">Religions et Religion</hi>, dans <hi style="typo_Italique" rend="italic">les Quatre vents de l'Esprit</hi> ; c'est la même façon de cheviller avec des poutres, de ficeler avec des câbles,<lb/>de forger l'alexandrin sur une enclume dont la sonorité accuse le creux, de ruiner l'idée pour enrichir la rime, de faire marcher les strophes en ordre de bataille, de les aligner en des dénombrements infinis, de les essouffler dans un crescendo si extraordinaire, que, à la fin, le poète ne sait plus ce qu'il dit et que le lecteur ne sait plus ce qu'il lit. Seulement, l'impiété, tout aussi agressive chez le Maître, se pique d'une sorte de déisme. Chez l'imitateur, elle se hérisse d'athéisme. Mais, comme M. Hugo ne daigne croire en Dieu que sous bénéfice d'inventaire et à condition d'être au moins son égal, comme M. Richepin conclut par ce vers (qui, par parenthèse, est faux) :</p>
+          <p style="txt_Normal">Car il N'Y A qu'un Dieu sur la terre, c'est l'homme ! </p>
+          <p style="txt_Normal">{190}</p>
+          <p style="txt_Normal">Vous voyez que les différences, en somme, sont imperceptibles. Dans son <hi style="typo_Italique" rend="italic">Torquemada</hi>, M. Hugo a peint un pape sous les traits d'un bandit. Dans les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, M. Richepin a, lui aussi, <hi style="typo_Italique" rend="italic">son</hi> pape, un peu plus infâme que celui de M. Hugo ; car l'imitateur est toujours enclin à exagérer son modèle. </p>
+          <p style="txt_Normal">Ô vous que les douces et saintes figures de Pie VII, de Pie IX et de Léon XIII ont souvent consolés des iniquités de ce monde, que dites-vous de ces vers ? (Je cite les moins orduriers.) </p>
+          <quote rend="quotation" style="txt_Citation">Quel chemin parcouru, souvent louche et nocturne,</quote>
+          <quote rend="quotation" style="txt_Citation">Avant l'heure où mon nom sortit enfin de l'urne</quote>
+          <quote rend="quotation" style="txt_Citation">Comme un soleil levant sort d'un lac ténébreux !</quote>
+          <quote rend="quotation" style="txt_Citation">Que de métiers j'ai faits, et combien de scabreux !</quote>
+          <quote rend="quotation" style="txt_Citation">Marchand de drogues, chien de bourreau, condottiere,</quote>
+          <quote rend="quotation" style="txt_Citation">Ma mémoire tient plus de morts qu'un cimetière.</quote>
+          <quote rend="quotation" style="txt_Citation">Dans l'infamie encore et dans la saleté</quote>
+          <quote rend="quotation" style="txt_Citation">J'ai ramassé du pain quand on m'en a jeté.</quote>
+          <quote rend="quotation" style="txt_Citation">Mignon de prêtre, amant de courtisane riche,</quote>
+          <quote rend="quotation" style="txt_Citation">Valet qu'on bat, filou qu'on pend, joueur qui triche,</quote>
+          <quote rend="quotation" style="txt_Citation">Mendiant, proxénète et pamphlétaire enfin,</quote>
+          <quote rend="quotation" style="txt_Citation">J'ai su manger de tout pour manger à ma faim...</quote>
+          <p style="txt_Normal">Assez ! assez ! Au rideau ! On ne critique pas des insanités pareilles : on les vomit. Dans un passage de ce volume qui devrait être, non pas brûlé par le bourreau, mais utilisé dans les <hi style="typo_Italique" rend="italic">water-closet</hi>, l'auteur, lançant à Dieu (qui n'existe pas) un héroïque défi, semble lui dire : « Si vous existez, prouvez le-moi en me foudroyant ! » Dieu, en épargnant ce mauvais comédien d'athéisme, grisé de vin bleu, prouve une fois de plus sa suprême sagesse. Il faut qu'il y ait {191} des Richepins pour nous faire mieux savourer le charme de la vraie poésie, comme il faut qu'il y ait des scorpions et des crapauds pour que nous prenions plus de plaisir à regarder les cygnes et à écouter les rossignols.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

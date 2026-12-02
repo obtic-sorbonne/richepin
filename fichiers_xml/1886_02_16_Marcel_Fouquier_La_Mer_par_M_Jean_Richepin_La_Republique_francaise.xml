@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1886-02-16</term>
+        <term type="title">La Mer, par M. Jean Richepin</term>
+        <term type="author">Marcel Fouquier</term>
+        <term type="publisher">La République française</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Marcel Fouquier, « La Mer, par M. Jean Richepin », <hi style="typo_Italique" rend="italic">La République française</hi>, 16 février 1886, p. 3. : </head>
+          <p style="txt_Normal">Lorsqu’il y a une douzaine d’années M. Jean Richepin jeta son diplôme de licencié aux orties de la banlieue et publia la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, il fut du soir au matin illustre dans une petite troupe de poètes où il marcha de tous le premier, </p>
+          <quote rend="quotation" style="txt_Citation">« soufflant dans un clairon et frappant du tambour. »</quote>
+          <p style="txt_Normal">Dans l’Université, ce fut un scandale et un cri d’admiration. Outre que la <hi style="typo_Italique" rend="italic">Chanson des Gueux </hi>s’ouvrait par quelques pièces dans le goût de Chénier, parfumées d’un frais ressouvenir d’idylles antiques, le jeune poète maniait avec tant de virtuosité toutes les harmonies du rythme, toutes les sonorités de la rime, inventait ou retrouvait pour peindre ses rêves des images si hardies, si fantasques, si éclatantes, qu’on prit plaisir, dans l’Université même, à voir M. Richepin meurtrir d’un poing si fort et si furieux le giron de l’<hi style="typo_Italique" rend="italic">Alma mater</hi>. Il n’y a que les enfants sains et drus qui battent ainsi leur nourrice. On raconte même que l’honorable M. Bersot, alors directeur de l’Ecole normale, et, d’esprit comme de style parfait voltairien, ne put s’empêcher de transcrire sur l’exemplaire de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> (complète), qu’il avait achetée, en souriant, à une librairie de l’Odéon, le vers classique </p>
+          <quote rend="quotation" style="txt_Citation">Pastores, hedera nascentem ornate poetam, Arcades…</quote>
+          <p style="txt_Normal">Dans le public, le bruit courut qu’un poète était né, et l’on attendit avec anxiété, avec une curiosité vive du moins, les livres de M. J. Richepin. Jusqu’ici le poète a publié un remarquable roman, <hi style="typo_Italique" rend="italic">Madame Andrée</hi>, une nouvelle réaliste, la <hi style="typo_Italique" rend="italic">Glu</hi>, un drame en cinq actes et en vers, <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, et trois volumes de vers, les <hi style="typo_Italique" rend="italic">Caresses</hi>, les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, la <hi style="typo_Italique" rend="italic">Mer</hi>. On attend toujours le chef-d’œuvre espéré, presque promis. Je ne veux parler ici que de M. Richepin poète. Pour plaisante qu'elle soit, l’étude du romancier, de l’homme de théâtre, du philosophe et du Touranien nous mènerait trop loin. Je ne dirai même que peu de chose des <hi style="typo_Italique" rend="italic">Caresses</hi> et des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Les <hi style="typo_Italique" rend="italic">Caresses</hi> sont un livre de sensuelle et farouche passion, où manque trop, à mon gré, le sentiment de l’amour sincère qui fait la grâce durable des <hi style="typo_Italique" rend="italic">Intimités</hi> de M. Coppée, Beau livre d’ailleurs qu’on ouvre et qu’on ferme sur un éblouissement, suite de claires chansons, fuite de couleurs vives, carnaval de mots qui babillent et brillent dans des paysages changeants de féerie. <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi> témoignent de visées plus hautes et, si l’on veut, de plus nobles préoccupations. L'œuvre et surtout la préface ont fait coup de pistolet, coup de pistolet tiré sur les dieux et même les déesses des « pâles » Aryas, à qui, en même temps, dans une pose dramatiquement plastique, le poète montrait le poing en bon Touranien qu’il s’était découvert. M. J. Richepin, athée fervent, même mystique (comme dans la magnifique Prière aux étoiles), a composé pour les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> quelques-unes de ses plus étincelantes variations lyriques et une admirable suite d'orchestre intitulée la <hi style="typo_Italique" rend="italic">Chanson du sang</hi>, d’un charme vraiment raffiné de sauvagerie. Quant à la partie philosophique de l’œuvre, les livres d’Hevétius, le « bon athée », ou des moindres paroissiens du baron d’Holbach, en donnent une idée assez précise. </p>
+          <p style="txt_Normal">Mais venons à la <hi style="typo_Italique" rend="italic">Mer</hi>. L’impression d’ensemble est celle d'une dépense énorme de talent, dépense malheureusement presque stérile. L’impression d’ensemble seulement, car, chemin faisant, on rencontre des pages exquises. Je n’aime guère les dix sonnets d'ouverture, où le poète s’excuse de décrire la mer après Michelet (il aurait pu dire aussi après V. Hugo, pour ne point parler d’Autran, etc.), M. J. Richepin nous arrête trop à ces sonores bagatelles de la porte. Mais dans le <hi style="typo_Italique" rend="italic">terza rima</hi> intitulé les <hi style="typo_Italique" rend="italic">Litanies de la mer</hi>, qui aurait étonné Gautier, M. J. Richepin a frappé et ciselé d’admirables vers où dans la chanson du rythme et la splendeur de l’image, tient vraiment toute la mer vivante. » </p>
+          <quote rend="quotation" style="txt_Citation">Mère admirable, dont les vagues sont fleuries </quote>
+          <quote rend="quotation" style="txt_Citation">Quand le couchant ou l’aube aux rais papillottants </quote>
+          <quote rend="quotation" style="txt_Citation">Sèment tous les métaux, toutes les pierreries, </quote>
+          <quote rend="quotation" style="txt_Citation">Tous les écrins du prisme en reflets miroitants, </quote>
+          <quote rend="quotation" style="txt_Citation">Tout l’arc-en-ciel dansant sur ton sein qui chatoie, </quote>
+          <quote rend="quotation" style="txt_Citation">Mère admirable, ayant chaque jour deux printemps ! </quote>
+          <quote rend="quotation" style="txt_Citation"><hi style="typo_Italique" rend="italic">Mère admirable</hi>, quand, tel qu’un oiseau de proie, </quote>
+          <quote rend="quotation" style="txt_Citation">Sur toi plane à midi le féroce soleil </quote>
+          <quote rend="quotation" style="txt_Citation">Dont le vol immobile et dont l’œil qui flamboie </quote>
+          <quote rend="quotation" style="txt_Citation">Silencieusement fascinent ton sommeil, </quote>
+          <quote rend="quotation" style="txt_Citation">Tandis qu'une pudeur trouble ta chair et semble</quote>
+          <quote rend="quotation" style="txt_Citation">Y faire à fleur de peau monter un sang vermeil ! </quote>
+          <quote rend="quotation" style="txt_Citation">Mère admirable, où dans la nuit palpite et tremble </quote>
+          <quote rend="quotation" style="txt_Citation">Le triste et doux visage en pleurs du firmament ; </quote>
+          <quote rend="quotation" style="txt_Citation">Ruche où, le soir venu, se retrouvent ensemble </quote>
+          <quote rend="quotation" style="txt_Citation">Les abeilles du ciel à l’aurore essaimant ; </quote>
+          <quote rend="quotation" style="txt_Citation">Hôtellerie où, las de leur course orageuse, </quote>
+          <quote rend="quotation" style="txt_Citation">Les coureurs d’infini reposent en s'aimant ; </quote>
+          <quote rend="quotation" style="txt_Citation">Couche d’Aldebaran et lit de Bételgeuse, </quote>
+          <quote rend="quotation" style="txt_Citation"><hi style="typo_Italique" rend="italic">Mère admirable</hi>, dont le giron complaisant </quote>
+          <quote rend="quotation" style="txt_Citation">Unit ce voyageur et cette voyageuse ! </quote>
+          <p style="txt_Normal">Pourquoi faut-il que de ce lyrisme étoilé le poète glisse au sonnet intitulé <hi style="typo_Italique" rend="italic">Accouchement</hi>, qui est la genèse du monde sur la lyre de Trublot. De fortune, quelques jolies pièces suivent cette regrettable fantaisie faite pour offusquer tous les Touraniens de goût, les <hi style="typo_Italique" rend="italic">Papillons</hi>, les <hi style="typo_Italique" rend="italic">Hirondelles</hi>, <hi style="typo_Italique" rend="italic">Oceano nox</hi> (un titre hardi), etc. Mais ces pièces alternent avec d’autres qui sont le laborieux triomphe d’une frivole virtuosité, comme le Jardin vivant, dont je ne citerai que ces deux vers :</p>
+          <quote rend="quotation" style="txt_Citation">Voici la pennatule au vaporeux dessin, </quote>
+          <quote rend="quotation" style="txt_Citation">Plume d'autruche ; la chenille holothurie. </quote>
+          <p style="txt_Normal">Je n’ai guère aimé non plus les chansons marines que le poète appelle les « Matelottes » et où il parle « mathurin » aussi bien, mieux sans doute qu’un « gabier luron ». Le prologue, dont le premier vers est tout un programme </p>
+          <quote rend="quotation" style="txt_Citation">Cric ! crac ! sabot ! cuiller à pot... Et je commence, </quote>
+          <p style="txt_Normal">nous certifie que M. J. Richepin, par « grand’misère » ou dilettantisme, a mené vraiment la rude vie des gens de mer, de Nantes à Bordeaux, à la voile. Je n’y contredis point, et je passe à la partie suivante du livre, <hi style="typo_Italique" rend="italic">les Gas</hi>, qui renferme quelques belles pièces et d’autres fort intéressantes. Mais dans les Gas, comme dans toute la <hi style="typo_Italique" rend="italic">Mer</hi>, la virtuosité du poète l’égare souvent et lui dicte des vers d’où s’exhale, avec l’arôme puissant de la grève, un plus subtil parfum de parodie, témoins ceux-ci, tirés des <hi style="typo_Italique" rend="italic">Haleurs</hi>, qui ont frénétiquement excité la verve pittoresque et la pitié du poète : </p>
+          <quote rend="quotation" style="txt_Citation">Sautillant, boitillant, tortillant de la croupe, </quote>
+          <quote rend="quotation" style="txt_Citation">Arrive enfin le tas des gueux, comme une troupe </quote>
+          <quote rend="quotation" style="txt_Citation">De canards éclopés qui poussent des couincouins. </quote>
+          <quote rend="quotation" style="txt_Citation">Ce sont les vieux pouillards, les gouines et les gouins. </quote>
+          <quote rend="quotation" style="txt_Citation">Hommes ou femmes, tous des dégaines pareilles ! </quote>
+          <quote rend="quotation" style="txt_Citation">Des calus plein les mains, du poil plein les oreilles, </quote>
+          <quote rend="quotation" style="txt_Citation">Les pieds tors, les genoux fourbus, la gibbe aux reins, </quote>
+          <quote rend="quotation" style="txt_Citation">Tous plus ou moins quillots de leurs arrière trains. </quote>
+          <quote rend="quotation" style="txt_Citation">Des gueules de pendus et des trognes d’ogresses ! </quote>
+          <quote rend="quotation" style="txt_Citation">Marmiteux malandrins, lamentables bougresses, etc. </quote>
+          <p style="txt_Normal">Je citerai encore les vers consacrés à l’<hi style="typo_Italique" rend="italic">Hareng saur</hi>, que le poète appelle son « camarade » et qu’il nous montre nimbé d’or dans une gloire, </p>
+          <quote rend="quotation" style="txt_Citation">... dressé sur ton col robuste, </quote>
+          <quote rend="quotation" style="txt_Citation">Ton vieux museau de mathurin </quote>
+          <quote rend="quotation" style="txt_Citation">Resplendit pour moi comme un buste</quote>
+          <quote rend="quotation" style="txt_Citation">D’or et d'airain. </quote>
+          <p style="txt_Normal">Dans la partie de la <hi style="typo_Italique" rend="italic">Mer</hi>, <hi style="typo_Italique" rend="italic">Etant de quart</hi>, il est des pages exquises, entre autres la légende des trois petits gueux qui moururent sur la grève nue de soif et de faim. Ils moururent devant le mirage infini de l’eau et des pains ronds et dorés, désert de gilets baigné de la chaude lumière du couchant « semeur de prestiges ». Comment ne pas citer encore le début de l’<hi style="typo_Italique" rend="italic">Adieu</hi>, pièce mystérieusement triste et adorable, rêvée par un vrai poète en face de l’immensité assombrie de la mer où la plainte du vent et le clapotis des larmes fuyantes semblent bercer une douleur inconnue ? </p>
+          <p style="txt_Normal">— O marinier joli, je veux passer l’onde ; </p>
+          <p style="txt_Normal">Je veux voir avec toi les pays chantants </p>
+          <p style="txt_Normal">Où les beaux amoureux sont toujours constants... </p>
+          <p style="txt_Normal">— Le soleil est tombé dans la mer profonde. </p>
+          <p style="txt_Normal">C’est dans les <hi style="typo_Italique" rend="italic">Grandes chansons</hi>, qui terminent le livre, que M. J. Richepin a le plus violemment forcé son talent, au risque de fausser jusqu'à sa virtuosité. Le poème du <hi style="typo_Italique" rend="italic">Sel</hi> est un poème didactique ; les vers sont bien faits, industrieux, ingénieux, mais sans poésie. Certaines strophes nous ramènent à J.-B. Rousseau et à ses disciples. J.-B. Rousseau n’aurait pas appelé le sel « héros au glaive enchanté » ; mais l’« ami Pompignan » n’aurait pas été très fier de ces quatre vers : </p>
+          <quote rend="quotation" style="txt_Citation">O sel que les tribus barbares </quote>
+          <quote rend="quotation" style="txt_Citation">Echangent encore à présent </quote>
+          <quote rend="quotation" style="txt_Citation">Contre l’or et l'argent en barres </quote>
+          <quote rend="quotation" style="txt_Citation">Et plus qu’eux trouvent bienfaisant. </quote>
+          <p style="txt_Normal"/>
+          <p style="txt_Normal">Dans la <hi style="typo_Italique" rend="italic">Gloire de l’eau</hi>, le poète nous raconte la naissance du monde. C’est une étude d’après Lucrèce, de qui M. J. Richepin traduit à son usage le « <hi style="typo_Italique" rend="italic">Avia Pieridum peragro loca</hi> ». A me suivre si tu t’escrimes, </p>
+          <quote rend="quotation" style="txt_Citation">Et si pour toi mes rudes vers </quote>
+          <quote rend="quotation" style="txt_Citation">Scientifiques sont des crimes, </quote>
+          <quote rend="quotation" style="txt_Citation">Songe que dans ces grands bois verts </quote>
+          <quote rend="quotation" style="txt_Citation">Et vierges je cherche ma route </quote>
+          <quote rend="quotation" style="txt_Citation">Par des sentiers non découverts !</quote>
+          <p style="txt_Normal">Sans doute, encore que le poète oublie qu’il a eu dans ces chemins quelques aventureux devanciers, c’est là une excuse mais une médiocre excuse. L’impérissable gloire de Lucrèce, ce n’est pas d’avoir mis en vers souvent pénibles le manuel de la philosophie d’Épicure. C’est d’avoir poussé dans l’éternel silence des nuits sereines qui épouvantait Pascal quelques-uns des plus douloureux cris de l’âme humaine, et aussi d’avoir, en des vers immenses, comme enfermé la nature elle-même dans sa séduction qu’elle ignore ou dans son impassible splendeur Si j’osais donner un conseil à M. J. Richepin, ce serait de laisser là dans les sentiers peu frayés où elles l’ont traîtreusement entraîné, la science et la rhétorique athée. Que le poète revienne à la poésie ! Il nous a annoncé, entre autres prochaines œuvres, les <hi style="typo_Italique" rend="italic">Chansons éternelles</hi>. Qu’il commence donc par celles-là ! </p>
+          <p style="txt_Normal">Les oiseaux avec leurs ailes </p>
+          <p style="txt_Normal">Applaudiront, </p>
+          <p style="txt_Normal">comme applaudiront les vrais amis du poète. </p>
+          <p style="txt_Normal">Marcel Fouquier.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

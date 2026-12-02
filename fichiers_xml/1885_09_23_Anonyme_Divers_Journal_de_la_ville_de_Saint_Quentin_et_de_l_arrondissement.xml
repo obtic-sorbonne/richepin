@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1885-09-23</term>
+        <term type="title">Divers</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Journal de la ville de Saint-Quentin et de l’arrondissement</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Divers », <hi style="typo_Italique" rend="italic">Journal de la ville de Saint-Quentin et de l’arrondissement</hi>, 23 septembre 1885, p. 3. </head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">MAUBEUGE. — Les migrations de bohémiens dans la Thiérache, si pittoresquement décrites par Jean Richepin, commencent. Lundi dernier, ils avaient établi leurs tentes, sur la route qui traverse le bois qui sépare Mondrepuis d’Hirson. Ils étaient à Maubeuge la semaine dernière. Ils avaient lâché leurs chevaux dans un jardin et eux s’y étaient régalés des poires savoureuses des espaliers. Le propriétaire, ancien marin, n’était pas content de leur sans-gêne. Il s'est emparé d’un de leurs chevaux, l’a attaché et armé de son fusil, il leur a défendu de toucher le cheval tant qu’ils ne lui auraient payé le dommage qu’ils lui avaient causé. Les bohémiens se sont exécutés avec assez de mauvaise grâce et non sans protester contre ces façons de propriétaire.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

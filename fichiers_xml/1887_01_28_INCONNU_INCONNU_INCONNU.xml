@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1887</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1887-01-28</term>
+        <term type="title">INCONNU</term>
+        <term type="author">INCONNU</term>
+        <term type="publisher">INCONNU</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Z.A « <hi style="typo_Italique" rend="italic">Braves Gens</hi> par Jean Richepin » <hi style="typo_Italique" rend="italic">Le Siècle</hi>, 28 janvier 1887, p. 2.</head>
+          <p style="txt_Normal">Quels sont ces braves gens dont l'auteur de la <hi style="typo_Italique" rend="italic">Glu</hi> et de <hi style="typo_Italique" rend="italic">Madame André</hi> nous raconte l'histoire ? Un pauvre musicien qui adore son art et gagne sa vie, celle de sa mère et de sa sœur en tenant, le soir, le piano au concert de la Boule-Verte, et, le jour, tenant l'orgue à Sainte-Ursule, de Passy. Ce pauvre diable, qui est un grand artiste, a rencontré une élève digne de lui dans Mlle Madeline, qui chante à ravir les compositions de son professeur. Yves a, de plus, un ami nommé Tombre, ancien troisième rôle d'un petit théâtre, un original qui a une folle passion pour la pantomime, un original au physique et au moral, un polichinelle au cœur d'or et qui a le génie du dévouement. Les voilà, les Braves gens de M. Richepin. Le roman ne se prête pas à des aventures bien mouvementées, c'est plutôt une idylle qui nous montre sous un jour nouveau le talent d'un écrivain qui jusqu'à ce jour se plaisait aux scènes violentes et aux peintures poussées au noir. Il n'y a plus ici que des impressions douces et comme un parfum de vertus domestiques. C'est un roman dont la mère peut permettre la lecture à sa fille. M. Jean Richepin apprivoise les bourgeois, qui croyaient voir en lui une incarnation dm diable. Il a un talent assez varié et assez souple pour y réussir.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

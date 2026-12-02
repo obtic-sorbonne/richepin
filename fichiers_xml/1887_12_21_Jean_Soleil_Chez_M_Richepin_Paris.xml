@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1887</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1887-12-21</term>
+        <term type="title">Chez M. Richepin</term>
+        <term type="author">Jean Soleil</term>
+        <term type="publisher">Paris</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Soleil, « Chez M. Richepin », <hi style="typo_Italique" rend="italic">Paris</hi>, 21 décembre 1887, p. 2.</head>
+          <p style="txt_Normal">Les flibustiers. —Le paradis du diable. La suite des blasphèmes. — La maison du poète. </p>
+          <p style="txt_Normal">La Comédie-Française entendra d'ici peu la lecture d'une nouvelle pièce de M. Jean Richepin. Afin de donner à nos lecteurs quelques renseignements inédits à ce sujet, nous nous sommes rendu ce matin chez le poète qui a bien voulu commettre en notre faveur quelques indiscrétions sur son œuvre. C’est tout au haut de l’avenue de Villiers, vers la ligne griseries fortifications, une petite rue de village avec des poules et des enfants barbouillés encombrant les trottoirs. La maison de Richepin, toute basse, toute modeste, se cache derrière un jardinet où des plantes mortes hérissent les parterres minuscules. On entend derrière un petit massif des rires d’enfant. La servante m’introduit dans le cabinet de travail du poète, sous les toits ! Depuis sept heures Richepin travaille, étrange dans sa longue pelisse rouge, d’un rouge violent, avec sa chevelure crépue et sa barbe de diable. Sur le bureau, une page griffonnée, noire de ratures ; à l’inégalité des lignes on reconnaît des vers. Et, près du feu, la causerie commence entre le poète et nous. Sa nouvelle pièce en fait le principal objet. </p>
+          <p style="txt_Normal">— Elle s’appellera <hi style="typo_Italique" rend="italic">les Flibustiers</hi>, nous dit Richepin. Ce sera un tableau émouvant, passionné de la vie des marins. Je n’ai prétendu mettre en scène aucune théorie, aucune doctrine. J’ai pris des gens simples, nature, et je les ai mis aux prises avec des événements et des passions, voilà tout. </p>
+          <p style="txt_Normal">— La pièce est-elle en prose ou en vers ? </p>
+          <p style="txt_Normal">— En vers et en trois actes. Je l'ai portée au Français, il y a quelques jours à peine, et la lecture ne s’en fera guère qu’au mois de janvier. Vous voyez donc qu'elle ne pourra certainement pas être jouée avant octobre. </p>
+          <p style="txt_Normal">— Ne préparez-vous pas aussi un volume de vers ? </p>
+          <p style="txt_Normal">— Oui : le <hi style="typo_Italique" rend="italic">Paradis du Diable</hi> ; ce sera la continuation des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Là, par exemple, il y a de la théorie et des doctrines ! J’ai voulu démontrer dans mon livre qu’on s’était absolument trompé en me prenant pour un pessimiste. J’ai nié dans les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> le bonheur philosophique et vague des ânonneurs de phrases toutes faites, mais est-ce à dire que chacun ne puisse pas se faire ici-bas sa part de joie et de béatitude ? Le matérialiste le plus convaincu ne peut-il donc pas goûter au bonheur ? N'y a-t-il pas un paradis même pour le diable ? C’est là tout mon livre. J’y respecte ce qu’il faut respecter, mais j'y souflette ce qu’il faut haïr. Les vieillards, par exemple, feront l’objet d’une partie du livre. Eh bien, je vénère en mes vers le vieux dont la vie est sans tache, mais je ne me gêne aucunement pour flageller celui dont le passé est déshonoré. Les cheveux blancs de l’un augmentent mon respect ; ceux de l’autre ne m’empêchent pas de lui crier son fait. Le livre sera très violent au fond et en la forme. Il se pourrait même qu’on eût des velléités de le poursuivre à cause même de la virulence des doctrines. </p>
+          <p style="txt_Normal">— On n’a pas poursuivi la <hi style="typo_Italique" rend="italic">Terre</hi>. </p>
+          <p style="txt_Normal">— Ce n’est pas pareil. Dans l’œuvre de Zola, l'audace est dans les mots, dans les situations, dans les tableaux. Chez moi elle sera dans les conceptions qui feront hurler. </p>
+          <p style="txt_Normal">— Quand paraîtra le livre ? </p>
+          <p style="txt_Normal">— En octobre probablement ou au printemps de 1889. </p>
+          <p style="txt_Normal">Nous quittons sur ces mots le poète qui, très haut dans sa pelisse rouge, nous conduit jusqu’au jardin en nous assurant qu’il nous donnera pour les lecteurs du Paris la primeur d’une des pièces qui composeront le <hi style="typo_Italique" rend="italic">Paradis du Diable</hi>. </p>
+          <p style="txt_Normal">Jean Soleil.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

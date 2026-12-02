@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1886-03-01</term>
+          <term type="title">Chronique littéraire</term>
+          <term type="author">Charles de Larivière</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Revue générale : littéraire, politique et artistique</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Charles de Larivière, « Chronique littéraire », <hi style="typo_Italique" rend="italic">La Revue générale : littéraire, politique et artistique</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mars 1886, p. 103-105.</head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">II</p>
+          <quote rend="quotation" style="txt_Citation">Je ne suis qu'un terrien, un terrien de la terre,</quote>
+          <quote rend="quotation" style="txt_Citation">Et n'eus pas même, fils d'ancêtres paysans,</quote>
+          <quote rend="quotation" style="txt_Citation">L'honneur d'être embarqué comme mousse à dix ans.</quote>
+          <p style="txt_Normal"><lb/>Mais comme, pour parler de la mer (1), il faut au moins l'avoir vue, M. Richepin, après avoir <hi style="typo_Italique" rend="italic">épaté </hi>le bourgeois sur les planches du théâtre de la Porte-Saint-Martin, a songé à l'épater de nouveau en se faisant marin, ou plutôt en allant habiter pendant quelques mois avec ce monde de pêcheurs et de matelots qui vit de la mer et l'aime dévotement. C'est ainsi qu'il nous dit plus loin</p>
+          <p style="txt_Normal"/>
+          <quote rend="quotation" style="txt_Citation">Non, moi, j'ai navigué pour de vrai, pour de bon, </quote>
+          <quote rend="quotation" style="txt_Citation">A la voile, mes gas, et non pas au charbon,</quote>
+          <quote rend="quotation" style="txt_Citation">A bord de caboteurs, de pêcheurs, en novice, </quote>
+          <quote rend="quotation" style="txt_Citation">Qui mange à la gamelle et qui fait son service.</quote>
+          <p style="txt_Normal">{104}</p>
+          <p style="txt_Normal">Marin d'occasion ou marin « pour de vrai », comme vous voudrez, puisqu'il avoue avoir fait le voyage de Nantes à Bordeaux, M. Richepin a donc entrepris aujourd'hui de nous donner l'impression de la mer.</p>
+          <p style="txt_Normal">L'an dernier, dans ses <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, le poète, niant la Divinité, crachait sur elle sans s'apercevoir qu'il marquait ainsi son existence. Aujourd'hui ce tueur de dieux de dieux il est vrai qui, quoique tués, ne se portent pas mal, revient à sa forme des <hi style="typo_Italique" rend="italic">Caresses</hi>. Il s'agenouille sur la grève et adore la mer la pose extatique après les gestes du lutteur ; la prière après l'injure. Quelques mois vécus en mer ou sur la cote ont amené ce changement. La nature a de ces contrastes, et M. Richepin, qui poétise la nature soit en jetant des noirs sur certains côtes du tableau, soit en éclairant certains autres côtés, joue de ces contrastes. Mais M. Richepin ne remarque pas que ces éléments qu'il caresse, qu'il heurte, qu'il injurie, sont plus forts que lui, qu'il subit leur prestige et qu'il leur obéit. En les raillant, il croit se jouer d'eux ce sont eux qui se jouent de lui. Aujourd'hui il frappe la terre, le sol qui l'a fait naitre il vit en cette immensité de la mer, dont l'accalmie berce sa pensée et dont les colères aiguisent son extase. Toutes ses préoccupations sont au mol va-et-vient de la mer tranquille qui donne des enchantements, ou à la tempête qui secoue et ébranle les navires, qui brise les mâts, qui engloutit les familles, qui fait des veuves et des orphelins. C'est ainsi qu'à son adoration pour la beauté de la mer se mêlent des blasphèmes pour ses cruautés. Mais qui nous dit que cette extase durera ? L'an prochain peut-être, las de la mer, M. Richepin, cherchant de nouveau à <hi style="typo_Italique" rend="italic">épater</hi> son public, se mettra du Club alpin et fera, avec des <hi style="typo_Italique" rend="italic">miss</hi>, l'ascension du Mont- Blanc. Ce jour-là le poète s'installera à Chamounix pour y chanter la montagne et ses pics neigeux. C'est qu'en effet avec M. Richepin il faut tenir compte de ces secousses, de ces changements. Quand le poète aura oublié ses <hi style="typo_Italique" rend="italic">Litanies de la mer</hi>, ses <hi style="typo_Italique" rend="italic">Marines</hi>, il rira de ses vers l'algue marine et, se prosternant le front contre terre, il nous chantera les bienfaits de la betterave et de la pomme de terre. La philosophie de M. Richepin est faite de ces variations, de ces désordres. Son penser philosophique n'est jamais très profond ni très élevé ; comme les anciens, comme nous tous, il adore la nature, mais il n'adore qu'elle et il l'adore à sa façon, en l'insultant parfois. Aussi faut-il ne nous étonner ni de ses prières ni de ses blasphèmes. Aujourd'hui M. Richepin s'essaie dans la langue matelote demain ce sera dans la langue du laboureur s'il trouve moyen de lui donner des accents nouveaux, à moins qu'il ne s'en tienne à la langue du faubourg, qu'il manie si bien et dont il trouve des reflets dans tous ses essais. Il ne faut donc pas parler de l'unité d'idée chez M. Richepin. Comédien, poète, auteur dramatique, marin, Parisien de Montmartre, M. Richepin a été cela tour à tour, à commencer par élève de l'École normale, et M. Richepin est un mélange bigarré de ces divers états. Sceptique et artiste avant tout, il marche dans la vie donnant à gauche un fort coup d'épaule et faisant à droite un amoureux sourire. Il blasphème et adore à sa manière. Mais ses plus chaudes prières sont panachées de blasphèmes qui déparent les plus beaux morceaux. Dans le <hi style="typo_Italique" rend="italic">Serment</hi> par exemple, il nous montre une pauvre vieille, à la coiffe noire et à la figure pâle, qui mène son petit-fils, un orphelin, sur la falaise et, hagarde, clame des injures contre la mer en courroux qui lui a ravi père, mère et enfants. Et elle fait jurer à cet enfant de ne jamais se livrer à la mer serment d'enfant que le jeune homme, ébloui et attiré, ne pourra tenir. Or cette poésie est salie de mots grossiers qui n'y ajoutent aucune force. C'est que M. Richepin, dont l'effort est de donner de l'originalité et du relief à la phrase plutôt qu'à l'idée même, trouve qu'il est artiste de cracher parfois sur la rose pour mieux sentir ensuite son parfum. Ce même public qui traite M. Richepin en enfant gâté, lui pardonnera difficilement ces instincts bas et un tel manque de goût. On ne pend plus au gibet de Mont-faucon, et M. Richepin croit avoir toutes les impunités. </p>
+          <p style="txt_Normal">Poète, M. Richepin l'est absolument. Dans ses <hi style="typo_Italique" rend="italic">Marines</hi>, dans ses <hi style="typo_Italique" rend="italic">Matelotes</hi>, dans ses <hi style="typo_Italique" rend="italic">Litanies de la mer</hi>, dans ses grandes comme dans ses petites chansons, quand il nous décrit avec une science souvent fatigante la flore marine ou le peuple aquatique, quand son coup d'œil de marin suit anxieusement les nuages qui couvrent l'horizon, quand il nous donne la vie du matelot et du pêcheur à bord ou à terre, on retrouve toujours avec le même élan et des accents à part la même souplesse de vers. Ce n'est pas que le souffle soit bien puissant chez M. Richepin. Le poète n'a pas le vol haut et large ; il volète à fleur d'eau ou à fleur de terre. Les termes violents tiennent lieu souvent de puissance. M. Richepin n'est que poète impressionniste, cherchant à nous émotionner par le caractère de la mer ; les plus doux accents, il les garde pour lui, nous dit-il; il se borne à nous montrer la mer telle qu'elle est, avec ses caresses et avec ses rudesses. Parfaits tableaux de genre, d'ailleurs, et qui ne manquent pas de cachet ; mais M. Richepin n'est qu'un peintre de genre.</p>
+          <p style="txt_Normal">Il nous décrit les nuageries</p>
+          <quote rend="quotation" style="txt_Citation">On dirait une bande d'oiseaux</quote>
+          <quote rend="quotation" style="txt_Citation">Dans les eaux</quote>
+          <quote rend="quotation" style="txt_Citation">Plongeant pour mourir où fut leur nid.</quote>
+          <p style="txt_Normal"><lb/>Il nous donne quelque effet de neige dont les flocons,</p>
+          <quote rend="quotation" style="txt_Citation">Papillons en avalanche</quote>
+          <quote rend="quotation" style="txt_Citation">Font le ciel jaune et laineux</quote>
+          <p style="txt_Normal"><lb/>Il nous montre les <hi style="typo_Italique" rend="italic">Corbeaux</hi>, ces « croque-morts de l'orage », arrêtant subitement leur vol pesant et majestueux, et « s'affalant sur la charogne » :</p>
+          <quote rend="quotation" style="txt_Citation">De pourriture ils font ribote</quote>
+          <quote rend="quotation" style="txt_Citation">Parmi la sanie et les vers.</quote>
+          <quote rend="quotation" style="txt_Citation">Ça rit, ça braille, ça jabote</quote>
+          <quote rend="quotation" style="txt_Citation">Dans les jus épais, noirs et verts,</quote>
+          <quote rend="quotation" style="txt_Citation">Ça patauge jusqu'à mi-botte.</quote>
+          <quote rend="quotation" style="txt_Citation">Les croque-morts sont en ribote.</quote>
+          <p style="txt_Normal">{105}</p>
+          <p style="txt_Normal">Il nous montre aussi le matelot qui, revenu à terre, s'est précipité chez la mère Barbe-en-Jonc pour y faire ribote à sa manière :</p>
+          <quote rend="quotation" style="txt_Citation">Et quand il reprend sa route,</quote>
+          <quote rend="quotation" style="txt_Citation">Rebouclant son pantalon,</quote>
+          <quote rend="quotation" style="txt_Citation">Tous ont du vent dans l'écoute,</quote>
+          <quote rend="quotation" style="txt_Citation">Que leur voile en fait ballon.</quote>
+          <p style="txt_Normal"><lb/>Partout et toujours ne sent-on pas cette constante préoccupation de nous donner l'impression matérielle de la chose ! La mer a ses accalmies et ses orages ; le monde qui vit sur la grève a ses jours de pleurs et ses jours de joie ; le pêcheur et le matelot ont leurs heures d'humeur et leurs moments de gaieté. M. Richepin réussit admirablement à nous faire revivre ces contrastes. Ses poésies ont tantôt des rires saccadés, gambadant de la plage sur l'entrepont tantôt elles sont des drames douloureux et terribles. C'est alors que le poète, après ses sourires, mêle des injures à ses pleurs. Mais, je le répète, le côté dominant de la poésie de M. Richepin, d'accord avec les naturalistes du roman, n'est pas de nous faire penser, mais de nous faire voir. Avec M. Richepin, quand nous sommes à bord, nous voyons le monde qui grouille dans la mer et nous entendons le roulement des galets qui</p>
+          <quote rend="quotation" style="txt_Citation">Font cataracter sur la grève</quote>
+          <quote rend="quotation" style="txt_Citation">Des vomissures de géant !</quote>
+          <p style="txt_Normal">Quand nous sommes à terre, nous entendons, avec le bruit lointain des vagues, le vacarme du caboulot de la mère Barbe-en-Jonc où se grisent les matelots à coups de d'riquiqui. Mais le poète ne nous fait rien concevoir au delà du cadre restreint de son tableau ; nous ne voyons jamais avec lui au-delà de la grande scène de la mer. La mer n'est pour lui guère autre chose qu'une immense buanderie, et nous assistons à la lessive. Et que de linge sale, malgré les extases du poète ! Michelet, à qui l'on est naturellement enclin à comparer l'œuvre nouvelle de M. Richepin, éveille en nous des sentiments ; son imagination et son cœur nous font concevoir la majesté de la mer, suscitant en nous des idées de beauté ou des idées de terreur. Rien de tout cela avec M. Richepin. Impressionniste, il nous calque par le menu la vie du monde marin, et nous ne devons pas aller plus loin nous ne devons pas monter plus haut. Avec Michelet, nous pensions et pouvions être en extase ; avec M. Richepin, c'est lui qui prétend être en extase, et nous ne pouvons que contempler.</p>
+          <p style="txt_Normal">Si l'œuvre poétique de M. Richepin est plus exacte et plus vécue, la prose de Michelet est plus vibrante et plus poétique. M. Richepin a peut-être bien observé et mérite le prix du bien-rendu. Mais Michelet a psalmodié avec son cœur la grandeur de la mer, telle que nous la concevons et l'aimons et c'est lui qui a mérité le prix de la vraie poésie.</p>
+          <p style="txt_Normal">Charles DE LARIVIÈRE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

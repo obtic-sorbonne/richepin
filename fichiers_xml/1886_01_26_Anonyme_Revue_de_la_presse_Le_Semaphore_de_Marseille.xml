@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1886-01-26</term>
+        <term type="title">Revue de la presse</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Sémaphore de Marseille</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Revue de la presse », <hi style="typo_Italique" rend="italic">Le Sémaphore de Marseille</hi>, 26 janvier 1886, p. 1-2.</head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Un livre de M. Jean Richepin, c'est toujours du « nanan » pour les lettrés. Il s’agit, cette fois, d'un nouveau poème qui s'appelle “la Mer”. Le sujet est vaste, et il sera piquant de savoir comment i1 a été traité par le poète de la “Chanson des gueux” et des “Blasphèmes”. Un chroniqueur de 1’<hi style="typo_SC" rend="small-caps">indépendance belge </hi>nous fournit quelques renseignements intéressants sur 1’œuvre nouvelle ainsi qu’une joyeuse anecdote sur l’auteur lui-même :</p>
+          <p style="txt_Normal">C’est après-demain, à ce qu'on nous assure, que M. Jean Richepin publie un nouveau poème : “la Mer”. Que les gens mis en goût par les hardiesses des “Blasphèmes” ne se pourlèchent pas d’avance les lèvres dans l’espérance de crudités nouvelles. « La Mer » de M. Richepin sera paisible et, en tous cas, elle ne déposera pas de scories sur ses rivages A peine par-ci par-là une chanson de matelots un peu salée, mais les chansons de matelots ont obtenu de tout temps l'absolution même des plus prudes.</p>
+          <p style="txt_Normal">Un ami de M. Richepin à l’Ecole normale me cite de lui quelques traits de « fumisterie » dont le récit égayait fort le sombre préau de l’établissement de la rue d’Ulm. Un jour de sortie, le futur auteur de “la Mer" s’amusait à faire le cul-de -jatte sur le boulevard Saint-Michel. Une femme passa au bras de son mari :</p>
+          <p style="txt_Normal">— Quel dommage, s’écria-t-elle, si jeune et avec une figure aussi intéressante</p>
+          <p style="txt_Normal">Et elle s'approchait déjà pour donner ses deux sous, quand l’estropié se releva alors de toute sa hauteur et se mit à esquisser un entrechat.</p>
+          <p style="txt_Normal">Le comique de l’affaire, c'est que le mari se fâcha, suivit Richepin jusqu’à l'Ecole Normale et raconta la chose à M. Bersot, le directeur de l'école ; mais ce dernier n'en fit que rire. M. Bersot, qui était le plus tolérant des directeurs, avait un faible pour Richepin. Un jour qu'on lui disait que cet élève ne faisait rien :</p>
+          <p style="txt_Normal">— Il ne fait rien, répéta-t-il avec son sourire fin, il ne fait rien. Que voulez-vous, c'est peut-être sa façon à lui de travailler.</p>
+          <p style="txt_Normal">Il ne croyait peut-être pas si bien dire. Richepin aurait travaillé, à l’Ecole normale, qu’il serait peut-être aujourd’hui oublié quelque part comme professeur de rhétorique. Sa paresse d’alors nous a valu un poète de talent.</p>
+          <p style="txt_Normal">Il n'en est pas moins vrai que l'Ecole normale n’aura pas absolument nui à l'auteur de “Madame André”. Car, dans ses fantaisies même les plus truculentes et les plus audacieuses, on retrouve l’écrivain qui s’est nourri des lettres anciennes et qui a fait de brillantes et solides études !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

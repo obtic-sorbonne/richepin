@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886_6</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">10/09/1886</term>
+          <term type="title">Profils et portraits. M. Jean Richepin</term>
+          <term type="author">Marcel Fouquier</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Écho de Paris</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Marcel Fouquier,<hi style="typo_Italique" rend="italic"> </hi>« Profils et portraits. M. Jean Richepin », <hi style="typo_Italique" rend="italic">L’Écho de Paris</hi>, 10 septembre 1886, p. 1-2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <quote rend="quotation" style="txt_Citation">J’ai les os fins, la peau jaune, des yeux de cuivre,</quote>
+          <quote rend="quotation" style="txt_Citation">Un torse d’écuyer et le mépris des lois.</quote>
+          <p style="txt_Normal">Ceci est le portrait de M. J. Richepin, portrait un peu plus farouche que nature. C’est là le descendant des Touraniens « nomades et tueurs », l’ennemi de « pâles Aryas », notre ennemi. Soyez rassurés. Si le poète a nié le progrès, il ne saurait contester le progrès des mœurs. Cette rage aventureuse de destruction qui poussait ses ancêtres dans les plaines de l’Asie vers le meurtre et le pillage ne l’a poussé qu’à rimer les <hi style="typo_Italique" rend="italic">Blasphèmes.</hi> Seuls les dieux ont eu à se plaindre du poète. Quel carnage, messeigneurs ! M. J. Richepin n’a épargné ni Vénus « qui aime les sourires » ni même les satyresses, ces bohémiennes de la mythologie A part ce <hi style="typo_Italique" rend="italic">delirium</hi> déïcide, le poète vit à Paris, à quelques nuances près, comme un arya, et c’est dans la maison de l’arya Molière que sera représenté {2} <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>. Avant de chanter ses farouches aïeux, qui n’avaient de loi que le hasard et de Dieu que le néant, M. J. Richepin a passé par l’école Normale. Il a conservé dans le monde universitaire des amitiés à toute épreuve. L’universitaire distingué qui signe <hi style="typo_Italique" rend="italic">Janus</hi> et qui n’a pas deux jugements a sacré M. J. Richepin lors des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, poëte de génie et Touranien sublime. Normalien et Touranien. M. J. Richepin est là presque tout entier. A l’école Normale, il fut un irrégulier brillant, un « romané » lauréat du prix de vers latins. C’est justice d’ajouter que même dans la voiture ambulante de « Martha, la fille à l’ourse », il serait toujours licencié ès-lettres. Pour moi, j’avoue que je ne partage pas l’enthousiasme naïf de Janus, qui surprend un peu de la part d’un écrivain si sévère pour M. Leconte de Lisle. Je conçois qu’on prenne plaisir à regarder M. Richepin, infatigable athlète, jongler avec les rimes et les strophes dans des poèmes à grand orchestre. Mais est-ce dénigrer M. Richepin que de ne voir en lui qu’un poète de talent et un romancier qui a donné déjà de magnifiques espérances ?</p>
+          <p style="txt_Normal">Lorsqu’en 1874 parut la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, M. J. Richepin se réveilla célèbre. Peut-être fut-ce <hi style="typo_Italique" rend="italic">Janus</hi> qui ce matin là vint le réveiller ? Le livre fut poursuivi et l’auteur condamné.</p>
+          <quote rend="quotation" style="txt_Citation">Ici deux gueux s’aimaient jusqu’à pâmoison</quote>
+          <quote rend="quotation" style="txt_Citation">Et cela m’a valu trente jours de prison.</quote>
+          <p style="txt_Normal">On lit ces vers dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> expurgée. Cette rigoureuse condamnation fut pour le poète ce qu’est un accident même léger pour un dompteur. <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> venait à son heure, du reste. L’école des Parnassiens était dispersée. tout en empruntant à cette école la religion de la rime riche, M. J. Richepin se posa plutôt en « frénétique » qu’en « impassible ». La bande des « vivants » a laissé une légende dans le quartier latin. M. J. Richepin en était le chef, M. Ponchon, plus modestement le Silène. M. Ponchon que M. Richepin apostrophe en ces termes : </p>
+          <quote rend="quotation" style="txt_Citation">Salut, Ponchon, salut, trogne, crinière, ventre</quote>
+          <quote rend="quotation" style="txt_Citation">et que M. Bouchor a peint d’un vers plus idyllique :</quote>
+          <quote rend="quotation" style="txt_Citation">Saoul comme un templier et joyeux comme un nid !</quote>
+          <p style="txt_Normal">M. Paul Bourget, dont le profil fin, fier et mélancolique évoquait quelque page rêveur de la Renaissance italienne, était aussi des « vivants ». Dans ce groupe, on voyait encore parfois un jeune homme qui devait mourir à vingt-quatre ans, dans la misère, après avoir habité, par économie, un couvent, où il lisait tantôt des auteurs mystiques, tantôt les derniers romans parus, passant de Sainte Thérèse à M. E. de Goncourt, car il était littéralement fou de <hi style="typo_Italique" rend="italic">modernité</hi>. </p>
+          <p style="txt_Normal">Il s’appelait Adrien Juvigny. Tous ceux qui l’ont connu l’ont admiré et l’ont aimé. Pour revenir à M. J. Richepin, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> fut un succès. Ce n’est pas que bien des pièces du livre, et surtout celles écrites en argot, ne soient d’assez médiocres exercices de rhétoricien qui s’encanaille avec délices en l’honneur de F. Villon, ou qui n’est point mécontent de dépasser l’auteur des <hi style="typo_Italique" rend="italic">Réfractaires</hi> sur le chemin frayé par lui. Mais je ne veux en rien rabaisser le mérite, ni l’originalité du poète. Il a peint avec verve, parfois avec émotion, les gueux des champs et les gueux de nos faubourgs. Il a aussi gravé des eaux fortes d’une attaque franche, de curieuses <hi style="typo_Italique" rend="italic">vues</hi> de Paris, terrains vagues blancs de gravats et rôtis de soleil, va-et-vient pressé de la foule dans les rues, où tremblottent des clartés vagues, dans les premières brumes des soirs de l’hivers, etc. Jolie collection à mettre en regard des aquarelles brillantes et fines que M. F. Coppée a rapportées des pays situés au-delà des fortifications.</p>
+          <p style="txt_Normal">Après la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, M. J. Richepin publia les <hi style="typo_Italique" rend="italic">Caresses</hi>, un poème de passion sans tendresse. M. J. Richepin y célèbre un chapeau de paille,</p>
+          <quote rend="quotation" style="txt_Citation">… jardin des sept couleurs</quote>
+          <quote rend="quotation" style="txt_Citation">Tout fleuri de rubans, tout rubanné de fleurs.</quote>
+          <p style="txt_Normal">Ce chapeau, c’est la poésie des <hi style="typo_Italique" rend="italic">Caresses</hi>. Dans les <hi style="typo_Italique" rend="italic">Caresses</hi> M. Richepin s’écrie encore :</p>
+          <quote rend="quotation" style="txt_Citation">O bourgeois, vos amours sont des fromages mous</quote>
+          <quote rend="quotation" style="txt_Citation">Le nôtre, un océan d’alcool pleins de remous.</quote>
+          <p style="txt_Normal">Sur cet océan, le poète fait voguer en floréal un bateau rose, en brumaire un bateau noir ! C’est tout le livre.</p>
+          <p style="txt_Normal">On le ferme assez promptement pour rêver aux <hi style="typo_Italique" rend="italic">Intimités</hi>. Les <hi style="typo_Italique" rend="italic">Caresses</hi> ne firent aucun bruit. Les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> ont fait scandale. Les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> sont dédiés à M. Bouchor, quoique « par la faute de son sang vicié d’Arya » M. Bouchor ait mal tourné, rimant les si beaux sonnets mystiques de l’<hi style="typo_Italique" rend="italic">Aurore </hi>; c’est une œuvre sans portée. Les dieux, aujourd’hui, ne gênent plus guère l’humanité pensante. « Pauvres Dieux, » a dit dans un sonnet fameux un autre poète athée, M. A. Lefèvre.</p>
+          <p style="txt_Normal">Les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> témoignent d’une virtuosité à nulle autre seconde. Quant aux théories philosophiques de M. Richepin, ces trois vers les résument (dont je prends la licence d’adoucir le premier) :</p>
+          <quote rend="quotation" style="txt_Citation">La vie est une femme soûle</quote>
+          <quote rend="quotation" style="txt_Citation">Qui, dans l’infini, hurle et roule</quote>
+          <quote rend="quotation" style="txt_Citation">Sans savoir comment ni pourquoi.</quote>
+          <p style="txt_Normal">Ailleurs, le poète nous convie sans rire à regarder</p>
+          <quote rend="quotation" style="txt_Citation">Sous l’aile des Hasards éclore les étoiles</quote>
+          <p style="txt_Normal">Voilà come parle M. Richepin, lorsqu’il a quitté enfin le ton de la blague, en s’écriant :</p>
+          <quote rend="quotation" style="txt_Citation">Laissons cette arme vaine au point des imbéciles.</quote>
+          <p style="txt_Normal">Si le dernier effort de cette métaphysique est de définir la pensée, « un borborygme du cerveau », mieux vaut lire Platon, ô gué ! Mais, dans les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, il convient de faire la part vaste à la fantaisie humoristique du poète.</p>
+          <p style="txt_Normal">Dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, un gavroche, sous une averse, relève la tête et </p>
+          <quote rend="quotation" style="txt_Citation">Fait un grand pied de nez au ciel tonitruand.</quote>
+          <p style="txt_Normal">Dans les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, le poète lance un ciel cette apostrophe moins lyrique que celle de l’<hi style="typo_Italique" rend="italic">Espoir en Dieu</hi>.</p>
+          <quote rend="quotation" style="txt_Citation">…..Viens ciel,</quote>
+          <quote rend="quotation" style="txt_Citation">Déjà ma main t’insulte en gestes familiers !</quote>
+          <p style="txt_Normal">La <hi style="typo_Italique" rend="italic">Mer</hi> est la dernière œuvre poétique de M. J. Richepin. Il y a de jolis et même de beaux vers dans la première partie. C’est dans les <hi style="typo_Italique" rend="italic">Grandes Chansons</hi> que l’auteur a perdu pied. M. J. Richepin y célèbre le sel avec une dévotion exaltée et mystique, l’appelant un « héros au glaive enchanté » et même un « blanc séraphin ». Cela fait songer vraiment à la poésie de J.-B. Rousseau ou même au lyrisme de Lefranc de Pompignan, dans ses cantiques les plus sacrés.</p>
+          <p style="txt_Normal">M.J. Richepin a rimé encore un drame romantique, <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, qui n’a pas eu, à la Porte-Saint-Martin, tout le succès qu’il méritait, car il est mouvementé et pittoresque. Enfin, M. J. Richepin a écrit plusieurs romans. Le plus remarquable, c’est le premier, <hi style="typo_Italique" rend="italic">Madame André</hi>, où M. J. Richepin a dessiné un admirable portrait de bohème, celui de Nargaud, un Diderot apocalyptique. Madame André, cette femme si séduisante dans sa grâce triste, qui a dix ans de plus que son amant et fait ses livres sans qu’il s’en doute, sous prétexte de mettre au net le manuscrit, est de celles dont les poètes seront toujours un peu amoureux. « Elle prenait des notes comme on cueille des fleurs ». Pour ce mot seul Stendhal aurait aimé M.J. Richepin. Mais <hi style="typo_Italique" rend="italic">la Glu</hi>, mais <hi style="typo_Italique" rend="italic">Miarka ?</hi> M. J. Richepin a écrit deux beaux livres qui sont ses œuvres de début, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et <hi style="typo_Italique" rend="italic">Madame André </hi>; dans tous les autres, il apparaît comme un normalien qui « fait gros » de parti-pris comme un « théophage » qui devrait être rassasié de blasphèmes, comme un Touranien romantique qui a peut-être, car il l’assure, « la soif du néant », mais à qui l’on a reproché souvent d’être avide de la réclame, comme un versificateur étincelant qui n’a plus que des éclairs de poésie !</p>
+          <p style="txt_Normal">Marcel Fouquier.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1885-06-13</term>
+        <term type="title">Chronique – M. Jean Richepin</term>
+        <term type="author">Pradelle</term>
+        <term type="publisher">Le Sémaphore de Marseille</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pradelle, « Chronique – M. Jean Richepin », <hi style="typo_Italique" rend="italic">Le Sémaphore de Marseille</hi>, 13 juin 1885, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">II.</p>
+          <p style="txt_Normal">Y-a-t-il des sujets convenables ? Peut-on établir une ligne de démarcation entre l’étude permise et l'étude défendue ? Y a-t-il, dans le domaine de la pensée, des fleuves, des mers où le droit de pèche soit interdit ? des bois, des coteaux où la chasse soit gardée ? Le monde extérieur et intérieur n'est-il pas ouvert à tous ? Chacun, suivant ses goûts, son tempérament, sa vocation on son génie, ne peut-il pas, à sa guise, aller à l’aventure et chercher fortune où bon lui semble ? La pensée humaine est-elle esclave ? la parole est-elle enchaînée ?</p>
+          <p style="txt_Normal">Cela est inadmissible. Autant vaudrait contraindre l'air qui passe ou bâillonner le son qui fuit.</p>
+          <p style="txt_Normal">La même idée est tour à tour victime et bourreau, triomphante et proscrite. La convenance change avec le siècle, le lieu, les circonstances, les mœurs. Où donc sera la règle ? On ne peut on imposer aucune. Toute composition littéraire a le public pour arbitre ; il juge en premier et dernier ressort ; c'est lui qui décrie, non du choix ou de la nature du sujet, mais de la façon dont il a été mis en œuvre.</p>
+          <p style="txt_Normal">II n’y a donc pas à s'étonner qu'ayant chanté, les gueux, M. Jean Richepin n'ait pas mis aux poignets les manchettes en dentelles du Grand-siècle, et qu'il ait présenté son monde interlope dans le cadre cynique où il se meut.</p>
+          <p style="txt_Normal">D'ailleurs tout n’est pas sec, rebutant et désespéré dans cet enfer de la canaille. De ci, de là, pareilles aux exquises et frêles fleurs que l'on voit s'épanouir dans l’ombre des quartiers louches, à une fenêtre borgne, A un trou de mansarde, jaillit dans la nuit de ces existences lamentables, un éclair, un rayon, une larme, par où ces misérables, ces condamnés, ces parias se rattachent à la grande poésie, celle qui vient des entrailles de l'âme humaine. Cet éclair, ce rayon, cette larme, ce n’est rien, mais qu'il a de prix ce rien ! et qu'il en dit plus que toutes les théories sociales et démocratiques dont on nous assomme ! Il y a dans l’“Odyssée du vagabond”, dans "Achetez mes belles violettes", “Du mouron pour les p'tits oiseaux !”, “Larmes d’arsouille”, “Les Terrains vagues", dans “la Première gelée”, une émotion contenue, une vérité d'accent, une sobriété de mise en scène où filtre ce long pleur des misérables qui, depuis Villon jusqu'à Richepin, se retrouve dans toutes les inspirations de la muse populaire.</p>
+          <p style="txt_Normal">C’est là qu’il est vraiment poète, poète jusqu’à la moelle ; c’est là qu'il rencontre de ces bonheurs d'expression, de ces trouvailles de style, de ces tours vraiment gaulois, comme on en trouve dans Lafontaine, Mathurin Régnier et François Villon. Je songe, au vieux vagabond qui “fait plus de pas qu’un roulier”, à l'enfant emmenant ses jeunes frères, loin du toit maternel qui ne peut plus les nourrir, à ce gamin chef de famille :</p>
+          <quote rend="quotation" style="txt_Citation">Car le long du chemin voici qu’ils sont en marche</quote>
+          <quote rend="quotation" style="txt_Citation">Et l’enfant de douze ans devient un patriarche.</quote>
+          <p style="txt_Normal">Je songe à la pauvre femme enceinte, fuyant dans la nuit, dont les mamelles “sont pleines comme des gamelles”, à son “hiver tueur des pauvres gens”, à sa “jeune oie édifiante”, à cette langue de bonne pâte, substantielle, parfumée, savoureuse comme un plat fumant de venaison, et honni soit qui mal y pense ! je salue dans ce faire un renouveau du vieux génie classique.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Le mot est dit ; je ne m'en dédis pas. Si moderne, si parisien, si ondoyant que soit le talent de M. Jean Richepin, son esprit a été nourri du suc des maîtres, poètes et prosateurs du XVIIe siècle. Il a reçu une gaillarde éducation normalienne ; il est semblable à ces enfants drus et forts du bon lait qu’ils ont sucé, dont parle Labruyère, et qui battent le sein de leur nourrice.</p>
+          <p style="txt_Normal">Son cerveau, rompu à la gymnastique intellectuelle des martres, s'est pénétré de leur belle abondance, de leur discipline, de la musculature aisée et simple de leur style. En se les assimilant, il a pris la netteté, la force, l'ordonnance, cette distribution logique de la pensée dont les anneaux, si polis qu'ils soient, ne se déroulent pas toujours sans monotonie, ni sans quelque sécheresse. On le verra dans les Blasphèmes. Dans la “Chanson des gueux” on ne peut qu'admirer cette langue hardie et toujours française qui dit toujours quelque chose, cette netteté dans l’observation, cette précision originale dans l'Idée, si étrange, si pittoresque, si complexe qu’elle soit.</p>
+          <p style="txt_Normal">Son faire classique se révèle surtout dans la partie de son livre intitulée “Les Plantes, les Choses, les Bêtes”, avec une perfection peu commune. Sans doute, l'inspiration est essentiellement particulière à notre temps mais la forme, quoique forte en gueule et très impertinente, reste sobre, harmonieuse, classique en un mot.</p>
+          <p style="txt_Normal">Cette belle et rigide discipline de la langue, il l'apportera dans les sujets les plus bas, les plus répugnants, – dans le “vénérable”, par exemple, – et, toujours, il relèvera la vulgarité, la grossièreté ou la bassesse du modèle, par le juste équilibre des lignes. L’application de cet instrument de précision littéraire est admirable dans ses “Gueux de Paris” ; moins dans “Nous autres Gueux”, dont la bohème gamine et fanfaronne ne justifie pas le sous-titre et, en général, dans tout son œuvre.</p>
+          <p style="txt_Normal">Dans “Nous autres Gueux”, perce en folles échappées la pose acrobatique qui atteindra des proportions héroïques dans les “Blasphèmes” ; elle s'y essaye en riant, au milieu d'un cénacle où fume et déborde le vin de la jeunesse ; nous la retrouverons fatale et mâchant du fer dans les emportements des “Caresses"; elle éclatera enfin dans toute sa superbe, dans les défis athlétiques des “Blasphèmes”.</p>
+          <p style="txt_Normal">Il y a cependant bien de l'humour, une poussée bien gauloise, de larges tranches de pantagruélique gaieté dans ce “Nous autres Gueux”, qui compose la troisième partie de la “Chanson". Il faut lire : "Nos gaietés”, “Chanson des cloches de Baptême", “ ὅ τι ἂν τυχῶ”, “Fleurs de buisson", “Nos revanches”. J'aime moins "Nos tristesses" (A part deux pièces émues dédiées à Adrien Juvigny) et “Nos Gloires”, qui sentent l'apprêt, l'emphase et l’emballement à froid. C'est le tremplin de la bohème en chambre. Voilà beaucoup de larmes pour quelques fringales rentrées !</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">La “<hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>” a fait violence à la tradition, non-seulement par le choix du sujet, mais encore et surtout par la crudité des mots. Je ne me plaindrai jamais du milieu quel qu'il soit d’où naîtra la poésie, de la pierre des trottoirs, des cailloux des grands chemins, si l'étincelle en jaillit ; j'ai le droit de me montrer plus difficile, non pas pour la forme, ce n’est pas le cas chez M. de Richepin, mais pour l’emploi du vocable.</p>
+          <p style="txt_Normal">Le poète des Gueux a usé à son gré du mot grossier, du mot sale, de l’argot. Pourquoi l'argot dans son livre ? Est-il écrit pour les <hi style="typo_Italique" rend="italic">dilettanti </hi>des terrains vagues des carrières et des fours à plâtre ? Alors que ne l’est-il tout entier en langue verte. S’il est écrit pour le grand public, pour le public français, avez une constante et visible préoccupation du bien dire, que signifie l’argot, et cet acharnement à stupéfier le bourgeois à coups de mots sales, de mots grossiers, de mots répugnants ?</p>
+          <p style="txt_Normal">J'admets, en un tel sujet, la liberté la plus entière, la plus fantaisiste, la plus débraillée ; le fond emporte la forme. — Vos qualificatifs de barrière, votre vocabulaire fleurdelisé de rouflaquettes, vos coups de gueule ne m'offusquent pas. Ils sont là, à leur place ; le soleil de poésie les illumine, les cuit à point comme l’or du fumier dans les matinées de juin. Tout ce monde vit, parle, chante, souffre, aime et crève, comme il doit. Que ne vous en tenez-vous au mot juste, nécessaire ; au mot propre, si sale, si puant, si pustule qu'il soit ? Je le comprends, je l’admire celui-là, parce qu’il est à sa place ; il est le ton juste, la valeur voulue ; il complète l'idée ou le personnage. Je ne comprends plus, je n'admire plus voire, goinfreriez, votre empifrement, votre pleine eau dans l’égout. A quoi bon ? Vous voulez faire un pied de nez à la tradition, au convenu, au bourgeois ? Soit ; mais dix, mais vingt, mais cent !...</p>
+          <p style="txt_Normal">Le tempérament de M. Jean Richepin, net, musculeux, admirablement équilibré par la gymnastique de l'idée et de la forme est doublé d'un artiste extraordinairement amoureux de ce qui brille, de ce qui éclate, de ce qui sonne.</p>
+          <p style="txt_Normal">Le penseur, le philosophe, est doué d'une lucidité de vue étrange, d'un sens très profond des choses visibles et invisibles, d'une inaltérable impassibilité ; mais en lui l’artiste, le comédien, le mime, le gymnaste — il y a de tout cela un peu dans l'artiste — s'insurge, se débat, fait tapage. Il rêve de maillots écaillés de constellations aveuglantes, de foules ahuries de le voir fendre l'air comme un météore, de luttes prestigieuses au milieu d’ovations frénétiques ; tel est l’artiste, outrancier, poseur, épater en diable.</p>
+          <p style="txt_Normal">Le poète, au contraire, dont l’observation et la pensée composent la force et la mesure, maintient et contient l'artiste autant que faire se peut, et soyez certain que, même dans ses plus grands écarts, ce dernier restera classique. Le poète est un mâle, très souple, très puissant, très calme, un penseur pénétrant et froid. Il suit de l'œil son frère, l’artiste, qui fait du trapèze et de la savate dans les carrefours, sur la place publique, en plein ciel, au plus profond, au plus haut de nous-même, et, toujours attentif, grave, toujours contenu, il ne le perd pas du regard ; il le regarde travailler, prêt à le recevoir dans ses bras d’acier, au moindre vertige, à la moindre faiblesse.</p>
+          <p style="txt_Normal">N’attendez de ce mâle aucun alanguissement, aucune rêverie, aucune sentimentalité vague, nébuleuse et affadie. La demi-teinte, la nuance, le clair-obscur de la pensée et de l’expression ne sont pas son fait ; son talent est tout muscle, biceps et tension, quand il rit c'est à la façon des gymnastes, il grimace ; mais la tendresse de ce lutteur est quelque chose de vraiment délicieux et bon à contempler. Il y a dans son émotion à peine visible, la naïveté de l'âme populaire, de la vieille complainte de la chanson du terroir, le sourire trempé de larmes de la mélodie de Darcier, un je ne sais quoi de bonhomme et de vrai qui va à l'âme.</p>
+          <p style="txt_Normal">Lisez le “Bouc aux enfants”, le “Premier départ”, le “Grand-père sans enfants”, la “Petite qui tousse”. Vous verrez un jour que de cette note de tendresse jailliront à flots de merveilleuses révélations. Ce vantard, ce batteur d’estrade de Bohême, nous réserve en ce sens plus d'une surprise. Je ne suis pas fâché de l’écrire avant la lettre.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

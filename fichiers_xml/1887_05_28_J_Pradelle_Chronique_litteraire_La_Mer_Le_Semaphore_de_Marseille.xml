@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1887</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1887-05-28</term>
+        <term type="title">Chronique littéraire : La Mer</term>
+        <term type="author">J. Pradelle</term>
+        <term type="publisher">Le Sémaphore de Marseille</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">J. Pradelle, « Chronique littéraire : La Mer », <hi style="typo_Italique" rend="italic">Le Sémaphore de Marseille</hi>, 28 mai 1887, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">II</p>
+          <p style="txt_Normal">Il faut en prendre son parti et les critique sont inutiles : quiconque ouvre un livre de vers de M. Jean Richepin doit s’attendre à une formelle négation de toute foi.</p>
+          <p style="txt_Normal">Un jour, Laplace expliquait à Napoléon sa théorie sur la vie et l’évolution des Mondes. Et, comme l'empereur s’étonnait de ne jamais voir l’action de Dieu dans cette cosmogonie : « — Sire, répondit le savant, je n’ai pas eu besoin de cette hypothèse. » J’imagine volontiers que M. Jean Richepin répondrait de même à la critique ou au lecteur, si pareille question lui ôtait posée.</p>
+          <p style="txt_Normal">Sa poésie n’a pas besoin de cet idéal ; elle le prouve une fois de plus avec le volume de "La Mer", « L’Océan se joue aux pieds de son Roi ! » a chanté Lamartine. Dans les vers de M. Jean Richepin, Dieu est une entité aussi négligeable que négligée. Les éléments se passent absolument de la présence de ce Roi, ce qui ne les empêche pas d’être chantés et glorifiés avec une inépuisable richesse de rythmes, d’images et de coloris Le sujet n’a d’autre objectif que lui-même, c’est-à-dire l’incessante et incompréhensible variété de son être. On pouvait craindre que, dévêtu de la magnificence des bibles et des mythes, dépouillé du diadème royal dont l’imagination des siècles l’avait couronné, il parût difforme, prosaïque et terne. Non. La mer, sans main divine qui en apaise et soulève à son gré les orages, est restée la mer suave et terrible d’avant, absolument comme le soleil s'était levé resplendissant et pur, dans un ciel désormais vide d’Olympe ou de Paradis.</p>
+          <p style="txt_Normal">Là est la caractéristique de l'œuvre du poète.</p>
+          <p style="txt_Normal">Les étoiles de son firmament d’athée sont lucides, magnétiques, chaulant, comme les étoiles de la voûte céleste. Les prestigieuses féeries de l’abime ont gardé leurs suggestives incantations ; la mer, vaste masse, immense cahot, ténébreux mini qui ne s’éclaire plus qu'à la clarté jaillissante de la science, la mer, n’a rien perdu de sa jeunesse, de son horreur, ni de son enchantement. Avec le soleil de chaque jour, avec les rafales de chaque saison, avec les métamorphoses de chaque heure, la poésie se lève sur elle, souriante ou grondeuse, caressante ou sinistre, toujours multiple, toujours féconde.</p>
+          <p style="txt_Normal">Au fou, entre M. Jean Richepin et ses détracteurs, toute la querelle naît de là.</p>
+          <p style="txt_Normal">La poésie, disons le mot, est un scandale dans le monde qui pense bien, dans les milieux académiques, dans la société correcte qui fait les trois quarts de l'opinion publique. On lui passerait les grossièretés, les brutalités du verbe. On ne lui pardonne pas d’avoir trouvé, ou retrouvé si vous voulez, une poésie a la matière, au néant, d'avoir fait goûter un idéal défendu. Ce va-nu-pieds de la pensée a fait croître une clore extravagante et superbe dans le laboratoire de chimie où s'élabore la cosmogonie réprouvée. On lui reproche de cueillir des perles dans le fumier de la science. Encore si c’étaient des perles fausses ! Mais non, ce goujat à l'œil subtil et le goût bon, il ne se trompe pas. L’iris de ses perles dégage un feu naturel, génial et vif, que l'autre, le surnaturel, n’a pas toujours. “Inde irae !”…</p>
+          <p style="txt_Normal">Arrivons à l'analyse de son livre. Nous en avons la synthèse philosophique, la trame logique. Voyous le détail, le dessin, la couleur et le faire.</p>
+          <p style="txt_Normal">Le livre s'ouvre par un “Dizain de sonnets” et les “Litanies de la mer”, Les “Marines”, les “Gas”, “Etant de quart”, les “Grandes Chansons”, forment le corps de l'ouvrage. Trois courtes pièces : “Galets séchés”, “Pourtant” “Adieu-val”, le terminent.</p>
+          <p style="txt_Normal">M. Jean Richepin se met en cause aux sonnets préliminaires et dans le sonnet final. Il le fait avec un tour aisé et fier une originalité d’accent, une franchise de ton, où déjà la mer a mis son sel et lèvent ses embruns. La mer l'attire :</p>
+          <quote rend="quotation" style="txt_Citation">« ……auprès d’elle et dessus </quote>
+          <quote rend="quotation" style="txt_Citation">J’ai passé de longs jours d'extase captivante. </quote>
+          <quote rend="quotation" style="txt_Citation">J’en ai bu la tendresse et mangé l'épouvante. </quote>
+          <quote rend="quotation" style="txt_Citation">C'est ce que j’ai senti dont mes vers sont tissus. » </quote>
+          <p style="txt_Normal">Et en effet ; le poète, pendant une année, a vécu sur la mer et de la mer. Dans cette existence nomade, active et contemplative à la fois, l’homme, autant que l’artiste, a dû pétrir bon âme et sou corps à cette rude et haie école. Aussi semble-t-il qu’à cette gymnastique souple et ionique, son style et sa pensée aient pris le rythme cadencé, cette élasticité tout nerfs et muscles, la vue nette et perçante, l’âme neuve des gens du métier. L’artiste y fait provision de verbes et d’images ; son imagination s'y est rafraîchie dans une mer de Jouvence, le magicien des lettres a dérobé à la grande magicienne sa robe d’azur miroitante à longue traîne de lumière. C’est de cette aveuglante étoffe de firmament qu’il a taillé la cape byzantine sur les bords de laquelle il a brodé ses “Litanies de la Mer”, et dont il a couvert les épaules de l'idole.</p>
+          <p style="txt_Normal">Le poète, en se mêlant à elle, lui a dérobé un trésor plus rare et plus enviable que les constellations diamantions, que les tenus pailletés de son vocabulaire ; il lui a dérobé l’âme naïve et fruste, le cœur impavide, le cœur profond des gueux de la mer. Elle lui a donné l'esprit jeune et savoureux des chansons, gaies ou lamentables, qu'ils chantent, depuis leur naissance jusqu’à leur mort, dans les berceaux mouvants que la vague, tantôt maternelle, tantôt marâtre, berce éternellement sur son sein. Cette sève douloureuse et saignante, cette pousse d’humanité que nous avons pressentie dans la “<hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>”, elle s’est épanouie plantureusement dans les strophes salées des “Matetottes” et des “Gas”.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">L'enveloppe est tannée, rugueuse et poilue, de ses matelots et de ses filles de la mer , calamiteuse est leur destinée; mais quelle âme ! quelle fécondité de moelle sous cette rude écorce ! quelle races héroïques !</p>
+          <p style="txt_Normal">Morutiers, sardinères, pouillards, mousses ou matelots, comme ils fértillent vifs, nerveux, allègres, bien vivants, bien hurlants, à travers les fortes mailles du filet de ce pêcheur de poésie ! L’âme de la mer, l’âme des marins, des petits, des misérables, des angoissés, des martyrs anonymes de l’Océan, il les a dévoilées, il les a fait revivre dans une langue émue, nerveuse et vivace comme elles. D’instinct, par une sympathie naturelle de son être, il est allo aux pauvres gens, à la sainte canaille, aux ouvriers de misère, aux déshérités, et, sans dégoût, sans nausées, bravement, les peignant drus leur héroïque et pittoresque gueuserie, quasi dans leur langue de Mathurin, il est arrivé à une intensité d'émotion et de large poésie que les lettres françaises ne connaissaient plus de puis la "Légende des Siècles".</p>
+          <p style="txt_Normal">On peut dire de lui, comme de Rembrandt, que son talent rayonne et s’illumine dans les ombres et les ténèbres où grouille le lamentable troupeau des loqueteux et des affamés de la famille humaine. Sa poésie perce leur nuit de misère ; son rayon prestigieux, en la pénétrant plonge dans nos consciences, et fait affluer au cœur, l'émotion, ce fruit rare béni et de toute œuvre prédestinée</p>
+          <p style="txt_Normal">Les pièces qui sont comprises sous le vocable : "Les Gas", forment un tout de substantielle et suggestive beauté dont l’impression est gravée au livre d’or de la poésie.</p>
+          <p style="txt_Normal">****</p>
+          <p style="txt_Normal">“Les Marines”, “Etant de quart”, contiennent des inspirations, des études, des images, des rêveries, nées à la clarté des étoiles pendant les longues heures de quart, en plein midi, dans la magie du soleil, à tous les moments du jour, alors que l’œil de l’artiste résorbait dans sa rétine, pour les livrer au poète, toutes les facettes des innombrables et changeantes féeries, que la mer étalait devant lui.</p>
+          <p style="txt_Normal">Tantôt c'est un jeu de nuage ou de lune ; tantôt c’est la forêt sous-marine, touffue, fantastique, prismatique ; tantôt c’est le souvenir capiteux de la terre, de la terre où sont les maîtresses : tantôt la plainte attendrie du mousse qui chante sa chanson; puis les baisers perdus à la lune ; un aquarium à marée basse ; la flore du jardin de la mer :</p>
+          <quote rend="quotation" style="txt_Citation">Jardin aux trésors indulgents, </quote>
+          <quote rend="quotation" style="txt_Citation">Où les songeurs, les pauvres gens, </quote>
+          <quote rend="quotation" style="txt_Citation">Le marin triste et solitaire, </quote>
+          <quote rend="quotation" style="txt_Citation">Tous les yeux, tous les malchanceux. </quote>
+          <quote rend="quotation" style="txt_Citation">Font des bouquets plus beaux que ceux </quote>
+          <quote rend="quotation" style="txt_Citation">Qu’on cueille sur la terre. </quote>
+          <p style="txt_Normal">Puis l’âpre Ventôse ; les corbeaux de mer, fantomatique quasi macabre dissection de faméliques silhouettes et d’obscures lippues ; la suavité lunaire d'Oceano Nox ; enfin des croquis, des tableautins, des eaux fortes, des pastels, d’une variété, d’un bonheur d’exécution, où l’artiste fixe la fantaisie ou l’étude avec une précision de ligne et de couleurs rare. La mer est toujours le sujet, le prétexte ou la cause, du tableau. Elle baigne chaque pièce, chaque strophe, de la lumineuse et tonique atmosphère. Mer d'huile ou mer démontée, mer d’amour ou mer tragique, on sent son arôme, sa saveur, sa santé balsamique à chaque page. Le livre en est imprégné.</p>
+          <p style="txt_Normal">Nous avons, en commençant cette étude, donné une idée des "Grandes chansons", qui terminent le volume. Elles contiennent plus spécialement la poésie cosmogonique de la mer. Il y a là des envolées d’un souffle intermittent mais de très large envergure. Il faut mettre à l’actif du poète la "Vieille", le début et la fin de "la Gloire de l’eau" et "la Mort de la mer" ; cela compte.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Le talent de M. J. Richepin, dans toutes les formes qu’il revêt, à quelque sujet qu’il s’applique, fait toujours, un peu ou beaucoup, craquer les entournures ou violenter le cadre.</p>
+          <p style="txt_Normal">Son cerveau, vaste miroir d’images et d’idées, est comme une salle de grandissement où tous les phénomènes, intérieurs et extérieurs, prennent une intensité anormale. On pourrait dire de ce talent qu’il ne sent pas sa force. Et, pourtant, cet esprit de visionnaire, dont l’outrance est la règle, range, coordonne, maîtrise la fougue, l’abondance, l’effervescence de sa sève, avec une discipline implacable. Cet émeutier du verbe et de l’idée mène ses bataillons d’une main d’acier, avec la volonté rigide d’un consul romain. Si jamais l’armée des gueux et des révoltés se rue contre la société, c’est en pareil ordre et d’une telle irrésistible stratégie, qu’elle fera crouler le vieux monde.</p>
+          <p style="txt_Normal">Cet ordre, lumineux et impassible dans l’outrance, est une des faces les plus originales du talent de M. Jean Richepin. Une autre, aussi remarquable, est sa faculté d’assimilation que double instantanément en lui l’esprit d’observation.</p>
+          <p style="txt_Normal">En tout il va profondément, au vif, au tuf de chaque chose. C’est ainsi qu’avec un merveilleux sens critique, il a su extraire la poésie ignorée ou méconnue, des gueux de la mer. Il a sous ces haillons, sous ces peaux tannées, découvert l’âme, l’émotion, l’étincelle, dont les pages des “Gas” sont illuminées. De même, son verbe s’est façonné aux hommes, aux choses et s’est salé et goudronné à leur frottement. On lui a reproché la crudité de certains vocables, l’exagération du ton, la tension fatigante du muscle, ses poses de gymnaste, l’excès de sa manière. Ce n’est pas sans raison, assurément ; je comprends et la portée de ces critiques et leur inutilité. L’œuvre de M. Jean Richepin, vers net et sonore, strophes débordantes d’images, pensée vibrante, lyrisme hurleur, contenu dans un mètre d’airain, engueulements de gueux, correction de classique, robuste santé du corps et de l’esprit, l’œuvre de M. J. Richepin, est à prendre ou à laisser.</p>
+          <p style="txt_Normal">Evidemment, ses morutiers, ses haleurs, ses sardiniers, ne sont pas des héros de salon. Les lectrices de Sully-Prudhomme s’évanouiraient rien qu’à les voir. Peut-être daignera-t-on admettre les pièces les moins goudronnées, quelques marines, quelques rêveries de quart, mais M. Richepin n’est pas l’homme de ce monde. Qu’on le laisse donc ! Que la critique appliquée à tâter le pouls aux précieuses ridicules de la névrose moderne, aux beautés d’hôpital dont parle Baudelaire ; que les internes de la critique – salle des névroses – le laissent aussi. Tout ce monde ne le comprend pas, ne peut pas le comprendre, encore moins l’admirer.</p>
+          <p style="txt_Normal">M. Jean Richepin est une exception dans le milieu social actuel, une exception qui, en littérature ou en sociologie, confirmera la règle, en la dévorant.</p>
+          <p style="txt_Normal">M. Jean Richepin est bien portant, simplement, naturellement, intellectuellement et physiquement bien portant. Ses gueux sont bien portants ; ses amoureux et ses amoureuses bien portants, sa mer, ses marins, tout cela, est absolument bien portant. Si bien portant, qu’à la façon du bon Pantagruel, ce monde parle et mange volontiers salé, s’esbaudit, est toujours altéré, boit à même le divin piot, et paie sa bienvenue à l’hypocrisie moderne, en lui compissant aigrement au nez sa beuverie. M. Jean Richepin est donc malheureusement et scandaleusement bien portant ; et, le cas s’aggrave, il n’est pas non plus pessimiste. Il tient à l’existence, au soleil du bon Dieu ou du néant, à l’amour, à la santé du corps et de l’esprit ; comme les gueux, il trouve que la vie a du bon. Il faut avoir des rentes pour être pessimiste, et, pessimiste, ne l’est pas qui veut !</p>
+          <p style="txt_Normal">De là, les sévérités de la critique à son endroit. Mal pensant, bien portant, tournant le dos à la bonne société, recherchant la nature, le pittoresque, la naïveté, là où on les rencontre encore, se servant contre l’idéal traditionnel et classique du vieil outil classique, vivant en dehors de toutes les coteries et tous les cénacles littéraires à la mode, ne se plaisant que dans la nature et avec le monde des gueux, que veut donc ce gueux ?</p>
+          <p style="txt_Normal">Ce gueux veut sa place au soleil ; et, comme il a l’esprit et le poignet solide, il la prend où il veut, – au premier rang.</p>
+          <p style="txt_Normal">J. Pradelle.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

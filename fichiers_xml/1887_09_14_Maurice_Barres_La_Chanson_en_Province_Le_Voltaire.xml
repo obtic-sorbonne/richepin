@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1887</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1887-09-14</term>
+        <term type="title">La Chanson en Province</term>
+        <term type="author">Maurice Barrès</term>
+        <term type="publisher">Le Voltaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Barrès, « La Chanson en Province », <hi style="typo_Italique" rend="italic">Le Voltaire</hi>, 14 septembre 1887, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews"/>
+          <p style="txt_Normal">Et moi aussi, puisque l’histrion Paulus est entré dans l’histoire, puisque la verve canaille du chansonnier Jules Jouy a débordé les cafés de Montmartre et surtout parce que Coppée, Paul Arène, Richepin vont devenir les poètes de l’Eldorado, je voudrais, si rassasiés que je vous suppose et si ignorant que je sois de nos concerts parisiens, vous raconter quelque chose sur la chanson, moi aussi.</p>
+          <p style="txt_Normal">Un soir que j’étais un voyageur isolé et désœuvré, dans une de nos places fortes de l’Est, je désirai connaître Je plaisir qu’offrent ces climats au célibataire. On m’indiqua le café-concert. J’y entrai avec répugnance ; j’y fus heureux.</p>
+          <p style="txt_Normal">Cent cavaliers, tous superbes hussards, sur des tables de marbre, étaient accoudés, la figure joyeuse et ferme, l’attitude abandonnée. Nul d’entre eux ne me parut grossier, Leurs gestes avaient une franchise, une souplesse qui ne me laissa pas un seul instant cette impression de malaise que nous communiquent les jeux violents de maladroits. Ceux-ci sautaient par-dessus les tables, s’embarrassaient dans leurs sabres et durant toute la soirée ils jonglaient avec leurs bocks et leurs képis par-dessus ma tête, sans que je cessasse de prendre à toutes choses un plaisir extrême et d’une entière liberté d’esprit.</p>
+          <p style="txt_Normal">Sur la scène, deux filles agaçaient la salle, vraiment jeunes et gaies.</p>
+          <p style="txt_Normal">L’une, un peu maigre, vêtue d’un satin rose qui de toutes parts déteignait, offrait de gentils bras nus et donnait à distance une impression de fraîcheur qui me plut. Certes, au spectateur réfléchi elle ne pouvait dissimuler qu’elle jouissait d’un cerveau incurablement borné ; elle témoignait abondamment sa sottise par une perpétuelle gaieté sans cause et parce qu’elle se mouchait sans trêve, ce qui est contraire à l'idée de grâce, Mais elle était jeune, fort leste et, quoique d’un type « banal, paraissait piquante, n’ayant pas l’énorme mâchoire et la physionomie têtue propre » au pays dont je vous parle.</p>
+          <p style="txt_Normal">Sa compagne, blonde, vêtue de blanc, était un spectacle lassant outre qu’elle chantait le printemps au grand dégoût de chacun.</p>
+          <p style="txt_Normal">Quand vint le tour du comique, chef de la troupe, et qu’il se fut penché sur la rampe pour détailler la mésaventure d’un cocu, la petite en satin rose lui tira vivement la langue par derrière, d’où les militaires et moi nous comprimes qu’ils étaient mariés.</p>
+          <p style="txt_Normal">Mais le vrai plaisir est quand une de ces dames, sa chansonnette terminée, s’en vient quêter dans la salle. Les cent hussards, comme un seul homme, l’embrassaient ; et je vis parfois tant de moustaches autour de cette petite figure de fille que les baisers de ces cavaliers s’en allaient sur la rude joue d’un autre hussard. Elle passait comme une toupie, incendiant et modérant, et maniée par ces rudes mains doucement, sans que sa robe fût froissée, mais les bras et le cou tout bleus de baisers, jusqu’à ce que soudain le pianiste, au terme de sa course, l’enlevât et la remît sur son estrade.</p>
+          <p style="txt_Normal">Et moi qui jamais ne sus ouvrir mon Littré sans renverser mon encrier, j’admirais cette femme feuilleter parmi deux cents bocks, sans accidents.</p>
+          <p style="txt_Normal">Coppée, Paul Arène, Richepin, vous entendez que jusqu’alors ces militaires et moi nous n'avions goûté des chansons que la chanteuse ; et je vous supplierais de renoncer à ce genre d’art où votre sexe et votre talent demeureraient insuffisants, si soudain le chanteur mâle, chef de la troupe, s’étant coiffé d'un chapeau gris, ne s’était pris à courir sur place, entonnant d’une voix rapide la <hi style="typo_Italique" rend="italic">Marseillaise de Boulanger</hi>. Il chantait avec hâte et sec. Les deux femmes, les hussards et moi nous fûmes tout de suite électrisés.</p>
+          <p style="txt_Normal">C’est que ce baryton parlait de militaires. Nous ne vîmes pas ses cidreries, ses ridicules plaisanteries sur nos femmes, nos sueurs, nos filles ; mais comme il avait dit : « l’armée ! » nous nous trouvâmes tous debout.</p>
+          <p style="txt_Normal">Le patron et sa famille, sur leur comptoir blêmes et gras, s’associaient de loin. Mais me voyant seul bourgeois, son verre en main, il s’approcha. A cet industriel je tournais le dos pour trinquer avec mes voisins militaires, quand une meilleure pensée me vint, et me tournant vers ce sale personnage : « Tout de même, à l’armée ! » lui dis-je.</p>
+          <p style="txt_Normal">En voilà un qui fait un vilain métier, mais qu’il nous faut encourager, puisqu’après l’assoupissement de la caserne, après les lents exercices où l’ardeur se transforme en routine, il redonne, en son bouge, à nos soldats la chaleur patriotique.</p>
+          <p style="txt_Normal">Et vous aussi, poètes, vous faites une belle œuvre, certes, de composer des refrains pour l’inculte habitué des cafés concerts. Coppée, Arène, Richepin, à l’heure de la digestion, empoignez les âmes médiocres de Paris qu’attirent à l’Alcazar ou à l’Eldorado l’ordinaire insuffisance de ces locaux et donnez-leur de l’enthousiasme !</p>
+          <p style="txt_Normal">Ainsi je réfléchissais. Quand l’air de la nuit eut rafraîchi mon cerveau, j’allai me coucher, savourant la petite sensualité des premiers froids qui font l’édredon plus agréable, et très fatigué, en somme, par tous ces braillards.</p>
+          <p style="txt_Normal">Maurice Barrès.</p>
+          <p style="txt_Normal">P.-S. — A deux étudiants, lecteurs du Voltaire. — Vous avez raison de croire, messieurs, que j’ai remarqué la folie de Ruskin que les journaux annonçaient hier et qui vous afflige. Son esprit offrait un mélange peu ordinaire de folles imaginations et d’aperçus profonds. Par son zèle, par sa générosité, par son érudition, il avait acquis une si énorme influence que, quoi qu’il dît, le public l’écoutait et les artistes ne souriaient pas.</p>
+          <p style="txt_Normal">C’était avant tout un très haut caractère. Je regrette de ne pouvoir vous parler de cet esthéticien vraiment anglais, comme vous voulez bien m’en solliciter. M. Chesneau, dans son Histoire de la peinture anglaise, M. Milsand, dans son Esthétique anglaise, vous instruiront infiniment mieux qu'un chroniqueur ne saurait faire. M. B.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

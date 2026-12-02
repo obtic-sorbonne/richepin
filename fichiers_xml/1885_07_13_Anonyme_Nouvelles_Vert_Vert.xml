@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1885-07-13</term>
+        <term type="title">Nouvelles</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Vert-Vert</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Nouvelles », <hi style="typo_Italique" rend="italic">Vert-Vert</hi>, 13 juillet 1885, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Il y avait déjà quelque temps, dit le <hi style="typo_Italique" rend="italic">Moniteur</hi>, qu’on n’avait entendu parler de M. Jean Richepin, le poète touranien, l’auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, de la <hi style="typo_Italique" rend="italic">Glu</hi>, etc. Ce silence ne pouvait durer, ou plutôt on ne pouvait laisser dans sa retraite – bien gagnée après les émotions que l’on se rappelle – le tumultueux écrivain. </p>
+          <p style="txt_Normal">Un reporter du <hi style="typo_Italique" rend="italic">Matin</hi>, est donc allé le trouver pour lui demander quelques détails sur la nouvelle pièce que M. Jean Richepin a présentée au Théâtre-Français. Et d’abord les importants et inévitables détails sur <hi style="typo_Italique" rend="italic">l’intérieur</hi> du poète. Le reporter du <hi style="typo_Italique" rend="italic">Matin </hi>ne nous laisse pas ignorer quelle est la toilette préférée de son héros :</p>
+          <quote rend="quotation" style="txt_Citation">« Il apparaît dans un complet de flanelle d'un rouge superbe à affoler tous les taureaux de la Navarre et à faire damner le préfet de police. Le poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> est un peu changé depuis un an ; il a toujours cette tête étrange de prêtre hindou, éclairée par des yeux de gavroche et encadrée de cheveux touffus dont les frisures décrivent sur son front les arabesques les plus bizarres, mais il y a de nombreux fils d'argent dans les mèches noires. Enfin Richepin a beaucoup maigri. Le robuste athlète est devenu presque svelte comme au temps où nous le voyions jouer l'<hi style="typo_Italique" rend="italic">Etoile</hi> au théâtre national de la Tour-d'Auvergne. </quote>
+          <quote rend="quotation" style="txt_Citation">– Vous avez remporté aujourd'hui une belle victoire ! a demandé le rédacteur du <hi style="typo_Italique" rend="italic">Matin</hi>.</quote>
+          <quote rend="quotation" style="txt_Citation">– En effet, je suis très heureux de ma journée. J'ai lu ma pièce devant le comité de la Comédie-Française avec un plein succès. <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> ou la <hi style="typo_Italique" rend="italic">Vieillesse de Scapin</hi>, le titre n'est pas définitif, a été acceptée à l'unanimité. Je suis même très fier. On a ri pendant la lecture, ce qui n'est pas dans les traditions. »</quote>
+          <p style="txt_Normal">Suit l’analyse détaillée de la pièce, comme si nous étions à la veille de la première représentation :</p>
+          <quote rend="quotation" style="txt_Citation">– <hi style="typo_Italique" rend="italic">La Vieillesse de Scapin</hi> comprend trois actes en vers, n'est-ce pas ? Voudriez-vous me dire, à grands traits, ce qu'est cette nouvelle œuvre ? </quote>
+          <quote rend="quotation" style="txt_Citation">– Volontiers. J'ai pris Scapin vingt ans après Molière. Le vieux valet fourbe est devenu un honnête bourgeois très cossu. Il a épousé Dorine, la servante madrée, et, de cette union est née une fille que Scapin garde et surveille avec d'autant plus de soin qu'il sait tous les mauvais tours qu'on peut lui jouer et qu'il a beaucoup de méfiance.</quote>
+          <quote rend="quotation" style="txt_Citation">Scapin, bourgeois rangé, veut que sa descendante entre dans la famille honorable d'un notaire et il l'a fiancée au rejeton d'un tabellion, mais la jeune fille se soucie bien du gratte-papier ! elle aime un joli cadet, et celui-ci a pour allié un brave valet rusé de la bonne école, celle de Scapin.</quote>
+          <quote rend="quotation" style="txt_Citation">Tous deux pleins de respect pour les grandes traditions laissées par l'illustre fourbe, n'engagent la lutte qu'avec modération – A proprement parler, Scapin n'est même en but à aucune supercherie – L'amoureux au contraire ne se sert que des événements, et il dit la vérité, prouvant que le fils du tabellion est un drôle et un débauché.</quote>
+          <quote rend="quotation" style="txt_Citation">Mais Scapin ne veut rien entendre. A tout il répond</quote>
+          <quote rend="quotation" style="txt_Citation">« Je la connais, celle-là. C'est moi qui l'ai inventée. »</quote>
+          <quote rend="quotation" style="txt_Citation">Enfin, Scapin est vaincu par l'esprit et l'originalité de ses adversaires qui trouvent un tour nouveau. </quote>
+          <quote rend="quotation" style="txt_Citation">Scapin rend les armes et donne sa fille à l'amoureux qui a été assez adroit pour la conquérir.</quote>
+          <quote rend="quotation" style="txt_Citation">– Et quand espérez-vous que votre pièce sera jouée ?</quote>
+          <quote rend="quotation" style="txt_Citation">– Bientôt, j'espère, peut-être à la rentrée, mais la date ne peut être encore fixée.</quote>
+          <quote rend="quotation" style="txt_Citation">– Et la distribution ?</quote>
+          <quote rend="quotation" style="txt_Citation">– Coquelin ainé et Coquelin Cadet joueront, l’un Scapin, l'autre l'amoureux, élève de Scapin…</quote>
+          <p style="txt_Normal">Puisque l’indiscrétion vient de M. Richepin lui-même, on peut la reproduire.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

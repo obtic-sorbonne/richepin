@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885_9</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">28/04/1885</term>
+          <term type="title">La jeune littérature</term>
+          <term type="author">Emile Goudeau</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Presse</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Emile Goudeau, « La jeune littérature », <hi style="typo_Italique" rend="italic">La Presse</hi>, 28 avril 1885, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">Idéalistes et réalistes</p>
+          <p style="txt_Normal">Les cafés se sont substitués à l'<hi style="typo_Italique" rend="italic">agora</hi> d'Athènes et au <hi style="typo_Italique" rend="italic">forum</hi> romain, comme il appert des longues discussions politiques, des dissertations sur la stratégie, qu'on y peut ouïr, entre deux parties de dominos ou de bézigue ; mais, de plus, ces établissements ont remplacé le jardin d'Académus, où les philosophes promenaient péripathétiquement leurs déductions et inductions, et même le salon de l'hôtel Rambouillet, où le sonnet d'Oronte obtenait les suffrages de Voiture et de Benserade. </p>
+          <p style="txt_Normal">Cela est surtout vrai au quartier Latin. Des jeunes hommes qui viennent pour étudier, dans des hôtels garnis peu récréatifs, éprouvent un féroce besoin de camaraderie, et vont en chercher là où on en trouve, c'est-à-dire dans le prolongement de la rue parisienne qu'on appelle un café. Ceux surtout qui rêvent littérature, et qui, débarqués de leurs provinces, ne connaissent personne et ne sauraient à laquelle des cent mille et une portes de Paris frapper, les pauvres troubadours, jetés sur le pavé de la Grand'Ville, s'estiment heureux d'aller rôder autour des quasi célébrités et des demi-gloires que l'on peut rencontrer dans les lieux de réunion ouvert à tous. Le café devient ainsi-une succursale des bureaux de rédaction. </p>
+          <p style="txt_Normal">Il y a en effet, toujours devers le boulevard Saint-Michel, un journal littéraire, quelquefois deux, qui donnent le ton. A cette époque reculée, la petite revue chargée des destinées poétiques de la rive gauche, s'appelait la <hi style="typo_Italique" rend="italic">Renaissance</hi> ; elle était dirigée par M. Emile Blémont, poète parnassien. M. Catulle Mendès, qui, depuis longtemps, était le chef du groupe, le chef actif du moins, ne reconnaissant qu'à titre de présidents d'honneur M. Leconte de Lisle et M. Théodore de Banville, sous la royale protection de Victor Hugo, souffrait avec peine qu'un modeste lieutenant comme M. Emile Blémont pût tenir une si grande place dans ce quartier Latin, dont il avait été naguère littérairement l'empereur incontesté. Aussi descendit-il prestement des hauteurs de Montmartre pour fonder une publication rivale : <hi style="typo_Italique" rend="italic">la République des lettres</hi>, où serait soutenu le bon combat poétique.</p>
+          <p style="txt_Normal">Il faut ici ouvrir une parenthèse. Le quartier Latin est jaloux comme une jolie femme ; il n'admet pas qu'on lui fasse la moindre infidélité. Tout artiste qui se déplace et va, soit vers le boulevard, soit vers Montmartre, vieillit de dix ans <hi style="typo_Italique" rend="italic">ipso facto</hi>, et passe à l'état d'ancêtre. M. Mendès revenait donc dans de mauvaises conditions malgré le succès relatif remporté par lui au théâtre de Cluny, — ce second Odéon-Français, – avec les <hi style="typo_Italique" rend="italic">Frères d'Armes</hi>. D'autre part, ses anciennes troupes parnassiennes étaient bien dispersées : Coppée se faisait rare, il sentait que ses réels succès ne rendaient pas les camarades aussi heureux qu'ils le disaient ; Sully-Prudhomme n'avait jamais beaucoup erré, sur la rive gauche ; Armand Silvestre se confinait, préparant une pièce pour le Vaudeville. </p>
+          <p style="txt_Normal">La petite armée parnassienne était diminuée, les nouvelles recrues se montraient indisciplinées ; de plus, avec l'intransigeance de la vingtième année, les néophytes de la poésie accusaient de sénilité les trente-cinq ans de M. Mendès. C’est la loi : on vieillit vite en ce pays d'outre-les-ponts, où chaque octobre jette un millier de conscrits de dix-huit ans, avec un baccalauréat tout fait, en face, d'aînés déjà fatiguées par la lutte. M. Catulle Mendès ne se rebuta point. Il avait encore à cette époque — il a conservé depuis — un remarquable zèle d'apôtre, au profit de la poésie, et en même temps une rudesse de général d'armée, une aptitude réelle au commandement, qui, si elle fait des réfractaires, donne en revanche de la solidité aux soldats obéissants. </p>
+          <p style="txt_Normal">Seulement les jeunes-jeunes, les aspirants-jeunes prétendaient farouchement à 1’indépendance. Ils criaient qu'à l'époque nouvelle, — et 1870 leur paraissait devoir créer une période neuve, une ère, une hégire, — il fallait des hommes nouveaux, des doctrines nouvelles. Erreur ou non ! les années qui ont succédé ont-elles tenu tout ce que l'on promettait à cette date reculée ? Qu'importe ! Mais alors il en était ainsi. De plus, les susdits jeunes étaient plus ou moins imbus des doctrines naturalistes, ils se disaient plutôt élèves de Balzac que de Victor Hugo, et trouvaient dans le modernisme une meilleure voie à suivre que celle prônée par M. Mendès, qui se proclamait poète historique et légendaire ; avec une grande netteté, il a, du reste, renouvelé cette profession de foi dans ses conférences sur le <hi style="typo_Italique" rend="italic">Parnasse</hi> (1884). </p>
+          <p style="txt_Normal">« Une force invincible m'attire vers la légende, humaine ou religieuse, inventée ou rénovée, vers la lointaine légende.»</p>
+          <p style="txt_Normal">Les jeunes poètes que repoussait M. Emile Zola au nom de la prose, et qui ne voulaient pas se soumettre à la théorie romantique, se révoltèrent un beau matin. Car M. Mendès, comme la plupart des Parnassiens, a beau dire : « N'importe où se trouve le talent, nous l'accueillons ! » il n'en est rien, c'est le talent analogue, sinon similaire, qu'ils préconisaient alors. Et j'en ai pour preuve l'immense besoin qu'il éprouvait de régenter, de discipliner, de fonder une véritable Ecole, comme le prouve cette parole de M. Mendès : « Ce qui nous manquait, c'était une ferme discipline, -une ligne de conduite précise et résolue. » </p>
+          <p style="txt_Normal">Le jour où fut mis à l'essai ce projet de réglementation, tout craqua. Plus de rois, plus de maîtres ! plus de chefs, plus d'écoles ! crièrent les jeunes. </p>
+          <p style="txt_Normal">Qu'on ne croie pas que ces détails sont de purs enfantillages : c'est de la sorte, et pas pour d'autres causes, que commencent les révolutions, grandes ou petites. </p>
+          <p style="txt_Normal">Qu'elles aboutissent ensuite, c'est une autre affaire. Aujourd'hui, avec plus de sang-froid et grâce au scepticisme fatal qu'amènent dix années de Paris dans l'âme des plus dévots sectaires, je ne comprends guère plus moi-même les colères épiques, les serments farouches et les projets gigantesques que chaque jour voyait éclore sur un bout de table du café Voltaire ou de la petite brasserie du Sherry-Cobbler. C'étaient généralement les maîtres, ou du moins leurs effigies, sur lesquels des deux parts on se livrait à de barbares exécutions : pendaisons morales, auto-da-fé fictifs. </p>
+          <p style="txt_Normal">— Ah ! tu dis du mal du naturalisme, attends ! je vais te déclarer que Victor Hugo est un faux philosophe. </p>
+          <p style="txt_Normal">— Victor Hugo un faux philosophe ? et Balzac donc ! répliquait le parnassien, Balzac avec ses théories catholiques !... </p>
+          <p style="txt_Normal">— Moi, je suis positiviste et darwinien. J'étudie Littré... </p>
+          <p style="txt_Normal">— Littré ! un singe ! </p>
+          <p style="txt_Normal">— Si vous reniez les maîtres idéalistes, écrivez en prose ; car la poésie vit d'<hi style="typo_Italique" rend="italic">au-delà</hi>, disait l'un. </p>
+          <p style="txt_Normal">— L'<hi style="typo_Italique" rend="italic">au-delà </hi>! répliquait l'autre, où cela réside-t-il ? Dans l'Inde ? au Moyen-Age ? dans la constellation d'Hercule, ou bien dans les rêves d'un fou ? </p>
+          <p style="txt_Normal">— Mais que vous faut-il ? </p>
+          <p style="txt_Normal">— I1 nous faut donner en nos poèmes la sensation de la vie vécue, et non de la vie rêvée, argumentait un jeune. La poésie existe partout, dans un bec de gaz porte-lumière, dans le bitume du trottoir, dans le crâne d'un bourgeois quelconque ; il s'agit de l'en extraire ; c'est comme l'arsenic dont parlait Raspail et qu'il disait se trouver jusque dans le fauteuil du président des assises. Tout est relatif. </p>
+          <p style="txt_Normal">— Mais non, mais non ; il y a une poésie éternelle, éternellement la même, qu'il faut tout simplement formuler en rythmes stricts, en vers solides et éclatants, disait un romantique. Le fond ne change pas, ne vous occupez que de la forme. </p>
+          <p style="txt_Normal">— Vous croyez devoir enseigner cette sempiternelle poésie-là, cette religion de l'au-delà poétique ? </p>
+          <p style="txt_Normal">—Vous pontifiez, répondait un moderniste exaspéré. Vous pontifiez ! hiérocrates ! </p>
+          <p style="txt_Normal">— Nous, pontifes, allons donc ! Regardez mieux. Y a-t-il quelque part meilleurs compagnons, plus francs buveurs, plus gais amoureux que nous ? </p>
+          <p style="txt_Normal">— C'est précisément ce pourquoi nous gémissons au nom de l'Art : que vous soyez tels à nos côtés, et que, aussitôt que vous saisissez votre lyre, ou que vous donnez le bras à votre muse, votre personnalité disparaisse pour faire place à on ne sait quel héros bizarre, point vivant de la vie réelle, mais simplement et purement littéraire: Avec une frénésie remarquable, on se battait ; et, comme il advient généralement, de la discussion surgissait une obscurité opaque, si bien que l'on finissait par ne plus rien voir dans ce conflit de doctrines encore peu définies. En résumé, c'était le réalisme et l'idéalisme qui étaient aux prises, avec cette nuance que le réaliste avait pour lui, comme argument, le parfait accord entre ses actes et ses paroles, entre sa façon de vivre et sa manière d'écrire des vers : l'homme se sentait sous le poète. Tandis que l'idéaliste ressemblait à ces prédicateurs qui déclarent : « Faites ce-que je dis, et non ce que je fais ! »</p>
+          <p style="txt_Normal">Lorsque Lamartine chantait l'église du village, ou la sonnerie des cloches dans le soir, on comprenait très bien qu'effectivement, et en réalité, il les avait aimées ; quand Musset écrivait <hi style="typo_Italique" rend="italic">l'Espoir en Dieu</hi>, il y avait sous chaque vers un élan éperdu vers la croyance ; tandis que ces thèmes sont devenus une sorte de matière à vers français entre les mains des derniers romantiques. </p>
+          <p style="txt_Normal">Ainsi les jugeait-on. Je le répète, ces appréciations peuvent, à distance, paraître singulièrement exagérées ; mais la jeunesse est intransigeante : c'est là son vice et aussi sa vertu.</p>
+          <p style="txt_Normal">Dans le petit journal <hi style="typo_Italique" rend="italic">la Renaissance</hi>, M. Jean Richepin, entama la lutte par un article intitulé les <hi style="typo_Italique" rend="italic">Vieux Ratés</hi> ; au sujet duquel un spirituel parnassien qui avait trente ans au plus, s'écria : Raté, je ne dis pas... mais <hi style="typo_Italique" rend="italic">vieux</hi> ? </p>
+          <p style="txt_Normal">C'est quand on a trente ans soi-même, que l'on comprend ce cri du cœur. </p>
+          <p style="txt_Normal">Entre temps, M. Mendès fondait la <hi style="typo_Italique" rend="italic">République des lettres</hi>, revue mensuelle. Pour rallier les volontés éparpillées, il écrivit sur la première page ces lignes conciliantes : « La Revue poursuit le but de grouper, autour des personnalités illustres qui ont bien voulu lui assurer leur collaboration, les talents nouveaux déjà célèbres, et les talents encore inconnus. La communauté de travaux n'exigera pas des collaborateurs une entière conformité de tendances. Pour donner à l'ensemble de leurs œuvres un noble caractère d'unité, il suffira qu'ils aient entre eux ces points de communion : l'amour et le respect de leur art. » </p>
+          <p style="txt_Normal">Le projet était beau, et devait, à la longue, réussir. Il est clair que le public a le droit d'être fort étonné en voyant des poètes se disputer âprement le champ de plus en plus restreint, où leur permet d'évoluer l'envahissante prose. Mais, ô public ! même pour la possession d'une place de conseiller municipal on se bat, pourquoi ne s'égorgerait-on pas pour la défense des rêves et des rythmes qui seuls peuvent vous octroyer ce merveilleux brevet de poète si grand à la fois et si comique dans une société positive de boursiers et de politiciens. </p>
+          <p style="txt_Normal">Un soir de 1875, sous les galeries de l'Odéon, trois jeunes gens se jurèrent de réformer la littérature et de conquérir la poésie contemporaine. Il s'agissait d'infuser de la vie brûlante, de donner du sang et des nerfs à la poésie parnassienne, si roide en ses vêtements hiératiques. Au lieu de rester, comme, les devanciers de 1860, à l'état de parfaits ouvriers, dont l'impeccable talent manque d'humanité, dont la main ne tremble pas assez en clouant les rêves à coups de rimes dans la châsse des sonnets et des sextines, il fallait redevenir vivants. Les <hi style="typo_Italique" rend="italic">vivants </hi>! tel fut le nom que se donnèrent ces trois conjurés : Jean Richepin, Paul Bourget et Maurice Bouclier.</p>
+          <p style="txt_Normal">Je ne connaissais encore les poètes que de vue. Une incroyable timidité me retenait devant ce titre plus glorieux que celui d'empereur : les poètes ! Je les suivais de loin. Je buvais, solitairement ; dans leurs, cafés ou brasseries, et je frémissais, naïf, quand Catulle Mendès entrait au <hi style="typo_Italique" rend="italic">Voltaire</hi>, suivi de Léon Dierx, d'Albert Mérat, de Léon Valade et d'autres encore ; ou bien quand, au <hi style="typo_Italique" rend="italic">Sherry-Gobbler</hi>, assis devant un bock, paisible, j'entrevoyais la tête à la Caraccalla de Jean Richepin, la barbe rousse de Maurice Bouchor ou, la douce et aimable figure de Paul Bourget. Je fis leur connaissance d'une façon bizarre. Précisément dans un des derniers numéros de la Renaissance. — Ce fut le premier journal que je vis mourir ! Combien depuis !! — Je lus la petite note suivante : « Les poètes qui voudraient s'entendre pour fonder une revue ou journal, doivent s'adresser à M. M... T..., rue L..,, vendredi à huit heures du soir. » . </p>
+          <p style="txt_Normal">Je me rendis à cet appel.</p>
+          <p style="txt_Normal">EMILE GOUDEAU</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

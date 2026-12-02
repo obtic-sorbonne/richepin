@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885_8</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">21/04/1885</term>
+          <term type="title">La jeune littérature</term>
+          <term type="author">Emile Goudeau</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Presse</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Emile Goudeau, « La jeune littérature », <hi style="typo_Italique" rend="italic">La Presse</hi>, 21 avril 1885, p. 1.</head>
+          <p style="txt_Normal">II. Comment on arrive jeune à l’ancienneté</p>
+          <p style="txt_Normal">Les jeunes ! Ce vocable résiste. Combien de fois a-t-il failli crouler dans le ridicule ! <hi style="typo_Italique" rend="italic">Les jeunes !</hi> On a versé des brouettées de railleries sur chaque lettre ; ceux mêmes qui le défendaient de leur mieux l’ont à près accablé d'une pyramidale et cyclopéenne charretée de pavés de l'ours. <hi style="typo_Italique" rend="italic">Les jeunes !</hi> Du haut de leur titre, dans la solennité de leurs manchettes, les journaux, graves ou légers, épileptiques ou sereins, ont tracé, à l'usage de ces jeunes, comme un Mané, Thécel, Pharès, ces mots cabalistiquement prescripteurs : Les manuscrits non insérés ne sont pas rendus.</p>
+          <p style="txt_Normal">Pauvres jeunes !</p>
+          <p style="txt_Normal">Et pourtant ce vocable résiste. </p>
+          <p style="txt_Normal">Obstiné, têtu, acharné à vivre, il se cramponne au Dictionnaire de la conversation ; il semble que lui soient poussés des griffes, des mandibules, des crocs pour le visser indéracinablement dans la littérature courante ; comme un nénuphar dans la Marne verte ; il tient, en s’agglutinant, aux profondeurs du langage pour étaler en pleine surface de la vie sa douloureuse fleur.</p>
+          <p style="txt_Normal">C'est que ce vocable illustre contient en ses syllabes la magique essence du renouveau. Il ne peut pas plus devenir ridicule que le soleil.</p>
+          <p style="txt_Normal">Jeune ! on veut tant l'être de façon quelconque. Jeunes élèves, dit un jeune professeur ; puis jeune homme, puis homme jeune, puis jeune député, jeune ministre, jeune sénateur, jeune grand'père. Tout le monde en veut.</p>
+          <p style="txt_Normal">C'est une furie de jouvence.</p>
+          <p style="txt_Normal">Autrefois, chez les aïeux, la jeunesse finissait entre vingt-cinq et trente ans. Heureusement 89 et 1830 ont détruit les préjugés antiques et classiques, enlevé cette barrière de grand siècle et la liberté des mots a été enfin décrétée. Dans cette effroyable bagarre, le mot <hi style="typo_Italique" rend="italic">vieux </hi>a péri. </p>
+          <p style="txt_Normal">Qui est-ce qui est <hi style="typo_Italique" rend="italic">vieux</hi>, sinon les pauvres, les infirmes et les monuments ? </p>
+          <p style="txt_Normal">Dans la vie parisienne, ni <hi style="typo_Italique" rend="italic">vieux</hi>, ni <hi style="typo_Italique" rend="italic">vieilles</hi>, tous jeunes ! Aussi les pamphlétaires peuvent continuer à traîner dans la boue de leurs encriers cet étincelant vocable ; ce fumier l'engraisse et le vivifie.</p>
+          <p style="txt_Normal">Il faut donc encore parler des <hi style="typo_Italique" rend="italic">jeunes</hi>. Le jeune, c'est un littérateur, un artiste ou un musicien en route.</p>
+          <p style="txt_Normal">C'est ici le cas de dire un mot de l'arrivé. L'arrivé est un homme entre deux âges parfois poivre et sel, souventes fois rhumatisant, la plupart du temps décoré. Mais si souriant, si calme dans sa force, si fier de son gousset, si indulgemment dédaigneux de toute concurrence, si certaine de son arrivage, que les muscles de sa face, jadis tendus et contournés par la lutte parisienne, se sont galamment redressés, et que malgré le poivre et sel, le rhumatisme et la décoration, il apparaît plus jeune et plus collégien, qu'un étudiant de première année. Si l'arrivé allait à Bullier, il étonnerait les bosquets eux-mêmes par la fraîcheur de sa gaieté triomphante.</p>
+          <p style="txt_Normal">Même avec un râtelier, l'<hi style="typo_Italique" rend="italic">arrivé</hi> sait sourire. Le <hi style="typo_Italique" rend="italic">jeune</hi> est plutôt sinistre. </p>
+          <p style="txt_Normal">Surtout le <hi style="typo_Italique" rend="italic">vieux-jeune</hi>, l'ancien copain de l'<hi style="typo_Italique" rend="italic">arrivé</hi>, le camarade de lutte qui n'a pas eu de chance, le pur-sang qui s'est dérobé à la banquette irlandaise ou qui s'est jeté dans la rivière, celui que les journaux, les librairies et les théâtres ; ont coté à 931, ceux enfin dont on se moque comme de l'an 30 ou de l'an 40, époque où ils étaient déjà jeunes. Le vieux-jeune s'est souvent présenté à l'Académie ; s'il a quelque fortune personnelle ou matrimoniale ; il débine au contraire l'Académie dans les brasseries de Montmartre et les <hi style="typo_Italique" rend="italic">bording-house</hi> où fleurit le crédit, s'il est sans le sou sur le dur pavé de la grand'-ville. </p>
+          <p style="txt_Normal">Le vieux-jeune a l'éloquence amère, mais romantique, il est préférablement byronien, il a des lignes. D'un geste autoritaire il réfrène les paradoxes des <hi style="typo_Italique" rend="italic">jeunes-mûrs</hi> et des <hi style="typo_Italique" rend="italic">jeunes-jeunes</hi>. </p>
+          <p style="txt_Normal">Les <hi style="typo_Italique" rend="italic">jeunes-mûrs</hi> sont assez volontiers profonds. L'obscurité de la pensée ne leur déplaît pas, et leur amertume se voile souvent de la couche épaisse d'un incompréhensible au-delà. Ils bêchent par derrière les <hi style="typo_Italique" rend="italic">vieux-jeunes</hi>, mais les respectent : ils sentent qu'ils deviendront vieux-jeunes, à leur tour, et ne veulent pas saccager davantage l'héritage fatal de <hi style="typo_Italique" rend="italic">jeunesse endurcie</hi>, qui doit bientôt leur revenir. D'ailleurs, quelques-uns d'entre eux, appelés secrètement dans le sanctuaire de la Destinée, sont transformés par la rapide Renommée en gens <hi style="typo_Italique" rend="italic">arrivés</hi> ; cet événement, tout en frappant douloureusement le cœur des compagnons envieux, leur fait se dire <hi style="typo_Italique" rend="italic">in petto</hi> : Moi qui ai beaucoup plus de talent que X…, j'aurai mon tour. </p>
+          <p style="txt_Normal">Ils espèrent. D'aucuns se résignent, et abandonnant l'ingrate carrière de la <hi style="typo_Italique" rend="italic">jeunesse</hi>, décident à être consuls. Plusieurs se font photographes on en a vu sombrer dans la folie, et d'autres dans la bureaucratie. </p>
+          <p style="txt_Normal">Leur amertume, moins lyrique que celle des vieux-jeunes, est souvent plus spirituelle ; ils ont des mots surtout quand il s'agit de leurs camarades de promotion qui sont devenus célèbres. Généralement ils ont une allure satanique, un rictus à la Henri Heine, ou une dédaigneuse allure à la Baudelaire. Il ne leur déplaît pas d'être profonds on ne sait pas à quel point la culture de l'obscur <hi style="typo_Italique" rend="italic">au-delà</hi> donne de profondeur à la pensée de ces jeunes-mûrs. </p>
+          <p style="txt_Normal">Dans un autre chapitre, je parlerai des jeunes-jeunes, de ceux dont l'âge cadre avec le titre ; mais il était absolument nécessaire de dire un mot de cette colossale armée de jeunes-vieux et de jeunes-mûrs qui resteront toujours dans l'antichambre du succès, au fond des chapelles spéciales du quartier Latin ou de Montmartre. </p>
+          <p style="txt_Normal">Le grand public lui ne connaît que les gens arrivés il s'enquiert peu de la cuisine préparatoire, et goûte l'œuvre ; parfois il la déclare trop salée, ou trop fade, trop empâtée ou trop limpide, mais il l'avale d'après une loi qu'un Newton esthétique pourrait formuler ainsi : Le public achète un livre en raison directe du carré du nom de l'auteur, et en raison du cube de son ancienneté. La Fontaine est plus vendu et lu que Musset, et Musset plus que Zola. </p>
+          <p style="txt_Normal">Pendant ce temps l'armée des jeunes attend qu'il se produise des vacances ; or, les vacances ne se produisent guère ; l'armée des jeunes-vieux et des jeunes-mûrs en piétine de rage, surtout lorsqu'un jeune-jeune, avec l'agilité que comportent son âge vrai et l'audace de ses vingt ans, grimpe rapidement les échelons hiérarchiques, et s'empare d'une renommée artistique dès longtemps convoitée.</p>
+          <p style="txt_Normal">Il me souvient qu’à l’apparition de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> de Jean Richepin, un jeune-mûr, effrayé du tapage de cette œuvre à succès d’un jeune-jeune, déclara qu’il fallait absolument barrer le passage, et ajoutait cette parole, qui éclaire d’un jour tout nouveau l’art de parvenir : « Comment ? voilà un garçon qui prendrait, sans dire gare, la place poétique dûe à notre ami X… qui attend <hi style="typo_Italique" rend="italic">depuis dix ans !</hi> »</p>
+          <p style="txt_Normal">Dix ans de jeunesse pour être nommé jeune ! l’ancienneté dans la jeunesse ! Les droits acquis dans l’armée de l’attente ! la loi des écoles ! tout cela passant sous la jambe d’un inconnu de la veille, qui n’avait comme états de services campagnes et blessures que deux ans tout au plus de vache enragée. Que voulait cet aspirant-jeune, qui, d’un seul coup démolissait les règles de l’avancement ?</p>
+          <p style="txt_Normal">Bref, ce fut ainsi dit, et je le consigne pour apprendre aux jeunes-jeunes combien leur audace est mal vue dans le clan des vieux-jeunes.</p>
+          <p style="txt_Normal">Voici du reste à peu près comment, d’après ces jurisconsultes, on devrait arriver <hi style="typo_Italique" rend="italic">jeune </hi>à l’ancienneté.</p>
+          <p style="txt_Normal">De vingt à vingt-cinq ans, envoyer des vers à Victor Hugo, qui répond toujours, montrer l'autographe à ses amis ; ou bien, concourir pour le prix de l'Académie, qui répond rarement, faire des visites plaintives à des hommes arrivés. Déjeuner, si c'est possible, chez un personnage du journalisme, de la littérature, du théâtre, qui un beau jour vous sacrera <hi style="typo_Italique" rend="italic">aspirant-jeune</hi> par ces mots de présentation : Vous verrez, on parlera de ce gaillard-là ! Vers vingt-cinq ans, il est l'heure de renier un peu ses protecteurs, pour essayer de l'indépendance envers ces gens <hi style="typo_Italique" rend="italic">arrivés</hi>, mal vus et mal notés dans l'armée des <hi style="typo_Italique" rend="italic">jeunes</hi>.</p>
+          <p style="txt_Normal">De vingt-cinq à trente ans, lâcher définitivement les arrivés pour caresser les vieux-jeunes, afin de sortir du rôle d'<hi style="typo_Italique" rend="italic">amateurs</hi>.</p>
+          <p style="txt_Normal">(<hi style="typo_Italique" rend="italic">N.B</hi>. L'<hi style="typo_Italique" rend="italic">amateur</hi> est la bête noire des jeunes de tout âge.) Cette période de noviciat est très dure, les vieux-jeunes étant sinistrement coriaces et peu accueillants ; ne pas se laisser effrayer par leurs sourires morbides, et ne pas oublier de donner à leurs cheveux blancs du « cher maître » à bouche que veux-tu. Un homme très arrivé peut être, sans inconvénient, appelé « monsieur » jamais un vieux-jeune car le vieux-jeune est entré dans, la maîtrise. Et puis cet homme, qui n'a ni gloire ni argent, souvent pas de brossé à habit, est respectable c'est un ancêtre, une façon d'Homère de la jeunesse, et le jeune de vingt-cinq à trente ans, qui désire se lancer dans cette aride et peu lucrative carrière, doit à son aîné, atteint de longévité, des marques évidentes dé gratitude pour avoir su élargir jusqu'au milieu même de la sénilité caduque les bornes jadis étroites du noble métier de « jeune ». Cher maître !</p>
+          <p style="txt_Normal">Ne pas trop se risquer avec les jeunes-mûrs qui pressentent un concurrent avide ; dissimuler son ambition ou faire semblant, de s'ignorer soi-même ; dès lors saluer les jeunes-mûrs d'une façon hypocritement camarade car il faut être politique à prévision, et savoir d'avance que beaucoup de ces jeunes mûrs seront plus tard des vieux-jeunes, pleins d'autorité à Montparnasse et parfois au café de Madrid. </p>
+          <p style="txt_Normal">Une froideur polie, de la discrétion ; si, l'on est riche, quelques prêts adroits ; si l’on est pauvre, fournir des mots et traits d'esprit surtout ne jamais revendiquer la paternité des choses que l'on vous dérobe. Ne pas oublier que, souvent, le jeune-mûr est à la fois plagiaire et susceptible.</p>
+          <p style="txt_Normal">Parler négligemment et avec insistance d'oncles à héritage, apoplectiques ou catarrheux, que l'on possède dans le midi de la France, et dès lors crier très haut qu'on a l'intention formelle de fonder, après le décès de ces êtres fantastiques, une <hi style="typo_Italique" rend="italic">Revue</hi> ou un <hi style="typo_Italique" rend="italic">Journal </hi>de jeunes, et ajouter avec une certaine emphase que <hi style="typo_Italique" rend="italic">l’on paierait les poésies à tant la ligne </hi>!</p>
+          <p style="txt_Normal">Le jeune-mûr a un attrait particulier et bien naturel, mon Dieu ! pour la copie payée. </p>
+          <p style="txt_Normal">De trente à quarante ans, se donner les allures de jeune-mûr : être spirituel, si c'est possible, déjeuner en ville, dîner de même ; ménager toutes les chèvres et tous les choux du boulevard ; guetter le monsieur de province qui vient à Paris pour être éditeur ou pour fonder une gazette ; commencer en public l'éreintement progressif des plus jeunes, des plus faibles que soi, et discrètement, à huis clos, entamer le débinage des grands journaux, des directeurs de théâtre, des libraires repus, ventrus et indélicats ; peu travailler de la plume, mais beaucoup parler du chef-d'œuvre en train : « Ceci ou cela que je fais n'est rien ! vous verrez quand paraîtra mon Apocalypse ou mon gigantesque Ramayana ! » On ajoute « C'est une synthèse. »</p>
+          <p style="txt_Normal">Persuader les femmes est un point capital c'est ici que <hi style="typo_Italique" rend="italic">l’au-delà</hi> entre en scène. Une nuance de mystification hystérique ne saurait être méséante : l'au-delà consiste à envelopper ses pensées les plus ordinaires d'une brume épaisse qui les irise et leur donne une fantastique et céleste apparence. </p>
+          <p style="txt_Normal">De quarante à cinquante ans continuer à mûrir sa jeunesse. C'est la période du rictus amer et dédaigneux ! On peut aussi être un inconsolé. Il est meilleur d'inventer une école, pour se créer un entourage de jeunes-jeunes que l'on morigène ; ou bien de vivre seul en tête-à-tête avec l'Apocalypse non terminée et l'interminable Ramayana.</p>
+          <p style="txt_Normal">Il est permis de parler éloquemment, en homme revenu de tout le fatras poétique des joies de la famille, si l'on s'est marié, ou de renseigner les amis sur l'endroit où se boit la meilleure absinthe, <hi style="typo_Italique" rend="italic">celle de Musset</hi>, si l'on est demeuré célibataire.</p>
+          <p style="txt_Normal">Parfois il est utile, durant cette période où s'affirme la <hi style="typo_Italique" rend="italic">jeunesse</hi>, de s'attendrir sur ses cheveux grisonnants, sous la fatale averse des luttes et des déboires.</p>
+          <p style="txt_Normal">Il est excellent de jeter à travers une causerie des morceaux appris par cœur, dans quelque Encyclopédie, et d'aposter un compère qui, au moment de la sortie du jeune de quarante-cinq ans, s'écriera : Dieu qu'il est fort ! Ah ! s'il voulait, mais il ne veut pas !</p>
+          <p style="txt_Normal">De cinquante à quatre-vingt-dix ans on est enfin en possession de la jeunesse, on y est établi à demeure : les directeurs de journaux ou de théâtres, de Paris et de l'étranger, les éditeurs français ou belges savent que vous êtes un <hi style="typo_Italique" rend="italic">jeune</hi>. Promu ainsi à l'ancienneté, vous tenez une position inattaquable de <hi style="typo_Italique" rend="italic">jeune</hi>. L'audacieux folliculaire qui se permettrait de ne pas vous reconnaître tel, serait en proie à la risée universelle. Aussi, tout en travaillant toujours à votre Apocalypse ou à votre Ramayana, ne dédaignez pas d'abuser de votre situation pour présenter à l'Odéon un petit acte, prose ou vers, qui sera salué par l'unanime critique de ces mots approbateurs : « Enfin, on fait quelque chose pour les jeunes ! » Les provinces les plus bretonnes, les départements les plus arriérés apprendront ainsi votre jeunesse.</p>
+          <p style="txt_Normal">Votre Apocalypse ou votre Ramayana, toujours inédits, ne peuvent que bénéficier de cette auréole scénique.</p>
+          <p style="txt_Normal">Dès lors, n'étant pas arrivé à être un arrivé, du moins, on goûte cette suprême joie d'être arrivé indestructiblement â être jeune. A l’ancienneté !</p>
+          <p style="txt_Normal">Combien faut-il de force pour atteindre à cette caducité de la jeunesse ? A combien de fluxions, de poitrine, de fièvres typhoïdes et de choléras qui n'ont point épargné les confrères en jeunesse, a-t-il fallu échapper soi-même pour être dans cet état de béatitude, du haut duquel on peut mépriser les camarades devenus académiciens ou riches, chroniqueurs célèbres ou dramaturges autorisés, et de là en appeler sereinement à la juste postérité, qui incontestablement... </p>
+          <p style="txt_Normal">Dans cette position, l'allure sybilline est préférable à toute autre. Le vieux-jeune ne produit plus de l'esprit, chose futile ; il se nourrit et nourrit ses voisins d'axiomes, il est plein de vérités fondamentales. Il est quelque chose de granitique et de marmoréen ! Il consentira peut-être à avoir des pieds d'argile, mais il se sent « statue de Nabuchodonozor » Le voilà JEUNE en bronze ; la mort pourra le jeter à terre en lui coupant les talons du tranchant de sa faux, mais il restera pour la postérité à l'état d'idole immense couchée sur le sol de la <hi style="typo_Italique" rend="italic">jeunesse</hi> : Cul-de-jatte sans doute, mais de jatte-éternelle !</p>
+          <p style="txt_Normal">A cent ans. – Le jeune est peu fréquent à cet âge car la nature, d'après la statistique, a placé beaucoup trop bas le niveau de la vie moyenne de notre faible et passagère humanité. Quand de hasard un <hi style="typo_Italique" rend="italic">jeune</hi> peut atteindre ce cap de la sécularité, il est assuré du respect général : les libraires le saluent, les journaux s'agenouillent et les théâtres eux-mêmes se signent devant lui ; ils mettent de la vénération dans le refus de l'éditer.</p>
+          <p style="txt_Normal">Les autres <hi style="typo_Italique" rend="italic">jeunes</hi> le jalousent, mais se soumettent à sa critique.</p>
+          <p style="txt_Normal">J'ai connu un jeune de cet âge-là, il buvait de l'absinthe vénérablement, rue Saint-Jacques. Son Apocalypse en train, et des fragments de son Ramayana, gonflaient la poche de sa redingote : vrai vêtement de jeune, horriblement râpé.</p>
+          <p style="txt_Normal">Avant d'entamer le récit des aventures et tribulations des jeûnes-jeunes de 1875 à 1885, de dire ce qui s'est passé en ces dix années, de jeunesse, il était bon d'indiquer au public qui l'ignore ce que ce qualificatif « <hi style="typo_Italique" rend="italic">jeune</hi> » a parfois d'étrange et de funambulesque.</p>
+          <p style="txt_Normal">Ceux dont je veux parler n'avaient pas vingt ans au moment de la guerre. Il est temps de fixer l'histoire de leur début au moment où les uns sortent déjà de la foule, sur la route du succès, tandis que les autres entament la seconde période de la jeunesse à l'ancienneté.</p>
+          <p style="txt_Normal"/>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

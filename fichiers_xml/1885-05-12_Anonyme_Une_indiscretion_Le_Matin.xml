@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885_14</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">12/05/1885</term>
+          <term type="title">Une indiscrétion</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Matin</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Une indiscrétion », <hi style="typo_Italique" rend="italic">Le Matin, </hi>12 mai 1885, p. 2.</head>
+          <p style="txt_Normal">Une indiscrétion de l'<hi style="typo_Italique" rend="italic">Événement </hi>sur la pièce que M. Jean Richepin doit présenter ces jours-ci au Théâtre Français</p>
+          <p style="txt_Normal">« L'œuvre pourrait s'appeler la vieillesse de Scapin ; je ne sais même pas si ce ne sera point là le titre définitif de la comédie : Scapin a gagné du ventre et perdu des cheveux ; il est rangé, propriétaire, bourgeois comme les Gérontes qu'il a jadis bernés, volés, mystifiées, il a une fille pour laquelle il voudrait un parti convenable », c'est-à-dire un gendre laid mais riche, vieux mais titré, si c'est possible. </p>
+          <p style="txt_Normal">« L'Agnès naturellement, aime un jeune Léandre qui n'est ni riche ni titré, et celui-ci a pour auxiliaire le domestique de Scapin, qui est un Scapin jeune et joue vis-à-vis de son maître le même rôle que celui-ci a joué jadis auprès de ses maitres.</p>
+          <p style="txt_Normal">Scapin vieux se souvient alors de ses anciennes roueries et fourberies et y a recours pour déjouer le complot de Léandre, d'Agnès et de Scapin junior. Comme le veut la logique, Scapin junior roule son maître. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

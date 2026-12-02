@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1885-07-11</term>
+        <term type="title">Soirée parisienne – Monsieur Scapin</term>
+        <term type="author">Scapin</term>
+        <term type="publisher">Le Voltaire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Scapin, « Soirée parisienne – <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> », <hi style="typo_Italique" rend="italic">Le Voltaire</hi>, 11 juillet 1885, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Jean Richepin vient de passer à des choses plus sérieuses et je lui en fais tous mes compliments.</p>
+          <p style="txt_Normal">Il a lu hier à la Comédie française une pièce en vers qui a été reçue à l’unanimité.</p>
+          <p style="txt_Normal">Cela n’étonnera personne, quand on saura qu’elle est intitulée : <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>.</p>
+          <p style="txt_Normal">Saluez, bourgeois et manants !</p>
+          <p style="txt_Normal">Bien que Richepin ne m’ait fait aucune confidence, je n’hésite pas à déclarer que je connais déjà le caractère de son héros.</p>
+          <p style="txt_Normal">C’est un gaillard grand et fort, doué de cette taille qui n’est pas celle d’un géant, mais qui compte hardiment au-dessus de la moyenne.</p>
+          <p style="txt_Normal">Ça n’est plus un adolescent ; il est au contraire dans la force de l’âge et à ce moment heureux de la vie où tout est bon, parfait et se présente bien.</p>
+          <p style="txt_Normal">Il est éminemment spirituel, cela va sans dire. De ses lèvres tombent perles et diamants. Il ne parle que pour exprimer des choses admirables, logiques, sensées, et devant lesquelles tout le monde tombe en pâmoison. La Bruyère, Paul-Louis Courier, Rivarol et Henri Buguet ne sont que la Saint-Chrysostôme auprès de lui.</p>
+          <p style="txt_Normal">Pensées, maximes, aphorismes, à-propos, satires, persiflages, fins éloges lui échappent comme des cascades précieuses.</p>
+          <p style="txt_Normal">Gracieux comme pas un, il donne le ton dans un salon, et tout ne s’y règle que d’après lui et sur ses conseils.</p>
+          <p style="txt_Normal">D’une élégance native, malgré sa brillante sature, il est de taille bien prise et s’habille non pas à la dernière mode, mais à celle de demain, qui est la première, puisque c’est lui qui va la lancer.</p>
+          <p style="txt_Normal">Est-il blond ? Est-il brun ?</p>
+          <p style="txt_Normal">Véritablement doué, par un phénomène que je ne saurais trop expliquer et qui n’appartient qu’à lui, il est blond pour les brunes et brun pour les blondes.</p>
+          <p style="txt_Normal">Aussi suscite-t-il dans l’élément féminin de nombreuses, de redoutables rivalités.</p>
+          <p style="txt_Normal">Ses photographies garnissent les plus suaves porte-cartes ; bien des médaillons portés sur le cœur recèlent son portrait, et l’on cite deux des plus charmantes représentantes du noble faubourg qui n’ont pas dédaigné de s’aligner, fer en main, sur le pré, pour se disputer un de ses autographes.</p>
+          <p style="txt_Normal">Emile Bayard en a même fait un très intéressant tableau, titré :<hi style="typo_Italique" rend="italic"> Une affaire d’honneur</hi>.</p>
+          <p style="txt_Normal">Enfin Monsieur Scapin est un homme parfait dans l’entière acception du mot.</p>
+          <p style="txt_Normal">J’aurai tout dit en ajoutant qu’il rédige avec une autorité, un style, un talent, un esprit incontestables, les Soirées Parisiennes du <hi style="typo_Italique" rend="italic">Voltaire.</hi></p>
+          <p style="txt_Normal">Scapin</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

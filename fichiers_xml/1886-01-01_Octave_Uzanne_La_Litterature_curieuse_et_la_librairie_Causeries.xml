@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886_1</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1886</term>
+          <term type="title">La Littérature curieuse et la librairie</term>
+          <term type="author">Octave Uzanne</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Causeries</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Octave Uzanne, « La Littérature curieuse et la librairie », <hi style="typo_Italique" rend="italic">Causeries</hi>, 1886, p. 111-115.</head>
+          <p style="txt_Normal">V. Juin 1884</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">L’édition in-4° des </hi>Blasphèmes<hi style="typo_Italique" rend="italic">. – L’in-quarto au </hi>
+						<hi style="typo_SC" rend="small-caps">xvii</hi>e <hi style="typo_Italique" rend="italic">siècle. –</hi>
+						<hi style="typo_Italique" rend="italic">Jean Richepin et ses parentés littéraires</hi>. – <hi style="typo_Italique" rend="italic">Les </hi>Sonnets hermétiques. – […]</p>
+          <p style="txt_Normal">Le recueil poétique, <hi style="typo_Italique" rend="italic">les Blasphèmes</hi>, de Jean Richepin, est devenu le grand succès à l’ordre du jour. L’édition originale de ce livre puissant, d’un souffle si viril, a été tirée à 575 exemplaires numérotés, sur magistral format in-4°, et ne sera jamais réimprimée, assure le libraire. Cet in-quarto est un des ouvrages les plus remarquables qu’on {112} puisse voir, comme beauté et simplicité typographiques. Le caractère Didot, un œil large et fort, donne de l’ampleur et de l’aisance aux stances qui marchent en belle page et se cadencent à la vue, comme des compagnies d’infanterie en ligne livrant bataille dans la plaine. Cette résurrection de l’in-quarto, en tant qu’édition originale de nos poètes, mériterait d’être accueillie avec faveur par les éditeurs et par le public. Au <hi style="typo_SC" rend="small-caps">xvii</hi>
+						<hi style="typo_Exposant" rend="sup">e</hi> siècle, tout poète bien né avait soin de faire accoucher sa muse dans ce noble format ; l’épître dédicatoire y avait grand air et semblait porter panache ; les sonnets se drapaient fièrement dans la majesté des marges, et les rondeaux y traînaient leur queue avec une superbe qui avait je ne sais quoi de plus railleur à l’œil au milieu des vergeures de ce quadrilatère neigeux.</p>
+          <p style="txt_Normal">Je ne connais rien de plus gracieux et de mieux seyant à la poésie que ce joli format abandonné, auprès duquel l’in-octavo est presque banal. Richepin, ce sonneur de sonnets, robuste et large d’épaules, est bien le poète de l’in-quarto. Ses vers y respirent et y chantent à pleine poitrine. Ses <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, si tempétueux, ont besoin d’espace ; ils n’ont point cette froideur pâle que les amoureux de marbre du Parnasse moderne savent exposer dans les mignons volumes elzéviriens. Le chantre de <hi style="typo_Italique" rend="italic">la Mort des Dieux</hi> tient par tradition de Coquillart, de Gaultier Garguille, de Mathurin Regnier et de Saint Amant ; il demeure bien le {113} sanguin petit-fils de ces admirables satiriques du XVII<hi style="typo_Exposant" rend="sup">e</hi> siècle, le descendant de Sygogne, de Motin, de Maynard, de Berthelot, de tous ces crânes oseurs qui savaient néologier et dépuceler le mot pour mieux engrosser le vocabulaire. Argotier à l’occasion, mais sans pose, quoi qu’on en dise, et par pure conviction, sachant que le terme vif et coloré éperonne la phrase et l’enlève plus fougueusement dans le domaine de l’art, Richepin se montre partout un lettré vibrant, dépétré des écoles patentées qui débitent les expressions fades, mais contrôlées ; il aime assez la langue française pour la violer sans flirter en précieux avec elle ; il la retrousse jusque dans son glorieux passé et la taquine dans ses profondeurs rabelaisiennes, dans ses saillies de Renaissance et ses verdeurs villonesques. – Cela réjouit de voir étaler les appas secrets de cette belle fille en plein soleil poétique. <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi> donnent un vigoureux coup de fouet à la muse alanguie des simples ciseleurs de forme. Je n’ai pas à juger ici ce livre de premier ordre, mais dans cette causerie de grapilleur après vendanges, je puis manifester ma joie sincère de voir dans l’assoupissement du Parnasse un rimeur plein de mâleté qui n’a coupé aucune corde de sa lyre et qui ignore volontairement l’usage de la sourdine.</p>
+          <p style="txt_Normal">Le poète de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> doit avoir en portefeuille une curieuse série de <hi style="typo_Italique" rend="italic">Sonnets hermétiques</hi>, qu’il se décidera sans doute à publier quelque jour. Ces poésies de sphinx ont une {114} saveur d’étrangeté et une profondeur de mystère qui troubleront délicieusement les esprits délicats. Deux de ces sonnets géomantiques sont de longue date en ma possession, par le hasard des rencontres littéraires. Je vais me rendre coupable de haute félonie en imprimant toute vive l’une de ces pièces inédites. Puisse Richepin, de ce fait, ne pas me provoquer en singulier combat et pardonner à l’ami la perfidie du curieux indiscret ! voici le onzième<hi style="typo_Italique" rend="italic"> Sonnet hermétique</hi> de la collection que ce poète transformateur d’or et de pierreries a signé :</p>
+          <quote rend="quotation" style="txt_Citation">Finissons ! le temps vient que le nombre soit clos.</quote>
+          <quote rend="quotation" style="txt_Citation">Elle gît, dans le trois et sept empaquetée.</quote>
+          <quote rend="quotation" style="txt_Citation">Le Cycle est encyclé, l’Epacte est épactée.</quote>
+          <quote rend="quotation" style="txt_Citation">Que te faut-il de plus, buveuse de sanglots ?</quote>
+          <quote rend="quotation" style="txt_Citation">Corbeaux, corbillats, ducs, aigles, aiglons, aigleaux,</quote>
+          <quote rend="quotation" style="txt_Citation">A la niche ! Actéon couchera chez Actée.</quote>
+          <quote rend="quotation" style="txt_Citation">La voie est toujours claire et vive, étant lactée. </quote>
+          <quote rend="quotation" style="txt_Citation">Mais les tétons ? – Pour qui ces boutons morts éclos ?</quote>
+          <quote rend="quotation" style="txt_Citation">Trois j’ai dit. Sept je dis. Et trois je dis encore. </quote>
+          <quote rend="quotation" style="txt_Citation">Le firmament crevé, que le trépas décope,</quote>
+          <quote rend="quotation" style="txt_Citation">A versé treize pleurs dans le coupe en cristal.</quote>
+          <quote rend="quotation" style="txt_Citation">Que te faut-il de plus, inventeuse d’alarmes ?</quote>
+          <quote rend="quotation" style="txt_Citation">Au bruit du clairon rauque et du canon brutal,</quote>
+          <quote rend="quotation" style="txt_Citation">J’ai perdu lâchement la bataille des larmes.</quote>
+          <p style="txt_Normal">Il manque évidemment le fil qui relier entre elles toutes les pièces de cabale de Jean {115} Trismégiste. Mais quel élan ! Ce n’est plus l’obscurantisme de Mallarmé, c’est la belle allure poétique forgée et contournée sur la bigorne des rudes hommes du <hi style="typo_SC" rend="small-caps">xvi</hi>
+						<hi style="typo_Exposant" rend="sup">e</hi> siècle</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

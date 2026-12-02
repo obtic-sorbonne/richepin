@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1887</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1887-01-16</term>
+        <term type="title">Une conciergerie d’artistes</term>
+        <term type="author">Tout-Paris</term>
+        <term type="publisher">Le Gaulois</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Tout-Paris, « Une conciergerie d’artistes », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 16 janvier 1887, p. 1-2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Qui n'a pas connu, dans le quartier de La Rochefoucauld, de la rue Notre-Dame de Lorette et de la rue Fontaine, la mère Duhamel ?</p>
+          <p style="txt_Normal">Tout le Paris-artiste de ces régions, qui s'étalent du bas de la butte Montmartre au commencement du boulevard des Batignolles, a vu peu ou prou cette brave femme, type de la Pipelette d’Henry Chenier, descendante en ligne directe de Mme Gibou. Vétéran du cordon, elle a des états de service nombreux, des citations à {2} l'ordre du jour et pendant trente-six ans, elle a tenu droit et ferme le manche de son balai.</p>
+          <p style="txt_Normal">Eh bien, cette mère Duhamel s'en va : elle quitte sa loge qui sentait le rance et les ratas les plus étonnants. Elle aussi est trop vieille, on n'en veut plus. Il lui reste la ressource de dicter ses mémoires, et Dieu sait ce qu'elle pourrait dire ; elle a tant vu et bien trois générations d'hommes de lettres, de peintres, de musiciens, d'acteurs, de chanteurs, dont la plupart sont arrivés à la renommée. </p>
+          <p style="txt_Normal">Elle gardait, 58, rue La Rochefoucauld, un immeuble diversement occupé. En face de sa loge existe encore le petit pavillon où Félicien David, le musicien inspiré et délicat, doublé d'un saint-simonien plein de tendresse réservée, a vécu des années.</p>
+          <p style="txt_Normal">La mère Duhamel faisait son ménage et, dans ce logis modeste, a bien souvent introduit des hommes qui s'appelaient Paulin Talabot, Gérard Seguin, Bixio, le père Enfantin, Frémy, Auguste Chevalier.</p>
+          <p style="txt_Normal">Après les deux pavillons, celui de la loge et celui du compositeur, se dresse une grande maison sous la voûte de laquelle s'ouvre une allée bordée, à gauche, de petits jardins taillés dans un mouchoir et, à droite, de maisons microscopiques, d'un étage, comprenant une pièce au rez-de-chaussée et trois au premier. Dans ces maisons, placées sous la haute surveillance de Mme Duhamel, que de gens ont passé !...</p>
+          <p style="txt_Normal">Sous la voûte d'abord, le pauvre Cabaner qui lui avait aussi son carré de jardin où il avait installé sa bibliothèque. L'inoubliable auteur de la musique du <hi style="typo_Italique" rend="italic">Hareng saur</hi> donnait là l'hospitalité, il y a quelque temps déjà, aux peintres Renoir, Forain, Michel de l'Haye, à Charles Cros et à tous les soldats qu'il trouvait sans asile. Dans les petites maisons, ont habité d'abord une danseuse qui eut une place remarquée à l'Opéra, puis un général américain qui prit du service pendant la guerre. M. T. ami de M. Thiers. Ce Yankee, homme aimable et mondain, du reste, fut fait chevalier, puis officier de la Légion d'honneur. Porte à porte, je vois la demeure de Jean Richepin. C'est là que l'auteur de <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> écrivit sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Il vivait là la nuit surtout debout, bracelets aux bras et aux chevilles, les pieds nus ornés aux orteils de bagues de chevalier romain ; il écrivait, vêtu d’une chlamyde blanche, sur un haut pupitre. Les deux Bouchor, Félix et Maurice, le voyaient beaucoup et le venaient visiter tous les jours.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

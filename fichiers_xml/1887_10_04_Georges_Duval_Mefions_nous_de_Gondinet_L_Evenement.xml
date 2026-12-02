@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1887</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1887-10-04</term>
+        <term type="title">Méfions-nous de Gondinet</term>
+        <term type="author">Georges Duval</term>
+        <term type="publisher">L’Événement</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Duval, « Méfions-nous de Gondinet », <hi style="typo_Italique" rend="italic">L’Événement</hi>, 4 octobre 1887, p .1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La première fois que j’ai essayé de comprendre la politique, je me suis imaginé que sous un régime de liberté la parole était libre. J’ai immédiatement songé au théâtre, et j’ai espéré qu’enfin il nous serait permis de revoir à la scène le genre satirique, l’un des genres les plus favorables à l’esprit, et surtout à l’esprit français. Je me suis rappelé qu’à Athènes, dans cette cité de démocratie effrénée, la puissance appartenait à la parole, et que la muse comique n’avait rien à y craindre du pouvoir. Je me sais souvenu d’Aristophane cinglant sans danger la magistrature, l’armée, la politique, tout, jusqu’aux dieux fort maltraités dans Plutus, les Oiseaux et les Grenouilles. Sautant à pieds joints par-dessus les siècles, je suis arrivé à la Restauration, qui donnait bien des preuves de son intolérance, et subissait pour tant la tragédie libérale. Je vis Louis Philippe pansant sans mot dire les blessures et plaisanteries bien envoyées à son adresse. J'en tirai bientôt cette conclusion que la République et l’Empire étaient, au point de vue du théâtre, les deux formes de gouvernement où le pouvoir se montrât le plus intraitable.</p>
+          <p style="txt_Normal">Nous en causions un jour avec Richepin. « Quel malheur, lui disais-je, de vivre sous un régime où la plaisanterie est à peine permise, où la censure est plus souveraine que jamais. Voyez les revues. S’il est un genre absolument charmant, c’est celui-là. Quand on en aura fini avec les grues costumées en Pavé en Bois, en Porte Saint-Denis et en Allumette Chimique, quand on en aura fini avec les imitations de Sarah Bernhard ou de Coquelin, lorsqu’il sera permis d’effleurer librement les grandes questions agitées dans le courant de l’année, quelle excellente besogne il sera donné de faire à l'auteur dramatique. »</p>
+          <p style="txt_Normal">Richepin me répondit : - Je songe précisément à écrire une revue pour la Comédie-Française.</p>
+          <p style="txt_Normal">J’eus garde de l’en dissuader, désolé que j'eusse été d’arrêter dans son élan 1’auteur des <hi style="typo_Italique" rend="italic">Braves Gens</hi>. Mais je pensais tout bas : « Si jamais tu arrives à donner la volée à cet oiseau-là, tu pourras te vanter d’avoir vaincu une fameuse difficulté ! »</p>
+          <p style="txt_Normal">Al heure où j’écris, Richepin ne s’est pas découragé.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

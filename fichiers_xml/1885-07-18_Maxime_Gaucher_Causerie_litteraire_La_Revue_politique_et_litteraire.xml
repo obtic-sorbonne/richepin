@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885_21</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">18/07/1885</term>
+          <term type="title">Causerie littéraire</term>
+          <term type="author">Maxime Gaucher</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Revue politique et littéraire</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maxime Gaucher, « Causerie littéraire », <hi style="typo_Italique" rend="italic">La Revue politique et littéraire</hi>,18 juillet 1885, p. 90. </head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">IV.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Les Blasphèmes</hi> de M. Jean Richepin ont fait partir en guerre un certain nombre d’esprits estimables que révoltaient ses désolantes théories. Nous avons déjà signalé deux de ces chevaliers de la foi, qui se confiaient en la justice de leur cause, espérant que Dieu ne ferait pas défaut à ses champions. En voici encore un, M. Jean Low, qui a compté sur la protection et l’inspiration du Ciel. Le Seigneur l’en récompensera sans doute dans l’autre monde ; en attendant, il ne semble pas qu’il lui ait communiqué une grâce spéciale ni prêté une assistance particulière. Et pourtant le pieux paladin s’élançait dans le tournoi avec un écu où flamboie ce mot : <hi style="typo_Italique" rend="italic">Fides</hi> (1). Sur sa bannière il avait inscrit : <hi style="typo_Italique" rend="italic">Lucet, non nocet </hi>; « je brille, mais ne fais pas de mal. » Non vraiment, ces vers ne feront de mal à personne, pas même à M. Richepin ; quant à briller, c’est autre chose. Le Paradis est, comme l’Enfer, pavé de bonnes intentions : celles de M. Low sont excellentes. Donc rendons hommage à ses généreux sentiments et prions Dieu de lui venir en aide en lui donnant l’éloquence des apôtres s’il renouvelle sa tentative. Il est bien certain que, celle fois, il ne lui a pas envoyé la langue de feu. Écoutez plutôt ces vers où le poète exprime cette idée que l’homme ne se délivrera jamais du besoin de croire :</p>
+          <quote rend="quotation" style="txt_Citation">Sa raison bornée, altière, </quote>
+          <quote rend="quotation" style="txt_Citation">Le ciel, la nature entière </quote>
+          <quote rend="quotation" style="txt_Citation">Sans cesse il défiera ; </quote>
+          <quote rend="quotation" style="txt_Citation">Même la foi qu’il rejette </quote>
+          <quote rend="quotation" style="txt_Citation">Par quelque porte secrète </quote>
+          <quote rend="quotation" style="txt_Citation">Soudain repasse la tête, </quote>
+          <quote rend="quotation" style="txt_Citation">Et sans fin cela sera. </quote>
+          <p style="txt_Normal">Que M. Low lise le traité de Théodore de Banville, qui lui apprendra qu’il n’y a plus d’inversions — nous avons supprimé cela, — et aussi qu’il consulte les dictionnaires spéciaux, qui lui révéleront que défiera se prononce défiera et non dépliera. O foi, qui transportes les montagnes, fais un poète de l’estimable M. Low !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

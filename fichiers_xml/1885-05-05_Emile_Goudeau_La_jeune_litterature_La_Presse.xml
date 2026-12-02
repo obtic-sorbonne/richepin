@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885_12</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">05/05/1885</term>
+          <term type="title">La jeune littérature</term>
+          <term type="author">Emile Goudeau</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Presse</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Emile Goudeau, « La jeune littérature », <hi style="typo_Italique" rend="italic">La Presse</hi>, 5 mai 1885, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">Sic vos non vobis !...</p>
+          <p style="txt_Normal">Au cours de ma recherche forcenée d'un Messie pour la jeune littérature, je croyais en Adelphe Froger. La nature de l'homme est ainsi faite que l'athée le plus extravagant conserve en son tréfond quelque étrange superstition qui contrecarre l'ensemble de ses négations, par une affirmation audacieuse.</p>
+          <p style="txt_Normal">– Oui, disais-je à Paul Bourget, oui ! Adelphe Froger est avec nous dès que sa majorité aura lui sur l'horizon des dates, on verra éclore une hégire pour la jeune poésie.</p>
+          <p style="txt_Normal">Et nous allions le soir au <hi style="typo_Italique" rend="italic">Sherry-</hi>Cobbler. Sûr de la fondation d'une revue, où j'aurai le rang de secrétaire, je m'abandonnais à la confiance. Je commençais à prendre des attitudes. J'osais parler aux poètes, pour les prier de devenir les collaborateurs de cette future entreprise destinée à renverser Buloz et à étonner les vieilles gloires académiques.</p>
+          <p style="txt_Normal">Je me mis à parler à Jean Richepin, à Maurice Bouchor, à Maurice Rollinat, et même à Catulle Mendès, comme si je n'avais pas été timide. J'osais aborder le redoutable Sapeck, et me laissais aller à tutoyer Georges Lefebvre qui était alors directeur du fameux théâtre Taitbout, et –néanmoins ! – tenait un succès avec la <hi style="typo_Italique" rend="italic">Cruche</hi>
+							<hi style="typo_Italique" rend="italic">cassée</hi> et Céline Chaumont.</p>
+          <p style="txt_Normal">Adelphe Froger se montrait parfait compagnon. Dans cette petite brasserie du <hi style="typo_Italique" rend="italic">Sherry Cobbler</hi>, il apparaissait comme une providence au petit pied. Avoir à peine vingt ans, et mettre à la disposition des poètes un capital, semblait tellement extraordinaire que le blond jeune homme semblait auréolé de lumière.</p>
+          <p style="txt_Normal">C'est ici le cas de devenir – pour un instant – un profond physiologiste, un éminent anthropologue. Le blond a l'horreur du brun : c'est un fait. Le brun, lui, va son petit bonhomme de chemin, sans trop se soucier de la couleur des cheveux de ses contemporains. Pas le blond Lui, il abhorre l'homme aux poils noirs. C'est ainsi.</p>
+          <p style="txt_Normal">Malheureusement, nul Littré, nul Claude Bernard, nul Dumontpallier n'a songé à formuler la loi : le brun repousse le blond. </p>
+          <p style="txt_Normal">C'est dommage, vraiment ; car on saurait d'avance quelles sont les affinités cachées qui attirent les gens, sur quelles sympathies on doit compter, contre quelles antipathies on doit se mettre en garde.</p>
+          <p style="txt_Normal">Adelphe Froger était blond. Il se mit à cordialement détester Jean Richepin le brun ; et moi-même, tout en me considérant comme un bon camarade, il ne me tint pas longtemps en haute estime. II supportait Rollinat, qui est de couleur indécise, Bourget, le châtain, et Bouchor, l'homme roux ; mais son admiration sans borne alla tout droit à Catulle Mendès, qui a poussé l'art d'être blond jusqu'au génie. Dès lors, Adelphe Froger louvoya vers Catulle Mendès par cette raison que, si les extrêmes se touchent parfois, ils se repoussent ensuite, et que les analogues seuls peuvent se souder indissolublement.</p>
+          <p style="txt_Normal">Un soir, tandis que je parlais à Paul Bourget de la future revue, j'appris d'un tiers que, dès le lendemain, Adelphe Froger, enfin majeur, devenait co-rédacteur en chef de la <hi style="typo_Italique" rend="italic">République des lettres</hi>.</p>
+          <p style="txt_Normal">Le journal, ainsi subventionné, désertait le Quartier-Latin, fuyait la rive gauche, et s’en allait dans la rue de Châteaudun, où M. Richard Lesclide, depuis devenu secrétaire intime de Victor Hugo, possédait une boutique de librairie.</p>
+          <p style="txt_Normal">Funeste sort ! pas si funeste !! Adelphe Froger promit à ses amis et camarades de leur donner leurs grandes entrées dans cette <hi style="typo_Italique" rend="italic">République des Lettres</hi> : Richepin, Rollinat, Germain Nouveau, Maurice Bouchor et autres, nous devions en être. La France poétique était sauvée !</p>
+          <p style="txt_Normal">Ce fut une belle période d'enthousiasme. </p>
+          <p style="txt_Normal">Néanmoins, le soir où la chose fut décidée, je trouvai l'aventure amère. Avoir rêvé d'être secrétaire… pensez donc ! J'en fis part aux camarades réunis au <hi style="typo_Italique" rend="italic">Sherry-Cobbler </hi>; et nous nous mîmes à maudire Catulle Mendès à la fois et Adelphe Froger. Ah ! la patrie brune vendue aux blonds !</p>
+          <p style="txt_Normal">Ah ! nous ne savions pas encore ce qui allait arriver. On nous prouva que le plus parfait éclectisme régnait en cette <hi style="typo_Italique" rend="italic">Revue </hi>; que tous les talents, généralement quelconques, pourvu qu'ils fussent talents, seraient acceptés. C'était ce <hi style="typo_Italique" rend="italic">pourvu qu’ils fussent talents !</hi> dont on devait se méfier ; mais, comment douter ? M. Catulle Mendès, accompagné de M. Adelphe Froger, étaient allés trouver Emile Zola, un brun pourtant, au moment où le <hi style="typo_Italique" rend="italic">Bien Public</hi>, journal de feu Ménier, suspendait la publication de l’<hi style="typo_Italique" rend="italic">Assommoir</hi>. La <hi style="typo_Italique" rend="italic">République des Lettres</hi>, renouvelée, vraie république très ouverte, allait quérir cet abandonné chef-d'œuvre. </p>
+          <p style="txt_Normal">On publierait l'<hi style="typo_Italique" rend="italic">Assommoir</hi> dans la Revue ! Le naturalisme faisait son entrée au milieu des romantiques et des parnassiens qu'il avait cruellement conspués. Quelle plus merveilleuse preuve d'éclectisme pouvait-on donner ?</p>
+          <p style="txt_Normal">Tout le monde respira. Les poumons bruns se dilatèrent.</p>
+          <p style="txt_Normal">Quel beau rêve ! un terrain neutre où se rencontreraient toutes les écoles et toutes les non-écoles littéraires, un coin où l'on serait <hi style="typo_Italique" rend="italic">soi</hi>, sans vouloir obliger le voisin à prendre de vous vos tics nerveux, vos aberrations, vos haines ou vos amours ; du villemessantisme poétique à la bonne heure. Quelle largeur d'idées Songez que deux poètes blonds allaient enfin accomplir ce miracle !</p>
+          <p style="txt_Normal">On pleura de tendresse, on exultait de joie ; on alla casser deux ou trois pianos, dans des brasseries, à force de jouer la <hi style="typo_Italique" rend="italic">Vague</hi> de Métra, et le <hi style="typo_Italique" rend="italic">Beau Danube</hi>
+							<hi style="typo_Italique" rend="italic">bleu</hi>. Si quelqu'un s'était permis de ne pas appeler Catulle Mendès et Adelphe Froger les pères de la littérature, on l'aurait <hi style="typo_Italique" rend="italic">lynché</hi> vivement, on l'aurait pendu haut et court au plus prochain bec de gaz, en récitant solennellement des vers modernistes. La seule personne qui gémissait en cette occurrence, c'était Joséphine.</p>
+          <p style="txt_Normal">Ah pauvre Joséphine ! si belle, charmante et spirituelle ! Elle vivotait, patronne du <hi style="typo_Italique" rend="italic">Sherry-Cobbler</hi>, brasserie très fantastique, je vous jure L'éditeur de la <hi style="typo_Italique" rend="italic">République des Lettres</hi> était son voisin, un porte à porte. Les premiers clients, les vrais, les gommeux avaient été peu à peu évincés par l'invasion des exubérants poètes, et les discussions sur les deux ou trois césures, l'emploi facultatif de l'apostrophe, la rime pour les oreilles seulement et pas pour les yeux, et une multitude d'autres mécaniques mécanisantes.</p>
+          <p style="txt_Normal">Les poètes devinrent vite les uniques clients de la brasserie. Ils payaient peu, c'est vrai, mais si gais, chantant de si belles chansons. `</p>
+          <quote rend="quotation" style="txt_Citation">Vigni, vignonslevin,</quote>
+          <quote rend="quotation" style="txt_Citation">La voilà, la jolie vigne au vin,</quote>
+          <quote rend="quotation" style="txt_Citation">La voilà, la jolie vigne !</quote>
+          <p style="txt_Normal">Eh donc ! Tous, ils allaient partir, là-bas, rue de Châteaudun, au diable !! Pauvre belle Joséphine !</p>
+          <p style="txt_Normal">Mais il n'en fut rien. Dès que la <hi style="typo_Italique" rend="italic">République des Lettres</hi> eût emménagé rive droite, et qu'on eût commencé à publier <hi style="typo_Italique" rend="italic">l’Assommoir</hi>, la guerre se ralluma dans le clan des poètes, qui se disputent hélas ! pour le partage d'un brouillard du Mississipi, tout pareil à celui que Law offrait aux gogos du dix-huitième siècle.</p>
+          <p style="txt_Normal">Entre temps, Maurice Bouchor, Jean Richepin et Paul Bourget publiaient des volumes de vers, auxquels le public lettré faisait un franc accueil de bon augure.</p>
+          <p style="txt_Normal">Ça rétablissait l'équilibre.</p>
+          <p style="txt_Normal">Maurice Bouchor, jeune, pimpant et fier de ses dix-huit ans, Jean Richepin, âpre et rude, Paul Bourget, moderniste tendre, cherchant le long des balcons ouvragés et parmi les allées du Bois de Boulogne, l'antique amour et l'éternel féminin.</p>
+          <p style="txt_Normal">Emile Goudeau.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

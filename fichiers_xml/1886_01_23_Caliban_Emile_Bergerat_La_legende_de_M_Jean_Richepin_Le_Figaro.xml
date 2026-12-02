@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1886-01-23</term>
+        <term type="title">La légende de M. Jean Richepin</term>
+        <term type="author">Caliban [Emile Bergerat]</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Caliban [Emile Bergerat], « La légende de M. Jean Richepin », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 23 janvier 1886, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le poète de <hi style="typo_Italique" rend="italic">La Mer </hi>est un monstre ! </p>
+          <p style="txt_Normal">N'y allons pas par quatre chemins et cessons de tromper le peuple. Ceux qui se représentent M. Jean Richepin comme un homme simple, normal, faisant partie d'une société de quelque chose, dînant aux heures requises, habillé par un tailleur qu'il paie, fumant des cigarettes autorisées par la Régie et gagnant sa vie avec sa plume, se trompent lugubrement.</p>
+          <p style="txt_Normal">Je le connais. Je le hante. Voici.</p>
+          <p style="txt_Normal">Ce chef Touranien dissimule sous des dehors illusoires de contribuable français une identité hoffmanesque et Edgar Poétique. Il a une âme nomade, en émigration permanente d'elle-même, si j'ose m'exprimer ainsi, et qu'on ne sait jamais où trouver quand on a besoin de lui parler, et en cela il est pareil à cet assassin de M. Barrême, que les journaux invitent vainement à se rendre à la Préfecture de police.</p>
+          <p style="txt_Normal">Cette âme vagabonde tantôt s'embusque aux coins des bois, tantôt se commet avec des gueux, des truands et des ribaudes inavouables, et parfois lance à la Divinité des imprécations telles que, si le ciel n'était pas consolidé par les clous d'or des étoiles, il lui tomberait dessus comme une cloche. Et, fait extraordinaire ! c'est au moment même où il « touranise » avec le plus de férocité qu'il a le mieux l'air d'un bon bourgeois pacifique et résigné à la vie dolente des civilisations occidentales. C'est cela, voyez-vous, qui trompe les actrices.</p>
+          <p style="txt_Normal">Avoir M. Richepin à sa table, c'est avoir à dîner un Thug, un étrangleur de l'Inde, un derviche tourneur, un Aiassoua mangeur de moutons vivants, un homme enfin qui, au milieu d'une causerie étincelante, s'évade de lui-même, bondit, arrête une caravane, cette diligence du désert, et est de retour à l'heure du café pour finir la conversation. </p>
+          <p style="txt_Normal">Je l'ai vu, moi qui vous parle, et il n'y a pas bien longtemps, jouer le guignol, chez moi, devant une vingtaine d'enfants extasiés. Il avait apporté son tambour. Car il touche du tambour dans la perfection. Ce qu'il fit de l'une de ses mains est prodigieux ! Les pantins se démenaient et se bousculaient, le tambour ronflait, les décors changeaient, Pierrot était pendu et dépendu, le juge faisait son prêchi-prêcha, et les enfants se roulaient de joie. Pendant ce temps-là, que faisait-il de la main qui restait libre ? Il épousait la reine de Madagascar, étranglait un tigre et changeait de religion. Il acheva la représentation de deux mains et comme si rien n'était arrivé Comme Richepin est l'urbanité même, personne ne s'aperçoit de ces avatars subits et effrayants que dénotent seuls aux regards exercés les éclairs de ses yeux fauves, traversés de visions sinistres, et le hérissement électrique d'une crinière de roi nègre. A ces signes seulement on voit qu'il est ailleurs, là où il fait de l'orage, là où quelque chose rugit, se déchaîne, croule, tatouille ou chambarde. </p>
+          <p style="txt_Normal">De là sa légende. Car Richepin dégage une légende. A l'âge ou l'on est encore à l'Ecole normale, le poète de <hi style="typo_Italique" rend="italic">La Mer</hi> croisait déjà dans les eaux d'Alger. Il était uscoque. L'uscoque est quelque grade dans la piraterie. Herculéen, {102} lyrique et bon enfant, il écumait les flots qu'il devait chanter plus tard, et il enlevait les jeunes Grecques à l'abordage, quand il en passait. Il était aidé dans cet apprentissage de la vie réelle par ses deux seconds, Raoul Ponchon et Maurice Bouchor, lieutenant, sarcastiques, qui faisaient à eux tout seuls la manœuvre, la popotte et les signaux. Entre deux aventures on revenait passer ses examens à Paris, sous des déguisements de normaliens. Et puis l'on repartait.</p>
+          <p style="txt_Normal">C'est ainsi qu'on rencontra un jour Nana-Sahib, lequel, à cette époque, n'était pas sérieusement mort. Nana-Sahib, fatigué de se cacher dans les pagodes, allait opérer, sa soumission à la reine Victoria, ou tout au moins au prince de Galles. </p>
+          <p style="txt_Normal">Les corsaires voulurent lui faire comprendre à quel point cette résolution manquait de couleur, de caractère, et combien elle était bourgeoise, que dis-je ? aryenne ! Il ne les écouta pas. Alors l'uscoque le tua, s'empara de ses riches habits, et ayant revêtu sa propre peau, il vint à la Porte- Saint-Martin jouer au naturel le rôle hurlatoire, fusillatoire et trépidatoire du révolté indien qui veut embêter l'Angleterre. Et de fait l'Angleterre commençait à être embêtée, lorsque tout à coup (c'est Paul Bourget qui m'a conté cette histoire) Nana-Sahib, imparfaitement assassiné, se présenta à l'entrée des artistes et réclama sa peau à Sarah Bernhardt. Il fallut la lui rendre.</p>
+          <p style="txt_Normal">Voilà ce que le psychologue contemporain raconte. Or, Paul Bourget est surtout un critique, il ne fait de romans qu'à ses heures, il n'a pas l'habitude de mentir.</p>
+          <p style="txt_Normal">Huit jours après avoir rendu sa peau à Nana-Sahib, et avoir repris la sienne, l'uscoque entrait dans un monastère. Il s'emparait de l'atelier de sculpture au mont Athos. C'était lui qui répandait dans la chrétienté ces images étiques, où rien d'humain ne bombe, et qui semblent allégoriser l'amour d'un souffle pour un fil. Le jour où j'appris cette incarnation nouvelle par les journaux, et comment l'uscoque était devenu propagateur d'icônes byzantins, j'étais en Bretagne, sur une petite grève, où la mer est douce, et je causais avec un homme, jeune encore, qui venait de donner une leçon de natation à son petit garçon et semblait très fier des progrès du bambin dans cet exercice. Si quelqu'un n'avait pas l'air d'être au mont Athos, c'était cet homme-là. Et pourtant il y était. Il parut très contrarié d'apprendre qu'on le savait déjà, à Paris. Rien de ce qui concernait sa légende n'échappait donc aux reporters ! Et il me prit à témoin :</p>
+          <p style="txt_Normal">– Est-ce que je ne fais pas tout ce que je puis pour cacher au monde ce fatal don d'ubiquité, qui est ma perte, et que je n'avoue qu'à mes éditeurs ? Vous le savez, voilà plus d'un mois que je réside ici et que je travaille à une comédie pour Coquelin. J'écris, les portes ouvertes pour qu'on me voie. Eh bien ! ils savent déjà que je dirige le couvent du mont Athos et que je pêche en même temps la morue à Saint-Pierre-Miquelon Ce n'est plus du reportage, c'est de la police telle qu'on la rêve. </p>
+          <p style="txt_Normal">– C'est donc vrai, lui demandai-je, et ce que l'on raconte de votre rocambolisme n'est pas une création de Paul Bourget ?</p>
+          <p style="txt_Normal">Il ne répondit rien, mais une lueur étrange traversa ses paupières, et je compris qu'il venait encore de partir. Le Richepin que j'avais devant moi n'était pas le vrai Richepin, le Richepin de la légende. Celui-là était dans les lacs d'Ecosse peut-être, ou chez Carjat en train de poser pour sa photographie, qui sait ? Ou au Brésil, dans les pampas, enfin ailleurs.</p>
+          <p style="txt_Normal">Aujourd'hui, le « monstre » publie <hi style="typo_Italique" rend="italic">La Mer</hi>. Quand il a fait ce volume, je l'ignore. Entre deux carnages probablement. Sa légende ne raconte rien encore de cette période mystérieuse de sa vie. On a bien essayé d'accréditer qu'il l'avait composé sur un des paquets de cordages, entre Bordeaux et Nantes, pendant une nuit de walpurgis. Je ne le crois pas. Et j'ai de bonnes raisons pour ne pas le croire, attendu que j'ai assisté à la perpétration du poème. Cette fois, c'est moi qui tiens la légende.</p>
+          <p style="txt_Normal">C'était cet hiver même, dans une grotte profonde et tapissée de goëmons d'une longueur prodigieuse. Il s'était réfugié là, sans Maurice Bouchor, mais avec Raoul Ponchon, qui, pour certains coups de main, est son aide favori. On peut apitoyer Bouchor ; Ponchon, jamais. Ils s'étaient façonné des lits en tressant les goémons attachés aux rocs. Leur plan était simple et sombre. Ils avaient observé que les sirènes ne se montrent que lorsqu'il n'y a personne, et, l'hiver, les plages sont désertes. Ils s'embusquèrent dans la grotte et se mirent à imiter tous les cris d'oiseaux de la création. Ils vivaient de moules et d'espérance.</p>
+          <p style="txt_Normal">Longtemps les sirènes se firent attendre. Elles sont méfiantes depuis que l'on construit des chalets suisses sur le bord de la mer. Enfin, il en vint une, attirée par le bruit de volière. En moins de temps qu'il n'en faut pour l'écrire, ils avaient fondu sur elle. Ils la ligottèrent et lui firent chanter toutes les chansons qu'elle savait. Elle les chanta. Le monstre les notait. Et puis ils {106} l'égorgèrent et son sang rose fit une aurore sur la mer, qui en attira quelques autres. Elles eurent le même sort jusqu'à ce que Richepin eût son volume. Alors il écrivit à son éditeur, qui vint les chercher tous les deux. Ils ressemblaient à des vampires. Ponchon, moins que lui. Voilà ce que je sais sur le poème <hi style="typo_Italique" rend="italic">La Mer</hi>. Toute autre légende doit être tenue pour controuvée. Avais-je raison de dire que M. Jean Richepin est un monstre ?</p>
+          <p style="txt_Normal">Car enfin à quoi ces choses ressemblent-elles ? Est-ce la vie de ceux qu'on appelle aujourd'hui des poètes ? Où est la recherche du prix Montyon là-dedans ? Où est le désir de plaire à l'Académie ? De décrocher la Légion d'honneur ! De se faire une clientèle parmi les institutrices ? Je ne retrouve rien, dans les mœurs de cet homme, des convenances qui font que l'on est un monsieur très bien, estimé à tous les étages, salué par un concierge difficile en locataires et cité comme modèle de bonne paie chez les commerçants d'un quartier. En quoi est-il pareil à nous, ce poète de La Mer ? La légende a bien raison, c'est un monstre il est original et il a un grand talent !</p>
+          <p style="txt_Normal">Quelle horreur !</p>
+          <p style="txt_Normal">Caliban</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

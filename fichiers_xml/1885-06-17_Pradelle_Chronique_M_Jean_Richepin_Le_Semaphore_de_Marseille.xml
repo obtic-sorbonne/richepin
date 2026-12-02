@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885_18</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">17/06/1885</term>
+          <term type="title">Chronique – M. Jean Richepin</term>
+          <term type="author">Pradelle</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Sémaphore de Marseille</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pradelle, « Chronique – M. Jean Richepin », <hi style="typo_Italique" rend="italic">Le Sémaphore de Marseille</hi>, 17 juin 1885, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La “Chanson des gueux a-t-elle été écrite avant les “Caresses” ? Bien que la première parue, j’ai tout lieu de croire qu’en réalité elle a été composée après. Au surplus, peu importe, il nous suffit de constater que M. Jean Richepin n’a pas mis le public dans la confidence des épreuves, des essais ou des tâtonnements.</p>
+          <p style="txt_Normal">Le poète s’est présenté à lui d’un bloc, armé en guerre comme la Minerve antique, scient et conscient, dans toute la puissance voulue de son être. Il y a dans son faire, net, hardi et nerveux une intrépidité, une crânerie de présentation qui s’impose. Il se jette tout entier dans son œuvre, quelle qu’elle soit, comme un plongeur dans l’eau, sans crier gare, éclaboussant la galerie, avec une prise de possession farouche et brutale.</p>
+          <p style="txt_Normal">Le public n’aura rien connu de ses travaux préparatoires, des hésitations, des débuts, des tourments de l’initiation. Il a eu la pudeur ou l’orgueil de son noviciat ; il l’a systématiquement laissé dans l’ombre de la vie privée. Il s’est livré à son heure, dispos, sûr de lui, bien équilibré de corps et d’esprit ; d’un bond, il s’est bravement lancé dans la mêlée</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Les “Caresses”(2), où sa personnalité semble se mettre à nu, chantent, avec une riche fanfare de cuivre, les allégresses, les raffinements, les rancœurs d’un fragment de la vie passionnelle du siècle, dans cet espace compris entre la fin de l’Empire jusqu’à nos jours.</p>
+          <p style="txt_Normal">Les jeunes hommes de 1860, je parle de ceux qui étaient épris d’art, de poésie et de belles envolées — ont tous connu le poids de cette robe de Nessus, tissée de sensualités et de ferments morbides, sous laquelle la pourriture de l’époque a étouffé les âmes d’alors. Une lassitude extrême des ressorts intellectuels, une invitation incessante aux délices de la chair, une vitalité énervée sans issue autre que la femme, et les plus troublantes embûches de la femme, un air ambiant tout chargé d'électricités lascives, qui de nous n’a ressenti les effets de ces amorces troublantes, recoud d'assommoir de cette effrayante tentation ?</p>
+          <p style="txt_Normal">La femme, — on peut bien le dire puisque cela était, puisque cela est encore, — a été le meilleur, le plus redoutable agent de la décomposition nationale. Ainsi que le poète, la France du bas Empire a pu lui dire en agonisant : « Ton corps est le tombeau de ma volonté morte. »</p>
+          <p style="txt_Normal">M. Jean Richepin a existé à cette époque malsaine ; mais, lui, la nature l’a doué d’une santé réfractaire ; il est sorti de l'antre de Circé avec toute sa vigueur, toute sa volonté, et, pendant que son corps faisait la bête aux pieds de la magicienne, le poète composait un livre de poésie capiteuse, un bréviaire brûlant d’amour sensuel, où page par page, saison par saison, de floréal à nivôse, il notait en vers enflammés les étapes de son odyssée amoureuse.</p>
+          <p style="txt_Normal">A vrai dire, le livre des “Caresses”, si bien sonnant, si vécu, si vibrant, est le miroir ardent où se mire la vie passionnelle des artistes, des poètes, des lettrés de ce temps-ci. N’ayons pas de fausse pudeur ; osons l’avouer : les autres poètes, les Coppée, les Soulary, les Parnassiens en bloc, les impressionnistes, les impassibles n’ont pas d’autre idéal, avoué ou inavoué, que la beauté charnelle, que l’invincible alliance de la possession de la femme. Les uns la chantent sur le flageolet, les autres sur le violoncelle, d’autres sur le piano de Chopin, ceux-là sur la flûte mystique ; M. J. Richepin la magnifie à grand orchestre, avec toutes les voix, tous les cris, tous les spasmes, toutes les tempêtes du désir et de la passion. La symphonie renferme les modulations infinies de l’inassouvi moderne. La chair y soupire comme un écolier, y miaule comme une panthère, y rugit comme un lion ; elle pétrarquise, elle ronsardise, elle est macabre comme un rêve de Goya, elle pleure comme Henri Heine ; la vie moderne lui prête ses affinités, ses perversités, son prurit apaisé ; et lui, le poète, le penseur, l’observateur s’abstrayant du patient, déverse cette vivace expansion dans une langue admirable de nombre, de couleur et d'harmonie.</p>
+          <p style="txt_Normal">Tout n'est pas également vécu, également senti, dans ce poème de la femme. Il y a des fleurs artificielles, un lyrisme parfois un peu sec, une tension de fond et de forme fatigante à la longue ; on y râle, on s'y crispe, on y écume plus que de raison ; on y travaille un peu pour la galerie ; c’est là le défaut de ce tempérament excessif : l'excès de l’excès, l’outrance de l’outrance. Mais en revanche, quel exquis et délicieux grapillage dans le jardin d’amour ! quelle imagination subtile et voyante ! quelle originalité personnelle et volontaire !</p>
+          <p style="txt_Normal">Le côté saignant de cet amour dévoré d’épices, est particulièrement navrant, car il fait toujours souffrir quand on aime la femme, soit par les sens, par le cœur, par l’âme ou par le rêve, et quel que soit l’idéal qu’elle évoque en nous. Ce chant douloureux des “Caresses" est d’une désolante angoisse ; il pleure et crie comme cet inconsolable vent des nuits qu'a chanté Maurice Bouchor. Les pièces : "Sous son joug", “les Somnambules”, “le Dompteur”, “les Crucifiés”, “Sombres plaisirs”, jettent dans l’abîme psychologique de la passion une profondeur de sonde, une acuité de pénétration, qui mettent le poète hors de pair dans l’étude d'un domaine que la critique moderne semblait avoir épuisé.</p>
+          <p style="txt_Normal">Chose étrange ! cet amour très matériel, très matérialiste, ne respire aucun pessimisme/ L’amoureux, si martyrisé qu’il ait été, bénit le souvenir de l’idole ; il garde le culte des jours heureux. Le mâle désensorcelé sort de son enchantement sans haine, sans colère ; il se reprend tout entier, conservant une pitié attendrie pour celle qui a été sa joie et son tourment. J’aime cette bonté, qui indique une âme bien trempée.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">On trouvera dans les “Caresses” toute la gamme chromatique des adorations, des ferveurs, des galanteries musquées, ambrées, pralinées, qu’une imagination si essentiellement moderne puisse égrener en l’honneur de la femme aimée. La poésie met à contribution l'art, la nature et la vie. Sa luxure insatiable, inquiète, toujours en éveil, prend aux fleurs, au bois, au ciel, aux pierres précieuses, aux fièvres des sens, un vocabulaire resplendissant de tons, de lumière et de couleurs. C'est un idéal tout de sensation, de verve et d’étonnements ; le sentiment, le cri du cœur, ne s'y montre que dans la désespérance, état extrême où la douleur appareille et vivifie toutes les amours.</p>
+          <p style="txt_Normal">On voudrait une détente, un repos, pour l’âme et pour le rêve ; un sourire trempé de larmes, un peu de clair-obscur, de fraîcheur, de silence ; le trop cru de la lumière, les tons violents, l'exacerbation vous aveuglent; il y a pléthore de sensations. Cependant la folie passionnelle de notre temps y vibre avec un accent qui sonne et déraisonne juste ; c’est l’obsession de la chair.</p>
+          <p style="txt_Normal">Qui d’entre nous la pourra nier ? Si nous n’en sommes tous morts, tous nous avons été frappés.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Nous arrivons à l’œuvre tapageuse et robuste, dont le titre a suffi pour créer à M. Jean Richepin une célébrité détestée parmi le public immense qui ne la lira jamais, mais dont le fond, quelque discutable, quelque antipathique qu’il puisse être, a été traité avec une maîtrise telle, qu’elle a forcé l’attention et l’admiration du monde des lettres.</p>
+          <p style="txt_Normal">Le livre des “Blasphèmes” (1) est une immense et colossale révolte contre l’infini. Cette révolte a sans doute été sourdement longuement préparée depuis des siècles. Prométhée a le premier tenté d’arracher aux cieux leur secret. Après lui, bien des poètes, bien des philosophes, ont essayé d’expliquer ou de nier l’absolu. Ce concept qui plane sur le passé, sur le présent et sur l’avenir de l’humanité, on l’a tourné, retourné, torturé de toutes les façons, avec une inépuisable fécondité d’invention : polythéisme, théisme, panthéisme, spiritualisme, matérialisme, métaphysique, il a passé par tous les avatars, par toutes les phases que l’esprit et la conscience des penseurs ont pu ériger en dogme selon le temps, le lieu et le moment. Les hommes l’ont tour à tour béni et maudit. C’est lui qui domine l’histoire, celle des nations en général, celle de l’homme en particulier. Qu’on le veuille ou non, c’est cet inconnu terrible ou consolateur qui nous mène, c’est par lui que nous agissons, c’est à lui que vont nos actes et nos pensées. Si effacé que soit son prestige à cette heure, ne croyez pas qu’il s’éteigne ; il ne s’éteindra qu’avec nous ; il fait partie intégrante de nous-même ; sa destinée est la nôtre.</p>
+          <p style="txt_Normal">C’est à cet idéal, cause et but d’hécatombes, de sacrifices, de massacres, de tueries, de crimes et de charniers innombrables, que M. Jean Richepin a voué une haine de fauve.</p>
+          <p style="txt_Normal">A d’autres, l’hypocrisie fiéleuse des lamentations, des désespérances, des prières angoisseuses. A d’autres, le dilettantisme des fines parodies, des traits spirituels, des scepticismes discrets. A d’autres, le siège en règle, infinitésimal, interminable, de la science. Assez de plaintes, assez de prières, assez de déguisements honteux ! lui, entend combattre l’idéal, corps à corps, l’étreindre dans ses bras d’acier, le jeter étouffé sur l’arène. Ce n’est plus la lutte de Jacob avec l’ange, c’est la lutte de l’homme, du réfractaire, du paria, du gueux de la “Chanson des gueux”, contre Dieu, contre tous les dieux, contre tout ce qui cache l’idée de Dieu.</p>
+          <p style="txt_Normal">La révolution, qui a mangé du roi et des princes, veut manger aussi de Dieu et des anges. Chose étrange ! c’est un poète qui lâche ses strophes haletantes, comme une meute de dogues, à la curée des Dieux ! – O poète des gueux, o poète démolisseur des cieux ! que donnerez-vous en place à l’âme humaine ? – Le poète impassible nous répond : Rien, sinon la matière ; pas plus de lois que de Dieux ! Rien que la matière et le hasard. – voilà brutalement, nettement, l’alpha et l’oméga du livre des “Blasphèmes”.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Jamais, avant lui, le matérialisme ou plutôt le nihilisme philosophique ne s’était affirmé d’une si audacieuse et stupéfiante façon.</p>
+          <p style="txt_Normal">Non seulement en vers, mais en prose, on y mettait des formes. On couvrait la hardiesse des déductions et des conclusions sous la correction du style académique ; la rigueur des doctrines expérimentales se masquait sous le vernis scientifique ; les poètes sceptiques enguirlandaient leurs aveux de soupirs et les fleurissaient de regrets. Au surplus, on estimait que le thème était en lui absolument impropre à échauffer, à allumer l'imagination d’un poète ; ce n’vêlait pas un sujet poétique il ne pouvait y avoir de grande, large et puissante poésie, de sources vives, que sur les hauts sommets spiritualistes.</p>
+          <p style="txt_Normal">Le matérialisme était réservé aux savants, aux philosophes ; c'était un domaine maudit où rien d’éthéré, de lumineux, de musical, d'ascensionnel, ne pouvait jaillir, s'envoler d'un bond, à larges ailes, dans le bleu firmament de la pensée. On se trompait. On peut s’apercevoir maintenant, et nous l'avons dit au commencement de cette étude, que la poésie est en tout, parce qu'elle est surtout en nous ; qu’il suffît seulement de la voir et de la cueillir. Là on nous ne la voyons pas, là où nous l’ignorons, le poète, la voyant, l’élu, la voit, la contemple et l’emporte avec lui. Elle était là, marinant dans le ruisseau avec ce voyou qui ricane; sous ce buisson, dans ce fossé où vibrait en plein midi un chaud mystère d'amour ; dans ce refrain de la rue qui monte à nos fenêtres ; elle était là, dans notre sang, dans nos veines, dans nos nerfs, assoiffée de mordante luxure, là dans l’alcôve où nous enténébrions nos joies : là, dans ce cœur de l’adorée par qui nous avons souffert; elle était là, dans cette doctrine scandaleuse, là dans ce matérialisme abject dont nous avions peur, là dans cette haine canaille de l'absolu.</p>
+          <p style="txt_Normal">Vous ne l'avez pas vue, personne n'y a pris garde. Le poète Fa regardée, lui, et, dans ce tas de choses viles, grossières ou épouvantables, il a donné à la langue un accent, une empreinte, une sève nouvelle : il a doté son pays d'une poésie âpre, métallique et chaude, d’un rythme d’acier, d’une envergure étonnante ; il a endigué la sève révolutionnaire du siècle dans un moule d’airain.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

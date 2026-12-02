@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1887</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1887-09-01</term>
+          <term type="title">Chronique des livres – Les Gueux de Marque, par Léon Cladel</term>
+          <term type="author">Pierre Andrey</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Les Chroniques</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pierre Andrey, « Chronique des livres – <hi style="typo_Italique" rend="italic">Les Gueux de Marque</hi>, par Léon Cladel », <hi style="typo_Italique" rend="italic">Les Chroniques</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> septembre 1887, p. 354-356.</head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Ainsi, nul ne contestera à M. Cladel son titre de poète, et nul pourtant n’avancera que ses personnages ne soient pas absolument vrais et croqués sur le vif. D’ailleurs, écoutez la légende que l’on me raconta naguère et {355} dont je ne vous garantis pas l’authenticité. Un jour, les Gueux qui s’en vont pieds nus le long des grandes routes ou qui battent mélancoliquement le pavé des villes, les bohèmes, les truands, les funambules, les noctambules tous les hôtes de nos modernes Cours des Miracles, se plaignirent au Ciel de l’indifférence des poètes et des romanciers à leur égard. De temps à autre, quelque rieur attardé, quelque vague nouvelliste à bout d'inspiration, consentait à dessiner en passant des silhouettes qui n’avaient que la prétention de leur ressembler. On parlait d'eux sans les connaître, ou si on les connaissait, on n’osait plus en parler, de peur d’effaroucher le public qui n’aime que les héros de vieille souche et de descendances illustres. Les Gueux impatients menaçaient de révolutionner l'art et d’égorger ni plus ni moins les bourgeois de Balzac, les nobles de Feuillet et les sympathiques criminels de Montépin. Le Ciel par extraordinaire écouta leur requête « Vous voulez un poète, leur dit-il : eh bien ! vous l’aurez frais émoulu de l’Ecole normale supérieure. Il sera trapu comme vous : il boira dans vos verres, il hantera vos cabarets, il apprendra votre argot, et, ce qui ne gâte rien, il saura son Rabelais par cœur. Que Richepin soit ! » Et Richepin fut. « Vous voulez un romancier, continua le Ciel. Je vous l'enverrai du Midi, de ce bon Midi que j’emplis de lumière. Je le choisirai fort entre tous les enfants du soleil. Il partagera vos souffrances, il vous suivra dans vos luttes héroïques et dans vos dévouements obscurs. Il parlera votre langue riche et sonore, et qui vous connaîtra par lui vous aimera. » Et Cladel prit immédiatement le rapide de Paris. Les Gueux s’en allèrent contents. Mais voilà : le poète et le romancier qu’ils avaient demandés au Ciel et que le Ciel leur avait donnés, ils ne les lurent pas, et il n’y eut que les délicats, les amis des belles lettres, qui les goûtèrent et firent d’eux leur régal.</p>
+          <p style="txt_Normal">Certes le nouveau volume de Cladel, <hi style="typo_Italique" rend="italic">Gueux de Marque</hi>, édité chez Alphonse Piaget, est en tout point digne de l’auteur des <hi style="typo_Italique" rend="italic">Va-nu-pieds</hi>. Des cinq nouvelles qu’il renferme, nous en signalerons au moins une, la Veuve Jayfaim, cruelle étude de l’avidité paysanne, qui comptera parmi les plus intéressantes qu’il ait publiées. Nous y relevons aussi, dans la nouvelle intitulée Dux, des souvenirs personnels sur Baudelaire dont l'humeur satanique, bien qu’exagérée à plaisir, est vigoureusement mise en relief. Cladel possède un remarquable talent de peintre. Ses portraits se détachent avec une netteté de couleurs et un pittoresque qui en font une galerie à part, fermée aux autres écrivains. Ils portent tous la griffe du maître et tous attestent 1’œil d’un voyant. On peut juger que son style est trop travaillé, d’un effort parfois pénible, d’une recherche souvent prétentieuse dans sa feinte brutalité ; on peut se fatiguer à la longue de ses archaïsmes, de ses bizarreries emphatiques, de l’enchevêtrement voulu de ses périodes ; mais {356} on est toujours forcé de reconnaître que l’on a affaire à un artiste épris de son art, à un styliste puissant, quelquefois tourmenté, jamais plat. De qui procède-t-il ? L’influence d’Hugo est visible chez lui, sans devenir choquante. Celle de Beaudelaire s’accuse davantage : mais son style offre une saveur particulière. Une sève abondante y circule et ses phrases ressemblent à des bourgeons que l’âpre soleil de Midi fait éclater. Beaudelaire, enfermé dans son dilettantisme, y avait pris une raideur concise, une sorte de sécheresse britannique. Cladel, au contraire, a l’âme expansive, la parole chaude, le geste méridional. Son originalité lui vient de sa terre natale, et peut être aussi de son élude de notre vieille langue française. Il a dû lire, le crayon en main, nos anciens auteurs du quinzième et du seizième siècles. Il n’y aurait rien d’étonnant à ce qu’il eût travaillé son Villon, son Monlluc et son Rabelais. N’eût-il fait que les parcourir, il n’en reste pas moins acquis que sa façon d’écrire les rappelle de loin et révèle çà et là des soucis d’érudit qui voudrait enrichir son vocabulaire des richesses antiques.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1886-01-25</term>
+        <term type="title">Hommes et choses – La Mer</term>
+        <term type="author">Georges Lefèvre</term>
+        <term type="publisher">Le Radical</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Lefèvre, « Hommes et choses – La Mer », <hi style="typo_Italique" rend="italic">Le Radical</hi>, 25 janvier 1886, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Il y a longtemps, bien longtemps déjà, que l'ami Richepin rêvait ce volume éclos d'hier. Quand Maurice Bouchor écrivait les <hi style="typo_Italique" rend="italic">Poèmes de l’Amour et de la Mer</hi>, dans l'hospitalier Buen-Retiro qui dominait la jolie ville de Saint-Pierre-Port à Guernesey, Richepin avait déjà conçu le plan de ce volume nouveau, consacré tout entier à la gloire et au triomphe de la Mer.</p>
+          <p style="txt_Normal">C'était vraiment une vie cénobitique que celle qui était menée, au Buen-Retiro de Guernesey, et les paresseux n'y étaient point à la fête. D'abord le cours d'anglais, professé magistralement par Félix Bouchor, où l'on proposait à la perspicacité des élèves la traduction de phrases dans le genre de celle-ci :</p>
+          <p style="txt_Normal">— Va dire à ma tante que le boulanger a mis son chapeau dans la salade et qu'on a porté sa pipe chez le pharmacien pour qu'il lui remette une semelle !</p>
+          <p style="txt_Normal">Quand les élèves du cours — des peintres, pour la plupart, avec leurs accessoires — avaient convenablement traduit une douzaine de phrases comme celle-ci, on les autorisait à aller rôder autour d'une fabrique de confitures, fort agréablement habitée.</p>
+          <p style="txt_Normal">Mais les piocheurs, les vrais, Richepin et Maurice Bouchor, dédaignaient à la fois les promenades et la fabrique de confitures. Dès l'aube, ils s'attablaient devant l'établi aux rimes, et c'est là qu'ont été composés presque entièrement les <hi style="typo_Italique" rend="italic">Caresses</hi> et les <hi style="typo_Italique" rend="italic">Poèmes de l'Amour et de la Mer</hi>. C'est là aussi, comme je le disais en commençant, que Richepin a conçu l'idée première de <hi style="typo_Italique" rend="italic">la Mer.</hi></p>
+          <p style="txt_Normal">Et, de fait, on ne pouvait mieux observer la grande capricieuse que du haut de ce promontoire d'où l'on découvrait, semées dans les bornes de l'horizon illimité, tous les groupes d'îles de la Manche, Jersey, Serk, Herm, Jethou, et au nord la tache brune d'Aurigny et en face la tache blanchâtre des falaises françaises.</p>
+          <p style="txt_Normal">Mais la Mer emplissait les yeux, avec l'obsédante ténacité des choses énormes ; ses vagues vertes et bleues, crêtées d'écume blanche, roulaient incessamment vers les roches, dans un va-et-vient perpétuel que le sourire du plein soleil ne parvenait même pas à calmer.</p>
+          <p style="txt_Normal">Jamais elle ne prenait, dans ce site sauvage, l'allure somnolente et apaisée que lui donnent les larges plages de sable jaune sur lesquelles elle se déroule en murmurant faiblement. Il semblait qu'elle eût une tâche à remplir, celle de démolir ces assises de granit dont elle recommençait, depuis des siècles, l'impossible escalade.</p>
+          <p style="txt_Normal">Aussi les flots calmes apparaissent-ils rarement dans La Mer. C'est plutôt le cri lamentable des vagues perpétuellement agitées que le clapotis berceur de la mer tranquille, à peine caressée par les brises des chaudes journées de juillet. Quand Richepin a voulu égayer la sombre tristesse de l'Océan, il a esquissé plus volontiers quelque figure souriante de mathurin, quelque pêcheur normand ou guernesiais, quelque long-courrier hâlé par les rafales du large, mais bon enfant, conteur de gaudrioles et franc comme l'or.</p>
+          <p style="txt_Normal">Les peintres, eux, ne travaillaient pas sur place. Ils partaient pour de longues excursions, à la recherche d'un coin de rochers, d'un bout de grève, d'une anse déserte qui pût leur fournir un sujet d'étude.</p>
+          <p style="txt_Normal">La campagne guernesiaise se couvrait de moissons blondes, les fougères roses, fleurissaient sur les falaises, les chemins d'amour ouvraient devant eux leurs allées ombreuses, d'une obscurité à la fois si opaque et si mystérieuse après la pleine lumière des champs.</p>
+          <p style="txt_Normal">Les peintres bûchaient là les <hi style="typo_Italique" rend="italic">plein air</hi> avec une sorte de fièvre, mais la mer ne les lâchait pas pour cela ; et comme, du sommet du plateau, ils ne pouvaient distinguer les roches couvertes d'écume qui rugissaient au-dessous d'eux, l'éloignement semblait apaiser les colères de l'Océan et faire à leurs paysages un fond d'un immuable bleu, jamais troublé.</p>
+          <p style="txt_Normal">Voilà déjà pas mal d'années que s'est dissoute la joyeuse et pourtant studieuse colonie du Buen-Retiro de Saint-Pierre-de-Port. Voilà longtemps que les <hi style="typo_Italique" rend="italic">confiturières</hi> n'ont aperçu, à leur sortie de l'usine, ces visages trop expressifs de parisiens, dont les yeux les contemplaient avec plus d'avidité peut-être que de respect. Voilà longtemps que les bons Guernesiais n'ont point vu descendre vers le port, quand sonnaient six heures, peintres et poètes réunis dans une soif commune de l'apéritif.</p>
+          <p style="txt_Normal">Qui sait si, maintenant, l'exquise retraite n'est point la proie de quelque rigide clergyman anglais ou de quelque négociant retiré qui y abrite à la fois sa fortune et son dédain de la poésie et de la peintre.</p>
+          <p style="txt_Normal">Si cela est, j'ose espérer qu'il aura fait disparaître sous un épais badigeon les improvisations, vers ou dessins, qui couvraient les murailles. On n'aurait pas pu promener impunément des jeunes filles dans le Buen-Retiro, car les croquis auraient eu vite fait de lui expliquer ce que les vers et les citations auraient pu garder de mystérieux pour elles.</p>
+          <p style="txt_Normal">En écrivant <hi style="typo_Italique" rend="italic">La Mer</hi>, Richepin se serait certainement rappelé cet épisode de notre jeunesse à tous deux. Il aura revu le gai cottage, les amas de rochers noirs avec leurs architectures fantastiques, les moissons qui couvraient la campagne, les fougères roses qui fleurissaient sur les falaises, les petites ouvrières de la confiturerie, toute cette charmante existence de méditation, de travail et de gaîté folle.</p>
+          <p style="txt_Normal">Et, certainement, il aura encore entendu la voix du maître, dictant à ses élèves du cours d'anglais.</p>
+          <p style="txt_Normal">— Le diplomate a refusé de vendre son melon au notaire, parce que la serrure fonctionnait mal et que les vers étaient pauvrement rimés</p>
+          <p style="txt_Normal">
+            <hi style="typo_SC" rend="small-caps">Georges Lefevre</hi>
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

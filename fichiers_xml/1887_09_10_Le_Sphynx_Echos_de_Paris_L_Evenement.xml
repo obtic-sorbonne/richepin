@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1887</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1887-09-10</term>
+        <term type="title">Echos de Paris</term>
+        <term type="author">Le Sphynx</term>
+        <term type="publisher">L’Événement</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Le Sphynx, « Echos de Paris » <hi style="typo_Italique" rend="italic">L’Événement</hi>, 10 septembre 1887, p. 1.</head>
+          <p style="txt_Normal">Ceci est une indiscrétion, mais aussi une primeur ! Jean Richepin les a improvisés tout fraîchement, à Marseille, sur le carnet de Mme Clémence Couve, une femme du monde et une lettrée charmante dont l’<hi style="typo_Italique" rend="italic">Evénement </hi>a annoncé les remarquables débuts :</p>
+          <p style="txt_Normal">LES DEUX MÉNÉTRIERS</p>
+          <quote rend="quotation" style="txt_Citation">Sur de noirs chevaux sans mors</quote>
+          <quote rend="quotation" style="txt_Citation">Sans selle et sans étriers,</quote>
+          <quote rend="quotation" style="txt_Citation">Par le royaume des morts</quote>
+          <quote rend="quotation" style="txt_Citation">Vont deux blancs ménétriers.</quote>
+          <quote rend="quotation" style="txt_Citation">Ils vont un galop d’enfer,</quote>
+          <quote rend="quotation" style="txt_Citation">Tout en raclant leurs crincrins</quote>
+          <quote rend="quotation" style="txt_Citation">Avec des archets de fer</quote>
+          <quote rend="quotation" style="txt_Citation">Ayant des cheveux pour crins.</quote>
+          <quote rend="quotation" style="txt_Citation">Au fracas des durs sabots,</quote>
+          <quote rend="quotation" style="txt_Citation">Au rire des violons,</quote>
+          <quote rend="quotation" style="txt_Citation">Les morts sortent des tombeaux </quote>
+          <quote rend="quotation" style="txt_Citation">Hop ! Dansons ! Cabriolons !</quote>
+          <quote rend="quotation" style="txt_Citation">Et les trépassés, joyeux,</quote>
+          <quote rend="quotation" style="txt_Citation">Suivent par bonds essoufflant</quote>
+          <quote rend="quotation" style="txt_Citation">Avec une flamme aux yeux,</quote>
+          <quote rend="quotation" style="txt_Citation">Rouge dans leurs crânes blancs.</quote>
+          <quote rend="quotation" style="txt_Citation">Soudain les chevaux sans mors,</quote>
+          <quote rend="quotation" style="txt_Citation">Sans selle et sans étriers,</quote>
+          <quote rend="quotation" style="txt_Citation">Font halte et voici qu’aux morts</quote>
+          <quote rend="quotation" style="txt_Citation">Parlent les ménétriers.</quote>
+          <quote rend="quotation" style="txt_Citation">Le premier dit d’une voix</quote>
+          <quote rend="quotation" style="txt_Citation">Sonnant comme un tympanon :</quote>
+          <quote rend="quotation" style="txt_Citation">« Voulez-vous vivre deux fois ?</quote>
+          <quote rend="quotation" style="txt_Citation">Venez ! la Vie est mon nom. »</quote>
+          <quote rend="quotation" style="txt_Citation">Et tous, même les plus gueux,</quote>
+          <quote rend="quotation" style="txt_Citation">Qui de rien n’avaient joui,</quote>
+          <quote rend="quotation" style="txt_Citation">Tous, dans un élan fougueux,</quote>
+          <quote rend="quotation" style="txt_Citation">Les morts ont répondu : « Oui ! »</quote>
+          <quote rend="quotation" style="txt_Citation">Alors l’autre, d’une voix</quote>
+          <quote rend="quotation" style="txt_Citation">Qui soupirait comme un cor,</quote>
+          <quote rend="quotation" style="txt_Citation">Leur dit : « Pour vivre deux fois</quote>
+          <quote rend="quotation" style="txt_Citation">Il vous faut aimer encore.</quote>
+          <quote rend="quotation" style="txt_Citation">« Aimez donc ! Enlacez-vous ;</quote>
+          <quote rend="quotation" style="txt_Citation">Venez, l’Amour est mon nom. »</quote>
+          <quote rend="quotation" style="txt_Citation">Mais tous, même les plus fous,</quote>
+          <quote rend="quotation" style="txt_Citation">Les morts ont répondu : « Non ! »</quote>
+          <quote rend="quotation" style="txt_Citation">Tous, de leurs doigts décharnés,</quote>
+          <quote rend="quotation" style="txt_Citation">Montrant leurs cœurs en lambeaux,</quote>
+          <quote rend="quotation" style="txt_Citation">Avec des cris de damnés,</quote>
+          <quote rend="quotation" style="txt_Citation">Sont rentrés dans leurs tombeaux.</quote>
+          <quote rend="quotation" style="txt_Citation">Et les blancs ménétriers</quote>
+          <quote rend="quotation" style="txt_Citation">Sur leurs noirs chevaux sans mors,</quote>
+          <quote rend="quotation" style="txt_Citation">Sans selle et sans étriers,</quote>
+          <quote rend="quotation" style="txt_Citation">Ont laissé dormir les morts.</quote>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

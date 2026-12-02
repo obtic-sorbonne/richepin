@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1886-11-15</term>
+        <term type="title">A propos de Braves Gens</term>
+        <term type="author">Alfred Vallette</term>
+        <term type="publisher">Le Scapin</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Alfred Vallette, « A propos de <hi style="typo_Italique" rend="italic">Braves Gens</hi> », <hi style="typo_Italique" rend="italic">Le Scapin</hi>, 15 novembre 1886, p. 145-150.</head>
+          <p style="txt_Normal">Pendant que la plupart des artistes, à leur début, se montrent timides, incertains, tâtonnants, médiocres sinon tout à fait mauvais, puis graduellement sortent des ténèbres, ascendent, sans reculer jamais ni s’arrêter, vers la lumière, arrivent au <hi style="typo_Italique" rend="italic">suffisant</hi> à force de chercher le <hi style="typo_Italique" rend="italic">bien</hi>, trouvent le <hi style="typo_Italique" rend="italic">bien </hi>en voulant le <hi style="typo_Italique" rend="italic">mieux</hi>, et enfin, après une genèse longue, pénible, atteignant la plus haute altitude que leur permettent leurs moyens, – d’autres, dont la première œuvre éclata, lumineuse, puissante, peine de promesses, suivent une marche tout opposée, et vers la quarantaine, au lieu de la {146} création géniale qu’on attendait de leur maturité, produisent des choses bâtardes, fausses, où le métier l’emporte de beaucoup sur l’art : tel l’auteur de <hi style="typo_Italique" rend="italic">Braves Gens.</hi></p>
+          <p style="txt_Normal">Sans doute les lauriers de… Miltiade troublaient le sommeil de M. Jean Richepin, et, en normalien philosophe et habitué au raisonnement, il s’est dit : « Pour qui écrit-on, en somme ? Pour le public ! Or, le public et le grand art sont à jamais brouillés, ou plutôt ne feront de la vie connaissance. Si Flaubert n’avait donné « que » <hi style="typo_Italique" rend="italic">Salambô</hi> et la <hi style="typo_Italique" rend="italic">Tentation</hi>, ses livres ne seraient pas plus achetés que ceux de Villiers de L’Isle-Adam. Tout Barbey d’Aurevilly ne vaut pas, en librairie, le <hi style="typo_Italique" rend="italic">Maître de Forges</hi>. Et si les Goncourt ne s’étaient permis que des <hi style="typo_Italique" rend="italic">Chérie</hi> et des <hi style="typo_Italique" rend="italic">Madame Gervaisais</hi>, c’était pour leur éditeur la faillite, infailliblement… Le public lit pour s’amuser, le public <hi style="typo_Italique" rend="italic">ne sait pas lire</hi>. Il a dans un coin de sa cervelle des types tout faits de toutes sortes de personnages, des tableaux tout peints de toutes sortes de paysages : j’invente un boursier, une cocotte, un bourgeois, un directeur de théâtre, un Anglais, un rond-de-cuir : le public ne voit ni ne sent ce que j’ai voulu, mais bien, par analogie, tel boursier de sa connaissance, telle cocotte rencontrée à l’Eden-Théâtre, tel bourgeois de comédie de Labiche, portant sous ses bras la langouste et le melon traditionnels, tel Anglais de café concert, vêtu d’étoffe à grands carreaux ; je dépeins la Méditerranée, mais comme mon lecteur n’a vu la mer qu’à Trouville, il voit la Manche…</p>
+          <p style="txt_Normal">Donc, peu importent au public les psychologies et les milieux. Ce qu’il veut, c’est l’<hi style="typo_Italique" rend="italic">intrigue</hi> <hi style="typo_Italique" rend="italic">!</hi>... A quoi bon créer, alors ?... »</p>
+          <p style="txt_Normal">Ayant ainsi ratiociné, M. Richepin tailla sa plume, {147} lentement, en cherchant les <hi style="typo_Italique" rend="italic">effets</hi> du chapitre qu’il allait écrire, le premier d’un gros livre. Mais il fut distrait par une voix douce, suppliante, une voix désolée qui disait : « Que te soucies-tu du public, à l’heure où tu deviens dieu ? Que te fait d’être lu à quarante-mille exemplaires ou à cinq mille ?... L’or ? Qu’est-ce que l’or ? Plus tard, à l’heure de l’inévitable repentir, tout l’or de la terre n’empêchera point la chose faite d’être faite… Tu as le don, tu as la puissance : va donc ton chemin sans attendre rien du grand troupeau. Rapidement la foule court à la mort obscure : quiconque la suit meurt avec elle. »</p>
+          <p style="txt_Normal">Un moment, M. Richepin resta songeur. Il hésitait. Il y avait bataille en lui… Soudain, dans un lointain orangé d’une clarté rouge d’or d’aurore, il eut la vision de… Miltiade accroupi sur un monceau d’or, vêtu, comme un roi d’orient, d’ornements magnifiques. Or, environné de pyramides de livres aux couvertures bouton d’or, il distribuait, contre de l’or, avec un sourire d’orgueil, ses tomes à toute une foule se ruant, pour l’aborder, dans un immense effort. Lors, M. Richepin eut un geste résolu, et, en l’instant même où la voix s’étouffait en un gémissement long, il se mit à l’œuvre, impétueusement. Lorsqu’il releva son front couvert de sueur et jeta loin de lui sa plume fatiguée, il avait perpétré <hi style="typo_SC" rend="small-caps">braves gens.</hi></p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Mon Dieu ! ce roman, je le sais bien, n’a qu’un tort : celui d’être signé :  Richepin. Pour beaucoup de noms que je ne veux pas dire, il serait parfaitement honorable. C’est un roman bien fait : toutes ses parties {148} tendent à son but ; l’intrigue, suffisamment corsée, est attachante ; pendant les deux tiers du volume, il y a, dans la vie d’un « héros », un mystère ; des personnages sympathiques agissent à côté de fieffés coquins ; les dévouements sublimes croisent les actions basses et viles ; enfin, la <hi style="typo_Italique" rend="italic">vertu est récompensée</hi>, sinon le crime puni. </p>
+          <p style="txt_Normal">Et ce livre, certes, ainsi charpenté, est l’œuvre d’un qui sait son métier, qui le sait bien, qui le sait trop. Cependant, par place, comme pour nous montrer-et nous faire regretter- ce qu’aurait pu être BRAVES GENS sans la vision de… Miltiade, M. Jean Richepin a semé quelques sensations d’art. Certaines pages même (la scène des Zig-Zags par exemple), égalent ce que l’auteur a fait de mieux jadis. Mais qu’ils détonnent étrangement, ces beaux passages, dans le fatras des gros coups de théâtre amenés, des conversations de roman-feuilleton, des personnages de convention, des sentiments de convention, des psychologies de convention ! Pour peu qu’on ait le respect des œuvres sincères, on éprouve, devant ce méli-mélo d’art et de métier, de vie vivante et de vie théâtrale, le dépit, le serrement de cœur, la tristesse qu’on ressentirait à voir un Puvis de Chavannes ou un Gustave Moreau brosser des décors pour gagner son pain, un Falguère sculpter des mascarons et des feuilles d’acanthe sur une maison en construction.</p>
+          <p style="txt_Normal">Deux personnages de <hi style="typo_SC" rend="small-caps">Braves Gens</hi> seraient bien, originaux même, si l’auteur l’avait voulu : Yves, le timide poète, le chansonnier populaire, le si peu ambitieux qu’il en vient à ne plus même signer ses chansons – en lesquelles il a foi, pourtant ; et Tombre, le mime, l’alcoolique, qui ne se sent vraiment en {149} possession de son art que lorsqu’il a bu, et qui, mourrant d’avoir trop bu, meurt en somme pour avoir trop aimé son art. Oui, ces deux types, si l’on s’était donné la peine de leur souffler la vie, fussent demeurés, comme certains bonshommes de Balzac ! Mais voilà : pour les faire vivre, il eût fallu retrancher telle scène à effet, telle combinaison dramatique empoignante, tel morceaux de gros pathétique qui tirera des larmes aux âmes simples. Le roman, à coup sûr, eût été bien moins <hi style="typo_Italique" rend="italic">intéressant</hi> ; mais combien plus <hi style="typo_Italique" rend="italic">vivant</hi> ! Au lieu de cela, Yves et Tombre sont des pantins raisonneurs, des dévideurs de tirades logiques, des cabotins qui récitent une leçon apprise par cœur.</p>
+          <p style="txt_Normal">Puis le personnage de Tombre – Tombre l’artiste, non l’alcoolique – n’est pas absolument neuf. Ce mime à l’art « initial, algébrique, suggestif », rappelle assez le Pierrot « névrosé, tragique, fantômal » d’une pantomime qui date de 1881, et a pour titre <hi style="typo_SC" rend="small-caps">Pierrot assassin de sa femme</hi>. M. Paul Marguerite, qui composa et joua lui-même, <hi style="typo_Italique" rend="italic">pour de vrai</hi>, cette pantomime autrefois, en fait donner dans <hi style="typo_Italique" rend="italic">Tous quatre</hi>, son avant-dernier roman, une représentation par Paul Violas. Loin de moi la pensée que M. Richepin s’est inspiré du tout jeune auteur qu’était M. Paul Margueritte en 1881, ou de Rivière, ou de Willette. Je constate seulement que Tombre, qui a la malchance de faire songer à Paul Violas, n’est pas la première apparition dans notre littérature du mime tragique.</p>
+          <p style="txt_Normal">Mais ceci n’a que peu d’importance. Tout appartient à tous. La grande affaire, en art, c’est de créer, d’animer. Or, dans le livre qui nous occupe, certains personnages ne vivent que de <hi style="typo_Italique" rend="italic">temps en temps</hi>, comme Yves, Tombre, Georgette, Madeline, d’autres ne vivent {150} jamais, comme Grimblot, ce Cassandre, la mère et le grand-père de Madeline (l’homme à la vie mystérieuse), et l’enfant de Georgette.</p>
+          <p style="txt_Normal">Ah ! si M. Richepin avait voulu !... Mais qui nous le rendra, le puissant artiste dont Zola disait « M. Richepin ose trop », Celui de la <hi style="typo_" rend=" small-caps italic">Chanson des Gueux</hi> et de la G<hi style="typo_SC" rend="small-caps">lu</hi>, enfin, celui que nous aimons.</p>
+          <p style="txt_Normal">Alfred Vallette</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

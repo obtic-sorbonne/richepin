@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1887</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1887-08-15</term>
+        <term type="title">Les Livres</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Matin</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Les Livres », <hi style="typo_Italique" rend="italic">Le Matin</hi>, 15 août 1887, p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Nous sommes au calme le plus complet ; nous traversons ce qu’on peut appeler les vacances de la librairie. Cependant nous devons signaler quelques volumes qui bravent la chaleur. C’est d’abord :</p>
+          <p style="txt_Normal">« Versiculets » -Alfred Poussin (dentu).</p>
+          <p style="txt_Normal">Dans la préface qu’il consacre à ce tout petit volume de vers, tiré par Dentu à un nombre restreint d’exemplaires, Jean Richepin raconte qu’un soir il vit arriver, au café Tabourey, un gaillard d’allures provinciales, fort et vigoureux, âgé d’une trentaine d’années, qui avait traversé jadis Paris en qualité de rapin, qui était rentré en Normandie où il s’était refait paysan, et qui revenait pris de la nostalgie de Paris, apportant une élégie et un petit héritage. Il récita l’élégie <hi style="typo_Italique" rend="italic">La Jument morte</hi>, et mangea l’héritage dans les brasseries avec quelques poètes chevelus ; puis il disparut sans qu’on s’inquiétât de savoir ce qu’il était devenu, joueur d’orgue ou commis de librairie.</p>
+          <p style="txt_Normal">Il y avait un poète cependant dans ce garçon à qui Paris ne fit pas place et qui est retourné dans son village cuver ses déboires et ses rêves.</p>
+          <p style="txt_Normal">Pour s’en rendre compte, il n’y a qu’à parcourir ce petit volume. Voici la plus longue pièce, c’est la fameuse <hi style="typo_Italique" rend="italic">jument morte</hi>, qui est le sonner d’Arvers de Poussin, qui lui valut une mention de la Société Protectrice des Animaux et qui eût mérité certainement le même honneur de la Société Protectrice des Poètes, si cette société existait.</p>
+          <p style="txt_Normal" rend="ad_local_normal_gras">[La jument morte]</p>
+          <p style="txt_Normal">Citons encore dans une note plus incisive :</p>
+          <p style="txt_Normal" rend="ad_local_normal_gras">[Le vagabond]</p>
+          <p style="txt_Normal">« Richepin a voulu, dit-il, tendre la perche à ce découragé, en lui procurant le plaisir de voir ses vers imprimés. »</p>
+          <p style="txt_Normal">Nous collaborons volontiers à la bonne œuvre, en appelant sur lui l’attention du public qu’il mérite.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

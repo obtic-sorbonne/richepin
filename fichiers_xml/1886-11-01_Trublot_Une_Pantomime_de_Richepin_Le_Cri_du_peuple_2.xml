@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1886-11-01</term>
+          <term type="title">Une Pantomime de Richepin</term>
+          <term type="author">Trublot</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Cri du peuple</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Trublot, « Une Pantomime de Richepin », <hi style="typo_Italique" rend="italic">Le Cri du peuple</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> novembre 1886, p. 3.</head>
+          <p style="txt_Normal">Paraît qu’eul’ compagnon Richepin Jean a mis dans l’mille, hier, dans la boîte à Molière, par une façon d’ « pantomime » en trois actes, avec coups d’bâton, gifles, pifs écrasés dans les lourdes, coups d’pied « dans la lune », – où les personnages jaspinent soudain et en verses bien campés sur leurs pieds, et dans laquelle la bourgeoisie écoppe et, tout particulièrement l’notariat, pour l’quel, après les <hi style="typo_Italique" rend="italic">Corbeaux</hi>, après les <hi style="typo_Italique" rend="italic">Femmes savantes</hi>, <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> est d’nouveau un coup dur, bien dur.</p>
+          <p style="txt_Normal">V’là qu’est bah ! Mais, comm’ j’étais point à c’te p’tite fête, vu que personne ne m’avait fait l’honneur d’m’envoyer un train spécial, j’ne m’suis point dérangé du p’tit village où j’assiste présent’ment, d’une première loge, à la grrrande féérie d’l’automne sur l’théâtre d’la nature, mezigue va vous donner une idée – et des fragments – d’une autre pantomime, sans verses celle-ci, mais fort curieuse, l’<hi style="typo_Italique" rend="italic">Ame de Pierrot</hi>, également d’Richepin, qu’a pas encore été mise à la scène, mais qui s’trouv’ra tout au long, dans <hi style="typo_Italique" rend="italic">Braves Gens</hi>, l’prochain roman d’l’auteur d’<hi style="typo_Italique" rend="italic">Madame André</hi>.</p>
+          <p style="txt_Normal">Attention… Les trois coups !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

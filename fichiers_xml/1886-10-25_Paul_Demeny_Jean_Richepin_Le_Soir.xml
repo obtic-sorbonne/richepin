@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1886_7</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">25/10/1886</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Paul Demeny</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Soir</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Paul Demeny, « Jean Richepin », <hi style="typo_Italique" rend="italic">Le Soir</hi>, 25 octobre 1886, p. 1. </head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Quel chemin il a fait, le poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux </hi>depuis son mois de prison à Sainte-Pélagie pour outrage aux mœurs, à cause de quelques vers rabelaisiens, jusqu’à la journée d’après demain où, le front haut — j'allais dire, le front ceint de lauriers, — il entrera dans la maison de Molière.</p>
+          <p style="txt_Normal">On nous aurait dit, à nous tous, ses camarades de collège et de lettres, quand il rayonnait au milieu de la pléiade dont l’illustre Ponchon et l’élégant Maurice Bouchor étaient les astres les plus brillants, ou nous aurait dit que Richepin, troubadour fantaisiste, gai buveur et bohème, de haulte graisse, entrerait quelques années plus tard à la Comédie-Française, que nous aurions haussé les épaules de pitié et envoyé promener ces prophètes étonnants.</p>
+          <p style="txt_Normal">Vous verrez que Richepin portera l’habit à palmes vertes et, pour sa punition, deviendra académicien sur ses vieux jours.</p>
+          <p style="txt_Normal">Un de nos amis l’interpellait ainsi avant hier, la lyre à la main : </p>
+          <quote rend="quotation" style="txt_Citation">Poète à barbe noire, échappé des pilastres </quote>
+          <quote rend="quotation" style="txt_Citation">Qu’on voit sur les palais des rois assyriens </quote>
+          <quote rend="quotation" style="txt_Citation">Peuples puissants du jour, gueux et prétoriens</quote>
+          <quote rend="quotation" style="txt_Citation">Te goûtent dans Paris, ou te lisent dans Castres. </quote>
+          <quote rend="quotation" style="txt_Citation">La gloire vient, tes vers sonnent comme des piastres</quote>
+          <quote rend="quotation" style="txt_Citation">Et font le désespoir de nos grammairiens, </quote>
+          <quote rend="quotation" style="txt_Citation">Pauvres bonzes palmés de vert, galériens </quote>
+          <quote rend="quotation" style="txt_Citation">Du Poncif s'obstinant à bafouer les astres.</quote>
+          <p style="txt_Normal">Le fait est que, depuis la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> jusqu’à la Mer, en passant par les <hi style="typo_Italique" rend="italic">Blasphème</hi>s, Richepin a singulièrement fait la nique aux classiques et aux normaliens, dont il a été.</p>
+          <p style="txt_Normal">Son vers est étonnant de fantaisie inattendue, de puissance shakespearienne ; Son vocabulaire est d’une richesse pure ; tout s’y rencontre : la langue élevée, l’argot du ruisseau, le réalisme obscène les termes techniques ; c’est d’une science, à la fois supérieure et ordurière, d’une originalité incontestable, d’une personnalité typique.</p>
+          <p style="txt_Normal">Richepin est bien lui-même et son grand mérite c’est que, dans ses œuvres, déjà nombreuses quoique fortement discutées, il ne doit rien à personne : défauts et qualités, tout est bien à lui.</p>
+          <p style="txt_Normal">C’était très habile, après la <hi style="typo_Italique" rend="italic">Glu</hi>, après <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, après ce théâtre violent, heurté, fait de passions surchauffées, de sang, de meurtre, de baisers impurs et de fusillades horribles, de remettre son vers au pas pour ainsi dire, d’écrire une comédie genre dix-septième siècle, de prendre la suite le Molière et de se faufiler ainsi sous ses vénérables portiques.</p>
+          <p style="txt_Normal">J’imagine bien qu’il y a quelques modernismes, quelques vers piquants et nouveaux dans ces trois actes qui se joueront sous couvert du grand siècle ; mais le principal était d’entrer dans la place, et, après, vous verrez que Richepin imposera un drame de sa façon et qu’il plantera son drapeau, fait de couleurs disparates, au fronton même de notre première scène dramatique.</p>
+          <p style="txt_Normal">Car Richepin est un tempérament et il faut compter avec lui : poète, romancier avec les <hi style="typo_Italique" rend="italic">Morts bizarres</hi>
+							<hi style="typo_Italique" rend="italic">et Madame André</hi>, homme de théâtre avec les pièces qu’on connaît déjà, il est appelé au plus brillant avenir ; car il semble être définitivement sorti de la période des excentricités de toutes sortes qui ont appelé sur lui l’attention. Il n’a que trente-sept ans, il a la paix du foyer domestique : la France littéraire a le droit d’attendre beaucoup de lui.</p>
+          <p style="txt_Normal">Paul Demeny.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

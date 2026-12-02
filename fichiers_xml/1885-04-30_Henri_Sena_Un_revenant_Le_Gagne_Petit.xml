@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1885_11</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">30/04/1885</term>
+          <term type="title">Un revenant</term>
+          <term type="author">Henri Séna</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Gagne-Petit</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henri Séna, « Un revenant », <hi style="typo_Italique" rend="italic">Le Gagne-Petit</hi>, 30 avril 1885, p. 3.</head>
+          <p style="txt_Normal">J’ai lu comme tout le monde dans les journaux d'hier une petite note qui m'a frappé pour plusieurs raisons. II y était dit que M. Jean Richepin était rentré à Paris avec un drame en trois actes et en vers dans sa poche, et que M. Coquelin, après avoir entendu l'ouvrage, n’avait pas dissuadé l’auteur de le présenter au Théâtre-Français. Loin de là, même, l’éminent comédien y avait engagé le poète.</p>
+          <p style="txt_Normal">C’est donc aujourd'hui un fait acquis. Nul écrivain, s’il n’est pas un des maîtres consacrés par trente années de succès, ne peut aborder un théâtre sans l’assentiment et le secours d’un acteur célèbre. Cette protection est assurément des plus honorables, mais je ne sais pas si le résultat est bien avantageux pour l'art dramatique. C’est une mode qui tend à substituer un rôle à une œuvre, car, en général, le comédien cherche plutôt une belle création pour sa personne qu’une belle pièce pour le public. Je n’ai pas trop le courage de l’en blâmer : il est homme et par conséquent égoïste. Cependant, si nous n’y prenons garde, cette manie actuelle des artistes achèvera de dégoûter du théâtre les derniers gens de lettres qui en ont gardé la passion.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Mais je crois qu’on est communément d’accord sur cette question, de sorte qu’elle reste sans faire un pas. Il vaut donc mieux n'y pas insister. Aussi bien la note dont je parlais nous annonce le retour de M. Jean Richepin parmi les hommes, et il n’est pas de figure plus typique.</p>
+          <p style="txt_Normal">Octave Feuillet, qui a écrit un drame admirable appelé <hi style="typo_Italique" rend="italic">Dalila</hi>, pour montrer combien étaient nuisibles aux inspirés la vie irrégulière, les secousses du cœur et la course aux aventures, serait bien surpris en analysant l’existence du chantre des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Toutes les productions de M. Jean Richepin en effet coïncident avec une tempête qui l’emporte à mille folies et qui le ramène avec un manuscrit nouveau, plein de pensées vigoureuses, hautaines et durables.</p>
+          <p style="txt_Normal">La chronique s’est beaucoup occupée, dans ces temps derniers, de ses amours, de ses voyages et de ses extravagances.</p>
+          <p style="txt_Normal">Il a eu sa légende forgée par avance, et on l’a représenté dans le costume de Jean-Baptiste levant ses bras amaigris vers le ciel au milieu d’un désert africain. La vérité, c’est qu’à cette époque il buvait du vin d’Argenteuil sous les pampres d’un chalet meublé, vers Rois-Colombes ou Chaton ; mais ce sont précisément ces alibis romanesques qui enthousiasment la curiosité publique. Jean Richepin venait d’ailleurs d’accaparer l’attention de Paris par sa liaison orageuse avec une femme dont les actes ne passent point inaperçus, et il avait donné à la Porte Saint-Martin un Nana-Sahib d'envergure superbe et une traduction de <hi style="typo_Italique" rend="italic">Macbeth </hi>qui nous faisait toucher l’âme vivante de Shakespeare.</p>
+          <p style="txt_Normal">Il serait permis de remonter plus haut dans sa carrière, et l’on retrouverait toujours ce même besoin de tumulte et d'intrigues ardentes correspondant à l'enfantement d’un travail littéraire. Ceci ne veut point dire que la thèse d’Octave Feuillet est fausse ; je la considère comme très juste et très morale ; seulement, Richepin est une physionomie exceptionnelle et curieuse.</p>
+          <p style="txt_Normal">Depuis qu’il fit paraître la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> jusqu’à aujourd’hui, il n’a eu qu’une période tranquille, c’est celle où son talent s’est presque endormi : il ne publia guère que son roman de la <hi style="typo_Italique" rend="italic">Glu</hi>, qui n’est pas de première qualité dans son bagage. Mais voici qu’il porte ce roman à la scène et qu’il rencontre Mme Sarah Bernhardt. Adieu le repos, les belles envolées recommencent. Le drame de la <hi style="typo_Italique" rend="italic">Glu</hi> était d'une inoubliable fierté, puis vinrent d’autres œuvres, celles que je citais et qui ne sont pas moins belles.</p>
+          <p style="txt_Normal">La fièvre intime de l’homme enivrait le poète et aidait à l’éclosion de ses ouvrages, comme son amitié pour incomparable tragédienne aidait à leur mise au jour.</p>
+          <p style="txt_Normal">Pendant quelques mois, il s'est éclipsé et n'a point employé ses droits d’auteur à bâtir des monastères dans les solitudes, ainsi qu’on le prétendait à tort. Il a tout bonnement loué une villa aux environs de Paris, et, ayant en lui l’élan que lui avait mis au cœur la bourrasque récente, il a écrit deux pièces, soit un total de sept ou huit actes, ce qui est une noble manière d’occuper son loisir sentimental.</p>
+          <p style="txt_Normal">Henri Séna.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
