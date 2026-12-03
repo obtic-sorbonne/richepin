@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1897_3</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">15/02/1897</term>
+          <term type="title">M. Jean Richepin</term>
+          <term type="author">Oscar Havard</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Univers</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Oscar Havard, « M. Jean Richepin », <hi style="typo_Italique" rend="italic">L’Univers</hi>, 15 février 1897, p. 1.</head>
+          <p style="txt_Normal">Contre quels principes le <hi style="typo_Italique" rend="italic">Chemineau</hi>, de M. Jean Richepin, va-t-il lancer la baliste révolutionnaire ? Quelles dogmes va-t-il démanteler ? Rassurez-vous, bonnes gens, et n'écoutez mie les caquetages des journaux. Le Chemineau — soyez-en sûr — sera le plus odéontesque des drames ; Il y a beau jour que M. Jean Richepin s'est assagi. Courut-il même jamais les aventures ? On en doute fort. Longtemps, M. Richepin essaya de nous en faire accroire. A l'entendre, Gil Blas leste et fripon, il aurait suivi sur les grandes foutes la foule bariolée des coupeurs de bourse, des montreurs de chiens savants, des faux perclus et des gitanos. Chansons que tout cela ! Caniche revêtu de la peau d'un fauve, voilà tout Jean Richepin. Au début, on put s'y tromper : avec quel fracas le farouche Touranien nous corne les oreilles de ses refrains de bouge ! C’est le tzigane qui hait les gens en place, c'est le bohème loqueteux qui campe chez les bourgeois cossus. A la même heure où l'assommoir de M. Zola chante les héros en casquette molle des boulevards extérieurs et célèbre l'état d'âme des absintheurs, la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> de M. Jean Richepin nous raconte, en strophes mélodieuses, les idylles des soupentes et les églogues des trottoirs. Philologue, linguiste, musagète, notre poète lyrique nous sert un assortiment varié d'odes, de ballade, de virelais, de cantilènes truculentes, féroces, « arsouilles » même. C'est la catapultueuse épopée des truands du cabaret et de la rue. </p>
+          <p style="txt_Normal">Etourdi par ce vacarme, le badaud, candide s'imagine tout d'abord que la canaille a enfin trouvé son Homère ! Triste illusion ! La vérité, la froide et, sombre vérité se révèle bientôt à nos regards désenchantés. Cet horrifique lion du désert n'est qu'une descente de lit. Sous les oripeaux du matamore le fidèle disciple de Nicolas Despréaux se démasque et le classique incorrigible apparaît. La prosodie, la grammaire, la métrique de l'immortelle antiquité ne comptent pas de sujet plus respectueux et, d'épigone plus docile que cet Ajax toujours écumant que ce spadassin à la face barrée d'une horrible moustache. Sa poésie sort en droite ligne du <hi style="typo_Italique" rend="italic">Gradus ad Parnassum</hi>. Sous la mamelle gauche de notre lycanthrope bâtie cœur d'un avoué de première instance qui traduit gaillardement Horace entre deux référés. Pas une idée moderne ne carillonne dans le campanile de ce vieux temple païen. Ecoutez le sonnet que voici, par exemple : </p>
+          <quote rend="quotation" style="txt_Citation">Profite des hasards au rire bénévole </quote>
+          <quote rend="quotation" style="txt_Citation">Prends les bonheurs sans voir quels caprices les font ; </quote>
+          <quote rend="quotation" style="txt_Citation">Pendant que cette neige entre tes doigts se fond. </quote>
+          <quote rend="quotation" style="txt_Citation">Serre-la fortement comme un trésor qu'on vole</quote>
+          <quote rend="quotation" style="txt_Citation">Donne-toi tout entier à l'heure si frivole ; </quote>
+          <quote rend="quotation" style="txt_Citation">Et, sachant de quels pas les minutes s'en vont, </quote>
+          <quote rend="quotation" style="txt_Citation">Tâche au moins de jouir à plein cœur, jusqu'au fond.</quote>
+          <quote rend="quotation" style="txt_Citation">………………………………………………………</quote>
+          <quote rend="quotation" style="txt_Citation">Juge que cet instant n'aura pas de jumeau ; </quote>
+          <quote rend="quotation" style="txt_Citation">Qu'on ne se baigne pas deux fois dans la même eau, </quote>
+          <quote rend="quotation" style="txt_Citation">Et que l'occasion morte ne peut renaître. </quote>
+          <quote rend="quotation" style="txt_Citation">Donc, avant qu'elle tombe au gouffre universel, </quote>
+          <quote rend="quotation" style="txt_Citation">Dans un baiser furtif fais tenir tout ton être, </quote>
+          <quote rend="quotation" style="txt_Citation">Ainsi que l'Océan tient dans un grain de sel. </quote>
+          <p style="txt_Normal">Que vous disais-je ? N'est-ce point là tout le <hi style="typo_Italique" rend="italic">carpe diem</hi> de notre vieux Flaccus ? La vocation de Jean Richepin c’est de faire un sort aux lieux communs les plus vétustes. Le lieu commun, voilà son fief et sa partie ! Notez bien que Jean Richepin ne le rajeunit pas : il l'illustre, il l'illumine, il l'ensoleille, voilà tout. Au lieu de le cacher comme un eczéma, il l'arbore comme un drapeau et l'étalé comme une tache d'huile. Que lui importent les saluts narquois que nous adressons à ces vieilles connaissances ? M. Jean Richepin se drape dans sa gueuserie intellectuelle, comme le mendiant espagnol Lazarille de Tormes dans sa cape trouée. </p>
+          <p style="txt_Normal">La <hi style="typo_Italique" rend="italic">Chanson des gueux </hi>nous avait fait penser à Boileau, exaltant avec « une docte et sainte ivresse » la prise de Namur ; les Blasphèmes évoquèrent dans notre esprit ; l'image de Marseille jeune tendant le « caleçon » aux aficionados de la place du Trône. Même souquenille, mêmes boniments, même glossaire grandiloque. Mais là s'arrêtait l'analogie. Les biceps de Marseille étaient vraiment d'acier et son thorax d'airain ; on ne peut pas en dire autant des performances de M. Richepin. Le poing dont il menace le ciel est d'étoupe et la sonnerie qu'il fait vibrer, de fer-blanc. </p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Victor Hugo avait criblé les prêtres et les rois d'une mitraille de vers incandescents. M. Richepin ne pouvait naturellement dispenser de surenchérir. Quelle averse d'alexandrins furibonds ! Jamais on n'avait vu un impie "aussi "pluvieux. Vraie citerne, Richepin évacua, contre le ciel et la terre, un flot de poèmes aqueux, qui charriaient toutes les épithètes, toutes les métaphores : et tous les tropes ramassés dans le <hi style="typo_Italique" rend="italic">Thésaurus poeticus</hi>, de Quicherat. Ah ! l'Empyrée passa un méchant quart d'heure. Après l'avoir inondé, Richepin voulut l'escalader. Malheureusement, les rochers qu'il entassa étaient de carton. le poète trébucha dans le ruisseau. </p>
+          <p style="txt_Normal">Pour se nettoyer sans doute, voici ce que notre rhapsode se plonge dans le vaste sein d’Amphitrite. La <hi style="typo_Italique" rend="italic">Mer</hi>, l’Océan ! Toutes les paraboles, toutes les légendes, toutes les métonymies, toutes les catachrèses, toutes les interjections que le divin Neptune a, depuis six mille ans, inspirées aux poètes latins, grecs, égyptiens, assyriens, chinois, turcs et même français, Jean Richepin les assume et les exhale dans une copieuse épopée où rien ne manque, -rien que le nescio quid. Personne ne s’entend, comme Richepin, à chiffonner la soie, à tordre les fils d’argent et d’or, à tendre le brocart, à draper le velours, mais toutes ces toilettes de contes de fées attendent en vain, hélas ! la princesse idéale, la Rosalinde ou la Cymbeline, qui doit les revêtir un jour. Sous ces robes de la reine de Saba, il n’y a jamais qu’une planche.</p>
+          <p style="txt_Normal">Bourgeois travesti en capitan, épicier couvert des loques de l’outlaw, si le chantre des gueux se livre parfois, comme dans le roman de Cervantes, à d’enragées estocades contre des outres gonflées d’un noir Valdepenas, ce n’est point pour répandre sottement le vin, comme don Quichotte, mais pour le lamper, comme Sancho Pança. Sa cape rouge dissimule insuffisamment l’âme d’un parfait notaire. Je me hâte d’ajouter que ce tabellion rangé a fait d’excellentes études, et qu’il sait par cœur tous ses classiques, depuis Claudien jusqu’à Pétrone. Cela se voit d’ailleurs plus qu’on ne se l’imagine, dans les rangs du notariat. Mais il faut être loyal : M. Richepin surpasse tous ses émules par l’abondance et la richesse de ses matériaux. C’est le roi des élèves de rhétorique, c’est le prince de la métonymie, c’est le marquis de la catachrèse. Les autres ne possèdent qu’un modeste cahier d’expressions. Richepin a, lui, toute une armoire.</p>
+          <p style="txt_Normal">Oscar Havard.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

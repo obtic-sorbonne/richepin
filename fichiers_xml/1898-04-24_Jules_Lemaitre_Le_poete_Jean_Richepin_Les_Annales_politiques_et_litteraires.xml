@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898_4</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">24/04/1898</term>
+          <term type="title">Le poète Jean Richepin</term>
+          <term type="author">Jules Lemaître</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Les Annales politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jules Lemaître, « Le poète Jean Richepin », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 24 avril 1898, p. 259-260.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Plus il avance dans son œuvre, plus M. Jean Richepin nous apparaît comme une nature merveilleusement simple, robuste et saine, et en même temps comme un exemplaire accompli de culture latine, comme un poète essentiellement « classique » et comme un traditionnaliste irréprochable : ce qui le rend presque unique dans la littérature de nos jours. Rien de plus normal ni de plus harmonieux que le développement de cet esprit ; rien de plus conforme ni de plus exactement correspondant aux modifications qu'apporte dans un homme bien sain la succession des années ; et par conséquent rien de plus « décent », au sens latin, que la vie littéraire de ce latiniste. A vingt ans, ivre de sa force, il est bohème, insurgé, compagnon et poète des « gueux ». En quoi, déjà, il obéissait à une tradition. Car il se trouve que quelques-uns des pères de notre littérature ont été, "au quinzième siècle, au seizième et au dix-septième encore, des bohêmes notoires. Bohême, Villon ; bohêmes, Rabelais et Régnier ; bohèmes, Théophile, Cyrano de Bergerac ; Saint-Amand, et presque tous les poètes du temps de Louis XIII. M. Jean Richepin, à vingt ans, continue chez nous la littérature et la vie de ces réfractaires qui furent, comme lui, des forts en thème et crachaient aisément du latin.</p>
+          <p style="txt_Normal">Puis, il écrit les Caresses, poèmes de sensualité toute nue, sans hypocrisie, mais aussi sans perversité ; où, par-delà nos poètes romantiques, et par-dessus les délicatesses, mièvreries et mélancolies que le sentiment chrétien a mêlées chez nous aux choses de l'amour, il renoue avec les érotiques latins qu'il simplifie encore... C'est alors que la chaleur de son sang, l'insolence qui lui vient de son athlétique jeunesse, le pousse à écrire <hi style="typo_Italique" rend="italic">les Blasphèmes</hi>. Livre décidément retardataire ; non point même positiviste ou darwinien, mais athée avec une étonnante simplicité, et qui, si l'on met à part quelques réminiscences du poète latin Lucrèce, procède simplement du « libertinage » traditionnel des « esprits forts » de l'ancien régime, d'Assoucy ou des Barreaux, et reproduit, dans un autre style, l'impiété sans nuances des Helvétius et autres Naigeons. En sorte que l'anachronisme foncier de ce livre risquerait de nous glacer quelque peu, s'il n'était, bien plutôt que la manifestation d'une pensée, l'éruption d'un tempérament et l'explosion d'une rhétorique. Ce qui est intéressant ici, c'est le poète lui-même ; c'est son geste d'hercule tendant le caleçon à Dieu et à tous les dieux, son attitude de dompteur et de sagittaire, son allégresse de bon peintre et de bon versificateur à entrelacer, par groupes et par grappes antithétiques et pittoresques, les dieux et les déesses de toutes les religions, et à poursuivre leur dégringolade éperdue d'un claquement de strophes à triples rimes. Ce n'est pas la méditation d'un philosophe, oh! non, mais l'ivresse de Salmonée qui, pour défier Jupiter, pousse ses chevaux et son char sur un pont d'airain retentissant et s'enchante de son propre tintamarre.</p>
+          <p style="txt_Normal">Et bientôt voici le poème de la Mer, premier annonciateur de sagesse. Car, sans doute, la mer est encore une « gueuse » dont le poète nous décrit symboliquement les faits et gestes dans un langage qui n'a rien de timide; et les marins sont encore des « gueux », les gueux de la mer ; mais déjà M. Richepin leur pardonne sans difficulté d'être d'âme plus chrétienne que les « gueux de Paris ». Sa fraternelle sympathie pour ces hommes capables de « sacrifice » implique un état de pensée déjà supérieur au matérialisme, tout de même un peu court, des Blasphèmes; et nous voyons bien qu'il a déjà consenti, dans son cœur, à écrire <hi style="typo_Italique" rend="italic">le Flibustier</hi>. Rien ne s'y opposait : nulle part assurément, ni dans ses Caresses, ni même dans ses ingénus Blasphèmes, il n'avait commis le " péché de malice ». Il y a, et sans doute il y eut toujours en lui, sous l'insurgé, un bourgeois excellent, et un Arya sous le Touranien. Ses livres lyriques sont l'œuvre du Touranien, et ses drames ont étéécrits par l'Arya ; et c'est très bien ainsi.</p>
+          <p style="txt_Normal">Outre que le théâtre incline les plus fiers aux concessions, il est naturel de bouillonner à vingt ans et de s'apaiser passé la quarantaine. Et c'est pourquoi, l'esprit du poète s'élargissant à mesure qu'il vivait et qu'il se reconnaissait des devoirs, son dernier volume de vers, qui devait s'appeler le <hi style="typo_Italique" rend="italic">Paradis de l'Ath</hi>ée, a pu paraître sous ce titre plus hospitalier : Mes Paradis. Ce livre, auquel on a peu rendu justice, me plaît infiniment par une sincérité qui ne craint pas de se contredire, estimant sans doute que nos prétendues contradictions ne sont que des états d'âme successifs, et que notre âme est d'autant plus riche, plus largement humaine, que ces états sont plus divers. Dans la première pièce du livre, l'homme aux yeux de cuivre et au torse d'écuyer, qui a si doctement rugi les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, nous confesse bravement qu'il sent quelque chose de nouveau lui gonfler le cœur, regret, désir, peut-être espoir...</p>
+          <p style="txt_Normal">Ceux que j'ai pu blesser naguèreen blasphémant,</p>
+          <p style="txt_Normal">Je leur demande ici pardon très humblement,</p>
+          <p style="txt_Normal">Et peut-être en secret que je leur porte envie.</p>
+          <p style="txt_Normal">Et nous voyons alors lutter l'un contre l'autre, ou, plus justement, nous entendons chanter l'un après l'autre les deux Richepin, le Touranien et l'Arya, le roi des Romanichels et le père de famille, le matérialiste et l'idéaliste, le cynique et le tendre, l'impie et l'aspirant à la foi, le révolutionnaire et, mon Dieu ! le conservateur. Et, finalement, c'est bien l'Arya qui l'emporte, puisque le poète, sans proscrire le paradis de Mahomet ni celui de Rabelais, s'attarde au paradis de la famille, aux joies du foyer, aux veillées sous la lampe et aux gentillesses des enfants qui tettent, dans des pièces aussi « intimes » et aussi touchantes que le permettent la précision dure et un peu martelée de son expression, et tantôt la brutalité, tantôt la curiosité presque fatigante de son vocabulaire. Sans compter que le recueil se termine par un appel évangélique à la fraternité, une exhortation au sacrifice et au don de soi, et par une vision idyllique de l'âge d'or et de la terrestre cité de Dieu, ou, si vous voulez, du paradis de Pierre Leroux et de George Sand. Pourquoi non ? Une des idées philosophiques que ce poète, — qui n'est point particulièrement un philosophe, et qui a bien raison, — paraît le mieux sentir et qu'il a le plus fortement exprimées, c'est que notre âme est le produit d'un long passé, et qu'ainsi nous portons en nous une quantité de « moi ». Rappelez-vous, dans les Blasphèmes, la " Chanson du</p>
+          <p style="txt_Normal">Sang, et lisez, dans Mes Paradis, la pièce qui commence ainsi :</p>
+          <p style="txt_Normal">Ah ! ce n'est pas deux moi qui sont en moi ! c'est dix, Cent, mille, des milliers !</p>
+          <p style="txt_Normal">Dès lors, quoi d'étonnant que, après le cavalier tartare ou le compère de Villon, M. Richepin ait laissé chanter en lui, pour changer un peu, le poète idyllique et sentimental (<hi style="typo_Italique" rend="italic">Flibustier</hi>) et presque « l’homme sensible » du siècle dernier (<hi style="typo_Italique" rend="italic">Vers la joie</hi>) ou le bon poète tragique épris d'héroïsme (<hi style="typo_Italique" rend="italic">Par le glaive</hi>) ? Au surplus, les bons sentiments ne peuvent-ils fournir autant d'alexandrins que les autres ? Ne peuvent-ils suggérer autant de tropes, de métaphores, de comparaisons et de rimes opulentes ? Tout revient à dire, en somme, que M. Jean Richepin est un admirable discoureur de lieux communs ; et par là encore il m'apparaît classique. Oui, plus j'y songe et plus je le tiens pour un homme de tradition. A une époque d'inquiétude morale, et de frisson mystique ou néo-chrétien, et d'ibsénisme et de septentriomanie, M. Richepin restait obstinément et étroitement un homme de chez nous ; il s'en tenait, selon les heures, soit au matérialisme imperturbable des bons athées simplistes du dix-huitième siècle, soit au naturalisme de Diderot ou à l'idéalisme du vieux Corneille. Et, pareillement, tandis que des jeunes gens cherchaient à détendre les règles de notre prosodie et glissaient au vers invertébré, il s'enfermait jalousement dans la versification héritée, il en resserrait encore sur lui les entraves, comme à plaisir et par défi; il restait, presque seul, fidèle aux petits poèmes à « forme fixe » ; et il en venait, dans Mes Paradis, à exprimer les angoisses de son âme double en une série de sonnets, de piécettes en tierces rimes, et de ballades, qui à la fois s'opposent deux par deux et alternent régulièrement, et qui présentent une richesse de rimes que M. Mendès atteint à peine, et que M. Bergerat ne dépasse qu'en rimant en calembours : ce qui fait tout de même bien des symétries combinées !</p>
+          <p style="txt_Normal">M. Jean Richepin est, je crois bien, le plus latin de nos poètes français. Nul n'est plus nourri du lait fort de la Louve. Il a, du latin, la ferme syntaxe, la précision un peu dure, la couleur en rehauts, la sonorité pleine et rude ; jamais de vague ni de demi-teintes. Il a lui-même, dernièrement, avoué ses origines et ses prédilections dans une suite de savoureuses Latineries où il imitait à miracle ce que la pensée latine a de plus latin : les facéties fescennines, l'invective juvénalienne ou les cyniques jovialités d'un Martial. Mais, pour l'avoir tout entier, il faut, après ses « latineries », lire ses chansons et ses contes en forme de complaintes. Car, presque au même degré que la veine classique, ce surprenant mandarin a la veine populaire. Les chansons de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et les Matelotes de la Mer sont aussi franches et aussi belles, et semblent aussi spontanées que si elles n'étaient pas l'œuvre d'un lettré et qu'elles eussent jailli, tout assonancées, de l'imagination d'un ménétrier ambulant ou d'un mathurin qui aurait le don de la rêverie ou du rythme.</p>
+          <p style="txt_Normal">En résumé, ce poète si savant et, pourtant d'âme compliquée ; ce grand humaniste qui est « peuple », cet insurgé qui {260} est un Français, de la vieille France ; ce Superbe Gallo-Romain ; ce poète d'une rhétorique puissante et claire et de sentiments simples, à précisément ce qu'il faut pour agir sur la foule tout en restant très cher aux lettrés...</p>
+          <p style="txt_Normal">JULES LEMAITRE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

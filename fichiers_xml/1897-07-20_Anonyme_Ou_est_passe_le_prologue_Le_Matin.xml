@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1897_19</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">20/07/1897</term>
+        <term type="title">Où est passé le prologue ?</term>
+        <term type="author">Anonyme</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Matin</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Anonyme, « Où est passé le prologue ? » <hi style="typo_Italique" rend="italic">Le Matin</hi>, 20 juillet 1897, p. 2.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Du Nain jaune, dans l'Echo de Paris M. Jean Richepin avait écrit, pour l'inauguration du théâtre d'Orange, un prologue en vers dans lequel, tour à tour, les Muses grecque, latine, française et provençale louaient la Poésie et la Beauté.</p>
+  <p style="txt_Normal">Ce prologue était depuis longtemps accepté par la Comédie-Française, et M. Jules Claretie l'avait déclaré admirable.</p>
+  <p style="txt_Normal">Or le programme des fêtes d'Orange, par suite d'un mystère inexplicable, ne parle pas. du prologue de Jean Richepin.</p>
+  <p style="txt_Normal">En revanche, il annonce un prologue de M. Louis Gallet, intitulé les Fêtes d'Apollon. Les personnages mis en scène sont le Lyriste, le Faune, la Cigale, la France, la Provence, la Gaule, la Musique.</p>
+  <p style="txt_Normal">C'est M. Silvain qui interprétera le rôle du Faune.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
+

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898_14</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1898-12-01</term>
+          <term type="title">Jean Richepin : Contes de la Décadence romaine, Charpentier, 3.50.</term>
+          <term type="author">Rachilde</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Mercure de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Rachilde, « Jean Richepin : <hi style="typo_Italique" rend="italic">Contes de la Décadence romaine</hi>, Charpentier, 3.50. », <hi style="typo_Italique" rend="italic">Mercure de France</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> décembre 1898, p. 747, </head>
+          <p style="txt_Normal"><hi style="typo_gras" rend="bold">Contes de la Décadence romaine</hi>, par Jean Richepin. Histoires très violentes dans le goût d’une époque ressemblant furieusement à la nôtre. Tout un peuple rué vers les jouissances bestiales, se passionnant pour des gladiateurs ou des monstres venus de loin, et, le dominant par le raffinement de ses cruautés, le désordre de ses mœurs, le pittoresque inattendu de ses bêtises, quelques lettrés patriciens donnant le pain et les jeux en même temps que l’exemple des plus honteuses débauches. J'ai prononcé : honteuses débauches, je ne sais trop pourquoi, car il n’est rien de honteux quand la grandeur s’en mêle ; des pires fumiers s’érigent les plus radieuses fleurs, et les excès du triomphateur romain de l’armée ou du cirque n’allaient pas sans une couronne de vert laurier à la poésie. Ce peuple romain, dont le dernier des citoyens avait, même en crevant, le droit à l’esprit, a encore, selon ce que les écoles laïques et obligatoires nous enseignent, une grande supériorité sur le peuple de barbares que nous sommes aujourd’hui. Il se souciait peu des innocents et perdait peu son temps, le temps précieux qu’on peut employer si noblement à jouir des belles œuvres, de la nature ou de l’art, à s’embarrasser d’un... chrétien condamné aux lions. Lire le récit tout à fait délicieux de la représentation d’Orphée déchiré par les femmes. Le chrétien, représentant le juif de cette aventure, est un pauvre diable qui parle mal, se tient mal et n’a aucune eurythmie dans le rôle qu’on veut lui confier. Le spectateur se plaint de ce qu’on ait choisi justement ce piètre martyr, alors qu’un gladiateur également condamné (coupable ou innocent, on est le même devant la mort, et la seule question importante est de savoir se tenir artistiquement) eut rempli sa mission tout à l’honneur de Rome. Comme ces gens-là (y compris la naïveté cruelle de Richepin) entendaient bien le divertissement naturaliste ! A lire aussi les amours des deux éléphants pour un mime, de célèbre talent sexuel. Il y a là quelques enroulements de trompes qui sont d’un joli effet sentimental. Jean Richepin est, en somme, l’écrivain latin le mieux fait pour comprendre et rendre le tourment hardi des mœurs romaines dites de la décadence. Il énonce les chiffres et démembre les corps avec une grâce sauvage, empreinte de cette fatale indifférence qui était la marque suprême de ce temps, si semblable à notre ère de crimes. D’après les renseignements et les exagérations {748} littéraires de part et d’autre, on pourrait en conclure que, sauf quelques exceptions d'<hi style="typo_Italique" rend="italic">affranchies</hi> ou de princières <hi style="typo_Italique" rend="italic">féministes</hi> élevées avec soin dans les sciences, le règne de la femelle n’existait pas, encore moins celui de la chasteté. On aimait le mime et on en mettait partout. Il était, d’ailleurs, beaucoup plus tolérable que sa sœur et sans doute avait des prétentions plus pures. Juste ciel, qu’on nous rende le trottoir des mimes, à Suburre ou à Montmartre</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

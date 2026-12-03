@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1897</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1897-02-17</term>
+        <term type="title">La soirée</term>
+        <term type="author">Un Monsieur de l’orchestre</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Un Monsieur de l’orchestre, « La soirée », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 17 février 1897, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">A l'Odéon, hier soir, M. Richepin me racontait ses plus lointains souvenirs sur l'Odéon : </p>
+          <p style="txt_Normal">— Il y a bientôt vingt-cinq ans, nous étions trois jeunes gens, Bouchor, Ponchon et moi, qui demeurions dans le Quartier. Quand nous avions de l'argent, nous allions au café Tabouret qui était là, tout près ; quand nous n'en avions pas, nous allions au Luxembourg ou, quand il pleuvait, sous les galeries de l'Odéon. » Nous avions trouvé un moyen très pratique, et pas coûteux, d'écrire nos rendez-vous : c'était au bas de l'affiche du théâtre. Comme nous ne quittions jamais le Quartier, nous passions là plusieurs fois par jour, et ainsi nous étions toujours au courant de nos déplacements et villégiatures. A la longue nous avions fait connaissance avec Emile, le concierge célèbre de l'Odéon, qui est devenu le conservateur du monument.</p>
+          <p style="txt_Normal">» Nous nous étions d'abord liés avec son chien, Mouton, une bête excellente qui comprenait très bien la plaisanterie : ainsi, nous lui mettions un tas de papier dans la gueule en lui disant : « Tiens, c'est un manuscrit, va le porter à l'Odéon. » S'il avait vécu, je suis sûr, tant il avait de cordialité, qu'il y aurait porté le <hi style="typo_Italique" rend="italic">Chemineau</hi> avec plaisir. » Donc, pour en revenir à Emile, il avait deviné en nous des apprentis hommes de lettres, et il nous témoignait de la sympathie. Je me rappelle qu'il me disait : « Eh bien ! voyons, » quand m'apporterez-vous une pièce ? » je lui répondais : « Ça viendra peut-être, monsieur Emile. » Je lui rappelais tout cela l'autre jour, et j'ajoutais : « Eh bien ! vous voyez, Emile, que tout arrive ! » Il y avait quelque chose de touchant et un je ne sais quoi de mélancolique à entendre M. Richepin raconter, avec sa bonne simplicité, ces histoires rétrospectives, devant cette salle bondée d'enthousiasme (car la salle était très, très chaude), devant ce Président de la République venu pour écouter les vers de l'ami de Mouton, le chien d'Emile. M. Félix Faure était accompagné de Mme Félix Faure et de Mme Berge. Il a fait appeler M. Richepin, après, le 3<hi style="typo_Exposant" rend="sup">e</hi> acte, et l'a félicité de son grand succès. Et, comme il faisait allusion au court séjour qu'avait fait sa pièce au Théâtre-Français, l'auteur a répondu qu'aujourd'hui il ne regrettait rien, car il n'était pas sûr d'avoir à la Comédie-Française une interprétation valant celle de l'Odéon!... » M. Rambaud et M. Roujon assistaient à ce petit colloque. </p>
+          <p style="txt_Normal">Le Président a ensuite manifesté le désir de féliciter les artistes. Mais il n'y a pas de communication de la scène à la loge présidentielle : il a fallu que les artistes passassent en monôme par les couloirs du public. Ils étaient, naturellement, dans leurs costumes de paysans, et le public, faisant la haie sur leur passage, s'amusait à les apostropher et à les acclamer. C'était drôle comme tout. Après le 5e acte, le public a fait une ovation indescriptible aux interprètes, et finalement y mêla le nom de Richepin. Quatre fois les artistes sont revenus saluer. Et, pendant que les spectateurs à leurs places, le Président debout dans sa loge, attendaient que l'auteur se montrât, une scène amusante se passait derrière la toile. Tous les artistes appelaient M. Richepin qui s'était réfugié au fond de la scène : </p>
+          <p style="txt_Normal">« Mais venez donc ! mais venez donc ! » </p>
+          <p style="txt_Normal">« Mais non, ça ne se fait pas, c'est inutile, laissez-moi tranquille ! » Alors, les machinistes se mirent de la partie. Quatre d'entre eux se posèrent devant lui et lui dirent : </p>
+          <p style="txt_Normal">— Monsieur Richepin, sauf vot' respect, si vous ne venez pas, nous vous empoignons de force ! </p>
+          <p style="txt_Normal">Et, en effet, prenant l'auteur du <hi style="typo_Italique" rend="italic">Chemineau </hi>par le bras, le poussant derrière le dos, les quatre gaillards (et ils avaient fort à faire, car M. Richepin est d'une force herculéenne) l'entraînèrent devant la porte du décor où il fut cueilli par ses interprètes, Mme Segond-Weber en tête. Alors, n'osant pas résister davantage, il dut s'avancer devant la rampe où l'accueillit une dernière et interminable ovation. </p>
+          <p style="txt_Normal">Et c'est ainsi qu'en une semaine, nous avons pu compter trois grands succès au théâtre !</p>
+          <p style="txt_Normal">Un Monsieur de l'Orchestre.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898_9</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">NA/06/1898</term>
+          <term type="title">Les Théâtres</term>
+          <term type="author">A.-Ferdinand Herold</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Mercure de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">A.-Ferdinand Herold, « Les Théâtres », <hi style="typo_Italique" rend="italic">Mercure de France</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> juin 1898, p. 875.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">18 avril : Première représentation de la Martyre, drame en cinq actes, en vers, de M. Richepin. — Il semble que, dans la Martyre, M. Richepin ait voulu célébrer la gloire de l’Amour. Si la Romaine Flammeola s’ennuie, si elle ne rit plus aux difformités des monstres que, pour la divertir, on fait défiler, devant elle c’est que l'homme n’a pas paru qui éveillera en elle l’antique désir. Et voici que passe, jeune, beau, les yeux clairs de flammes divines, et les lèvres harmonieuses de paroles de grâce, l'apôtre Johannes. Flammeola s’émeut ; elle suit Johannes dans les faubourgs de Rome les plus mal famés ; elle assiste aux cérémonies mystérieuses du culte défendu, et c’est avec une joie voluptueuse qu’elle donne au doux prêtre le baiser pascal. Elle ira plus loin, et, Magdeleine d’un nouveau Christ, elle reçoit, au pied de la croix où meurt Johannes, un sanglant baptême, qui lui ouvre le ciel des Chrétiens. Dans la vie éternelle, les deux amants ne seront pas séparés, et l’immortel Désir a conquis une âme à Jésus. </p>
+          <p style="txt_Normal">Le drame de M. Richepin manque un peu de clarté, et, trop souvent, de fâcheux épisodes en obscurcissent l'action principale. Le gladiateur Latro et la dompteuse Thomrys sont d’une utilité douteuse ; et le farouche Aruns aurait pu, sans que la pièce ne perdît rien de sa signification, raccourcir ses sermons. Mais les deux premiers actes, où M. Richepin prouve, une fois de plus, la connaissance sérieuse qu'il a des écrivains latins de l’époque impériale, sont animés, et il est dommage qu’une mise en scène froide et trop correcte les ait alourdis. Au quatrième acte aussi, Flammeola, qui veut émouvoir la piété chaste de Johannès, trouve d'assez heu reuses paroles d’éloquence amoureuse. Mme Bartet a joué Flammeola avec la grâce qui lui est coutumière ; Mlle Moreno a tenu aussi bien qu’il se pouvait le rôle déplorable de Thomrys : elle en a merveilleusement dit les quelques vers, épars dans les cinq actes. M. MounetSully est un fort beau Johannès, M. Paul Mounet est un Latro violent, comme il sied, et, dans des rôles épisodiques, il faut louer MM. de Féraudy, Leloir, Georges Berr et Pierre Laugier.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

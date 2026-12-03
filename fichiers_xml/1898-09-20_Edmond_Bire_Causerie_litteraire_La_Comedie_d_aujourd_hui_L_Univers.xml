@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898_13</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">20/09/1898</term>
+          <term type="title">Causerie littéraire : La Comédie d’aujourd’hui</term>
+          <term type="author">Edmond Biré</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Univers</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Edmond Biré, « Causerie littéraire : La Comédie d’aujourd’hui », <hi style="typo_Italique" rend="italic">L’Univers</hi>, 20 septembre 1898, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document provient du site RetroNews.</p>
+          <p style="txt_Normal">On n’a pas oublié les curieux et fréquents portraits que Louis Veuillot nous a laissé des poètes de son temps, M. Lhomme a, lui aussi, de jolis croquis et on se plaira à regarder ceux de Baillon, de Marin, de Leboeuf, de Phlippe et de Paragaux. S’il laisse au lecteur le plaisir ou le soin de mettre sous ces noms de fantaisie les noms véritables, il ne fait point difficulté de nommer les illustres (?), les Verlaine, les Mallarmé, les Richepin, et il n’est point pour cela plus tendre à leur endroit. Voici, par exemple, le portrait de Jean Richepin :</p>
+          <p style="txt_Normal">« Personne n’est allé plus loin dans la vanité que le poète Richepin. En un temps où la crainte du ridicule n’existe plus, où chacun montre impunément ses verrues, où l’amour-propre s’épanouit en plein soleil, cet homme demeure un prodige. Au sortir de l’Ecole normale, encore tout farci de grec et de latin, il s’est fait hercule de foire ; on l’a vu tendre le caleçon et lutter. Il a été acteur, il a joué dans ses propres pi-ces, il s’est mêlé aux plus folles équipées. D’autres affectent tous les raffinements, lui s’est donné pour un Touranien, pour un homme primitif, aux passions indomptabes. Ce lettré, qui emprunte son style à Corneille, à Voltaire, à Ducis, Delille, à Baour, à Lamartine, à Hugo, à Leconte de Lisle, à tout le monde, s’est ingénié à prêter à sa personne l’originalité qui manque à ses écrits. Les badauds s’y sont laissé prendre ; ils l’ont cru sur parole. Ce n’est pas seulement pour eux un homme qui fait des livres, c’est une sorte de démon, une créature d’exception qui sent, qui pense, qui vit à part. N’essayez pas de les détromper, ils ne vous écouteraient pas. Ne leur dites pas que cet écrivain n’a rien qui soit à lui, que toute sa littérature est empruntée, qu’il n’est habillé que de pièces et de morceaux, qu’il a porté d’abord et qu’il portera toujours un habit d’Arlequin, vous auriez raison, mais ce serait peine perdue.</p>
+          <p style="txt_Normal">« Le bourgeois d’aujourd’hui est dupe de tous les mystificateurs ; il prend la singularité pour le génie ; il aime surtout ceux qui se moquent de lui. Ce gros garçon qui a chanté les gueux n’a jamais tendu la main ; ce blasphémateur qui a maudit Dieu, la famille et l’amour, était né pour être un honnête professeur ; ce rimeur qui a célébré la mer et décrit la tempête n’a guère navigué. Il a la mémoire pleine des vers d’autrui ; il les mt en lambeaux, les recoud et les accouple, et c’est là tout son mérite. C’est ainsi qu’il a fait des vers latins au collège et à l’Ecole Normale ; il n’a ni émotion, ni sincérité, comme il n’a pas d’âme, il n’a pas de style, parce que le style ne vient pas de la mémoire. Il s’est fait et on lui a fit de la réclame. Le public, celui qui se pique d’être lettré, l’admire à peu près sans réserve. Ses pièces de théâtre, où le bon vaurien, comme dans les vaudevilles de Picard, morigène et redresse les honnêtes gens, passent pour des œuvres originales. Les critiques prétendent que ses vers ont des ailes, qu’il s’entend à pousser la tirade, qu'il a du souffle et du mouvement. Il faut se hâter de rire, de ces réputations, usurpées. L'homme qui a lu de bons livres, qui les a relus, et qui les goûte, n'a point, à s'embarrasser, des jugements de la foule. Il sait ce qu'il fait entendre par le style, par le goût, par l'esprit, et il a le devoir de rire au nez des sots. Bêchez, labourez, tissez de la laine, vendez du drap, faites un métier utile à tous, mais ne vous mêlez pas de juger des livres, il y faut un long apprentissage et du savoir, et il y faut, surtout un instinct auquel, rien ne supplée. Les écrivains, pour qui Richepin est une sorte de grand homme, n'entendent rien au métier des lettres ; ils prennent la sonorité pour l'harmonie et les mets pour des idées. De telles gens ont rempli les journaux ; ils y font la loi. Le vrai, critique en souffre, il en gémit, mais il a contre eux son sifflet et il en use. c'est sa vengeance et c'est la revanche, de la raison et du bon sens ».</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

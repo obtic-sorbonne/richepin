@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1900</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1900-05-22</term>
+        <term type="title">Les Chansonniers des Gueux, Richepin – Bruant</term>
+        <term type="author">Jeanne Tullio</term>
+        <term type="publisher">La Fronde</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jeanne Tullio, « Les Chansonniers des Gueux, Richepin – Bruant », <hi style="typo_Italique" rend="italic">La Fronde</hi>, 22 mai 1900, p. 2.</head>
+          <p style="txt_Normal">III.</p>
+          <quote rend="quotation" style="txt_Citation">C'est la vie !... faut porter l'Iicou,</quote>
+          <quote rend="quotation" style="txt_Citation">Faut qu'on tient un peu sur ses pattes,</quote>
+          <quote rend="quotation" style="txt_Citation">Et tant qu'on peut en f... un coup ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et pis après, c'est la grand'sorgue, </quote>
+          <quote rend="quotation" style="txt_Citation">Toi, tu t'en iras chez Maquart,</quote>
+          <quote rend="quotation" style="txt_Citation">Moi, j'irai p t'êt'à la Morgue,</quote>
+          <quote rend="quotation" style="txt_Citation">Ou ben ailleurs... ou ben aut'part...</quote>
+          <p style="txt_Normal">Et encore, celui-là a un métier, si pénible soit-il ; il possède sans doute un taudis, une paillasse, de quoi reposer son pauvre vieux corps fatigué ; mais d'autres — et ils sont nombreux — n'ont même pas cela, couchent sur des bancs, au vent, au froid et se plaignent lamentablement, sur un air de glas, saisissant et monotone.</p>
+          <quote rend="quotation" style="txt_Citation">Quand les heur'a tomb’nt comm’ des glas,</quote>
+          <quote rend="quotation" style="txt_Citation">La nuit quand i’fait du verglas,</quote>
+          <quote rend="quotation" style="txt_Citation">Ou quand la neige s'amoncelle</quote>
+          <quote rend="quotation" style="txt_Citation">A la Chapelle</quote>
+          <quote rend="quotation" style="txt_Citation">On a frio du haut en bas,</quote>
+          <quote rend="quotation" style="txt_Citation">Car on n'a ni chaussettes ni bas ;</quote>
+          <quote rend="quotation" style="txt_Citation">On transpir'pas dans d’la flanelle,</quote>
+          <quote rend="quotation" style="txt_Citation">A la Chapelle.</quote>
+          <quote rend="quotation" style="txt_Citation">………………………………………………</quote>
+          <quote rend="quotation" style="txt_Citation">Dans l'temps, sous l'abri, tous les soirs, </quote>
+          <quote rend="quotation" style="txt_Citation">On allumait trois grands chauffoirs,</quote>
+          <quote rend="quotation" style="txt_Citation">Tour empêcher que l'peupe i'gèle,</quote>
+          <quote rend="quotation" style="txt_Citation">A la Chapelle,</quote>
+          <quote rend="quotation" style="txt_Citation">………………………………………………………</quote>
+          <quote rend="quotation" style="txt_Citation">Mais l'quartier d'venait trop rupin,</quote>
+          <quote rend="quotation" style="txt_Citation">Tous les sans-sou, tous les sans pain, </quote>
+          <quote rend="quotation" style="txt_Citation">Radinaient tous, même ceux d'Grenelle,</quote>
+          <quote rend="quotation" style="txt_Citation">A la Chapelle.</quote>
+          <quote rend="quotation" style="txt_Citation">Aussi, maint'nant qu'on n'a pus d'feu,</quote>
+          <quote rend="quotation" style="txt_Citation">On n'se chaulTpus, on griuche un peu...</quote>
+          <quote rend="quotation" style="txt_Citation">l'fait moins froid à la Nouvelle,</quote>
+          <quote rend="quotation" style="txt_Citation">Qn'à la Chapelle.</quote>
+          <p style="txt_Normal">« Il fait moins froid à la Nouvelle », c'est-à-dire mieux vaudrait être forçat, avoir volé ou tué, que de mener une existence pareille, sans pain, sans gîte.</p>
+          <p style="txt_Normal">La grande coupable, c'est la misère, et Bruant le sait bien, et ne manque pas de le rappeler, sans qu'il y paraisse, à la société qui ne sait que punir. Le récidiviste qui cherche un logement,</p>
+          <quote rend="quotation" style="txt_Citation">Un coin d'chamb, eun'soupente, eun'niche, </quote>
+          <quote rend="quotation" style="txt_Citation">Eun'machine oùsqu'on est chez soi,</quote>
+          <quote rend="quotation" style="txt_Citation">Oùsque quand i’pleutt on s'en fiche,</quote>
+          <quote rend="quotation" style="txt_Citation">Ousqu'on a chaud quand i fait foid.</quote>
+          <p style="txt_Normal">en a assez, lui aussi, et il récidivera encore, et il récidivera toujours, jusqu'à ce qu'on l'envoie à la Nouvelle ; là, du moins il aura un abri. Un abri ! c'est-à-dire le paradis pour l'errant qui chemine durant les longues heures nocturnes ; le miséreux n'est pas bien difficile ; il se déclare heureux s'il peut se coucher dans un gros tuyau que la Compagnie des eaux est en train de faire poser ; singulier, n'est-ce pas, et peu confortable ? Pourtant,</p>
+          <quote rend="quotation" style="txt_Citation">….doucett'ment on s'endort,</quote>
+          <quote rend="quotation" style="txt_Citation">....................................................</quote>
+          <quote rend="quotation" style="txt_Citation">On ronfle, et, comme un tuyau d'orgue,</quote>
+          <quote rend="quotation" style="txt_Citation">L'tuyau s'met à ronfler plus fort...</quote>
+          <quote rend="quotation" style="txt_Citation">Alors on sent comm'eun'caresse,</quote>
+          <quote rend="quotation" style="txt_Citation">On s’allong’comm’dans un bon pieu,</quote>
+          <quote rend="quotation" style="txt_Citation">Et l'on rêve qu'on est à la messe.</quote>
+          <quote rend="quotation" style="txt_Citation">Où qu'dans l'temps on priait l'bon Dieu.</quote>
+          <p style="txt_Normal">Mais le plus lamentable de tous est peut-être le <hi style="typo_Italique" rend="italic">Grelotteux</hi>, dont la fièvre ou la faim font claquer les dents et qui, misérable et seul, grelotte, grelotte...</p>
+          <p style="txt_Normal">Vrai... y'a des mois qu'on n'a pas d'veine</p>
+          <p style="txt_Normal">Quand j'dis des mois, j'sais pas c'que j’dis</p>
+          <p style="txt_Normal">J'm ai toujours connu dans la peine,</p>
+          <p style="txt_Normal">Sans un pélot, sans un radis.</p>
+          <p style="txt_Normal">Ça s'rait pas trop tôt que j 'boulotte,</p>
+          <p style="txt_Normal">J 'vas tomber malade, à la fin,</p>
+          <p style="txt_Normal">l'fait chaud et pourtant j'grelotte !</p>
+          <p style="txt_Normal">C’est-i la fiève ou ben la faim ?</p>
+          <p style="txt_Normal">………………………………..</p>
+          <p style="txt_Normal">Et quand Bruant a ainsi observé et dépeint tous les pauvres hères que recèle la grande ville, ce n'est pas encore assez pour lui. II s'en va, au loin, sous un autre ciel, chercher d'autres misères, d'autres tortures, et il nous parle des Bat. d'Af.,de Biribi, de l'atroce Biribi, qui abrutit et démoralise les hommes, leur laisse dans l'âme à la fois toutes les haines et toutes les lâchetés.</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">A Biribi c'est là qu'on marche,</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Faut pas flancher ;</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Quand l'chaouch crie : « En avant ! marche ! » </p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">l'faut marcher…</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">.......................................</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">A Biribi, c'est là qu'on crève</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">De soif et d'faim,</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">C'est là qu'i'faut marner sans trêve,</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Jusqu'à la fin !</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Le soir on pense à la famille,</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Sous le gourbi…</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">On pleure encor'quand on roupille,</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">A Biribi…</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">On est sauvag'lâche et féroce</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Quand on en r'vient....</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Si par hasard on fait un gosse,</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">On se souvient...</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">On aim'rait mieux, quand on s'rappelle </p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">C'qu'on a subi,</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Voir son enfant à la Nouvelle,</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Qu'à Biribi.</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">………………………………………………………….</p>
+          <p style="txt_Normal">Telle est, dans ses très grandes lignes — car il faudrait pouvoir tout citer et tout approfondir — I ‘œuvre de ces deux chansonniers des gueux, Richepin et Bruant. L'un et l'autre ont aimé les souffrants et les parias, se sont sentis attirés vers eux par une fraternelle compassion ; mais tandis que le premier, emporté par un enthousiasme inhérent sans doute à sa nature d'artiste et de poète, les voyait moins sombres qu'ils ne le sont en réalité, allait moins au fond de son observation, et remontait moins des effets aux causes, le second, d'un regard plus fouilleur, pénétrait mieux ces obscures existences, et, s'enlaçant complètement, les laissaient se raconter elles-mêmes. Dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, c'est Richepin qui parle ; aussi le souffle est-il puissant, lyrique, aussi la poésie épand-elle ses couleurs sur les plus navrants sujets. Mais Dans la rue est fait, semble-t-il, par les gueux eux-mêmes ; ce sont leurs propres paroles qui emplissent les pages. Et il en résulte J une incomparable puissance de vérité, une tristesse poignante qui nous étreint le cœur et l'esprit.</p>
+          <p style="txt_Normal">JEANNE TULLIO.</p>
+          <p style="txt_Normal">FIN</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

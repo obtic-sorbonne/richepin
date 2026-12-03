@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1897</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1897-02-17</term>
+        <term type="title">Odéon</term>
+        <term type="author">J. Lego</term>
+        <term type="publisher">La Patrie</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">J. Lego, « Odéon », <hi style="typo_Italique" rend="italic">La Patrie</hi>, 17 février 1897, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Avant le <hi style="typo_Italique" rend="italic">Chemineau</hi>, drame en vers, en cinq actes, dont un prologue, de M. Jean Richepin </p>
+          <p style="txt_Normal">Le chemineau de mon drame, a dit M. Jean Richepin est un personnage échappé de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>...</p>
+          <p style="txt_Normal">Sachant cela, on ne peut s’empêcher, emporté en un rêve, de revivre l’épopée qu'écrivit le poète sur les gueux des champs ; on revoit les fiers miséreux qu’il campa si audacieusement en face du bourgeois effaré.</p>
+          <p style="txt_Normal">Quel sera donc ce chemineau ? Tiendra-t-il du vieux jeteu d’sorts, du preneu d'âmes ; aura-t-il le cynisme des vrais gueux raillant la canaille qui trime dur, ferme et longtemps ; sera-t-il simplement le bon gueux qui rôde, maraudant au hasard de sa faim ?</p>
+          <p style="txt_Normal">Le chemineau de M. Jean Richepin, si l’on en croit les indiscrétions commises, tiendra un peu de tous ces bougres ; allant, jeune, où le pousse sa fantaisie vagabonde, il ne travaillera qu’à ses heures, durement, mais point longtemps. Le pain du jour lui suffira ; il ne songera jamais à celui du lendemain.</p>
+          <p style="txt_Normal">L’auteur nous montrera un chemineau, brave et bonne créature au fond, essayant de racheter une faute commise par lui en sa jeunesse. Passant jadis dans un village, une paysanne lui a plu et il a plu à celle-ci ; il aurait pu, s’arrêtant, se fixant au pays, faire souche, tout comme un autre, d’honnêtes contribuables, mais non.</p>
+          <quote rend="quotation" style="txt_Citation">Là-bas c’est le pays de l'étrange et du rêve, </quote>
+          <quote rend="quotation" style="txt_Citation">C’est l’horizon perdu par delà les sommets, </quote>
+          <quote rend="quotation" style="txt_Citation">C’est le bleu paradis, c’est la lointaine grève... </quote>
+          <p style="txt_Normal"/>
+          <p style="txt_Normal">Laissant derrière lui, la pauvre fille en pleurs, il est parti, la chanson aux lèvres ;</p>
+          <quote rend="quotation" style="txt_Citation">Chantez, mitaine </quote>
+          <quote rend="quotation" style="txt_Citation">Et répondez, miton. </quote>
+          <quote rend="quotation" style="txt_Citation">A la fontaine </quote>
+          <quote rend="quotation" style="txt_Citation">On y boira, piston. </quote>
+          <quote rend="quotation" style="txt_Citation">Un coup d' mitaine </quote>
+          <quote rend="quotation" style="txt_Citation">Et ti ton traine </quote>
+          <quote rend="quotation" style="txt_Citation">Un coup d'pictaine </quote>
+          <quote rend="quotation" style="txt_Citation">Un coup dicton. </quote>
+          <p style="txt_Normal">Tel est le point de départ du drame de M. Jean Richepin.</p>
+          <p style="txt_Normal">Faire parler des paysans — car l’action se passe dans un milieu essentiellement campagnard — n’allait point sans une certaine difficulté ; tout autre que notre poète eût certes chaviré dans le patois en honneur à l’Opéra-Comique ; M. Jean Richepin croit — et nous avec lui — qu'il a surmonté cette difficulté ; ces paysans, tout en employant le langage aimé des dieux, restent de vrais paysans, des gars bien en chair ; c’est-à-dire des personnages de « Richepin » et non de Claris, de Florian.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Le Chemineau</hi> comporte cinq décors ; le premier, celui du prologue, un champ de blé au temps de la moisson ; le deuxième, un intérieur rustique ; le troisième présentera une particularité assez curieuse ; il sera le même que celui du prologue, mais à une autre époque de l’année, au moment des labours et, comme vingt ans se seront écoulés, le village que l'on aura vu, au loin, petit, groupant, dans un fouillis d’arbres, ses maisons autour du vieux clocher, le village se sera agrandi; où se trouvait le champ de blé de jadis, une auberge se dressera, profilant son enseigne sur une route neuve. Ces deux décors sont signés Chaperon. Le quatrième nous montrera un verger ; quant au cinquième, ce sera, de nouveau, l’intérieur rustique du deuxième. Aucun de ces décors ne vient d’Angleterre.</p>
+          <p style="txt_Normal">Peu à peu, à l’Odéon, avec le calme, le travail a pu reprendre très sérieusement ; la nouvelle troupe, qui tout d’abord semblait quelque peu disparate, a gagné, s’est fondue, formant un ensemble à peu près homogène.</p>
+          <p style="txt_Normal">L’interprétation du <hi style="typo_Italique" rend="italic">Chemineau</hi> se ressentira certainement de ce progrès. En tête des principaux artistes, il faut citer MM. Chelles, Decori, Janvier, Mmes Segond-Weber et Meuris.</p>
+          <p style="txt_Normal">M. Decori a été engagé spécialement sur la recommandation de M. Richepin qui, écrivant le Chemineau, avait en vue cet excellent artiste pour son principal rôle.</p>
+          <p style="txt_Normal">Mme Segond-weber, habituée plutôt à la tragédie, abordera pour la première fois l’emploi de paysanne. Detail intéressant : cette artiste, au prologue, est une jeune fille ; au deuxième acte, elle a vingt ans de plus ; on assure qu’alors elle sa vieillit sans avoir besoin de se grimer ni de faire grisonner sa noire chevelure ; grâce à un changement de coiffure et a un jeu autre, elle se transforme complètement.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Le Chemineau</hi>, avant de se voir accepté à l’Odéon, a passé par la Comédie-Française ; rue de Richelieu, on ne la trouva pas assez dans le ton de la maison et on le rendit à son auteur, qui ne s’en formalisa nullement.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">M. Jean Richepin, qui descend, peut-être, des Touraniens, ces nomades de l’antique Asie — pour notre part, nous n’y voyons aucun inconvénient — est un fervent de l’athlétisme. Jadis, en sa jeunesse, il a tombé le grand, l'invincible Marseille à la foire de Neuilly. Aujourd’hui, plus rangé, il dédaigne descendre dans l’arène ; mais il cultive, chez lui, l'escrime, la canne, le bâton, le chausson, la savate et la boxe. Ayant un jardin, il pédale chaque matin ; il ne peut se mettre au travail sans avoir ses vingt kilos dans les jambes.</p>
+          <p style="txt_Normal">Si M. Jean Richepin fait une telle gymnastique, ce n’est pas uniquement par plaisir, non, c’est parce qu’il est convaincu qu’un littérateur, pour garder son cerveau en parfait état, doit soigner son corps, ses muscles. Rien de meilleur pour combattre la fatale névrose qu’un bel assaut de boxe ou de bâton.</p>
+          <p style="txt_Normal">Voilà qui ne ressemble guère aux habitudes de nos pauvres petits mignons esthètes.</p>
+          <p style="txt_Normal">Un mot encore ; pour éviter les rhumes et sans doute aussi pour se conserver les idées fraîches, l’auteur des Gueux, par tous les temps, hiver comme été, couche la fenêtre ouverte.</p>
+          <p style="txt_Normal">Nul doute, n'est-ce pas, qu’un tel gaillard n’ait fait du Chemineau un mâle vigoureux et sain ? </p>
+          <p style="txt_Normal">J. Lego</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

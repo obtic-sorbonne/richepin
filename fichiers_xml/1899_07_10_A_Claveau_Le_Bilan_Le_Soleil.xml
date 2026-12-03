@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1899</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1899-07-10</term>
+        <term type="title">Le Bilan</term>
+        <term type="author">A. Claveau</term>
+        <term type="publisher">Le Soleil</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">A. Claveau, « Le Bilan », <hi style="typo_Italique" rend="italic">Le Soleil</hi>, 10 juillet 1899, p. 1.</head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Le drame en vers, qu’on appelait autrefois la tragédie, a fait preuve d’une certaine vitalité. J’ai ouï dire bien souvent qu’il était mort ; on l’enterre trop vite, il essaye encore de tressaillir. C’est ainsi que nous avons eu, à l’Odéon, les <hi style="typo_Italique" rend="italic">Truands</hi> de M. Richepin et la <hi style="typo_Italique" rend="italic">Reine Fiammette</hi> de M. Catulle Mendès. On sait à quel point j’apprécie cette grande virtuosité de Richepin, qui a ressuscité chez nous le romantisme expirant et qui nous donne, çà à là, l’illusion de la poésie elle-même. Quelle puissance et quelle ingéniosité de fabrication ! Il y a tout ensemble, chez cet admirable marteleur de vers, du ciseleur et du forgeron ; il dispose de la double enclume, tour à tour armurier et orfèvre. Mais son art n’a point suffi à faire vivre ses <hi style="typo_Italique" rend="italic">Truands</hi>. Il n’y avait pas mis tout ce qu’il aurait pu y mettre, une action plus vive, une intrigue plus intéressante et plus neuve. Une exhibition de types et de figures n’est point un drame.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

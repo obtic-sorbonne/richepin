@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1900</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1900-01-27</term>
+        <term type="title">Théâtres – Théâtre Antoine : La Gitane, pièce en 4 actes, en prose de M. Jean Richepin</term>
+        <term type="author">Hippolyte Lemaire</term>
+        <term type="publisher">Le Monde illustré</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Hippolyte Lemaire, « Théâtres – Théâtre Antoine : <hi style="typo_Italique" rend="italic">La Gitane</hi>, pièce en 4 actes, en prose de M. Jean Richepin », <hi style="typo_Italique" rend="italic">Le Monde illustré</hi>, 27 janvier 1900, p. 59.</head>
+          <p style="txt_Normal">Dans plusieurs de ses œuvres, drames, romans ou poésies, M. Jean Richepin a décrit avec sympathie les mœurs pittoresques de la libre vie errante. Il lui plaît d’opposer à la veulerie coutumière des civilisés, asservis par la discipline sociale, la farouche indépendance des insoumis et des révoltés, de race ou de tempérament, pour qui la liberté est le premier de tous les biens. Et non seulement il ne cache guère sa prédilection pour ces fiers gueux, mais il réussit souvent à nous la faire partager. </p>
+          <p style="txt_Normal">Cette fois, il les a traités durement. Les gitanos et la gitana qu’il nous montre sont des sauvages si complètement dénués de sens moral, des brutes d’une cruauté si féroce qu’ils ne sauraient inspirer d’autre sentiment qu’une profonde répulsion. Est-ce que M. Richepin, Touranien assagi par l’a^ge et par l’expérience, aurait changé d’avis au sujet de ces inconscients pittoresques qui se réclament de l’antique fatalité pour satisfaire leurs instincts au mépris de toutes les lois, même les lois naturelles les plus incontestables ? Sa pièce permet du moins de le supposer Mais sait-on jamais quand M. Richepin est sincère ? Peut-être a-t-il voulu simplement nous faire peur ? Im aime assez jouer le Croquemitaine et faire trembler les foules… Mais cette fois, comme dit l’autre, il en a trop mis ! Les fantoches sanguinaires qu’il agite devant nous, comme épouvantails, sont vraiment trop sanguinaires… ou trop fantoches. </p>
+          <p style="txt_Normal">Une sorte de vieux gentilhomme a moitié toqué, M. de Fondrilles, a donné asile, dans un coin de son parc, à une famille de bohémiens, vagabonds et pillards, qui passaient dans le pays. Ils y ont installé leur roulotte bien à l’abri, sous les grands arbres, et le séjour dure déjà depuis quelque temps. Le vieux gentilhomme les visite souvent et étudie leurs mœurs. Il veut écrire une étude ethnographique documentée et complète qui lui ouvrira, il y compte toutefois, les portes de l’Institut (section des sciences morales et politiques). La famille des gitanos se compose d’une vieille grand’mère, de ses quatre petits-fils et de sa petite-fille Rita, la cousine des quatre frères. L’ainé de ces derniers, Hourgno, un gars de vingt-cinq ans, de mine superbe et vrai type de la race, gouverne la tribu et la mène au bâton. Tout le mon de lui obéit et pille sous ses ordres. Il ne s’adoucit que pour Rita, la gitana, liée à lui par un amour sauvage et violent, un véritable amour de fauve. Mais Rita est une bonne gitana, c’est-à-dire faite pour ensorceler les hommes et pour les exploiter ensuite au profit de la bohème. Pendant que ses cousins maraudent de tous côtés abusant indignement de l’hospitalité qu’on leur accorde, elle a jeté son dévolu sur le propre neveu du vieux Fondrille, Jacques de Morense, que ses œillades ont allumé. Jacques de Morense est marié : il est père d’une délicieuse fillette. Qu’importe ! Il est de bonne prise pour la gitane, si le destin le veut ainsi. Car Rita ne croit qu’au destin. Les tarots lui ont prédit qu’elle serait riche et capitane à Grenade. Il faut que Jacques de Morense la fasse riche et qu’elle aille ensuite à Grenade se faire couronner. La jalousie même de Hourgno ne saurait être un obstacle à l’accomplissement de sa destinée.</p>
+          <p style="txt_Normal">Mais le farouche Hourgno ne l’entend pas ainsi, ou plutôt si, raisonné par sa vieille sorcière de grand’mère, il consent à laisser Rita tendre ses filets, sa jalousie sauvage est la plus forte : un jour qu’il surprend Rita dans les bras de Jacques, il la blesse d’un coup de couteau et doit s’enfuir pour échapper à la police. Rita ne lui en veut pas, c’est de l’amour cela ! Mais aussitôt qu’il est parti, elle frotte les lèvres de Jacques avec le mouchoir qui a étanché le sang de sa blessure et ayant ainsi effacé, dit-elle, la trace des baisers de la femme légitime, elle se donne à lui parce que c’est son métier de gitane. Jacques est désormais ensorcelé pour la vie. </p>
+          <p style="txt_Normal">Cependant, il a des hésitations et des remords… Il ne voudrait pas faire de peine à sa femme. Rita le met en demeure de choisir entre les deux, et elle fuit en lui faisant entendre, par des strophes d’une poésie sauvage et symbolique, qu’il n’a qu’une chose à faire, c’est de se débarrasser de sa femme en l’empoisonnant et de venir la rejoindre. Et elle attend tranquillement dans la forêt voisine où toute la tribu a retrouvé Hourgno ! Pour être plus sûre qu’on n’aille pas trop vite, ni trop loin Rita a mis le feu à la roulotte. Mais elle commence à s’impatienter. Que fait donc cet imbécile ? Elle envoie aux nouvelles, c’est le vieil idiot de Fondrilles qui se présente et lui apprend que Jacques n’a pas la moindre intention de tuer sa femme. Fureur de la gitane. – Ah ! c’est comme cela ! Alors, c’est Hourgno qui va aller tuer Jacques.</p>
+          <p style="txt_Normal">Elle lui en donne l’ordre en présence de l’oncle qui risque timidement quelques objections… Mais c’est Hourgno qui refuse et commande impérieusement le départ. Rita obéit mais elle ne lui pardonnera pas le refus de tuer un homme pour elle. Elle ne croit plus à son amour. </p>
+          <p style="txt_Normal">En effet, arrivée à Grenade et devenue capitane, comme les tarots l’avaient prédit, elle délaisse Hourgno pour son jeune frère José avec qui elle danse le fandango chaque soir aux acclamations d’un public idolâtre. Les deux frères méditent évidemment de s’entre-tuer pour elle lorsqu’un soir, au moment où elle va entrer en scène, Jacques de Moreuse se présente. Il a quitté sa femme, il a divorcé et il vient se mettre à la discrétion de Rita. Une idée infernale traverse la cervelle de la gitane, celle de se débarrasser des deux lâches amants qui n’ont pas su l’aimer jusqu’au crime, en les faisant s’égorger l’un l’autre. Elle s’assure que Jacques est armé et elle le met face à face avec le terrible Hourgno. Un duel doublement mortel a lieu. </p>
+          <p style="txt_Normal">Rita est vengée et triomphe ! Ivre de joie et de sang, elle enjambe les cadavres pour s’élancer sur la scène avec son José qu’elle peut faire en toute liberté maintenant proclamer son capitan. Les applaudissements éclatent et elle danse avec une frénésie diabolique. Ah ! la séduisante gitane ! </p>
+          <p style="txt_Normal">Cette pièce folle est écrite d’un style vigoureux et sombre, avec de belles éclaircies lumineuses de poète. Que de talent tristement employé !</p>
+          <p style="txt_Normal">Mlle Mellot fait ce qu’elle peut pour envelopper le personnage de Rita d’une poésie mystérieuse et exotique qui en atténue quelque peu la révoltante férocité. Elle n’y réussit qu’à demi, mais ce n’est vraiment pas sa faute. </p>
+          <p style="txt_Normal">M. de Max est un superbe gitano, violemment brutal, aux passions de fauve. Mme Marie Laurent compose avec beaucoup d’art la figure rusée et fanatique de la vieille sorcière gitane. </p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

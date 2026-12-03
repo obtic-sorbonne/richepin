@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898_1</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1898</term>
+          <term type="title">Renaissance du vers dramatique : Jean Richepin et Edmond Rostand</term>
+          <term type="author">Augustin Filon</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">De Dumas à Rostand : esquisse du mouvement littéraire contemporain, A. Colin</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Augustin Filon, « Renaissance du vers dramatique : Jean Richepin et Edmond Rostand », <hi style="typo_Italique" rend="italic">De Dumas à Rostand : esquisse du mouvement littéraire contemporain</hi>, A. Colin, 1898, p. 280-290.</head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Le soleil africain a touché M. Jean Richepin dans son berceau. Puis les hasards de la vie le transportèrent dans une de ces cités flamandes, {281} endormies à l'ombre de leur beffroi que Pater, en Angleterre, et chez nous, George Rodenbach ont si admirablement décrites, Il commença par suivre les chemins battus et fut un bon élève du lycée de Douai où l'on conserve encore de lui des pages plus estimables qu'admirables. Il est entré ensuite à l'École Normale ; le lieu du monde le moins favorable à la culture des poètes qui sont, d'ailleurs, plantes de plein air et de croissance spontanée Après l'Ecole, M. Richepin prit à travers champs pour arriver plus vite à la gloire, il eut une légende avant d'avoir une réputation. Les brasseries du quartier latin l'ont vu dans un étrange costume : veston de velours, ceinture de soie rouge, culottes collantes, bottes et feutre mou. Ecuyer, gymnaste, athlète amateur, on dit qu'il accompagna un cirque forain dans ses tournées en province, et qu'il attirait la foule dans certains « numéros » exceptionnels. Tout jeune il se créa une famille sans renoncer à ses allures vagabondes. Il écrivit pour Sarah Bernhardt un drame de <hi style="typo_Italique" rend="italic">Nana Sahib</hi> ; il le joua à la Porte-Saint-Martin et, sous la tunique brodée du prince hindou, mourut tous les soirs au haut de son bûcher dans les bras de l'illustre tragédienne. Un beau matin, il rentra chez {282} lui, embrassa sa femme et ses enfants et, pendant un an ou deux, eut l’air de vouloir se faire oublier. Mais cette retraite mit, au contraire, le sceau à sa légende. Il y a des gens heureux. Plus ils se taisent, plus on parle d'eux. S'ils entraient à la Trappe, ce serait pour eux une réclame sans égale.</p>
+          <p style="txt_Normal">Mais il ne suffit pas d'attrouper les badauds autour de soi par des excentricités plus ou moins voulues. Si l'on n'a rien à leur montrer ils se retirent mécontents et ne reviennent plus. Heureusement ce n'était pas le cas de M. Richepin. Il se serait babillé comme vous et moi, il se serait couché à dix heures, levé à six, aurait pris son déjeuner et son dîner à des heures régulières : il n'en eut pas moins été un grand poète, le poète des Gueux et de la Mer, Plus grand peut-être qu’il n'a été, car il eût gardé pour ses vers toute sa flamme, toute sa passion, toute son électricité intellectuelle.</p>
+          <p style="txt_Normal">Il a écrit des romans que je demande la permission de ne pas admirer. Ils me déconcertent par un mélange déplorable du réalisme le plus effréné avec un idéalisme presque fou. C'est du<lb/>symbolisme sauce Zola. Quant aux drames de {283} M. Richepin, ils n'avaient guère été jusqu'à présent que des ébauches de mélodrames, avec, çà et là, des étincelles de poésie. Tout d'un coup, voici que, par <hi style="typo_Italique" rend="italic">le Chemineau</hi>, M. Richepin a réconcilié, dans une même admiration, les amis et les ennemis de son talent. J'ai subi, comme tout le monde, le charme extraordinaire de cette pièce et j'essaie de m'expliquer ce qui m'a charmé.</p>
+          <p style="txt_Normal">La moisson s'achève chez maître Pierre. Tout a marché à merveille, grâce à un diable d'homme dont la gaîté et les chansons soufflaient la belle humeur et le courage autour de lui. D'où vient-il ? De partout et de nulle part. Comment se nomme-t-il ? Pas de nom. On l'appelle le Chemineau. Oui, chemineau, pas plus! Un passant, un bonhomme Qui mène tout, la joie et la peine, en chantant. La peine des autres aussi. Toinette, la petite servante de maître Pierre, n'a pu s'empêcher de lui donner son cœur. Lorsque le séduisant vagabond, la moisson finie, s'éloigne, avec son éternelle chanson aux lèvres, la pauvre fille demeure avec son chagrin, auquel s'ajouterait bientôt la honte si François, le premier valet, un brave homme, déjà grisonnant, ne s'offrait pour servir {284} de protecteur à la délaissée et du père à l'enfant du Chemineau. </p>
+          <p style="txt_Normal">Donc la vie a eu des douceurs inespérées pour Toinette. Son fils a grandi, est devenu un bon travailleur. Il cultive leur terre à la place de François que la paralysie cloue dans son fauteuil. Tout irait bien si le fils à Toinette et la fille à maître Pierre ne s'avisaient de s'aimer. Maître Pierre est riche, orgueilleux, avare. Non seulement il ne consentira pas à ce mariage, mais il a juré la ruine de François et de sa famille. Toinet, désespéré, court les cabarets. Le malheur est entré dans la maison, si longtemps paisible et prospère. C'est à ce moment que reparaît le Chemineau, ramené par le hasard dans ce lieu qu'il ne reconnaît pas. À la vue des souffrances, dont il a été la première cause, se réveillent en lui, l'une après l'autre, d'abord la mémoire, puis la tendresse, puis la conscience, et enfin la volonté de faire le bien. Par quels moyens viendra-t-il à bout de maître Pierre ? Moitié en lui rendant service, moitié en l'intimidant, car il joue le sorcier en perfection, notre Chemineau. Tant et si bien que voilà les amoureux mariés, Toinette rassurée et le vieux François qui meurt en paix. Bonne {285} occasion pour le Chemineau de devenir un bon paysan comme les autres, un heureux parmi des heureux. Allons donc ! Et la grande route qui le réclame, le fascine, l’hypnotise !... Certain soir de Noël, pendant que les femmes sont à la messe de minuit, que l'oie grasse du réveillon rôtit devant le foyer et que les « Lugnots », au dehors modulent leur cantilène, le vagabond s'élance à travers la nuit.</p>
+          <quote rend="quotation" style="txt_Citation">... Va, Chemineau, chemine !</quote>
+          <p style="txt_Normal">Il remplira jusqu'au bout son destin et ne s'arrêtera que pour mourir.<lb/>Telle est la pièce. C'est un de ces sujets qu'on accepte sans résistance, mais non de ceux qu'on salue comme une trouvaille. Le secret du succès est donc ailleurs.</p>
+          <p style="txt_Normal">Aurais-je, par hasard, été dupe du jeu des artistes ? Certes, la troupe de l'Odéon, dans ces dernières années, ne s'est jamais montrée plus à son avantage que dans le <hi style="typo_Italique" rend="italic">Chemineau</hi>, Mais il n'y avait là, cependant, aucun de ces talents souverains et dominateurs qui suspendent pour un moment, chez le spectateur, l'action du sens critique. Comment ai-je été amené à subir et presque {286} à goûter des fictions qui, d'ordinaire, me déplaisent, et, parfois, m'irritent, cette bonté des primitifs, cette poésie innée, cette âme simple, profonde et tendre du peuple, à laquelle je ne crois point, à laquelle personne ne croit ? Comment ai-je pu seulement écouter des paysans qui parlent en vers, et être ému, et applaudir ? Je cherche et quand j'ai trouvé la réponse, je suis encore plus étonné qu'auparavant. M. Richepin s'est emparé de moi, il a réduit à néant mes objections en employant le môme procédé qui m'exaspérait dans ses romans, par le mélange de l'idéalisme et du réalisme. Cette découverte est propre à donner de la modestie aux critiques et à les guérir de la confiance exagérée qu'ils seraient tentés d'accorder à leurs formules préconçues. En littérature, mais surtout en matière de drame poétique, tout est bien ou tout est mal suivant les cas et suivant les heures. Un vieux vaudevilliste avec lequel j'essayais, il y a bien des années, de mettre sur ses pieds un scénario et à qui je montrais les absurdités par où il nous faudrait passer, me répondait avec une grimace comique : « On a du talent ou on n'en a pas ». D'ordinaire, c'est la seconde alternative qui se {287} réalise : on n'a pas de talent. M. Richepin en a, et beaucoup.</p>
+          <p style="txt_Normal">D'abord il y a ce vers : une merveille d'élasticité et de flexibilité. Il se brise, si l’on veut, en autant de morceaux qu'il a de syllabes pour traduire le laconisme brutal et grognon du paysan. Il reçoit les mots les plus humbles, mais, je ne sais comment cela se fait, au lieu d'être vulgarisé par eux, il les anoblit. Il a toutes les libertés de la prose, mais il garde, en môme temps, toute la dignité et toute la grâce du vers, c’est dans ce vers étonnant que communient les deux formes de l'art et que Hugo embrasse Zola.</p>
+          <p style="txt_Normal">Ce vers est amphibie. Tout à l'heure il pataugeait dans la boue, et picorait les immondices de la basse-cour. Maintenant, d'un coup d'aile, il est en plein ciel, il vole, il plane, il reprend toute son ampleur et son harmonie. Comment justifier ces alternatives ? De la façon la plus simple. La poésie est une effervescence soudaine de l'Ame sous l'influence d'un grand sentiment, d'une forte émotion. Parmi les personnages du <hi style="typo_Italique" rend="italic">Chemineau</hi>, la plupart n'auront que des pensées bestiales et grossières. Mais la droiture et le dévouement de François, l'amour que Toinette éprouve au premier acte {288} pour son amant et, dans les actes suivants, pour son fils, mettront sur leurs lèvres un langage qui, sans efforts, monte et s'élève avec leur sentiment. Quant au Chemineau lui-même, avant que je sache rien de lui, avant qu'il ait paru en scène, avant même que le rideau soit levé, je l'ai entendu chanter et je devine à qui j'ai affaire. Cette voix vibrante, hardie et chaude, qui remplit l'espace, c'est tout un caractère, toute une psychologie et je la comprends sans difficulté, précisément parce qu'on ne me l'explique pas. L'auteur ne discute point avec moi, n'essaie pas de me persuader que tous les coureurs de grande route sont ainsi. Il sait qu'on regard du Chemineau qui chante il y a le Chemineau qui assassine, et entre les deux beaucoup de vulgaires pauvres diables qui ne valent pas la peine d'être décrits. Le sien est une exception. Il fait le mal par sensualisme, le bien par pitié (et la pitié est aussi une forme de la sensualité). Il incarne la paresse, non celle qui sommeille à la même place, mais la paresse inquiète et voyageuse, qu'accompagne une éternelle soif de mouvement et d'inconnu. Sa destinée est d'être une fantaisie vivante qui marche à côté de la réalité, à côté du devoir. {289} Serons-nous surpris qu'un toi homme parle en poète ? Mais il est la poésie même ! Et souvenez-vous, je vous prie, quelle que soit d'ailleurs votre<lb/>théorie favorite sur l'origine de l’<hi style="typo_Italique" rend="italic">Iliade</hi> et de l’<hi style="typo_Italique" rend="italic">Odyssée</hi>, quo les poèmes homériques ont été l'œuvre d'un ou de plusieurs chemineaux. Chemineaux aussi, les trouvères et les troubadours. Chemineaux encore, à leur manière, Villon, Cervantes, Burns, Richepin lui-même, que tourmente, peut-être, en son âge mûr assagi et apaisé, la nostalgie des grandes routes<note xml:id="ftn1" n="1" place="foot" style="txt_Note" type="standard"><p>En expliquant le succès du <hi style="typo_Italique" rend="italic">Chemineau</hi>, n’ai-je pas expliqué, jusqu’à un certain point, l’échec de <hi style="typo_Italique" rend="italic">la Martyre</hi>, donnée ce printemps au Théâtre-Français. Cette pièce a rappelé <hi style="typo_Italique" rend="italic">Polyeucte</hi> par le sujet et <hi style="typo_Italique" rend="italic">Frédégonde</hi> par les recettes. Dans <hi style="typo_Italique" rend="italic">le Chemineau</hi>, M. Richepin mettait en scène des sentiments qu’il a éprouvés ; dans <hi style="typo_Italique" rend="italic">la Martyre</hi> il faisait parler des croyances qu’il n’a pas et dont il s’est brutalement moqué, mais devant lesquelles il est de bon goût de s’incliner quand on est sur le seuil de l’Académie. Malheureusement, en littérature, rien de ce qui est artificiel n’a la vie longue, et les néo-chrétiens s’en apercevront. </p></note>.</p>
+          <p style="txt_Normal">L'année 1897 ne s'est point achevée sans nous apporter encore, dans ses derniers jours, une œuvre aussi belle, plus belle peut-être, et à laquelle on a fait une réception encore plus enthousiaste, soit parce que l'auteur, à cause de sa jeunesse, éveille des espérances encore plus vives, soit parce que les signes du génie y {290} éclatent d'une façon encore plus libre et plus spontanée que dans le Chemineau. Il s'agit de <hi style="typo_Italique" rend="italic">Cyrano de Bergerac</hi>, le drame donné à la Porte- Saint-Martin par M. Edmond Rostand.</p>
+          <p style="txt_Normal">[…]<lb/>
+					</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

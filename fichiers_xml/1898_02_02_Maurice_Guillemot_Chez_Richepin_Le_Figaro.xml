@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1899</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1898-02-02</term>
+        <term type="title">Chez Richepin</term>
+        <term type="author">Maurice Guillemot</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Guillemot, « Chez Richepin », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 2 février 1898, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Est-ce à cause de ce vilain matin d'hiver, au ciel gris lourd de neige ? la maisonnette de la rue Galvani m'a paru toute triste, avec les arbres squelettes, avec la niche du chien vide, un silence inhabité.</p>
+          <p style="txt_Normal">Impression fugace — préconçue peut-être ! — et qui s'envole lorsque, dans le pavillon, au bout du jardin, je trouve le poète à sa table de travail, dans le décor pittoresque de son home familier. </p>
+          <p style="txt_Normal">Des soies éclatantes chatoient au plafond, un plâtre tourmenté de Rodin met une clarté voluptueuse à l'angle de la haute cheminée, les livres font un revêtement bariolé aux murs; des portraits-icônes sont là, Banville, Baudelaire, et aussi des enfants groupés en tendresse avec leur père ; un poignard luit, accroché à la grande chaise de bois sculpté dont les montants sont des têtes d'aigle menaçantes ; sur le bureau, parmi un amoncellement de paperasses, les derniers feuillets du manuscrit pour Sarah Bernhardt, la pièce qui sera jouée à la Renaissance l'an prochain. </p>
+          <p style="txt_Normal">En costume de velours éteint à côtes, culotte courte, bas blancs, Richepin, tant de fois, décrit, a toujours son étrange aspect ; la toison des cheveux apparaît un tantinet poudrée à frimas.</p>
+          <p style="txt_Normal">— Oui, je sais cette disparition des Romanis, leur en-allée vers la, Belgique ; je reçois du pays de mes parents, là-bas, un journal local, <hi style="typo_Italique" rend="italic">le Nord de la Thiérache</hi>, et il est tien rare qu'il n'y soit pas question des marligodgiers, comme on les appelle ; ils suivent toujours cette vallée de l'Oise, c'est leur route ; les lapins ont dans les bois des coulées ainsi qu'ils pratiquent, malgré les collets et les pièges ; on en prend quelques-uns, ça ne les fait pas changer. Et il y a longtemps qu'ils passent là parmi ces vanniers, car ils y ont modifié la race : c'est un pays de blonds, les enfants s'appellent des ch'tiots blonds, et cependant on trouve des bruns à la peau verte ou bronzée, avec des moustaches frisées ou de Kalmouk. L'année dernière, il y a eu une arrivée pareille à celle que j'ai décrite dans <hi style="typo_Italique" rend="italic">Miarka</hi> : </p>
+          <p style="txt_Normal">« Défilaient, à la queue leu leu-les cinquante autres chariots, les uns remis à neuf, les autres antiques et délabrés, tous bondés de femmes, d'enfants, de vieillards, et la plupart accompagnés d'un ou deux ours que menaient des hommes portant en travers de la nuque, le long bâton romané. »</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Miarka, la fille à l'ourse</hi>, ce merveilleux poème en prose, est un des vingt-cinq volumes de Richepin ; à cet œuvre déjà nombreux qu'est-ce qui va s'ajouter ? L'occasion se présentait de le savoir : </p>
+          <p style="txt_Normal">— En même temps que mon drame... au Théâtre-Français — il y avait <hi style="typo_Italique" rend="italic">Martyre !</hi> de d'Ennery, <hi style="typo_Italique" rend="italic">les Martyrs</hi> de Chateaubriand, j'avais pensé à ce titre <hi style="typo_Italique" rend="italic">Vers la foi</hi>, mais j'avais fait <hi style="typo_Italique" rend="italic">Vers la joie</hi>, enfin cela s'appelle <hi style="typo_Italique" rend="italic">la Martyre</hi> — je publierai une suite de <hi style="typo_Italique" rend="italic">Contes romains</hi> qui se passent à cette même époque, puis au printemps ou à l'été un volume de <hi style="typo_Italique" rend="italic">Contes et Légendes</hi> <hi style="typo_Italique" rend="italic">en vers</hi>, je vous signale cette particularité, il ne s’y trouve pas un seul alexandrin ; le titre, qu'on ne me prendra pas, je suppose ? <hi style="typo_Italique" rend="italic">la Bombarde</hi>, le mot étant admis dans les deux sens, signifiant d'abord ce vieil instrument de musique dont on se sert encore en Bretagne, qu'on joue entre ses dents, ensuite la chose de guerre, parce qu'une partie de ces vers sont des chants de révolution, de révolte plutôt. </p>
+          <p style="txt_Normal">— Vous avez lu lundi rue de Richelieu ? </p>
+          <p style="txt_Normal">— Oui, il y a deux ans que c'est terminé, et ça sera long à monter ; j'ai trente personnages parlants, sans compter la figuration très importante ; on verra là de vrais Romains, non pas les pompiers habituels ; M. Chaineux, le nouveau dessinateur de la Comédie-Française, qui est un archéologue, prépare des reconstitutions extraordinairement exactes ; M. Heuzey s'est mis à notre disposition, lui qui fait des cours sur la draperie antique ; son concours sera précieux, car il y aura aussi tout le petit monde de Rome, des cabaretiers, des chrétiens, des esclaves ; Le poète, repris par son art, hausse le ton de la voix, s'enflamma, oublie tout à fait, en son beau rêve de romantisme, les réalités douloureuses parfois de la vie, que les chroniqueurs avec trop de passion documentaire enregistrent ; M. Guilloutet et son fameux mur infranchissable avaient raison : d'un écrivain nous importent seules les œuvres; les prochaines de Jean Richepin seront donc une pièce et deux volumes que nous avons indiqués. </p>
+          <quote rend="quotation" style="txt_Citation">Le poète est un chant qui vole à nos oreilles, </quote>
+          <quote rend="quotation" style="txt_Citation">Il vit dans un rayon, </quote>
+          <p style="txt_Normal">a dit Victor Hugo, nous aurions mauvaise, grâce à le vouloir banaliser dans la morne bourgeoisie.</p>
+          <p style="txt_Normal">En me retirant, je remarquai en un coin du cabinet de travail une valise à peine défaite, avec à côté des babouches de voyage ; ces traces d'une absence momentanée vont, disparaître, le retour est définitif. La maisonnette m'a paru toute gaie quand je me retirai, des oiseaux pipouittaient dans le jardin, et Tiarko, le garçonnet, me salua d'un gentil sourire au passage. </p>
+          <p style="txt_Normal">Maurice Guillemot</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

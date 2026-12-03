@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1897_1</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1897</term>
+          <term type="title">L’athlète et le poète Jean Richepin</term>
+          <term type="author">Adolphe Brisson</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Portraits Intimes, troisième série, Armand Colin et Cie, éditeurs</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Adolphe Brisson, « L’athlète et le poète Jean Richepin » <hi style="typo_Italique" rend="italic">Portraits Intimes,</hi> troisième série, Armand Colin et Cie, éditeurs, 1897, p. 21-28. </head>
+          <p style="txt_Normal">Cette fois, je n'ai pas vu sa robe rouge. Le poète était couché sur un lit de douleurs mais, au premier coup d'œil, je fus rassuré. Il avait le regard vif, le teint frais, la voix sonore. La poignée de main qu'il me donna respirait (si j'ose ainsi dire) la santé. Et il me conta son infortune. L'autre matin, il se livrait, avec son fils, à un assaut de savate, pour s'entretenir les muscles ; et, se sentant très en forme, il eut la malheureuse tentation d'en abuser ; il joignit au coup de talon classique un jeté-battu. En un mot, il voulut faire des grâces et s'abîma le genou. Il subit le juste châtiment de son imprudence. La Faculté lui a ordonné l'immobilité. Ce qui ne l'empêche pas de se rendre en voiture au théâtre pour y surveiller ses répétitions. Mais jusqu'à midi chaque jour il se repose.</p>
+          <quote rend="quotation" style="txt_Citation">« C'est donc bien amusant la savate ? »</quote>
+          <p style="txt_Normal">Jean Richepin sourit, et je discerne en ce sourire comme une nuance de pitié affectueuse.</p>
+          <quote rend="quotation" style="txt_Citation">« C'est vrai ! vous êtes un profane, vous ignorez les plaisirs de l'athlétisme »</quote>
+          <p style="txt_Normal">Il les connaît et les savoure tous. Jadis, il lui arriva de « tomber » Marseille à la foire de Neuilly. Maintenant, plus discret, ayant renoncé à vagabonder sur les {22} grandes routes, il ne s'exerce plus qu'en famille. Son vaste jardin de la rue Galvani lui sert d'arène et de champ d'entraînement. Il cultive simultanément l'escrime, la boxe, le chausson, le bâton, la canne il soulève des poids et des haltères, s'intéresse au trapèze, monte à cheval et franchit, sur le « vélo », des distances fabuleuses. Ses fils l'assistent en ces divers travaux, qui se peuvent comparer à ceux d'Hercule. Jacques, l'aîné, est un cycliste éminent (à la bicyclette trop prosaïque il préfère les roues inégales, l'une gigantesque, l'autre minuscule du bicycle). Il enfourche cet instrument. Tandis qu'il est en pleine vitesse, son cadet, Tiarko, prend un vigoureux élan et le rejoint d'un bond sur la selle. On ne fait rien de mieux ni de plus difficile aux Folies-Bergère. Jean Richepin y pourra débuter quand il lui plaira. « Les frères Richepin's, jeux icariens ». Chacun, dans la troupe, aura son emploi ; Jean représentera la force, Jacques et Tiarko l'agilité, et leur petite sœur, la mignonne Sacha, âgée de six ans, la poésie, car elle module déjà avec grâce les chansons de Miarka « la Fille à l'Ourse ». Je leur prédis un joli succès !...</p>
+          <p style="txt_Normal">« Ne croyez pas, reprend Richepin, que ce soit tout à fait pour m'amuser que je m'adonne à ces violents exercices. J'y prends du plaisir, il est vrai. Mais je les considère comme indispensables à ma santé. Ils constituent par excellence l'hygiène de l'homme de lettres. »</p>
+          <p style="txt_Normal">Eh quoi ! un littérateur est-il obligé, pour garder son cerveau en équilibre, de savoir dessiner un « moulinet » ou détacher dans les règles un « coup de pied bas » ? Parfaitement Jean Richepin pense que la boxe est le meilleur remède contre la névrose. Nous ne brûlons pas assez. Nous demeurons assis sur notre chaise toute la journée, et le soir nous allons dîner en ville. Nous mangeons des truffes, nous buvons des vins meurtriers, {23} nous nous endormons à demi congestionnés, nous nous réveillons la tête lourde.</p>
+          <p style="txt_Normal">« Vous couchez-vous au moins la fenêtre ouverte ? » poursuivit Richepin.</p>
+          <p style="txt_Normal">Je dois avouer que mes fenêtres sont, durant la nuit, soigneusement calfeutrées. Je crains même qu'on y ait ajouté des bourrelets. Horreur ! Jean Richepin laisse entrer dans sa chambre la froide bise. Qu'il pleuve, qu'il vente, qu'il neige, les éléments déchaînés se jouent autour de son lit. Il y a quelques années, il attrapa une méchante grippe et il jura de traiter par le mépris cette fâcheuse indisposion. Il se tenait comme le commun des mortels dans un appartement chauffé il éteignit son calorifère, il affronta les plus basses températures. Il jeta au Rhume un orgueilleux défi. Et le Rhume n'osa plus pénétrer dans sa maison. Le poète m'exhorte vivement à essayer ce système.</p>
+          <p style="txt_Normal">« Je vous conseille aussi de faire, chaque matin, un petit quart d'heure de gymnastique en chambre. La gymnastique en plein air est préférable, assurément. Mais la gymnastique en chambre n'est point à dédaigner. C'est par elle que j'ai guéri mon médecin, le docteur Chantemesse, qui avait une tendance à l'embonpoint. Je l'ai supplié d'essayer des mouvements d'assouplissement. Connaissez-vous les mouvements d'assouplissement ? Allons, Jacques, donne-nous une séance »</p>
+          <p style="txt_Normal">Jacques, qui est mince et vigoureux comme un jeune héros d'Homère et qui est poète et musicien, et qui sait le grec comme un docteur en Sorbonne, S’étend-à terre et se relève par une lente et souple flexion des reins. Cela est parfaitement exécuté et sans effort apparent. Et cela suffit pour activer la circulation du sang, raffermir les chairs et éliminer les graisses. Et voilà pourquoi ni Jean Richepin, ni aucun Richepin ne {24} prendra jamais du ventre. Le bedon n'existe pas chez les Richepin.</p>
+          <p style="txt_Normal">« Vous irez à cent ans, dis-je au poète.</p>
+          <p style="txt_Normal">– Je l'espère bien », me répond-il.</p>
+          <p style="txt_Normal">Et réellement l'auteur du Flibustier, à moins qu'il ne meure d'une mort tragique, doit devenir centenaire. L'hiver, il ne se met au travail qu'après avoir fait cent cinquante fois de suite en vélo le tour de son jardin, soit vingt kilomètres parcourus à grande allure. Une suée formidable. Une friction. Et désormais, il se sent à l'aise. Il peut appeler la Muse. Il est en état de fournir dix heures d'un labeur intensif. L'été, c'est le repos complet, l'oubli des choses intellectuelles. On ferme les cahiers, les manuscrits, on s'en va dans un petit port perdu de Bretagne on y retrouve le bateau à voile que l'on réveille de son long sommeil, à qui l'on fait une pimpante toilette. Et vogue la galère ! On tire des bordées. On pêche le maquereau et le merlan. Jean Richepin est le capitaine, Jacques le pilote et Tiarko le moussaillon. Mme Richepin, qui a le pied solide et qui paraît être la sœur de ses fils, s'associe à ces excursions aventureuses. Elle cuisine à bord quelque succulente bouillabaisse en souvenir de son w pays. Et l'on se dit que la vie est bonne Et l'on ne songe guère, en cet instant, aux petits potins du monde des lettres, à ce qui se dit sur le boulevard. Les yeux s'emplissent de soleil, le cœur s'emplit de vaillance. Et l'on rentre à Paris, armé pour de nouveaux combats !</p>
+          <p style="txt_Normal">En attendant que Richepin débute aux Folies-Bergère, il échafaude des scénarios, rime des strophes, construit des romans, improvise des articles de journaux. Sa valise, la légendaire valise où il enferme ses ouvrages ébauchés, devient trop petite, elle déborde. Il s'est exercé dans tous les genres, avec une surprenante fécondité. Mais celui de tous qu'il préfère est le {25} théâtre. Il se passionne pour la forme dramatique. Dès son extrême jeunesse, il composait, pour sa seule satisfaction, des tragédies qui n'avaient aucune chance d'être jouées. Il est revenu, vers le milieu de sa carrière, à ses premières amours, et il est bien résolu à suivre désormais cette voie, qui lui a valu de beaux succès. Il alimentera de drames en vers le premier et le second Théâtre-Français. Jean Richepin est doué d'un tempérament de créateur. Il y a en lui une force, quelquefois mal réglée, mais qui s'impose à l'admiration. Je voudrais savoir comment l'inspiration naît en son esprit, comment il trouve ses sujets de pièces, par quelles phrases passe l'œuvre d'art, depuis la conception jusqu'à l'enfantement, de quelle façon elle se présente, quelles transformations elle subit…</p>
+          <p style="txt_Normal">« A quel moment, quand vous écrivez pour le théâtre, éprouvez-vous la plus vive joie ? Est-ce lorsque le drame s'ébauche en vous, lorsque l'idée mère vous apparaît, ou lorsque vous procédez à l'exécution ? »</p>
+          <p style="txt_Normal">Jean Richepin n'est point embarrassé pour répondre. Et d'abord, ses œuvres ne dérivent presque jamais d'une idée abstraite, mais plutôt d'une « vision concrète ». Certains auteurs partent d'un trait de mœurs ou de caractère, ou bien ils imaginent une péripétie essentielle, autour de laquelle les événements accessoires se viennent grouper. Richepin, lui, voit du premier coup son principal personnage. A la suite d'une lecture, ou d'une méditation, ou d'une circonstance accidentelle, soudain, une figure se dresse. Ce sera le héros de son prochain drame. Il sort de sa tète comme la déesse sortait du front de Jupiter. Il con- temple ce héros hypothétique, il vit avec lui, il en parle comme d'un être réel, il le présente à ceux qui l'entourent, il le décrit à Mme Richepin, à Tiarko. Il semblé qu'un nouvel hôte s'installe au logis, où, d'ailleurs, il reçoit l'accueil le plus empressé. Et peu à peu,{26} il se modèle, ses contours se précisent, il revêt son allure définitive, il se meut dans une atmosphère historique nettement déterminée on en arrive à découvrir d'où il vient, où il va, quelles sont ses pensées, à quelles catastrophes il est voué. Un beau jour, après des mois de recherches et de discussions contradictoires, la statue est achevée. Le drame est prêt. Il n'y a plus qu'à le mettre sur le papier.</p>
+          <p style="txt_Normal">« Cette période est fort agréable. J'ai l'impression de pétrir entre mes doigts une créature vivante et de lui donner une âme. Mais très enivrante aussi est l' « écriture »</p>
+          <p style="txt_Normal">Chercher le mot qui peint, l'épithète juste, la rime sonore, se baigner dans l'onde lyrique du discours, quelle ivresse Jean Richepin apporte à cette besogne une fougue extraordinaire. Il s'y rue littéralement, comme les guerriers, ses aïeux, montaient à l'assaut. Il est obligé, en se relisant, d'émonder sa verve luxuriante et parfois luxurieuse et de porter la cognée dans cette végétation de forêt vierge. Mais tandis qu'il compose, lorsque sa cervelle s'échauffe à la griserie du verbe, il est heureux, très heureux. Et il est heureux également, lorsque sa pièce prend forme sur les planches, entre les mains des acteurs. Les répétitions le passionnent, sauf peut-être les dernières qui sont un peu énervantes. Ce travail, que d'aucuns trouvent fastidieux, l'enchante et lui procure des jouissances infinies. Oh ! ces poètes ! Leur imagination change en beautés les pires laideurs Encore faut-il distinguer entre les poètes. Jean Richepin n'est pas un poète compliqué et maladif ; c'est un aède, c'est un matelot, c'est un lutteur, c'est un soldat. Il ne chante que les batailles qu'il serait capable de gagner. </p>
+          <p style="txt_Normal">Sa tête est toute bouillonnante de projets, qu'il m'a développés avec enthousiasme. Il rêve de fonder un Théâtre municipal, consacré à la gloire de la ville de {27} Paris, et de l'alimenter à lui tout seul, en y faisant jouer de grands drames patriotiques. Les époques de notre histoire reconstituées ; évoquées devant le peuple ; un amalgame de grandeurs et de bouffonneries, l'épopée et la farce, les pompes du Louvre, les parades du pont Neuf, les conquérants et les bateleurs, Tabarin et Napoléon. Ce plan est vaste, mais il n'est pas pour effrayer un tel homme. On me dirait que sa valise, sa terrible valise, renferme déjà dans ses flancs gonflés quatre ou cinq siècles d'histoire de France, divisés en actes et en tableaux, que je n'en sérails pas autrement surpris. </p>
+          <p style="txt_Normal">« Je réserve ce dessein pour ma vieillesse… »</p>
+          <p style="txt_Normal">En attendant, il est tout à ses œuvres achevées et particulièrement à la Martyre, que la Comédie-Française représentera dans quelques mois. En ce dernier ouvrage, paraîtront les deux Mounet dans deux rôles à leurs tailles. Mounet-Sully fera un apôtre, une sorte de Christ très noble et très pur. Paul Mounet ne sera qu'un gladiateur, mais quel gladiateur ! On n'en aura pas connu un pareil, depuis le règne de Dioclétien.</p>
+          <p style="txt_Normal">« J'espère, s'écrie Richepin, que la censure ne commettra pas l'infamie de lui imposer un maillot Il faut que le public voie au naturel sa poitrine, ses cuisses, ses bras musclés Et qu'on n'invoque pas la pudeur ! Paul Mounet quand il est nu est beau comme l'antique. Le beau n'est pas indécent. »</p>
+          <p style="txt_Normal">Donc, la Martyre nous procurera des sensations exceptionnelles. Et peut-être y puisera-t-on, d'autre part, un enseignement philosophique. L'action de la pièce se déroule quelques centaines d'années après Jésus : L'auteur a soigneusement étudié cette période de la décadence romaine, et il assure qu'elle offre, avec le temps actuel, une analogie frappante. Ce sont, sinon. les mêmes mœurs (nous sommes moins sanguinaires), {28} tout au moins les mêmes travers. Alors, comme aujourd'hui, les gens du monde se mêlaient d'écrire, et les femmes du monde étaient dévorées du besoin de s'exhiber dans des représentations théâtrales. Il y avait déjà des « Bodinières » où les patriciennes s'offraient avec délices aux applaudissements de la foule et déjà l'on s'assemblait, en des <hi style="typo_Italique" rend="italic">five o’clock</hi>, pour écouter des vers précieux. Toutes les sociétés vieillissantes ont ainsi des traits communs, symptômes des orages à venir.</p>
+          <p style="txt_Normal">« Il est bien évident, conclut avec sérénité Richepin, qu'un effroyable branle-bas se prépare qui doit tous nous balayer !»</p>
+          <p style="txt_Normal">A ce moment, ses talents d'athlète lui seront d'un grand secours. Mais les poètes sont aimés des dieux. Peut-être la tempête populaire, si jamais elle souffle sur Paris, épargnera-t-elle la maisonnette et le jardin de la rue Galvani cette maison pleine de vertus et ce jardin plein de roses.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1898-08-13</term>
+        <term type="title">Les petites enquêtes du Figaro : l’idéal à vingt ans</term>
+        <term type="author">Jean Bernard</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Bernard, « Les petites enquêtes du Figaro : l’idéal à vingt ans », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 13 août 1898, p. 4.</head>
+          <p style="txt_Normal" rend="ad_local_justifié_italique">Quel était votre idéal de la vie à 20 ans ? L'âge mûr l’a-t-il réalisé ? </p>
+          <p style="txt_Normal" rend="ad_localcentregras">M JEAN RICHEPIN</p>
+          <p style="txt_Normal">Il faut forcer l'aurore à naître en y croyant. </p>
+          <p style="txt_Normal">(<hi style="typo_Italique" rend="italic">Pensée inédite</hi>.) Jean Richepin. </p>
+          <p style="txt_Normal">Quel pouvait bien être le rêve de jeune homme de ce colosse nouvellement sorti de l'Ecole normale, la tête bourrée de grec et de latin ? </p>
+          <p style="txt_Normal">Il ébauchait des études de médecine, bientôt abandonnées. On a raconté que son humeur vagabonde l'avait conduit quelque temps dans des baraques de saltimbanques, où il jonglait avec des poids et s'amusait à rouler dans la sciure de bois les lutteurs de profession. C'est bien, possible ! Toujours est-il que les hommes graves d'aujourd'hui, qui étaient étudiants il y a une trentaine d'années, se souviennent avoir vu, par les rues du quartier Latin ; trois poètes errer après la fermeture des brasseries, et chanter à tue-tête une ballade bien connue des jeunes d'alors, mais que je ne saurais répéter ici. </p>
+          <quote rend="quotation" style="txt_Citation">Philistins, épiciers... !</quote>
+          <p style="txt_Normal">C'étaient Raoul Ponchon « au nez fleuri », Maurice Bouchor « aux boucles blondes » et Jean Richepin « aux cheveux crépus », ces cheveux qui lui donnent la physionomie de quelque héros antique. Et il me souvient que, le soir de la première représentation de l'acteur Novelli, à la Renaissance, il y a trois mois, Jean Aicard vint présenter Jean Richepin au comédien italien qui s'écria : </p>
+          <p style="txt_Normal">— Oh ! la belle tête d'empérour roumain ! </p>
+          <p style="txt_Normal">A vingt ans, la tête avait déjà, ce profil original. Quel était son rêve ?... </p>
+          <p style="txt_Normal">Le voici : </p>
+          <quote rend="quotation" style="txt_Citation">A vingt ans, mon idéal de la vie était de vivre avec le plus d'intensité possible, physiquement, intellectuellement et moralement. Je l'ai réalisé de mon mieux. </quote>
+          <p style="txt_Normal">Jean Richepin. </p>
+          <p style="txt_Normal">Il n'a pas à se plaindre. Il a voulu des émotions fortes : elles ne lui ont pas manqué depuis le jour où il débutait comme comédien à Rennes, dans un concert de bienfaisance ; car ce fut là son vrai début comme acteur. Son idéal de poésies avait commencé avant la vingtième année. Il rêvait théâtre avant de sortir du collège. Elève de seconde au lycée Napoléon, il avait treize ans à peine, quand, un jeudi, il alla entendre à l'Odéon une adaptation de <hi style="typo_Italique" rend="italic">Macbeth</hi> que jouait Taillade. </p>
+          <p style="txt_Normal">— Cette pièce me frappa tellement, me disait un jour Richepin, Taillade fit sur moi une telle impression que mon jeune cerveau, en garda longtemps l'empreinte. Et, dès ce moment, je désirai écrire une pièce de théâtre. </p>
+          <p style="txt_Normal">Encore un rêve réalisé !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

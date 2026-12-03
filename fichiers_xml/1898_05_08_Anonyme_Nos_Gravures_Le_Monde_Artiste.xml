@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1898-05-08</term>
+        <term type="title">Nos Gravures</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Monde Artiste</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Nos Gravures », <hi style="typo_Italique" rend="italic">Le Monde Artiste</hi>, 8 mai 1898, p. 292.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La nouvelle œuvre de Jean Richepin n'est point de celles qui peuvent triompher bruyamment à notre époque de scepticisme indifférent. Nous voici trop loin du romantisme de nos pères pour goûter dans toutes la saveur la rhétorique de <hi style="typo_Italique" rend="italic">La Martyre</hi>.</p>
+          <p style="txt_Normal">Certes Jean Richepin demeure le premier versificateur moderne et ses vers sont décorés par des images d'un tel éclat qu'ils provoquent l'admiration chez ceux même qui détestent les violences du verbe, mais il ne sait pas toujours « faire du théâtre » et il retarde sur son temps quand il croit au contraire le devancer. Quoiqu'il en soit, <hi style="typo_Italique" rend="italic">La Martyre</hi> est une tentative littéraire excessivement belle, un courageux effort vers du très-grand art.</p>
+          <p style="txt_Normal">Dans la page illustrée que nous publions aujourd'hui, notre nouveau collaborateur, M. Schott, a réuni les cinq curieux et différents tableaux d'une œuvre qui reconstitue le style, les mœurs et les costumes de l'époque romaine.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

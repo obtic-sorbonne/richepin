@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1898-06-03</term>
+        <term type="title">« le chien de garde</term>
+        <term type="author">C.M.</term>
+        <term type="publisher">à l’odéon », Le Journal</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">C.M., « « <hi style="typo_SC" rend="small-caps">le chien de garde</hi> » <hi style="typo_SC" rend="small-caps">à l’odéon</hi> », <hi style="typo_Italique" rend="italic">Le Journal</hi>, 3 juin 1898, p. 3.</head>
+          <p style="txt_Normal">Il arriva un jour que le très admirable poète Jean Richepin, prince des mots, roi des métaphores, empereur des rythmes, et maître aussi, souvent, du théâtre poétique, s'avisa, pour obliger un illustre acteur tragique de la foire néo-romantique, d’écrire un mélodrame où, volontairement, il renoncerait à toute imagination personnelle, à toute subtilité véritable, à toute sincère épopée, (car il lui plaisait de se conformer, par dandysme, à l'esthétique des Anicet Bourgeois et des d'Ennery) où il accumulerait, en la presque sadique joie de n'avoir pas de talent du tout,— lui qui a presque du génie ! - toutes les niaiseries de l'émotion facile, drapeau, dévouement, amourettes, et où, enfin, il obtiendrait l'orgueil de la défaite dans un domaine d'art pas artistique, de littérature pas littéraire, de tragédie pas tragédie, domaine déplorable, où triomphent les imbéciles st les malins ! Jean Richepin gagna la gageure, un peu hasardeuse, qu'il s'était proposée à lui-même pour donner un rôle à Taillade. Il obtint un insuccès bien flatteur pour sa vraie âme de poète.</p>
+          <p style="txt_Normal">Et nous gardions de ce soir d'il y a dix ans, au théâtre des Menus-Plaisirs, le souvenir, comme qui dirait, d'une bonne farce. Mais on comprend mal que l'Odéon nous ait rendu cette pièce dont M. Jean Richepin aurait pu autoriser, pour un bénéfice, au théâtre de la République ou à celui des Bouffes-du Nord, la reprise, sous un pseudonyme.</p>
+          <p style="txt_Normal">C. M.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

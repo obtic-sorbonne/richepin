@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1898_6</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">01/05/1898</term>
+        <term type="title">La Martyre […]</term>
+        <term type="author">Georges Lefèvre</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">La Revue des Revues</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Georges Lefèvre, « Théâtre-Français : <hi style="typo_Italique" rend="italic">La Martyre</hi>[…], <hi style="typo_Italique" rend="italic">La Revue des Revues</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mai 1898, p. 312-314.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Ce n’est pas sans surprise que l'on avait appris le sujet du nouveau drame de Jean Richepin. Il pouvait sembler étrange que l'auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, par une brusque et inexpliquée volte-face, chantât aujourd'hui les splendeurs de la foi chrétienne et les délices du martyre, après avoir écrit <hi style="typo_Italique" rend="italic">La Mort des Dieux</hi>. Ces craintes se sont vite dissipées ; non pas qu'un poète n’ait pas, par devers lui, le droit imprescriptible de prendre tel parti qui lui convient dans l’obscure controverse des destinées morales de l’homme. Polyeucte est un chef-d'œuvre pur, tout comme le <hi style="typo_Italique" rend="italic">De Natura Rerum</hi>. Mais ce drame pouvait marquer, dans l'évolution de la pensée de Richepin, quelque chose comme un revirement, une incertitude à tout le moins ; et, à ce titre, nous avions le droit de nous en soucier. Et puis, la sincérité est une des conditions si indispensables de l'art que <hi style="typo_Italique" rend="italic">La Martyre</hi> devait être à nos yeux, ou la profession de foi nouvelle de Richepin catéchumène, ou alors une conception purement cérébrale, une amplification de rhétorique, inférieure par cela même à des drames jaillis de ses entrailles, comme Le Flibustier ou Le Chemineau.</p>
+  <p style="txt_Normal">Toutes ces préoccupations étaient vaines. Dès les premiers vers, il apparaît nettement que le drame n’a point pour but l'apothéose enthousiaste du catholicisme naissant ; mais aussi que la foi chrétienne, dans l'originaire milieu de magnifique lièvre où elle se développe, symbolisait typiquement, mieux que toute autre religion, l'élan fougueux, irraisonné, triomphant de 1’homme vers 1’Idéal et vers le Rêve. Et nous nous apercevons clairement alors que 1’idée maîtresse qui guide <hi style="typo_Italique" rend="italic">La Martyre</hi> est la même qui nous n’ait été déjà exposée dans celle adorable chose qui s'appelle <hi style="typo_Italique" rend="italic">Vers la Joie</hi>. Le mal dont souffre Flammeola, c’est le mal dont souffrait le prince de Vers la Joie, c’est la sécheresse d'âme, l’abus des pauvres satisfactions de pure intellectualisé, l'incompréhension du sublime. Et alors, l'apôtre Johannès est plus proche parent qu'il ne semblait tout d'abord du vieux {313} berger Bibus, apôtre aussi et éducateur, apportant aux hommes l'allégresse la consolation et l’espérance.</p>
+  <p style="txt_Normal">La patricienne Flammeola symbolise à merveille cette langueur des âmes qui se manifeste aux époques où tout chancelle. Ceux qui l’entourent le poète Glaucus, le philosophe Zylophanès, le cuisinier Bdella lui-même sont comme elle des Heurs de civilisation maladive, présageant de prochains désastres. Rien n’amuse plus Flammeola, et elle-même nous dit qu’on seul désir :</p>
+  <quote rend="quotation" style="txt_Citation">Je ne demanderais ici qu’une humble grâce </quote>
+  <quote rend="quotation" style="txt_Citation">C’est de sentir flotter mon âme vague, au fond </quote>
+  <quote rend="quotation" style="txt_Citation">Non d’un demi-sommeil, mais d’un sommeil profond, </quote>
+  <quote rend="quotation" style="txt_Citation">Où se fondrait en moi la torpeur indulgente </quote>
+  <quote rend="quotation" style="txt_Citation">De cette nuit d'été que le silence argente. </quote>
+  <p style="txt_Normal">Aussi, dès que la parole de l’apôtre chrétien Johannes vient la réveiller de cette torpeur comme elle lui semble bienfaisante et douce, et comme, avant de s’éprendre de la foi qui lui est prêche, elle s’éprend de l’apôtre lui-même, de l’être surhumainement beau en qui semblent s’être concentrées toutes les perfections des dieux du vieil Olympe ! Pour lui, elle va quitter son palais, elle va courir les bouges de Suburre, avec les mendiants, avec les infirmes, avec tous ces pauvres êtres douloureux dont l’impatience de misérables a embrassé déjà la religion nouvelle. Mais Johannès n’est pas un homme comme les autres. Épris de Flammeola dès la première heure, il renie son amour, il le cache comme une honte ; il répond aux objurgations de son ami, le fanatique Aruns, l’accusant de déserter la lutte, qu’il n’aime pas Flammeola, qu’il ne voit en elle qu’une patricienne à convertir, une âme égarée à ramener à Christ. Et Flammeola non plus n’avoue pas qu’elle aime. Elle s'efforce seulement de suivre le bien-aimé à travers son rêve, de le retenir à elle, de ne point permettre qu’on les sépare ; et, voyant quelle elle n’y peut réussir en ce monde, elle veut au moins se convaincre qu’il en existe un autre, tout de lumière et de joie, où les âmes sont pour toujours unies dans la plénitude des ivresses partagées.</p>
+  <p style="txt_Normal">Cependant, la persécution des chrétiens commence. Aruns et les fidèles sont traduits au tribunal du prêteur. Johannès seul y manque. C’est que l’Empereur, sachant que le sang des martyrs engendre des conversions nouvelles, a refusé à leur supplice la publicité du cirque. Ils vont mourir dans l’amphithéâtre vide. Sur l’ordre du préteur, on ouvre les deux battants de la porte de bronze et Johannès apparaît, dans le grand cirque désert, achevant d’agoniser sur la croix. Flammeola chancelle. Est-ce que vraiment elle va le perdre ? Non. Cela n’est pas possible ! Et elle étreint l’apôtre qui râle, et elle implore le baptême, et elle crie au préteur : « Je suis chrétienne. » A ce moment, un gladiateur sémite qui l’aimait la frappe de son glaive. Mortellement blessée, elle a la force encore de mettre ses bras au cou de Johannès. « Christ nous accueille ! » dit l’apôtre, et Flammeola répond : « Ton sourire me sourit ! » Alors, trempant ses doigts dans la blessure ruisselante de la bien-aimée, Johannès lui asperge le front en disant :</p>
+  <quote rend="quotation" style="txt_Citation">Au nom du Père et du Fils et du Saint-Esprit, </quote>
+  <quote rend="quotation" style="txt_Citation">O toi qui, par la mort, entres dans notre église, </quote>
+  <quote rend="quotation" style="txt_Citation">Avec l’eau rouge de ton sang, je te baptise ! </quote>
+  <p style="txt_Normal">{314} Je ne sais si l’on pourra, d’après ce trop maigre et trop insuffisant exposé, comprendre la supérieure beauté de ce drame, si simple et si grand. Le pourrait-on même, l'idée qu’on en garderait demeurerait bien inférieure à la réalité ; car il lui manquerait toujours la pourpre superbe dont le poète l'a vêtue. Nulle part encore, dans ses œuvres antérieures, le vers de Richepin n’avait montré semblable souplesse ; jamais il n’avait déployé une pareille splendeur d’images, ni d’aussi profondes et d’aussi caressantes harmonies.</p>
+  <p style="txt_Normal">Le Théâtre-Français a monté <hi style="typo_Italique" rend="italic">La Martyre</hi> avec une extraordinaire richesse de mise en scène et a offert à Richepin une interprétation digne de son œuvre. Les deux protagonistes du drame, Mlle Bartel et MounetSully, y ont déployé une force de passion, une violence de désir et de foi, une sincérité au-dessus de tout éloge. Worms est un Aruns effrayant d’âpreté tranchante ; et c’est dans une acclamation victorieuse que le public a salué, à la chute du rideau, le poète de <hi style="typo_Italique" rend="italic">La Martyre</hi> et ses interprètes.</p>
+  <p style="txt_Normal">[…]</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
+

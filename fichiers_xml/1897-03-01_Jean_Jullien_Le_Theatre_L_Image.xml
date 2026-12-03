@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1897_14</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">01/03/1897</term>
+          <term type="title">Le Théâtre</term>
+          <term type="author">Jean Jullien</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Image</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Jullien, « Le Théâtre », <hi style="typo_Italique" rend="italic">L’Image</hi>, 1 mars 1897, p. 122-123.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews. </p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">L’Odéon, moins sévère que la Comédie, a donné un opéra-comique de M. Richepin fort plaisant : <hi style="typo_Italique" rend="italic">le Chemineau</hi>. Ce genre éminemment français ne pouvait manquer de réussir, il a très fort réussi et je ne regrette pour ma part qu'une chose, c'est que la partie musicale ait été réduite à une chanson de marche — adoptée, nous apprennent les notes, par plusieurs musiques militaires — et à un trio d'enfants. M. Richepin, qui est un vrai poète, a composé des pièces avec plus d'art, il n'en a jamais écrit de plus roublarde. Toutes les cordes sensibles y vibrent : la jeune fille persécutée y fait pendant au jeune homme persécuté, l'amour maternel rivalise avec l'amour paternel, le mauvais riche est roulé par le bon vagabond, et tout cela s'encadre en des tableaux champêtres pleins de couleur et de soleil. La fable est agréablement enfantine, point compliquée et facile à suivre. Un chemineau a mis à mal une fille de ferme, puis il a repris la grande route. Un brave garçon a épousé la fille ; un fils est né et pendant vingt ans le ménage a prospéré. Vingt ans ! Le bâtard s'éprend de la fille d'un gros fermier, le seul qui connaisse l'histoire de la naissance et ne veuille pas entendre parler d'un tel gendre ! L'amoureux, de désespoir, se va périr quand, par hasard, son vrai père, le Chemineau, passe par le pays qu'il n'a pas revu depuis vingt ans, se souvient qu'il y a mis à mal une fille et se dit que cette fille a peut-être donné le jour à un enfant. Quoiqu'il ait mis vingt ans à faire cette réflexion, ses sentiments n'en sont pas moins violents, la voix du sang ne parle pas en lui, elle crie, elle hurle ! Il veut revoir son fils, le consoler, lui faire épouser celle qu'il aime. Pour cela, il va trouver le beau-père récalcitrant, lui raconte des {123} histoires, de sorciers et l'effraie tellement qu'il donne sa fille au gars. Nous voyons, au dernier acte, les amoureux mariés depuis quatre mois vivant tous en famille avec la mère, le père légal et le Chemineau. Ce jour-là — une neigeuse nuit de Noël, — le Chemineau, qui veille le père putatif de son enfant, se dit que décidément sa place n'est pas là, il ouvre la porte et reprend la grande route, laissant le malade mourir dans le courant d'air ! Le public aurait souhaité que le bon Chemineau épousât la veuve ! Pourquoi M. Richepin ne lui a-t-il pas fait ce plaisir ? Après tant de concessions il lui pouvait bien faire celle-là ; c'était cent représentations de plus.</p>
+          <p style="txt_Normal">Il est bien superflu de vanter le vers de M. Richepin, on sait qu'il est vigoureux, de belle venue, d'une facture régulière et cependant très souple, passant volontiers du lyrisme au sans-façon bon enfant. Je reprocherais seulement au poète une préoccupation de réalisme qui nuit considérablement à la fantaisie de l'œuvre. Car, ce n'est là qu'un conte, aux enluminures naïves. M. Richepin sait fort bien que son idéal Chemineau ne ressemble pas plus aux vrais chemineaux, tristes d'une incurable nostalgie, que ses paysans déclamateurs ne ressemblent à de vrais paysans, et l'auteur ne croit sûrement pas plus à la voix du sang qu'aux sorciers ; c'est pour le public !</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

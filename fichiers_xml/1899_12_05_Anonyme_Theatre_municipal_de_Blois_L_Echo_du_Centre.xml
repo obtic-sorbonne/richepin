@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1899</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1899-12-05</term>
+        <term type="title">Théâtre municipal de Blois</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">L’Écho du Centre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Théâtre municipal de Blois », <hi style="typo_Italique" rend="italic">L’Écho du Centre</hi>, 5 décembre 1899, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Tournée Moncharmont et Luguet </p>
+          <p style="txt_Normal">Pierre Borell, <hi style="typo_Italique" rend="italic">administrateur</hi></p>
+          <p style="txt_Normal">CYRANO DE BERGERAC </p>
+          <p style="txt_Normal">Pièce héroï-comique en 5 actes à grand spectacle, de M. E. Rostand</p>
+          <p style="txt_Normal">Nous avons la bonne fortune de pouvoir annoncer à nos lecteurs qu’il leur sera donné d’assister prochainement à la représentation de Cyrano de Bergerac, l’éblouissant succès du Théâtre de la Porte Saint-Martin, MM. Moncharmont et Maurice Luguet ont acquis de M. Edmond Rostand le droit exclusif de représenter les pièces en France et à l’étranger. Les Directeurs choisis parmi les nombreux concurrents pour faire connaître dans les départements cette œuvre magistrale, la plus extraordinaire qui ait été donnée dans cette seconde partie du siècle, ont réuni pour cette entreprise sans précédent une troupe composée de plus de trente artistes d’élite. Ils ont engagé spécialement, pour jouer le rôle écrasant de Cyrano de Bergerac, M. Jean Daragon, un jeune et puissant artiste, que M. Rostand, enthousiasmé après lui avoir vu interpréter avec une grande autorité le <hi style="typo_Italique" rend="italic">Chemineau</hi> de Jean Richepin, a formellement désigné pour jouer le rôle écrasant de Cyrano.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

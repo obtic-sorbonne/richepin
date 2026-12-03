@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1898-12-09</term>
+        <term type="title">Jean Richepin et ses œuvres</term>
+        <term type="author">P. L. « Jean Richepin et ses œuvres »</term>
+        <term type="publisher">L’Avenir et l’indicateur de la Vendée</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">P. L. « Jean Richepin et ses œuvres », <hi style="typo_Italique" rend="italic">L’Avenir et l’indicateur de la Vendée</hi>, 9 décembre 1898, p. 2-3.</head>
+          <p style="txt_Normal">A une salle où se pressait tout Fontenay, M. Moussaud présentait, dimanche dernier, et avec bien du plaisir, un conférencier nouveau : c'était un débutant, un jeune, vraiment jeune et par l'âge et par le cœur, de plus un Fontenaisien ; toutes choses qui exigeaient de la part du public une grande bienveillance. Le conférencier, lui-même, a prié son public d'être indulgent :</p>
+          <quote rend="quotation" style="txt_Citation">Soyez bons jusqu'au bout ; que si, sur quelque point,</quote>
+          <quote rend="quotation" style="txt_Citation">Nous nous sommes trompés un peu, ne riez point.</quote>
+          <quote rend="quotation" style="txt_Citation">Que vos bouches, enfin, n'affectent pas de formes</quote>
+          <quote rend="quotation" style="txt_Citation">Circonflexes, devant nos sottises énormes !</quote>
+          <p style="txt_Normal">a-t-il dit, en s'appliquant à lui-même des vers de son auteur.</p>
+          <p style="txt_Normal">Et certes, le sujet était difficile. Parler de Richepin, particulièrement de la Chanson des Gueux et du Chemineau, à un auditoire qui, fort heureusement, n'a fréquenté de façon assidue ni au Chat-Noir, chez R. Salis, ni chez Frapin où, pour quatre sous, les riches parmi les gueux de Paris trouvent le souper et le gîte, — il y avait de quoi effrayer même un vétéran des conférences populaires ; j'en connais plus d'un qui n'eût pas osé.</p>
+          <p style="txt_Normal">M. Francis Eon a osé, lui — et, disons-le tout d'abord, — il a eu raison. Les applaudissements du public lui ont prouvé qu'il avait réussi, Il me permettra, j'espère, de répéter ici ce que beaucoup disaient en sortant de sa conférence : « Voilà un début qui promet ! » A mon avis, que je vous donne très humblement, il y a mieux que des promesses dans ce début : il y a déjà des fruits de fort belle venue, La pensée est juste, souvent profonde, toujours nette et, ce qui est une très heureuse qualité surtout quand on parle d'un poète, pénétrée d'une poésie très personnelle ; l'expression est élégante; la phrase, souple et harmonieuse, est simplement dite ; et pour de l'esprit, il y en a et du meilleur. Inutile d'ajouter que M. Eon connaît fort bien son sujet; il a appris quelque chose à tous ceux qui ont eu l'heur de l'écouter, même aux plus lettrés.</p>
+          <p style="txt_Normal">N'insistons pas : M. F. Eon a remporté un franc succès en nous disant ce qu'est Jean Richepin, d'après ses deux maîtresses œuvres. Essayons de retracer avec lui et d'après lui cette curieuse et grande figure littéraire.</p>
+          <p style="txt_Normal">Sa vie d'abord. Né en 1849, fils d'un médecin militaire, Jean Richepin, destiné à l'Enseignement, fait de fortes études classiques à Paris et entre à l'Ecole Normale, d'où la guerre de 1870 lui permet de s'échapper. D'abord journaliste, puis franc-tireur, il redevient journaliste et surtout bohème. Il fréquente au club des Hydropathes, au cabaret des Anassius : c'est l'époque des Repues franches à la manière de Villon — un de ses ancêtres littéraires — des luttes avec des hercules forains, des mystifications comme celle qui lui vaut, à Londres, un bon diner aux frais d'un raccoleur de la Gracious Queen Victoria. C'est encore le moment où il suit une troupe de saltimbanques, et où, peut-être, sa rencontre avec le pauvre André Gill lui révèle qu'il est un poète. Dès ce moment, il pose et cherche à épater le bourgeois. En 1873 il donne la Chanson des Gueux : cette œuvre lui vaut une condamnation à</p>
+          <p style="txt_Normal">30 jours de prison et, en revanche, l'attention de la critique et du public. <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, drame qu'il joue lui-même avec Sarah-Bernhardt (1884), n'apaise pas, tant s'en faut, le scandale que viennent de causer les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Désormais il est célèbre et la légende s'empare de lui. Il a disparu : on le dit trappiste à Staouëli ; on le dit matelot, débardeur sur les quais de Bordeaux. Richepin, cependant, séquestré en Auvergne, chez un ami, laisse croire et, dans la préface de la Mer (1886), encourage les on-dit : il a vêtu le suroît, et fait le quart.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Nana-Sahib</hi> est oublié. <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi>, œuvre contradictoire, doivent retenir un peu notre attention : Richepin s'y est découvert une âme de Touranien ; il est lé descendant direct de ces chevaucheurs intrépides, dont le glaive a couvert de sang l'Asie et l'Europe ; et toutes les croyances, tous les respects de l'Arya timide et casanier, il les bafoue et les renie.</p>
+          <p style="txt_Normal">Mais attendez après quelques romans dont un seul, la <hi style="typo_Italique" rend="italic">Glu</hi> (1881), émerge de l'ordinaire, nous dit M. Eon, et quelques essais de théâtre (le Flibustier, 1888 Par le Glaive), Richepin revient à l'Aryanisme, et le poème qui devait s'appeler d'abord le <hi style="typo_Italique" rend="italic">Paradis de l'Athée</hi>, paraît avec le titre moins tapageur de <hi style="typo_Italique" rend="italic">Mes Paradis</hi> et cette excuse liminaire :</p>
+          <quote rend="quotation" style="txt_Citation">Ceux que j'ai pu blesser naguère en blasphémant</quote>
+          <quote rend="quotation" style="txt_Citation">je leur demande ici pardon très humblement.</quote>
+          <p style="txt_Normal">Une œuvre dernière met le sceau à la renommée du poète, c'est le <hi style="typo_Italique" rend="italic">Chemineau</hi>. Au reste, du Bohême et du Gueux d'autrefois, il ne reste plus grand chose: M. Richepin est aujourd'hui marié, père de famille ; ce contempteur des lois, devenu propriétaire, les invoque, quand des malfaiteurs lui dérobent ses poules ; cet ancien loqueteux vit en frac irréprochable et en bottines vernies. C'est un bourgeois. Mais pour la plupart des Jeunes, il est resté, au point de vue littéraire, le Lion Richepin, tandis qu'on qualifie aisément Coppée de « V. Hugo des Cuisinières » et Jean Rameau de « poète de l'Assistance publique ». Quelques-uns, voire de ses propres disciples, le trouvent pourtant at tardé, et l'un d'eux Jehan Rictus semble avoir pensé à lui en écrivant :</p>
+          <quote rend="quotation" style="txt_Citation">Plaind' les pauv's, c'est comm' vend' ses charmes :</quote>
+          <quote rend="quotation" style="txt_Citation">C'est un vrai commerce, un méquier !</quote>
+          <p style="txt_Normal">Et de fait, la question qui se pose au sujet de Richepin c'est de savoir si vraiment il a été sincère, c'est-à-dire si ce n'est qu'un habile compositeur de phrases rimées et rhytmées ou si c'est un poète, un vrai, qui a senti et vécu ses œuvres.</p>
+          <p style="txt_Normal">Or il y a dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, bien des outrances voulues ; et si dure qu'ait été la condamnation qu'elle a valu à son auteur sur la dénonciation du <hi style="typo_Italique" rend="italic">Charivari </hi>— journal très pudibond com me on sait — les parties consacrées aux Gueux de Paris, comme le Voyou, celles que Richepin a rimées en l'argot des rôdeurs de barrières — où il chante presque exclusivement des assoiffés du « vin bleu qui saoûle » et les escarpes dont le couteau a toujours soif de sang, il faut reconnaître que la sévérité de la justice a été juste, et aussi que l'auteur a forcé la note. A plus forte raison, il a trop écouté sa théorie — préface de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> — de l'art pour l'art, c'est-à-dire de l'indépendance de l'art à l'égard de la morale et aussi de la vérité, dans la dernière partie. « Nous autres Gueux » où éclate le parti-pris du poète de scandaliser le bourgeois. Dans toutes ces pièces, il est crapuleux — et, comme le dit fort bien M. Eon, plus Richepin est crapuleux, moins il est sincère.</p>
+          <p style="txt_Normal">Par contre, Richepin a trouvé des accents vrais et émus, même dans ces parties relativement faibles. Qu'on relise ces poèmes que nous citait pour le prouver M. Eon : La Grand'Mère, la Petite poitrinaire, etc., et comme M. Eon, l'on sera convaincu que Richepin a vu et senti ce qu'il dit si bien. A plus forte raison les Gueux des Champs — choses, bêtes et gens — sont encore plus vrais, mieux conçus, plus humains. Quand il chante les Canards sauvages ou les Assoiffés d'Azur et de Liberté, le poète retrouve le sens pur de la nature, qu'il a appris à connaître en cultivant les anciens.</p>
+          <p style="txt_Normal">D'où vient qu'on l'accuse de n'être qu'un styliste ? Brunetière qui ne voit en lui qu'un prodigieux jongleur de rimes riches n'a-t-il pas lu ces pièces qui s'appellent le Grand-père sans enfants, par exemple, ou du Mouron pour les p'tits oiseaux, si touchantes et si simples à la fois? C'est que, Richepin est un cultiste, comme disent les jeunes — et aussi qu'il est un personnage déconcertant : il est, au moral, un athlète qui aime à se déguiser en clown.</p>
+          <p style="txt_Normal">J'ai beaucoup goûté, pour ma part, cette comparaison de M. Eon, pour faire entendre à son auditoire les précautions à prendre par quiconque ne veut être la dupe de ce dupeur qui souvent, par bonheur, s'est pris à son propre piège et qui, Gueux et chantre des Gueux, est resté Normalien, c'est-à-dire aristocrate d'esprit et de manière. Au reste, de nombreuses citations, dites comme il convenait, ont permis au public de conclure par lui-même ; et le public a, justement, adopté l'avis du conférencier.</p>
+          <p style="txt_Normal">Si j'avais des réserves à faire, c'est à la critique que nous a présentée M. Eon du « Chemineau », que je les adresserais. Ce drame fut joué ici trop récemment : nos lecteurs nous pardonnerons de ne pas en refaire l'analyse après M. Eon. Celui-ci l'a faite avec infiniment de tact et d'habileté.</p>
+          <p style="txt_Normal">Les personnages du drame sont sympathiques — tous sauf maître Pierre, le gros fermier qui refuse sa fille à Toinet, le fils de ses anciens valets, François et Toinette — mais qui la lui donne par avarice et par crainte du jeteux de sorts, du Chemineau ; revenu juste à temps pour faire,le bonheur de Toinet. Mais ces personnages sont assez incompréhensibles, au fond.</p>
+          <p style="txt_Normal">Le Chemineau, d'abord, paraît tout à fait irréel: C'est un mendiant-poète, c'est Richepin lui-même ;du temps qu'il était gueux et touranien vagabond. Soit. Mais comment s'allie à sa passion pour la grand'route, pour la liberté sans frein, à sa haine du toit immobile et de la famille — autres sortes d'esclavage — sa bouté extraordinaire et cette délicatesse de sentiments qui l'attache à Toinette et à son fils et qui, sur une insinuation malveillante de maître Pierre, lui fait reprendre la vie, désormais sans charmes, du chemineau d'il y a vingt ans ? N'est-il pas bien incohérent ? Et Toinette ? Que dire delà situation étrange où elle se place entrée Chemineau qu'elle aime et sou mari qu'elle aime aus¬ si et qu'elle respecte ? Inconsciente, Toinette, c'est-à-dire, encore, incohérente. </p>
+          <p style="txt_Normal">D'une façon générale, l'action tout entière, comme les personnages eux-mêmes est, si j'ai bien compris le conférencier, du domaine de la fantaisie pure : rien de pareil ne s'est jamais passé. Assurément, dirai-je ; mais n'est-ce-pas un peu le droit du poète dramatique de nous faire un peu sortir de la réalité ? Aussi j'aurais mauvaise grâce à insister : M. Eon a bien vu et bien senti qu'en dépit de son invraisemblance, le Chemineau est un drame profondément humain, où la poésie la plus intense vibre à chaque scène et empoigne malgré tout.</p>
+          <p style="txt_Normal">Après nous avoir dit comment ce drame, porté d'abord à la Comédie française et refusé par Ce théâtre dont « les abonnés dussent protesté comme un seul prince de Sagan » (C. Mendès) fut joué avec un immense succès à l'Odéon — et nous avoir, comme on l'a vu, expliqué ce succès, — M. Francis Eon nous a voulu donner un jugement d'ensemble. En voici la substance :</p>
+          <p style="txt_Normal">Personnalité multiple et déconcertante, Richepin est tout à la fois un sauvage féroce et un civilisé corn me un Grec du temps de Périclès, un vagabond et un père de famille, un cynique et un délicat ; il est</p>
+          <p style="txt_Normal">révolutionnaire et Normalien. En lui se rencontrent et se heurtent le Classicisme, le Romantisme et le Cultisme : Or, quelle que soit la dose pour laquelle chacun de ces éléments entre dans le tout, Jean Richepin est Français par la clarté de l'idée et poète par le sentiment. C'est surtout le virtuose de la forme.</p>
+          <p style="txt_Normal">Très juste, ce jugement. M. Eon me permettra d'ajouter que Richepin est aussi — et c'est à regret que je le dis — un méridional, un peu à la façon de Tartarin C'est peut-être là qu'il faudrait chercher le secret de ses outrances et de ses incohérences.</p>
+          <p style="txt_Normal">Disons enfin ce que tout le monde attend : M. F. Eon réclamait de l'indulgence. Il a prouvé qu'il n'en avait aucun besoin et, avec tout le public, nous l'en félicitons et le remercions. Sa conférence est une des meilleures qu'on ait faites depuis longtemps à Fontenay. Au moment où nous terminons cet article, on nous fait savoir et on nous prie d'indiquer qu'une nouvelle conférence sera faite le dimanche 18 courant, 4 h. du soir, par M. Dupuy, professeur d'histoire au lycée de la Rochelle, qui a pris pour sujet : La Bastille dans la Légende et dans l'Histoire.</p>
+          <p style="txt_Normal">Nous enregistrons cette nouvelle avec un vif plaisir. </p>
+          <p style="txt_Normal">P. L.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

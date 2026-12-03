@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1897</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1897-02-26</term>
+        <term type="title">Chez Jean Richepin</term>
+        <term type="author">Louis Gaillard</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Louis Gaillard, « Chez Jean Richepin », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 26 Février 1897.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">On sait qu'actuellement une commission municipale cherche le moyen de créer à Paris un théâtre lyrique. Elle écoute volontiers les avis autorisés des princes de la critique, des maîtres dramaturges et des acteurs célèbres. Parmi ces chercheurs, d'aucuns, plus inventifs, épris de nouveauté, préféreraient que la sollicitude de la Ville s'étendît sur une entreprise plus spécialement populaire, littéraire et moins musicale.</p>
+          <p style="txt_Normal">Quand cette question fut soulevée voici tantôt un mois, notre confrère Adolphe Brisson, au cours d'une de ses promenades, nous apprit en quelques lignes que Jean Richepin mûrissait un projet de théâtre populaire qui pourrait contenter les plus difficiles.</p>
+          <p style="txt_Normal">Le retentissant succès du <hi style="typo_Italique" rend="italic">Chemineau </hi>étant déjà une bonne part d'approbation au projet du maître-poète, j'ai été demander au semeur de cette idée nouvelle quelques détails complémentaires.</p>
+          <p style="txt_Normal">En plein soleil, près des enfants qui chantent et des rosiers qui germent, j'ai trouvé l'heureux vainqueur odéonien.</p>
+          <p style="txt_Normal">D'un geste vif, il rabat sur ses yeux le béret de velours à l'ombre propice et écoute en souriant, d'un sourire entendu, mes questions nombreuses et pressantes.</p>
+          <p style="txt_Normal">— Mais, s'écrie-t-il, ce n'est pas d'aujourd'hui que je caresse un tel projet !</p>
+          <p style="txt_Normal">» J'ai toujours pensé que Paris devrait avoir une scène exclusivement consacrée à des représentations théâtrales qui ne seraient pas seulement une vision divertissante, mais un salutaire enseignement.</p>
+          <p style="txt_Normal">La ville de Paris est assez riche pour se payer une innovation luxueuse et utile qui pourrait être aussi une entreprise excellente.</p>
+          <p style="txt_Normal">» Et sur ce théâtre privilégié, défilerait en tableaux vivants et colorés toute l'histoire de Paris, l’histoire de son peuple. Car c'est le peuple qui a fait Paris ce qu'il est, c'est lui que l'on doit honorer, et je prouverais qu'il est accessible aux émotions littéraires les plus délicates, les plus intenses.</p>
+          <p style="txt_Normal">Et voilà que les idées qui reposaient latentes, s'éveillent, sous la magie des interrogations.</p>
+          <p style="txt_Normal">Richepin, la main levée, décrit une grande parabole dans le ciel : un coup d'aile dans l'azur. Il trace dans le bleu un cadre pour son rêve.</p>
+          <p style="txt_Normal">— Que ce serait beau, dit-il, que ne pourrait-on faire ? Etienne Marcel, Louis XI, et la Jacquerie, et la Fronde.</p>
+          <p style="txt_Normal">» Mais je ferai cette œuvre, je l'achèverai.</p>
+          <p style="txt_Normal">Ici, l'œil terni par un nuage rapide, il s'arrête et dit :</p>
+          <p style="txt_Normal">— Si je puis…</p>
+          <p style="txt_Normal">Et continuant :</p>
+          <p style="txt_Normal">— Je l'achèverai, dût-elle rester comme un théâtre posthume.</p>
+          <p style="txt_Normal">Puis se reprenant, il conclut :</p>
+          <p style="txt_Normal">— Mais j’irai un jour vers le conseil municipal et je lui dirai : « Subventionnez-moi, donnez-moi de quoi monter telle pièce, laissez-moi faire les engagements d'artistes, la commande des décors, tout ! tout ! Et j'abandonnerai mes droits d'auteur, le produit de mon travail pour l'œuvre qui sera bonne et humaine.</p>
+          <p style="txt_Normal">— Et née viable, dis-je, entre deux poignées de main d'adieu.</p>
+          <p style="txt_Normal">LOUIS GAILLARD</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

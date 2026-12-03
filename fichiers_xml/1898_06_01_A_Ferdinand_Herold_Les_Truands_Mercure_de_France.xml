@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1899_6</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">NA/05/1899</term>
+          <term type="title">Les Truands</term>
+          <term type="author">A.-Ferdinand Herold</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Mercure de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">A.-Ferdinand Herold, « Les Truands », <hi style="typo_Italique" rend="italic">Mercure de France</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mai 1899, p. 515-516.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">A vrai dire, il est assez difficile de bien discerner ce qu’en écrivant <hi style="typo_Italique" rend="italic">les Truands</hi> a voulu faire M. Jean Richepin. A-t-il voulu, par un drame fantaisiste, nous initier aux mœurs de ces bandits parisiens, joyeux et farouches, dont Victor Hugo, jadis, nous avait révélé quelques exploits, dans Notre-Dame de Paris ? En ce cas, le drame de M. Richepin semble un peu sommaire : sauf au premier acte où, conduite par Robin Costeau, elle interrompt de ses chants et de ses danses la grave leçon de Jehan de Conflans « <hi style="typo_Italique" rend="italic">de</hi>
+							<hi style="typo_Italique" rend="italic">Sancti Anselmi syllogismo</hi> », — sauf à la fin du cinquième où elle combat victorieusement les archers du grand prévôt, la bande des Truands ne paraît pas dans le drame ; et, si les personnages y parlent une langue amusante et curieusement travaillée, leurs actes n’y ont rien qui soit très pittoresque, et leurs pensées, rien qui soit très extraordinaire. M. Richepin a-t-il voulu simplement, comme au temps où il imaginait le Flibustier, écrire un drame intime, presque un drame familial, où de la situation complexe des héros à l’égard les uns des autres résulte une scène intéressante el dont les spectateurs soient émus ? En ce cas, le drame de M. Richepin semble avoir des développements excessifs ; le premier acte ne tient pas à l’action, et l’économie de la pièce eût gagné à ce que les autres fussent abrégés. Certes, la scène finale du quatrième acte est vraiment dramatique : mais elle est bien longuement préparée, et la longueur des préparations obscurcit le drame, au lieu de l’éclaircir. M. Richepin s’attarde à maints détails qui l’amusent — çà et là, d’ailleurs, il en trouve de jolis — et trop souvent il néglige de nous donner des indications qui eussent été nécessaires à la bonne intelligence de sa pièce. </p>
+          <p style="txt_Normal">Nous connaissons à peine les personnages, et nous comprenons mal les motifs de leurs actes. Robin Costeau, le roi des {516} Truands, le héros principal du drame, celui qui en mène toute l’intrigue, Robin Costeau lui-même reste parfois énigmatique : et pourtant il parle beaucoup, et souvent avec verve, mais il ne semble pas qu’il dise toujours ce qu’il devrait dire. M. Richepin lui a donné, aux dépens des autres acteurs, un rôle démesuré. Michault, le fils pour qui se dévoue Robin — Robin s’accuse du crime commis par Michault, crime qui est puni de la pendaison — n’est guère qu’un comparse, et Marion l’Idole, la maîtresse abandonnée du vieux Truand, la demi-folle, garde un caractère des plus vagues. Un personnage aurait pu être charmant, celui de la Mignole, la jeune fille qui se croit amoureuse de Robin, mais qui, de lui, n’aime que la légende, et dont le réel amour va tout à Michault : d’elle M. Richepin aurait pu faire l’héroïne de scènes touchantes et subtiles, et il l’a laissée dans une pénombre qui nous permet de soupçonner seulement tout ce qu’elle a de passion enchanteresse, de tendre énergie et de grâce fougueuse. </p>
+          <p style="txt_Normal">C’est, en somme, l’incertitude de la composition qui est le plus grand défaut des Truands. La pièce est mal équilibrée : certains épisodes, d’ailleurs, en doivent plaire, et l’on y est diverti par l’ingénieuse recherche des mots. Je crois qu’on prendrait, à en voir la représentation, plus de plaisir qu’on ne fait, si le très long rôle de Robin Costeau était tenu par un acteur plus brillant que M. Decori. M. Decori a composé le personnage avec conscience : mais il a le jeu lourd, il manque de verve, et il n’a pas le sens du rythme, indispensable pourtant à celui qui veut dire des vers libres. Maints passages des Truands, et des meilleurs, perdent, interprétés par lui, tout leur agrément. L’insuffisance de M. Decori est d’autant plus regrettable que les autres acteurs jouent bien, et, si le rôle de Robin Costeau était rendu avec l’entrain nécessaire, l’interprétation de la pièce apparaîtrait très bonne. Mlle Laparceriea des qualités rares, et elle a compris toutes les nuances du personnage de la Mignote : elle a été, comme il fallait, douce et séduisante, emportée et farouche, elle a trouvé les gestes les plus justes ; et, à la voir, on regrette encore plus que le rôle n’ait pas toute l’importance possible. M. Janvier joue le massier Thibault ; ce personnage est un de ceux que M. Richepin a le mieux dessinés, et M, Janvier est, à son ordinaire, excellent : que ne joue-t-il Robin ? M. Dorival est un Michault juvénile et ardent, et Mme Tessandier manifeste, dans Marion l’Idole, le talent que l’on sait.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

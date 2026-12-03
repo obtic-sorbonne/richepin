@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1900</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1900-11-26</term>
+        <term type="title">Courrier des théâtres</term>
+        <term type="author">Frivolet</term>
+        <term type="publisher">L’Événement</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Frivolet, « Courrier des théâtres », <hi style="typo_Italique" rend="italic">L’Événement</hi>, 26 novembre 1900, p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">A l'Athénée, le gros succès des <hi style="typo_Italique" rend="italic">Demi-Vierges</hi> a cimenté un traité des plus intéressants entre M. Jean Richepin, Mme Jane Hading et M. Deval.</p>
+          <p style="txt_Normal">Par ce traité, M. Jean Richepin termine quatre actes pour l'Athénée. Le principal rôle de femme est écrit spécialement pour Mme Jane Hading qui redonnera une série de représentations dans la jolie salle de la rue Boudreau.</p>
+          <p style="txt_Normal">Deux principaux rôles d'hommes sont destinés l'un à M. Deval et l'autre à l'un des artistes les plus aimés du boulevard.</p>
+          <p style="txt_Normal">Titre de la pièce : <hi style="typo_Italique" rend="italic">Le Masque</hi>, qui doit passer au mois d'avril.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1899_1</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1899</term>
+          <term type="title">Trois succès au théâtre MM. Paul Hervieu – Maurice Donnay – Jean Richepin</term>
+          <term type="author">Gustave Larroumet</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Nouvelles études d'histoire et de critique dramatiques</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Gustave Larroumet, « Trois succès au théâtre MM. Paul Hervieu – Maurice Donnay – Jean Richepin », <hi style="typo_Italique" rend="italic">Nouvelles études d'histoire et de critique dramatiques</hi>, 1899, p. 261-270. </head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Ce n’est pas une démonstration de ce genre qu’il faut demander au <hi style="typo_Italique" rend="italic">Chemineau</hi> de M. Jean Richepin. Il s’agit ici d’un drame en vers, genre qui dure depuis un siècle, et même depuis des siècles, car il est le fils légitime de l’ancienne tragédie. Malgré la robuste jeunesse d’un talent qui, du premier bond, s’était jeté hors des sentiers battus, l’ancien théâtre, plus que le nouveau, peut réclamer l’honneur de ce {262} succès. Je ne dis pas cela pour diminuer la portée de ce beau drame. Il y a, dans l’ancien théâtre, des choses excellentes et qui doivent durer ; bien plus, il y a, dans l’art dramatique, des choses fort anciennes qui en sont la partie la plus haute, la plus belle et la plus difficile. Il faut savoir gré à M. Richepin de les maintenir. MM. Hervieu et Donnay sont des prosateurs ; il est, lui, un poète. Peut-être est-il plus poète qu’auteur dramatique, alors que les deux autres, surtout l’un d’eux, seraient plutôt dramaturges que romanciers, mais il est assez auteur dramatique pour que le succès du <hi style="typo_Italique" rend="italic">Chemineau</hi> soit non pas l’œuvre d’un poète mettant le théâtre au service de la poésie, mais d’un poète mettant la poésie au service du théâtre.</p>
+          <p style="txt_Normal">Je n’ai pas à définir le talent double de M. Richepin. Ses poèmes, depuis la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, et ses pièces, depuis <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, l’ont mis, dans les deux genres, au premier rang de la jeunesse mûrissante dont MM. Donnay et Hervieu sont l’avant-garde. C’est un poète d’inspiration aisée, de langue savoureuse et drue, de merveilleuse habileté technique. Ses pièces, plus inégales que ses poèmes, d’une truculence un peu conventionnelle et d’une fantaisie où parfois manque la gaîté, sont de solide structure et d’exécution très sûre. Il ne se pique ni de psychologie ni d’observation. Il est imaginatif {263} et lyrique. Il exprime en beaux vers l’impression personnelle que lui causent la nature et la vie, vues du Parnasse, rêvées et transposées. Mais l’imagination lyrique est d’une part du théâtre, parce que la poésie a sa part dans tout. </p>
+          <p style="txt_Normal">Aussi serait-il parfaitement injuste de lui reprocher la forme de son drame. Sans doute, c’est une convention de faire parler en vers des paysans, mais il n’est guère moins conventionnel de les faire parler en français. Quant à leur conserver le patois breton ou flamand, provençal ou gascon, cela serait peut-être possible à Rennes ou à Lille, à Marseille ou à Bordeaux, mais à Paris il n’y faut pas songer. Laissons donc aux paysans de nos jours, comme aux rois et aux héros de l’histoire, leur droit à la poésie. Ces paysans la reçoivent non seulement de la nature, mais de leurs sentiments. Il y en a autant et plus, dans ce milieu et dans ces âmes, que dans la vie évoquée des puissants d’autrefois. Cette poésie n’est point la même pour le paysan que pour l’homme des villes ; ce que l’un sent profondément laisse l’autre très froid et réciproquement. Mais la preuve que le paysan tire de la nature sa part de rêve et d’idéal, les chansons populaires nous la donnent. Il y a là autant de sentiments vrais et de sensations vives que dans les poèmes des lettrés. La poésie du paysan est {264} naïve et frustre ; la mise en œuvre y manque, et aussi la rhétorique. Mais un chant de moisson ou de vendange, un conte de veillée, une légende de forêt ou de ruines ont leur émotion et leur couleur. </p>
+          <p style="txt_Normal">M. Richepin est plus capable qu’aucun autre de traduire cette poésie rustique et ignorante à l’usage des citadins et des lettrés. Il est à la fois mandarin et bohème. Nourri d’antiquité et rompu à la rhétorique, il a fait son éducation de poète dans les villes et aux champs ; il a lu les vers les plus parfaits d’autrefois et d’aujourd’hui ; il a écouté les chansons les plus naïves des paysans et des gueux. Il a fait de si excellentes études qu’on n’a pu l’accuser d’appliquer encore les procédés du vers latin, mais il aime la mer et la montagne, la forêt et la plaine d’un amour si ingénu que l’homme et la vie lui plaisent dans la mesure où ils restent voisins de ces nourrices primitives. Il aime le paysan et le marin ; i préfère le chemineau et le contrebandier. Mandarin, et même bourgeois, – puisqu’il vit à Paris, qu’il tire profit de son travail, et qu’il traite avec des libraires ou des directeurs de théâtres, – M. Richepin peut bien céder aux nécessités de la vie régulière et en pratiquer les vertus ; il a gardé une tendresse nostalgique pour le gueux et le bohème, surtout pour ce gueux entre les gueux et ce bohème entre les {265} bohèmes qu’est le chemineau, c’est-à-dire le paysan sans pays, nomade et sans gîte, fuyant les villes et courant du nord au midi, par toutes les saisons. </p>
+          <p style="txt_Normal">En réalité, le vrai paysan regarde le chemineau comme un mauvais drôle et le tient à l’écart, en le menaçant de la fourche ou du fusil. Il le craint pour ses récoltes, pour ses animaux et pour ses filles. Il sait que les petites bergères ne sont pas en sûreté sur son passage, qu’il empoisonne les moutons et tord le cou aux poules, qu’il met volontiers le feu aux meules de blé ou même aux granges. Il l’embauche, dans l’occasion, pour un travail pressé, mais il préfère les moissonneurs ou des vendangeurs qu’il connaît, et que le garde champêtre ou le gendarme sauraient retrouver au besoin. M. Richepin, au contraire, voit dans le chemineau l’homme de toutes les vertus naturelles et champêtres. Il le montre généreux et gai, laborieux et savant. C’est que le chemineau aime la liberté et l’espace ; et cet amour, aux yeux de Richepin, est la première des vertus. Il veut donc ignorer les mauvais instincts et les mauvais coups du chemineau. Il vante l’endurance et le courage, la fierté et la générosité, les connaissances de tous genres que doivent lui donner la vie errante et le mouvement, le mépris instinctif des biens qui s’achètent par la servitude.</p>
+          <p style="txt_Normal">{266}</p>
+          <p style="txt_Normal">Comme la littérature nous charme autant par son contraste que par sa ressemblance avec la vie, que toute jouissance suppose un sacrifice et que tout bonheur se définit par son contraire, un auditoire de citadins, emprisonné par les mille contraintes de la vie civilisée, doit nécessairement trouver beaucoup de plaisir à cette fiction d’indépendance. Des paysans n’écouteraient peut-être pas sans impatience l’apologie du chemineau ; des Parisiens s’y délecteront, surtout le dimanche, lorsque les petites places sont garnies de gens que l’existence des villes a comprimés toute la semaine et qui rêvent de campagne, d’air pur, d’espace ouvert. Voilà pourquoi, malgré l’énorme postulat qu’il propose à la réflexion, <hi style="typo_Italique" rend="italic">le Chemineau</hi> a grandement réussi à l’Odéon devant un public de première et triomphé dès qu’il s’est trouvé en contact, le dimanche, avec le public des galeries supérieures. Ces deux ordres de spectateurs y ont trouvé, les premiers une poésie ingénue et raffinée, les autres un drame, un vrai drame, un drame de l’Ambigu, joué come à l’Ambigu.</p>
+          <p style="txt_Normal">La poésie de M. Richepin, c’est le lyrisme romantique, ravivé par la sincérité savante d’un poète qui joint beaucoup d’instinct à beaucoup de lecture, qui, tout en connaissant bien les maîtres du vers dramatique, depuis Hugo jusqu’à Coppée, {267} rajeunit la veine nationale par son originalité d’esprit et de cœur, la force de sa sensibilité, sa couleur, son invention verbale. Il y a peu de choses, dans sa facture, qui ne soient pas déjà chez les poètes antérieurs, et cela prouve simplement qu’il continue une lignée ; mais il sent et pense par lui-même, avec ses idées et ses goûts ; il parle avec ses mots et ses tours. Surtout, il étale une vigueur et une santé, une franchise et une verdeur, quelque chose de probe et de franc, dans la pensée et le langage, qui se subordonnent une rhétorique très sûre et ne lui demandent que la solidité du travail.</p>
+          <p style="txt_Normal">Comme dramaturge, il fait sien l’héritage du drame tout entier. Il estime que cette forme n’a pas cessé d’agir sur toutes les catégories de spectateurs, pourvu qu’elle soit relevée par l’invention et par le style. Comme les romantiques, il emprunte à l’histoire et à l’exotisme, à l’Orient le plus lointain et au moyen âge le plus farouche ; il rend la vie aux fantoches de la comédie italienne ; il essaie même de la fantaisie pure et du conte bleu. De la <hi style="typo_Italique" rend="italic">Glu</hi> au <hi style="typo_Italique" rend="italic">Chemineau, </hi>il y a peu de sortes de drame qui ne soient représentées dans son œuvre théâtrale, avec du plus et du moins, des habiletés trop visibles et des maladresses trop naïves, des hauts et des bas, des chutes et de {268} grands succès, sans que les chutes compromettent le poète ni que les succès soient achetés par trop de concessions. Lorsqu’il réussit pleinement, comme dans <hi style="typo_Italique" rend="italic">le Chemineau</hi>, ses divers publics sont enchantés, chacun pour des raisons particulières. Il vient d’avoir cette bonne fortune à l’Odéon, <hi style="typo_Italique" rend="italic">Le Chemineau</hi> est une pièce odéonienne, c’est-à-dire littéraire et poétique ; c’est aussi un drame du boulevard. Le romantisme et le Parnasse s’y continuent par ce qu’ils ont de durable ; une noble forme de théâtre y fait ses preuves de vitalité. </p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Il ressort, je crois, de cette analyse, que MM. Hervieu, Donnay et Richepin ont réussi parce qu’ils sont jeunes et originaux, c’est-à-dire qu’ils offrent au public une part de vigueur et de nouveauté. Mais trouver chez celui-ci le lyrisme sonore, chez le second une psychologie ironique et tendre, la logique volontaire chez le premier, c’est constater aussi la persistance à travers le temps de qualités françaises fort anciennes.</p>
+          <p style="txt_Normal">Ainsi, tandis que, tout près de nous, <hi style="typo_Italique" rend="italic">la Loi de l’homme, la Douloureuse </hi>et <hi style="typo_Italique" rend="italic">le Chemineau</hi> continuent la tradition dramatique dont Dumas, Meilhac, {269} et Halévy, Coppée sont les représentants les plus rapprochés de nous, leurs auteurs ont des ancêtres illustres et lointains. La lutte de la volonté contre les obstacles, d’autant plus raidie et tendue qu’ils sont plus hauts, c’es le poétique de Corneille. L’amour, but de la vie, ne songeant qu’à lui-même et ne donnant de la place aux faits et aux mœurs que dans la mesure où ils le favorisent ou le contrarient, le charme mélancolique de l’éternelle illusion, la nécessité de souffrance et d’expiation qui le domine, la tristesse railleuse et doucement amère qui le savoure, c’est la poétique de Racine, celle de ses œuvres et de son caractère. L’auteur de <hi style="typo_Italique" rend="italic">Phèdre</hi> est aussi l’auteur des <hi style="typo_Italique" rend="italic">Plaideurs</hi>, et, si M. Donnay a fréquenté le <hi style="typo_Italique" rend="italic">Chat-Noir</hi>, Racine a traversé le <hi style="typo_Italique" rend="italic">Mouton-Blanc</hi>. Joignez à la fanfare héroïque de Corneille, comme accompagnement, l’orchestre qui menait si grand bruit au temps de Louis XVIII, la langue imagée et sonore des « Gueux » d’autrefois, Scarron et Théophile, Cyrano et Tristan, vous aurez les thèmes, les rythmes et le ton de la musique sonnée à pleins poumons par M. Richepin.</p>
+          <p style="txt_Normal">Et du point de départ au point d’arrivée, la chaîne est ininterrompue. Corneille et Racine sont continués, au <hi style="typo_SC" rend="small-caps">xviii</hi>
+						<hi style="typo_Exposant" rend="sup">e</hi> siècle, par Marivaux et même par Voltaire ; toute la première moitié du <hi style="typo_SC" rend="small-caps">xvii</hi>
+						<hi style="typo_Exposant" rend="sup">e </hi>siècle {270} se retrouve, par le romantisme, dans la première moitié du <hi style="typo_SC" rend="small-caps">xix</hi>
+						<hi style="typo_Exposant" rend="sup">e</hi> : le lyrisme de Victor Hugo et le pittoresque de Théophile Gautier, c’est, par le vocabulaire et la touche, la poésie colorée, sonore et personnelle des grotesques et des irréguliers. </p>
+          <p style="txt_Normal">Je ne rappelle pas ces grands noms pour écraser MM. Hervieu, Donnay et Richepin, mais pour leur faire honneur et les expliquer, pour les situer dans la production littéraire de leur pays. Ils sont originaux et français ; ils expriment les sentiments éternels et parlent la vieille langue ; ils continuent, avec les traits propres de leur caractère et de leur âge, la suite de notre art dramatique Leur jeunesse représente des choses très anciennes et leur originalité doit à la tradition. Ils montrent la persistance vigoureuse de la sève qui, de printemps en printemps, fait pousser des branches nouvelles sur le vieux tronc.</p>
+          <p style="txt_Normal">1<hi style="typo_Exposant" rend="sup">er</hi> mars 1897.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

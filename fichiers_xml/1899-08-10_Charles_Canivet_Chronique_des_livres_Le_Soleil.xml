@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1899_9</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">10/08/1899</term>
+          <term type="title">Chronique des livres</term>
+          <term type="author">Charles Canivet</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Soleil</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Charles Canivet, « Chronique des livres », <hi style="typo_Italique" rend="italic">Le Soleil</hi>, 10 août 1899, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Il tue sa femme et revient sur le tréteau, rouge de son sang ; mais l’illusion persiste et les applaudissements redoublent. Il faut remarquer que cela tient en une scène très courte, mais admirablement et copieusement remplie. Il est évident que la mère n’y conduira pas sa fille, — encore cst-ce bien sûr ? — pas plus qu’elle ne lui fera lire, pendant un entracte, la Bombarde, de M. Jean Richepin, recueil de contes en vers, un peu retroussés, et qui laissent voir beaucoup au-dessus du mollet. Mais quelle verve endiablée et quelle entraînante musique de poésie ! M. Richepin n’a pas son pareil pour ces tours de force. Il jongle avec la rime et se joue de tous les rythmes avec une virtuosité incomparable et tout à fait personnelle. Nous ne comptons pas, à cette heure, dans notre poésie, un virtuose de pareille envergure, ni même approchant. La Bombarde, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, tout cela, à des années de distance, est de la même école et, j’oserai dire, de la même puissance instrumentale sans pareille. L’auteur du <hi style="typo_Italique" rend="italic">Flibustier</hi> et du <hi style="typo_Italique" rend="italic">Chemineau</hi> est, si je puis ainsi parler, le vers fait homme, et tous les chansonniers réputés du jour ne sont, auprès de lui, que de la Saint Jean. Il en a semé partout à les faire tous pâlir de dépit. Et il y a de quoi. </p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

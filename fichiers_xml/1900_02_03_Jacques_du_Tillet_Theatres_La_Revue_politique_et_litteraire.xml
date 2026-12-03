@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1900</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1900-02-03</term>
+        <term type="title">Théâtres</term>
+        <term type="author">Jacques du Tillet</term>
+        <term type="publisher">La Revue politique et littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jacques du Tillet, « Théâtres », <hi style="typo_Italique" rend="italic">La Revue politique et littéraire</hi>, 3 février 1900, p. 156.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin. Quand il m’arrivait, — pas très souvent, je le reconnais, — de penser au théâtre de M. Richepin, j’étais surpris qu’il ne nous eût pas donné encore quelque drame « de Bohème ». C’était si bien dans la suite logique de ses ouvrages ! La pseudo-originalité des bohémiens, leur soi-disant révolte contre les lois, le décor en toc... tout cela ne pouvait manquer de séduire l’auteur de Miarka et des Blasphèmes. Je n’ai plus rien à désirer aujourd’hui. Nous avons eu la Gitane. Et elle fut telle, complètement telle qu’il fallait qu’elle fût. — Jugez-en !</p>
+          <p style="txt_Normal">M. de Frondrilles, riche propriétaire et ethnographe par-dessus le marché, consacre ses veilles à étudier les mœurs des gitans. C’est d’ailleurs un simple idiot, pâle et insignifiant reflet du mari de la Petite Marquise, fantoche de vaudeville destiné sans doute à égayer la pièce ; et si vous prenez le mot « égayer » dans le sens qu’on lui donne en argot de théâtre, l’espoir de l’auteur a été surpassé.</p>
+          <p style="txt_Normal">Par un hasard que je n’ose qualifier de providentiel, étant donné la pièce qui en est résultée, une famille de gitans vient précisément camper près de chez M. de Frondrilles ; il les installe aussitôt dans son parc, les nourrit, les entretient, et note avec délices les « traits de mœurs » qu’ils lui fournissent. Ceux-ci se résument du reste en une série de rapines ingénues, accompagnés de quelques mots d’auteur. Un des gitans a chapardé une poule ; Frondrilles le Magnifique lui en fait cadeau, et le gitan la repousse alors avec mépris : « Du moment qu’elle n’est plus volée, elle n’a plus de saveur... » Ces gitans sont éminemment littéraires, comme vous le voyez. Oserai-je dire que M. Richepin, — semblable en ceci, en ceci seulement à son Frondrilles, — me paraît avoir donné une importance fort excessive à la « philosophie » des gitanos ? ...</p>
+          <p style="txt_Normal">La famille étudiée par Frondrilles se compose de : Hourgna, l’aïeule de ces chapardeurs philosophiques ; Hourgno, le petit-fils, qui possède le droit envié de battre tous les autres, vu qu’il est le chef.de la famille : et Rita qui, je crois, est la nièce et la cousine des deux précédents. Je néglige trois gitans en bas âge, dont l’un est l’auteur du « mot » cité plus haut. Vous surprendrai-je en vous disant que Hourgno brûle pour Rita ? Et je croirais vous blesser si j’insistais sur la nature de cet amour... Ce qu’il y a de bon avec M. Richepin, c’est que dès qu’on a vu le costume d’un personnage, on connaît d’avance ses actions et la manière dont il les accomplira. — Vous attendez le rival de Hourgno ? Le voici : Jacques de Moreuse, neveu de Frondrilles, qui est en villégiature chez son oncle, pendant que Mme de Moreuse (sa femme) est absente. Je ne vous ai rien dit de Rita : vous la connaissez tout de même ; et, pareillement, vous devinez que la passion de Moreuse pour elle ne peut être que frénétique. Jusqu’ici, il n’a d’ailleurs rien obtenu que la faveur de couvrir de bagues les petites mains de Rita, — ce qui, je le crains, va donner à Frondrilles quelques opinions erronées sur la fortune des gitanos... Scène avec Hourgno : il paraît qu’il a tort d’être jaloux ; Rita l’adore et ne songe qu’à arriver avec lui à Grenade, où les tarots lui ont prédit qu’elle serait « capitan » ; elle le câline, l’embrasse, le caresse ; Hourgno est convaincu ; on le serait à moins. — Scène avec Moreuse ; Rita joue la jalousie : elle n’aimera jamais un homme qui est le mari d’une autre femme ; ah ! si Jacques était libre !!... Car elle l’adore... Elle le câline, l’embrasse, le caresse ; Moreuse est convaincu ; on le serait à moins... Mais Hourgno survient et, fou de jalousie, comme il convient, lance son couteau dans la hanche de Rita qui tombe ; après quoi il gagne la montagne. Rita, remise, se soulève, se suspend derechef aux lèvres de Jacques ; et le rideau tombe sur leur étreinte passionnée.</p>
+          <p style="txt_Normal">Un premier acte passe toujours. En dépit de quelque gaucheries et d’implacables métaphores, celui-ci a passé.</p>
+          <p style="txt_Normal">Mme de Moreuse est revenue ; et les gitans sont de plus en plus installés au château. Jacques a l’idée singulière de mettre sur le dos de Rita quelques vieux rideaux, et, dans ses cheveux, des bijoux de famille que Mme de Moreuse, « par respect, n’avait jamais osé mettre ! ... » Indignation de celle-ci ; réplique de Rita... « Tu ne connais pas la chanson qui dit ?... » Non, Jacques ne la connaît pas. Mais, gagné par la folie ambiante, il déclare galamment à sa femme qu’en effet il adore Rita, d’une de ces passions invincibles que les gitanes seules peuvent inspirer. Il ajoute d'ailleurs qu’il ne la reverra pas, cependant que l’excellent Frondrilles note quelques observations nouvelles sur les mœurs des gitans. Rita sort en disant sa dix-neuvième chanson, d’où il appert quelle n’appartiendra à Jacques que lorsqu’il aura empoisonné sa femme.</p>
+          <p style="txt_Normal">Nous retrouvons cette intéressante famille sur un pic. Rita a envoyé chercher Jacques, c’est Frondrilles qui arrive. Et alors s’engage une scène incroyable. Rita reproche à Frondrilles le « sang de courge » de son neveu : « qu’est-ce que c’est qu’un gaillard pareil, qui prétendait l'aimer et qui n’a pas même su empoisonner sa femme ?... » Et Frondrilles le défend : « Mais si, je vous assure qu’il vous aime... » Tout de même, c’est un drôle d’oncle !... Pendant cette scène, je regardais l’excellente Mme Marie Laurent qui joue Hourgna. Dieu sait qu’elle en a vu, et de toutes couleurs, dans sa longue carrière ! Elle paraissait stupéfaite.</p>
+          <p style="txt_Normal">Bref, Rita ne veut plus de « sang de courge ». Décidément, c’est Hourgno qu’elle adore. Celui-là est un homme, un vrai. Et, toujours en présence de Frondrilles, elle lui ordonne d’aller massacrer Jacques et de lui apporter son cœur saignant. Hourgno refuse. Encore un « sang de courge » !... Malheureuse Rita ! Ce n’est pas la peine d’être gitane ! N’y a-t-il donc pas un homme au monde dont le sang ne soit pas « de courge » ?... Peut-être José, l’un des gitans en bas âge ?... Nous verrons. En attendant, en route pour Grenade, car il faut que la prophétie s’accomplisse, et que Rita soit capitan. « Tu ne connais pas la chanson qui dit... ? » — Fort heureusement, le rideau tombe.</p>
+          <p style="txt_Normal">Grenade !... Rita est une danseuse célèbre ; les fleurs, les bijoux tombent à ses pieds : son partenaire de danse est José, qu’elle accable de câlineries.</p>
+          <p style="txt_Normal">Hourgno, toujours frénétique, adore toujours, et rugit toujours ; et, à chaque explosion de rager Ritale dompte rien qu’en le regardant... « Sang de courge », décidément.</p>
+          <p style="txt_Normal">Et voici qu’on annonce Moreuse. Éncore un rucurbitacé !... Il a tout quitté, femme et enfant, pour rejoindre Rita, et s’excuse de n’avoir pas fait mieux : « Va, j’avais compris la chanson qui dit... J’aurais dû empoisonner ma femme ; mais il ne faut pas m’en vouloir, je n’ai pas encore l’habitude ; au moins vaisje divorcer pour être à toi tout entier... » Et vous devinez à quels développements Rita, inspirée par M. Richepin, se livre sur le respect de la légalité !... Mais assez de phrases : « Ton sang est-il de courge ? — Non ! — Alors, va trouver Hourgno ; tu le rencontreras dans cette petite cour à droite au bas de l’escalier ; on vous y enfermera... et celui qui en sortira vivant me possédera... » Jacques s’élance : on entend un coup de pistolet. Jacques, tué d’un coup de couteau, a cependant eu le temps de tirer, et Hourgno vient mourir en scène : « Courge ! » crie Rita. Alors, — suprêmement gitane, — elle embrasse José et, pour aller danser devant le public qui l’acclame, marche sur le corps d’Hourgno.</p>
+          <p style="txt_Normal">Il ne me paraît pas utile de discuter longuement le nouvel ouvrage de M. Richepin. Il n’est, — j’insiste là-dessus, — ni meilleur ni pire que les précédents. C’est le même procédé de théâtre, la même fausse originalité, presque la même pièce. Seulement, cette fois M. Richepin a choisi un sujet où pouvaient se développer à l’aise ce qu’on appeler ses qualités ; ce qui fait que la Gitane est proprement insupportable. Elle est, de plus, assez complètement incompréhensible. Rita, par définition, est « énigmatique » ; malheureusement, elle l’est à la façon d’une girouette que l’on voit tourner de loin sans savoir ce qui la pousse ; on se dit : « Le vent change » ; et l’intérêt s’arrête là. Successivement, Rita semble préférer l’argent à sa race, et sa race à l'argent... La vérité, c’est qu’elle n’est qu’un fantoche qui s’agite dans le vide.</p>
+          <p style="txt_Normal">Ajoutez que, cette fois, le style de M. Richepin se montre, si je puis dire, dans sa nudité. Dans ses pièces en vers, quand une métaphore apparaissait, nous pliions le dos sous l’averse, résignés à l’inévitable développement. En prose, malgré tout, « on a la surprise »; et cette surprise est cruelle. Je ne parle pas de cet éternel « sang de courge » qui revient sans cesse et qui vous obsède. Mais il y a, au premier acte, une phrase sur le regard de Rita « dans lequel il y a du miel et une guêpe... » Cela va, vient, tourne, retourne, « se recourbe en replis tortueux... » On en crierait ! — On n’a pas crié ; on a peu chuté, ce qui était excessif. Pourtant « chuté » vient de « chute » ... Si la pièce est mauvaise, les rôles ne sont pas bons. Rita et Hourgno hurlent sans interruption pendant quatre actes ; ils sont frénétiques à jet continu ; Mlle Mellot et M. de Max ont congrûment vociféré et trépigné. Mme Marie Laurent chougna) distille, d’une diction implacable, les chapelets métaphoriques de M. Richepin... Les décors sont infiniment pittoresques. J’espère que nous les reverrons ; il ne semble pas qu’ils doivent servir longtemps pour la Gitane...</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1899</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1899-03-27</term>
+        <term type="title">Odéon – « Les Truands</term>
+        <term type="author">Admond Sée</term>
+        <term type="publisher">», La Presse</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Admond Sée, « Odéon – « Les Truands » », <hi style="typo_Italique" rend="italic">La Presse</hi>, 27 mars 1899, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Monsieur Jean Richepin vient de manquer un grand drame en cinq actes, en vers, et c'est un échec très noble. Il lui était si facile de réussir ! Il connaissait si bien et depuis si longtemps tout le stock des sentiments héroï-comiques, toutes les tirades sur l'indépendance, les patries diverses, les gueux qui ont plus de cœur que les riches qui n'en ont pas, tout l'éventaire des conspirations, rédemptions, trahisons et conversions. Tout le pittoresque des tableaux où des hommes d'armes boivent, et de ceux où ils se querellent, sans oublier les entrées de filles de joie, les grands cris de brutes affamées d'amour et la gracile châtelaine mariée au seigneur jaloux ; il savait si bien passer de la verve la plus injustifiée aux chagrins les plus exagérés et créer au quatrième acte la situation des « trois rappels » devant laquelle nulle foule ne résiste et belle d'enthousiasme, puisque quelqu'un marche à la mort qui ne devait pas être condamné ; il connaissait si bien son métier d'homme de génie que nous étions tranquilles nous avons été déçus. </p>
+          <p style="txt_Normal">Et pourtant ce drame s'appelait : les <hi style="typo_Italique" rend="italic">Truands</hi>, et c'était une enseigne sûre. Nous allions être rassasiés de joie, de paillardise et de gestes fous... Ah bien oui !... Une entrée, une pauvre petite entrée de rien du tout, au premier acte, avec de petits chanteurs et de petits danseurs qui sautent une ronde, portent péniblement une fille sur leurs bras pour faire ceux qui s'amusent, disent des vers et puis s'en vont. Et c'est tout, c'est absolument tout ; on ne les reverra plus jamais. Finis les truands, fermée la cour des Miracles ! Un drame de famille commence, non sans quelque beauté, qui sombre bientôt dans l'incohérence une série de scènes intimes à costumes avec des essais vers la psychologie, de lourds sursauts vers le pittoresque, et brusquement, par à-coups et sans méthode, de la Péripétie.</p>
+          <p style="txt_Normal">Voici ce qui se passe : Robin Costeau, roi des truands, personnage central, verveux et obstinément sympatique, vit dans son repaire avec Michault, son fils, un voyou, la Mignote, petite personne dévouée à la famille, recueillie dans la rue, présentement vierge aux désirs hésitants, et Marion L'Idole, une vieille amie farouche et un peu folle, mère du jeune Michault. Tout ce monde-là, est loin d'être d'accord. Précisons. La vieille Idole n'aime plus Robin, mais l'a beaucoup aimé. Elle en est encore jalouse. Pour le moment, elle n'aime que son fils, le susdit Michault. Ce Michault idolâtre La Mignote et La Mignote hésite entre le père et fils (plutôt le père, n'est-ce pas ?...). Pendant que Robin est allé essayer de faire une entrée comique dans l'école de théologie (ça ne réussit pas, c'est lugubre ; aussi, il ne reste que dix minutes et il s'en va. –On voit Villon – 1<hi style="typo_Exposant" rend="sup">er</hi> acte), sa vieille maîtresse, son fils et La Mignote l'attendent en devisant. Il y a une petite conspiration de la vieille et du jeune contre le chef de famille. La Mignote le défend ; la, porte s'ouvre. Il paraît. Il demande pourquoi l'on grogne, et on le lui explique Il est trop envahissant, il caresse toutes les femmes, vole tous les trésors il ne reste ni un baiser pour sa vieille compagne, ni un chopin pour son jeune garçon.</p>
+          <p style="txt_Normal">Alors Robin se justifie, il fait un geste, il va parler c'est une tirade, nous l'attendions. Seulement nous pensions que c'était le Cyrano de la rive gauche, que dans cette tirade il allait se montrer tout de suite spirituel ; bouffon, éclatant, charmeur mauvais sujet et non sans lyrisme, et que cela se continuerait à travers des épisodes jusqu'à la chute du rideau. Nous pensions qu'il allait réduire la vieille et le jeune homme au silence et que cette première victoire facile allait lui valoir les premiers bravos. Il y a, en effet, un silence, lorsqu'il a uni de parler mais il vient des spectateurs le joyeux drille Costeau n'a rien dit de convaincant, de bouffe et de verveux. Il a été au-dessous de tout, déplorable. Il a donné une chiquenaude à la vieille, une bourrade à la jeune, un coup de pied au garçon.</p>
+          <p style="txt_Normal">Il a parlé de la liberté du soleil et des bois, il a grimace, il a imité Coquelin quand ça n'allait plus, et a essayé d'une ballade; mais tout cela sans effet; et M. Richepin, déçu du peu de verdeur de son héros central qui devait entraîner les foules, a tâche brusquement de faire naître de l'horreur par une subite folie de Marion L'Idole, de la sensualité par un amour équivoque de la Mignote pour les Costeau, père et fils, de l'intérêt par l'annonce d'une prochaine expédition à l'église Notre-Dame, de l'ambition par la nomination au grade de capitaine, du fils Costeau, soudain calmé.</p>
+          <p style="txt_Normal">Et le deuxième acte s'est ainsi terminé au milieu d'une hésitation grandiloquente. C'est le meilleur des cinq. II y avait la silhouette du vieil homme chéri des femmes, Costeau, c'est presque Costard, et Costard c'est le vieux Marchieur, – qui pouvait être intéressante ; il y avait ce solide Robin, aimé des vieilles par souvenir, des jeunes par pressentiment, toujours gai, toujours « allant », portant en lui une force attractive amoureuse, grâce à la continuité de sa gaieté et la gouaillerie de son expérience, qui pouvait plaire et n'était pas loin d'être véridique seulement il fallait creuser ; il fallait savoir ce qu'il devait dire, il ne fallait pas « l'éloigner de lui-même » et le faire chanter. Sa chanson est grise. Elle fourmille de lieux communs, d’épithètes dépareillées et de gauloiseries vaines. II dit des vers libres, si libres qu'ils s'échappent et ne rejoignent l'idée que bien loin, et avec quelle peine Il est ennuyeux et un peu bête, parfois. S'il se taisait, on comprendrait encore l'amour de ces deux femmes ; il serait, dans son silence, une force symbolique évocatrice de toutes ses amours passées, de toutes ses ripailles et de la violence de sa vie. Il viendrait, se poserait en torse, ne dirait rien, et on irait à lui. Mais, il parle, il parle, il est le héros verbeux et verveux, il veut justifier l'amour de ses femelles et il est tout simplement navrant.</p>
+          <p style="txt_Normal">Mais la pièce se poursuit. Au troisième acte on est sous un pont devant Notre-Dame. C'est le coup du Trésor. Il y a diverses péripéties stratégiques. Ça va bien, ça va mal. Un complice trahit, Costeau répare, Michault tue cinq sergents et un prêtre ; son père l'embrasse, et la Mignote, de plus en plus indécise (elle est vierge, elle ne sait pas) songe qu'il est joliment fort et se prend à l'aimer. La vieille folle et une jeune maîtresse de Robin, nommée Flora, passent et repassent au fond de la scène en se regardant d'un mauvais œil.</p>
+          <p style="txt_Normal">Quatrième acte Le repaire des Costeau : on a découvert la mort du prêtre, mais on ignore le nom du meurtrier. – C'est moi dit Costeau père. – C'est moi dit Costeau fils. « Demandons à la Mignote. » Ça c'est le coup du cas de conscience. La Mignote semble affolée pour augmenter l'intensité d'émotion de l'acte, mais en réalité, poussée par Robin Costeau, soudain sublime (par moment il n'oublie pas de redevenir loustic, et puis philosophe, mais poète jamais !) c'est bien fils qu'elle, aime, et c'est sans grande douleur qu'elle envoie le vieillard au gibet. </p>
+          <p style="txt_Normal">Devant ce gibet, à Montfaucon, se place un dernier épisode. Les truands viennent pour délivrer leur maître Robin, traîné par des hommes d'armes. Bataille. Mais, comme l'a fait bien justement observer mon éminent confrère M. Muhlfeld, ce Costeau se place bêtement devant les flèches ; alors ce qui devait arriver arrive, il meurt en bénissant La Mignote et son fils.</p>
+          <p style="txt_Normal">Tel est ce drame. II est presque impossible de ne point le parodier. Le comique y fleurit à chaque pas et n'est jamais étouffé par du Sublime. L'avortement en est absolu. C'est à la fois subtil, brutal et maladroit.</p>
+          <p style="txt_Normal">Le deuxième acte offre quelques complications sentimentales non dépourvues d'intérêt, et soudain au troisième acte les caractères sombrent dans la péripétie, le mouvement et l'action ! Quelle action !... On dirait du théâtre raisonné et mal raisonné, et cela rappelle ce scénario d'un auteur de mélodrame où se trouvaient ces mots Ici de l'émotion. M. Richepin a évidemment pensé pour le rôle de Costeau « Partout du cyranisme » ; mais le cyranisme n'est pas venu et le Costeau est la figure la plus falotte du monde. </p>
+          <p style="txt_Normal">J'ai dit que brusquement et sans raisons il devenait loustic, au quatrième tableau il est prudhommesque. Quel drôle de Truand ! Et sa vieille maîtresse donc… </p>
+          <p style="txt_Normal">Pour indiquer une fureur jalouse elle crie « Les rats, les rats ! » Alors si M. Richepin avait à développer un caractère de femme frivole il lui ferait crier : « Les oiseaux ou les hannetons ! » C'est un petit jeu. Et, pour parler sérieusement, son excessif amour pour son fils me semble illogique à côté de sa passion féroce pour Robin. On aime ou l'homme ou le garçon, rarement les deux à la fois, et surtout avec cette violence ; mais ; c'est Mme Tessandier qui est en scène, alors M. Richepin lui a donné toutes les fureurs. Quant à l'idée philosophique, elle est bien vague ; où l'a-t-on rencontrée ? Je crois bien que M. Richepin a voulu nous montrer, une fois de plus, combien il était curieux et hardi de trouver dans la basse pègre des sentiments si fermes et si beaux et que les Truands avaient une conscience, mais comme ces truands, à part deux ou trois bourrades, sont n'importe qui ouf n'importe quoi, comme nous ne connaît sons de leurs méfaits que la vague histoire d'un vol au trésor de Notre-Dame, ils perdent toute couleur, il n'y a plus de contraste Marion l'Idole a la fidélité d'une épouse et la pièce de l'Odéon est en réalité une curieuse et simple étude de caractères bourgeois. </p>
+          <p style="txt_Normal">Cette pièce est bien montée. Mon spirituel ami Francis de Croisset, très enthousiaste, vous a conté la grâce des dé-' cors. Ceux du pont Notre-Dame et de Montfaucon sont d'une belle lumière, et les interprètes s'encadrent à ravir dans cette seule poésie.</p>
+          <p style="txt_Normal">Ce sont des silhouettes. De ces silhouettes Mme Tessandier est la plus farouche ; Mlle Laparcerie la plus fauve, Mlle DaIti la plus précieuse, Mlle Chapelas la plus pirouettante et M. Dorival la plus hardie. Quant à M. Decori, il fait ce qu'il peut, et, cherche de la verve rien n'est de sa faute, il est prêt à recommencer. </p>
+          <p style="txt_Normal">Edmond Sée</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

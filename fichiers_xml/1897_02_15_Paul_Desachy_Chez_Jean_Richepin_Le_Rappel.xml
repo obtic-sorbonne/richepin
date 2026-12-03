@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1897</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1897-02-15</term>
+        <term type="title">Chez Jean Richepin</term>
+        <term type="author">Paul Desachy</term>
+        <term type="publisher">Le Rappel</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Paul Desachy, « Chez Jean Richepin », <hi style="typo_Italique" rend="italic">Le Rappel,</hi> 15 Février 1897, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document provient du site RetroNews.</p>
+          <p style="txt_Normal">Le « Chemineau » à l’Odéon – La poésie des paysans – Interprètes et décors – La prédiction d’Emile – Les débuts d’un auteur célèbre –</p>
+          <p style="txt_Normal">Une pièce nouvelle de M. Jean Richepin est toujours un événement littéraire. A la veille de la représentation du <hi style="typo_Italique" rend="italic">Chemineau</hi> dont l'Odéon donne demain la répétition générale, il était intéressant de demander à l'auteur lui-même quelques détails sur sa dernière œuvre.</p>
+          <p style="txt_Normal">C'est avec la meilleure grâce du monde que l'écrivain s'est prêté au supplice de la question, dans cet original cabinet de travail, encombré de bibelots rares, d'étoffes riches, de livres aux symboliques reliures, d'instruments de musique et d'armes bizarres, le cabinet de travail de la petite maison de la rue Galvani, où Jean Richepin s'est créé un coin de campagne rustique, (n'y a-t-il pas un pré où broutent des chèvres) à deux pas du bourdonnement de la grande ville.</p>
+          <p style="txt_Normal">— « Il y a longtemps, nous dit-il, que je porte dans la tête le sujet du Chemineau. Il y a quelque temps que j'en ai écrit les cinq actes. La Comédie-Française, — qui a d'ailleurs déjà une grosse pièce à moi, la Martyre, au programme de sa saison prochaine, — s'effraya du côté un peu sombre, et peut-être aussi de la simplicité de mon drame, et me rendit mon manuscrit. M. Ginisty, se rappelant le destin de Pour La couronne, me le demanda immédiatement.</p>
+          <p style="txt_Normal">» Ma pièce sera, je crois, curieuse par l'essai que j'ai voulu y faire du drame lyrique et passionné joué par des gens simples, humbles, de petites gens. Son caractère distinctif, c'est la différence qui existe entre les sentiments élevés des personnages et la condition modeste de ces personnages.</p>
+          <p style="txt_Normal">Je me suis attaché à exprimer, par la langue que j'ai employée, quel lyrisme peut chanter dans l'esprit et dans la pensée de ces paysans asservis au dur travail de la glèbe, et quelles images, nées dans les chansons populaires, léguées avec elles des aïeux aux enfants, passent naturellement dans leur rude langage. C'est un peu la poésie du laboureur que j'ai essayé de traduire, comme autrefois j'ai voulu dire dans le Flibustier, la poésie du marin.</p>
+          <p style="txt_Normal">» Le <hi style="typo_Italique" rend="italic">Chemineau</hi>, vous savez ce que c'est : c'est le vagabond de la campagne, le bohème de la nature, l'homme qui va, comme le Juif-Errant de la légende, à travers les pays sans se fixer jamais à aucun, coupant les blés à la moisson, arrachant les betteraves à l'automne, semant le grain au printemps ; celui qui sait tous les métiers, chante les chansons le soir des longues veillées d'hiver, vétérinaire et médecin d'occasion, soigne les bêtes malades et reboute les jambes cassées.</p>
+          <p style="txt_Normal">» J'ai fait dans ma pièce l'étude psychologique d'un de ces indépendants dont les gros souliers ferrés s'usent sur les routes sans fin. Mon chemineau est un de ces gueux des champs que j'ai présentés déjà dans ma Chanson des gueux. Il a quitté son pays il y a vingt-deux ans et, quand il y revient, il se trouve en face d'un enfant dont il est le père et dont il ignorait la naissance, et vis à vis de ce fils il a un devoir à remplir : assurer son bonheur en lui faisant épouser la fille dont il est épris, réparer le mal inconsciemment commis par lui autrefois.</p>
+          <p style="txt_Normal">» La lutte intime entre le sentiment d'indépendance farouche de ce solitaire qui, dans son orgueil, ne veut avoir aucune attache avec la société, et la douceur de cette paternité nouvelle qui s'éveille en lui, voilà le sujet du drame psychologique.</p>
+          <p style="txt_Normal">» Une fois son devoir de père accompli, le bonheur de l'enfant assuré, il pourrait profiter de sa bonne action, trouver à ce foyer la tranquillité, le repos des vieux jours. Mais l'instinct de l'indépendance, l'amour de la liberté, de la grande route reprennent ce vieillard de cinquante ans, et, après l'adieu aux fieux, il décroche son bâton, recharge son bissac et repart pour l'éternel voyage.</p>
+          <p style="txt_Normal">» Le Chemineau, ce sera M. Decori, mon vieux camarade, que j'ai fait engager à l'Odéon pour l'interprétation de ce rôle ; les autres personnages, MM. Chelles et Janvier et Mme Segond-Weber. Il y aura chez cette dernière artiste une curieuse transformation. Agée de dix-huit ans au prologue, elle en aura quarante au second acte et obtiendra cette différence d'âge sans rider son visage ni blanchir ses cheveux. Une nouvelle disposition de la coiffure seulement et l'alourdissement du geste suffiront à donner l'impression voulue.</p>
+          <p style="txt_Normal">» M. Paul Ginisty, qui connaît à fond son métier de directeur, a fait peindre deux décors par Chaperon, qui, je crois, seront d'un certain effet. L'un et l'autre représentent le même paysage, mais à vingt-deux ans d'intervalle également. Au premier ce sont des blés, à l'époque de la moisson ; au second ce sont des labours : au lointain le même village bourguignon. Mais des routes nouvelles ont été tracées, et seul le chemineau reste le même dans cette transformation du pays. »</p>
+          <p style="txt_Normal">Il est curieux de faire remarquer, à propos de la représentation du Chemineau à l'Odéon, que c'est la première fois que l'auteur de Nana Sahib se trouvera joué au second théâtre français.</p>
+          <p style="txt_Normal">Ainsi s'accomplira la prédiction d'Emile, l'ancien garçon de bureau de la direction.</p>
+          <p style="txt_Normal">Il y a quelque vingt ans en effet, lorsque Richepin s'amusait avec le chien de cet humble fonctionnaire sous les galeries de l'Odéon, Emile se plaisait à lui répéter :</p>
+          <p style="txt_Normal">— Un jour, jeune homme, vous aussi vous y entrerez dans ce lieu sacré !</p>
+          <p style="txt_Normal">Hier, l'auteur du <hi style="typo_Italique" rend="italic">Chemineau </hi>a rencontré Emile dans l'escalier de la direction. Alors, lui frappant sur l'épaule :</p>
+          <p style="txt_Normal">— Vous avez eu raison tout de même Emile. J’ai fini par y entrer !</p>
+          <p style="txt_Normal">PAUL DESACHY.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

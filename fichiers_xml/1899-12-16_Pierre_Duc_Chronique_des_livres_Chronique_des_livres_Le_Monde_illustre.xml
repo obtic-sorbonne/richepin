@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1899_11</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">16/12/1899</term>
+          <term type="title">Chronique des livres</term>
+          <term type="author">Pierre Duc « Chronique des livres »</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Monde illustré</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pierre Duc « Chronique des livres », <hi style="typo_Italique" rend="italic">Le Monde illustré</hi>, 16 décembre 1899, p. 498.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Lagibasse</hi>, par Jean Richepin, est certainement un des livres les plus curieux de ce temps. Son auteur le présente comme un « roman magique », et l'on y trouve en effet la magie proprement dite associée à celle du style.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Lagibasse</hi> est, avant tout, un roman psychologique où est évoquée l'aventure étrange de tout un lot de mystiques et de détraqués, vivant par le plus singulier des hasards dans la même maison, — une maison que Balzac aurait voulu connaitre, et qui aurait certainement intéressé grandement Edgar Poë. Au-dessus de ces âmes qu'on peut véritablement appeler en peine de l'absolu et de l'infini, émerge la volonté mystérieuse d'un prêtre-mage, qui lit les pensées les plus secrètes de ses voisins ou commensaux, et passe sa vie à chercher l'équation de l'être et du non-être.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Lagibasse</hi> est une prodigieuse excursion dans le domine supra-intellectuel. Et rien n'est saisissant comme la description du paysage de tristesse farouche qui est en quelque sorte son grand décor de fond. L'art de dramatiser les aspects de la terre n'a certes jamais été poussé aussi loin. on pourra oublier les aventures et les héros de ce récit ; mais (n n'oubliera jamais le pays de la Thiérache, qui, je crois bien, y joue le grand premier rôle tel qu'il a été dessiné, peint, animé, et je ne sais ce qui me retient de dire franchement., animalisé par Richepin…</p>
+          <p style="txt_Normal">***</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

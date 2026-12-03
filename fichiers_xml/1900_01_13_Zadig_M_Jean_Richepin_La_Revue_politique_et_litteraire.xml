@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1900</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1900-01-13</term>
+        <term type="title">M. Jean Richepin</term>
+        <term type="author">Zadig</term>
+        <term type="publisher">La Revue politique et littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Zadig, « M. Jean Richepin », <hi style="typo_Italique" rend="italic">La Revue politique et littéraire</hi>, 13 janvier 1900, p. 38. </head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Ce bourgeois mérite d’être étudié précisément, parce qu’étant dépourvu de qualités originales, il représente le bourgeois à merveille, je dis le bourgeois de France et le bourgeois de tous pays. En effet, si les peuples sont différents suivant les contrées, les bourgeois parmi toutes les régions du monde sont les êtres les plus semblables entre eux. Et Jean Richepin est le bourgeois qui ressemble le plus à tous les autres bourgeois. Il figurait leur âme dans l’impétuosité désordonnée de ses œuvres juvéniles ; il la figure encore dans les œuvres languissantes de sa maturité.</p>
+          <p style="txt_Normal">C’est pourquoi, encore que Richepin, — à mesure qu’il élabore, avec hâte et négligence, de nombreuses fictions pour les spectacles publics — cesse progressivement d’être tenu pour un écrivain, on considère tout de même ses ouvrages fâcheux avec attention. Dès le début de sa carrière, on attribua à toutes ses œuvres une importance hors de proportion avec leur valeur, et on exalta par erreur l’écrivain lui-même. On disait alors que le jeune poète ne manquait pas, en chacun de ses poèmes, de donner des espérances splendides. Depuis lors, ayant cessé d’être jeune, il ne donne plus d’espérances. Mais l’admiration originaire prolongeant son cours, les termes admiratifs s’amplifient d’eux-mêmes et, alors que Jean Richepin produit au théâtre la <hi style="typo_Italique" rend="italic">Martyre</hi> ou bien les <hi style="typo_Italique" rend="italic">Truands</hi>, et, par ailleurs, de regrettables <hi style="typo_Italique" rend="italic">Lagibasse</hi>, quelques personnes assurent qu’il y a lieu d’attendre un chef-d’œuvre de lui. Il est vrai que l’ignominie pédantesque des critiques s’est si monstrueusement accrue de nos jours et qu’elle a si étrangement mésusé du mot chef-d’œuvre que ce mot ne signifie plus rien, on ne signifie rien que d’insignifiant. Au reste, qu’un écrivain écrive par hasard un chef-d’œuvre, cette aventure serait, à la vérité, de peu d’intérêt pour le salut de la République qui surtout importe, ou même pour la gloire de la France dans l’univers. On pourrait sans dommage n’y point prendre garde. Pourtant, il me plairait que Jean Richepin confectionnât vraiment le magnifique ouvrage dont on proclame la possible venue. Quel étonnement profond j’en aurais et combien joyeux ! Du moins — il sied de le reconnaître Jean Richepin a eu jusqu’aujourd’hui l’art admirable de prolonger son renom brusquement usurpé et de l’accroître ; peut-être, en le justifiant de moins en moins.</p>
+          <p style="txt_Normal">Injustice bien légitime. Il est convenable que les écrivains les plus glorieux soient les plus impersonnels. Et qui donc l’est plus que Richepin, synthèse complète et fidèle du bourgeois ? Son âme révèle toute l’âme bourgeoise simple, et grossière, et candide, et si intensément poétique. Et tous les sujets que Richepin chante sont ceux par quoi l’esprit et le cœur des bourgeois sont émus davantage. C’est Dieu dont le mystère les opprime, mystère qu’ils subissent ou mystère contre lequel ils se révoltent. Et Richepin lance, en effet, contre Dieu une foule monotone de blasphèmes ingénus et vulgaires et violents : tels les pauvres sarcasmes dont le bourgeois « qui croit en Dieu, mais qui le méprise » accompagne les manifestations de la piété instinctive de sa femme. — Or les bourgeois, resserrés en {199} leur étroit milieu, sont bouleversés dans leur âme par le spectacle de la mer et de sa majesté furieuse ou calme ; et, au fond de leurs boutiques, ils ou elles rêvent éperdument au gain qui leur permettra d’aller vers une plage devant laquelle se développe, la mer d’où l’on a vue sur l’infini. Et cette impression profonde et confuse que la mer leur communique est si élémentaire et si vaste qu’elle se peut indifféremment exprimer en dix vers eu bien en dix mille. C’est en dix mille vers que la déploya Richepin, écho interminable des rêves qui hantent les bourgeois dans leur pacifique sommeil ! Mais, dans leur vie réglée qui donc leur inspire le plus d’admiration terrifiée si ce n’est ces hommes qui vivent hors les lois, courent libres, parmi l’air pur, dans l’incommensurable étendue des campagnes, ou se cachent, indépendants, à travers les bas-fonds des villes. Gueux qu’ils redoutent, gueux qui les impressionnent, gueux qui les enthousiasment, si différents d’eux, dans les romans ou dans les mélodrames ; gueux dont Richepin {39} observe passionnément, à l’instar des bourgeois, les généreuses violences, les infamies énormes ou les attendrissantes sentimentalités, et qu’il chante, et qu’il chante encore, bourgeois incessamment lyrique ! Certes, ils sont chastes, les bourgeois, et de paroles décentes. Mais l’union sexuelle et ses gestes ne sont-ils pas le sujet le plus inépuisable de plaisanteries entre les joueurs de manille. Et tous les bourgeois contemporains jouent à la manille. Que dis-je ! l’aptitude génératrice est celle dont — mâles vaniteux — se glorifient le plus naïvement les bourgeois entre eux, même lorsqu’ils ne sont pas ivres. Cette vanité simpliste, Richepin la répand dans les <hi style="typo_Italique" rend="italic">Caresses</hi>, et dans ce poème il ne met rien que cette vanité.</p>
+          <p style="txt_Normal">Richepin exprime donc les sentiments éternels et universels des bourgeois en leur extrême simplicité. Et il les pousse, en outre, jusqu’à leur plus extravagante grossièreté, car il cède à un autre sentiment des bourgeois, le sentiment qui les incline à vouloir étonner qui les écoute, les regarde, ouïes lit. On ne doit donc pas être surpris que le bourgeois apaisé ! qui écrivit le Chemineau, ait d’abord écrit, bourgeois délirant, les Caresses, les Blasphèmes... Notez qu’il a mis toutes ces simplicités en vers, et n’est-ce point l’idée la plus bourgeoise que le vers ajoute à la poésie recélée dans les choses !...</p>
+          <p style="txt_Normal">Mais Richepin est un bourgeois bien portant. Il s’enorgueillit de sa constitution robuste et de son corps proportionné. Le bourgeois n’est pas toujours élégant et valide, car la vie le déforme. Mais il admire les beaux hommes et leur voudrait ressembler. Et la bourgeoisie sent invinciblement s’éveiller en elle un respect religieux, mêlé de tendresse, pour l’acrobate harmonieux dans son maillot. Richepin, pour entretenir sa beauté académique, se livre à nombre d’exercices qu’il ne nous laisse pas suffisamment ignorer, et il nous instruit complaisamment de son culte pour l’hygiène, dont tous les bourgeois révèrent le nom et prônent les bienfaits, encore qu’ils ne s'en procurent guère les avantages. Ainsi Richepin, épris de sa forme physique et de tout ce qui la perpétue, fait voir, en ses ouvrages, que son esprit est dominé par son excellent tempérament, et préoccupé avant tout des circonstances matérielles de la vie. Cela est essentiel à tous les bourgeois.</p>
+          <p style="txt_Normal">Ce n’est pas impunément qu’un écrivain, qu’un poète, jouit du privilège singulier d’avoir un bon estomac. La conduite de la vie ne dépend que de l’estomac. Celui que la destinée contraint au régime de l’eau de Vichy a forcément une conception du monde plus compliquée, plus raffinée et plus précise que l’homme qui digère tout ce qu’il ingurgite. Il voit mieux les rapports des choses et, parce qu’il doit surveiller la vie de ses organes, il gagne là une aptitude à mieux observer la vie de l’univers. Il devient psychologue. Son esprit se fait, de la sorte, prudent et pénétrant. Au contraire, l’écrivain, en qui toutes les fonctions corporelles s’accomplissent avec une normale aisance, a fatalement l’esprit simple et superficiel. C’est ainsi que Richepin traduit en vers l’optimisme grossier du bourgeois inaccessible à la maladie, un imperturbable contentement de soi-même. Il est, en sa force naturelle, le primitif, vulgaire d’allures, de sentiments, de pensées. Et parce qu’il a cette première supériorité incontestable que donne la solidité de la structure physique, il rapporte tout à cet avantage et en fait tout sortir. Ce poète est un bourgeois matérialiste qui se glorifie, avec une naïveté infatigable, de pouvoir manger et boire, et marcher et braver l’atmosphère, les terres et les mers, aimer, aimer brutalement et sans fin, toujours à sa guise, et dominer ainsi le monde, ayant la force physique ! O vulgarité candide et comme la délicatesse est absente de l’âme d’un poète bien portant ! Shakespeare, qui avait, affirme-t-on, du génie, mais qui néanmoins disait fréquemment des choses raisonnables, déclare je ne sais où : « Le sort d’un savetier robuste est plus enviable que celui d’un roi malade. » Que cela est donc vrai et douloureux en sa Vérité ! Mais il est ' également vrai qu’un poète, pourvu d’un estomac trop docile, est infailliblement voué, encore que les circonstances lui infligent, comme à Richepin, une âme bourgeoise — à penser et à écrire comme un robuste savetier.</p>
+          <p style="txt_Normal">Condamné par son riche tempérament à n’avoir que des idées simples et en très petit nombre, Richepin les exprime à perpétuité, comme font les bourgeois dont les idées générales sur le monde extérieur sont toujours les mêmes. Ses livres sont le continuel recommencement de la même besogne. Il est, jusque dans ses drames, le fonctionnaire du lyrisme. Sans doute, sa formation rhétoricienne lui facilite l’accomplissement de cette tâche identique qui se renouvelle indéfiniment, et lui aide à expliquer en développements prolixes des simplicités toujours pareilles. Mais dirait-on pas aussi l’effort d’un fonctionnaire qui effectue, par entraînement machinal, les copies, les rapports, toutes les besognes accoutumées qui lui agréaient au début de sa carrière. Ainsi Richepin prolonge son lyrisme sans complication et sans variété. Mais l’ampleur de la forme se rétrécit, la couleur s’atténue, s’affaiblit le relief, la fantaisie s’aggrave et où donc s’en sont-ils allés le rythme et la cadence des vers inspirés ! Le poète fécond d’autrefois n’est plus qu’un versificateur abondant. Et si Richepin est un fonctionnaire {40} du lyrisme, sa poésie est bien un lyrisme de fonctionnaire.</p>
+          <p style="txt_Normal">Il est sage cependant, de ne point disparaître en une retraite prématurée. En effet, sa maturité est si saine et si laborieuse ! Fonctionnaire, disais-je ; trop bourgeois pour produire des idées neuves et des formes nouvelles, et timide en ses initiatives, quoique, durant sa jeunesse vigoureuse à l’excès, il fut adroit à racoler la gloire par des hardiesses apparentes, écrivant trop et trop longuement ! Mais l’exubérance juvénile de sa santé se transforme actuellement en une vigueur placide. On peut espérer que Richepin, délivré de cette exubérance qui l’avait fait méconnaître des bourgeois par lui synthétisés, pourra produire une œuvre réfléchie, très simple, oh ! très simple, mais harmonieuse en sa pondération, où l’âme bourgeoise s’épanouirait tout entière, où vraiment les bourgeois se sentiraient vivre...</p>
+          <p style="txt_Normal">Zadig.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

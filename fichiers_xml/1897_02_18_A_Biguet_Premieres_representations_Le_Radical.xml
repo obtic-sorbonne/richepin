@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1897</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1897-02-18</term>
+        <term type="title">Premières représentations</term>
+        <term type="author">A. Biguet</term>
+        <term type="publisher">Le Radical</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">A. Biguet, « Premières représentations », <hi style="typo_Italique" rend="italic">Le Radical</hi>, 18 février 1897, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Un grand enseignement, – point nouveau, mais il est des choses qu'il faut souvent répéter ­– se dégage du drame de M. Jean Richepin. Le poète, pour nous peindre ses héros et nous initier à leur état d'âme, n'a nul besoin de couper un cheveu en huit, il ne crée point des natures d'exception, des névrosés, des agités, des pervers comme dans la <hi style="typo_Italique" rend="italic">Douloureuse</hi>, pour nous crier : « Voilà la Société ! » ; il ne nous offre point des personnages de composition factice, débitant avec une audacieuse sérénité des énormités, ainsi que l'a voulu M. Paul Hervieu dans la <hi style="typo_Italique" rend="italic">Loi de l'Homme</hi>. Non, Richepin est un poète, un artiste, par conséquent un simple, et va droit son chemin, semant sur la grand'route, la route de son Chemineau, les bonnes et réconfortantes paroles, se gardant bien, éducateur du peuple, de corrompre son entendement par l'analyse subtile et inutile de caractères et de mœurs, choisis à dessein, dans des catégories toutes spéciales, et que l'on prétend nous donner comme étant l'exact reflet de l'humanité. </p>
+          <p style="txt_Normal">Oh ! je sais bien ! on me répliquera : « Croyez-vous que le Chemineau de Richepin existe ? Offrez à celui que vous rencontrerez mendiant sur les chemins bon gîte et bon souper, et vous verrez bien s'il n'acceptera pas avec empressement votre offre généreuse. Donc votre Chemineau est un personnage de pure convention. »</p>
+          <p style="txt_Normal">Mais certainement c'est un personnage de convention ; c'est mieux encore, c'est une Fiction. Ce Chemineau est l'Homme, le Misérable, allant, par la vie insouciant, la chanson aux lèvres, l'espoir au cœur, tout heureux, sur la route ensoleillée, de jouir du plus cher des biens, de la liberté !</p>
+          <p style="txt_Normal">Et c'est pourquoi il soulage les affligés, ceux qui ne chantent point, les malades, qui ne connaissent plus la joie de courir par les chemins. Le Chemineau a pour mission de cheminer. Marche ! marche ! lui crie la Nature, et tel le Juif-Errant, le Chemineau ne se repose point. D'ailleurs s'il s'arrêtait un jour, il perdrait sa joie. Pour être gai, il ne faut point vieillir, et en marchant,</p>
+          <quote rend="quotation" style="txt_Citation">On ne voit que des gens nouveaux : ça rajeunit !</quote>
+          <p style="txt_Normal">Et voilà pourquoi le Chemineau, après avoir fait la moisson chez maître Pierre, après avoir aimé — durant que l'on coupait les blés — la belle Toinette, s'éloigne, refusant les offres du maître, de belles offres, car le Chemineau, un peu sorcier, vaut son prix ; il part, refusant l'amour de Toinette, le bonheur entrevu dans l'enfant espéré, dans l'achat du champ. Va, Chemineau, chemine : Tu ne peux être ni époux, ni père, ni propriétaire. Tu es le Misérable ; sois libre.</p>
+          <p style="txt_Normal">Tel est le beau prologue.</p>
+          <p style="txt_Normal">Vingt années se sont écoulées : Toinette a épousé un paysan, François ; elle a un fils, Toinet, le fils du Chemineau. François, qui a aujourd'hui quelque soixante-dix ans, possède une ferme et de nombreux enfants : mais, hélas ! il est cloué dans son fauteuil par la maladie. Puis maître Pierre, jaloux de son ancien valet de ferme, s'ingénie à le faire souffrir, tout d'abord en lui jetant à la face que son fils est bâtard, et surtout en lui ordonnant de le chasser du village, pour qu'il ne rencontre plus sa fille Aline, assez bête pour s'être amourachée de lui ! Et il l'accuse d'avoir projeté l'affaire ! Point n'est besoin pourtant de rendez-vous pris à l'avance :</p>
+          <quote rend="quotation" style="txt_Citation">Les champs ont des sentiers l'église a des recoins, </quote>
+          <quote rend="quotation" style="txt_Citation">et l'amour est malin.</quote>
+          <p style="txt_Normal">François, dans une suprême défense de Toinet, tombe évanoui, tandis que maître Pierre se retire terrible et menaçant.</p>
+          <p style="txt_Normal">Le désespoir est chez les François. Le vieux est paralysé. Toinet erre, d'auberges, en auberges, buvant, inconscient, hébété, anéanti. La pauvre Toinette est toujours sur ses traces, pour le ramener au désole logis.</p>
+          <p style="txt_Normal">Maître Pierre a tenu parole : il s'acharne après ses victimes ; il veut leur mort et leur ruine. Mais lui-même est-il heureux ? Aline n'est-elle point souffrante ? Ses troupeaux ne sont-ils pas malades ? Serait-ce la punition de son crime ?</p>
+          <p style="txt_Normal">Un jour que Toinet, titubant, l'œil morne, le cerveau en fièvre, traversait la route une brave aubergiste lui offrit le repos sui la paille, dans l'écurie ; un lit de roi, pour notre vagabond. Et Toinette, qui est toujours sur les talons du gars, se donne la joie de contempler son sommeil.</p>
+          <p style="txt_Normal">Un homme vient à pas cadencés, chantant gaiement, là-bas, dans le sentier : c'est le Chemineau qui, mis au courant, par les gens du village, des malheurs de Toinette, et apprenant qu'elle a un fils – le sien peut-être ! – s'arrête, hésitant. Pour suivra-t-il sa route ? Oui ! Mais après avoir sauvé le gars, embrassé la mère, et joué bon tour à maître Pierre.</p>
+          <p style="txt_Normal">Et d'abord plus de tristesse ! Voici Toinette qui reconnaît son Chemineau, et qui accepte avec empressement l'offre de son appui ! Voici Toinet ! Allons, de la gaieté, fichtre ! Un peu de soleil dans cette âme sombre, et le Chemineau chante… il chante ! et il pleure.</p>
+          <p style="txt_Normal">Rien n'est plus émouvant que cette grande et simple scène où se manifestent les plus élevés sentiments : la bonté et le dévouement.</p>
+          <p style="txt_Normal">Le Chemineau, en peu de temps, a remis tout son monde sur pied. Maître Pierre, le sachant malin, quelque peu « jeteux de sorts », lui a offert de beaux écus s'il voulait guérir sa fille, ses bœufs et ses moutons. Le Chemineau a refusé : il lui faut Aline pour la donner à Toinet. Marché conclu. Il a soulagé François et rendu la ferme prospère : tous sont heureux.</p>
+          <p style="txt_Normal">Pourquoi ne vivrait-il point au milieu de ceux qu'il aime ? Pourquoi continuer la vie errante ? Mais le Chemineau ne peut vivre entre quatre murs ! il lui faut le chemin, l'infini chemin. Pourquoi, lui, qui a vaincu le maître Pierre, lui, le Misérable qui a triomphé du Patron, manquerait-il à son devoir ? N'a-t-il pas dit : </p>
+          <quote rend="quotation" style="txt_Citation">Je pense aux blés coupés qui ne sont pas les nôtres.</quote>
+          <quote rend="quotation" style="txt_Citation">Et dont les épis mûrs font du pain pour les autres.</quote>
+          <p style="txt_Normal">Il n'y a point de blé pour lui ; il ne doit pas manger le pain de la ferme, il ne peut avoir de foyer.</p>
+          <p style="txt_Normal">D'ailleurs, dans le village, on prétend qu'il épousera Toinette ! Le vieux, qui sent sa fin prochaine, lui recommande de prendre son alliance, lorsqu'il sera mort, pour la passer au doigt de la veuve ?</p>
+          <p style="txt_Normal">Allons, Chemineau, tu ne peux manger de ce pain là ! Tu es le Misérable, sois libre ! va, Chemineau, chemine !</p>
+          <p style="txt_Normal">Jean Richepin nous a donné hier une délicieuse sensation d'art : grand poète, par l'idée, par la l’idée, par la forme, il nous a émus, par cette symbolique légende, ce vibrant plaidoyer pour l'Humanité.</p>
+          <p style="txt_Normal">Avec quelle clarté il a développé sa saine philosophie, nous prouvant, qu'il sait, tout aussi bien qu'un autre, analyser l'individu ; et il a au moins le mérite de ne point aller choisir exclusivement des personnages assemblés selon le bon plaisir de l'écrivain qui n'est qu'un observateur de fantaisie ou de parti pris.</p>
+          <p style="txt_Normal">Le drame de Richepin est un poème de haute portée ; l'air pur y circule, et cet air est bien rare en ce moment : aussi éprouve-t-on vive joie à le respirer à pleins poumons.</p>
+          <p style="txt_Normal">Et voilà pourquoi <hi style="typo_Italique" rend="italic">Le Chemineau</hi> a obtenu un très vif succès.</p>
+          <p style="txt_Normal">L'interprétation, est de premier ordre : c'est d'abord M. Decori qui est le Chemineau, par l'allure, la démarche, la voix le Chemineau simple et grand, fidèle à sa mission tout naturellement ; le Chemineau du poète, qu'il rend à la perfection ; c'est M. Chelles, un père François très étudié ; M. Janvier, l'impitoyable paysan et Prince, et Carbagni, et Denel qui ont chacun contribué, par leur talent, à ta réus sile de l'œuvre. C'est enfin Mme Segond-Weber, très dramatique dans Toinette, et Mlle Archaimbaud, une délicieuse aubergiste.</p>
+          <p style="txt_Normal">M. le président de la République, accompagné de Mme Faure, de Mlle Lucie Faure de M. et Mme Léon Barthou, assistait à la représentation.</p>
+          <p style="txt_Normal">M. Félix-Faure ayant exprimé le désir de féliciter l'auteur et les artistes, M. Paul Ginisty, directeur de l'Odéon, et M. Georges Bourdon, administrateur, ont conduit, après le troisième acte, M. Richepin et ses interprètes dans la loge présidentielle. A leur passage dans les couloirs de longues ovations les ont accueillis.</p>
+          <p style="txt_Normal">A la chute du rideau, après que M. Chelles eût fait l'annonce d'usage, le public a réclamé l'auteur avec une telle insistance, que M. Jean Richepin, qui se refusait à paraître, dut, poussé et entraîné par les acteurs, se montrer sur la scène.</p>
+          <p style="txt_Normal">La soirée d'hier a été, pour lui, triomphale.</p>
+          <p style="txt_Normal">A. BIGUET.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

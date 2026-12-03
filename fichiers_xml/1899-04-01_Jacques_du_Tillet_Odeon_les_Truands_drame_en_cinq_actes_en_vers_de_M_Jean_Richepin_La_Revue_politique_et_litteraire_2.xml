@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1899</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1899-04-01</term>
+          <term type="title">Odéon : les Truands, drame en cinq actes, en vers, de M. Jean Richepin</term>
+          <term type="author">Jacques du Tillet</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Revue politique et littéraire</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jacques du Tillet, « Odéon : <hi style="typo_Italique" rend="italic">les Truands</hi>, drame en cinq actes, en vers, de M. Jean Richepin », <hi style="typo_Italique" rend="italic">La Revue politique et littéraire, </hi>1<hi style="typo_Exposant" rend="sup">er</hi> avril 1899, p. 410-411.</head>
+          <p style="txt_Normal">Hélas ! où sont les « audaces » rugissantes des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, les braiements éperdus des <hi style="typo_Italique" rend="italic">Caresses</hi> et les truculentes de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> ? Quel est ce Touranien édifiant et bien peigné, sentimental et ingénu ?... A vrai dire, cet aspect nouveau de M. Richepin n’est peut-être pas aussi inattendu qu’il semblerait tout d’abord. Au moins l’ingénuité existait-elle déjà chez lui ; elle était son charme, et, si je puis dire, son excuse. Il faisait rouler ses biceps et ses blasphèmes avec un orgueil pareil ; il était aussi fier de son « torse d’écuyer » que de son « mépris des lois » ; et, quant à ses héros,</p>
+          <p style="txt_Normal" rend="ad_localcitationprose">Ils massacraient gaiement, pour les manger ensuite, </p>
+          <p style="txt_Normal" rend="ad_localcitationprose">Leurs enfants mal venus et leurs parents trop vieux !... </p>
+          <p style="txt_Normal">Tout cela est assurément la marque d’une nature dénuée de complications. Puis, après cette époque héroïque ce fut le tour du spiritualisme et de la piété. M. Richepin y fut moins heureux ; manque d’habitude, sans doute ; et ce spiritualisme et cette piété étaient, tout de même, d’une espèce assez particulière. Mais, après tout, la scène n’est pas la chaire. Il s’agissait de faire un « beau drame », et le matérialisme tumultueux de M. Richepin n’est guère favorable au théâtre, tandis que la piété traîne après soi des « effets sûrs ». Et, avec simplicité, M. Richepin écrivait <hi style="typo_Italique" rend="italic">Par le glaive</hi> et <hi style="typo_Italique" rend="italic">la Martyre</hi>. Ces drames, il faut le reconnaître, étaient exécrables, celui qui réussit comme celui qui échoua. Mais, en vérité, M. Richepin manquait d’habitude. Enfin, après une tentative fâcheuse vers la fantaisie, M. Richepin revint, si l’on peut dire, à ses premiers thèmes. Dans <hi style="typo_Italique" rend="italic">le Chemineau</hi>, plus trace de spiritualisme ni de piété ; la belle Nature, seule, et la farouche indépendance d’un coureur de grands chemins. C’était un « gueux de la route », mais combien différent des gueux chantés naguère ! Les sentiments les plus suaves luttaient sous sa poitrine hâlée. Il respectait les lois et la propriété, il entendait la voix du sang et cédait aux ordres d’une conscience raffinée. Il n’avait de truculent que son verbe. Ce chemineau était simplement un normalien en balade, comme fut jadis M. Richepin ; — j’ai bien le droit de le rappeler, puisque la renommée ne fut pas avare de renseignements sur l’auteur de la Mer.</p>
+          <p style="txt_Normal">Et, précisément, le malheur de M. Richepin, dramaturge, est d’avoir traité des sujets qui lui étaient trop étrangers ou trop familiers. Aux premiers nous devons <hi style="typo_Italique" rend="italic">Par le glaive</hi> et la <hi style="typo_Italique" rend="italic">Martyre</hi>, aux seconds, <hi style="typo_Italique" rend="italic">le Chemineau</hi> et <hi style="typo_Italique" rend="italic">les Truands</hi>. Qu’il ait manqué les uns, cela est assez naturel, il semblerait plus surprenant qu’il ait manqué les autres, si l’on n’en trouvait une raison assez curieuse dans la nature même de M. Richepin, je veux dire dans ce que les journaux nous ont permis de savoir de sa nature.</p>
+          <p style="txt_Normal">De ce que nous savons, il est permis de conclure que M. Richepin, dans le Chemineau et surtout dans les Truands, s’est inspiré de quelques-uns de ses souvenirs personnels. Ce n’est pas exagérer, sans doute, que de dire que M. Richepin, en quittant l’École normale, avait à peu près les mêmes sentiments que Villon ou Robin Costeau au premier acte des Truands ; car ces sentiments se résument par un grand dégoût de la règle et une soif inapaisable de libre joie. Mille choses interdisaient à M. Richepin de se peindre en Villon. Et, d’ailleurs, Costeau, ancien « lauréat de l’Université », quittant 1 École pour la vie indépendante, savant en grec et fertile en bons tours, n’est-ce point M. Richepin jadis ? Ou, plutôt, n’est-ce pas ce qu’eût voulu être M. Richepin si, au lieu des leçons de Bersot, il eût reçu celles du docte Jehan de Conflans ? Et n’est-il pas naturel que l’auteur de Miarka ait prêté à son héros la plupart des sentiments qui l’agitaient naguère ?</p>
+          <p style="txt_Normal">Mais M. Richepin, même alors, n’était pas seulement le poulain enragé de libre espace. C’était, et c’est un fort brave homme, un peu verbeux je suppose, mais n’ayant du « Truand » que la parole véhémente et les gestes violents. Ceux mêmes qui ne connaissent pas M. Richepin savent ses amitiés. On n’est pas depuis vingt ans l’ami de Maurice Bouchor si l’on n’a pas une âme sensible et droite.</p>
+          <p style="txt_Normal">Or, imaginez maintenant notre poète en face de son personnage. On peut se le représenter, je pense, grisé par tout ce que le nom seul de Truand éveille dans son imagination ; il ne rêve que vols et massacres, orgies et rapts, de bons coups suivis de coups meilleurs, de l’argent, de l’or, des filles superbes, passionnées et dévouées ; et l’autorité, le coup d’œil du capitaine, le courage et la finesse... tout l’attirail, enfin, de la vie du chef de bande, selon la légende. Et tel, en effet, devait être Robin Costeau. Mais Robin Costeau, c’est M. Richepin lui-même, lequel est aussi incapable que possible de détrousser les voyageurs et d’esbroufer le trésor de Notre-Dame (sans quoi Maurice Bouchor ne l’aimerait pas) ... Et vous voyez entre quels sentiments contradictoires se débat notre auteur ; désir naturel {411} d’entourer son héros du pittoresque nécessaire, et envie, non moins naturelle, de ne pas se calomnier soi-même.</p>
+          <p style="txt_Normal">Chaque fois qu’une invention trop farce lui venait à l’esprit, il l’adoucissait, il ne prenait de Robin Costeau que ce qu’eût voulu faire Jean Richepin... Et c’est ainsi que nous avons eu un roi des Truands confit en amour paternel, généreux, brave et sensible, donnant sa vie pour sauver son fils, supportant les scènes de Marion, et respectant la surprenante innocence de la Mignote !... Le fait est qu’à peu de chose près tout a disparu de ce qui constitue au vrai le métier de Truand. La seule « expédition » à laquelle ait consenti M. Richepin est si extravagante qu’elle cesse d’être déshonnête, comme ces fortunes si énormes qu’on finit par les trouver respectables. Il faut bien, pourtant, qu’un Truand soit de temps à autre un Truand. M. Richepin le comprend. Mais chaque fois qu’il le fait, il redouble, par compensation, la vertu de Robin ; la tentative contre Notre-Dame est rachetée par des héroïsmes si nombreux et si considérables que, s’il est une justice là-haut, le roi des Truands ira grossir le nombre des élus ! ... De là un spectacle fort édifiant ; mais de là aussi une certaine monotonie, augmentée encore par le style de M. Richepin. Robin parle, — crie plutôt, — comme un truand ; les images les plus hardies surgissent à chaque vers ; et quand il agit, c’est comme le plus sentimental des pères ; son autorité, sa maîtresse, sa vie, il abandonne tout à son fils. C’est fort bien de sa part. Mais ce n’est pas du tout ce que nous attendions de lui, — et de M. Richepin !...</p>
+          <p style="txt_Normal">A quoi bon, maintenant, insister sur une pièce dont la destinée ne paraît pas devoir être très brillante ? Il est évident que M. Richepin s’est trompé, comme on dit. Je me suis amusé à chercher la raison de son erreur. Cela ne vaut-il pas mieux que de vous montrer cette erreur, et de relever une à une les incohérences du drame ? J’ai dit trop souvent ce que je pense du drame en vers tel que le pratiquent M. Richepin et trop d’autres à sa suite. Il faut attendre, pour le répéter, une occasion que nous ne retrouverons que trop facilement. — Les Truands sont mis en scène avec un souci suffisant du pittoresque. L’interprétation est convenable, sans plus. M.Decori, chargé du rôle de Robin, souligne comme à plaisir, par la suffisance de ses attitudes, ce que le personnage a d’incohérent. Il est exaspérant !</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

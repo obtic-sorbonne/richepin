@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1898-04-19</term>
+        <term type="title">La Martyre, drame en cinq actes, en vers, de M. Jean Richepin</term>
+        <term type="author">J. Lecocq</term>
+        <term type="publisher">La Patrie</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">J. Lecocq, « <hi style="typo_Italique" rend="italic">La Martyre</hi>, drame en cinq actes, en vers, de M. Jean Richepin », <hi style="typo_Italique" rend="italic">La Patrie</hi>, 19 avril 1898, p. 3. </head>
+          <p style="txt_Normal">Le 16 juin 1896, le comité de la Comédie-Française se réunit pour entendre la lecture du drame la <hi style="typo_Italique" rend="italic">Martyre</hi>, de M. Jean Richepin. Le succès remporté par l’auteur fut grand. « Étrange séance du comité de lecture hier, lisait-on, le lendemain, dans un journal du matin. Au lieu de rester dans leur impassibilité de juges, les membres du comité ont témoigné, à a maintes reprises, leur admiration pour l’œuvre que M. Jean Richepin leur lisait.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Martyre</hi> fut reçue à l’unanimité. </p>
+          <p style="txt_Normal">« On n’a pas fait mieux depuis les classiques, déclarait, d’après un autre journal, un de ceux qui avaient assisté à la lecture.</p>
+          <p style="txt_Normal">Quatre mois après d’étranges bruits circulaient ; M. Richepin allait retirer son drame si on ne se décidait pas à le jouer immédiatement ; M. Richepin ne trouvant pas une interprète à son goût au Théâtre-Français, pensait porter son œuvre à la Renaissance... Naturellement, ces bruits furent d’abord démentis, mais sept mois plus tard, en mai 97, le poète disait à l’un de nos confrères :</p>
+          <p style="txt_Normal">« Mon cas est d’ailleurs très simple. Mon drame a été reçu à l’unanimité il y a quinze mois, à la Comédie. D’après mes renseignements puisés à bonne source, il ne serait joué qu’en 1900. Or, il ne me plaît pas d’attendre aussi longtemps. C’est pourquoi j’ai demandé à l’administration de la Comédie-Française, quelles étaient ses intentions exactes à l’égard de ma pièce. Mais je n’ai formulé aucune mise en demeure. Au reste, je n’en ai pas le droit. Un auteur ne peut pas avoir de traité avec le Théâtre-Français… J’ai prié M. Claretie, en termes courtois, de me fixer sur le sort qu’on entend réserver à ma pièce. Et suivant sa réponse je prendrai telle ou telle détermination. »</p>
+          <p style="txt_Normal">La réponse fut bonne et M. Richepin ne retira pas sa pièce.</p>
+          <p style="txt_Normal">Raoul Ponchon ce Villon moderne, jugea gaiement le différend dans sa <hi style="typo_Italique" rend="italic">Gazette rimée</hi> :</p>
+          <quote rend="quotation" style="txt_Citation">Il s’agit bien, mon compère,</quote>
+          <quote rend="quotation" style="txt_Citation">Dans cette simple affaire,</quote>
+          <quote rend="quotation" style="txt_Citation">De tour ou de passe-droit ; </quote>
+          <quote rend="quotation" style="txt_Citation">Qui veut la première place,</quote>
+          <quote rend="quotation" style="txt_Citation">Des autres ne s’embarrasse :</quote>
+          <quote rend="quotation" style="txt_Citation">Et chacun le peut, le doit,</quote>
+          <quote rend="quotation" style="txt_Citation">Il faut tuer l’inertie,</quote>
+          <quote rend="quotation" style="txt_Citation">Voilà tout, de Claretie,</quote>
+          <quote rend="quotation" style="txt_Citation">En criant comme un putois.</quote>
+          <quote rend="quotation" style="txt_Citation">C’est permis à tout poète,</quote>
+          <quote rend="quotation" style="txt_Citation">Sans quoi l’œuvre la plus chouette</quote>
+          <quote rend="quotation" style="txt_Citation">Moisira pendant cent mois.</quote>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Martyre</hi> est un drame dont l’action se passe au deuxième siècle, cent trente ans après Jésus-Christ, sous le règne de l’empereur Adrien. Une patricienne, Flammeola, lasse, dégoutée de tout, est à la recherche d’une sensation quelconque pouvant, si possible, la rattacher à la terre. Elle voit l’apôtre des chrétiens Johannès, elle s’éprend de lui et tâche de s’en faire aimer. Voilà la donnée de l’œuvre.</p>
+          <p style="txt_Normal">– Je puis vous certifier, nous dit M. Richepin, que tous les détails archéologiques de la <hi style="typo_Italique" rend="italic">Martyre</hi> sont de la plus rigoureuse exactitude : je connais assez, pour ma part, cela soit dit sans nullement vouloir me vanter, l’antique Rome : j’écris, depuis deux ans, vous le savez, des contes romans, dans le <hi style="typo_Italique" rend="italic">Journal</hi> – de plus, j’ai eu, à la comédie, dans la personne de M. Chesneux, un précieux collaborateur. </p>
+          <p style="txt_Normal">Les moindres objets ont occasionné de sérieuses et savantes recherches. Le grand vase que l’on voit au quatrième acte, chez Flammeola, a été moulé sur un vase du musée du Louvre. Certaines statuettes sont d’une authenticité absolue ; un détail amusant sur le défilé du dernier acte, alors que le préteur entre en scène. Pour nous conformer à la vérité historique, nous avons exigé que les licteurs portant les faisceaux devant le préteur eussent le visage glabre, jusqu’au dernier moment, les figurants ont résisté : le sacrifice de la barbe leur semblait bien dur. Il faut vous dire, à ce propos, que les figurants de la Comédie-Française ne sont pas ces bohèmes que l’on voit dans les autres théâtres : à la Comédie, les figurants sont des gens sérieux, posés, des employés de bureaux en majorité. Ils sont un peu solennels, ils n’ont pas ce laisser-aller qu’exige parfois la situation. Dans mon deuxième acte, une popine à Suburre, sorte de taverne montmartroise de l’époque, mes figurants semblent dépaysés : on devine qu’ils n’ont pas l’habitude d’aller en d’aussi misérables tavernes. </p>
+          <p style="txt_Normal">On s’est plaint, samedi, que la répétition n’ait pas commencé à l’heure annoncée ; il n’y a pas eu, je vous l’assure, de notre faute. Songez donc qu’il nous a fallu, là, vivement faire répéter tout le monde pour le premier acte ; mon dieu oui, à cause du superbe tapis en herbe véritable ; les brins d’herbe sont couchés à la pointe vers les spectateurs ; pour descendre en scène, tout allait bien ; mais quand il s’agissait de remonter vers le fond, ça n’allait plus, il fallait marcher levant haut les jambes, steppant pour ainsi dire. Et puis, au dernier moment, les lanternes qui ornaient le portique du jardin de Flammeola, nous ont joué un affreux tour ; elles n’avaient pas été fabriquées pour être allumées et alors elles tombaient une à une sur la scène. Alors, il a fallu déséquiper le décor, cela a pris du temps. Et nous avons été forcé de donner la fête de nuit dans une obscurité relative. Ajoutez encore que de nombreux accessoires ne sont arrivés qu’à deux heures ; sans l’ami Jambon, le décorateur, qui a passé toute la matinée à travailler je ne sais trop comment on s’en serait tiré. </p>
+          <p style="txt_Normal">Enfin, la répétition a pu marcher sans accident ; mais je vous assure que nous étions fort inquiets au théâtre.</p>
+          <p style="txt_Normal">Si je ne vous parle point des répétitions ordinaires, c’est qu’elles ont suivi un cours régulier et tranquille.</p>
+          <p style="txt_Normal">Mes interprètes ont été parfaits et, ce soir, le public les applaudira très certainement.</p>
+          <p style="txt_Normal">– Le public, cher maître, n’applaudira pas que les interprètes, il fera fête à l’auteur, au poète, nous osons l’affirmer par avance. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1900</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1900-03-27</term>
+        <term type="title">Tout autour de l’Odéon</term>
+        <term type="author">Balsamo</term>
+        <term type="publisher">Le Petit Bleu de Paris</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Balsamo, « Tout autour de l’Odéon » <hi style="typo_Italique" rend="italic">Le Petit Bleu de Paris</hi>, 27 mars 1900, p. 25.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Après la Commune, une nouvelle génération se lève autour des galeries ; c’est là qu’elle vient chercher sa pâture. Richepin sort de l'Ecole normale, en feutre gris à glands d’or, des bagues aux doigts, des bracelets aux poignets, des cravates de dentelle au col, et feuilletant les livres à l’étalage. Puis viennent Maurice et Félix Bouchor, ces deux purs artistes, et leur fidèle Achate, Raoul Ponchon, génie encore méconnu. On entraîne Paul Bourget. Un rond-de-cuir du ministère des finances, taciturne et doux, n'osant pas élever la voix parmi ces demi-dieux du quartier, Emile Goudeau, se présente ; il a bonne mine, on le laisse suivre. On laisse suivre Adolphe Froger, parfois poète, riche avant tout, qui fonde avec Catulle Mendès la « République des lettres » où Zola donne la primeur de « l’Assommoir ». Le petit cénacle est fondé : le matin, on fouille les galeries, on va respirer l'air sous les grands arbres du Luxembourg, et, le soir, entre deux discussions littéraires, on boit des bocks au Sherry-Gobler, une brasserie qui deviendrait historique si Richepin voulait nous la conter par le menu.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

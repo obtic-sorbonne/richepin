@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1900</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1900-05-22</term>
+        <term type="title">Les Chansonniers des Gueux, I, II, III</term>
+        <term type="author">Jeanne Tullio</term>
+        <term type="publisher">La Fronde</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jeanne Tullio, « Les Chansonniers des Gueux, I, II, III », <hi style="typo_Italique" rend="italic">La Fronde</hi>, 22 mai 1900, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">I.</p>
+          <p style="txt_Normal">Dans un livre célèbre, d'ailleurs mutilé par la censure, l'immortelle <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, le poète Richepin a appelé à lui tous les vagabonds des rues et des chemins, tous les miséreux, tous les sans-gite et les sans-pain, tous les</p>
+          <quote rend="quotation" style="txt_Citation">Loqueteux, joueurs de musettes </quote>
+          <quote rend="quotation" style="txt_Citation">Clampins, loupeurs, voyous, catins,</quote>
+          <quote rend="quotation" style="txt_Citation">Et marmousets, et marmousettes,</quote>
+          <p style="txt_Normal">Tous ceux qui souffrent et qui rôdent, tous ceux qui ont faim et froid. Il s'est fait leur chef et leur roi — puisque poète — et il a chanté — avec tendresse, avec ironie, avec âpreté — leurs douleurs, leurs errances, leurs amours, leurs sommeils, leurs rêves. Il les voit, tous ces pauvres hères, comme une race d'indépendants fougueux, battus du vent et de la pluie, mais libres, et il les symbolise magnifiquement par ces oiseaux de passage, dédaigneux du bon fumier gras où l'on se vautre, qui,</p>
+          <quote rend="quotation" style="txt_Citation">...maigres, meurtris, las, harassés…</quote>
+          <quote rend="quotation" style="txt_Citation">………………………………………………………………..</quote>
+          <quote rend="quotation" style="txt_Citation">Vont où leur désir le veut, par-dessus monts</quote>
+          <quote rend="quotation" style="txt_Citation">Et bois, et mers, et vents, et loin des esclavages, </quote>
+          <p style="txt_Normal">Qui</p>
+          <quote rend="quotation" style="txt_Citation">sont avant tout des fils de la chimère, </quote>
+          <quote rend="quotation" style="txt_Citation">Des assoiffés d'azur, des poètes, des fous.</quote>
+          <p style="txt_Normal">Leur triangle voyageur plane un moment très haut, très loin, au-dessus de la cour de ferme, effraie et surprend les canards hébétés, les dindons béats, « noirs comme des huissiers », le </p>
+          <quote rend="quotation" style="txt_Citation">gros coq satisfait, gavé d'aise, assoupi, </quote>
+          <quote rend="quotation" style="txt_Citation">Hérissé, l'œil mi-clos, recouvert par la crête...</quote>
+          <p style="txt_Normal">Inquiet, tout ce monde engourdi, gras et vermilloné, sans aspiration ni désirs,</p>
+          <quote rend="quotation" style="txt_Citation">Rentiers, faiseurs de lard, philistins, épiciers, </quote>
+          <p style="txt_Normal">vers les hauts pèlerins lève la tête et bat de l'aile ;</p>
+          <quote rend="quotation" style="txt_Citation">Les bourgeois sont troublés de voir passer les gueux !</quote>
+          <p style="txt_Normal">En vrai poète, en poète de la race de François Villon, Richepin se sent le frère de ces gueux ; il connait leurs misères ; il a observé les « petiots » sans abri qui « claquent des dents » et « n'ont rien dans le ventre » les va-nu-pieds, qui, l'hiver,</p>
+          <quote rend="quotation" style="txt_Citation">Aux fourneaux à marrons viennent cbauffer leurs pattes, </quote>
+          <p style="txt_Normal">les gueux qui s'en vont coucher dans les terrains vagues, lugubres champs qui,</p>
+          <quote rend="quotation" style="txt_Citation">…ont l'air de grands lacs de rouille, dont les vagues Portent pour immobile écume des gravats.</quote>
+          <p style="txt_Normal">Il pense, lorsque l’hiver arrive, à tous ceux qui vont souffrir des rudes haleines de la bise ;</p>
+          <quote rend="quotation" style="txt_Citation">Heureux ceux-là qu'attend la bonne chambre chaude ! </quote>
+          <quote rend="quotation" style="txt_Citation">Mais le gamin qui court, mais le vieux chien qui rôde, </quote>
+          <quote rend="quotation" style="txt_Citation">Hais les gueux, les petits, le tas des indigents ....</quote>
+          <quote rend="quotation" style="txt_Citation">Voici venir l'Hiver, tueur de pauvres gens</quote>
+          <p style="txt_Normal">Quand Noël sonne et carillonne aux clochers des églises, Noël qui</p>
+          <quote rend="quotation" style="txt_Citation">sent les réveillons</quote>
+          <quote rend="quotation" style="txt_Citation">Les bons grands feux pleins de rayons,</quote>
+          <quote rend="quotation" style="txt_Citation">Et la boustifaille et la joie,</quote>
+          <quote rend="quotation" style="txt_Citation">Le jambon rose au bord tremblant,</quote>
+          <quote rend="quotation" style="txt_Citation">Le boudin noir et le vin blanc,</quote>
+          <quote rend="quotation" style="txt_Citation">Et les marrons pondus par l'oie,</quote>
+          <p style="txt_Normal">lui, pense au pauvre diable pour qui cette nuit de bombance est pareille hélas ! à toutes les autres, et qui </p>
+          <quote rend="quotation" style="txt_Citation">…voudrait bien un peu</quote>
+          <quote rend="quotation" style="txt_Citation">Boire à la santé du bon Dieu ;</quote>
+          <quote rend="quotation" style="txt_Citation">Mais Dieu n'a rien mis dans son verre.</quote>
+          <p style="txt_Normal">Les enfants que le vice guette, le voyou de dix ans qui sait déjà se faire une rouflaquette.</p>
+          <quote rend="quotation" style="txt_Citation">Tout l'long d'la lemp', là, jusqu'à l'œil,</quote>
+          <p style="txt_Normal">le petit mendiant aigri par les jeûnes, les souffrances et les rebuffades, dont le cœur est un « fourneau de haine » et qui à douze ans « devient un chef de bande » les « mômes corrompus », les « avortons flétris »,</p>
+          <quote rend="quotation" style="txt_Citation">…levure immonde </quote>
+          <quote rend="quotation" style="txt_Citation">De ce grand pain vivant qui s'appelle Paris</quote>
+          <quote rend="quotation" style="txt_Citation">Et qui sert de pâture au monde,</quote>
+          <p style="txt_Normal">qui s’en vont</p>
+          <quote rend="quotation" style="txt_Citation">A minuit, l'estomac creusé, les yeux pesante, </quote>
+          <quote rend="quotation" style="txt_Citation">Refumant les mégots jetés près des théâtres, </quote>
+          <quote rend="quotation" style="txt_Citation">....retrouver leurs femmes de douze ans, </quote>
+          <quote rend="quotation" style="txt_Citation">Qui couchent dans les fours à plâtre ;</quote>
+          <p style="txt_Normal">tous, tous, et la pauvre vieille qui vend du mouron pour les p'tits oiseaux, et le triste rôdeur qui pense mélancoliquement : « C'est pas rigolo, l'hiver » ; tous, le poète les chante et les plaint, comprend leurs révoltes et excuse leurs haines. Mais ce qui empêche le tableau d'être absolument lamentable, absolument sinistre, comme chez Bruant ; c'est que de temps en temps, la nature, les champs, les bois, les routes, apparaissent dans l'existence du gueux... Nature bien poudreuse et bien pauvre, sans doute, nature des fortifs et de la banlieue, mais qu'importe ?</p>
+          <quote rend="quotation" style="txt_Citation">Les voyous les plus noirs sont fous de la campagne.</quote>
+          <quote rend="quotation" style="txt_Citation">L'hiver ils vivent dans Paris ainsi qu'au bagne, </quote>
+          <quote rend="quotation" style="txt_Citation">Captifs. La liberté, pour eux, c'est le printemps. </quote>
+          <quote rend="quotation" style="txt_Citation">Aussi, lorsque l'hiver les lâche, ils sont contents,</quote>
+          <quote rend="quotation" style="txt_Citation">Pour recevoir avril, plus d'un se débarbouille,</quote>
+          <quote rend="quotation" style="txt_Citation">Et le nouveau soleil illumine l'arsouille.</quote>
+          <quote rend="quotation" style="txt_Citation">Il va, droit devant lui, rêveur, sans savoir où, </quote>
+          <quote rend="quotation" style="txt_Citation">Gambadant comme un chien et chantant comme un fou, </quote>
+          <quote rend="quotation" style="txt_Citation">Rien qu'à voir les talus, les fossés et les buttes.</quote>
+          <quote rend="quotation" style="txt_Citation">C'est là que, tout gamin, il faisait des culbutes,</quote>
+          <quote rend="quotation" style="txt_Citation">C'est là, les soirs d'été, qu'il se gavait de flan ;</quote>
+          <quote rend="quotation" style="txt_Citation">C'est là qu'il enleva son premier cerf-volant !...</quote>
+          <quote rend="quotation" style="txt_Citation">Et le méchant vaurien retrouve à chaque pas </quote>
+          <quote rend="quotation" style="txt_Citation">Un nid de souvenirs qui chante dans son âme</quote>
+          <p style="txt_Normal">Par la nature, le voyou sinistre, le rôdeur de barrière échappe pour un instant à l'horreur et à l'abrutissement de son existence ; il est ému, confusément, par la poésie éparse dans le ciel qui est bleu et sur la terre, qui verdoie ; il est capable de verser quelques larmes ? Le soleil, en dorant ses haillons, éclaire aussi un peu son âme, et, sous l'haleine du printemps et par les chemins reverdis,</p>
+          <quote rend="quotation" style="txt_Citation">Quand s'entr'ouvrent les yeux des marguerites blanches, </quote>
+          <p style="txt_Normal">le plus noir maroufle, enfoncé le plus avant dans la honte et le vice, redevient le libre gueux, le fier traineur de besace dont l'indépendance et le sans-souci plaisent au poète ;</p>
+          <quote rend="quotation" style="txt_Citation">Au murmure endormeur des champs silencieux, </quote>
+          <quote rend="quotation" style="txt_Citation">Sous cette urne de paix dont la liqueur s'épanche </quote>
+          <quote rend="quotation" style="txt_Citation">Comme un vin de soleil dans le saphir des deux,</quote>
+          <p style="txt_Normal">il va se coucher dans le chemin solitaire, le chemin creux, très loin du bourg et des grand’routes, où</p>
+          <p style="txt_Normal">du matin au soir les heures passent toutes, </p>
+          <p style="txt_Normal">Sans qu'on voie un visage ou qu'on entende un pas, </p>
+          <p style="txt_Normal">et la nature, douce au paria, l'accueille, et,</p>
+          <p style="txt_Normal">Comme une mère émue et qui retient son souffle,</p>
+          <p style="txt_Normal">se tait pour qu'il dorme longtemps.</p>
+          <p style="txt_Normal">Mais surtout, le gueux est libre d'aimer, dans la campagne verte ; libre d'écouter tout ce qu'avril murmure, libre de savourer</p>
+          <p style="txt_Normal">loin du monde et des hommes, </p>
+          <p style="txt_Normal">Ce qu'on a de meilleur sur la terre où nous sommes !</p>
+          <p style="txt_Normal">Mieux que le paysan, pour qui la saison nouvelle marque simplement le retour d'un labeur opiniâtre, le pâle gueux comprend la chanson voluptueuse de la nature, et y répond par l'amour.</p>
+          <quote rend="quotation" style="txt_Citation">Où vous poserez-vous, vols errants de baisers,</quote>
+          <quote rend="quotation" style="txt_Citation">Essaim tourbillonnant des amoureuses lièvres ?</quote>
+          <quote rend="quotation" style="txt_Citation">Heureusement pour vous que les gueux ont des lèvres,</quote>
+          <quote rend="quotation" style="txt_Citation">O gueux, enivrez-vous de l'amour printanière !</quote>
+          <quote rend="quotation" style="txt_Citation">Pâmez-vous dans les bras l'un de l'autre sans fin ! </quote>
+          <quote rend="quotation" style="txt_Citation">Abreuvez votre soif d'aimer ! A votre faim </quote>
+          <quote rend="quotation" style="txt_Citation">Repaissez-vous longtemps des caresses trop brèves ! </quote>
+          <quote rend="quotation" style="txt_Citation">Vivez cette minute ainsi qu'on vit en rêves !</quote>
+          <quote rend="quotation" style="txt_Citation">Dans le débordement de ce fleuve vermeil </quote>
+          <quote rend="quotation" style="txt_Citation">Noyez les jours sans pain et les nuits sans sommeil, </quote>
+          <quote rend="quotation" style="txt_Citation">Et tout ce qui vous reste à vivre dans la dure !</quote>
+          <quote rend="quotation" style="txt_Citation">0 gueux, soyez heureux !</quote>
+          <p style="txt_Normal">Et ils le sont, parce qu'ils sont libres ; tel le poète, ils vont au hasard et vivent au jour le jour, cueillant le plaisir où il se trouve, mangeant le pain comme il vient ; les soucis, les alarmes, sont pour ceux qui ont un toit à défendre et quelques sous à garder : eux n'ont rien, si ce n'est, sous leurs « joyeuses guenilles un cœur plein de printemps ». La fin, hélas ! de leur vie insouciante et paresseuse est presque toujours lamentable ; plus d'un songe peut-être, comme Villon, que s'il avait étudié, au temps de sa jeunesse folle, « et les bonnes mœurs dédié », il aurait « maison et couche molle » ; mais plus d'un aussi, sans rien maudire en l'existence, pleure et crie de désespoir à l'idée de la quitter, en se rappelant qu’il avait</p>
+          <quote rend="quotation" style="txt_Citation">De bons moments quand il vivait </quote>
+          <quote rend="quotation" style="txt_Citation">Que le hasard avait grand soin </quote>
+          <quote rend="quotation" style="txt_Citation">De lui garder toujours un coin </quote>
+          <quote rend="quotation" style="txt_Citation">Bien chaud dans les meules de foin,</quote>
+          <quote rend="quotation" style="txt_Citation">Et la vie est un si grand bien,</quote>
+          <quote rend="quotation" style="txt_Citation">Que ce vieillard, ce gueux, ce chien. Regrette tout, lui qui n'est rien.</quote>
+          <p style="txt_Normal">Il y a, dans ces gueux, le goût et l’instinct la bohème, la bohème qu'a immortalisée Murger, la bohème avec tout ce qu'elle comporte de misère, de maigres repas et de logis problématiques, mais aussi de gaieté insoucieuse, d'heureux hasards et de chansons.</p>
+          <p style="txt_Normal">Et voilà pourquoi tous ces gueux-là, encore qu'ils nous émeuvent, ne nous donnent point le petit frisson de l'horreur et de la souverains pitié, comme ceux de Bruant.</p>
+          <p style="txt_Normal">JEANNE TULLIO.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

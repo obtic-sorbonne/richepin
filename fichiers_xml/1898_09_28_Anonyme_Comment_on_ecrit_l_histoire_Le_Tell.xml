@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1898-09-28</term>
+        <term type="title">Comment on écrit l’histoire</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Tell</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Comment on écrit l’histoire », <hi style="typo_Italique" rend="italic">Le Tell</hi>, 28 septembre 1898, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Tous les journaux ont conté que l’élégant hôtel de M. Jean Richepin avait été cambriolé par les chemineaux en l’absence du poète. </p>
+          <p style="txt_Normal">Ce simple « fait-divers » inspire à M. Richepin des doutes lancinants sur la façon dont on écrit l’Histoire :</p>
+          <p style="txt_Normal">« Car, précisément, dit-il, mon « élégant hôtel situé entre cour et jardin » consiste en un vieux et modeste pavillon d’un étage surmonté de mansardes, cela dans un jardin que bordent, par derrière, des terrains vagues.</p>
+          <p style="txt_Normal">« Secondement, je n’en suis pas absent pour le quart d’heure, et y travaille de mon état.</p>
+          <p style="txt_Normal">« Troisièmement, mes nombreux domestiques se composent d’une cuisinière sans plus.</p>
+          <p style="txt_Normal">« Quatrièmement, je n’ai jamais eu de concierge. Où le logerais-je, en effet, sinon dans la niche du chien ?</p>
+          <p style="txt_Normal">« Cinquièmement je n’ai jamais eu de coffre-fort, hélas ! </p>
+          <p style="txt_Normal">« Sixièmement, les voleurs de mes poules, de mes quatre poules, n’ont laissé derrière eux, dans leur fuite, ni leviers, ni pinces, ni armes.</p>
+          <p style="txt_Normal">« Septièmement, car ce n’étaient pas du tout des malfaiteurs organisés en professionnels du cambriolage, ni non plus des « chemineaux » terribles et hirsutes.</p>
+          <p style="txt_Normal">« Huitièmement, car c’étaient des galapiats du quartier, maraudeurs et chapardeurs, dont le plus âgé avait dix-huit ans à peine, et se donne comme fumiste (j’te crois !)</p>
+          <p style="txt_Normal">« Neuvièmement, car ils n’ont pas même opéré la nuit mais en plein jour, à quatre heures de l’après-midi, avec un certain culot sans doute, mais aussi avec une naïveté touchante, avouons-le, et plus propre à inspirer la pitié que la terreur.</p>
+          <p style="txt_Normal">« Dixièmement, mais en voilà suffisamment, je pense, pour montrer avec quelle fantaisie on rédige les faits divers et combien on s’y tient loin de la vérité. ».</p>
+          <p style="txt_Normal">A par cela, en effet, tous les détails donnés étaient exacts. Mais croyez donc, maintenant, aux détail de la « Retraite des Dix Mille » ou de la « Guerre des Gaules » !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

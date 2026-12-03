@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1897</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1897-03-01</term>
+          <term type="title">L’Élève Jean Richepin</term>
+          <term type="author">Camille Vergniol</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Journal des débats politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Camille Vergniol, « L’Élève Jean Richepin », <hi style="typo_Italique" rend="italic">Journal des débats politiques et littéraires</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mars 1897, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Suivant la formule, l'éclatant succès du <hi style="typo_Italique" rend="italic">Chemineau</hi> vient de replacer Jean Richepin « au premier plan de l'actualité ». A cette occasion, les journaux ont fait resservir les anecdotes dont il est de règle d'accompagner chaque livre ou pièce d'un écrivain. Dans le nombre, il s'en est rencontré une nouvelle. Suivant le <hi style="typo_Italique" rend="italic">Figaro</hi>, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> ne serait pas le début du poète. Il aurait d'abord rimé, en quelques milliers de vers, une sorte d'épopée héroï-comique, inspirée de Voltaire et de Boileau. On doit dire, à sa décharge, qu'il était alors élève de rhétorique au lycée de Douai. Que celui qui n'a pas fait son petit <hi style="typo_Italique" rend="italic">Lutrin</hi> sur les bancs du collège lui jette le premier alexandrin ! C'est la rougeole littéraire. Je ne sais, au reste, si le fait est exact. Mais Richepin fut, en effet, « potache » à Douai. J'ai eu la curiosité de rechercher sa trace. Il y a passé les deux années 1865-67 (et non 1864, comme l'a dit notre confrère). Son père était médecin-major d'un des régiments d'artillerie de la garnison. Il y fit, en qualité d'interne, son année de philosophie. Externe l'année suivante, il redoubla sa rhétorique. On sait qu'il se préparait alors à l'Ecole normale. La vie a dispersé en tous sens ses condisciples. Ceux que j'ai retrouvés ont conservé fidèlement son souvenir. Ils voient encore un Richepin maigre, sec, de taille moyenne, au teint brun et mat, aux cheveux crépus, retombant sur deux yeux étincelants et cernés de bistre. Ces cheveux et ces yeux n'ont pas changé et tout Paris les connaît. En revanche, nulle excentricité de costume. Point d'écarlate ni de jaune d'or, de bagues ni de breloques. Point de goût prononcé pour les exercices physiques (on n'était pas, il est vrai, à l'époque des <hi style="typo_Italique" rend="italic">doubles muscles</hi>). Il ne prétendait pas davantage aux origines touraniennes, satisfait d'être Algérien, né à Médéah, le 4 février 1849. Il marquait même (j'en donnerai la preuve) un profond mépris pour les races asiatiques. Il avait le travail facile, mais capricieux. Aux jours de composition, il errait de banc en banc, (car ses maîtres lui laissaient pleine liberté), bavardant par-ci, rêvassant par-là. « Il ne fera rien de bon aujourd'hui », pensaient les camarades. Ou bien : « Il n'aura pas le temps de finir ». Mais, à moins le quart, Richepin regagnait sa place, bâclait sa copie et... il était classé premier avec une désastreuse régularité. Il fut, au plus haut degré, de ces « brillants sujets », de ces « forts en thème », qu'il a, par la suite, si cruellement raillés. Cependant, l'opinion unanime, dont on connaîtra là, une fois de plus, la perspicacité, ne lui présageait nullement ses hautes destinées. « Quand j'ai appris ses succès, me dit un de ses » anciens rivaux, je me suis fait répéter qu'il s'agissait bien du Richepin que j'avais connu. » Un bon garçon, en somme, gai, pas fier, aimé de ses camarades, estimé de ses maîtres, tenant sans peine la tête de sa classe, mais assez ordinaire, croyait-on, et comme il s'en trouve par douzaines dans les collèges, qui deviennent de parfaits notaires et d'estimables marchands de vin, de fer ou de farine.</p>
+          <p style="txt_Normal">Rarement écolier fut plus chargé de prix et de couronnes. Son nom resplendit au <hi style="typo_Italique" rend="italic">palmarès</hi> et au <hi style="typo_Italique" rend="italic">cahier d'honneur</hi>. Il les remplit. Voici le décompte de ses succès. </p>
+          <p style="txt_Normal">Première année, 1865-66. Philosophie (professeur, M. Ollé-Laprune, qui a fait, lui aussi, son chemin). – Rien au Concours général. Premier prix de dissertation française au Concours académique. Prix de l'Association des anciens élèves, décerné « à celui qui, dans tout le cours de l'année classique, s'est le plus distingué par sa conduite, son travail et ses succès ». Cinq premiers prix, dont celui d'instruction religieuse. Un accessit de mathématiques, un de physique. Prix <hi style="typo_Italique" rend="italic">de devoirs inscrits au cahier d'honneur</hi> (prix unique et exceptionnel). Huit fois couronné, deux fois nommé. </p>
+          <p style="txt_Normal">(Cette même année, la seule récompense attribuée à l'élève Alfred Giard, de mathématiques spéciales, depuis député du Nord, professeur à la Sorbonne, matérialiste intraitable et farouche anticlérical., est un 2<hi style="typo_Exposant" rend="sup">nd</hi> accessit... d'instruction religieuse.) </p>
+          <p style="txt_Normal">Deuxième année, 1866-1867. Rhétorique. Rien encore au Concours général. Au Concours académique, le 1<hi style="typo_Exposant" rend="sup">er</hi> prix d'histoire et le 5<hi style="typo_Exposant" rend="sup">e </hi>accessit (vétérans) de discours latin. Six premiers prix, un second prix, rien en instruction religieuse. Huit fois couronné, une fois nommé. </p>
+          <p style="txt_Normal">(Cette année-là, Alfred Giard, vétéran de mathématiques spéciales, obtient de nombreuses nominations, dont un 1<hi style="typo_Exposant" rend="sup">er</hi> prix de physique et chimie. Mais, par compensation, il s'adjuge le premier prix d'instruction religieuse.) J'ai parlé de cahier d'honneur. Richepin y figure, à lui seul, avec onze devoirs : huit dissertations philosophiques, un discours latin, une version traduite en vers, une composition d'histoire. L'ensemble n'occupe pas moins de quarante-cinq pages de l'in-folio relié en maroquin rouge que j'ai sous les yeux. C'est le chiffre le plus fort atteint par un élève du lycée.</p>
+          <p style="txt_Normal">Richepin semble avoir montré un penchant particulier pour la philosophie, sous l'influence sans doute de M. Ollé-Laprune, qui le faisait venir chez lui et aimait à discuter en sa compagnie. Il disserte, intrépidement et abondamment, sur la vérité, le scepticisme, l'origine des idées, l'existence de Dieu, etc. Ce dernier devoir, qui a les dimensions d'une petite brochure, se termine par une ardente profession de foi spiritualiste. L'écriture est nette, ferme, anguleuse. Les lettres sont étroitement liées. Un graphologue aurait pronostiqué : esprit déductif, enclin au raisonnement, un mathématicien ! La signature tient la moitié d'une ligne, car, — en bon méridional — il y inscrit ses quatre prénoms, Auguste-Jean-Ernest-Jules (ce dernier, et non pas Jean, est celui dont on le désignait aux palmarès), et elle s'entoure d’un paraphe compliqué ! Il faut reconnaître que ces devoirs ne dénotaient aucune originalité d'esprit ni de style. Ce sont œuvres d'un écolier bien nourri des leçons du professeur et qui s'applique consciencieuse ment à les reproduire. La phrase est lourde et terne, la pensée banale, embrouillée souvent et confuse. Pas d'élan, de couleurs, de panache. J'y relève cependant, au milieu de filandreux développements ontologiques, des citations de Musset. La composition d'histoire ne manque pas de piquant. En voici le sujet, qui se trouve, lui aussi, d'actualité : </p>
+          <p style="txt_Normal">« L'œuvre de civilisation tentée en Russie par Pierre le Grand et Catherine II a-t-elle été accomplie ? Est-elle possible ? » </p>
+          <p style="txt_Normal">Accomplie ? Non, elle ne le fut pas, et Richepin le démontre en cinq pages, non exemptes d'erreurs. Il s'évertue, en outre, à prouver qu'elle ne pouvait, qu'elle ne <hi style="typo_Italique" rend="italic">peut</hi> pas l'être. Pourquoi ? Parce que les Russes sont, au fond, en réalité, et quoi qu'on fasse, sont des <hi style="typo_Italique" rend="italic">Asiatiques</hi>. Eh bien ! mais, et les Touraniens ?... Et il conclut, dans le <hi style="typo_Italique" rend="italic">topo</hi> final, le morceau de bravoure, que tout bon élève écrit en tirant la langue et dont il pense : </p>
+          <p style="txt_Normal">« C'est rudement tapé ! ... » </p>
+          <p style="txt_Normal">« ... Œuvre impossible, la civilisation européenne a donc été tentée vainement, et <hi style="typo_Italique" rend="italic">vainement elle le sera toujours</hi>. Napoléon disait qu'avant cinquante ans l'Europe serait républicaine ou cosaque. Elle n'est ni l'une ni l'autre encore, et, à coup sûr, elle ne sera jamais cosaque. Entre les deux sociétés, il y a trop de différence pour que l'une puisse absorber l'autre et se l'immiscer… – Civilisations essentiellement distinctes, elles doivent s'élever rivales et se combattre... De propriétaire individuel à communiste, de libre individu à serf mobilier, l'abîme est trop grand pour qu'on le puisse combler. La lutte est imminente (?), <hi style="typo_Italique" rend="italic">la Russie s'y prépare et l'Europe s'y attend</hi> (!) Mais la vieille Europe est là, vigoureuse et compacte, riche de son travail et de son industrie, forte de sa civilisation et de sa liberté. Et si, encore une fois, les hordes de cosaques débordaient sur elle, de sa masse seule elle les arrêtera, et, les écrasant de son poids, en rejettera les débris dans les steppes. » </p>
+          <p style="txt_Normal">Ceci est daté du 24 février de l'année <hi style="typo_Italique" rend="italic">scholaire</hi> (sic) 1867. Il est fâcheux qu'en octobre 1896 l'auteur n'ait pas été chargé de quelque compliment officiel. </p>
+          <p style="txt_Normal">Richepin a-t-il composé le poème dont parle le <hi style="typo_Italique" rend="italic">Figaro</hi> ? En tout cas, il faisait des vers au lycée, qui jouissaient d'une certaine renommée. Il haranguait, au nom de ses camarades, l'archevêque ou les autorités en visite. Le cahier d'honneur contient en outre une de ses pièces, la seule du recueil. C'était faire beaucoup... d'honneur, peut être, à cette traduction d'un passage du <hi style="typo_Italique" rend="italic">Satyricon</hi> : </p>
+          <quote rend="quotation" style="txt_Citation">Maîtresse des humains et des Dieux, ô fortune, </quote>
+          <quote rend="quotation" style="txt_Citation">A qui toute puissance est bientôt importune, </quote>
+          <quote rend="quotation" style="txt_Citation">Qui n'aimes qu'à changer, et ne conserves rien, </quote>
+          <quote rend="quotation" style="txt_Citation">Que fais-tu ? Sous le poids de l'empire romain, </quote>
+          <quote rend="quotation" style="txt_Citation">Te sens-tu pas vaincue, et ne sais-tu comprendre </quote>
+          <quote rend="quotation" style="txt_Citation">Qu'il se meurt, et que rien ne peut plus le défendre !</quote>
+          <quote rend="quotation" style="txt_Citation">Le Romain se méprise et ne veut plus agir. </quote>
+          <quote rend="quotation" style="txt_Citation">Il ne sait pas garder ce qu'il a su bâtir. </quote>
+          <quote rend="quotation" style="txt_Citation">Vois leur luxe effréné, leurs dépenses perdues ! </quote>
+          <quote rend="quotation" style="txt_Citation">Ils ont des maisons d'or qui vont toucher les nues... </quote>
+          <p style="txt_Normal">etc., etc. – Mon Dieu ! Cela ne ressemble guère aux <hi style="typo_Italique" rend="italic">Blasphèmes</hi> ou à <hi style="typo_Italique" rend="italic">Par le glaive</hi>. Mais c'était l'aube de la gloire. Douai, les maisons de brique aux façades peintes, le vieux lycée et ses corridors sombres, le fossé bourbeux que Marceline appelle, – oh, ces poètes ! — « la Scarpe aux flots d'argent ! ... » —tout cela est bien loin. M. Jean Richepin y songeait-il l'autre soir, tandis que des acclamations enthousiastes saluaient le triomphe du <hi style="typo_Italique" rend="italic">Chemineau</hi> ?... Il ne m'en voudra pas, du moins, de le lui avoir rappelé. </p>
+          <p style="txt_Normal">CAMILLE VERGNIOL.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

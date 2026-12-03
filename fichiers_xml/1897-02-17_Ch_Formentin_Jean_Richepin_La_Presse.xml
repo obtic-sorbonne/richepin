@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1897_8</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">17/02/1897</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Ch. Formentin</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Presse</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Ch. Formentin, « Jean Richepin », <hi style="typo_Italique" rend="italic">La Presse</hi>, 17 février 1897, p. 4.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <quote rend="quotation" style="txt_Citation">J'ai beau vivre en France ; je ne suis ni Latin ni Gaulois ; </quote>
+          <quote rend="quotation" style="txt_Citation">J'ai les os fins, la peau jaune, des yeux de cuivre, </quote>
+          <quote rend="quotation" style="txt_Citation">Un torse d'écuyer et le mépris des lois. </quote>
+          <p style="txt_Normal">Ainsi chante quelque part le poète du <hi style="typo_Italique" rend="italic">Chemineau</hi> que l'Odéon jouera ce soir. Cet exubérant, ce gars au large torse, à la peau ambrée, cet athlète qui aime les effets de muscles et se fait gloire de ses biceps, a cependant, bien bourgeoisement, sucé la moelle classique à l'Ecole normale. Là, nourri de grec et de latin, il a cueilli des diplômes et ramassé, par brassées, des lauriers universitaires. </p>
+          <p style="txt_Normal">Un jour, il s’éclipsa de la rue d’Ulm, après-avoir, pendant de longs mois, vécu dans l'intimité de Villon, de Marot, de Rabelais et de Régnier. De ces quatre ancêtres, le premier surtout lui a laissé une impression profonde : son premier volume de vers semble un hommage reconnaissant au vieux maître François. Richepin publie sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> : en des strophes tour à tour libertines, railleuses, espiègles, éloquentes, gaies, il chante les déshérités de ce monde, les mendiants, les escarpes. De la plus vulgaire et de la plus misérable de toutes les conditions, il dégage une poésie intense, et à force de franchise et d'audace, atteint l'idéal même de l'art. Mais la justice bourgeoise de notre pays prend peur, ferme le livre osé avec de grands signes de croix, poursuit le poète, le condamne, lui enlève ses droits de citoyen et venge de cette façon la morale outragée ! Richepin hausse les épaules de dédain, purge sa peine et disparaît. Quelque temps après, nous le retrouvons à Marseille, dirigeant je ne sais quelle feuille mort-née. Les indigènes de la Cannebière ont bientôt adopté le journaliste parisien : son portrait s'étale à toutes les vitrines des libraires, â côté de celui de Clovis Hugues, déjà illustre. Et le contraste est pittoresque entre la tête hirsute et ravagée du poète provençal et celle, calme, puissante, du Touranien dépaysé. Les femmes font les yeux doux à ce beau mâle qui promène, comme un étalon, ses reins cambrés dans les rues de la ville. Tant et si bien, qu'un matin de printemps, par un gai soleil le chansonnier des gueux conduisait par-devant M. le maire une jeune et jolie épousée. </p>
+          <p style="txt_Normal">On sait le reste : fatigué de son exil marseillais, les yeux pleins de ces horizons lumineux mais monotones, Richepin revient à Paris. Et alors commence véritablement sa fortune littéraire : poésies, romans, pièces de théâtre, chroniques, en quelques années, son œuvre devient considérable. Et le succès arrive, en dépit des critiques, que le poète appelle dédaigneusement des chapons. </p>
+          <p style="txt_Normal">Le voilà maintenant en pleine gloire ! Qu'importe, après tout, pour la littérature, ce qu'il peut, y avoir de bizarrerie, d'extravagance ou de folie dans la vie de Richepin ! Qu'il se réclame de la race touranienne et méprise les Aryas, que dans des poésies truculentes il célèbre les « arsouilles » et scande, en des refrains naturalistes, les hoquets du pochard et les jurons de l'escarpe ; que ses strophes blasphèment le ciel en chantant la terre et les mers, Richepin est un grand, un très grand poète. La langue qu'il parle est celle d'un lettré, d'un classique ; elle a la force, la clarté ; elle est nerveuse et souple, et on sent qu'elle s'est formée dans le commerce des vieux maîtres. Villon lui a donné la verve, Marot l'élégance, Rabelais la richesse et Régnier la grâce. Son vers est plein, sonore, d'une couleur bien accusée et d'un étonnant relief. On s'en apercevra ce soir, dans le Chemineau, ce type prodigieux de vérité et de pittoresque, et qu'on dirait échappé de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. </p>
+          <p style="txt_Normal">Ch. Formentin. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

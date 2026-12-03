@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1898-04</term>
+          <term type="title">« Théâtre-Français : La Martyre</term>
+          <term type="author">Adolphe Brisson</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">« Théâtre-Français : La Martyre, drame en cinq actes de Jean Richepin, Les Annales politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Adolphe Brisson, « Théâtre-Français : <hi style="typo_Italique" rend="italic">La Martyre</hi>, drame en cinq actes de Jean Richepin, <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, avril 1898, p. 264.</head>
+          <p style="txt_Normal">En s'attaquant à ce vaste sujet, M. Jean Richepin était armé de tout ce que l'érudition, le talent, la compréhension de l'histoire ; l'intelligence des langues antiques peuvent donner à un artiste. Il ne lui manquait qu'un sentiment, dont Corneille était possédé lorsqu'il écrivit Polyeucte. Et c'est la Foi. <hi style="typo_Italique" rend="italic">La Martyre</hi> est une tragédie sacrée composée par un poète de magnifique allure qui est demeuré païen. M. Jean Richepin contemple avec sympathie le prodigieux essor du mouvement chrétien qui renversa le vieux ; monde et renouvela l'humanité. Mais il y a loin de la curiosité bienveillante à la ferveur. M. Jean Richepin n'adore pas, il observe, il s'arrête aux détails de mœurs ; il s'amuse à l'évocation d'une civilisation disparue. Il ne m'a point fait de confidences, mais ou je me trompe fort, ou ce qui l'a le plus séduit dans la <hi style="typo_Italique" rend="italic">Martyre</hi>, c'est le côté extérieur et pittoresque du drame, le tableau de Suburre, le grouillement de la populace romaine aux alentours du cirque, et, comme contraste, la peinture des splendeurs et des mollesses patriciennes. Il nous transporte en ces divers milieux et applique son principal effort à en rendre la physionomie...</p>
+          <p style="txt_Normal">Le rideau se lève sur les jardins du palais de Flammeola.., Flammeola est une dame romaine qui s'ennuie. Elle est trop riche ; elle n'a plus le courage de rien désirer ; elle est atteinte de cette disposition que nous désignons sous le nom de spleen et que les anciens appelaient le dégoût de la vie (<hi style="typo_Italique" rend="italic">taedium vitae</hi>). Elle a auprès d'elle un certain Zythophanès, son père adoptif, dont le caractère n'est pas très aisé à déterminer. Zythophanès a pour Flammeola des complaisances infinies. Il cherche d'abord à la distraire par des chants et des danses ; il convie de précieux poètes à composer des vers à sa louange ; il lui présente des marchands de monstres qui lui déballent leurs phénomènes. Flammeola reste indifférente : Elle ne s'anime que lorsqu'elle se rencontre avec les chrétiens. Elle devine confusément qu'il y a là quelque chose d'inédit, et de mystérieux. Elle éprouve un étonnement analogue à, celui que l'émancipation anarchiste communique aux dilettantes d'aujourd'hui. Ils trouvent élégant d'encourager ces doctrines qui ne tendent rien moins qu'à les abolir, avec la société où ils vivent. Et de même, Flammeola éprouve un plaisir délicieux à se laisser injurier par ces gueux, ces gens misérables, qui représentent Rome la secte nouvelle. Il faut dire qu'il entre dans son enthousiasme un élément purement humain. L'apôtre qui opère sa conversion se nommé Johannès. Il est doué d'une beauté merveilleuse ; sa voix est douce et pénètre les cœurs. Celui de Flammeola vole vers lui ; ce n'est pas une ardeur mystique qui le dévore, il est brûlé d'un feu moins pur. Flammeola aime humainement Johannès et voudrait l'amener à partager sa passion. Le singulier Zythophanès l'y excite, et fait tout ce qu'il dépend de lui pour qu'elle soit assouvie. Et sans doute Johannès succomberait-il — car Flammeola est exquise — s'il n'avait auprès de lui son frère Aruns, un homme de pierre, inaccessible à la tentation et qui le ramène rudement dans le sentier de la vertu. Johannès est dénonce, mis en croix, et Flammeola se décide à partager son supplice. Telle est l'action principale imaginée par M. Jean Richepin. Des incidents secondaires, s'y entremêlent dans le but de la rendre plus pathétique. L'auteur suppose que Flammeola inspire de violents appétits au gladiateur Latro, son esclave, lequel est lui-même frénétiquement aimé de la dompteuse scythe Thomrys... Thomrys dénonce les chrétiens à César, espérant, en atteignant Johannès, perdre sa] rivale. Et Latro, qui a une grande propension à brandir son glaive, le plonge tour à tour dans le sein de Johannès, qu'il ne tue qu'à moitié ; et dans celui de Flammeola, à qui il laisse juste assez de vie pour qu'elle aille expirer au pied du calvaire... J'ai dit ce qui manquait à la Martyre pour que l'âme du public en fut remuée : un rayon de cette chaleur que la conviction porte en elle et qui rayonne, par-dessus la rampe, vers les spectateurs. Ils ne sont pas émus ; ils ne versent pas de pleurs sur cette héroïne, qu'une excessive sensualité jette dans les bras de Dieu ; ni sur ce héros qui ne doit qu'au hasard d'être sauvé de ses défaillances ; ni sur ce Latro et cette Thomrys qui ne sont que des traîtres de l'Ambigu. Mais si le public n'est pas touché aussi profondément qu'il l'aurait fallu, par le fond de l'ouvrage, il en regarde avec beaucoup de joie les détails. Ils sont surprenants de vie, de couleur, d'exactitude pittoresque. Le premier et le second acte sont, à ce point de vue, des modèles. M. Jean Richepin a spirituellement indiqué l'analogie que présente la décadence romaine avec notre propre décadence. Il n'y a pas tant de différence entre logis de Flammeola et l'hôtel d'une habituée de la Bodinière; et les « chats-noirs » des faubourgs de Rome ne sont pas sans ressembler, dans quelque mesure, à peux de Montmartre. La Comédie-Française a contribué, par une mise en scène somptueuse, à rendre attrayante cette reconstitution. Les décors et les costumes sont dignes d'admiration... Pour ce qui est de la forme de l'ouvrage, je vous renvoie aux observations que vous avez lues plus haut. M. Jules Lemaître a rendu sur la poétique de M. Richepin et sur les procédés de sa superbe rhétorique et sur son incomparable Les meilleurs comédiens du Théâtre-Français se sont mis avec dévouement au service de la Martyre. M. Mounet-Sully a trouvé, dans le rôle de Johannès, des accents d’une tendresse ineffable. Et Mme Bartet a été, comme toujours ravissante. Elle possède l'énergie et la grâce ; son jeu, la délicatesse s'allie à la puissance tragique. On ne saurait rêver un art plus harmonieux, plus complet. M. Worms a tiré le meilleur parti possible du rôle monotone et monocorde du frère prêcheur Aruns. Quant à M. Paul Mounet il est en bronze, des pieds à la tête. On ne saurait être plus complètement et totalement... gladiateur ! M. Leloir a traduit avec indécision la figure indécise du trop aimable Zythophanès... Enfin je n'ai que des compliments à adresser au marchand de monstres Féraudy, au cuisinier Laugier, à Berr ; le « laveur de morts », au prêteur Delaunay, au centurion Villain, et à Mlle Moreno, et à Mme Amel (toujours en voix), et à Mlle Lecomte et à Mlle Rachel Boyer (la plus verdissante des cabaretières).</p>
+          <p style="txt_Normal">ADOLPHE BRISSON</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

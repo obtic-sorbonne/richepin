@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1898-05-22</term>
+        <term type="title">Comédie-Française : A propos de la Martyre de M. Jean Richepin</term>
+        <term type="author">Albert le Roy</term>
+        <term type="publisher">Le Signal</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Albert le Roy, « Comédie-Française : A propos de la <hi style="typo_Italique" rend="italic">Martyre</hi> de M. Jean Richepin », <hi style="typo_Italique" rend="italic">Le Signal</hi>, 22 mai 1898, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Réglons nos comptes : il y a beaucoup d’arriéré. Tout d’abord, avec la Comédie-Française. Elle réalise, eu ce moment, des recettes superbes, grâce au répertoire. <hi style="typo_Italique" rend="italic">Adrienne Lecouvreur</hi> et <hi style="typo_Italique" rend="italic">Denise</hi>, <hi style="typo_Italique" rend="italic">Ruy Blas</hi> et l<hi style="typo_Italique" rend="italic">’Etrangère</hi>, voire même la <hi style="typo_Italique" rend="italic">Vie de Bohême</hi>, font salle comble. Il n’est pas jusqu’à la modeste et bourgeoise <hi style="typo_Italique" rend="italic">Catherine</hi>, de M. Henri Lavedan, qui n’ait des amateurs. Cependant, nous verrons la semaine prochaine, apparaître aux feux de la rampe du premier Théâtre-Français <hi style="typo_Italique" rend="italic">Celimare le Bien-Aimé</hi>, habitué au cadre pins intime du Palais-Royal. Feu Labiche n’eût jamais rêvé cette haute promotion pour sa comédie. Ce sera, rue de Richelieu, un spectacle d’été, dans le style des <hi style="typo_Italique" rend="italic">Faux Bonshommes</hi> et du <hi style="typo_Italique" rend="italic">Testament de César Girodot</hi>.</p>
+          <p style="txt_Normal">Il faut une diversion, fût-elle ultra comique et bouffonne, au drame en vers qui vient d’essuyer trois échecs, en moins d’une année. <hi style="typo_Italique" rend="italic">La Frédégonde</hi>, de M. Dubout, le <hi style="typo_Italique" rend="italic">Tristan</hi> de Léonais, de M. Armand Silvestre, ont trouvé le public délibérément réfractaire, et <hi style="typo_Italique" rend="italic">la Martyre</hi>, de M. Jean Richepin en personne, n’a guère obtenu une plus heureuse fortune. La Porte-Saint-Martin, avec <hi style="typo_Italique" rend="italic">Cyrano de Bergerac</hi>, confisque tout ce que notre génération peut encore recéler de curiosité poétique. Et la Comédie-Française doit amèrement regretter de n’avoir reçu de M. Edmond Rostand qu’une bluette, <hi style="typo_Italique" rend="italic">les Romanesques</hi>, tandis qu’il portait à Coquelin un chef-d’œuvre de verve picaresque et à Mme Sarah Bernhardt ce délicieux poème évangélique, d’une improvisation si fraîche, <hi style="typo_Italique" rend="italic">la Samaritaine</hi>.</p>
+          <p style="txt_Normal">Vainement M. Jules Claretie a donné à <hi style="typo_Italique" rend="italic">la Martyre</hi> l’attrait de somptueux décors, de costumes éclatants et d’une interprétation merveilleuse. Le drame de M. Jean Richepin est la radicale erreur d’un homme de talent, et tout l’artifice scénique du monde ne saurait conduire au succès une pièce mal venue. Etait-il donc besoin de refaire à la moderne, c’est à dire en le déformant, l’admirable sujet de Polyeucte ? Car Johannes rappelle, presque trait pour trait — sauf l’éclair du sublime — le chrétien inspiré, qui brise les statues des faux-dieux et préfère l’éternité du divin amour à la précarité des humaines tes dresses. Aruns ressemble singulièrement à Néarque, Zytophanès a mainte analogie avec Sévère, et je ne vois guère que Félix, préfet impérial et fonctionnaire accompli, qui manque à l’appel. Quant à Flammeola, la patricienne venue au christianisme sur les traces du prophète, elle est de la lignée morale de Pauline. Celle-ci avec plus d’hésitation, celle-là avec plus d’enthousiasme, sont amenés à Dieu par de terrestres voies. </p>
+          <p style="txt_Normal">Observez pourtant, même chez un artiste aussi habile que M. Jean Richepin, la médiocrité des procédés du romantisme au regard de la simplicité et de la perfection classiques. Polyeucte se déroule avec une harmonie majestueuse que rien n’altère. La Grâce opère ses mystérieux effets, et les nouveaux chrétiens courent allègrement à la mort, source de vie : </p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Où le conduisez-vous ?</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">— A la mort.</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">— A la gloire. </p>
+          <p style="txt_Normal">Dans la tragédie de Corneille, chaque étape, de scène en scène, nous rend plus vraisemblables, plus nécessaires, les deux conversions de Pauline, de Félix, et l’admirable cri de la catéchumène :</p>
+          <p style="txt_Normal">Je vois, je sais, je crois, je suis désabusée, auquel fait écho l’aveu même de Sévère, attiré vers la lumière de l’aube naissante : </p>
+          <quote rend="quotation" style="txt_Citation">Sans doute vos chrétiens qu’on persécute en vain </quote>
+          <quote rend="quotation" style="txt_Citation">Ont quelque chose en eux qui surpasse l’humain... </quote>
+          <quote rend="quotation" style="txt_Citation">Je les aimai toujours, quoi qu’on m’en ait pu dire ; </quote>
+          <quote rend="quotation" style="txt_Citation">Je n’en vois point mourir sans que mon cœur soupire ; </quote>
+          <quote rend="quotation" style="txt_Citation">Et peut être qu’un jour je les connaîtrai mieux.</quote>
+          <p style="txt_Normal">C’est d’une autre allure, inégale et cahotée, que va <hi style="typo_Italique" rend="italic">la Martyre</hi> de M. Jean Richepin. Le premier acte, dans la riche demeure de Flammeola, le second, dans l’arrière-boutique de la roturière Psyllium, sont encombrés de personnages inutiles dont les réparties se croisent et s’enchevêtrent. Il ne se dégage de cette action touffue qu’une impression confuse. Si Flammeola s’unit à Johannès et à Aruns pour aller au Christ, si sa fierté aristocratique condescend à frayer avec la populace, est-ce par une soudaine révélation de la vérité ou par des mobiles plus humains ? Est-ce Dieu ou l’apôtre qui l’attire ? Nous ne commencerons à l’entrevoir qu’au troisième acte, dans les catacombes. A l’acte suivant, il semble qu’elle tienne surtout à Johannès. Au dernier, elle est toute à Dieu. Mais n’est-ce pas encore pour rejoindre dans la vie intube le martyre aimé, qui a touché le cœur et la raison de cette seconde Samaritaine ?</p>
+          <p style="txt_Normal">Combien de réserves il convient de formuler, non seulement contre la versification chatoyante et bigarrée de M. Jean Richepin, d’abord et surtout contre le goût païen d’une littérature qui cherche à séduire par le cliquetis des mots sonores, la fastuosité des images, le luxe du spectacle, l’éblouissement des yeux et le réaliste du dénouement ! Johannès crucifié et sanglant, sur un fond de décor de cirque, c’est un pénible et presque irrévérencieux tableau, qui évoque la vision du Golgotha ramenée à la vulgaire mesure d’une exhibition théâtrale. Corneille n’a pas eu besoin de nous montrer le supplice de Polyeucte : il a remué nos cœurs, ce qui est d’un ordre plus relevé que de frapper nos regards par l’horreur d’une agonie. Laissons, de grâce, au musée Grevin et ne transportons pas dans le domaine littéraire ces moyens d’émotion brutale.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Martyre</hi> a rencontré, pour pallier ses défauts et nous les rendre presque attrayants, d’incomparables interprètes. Mme Bartet communique au rôle de Flammeola cette ferveur d’idéal, ce don du rythme et cette grâce sereine, qui émanent de sa diction pure, de son attitude toujours harmonieuse. Worms a bien rendu l’ascétisme sombre d’Aruns, et Mounet-Sully déploie dans Johannès tontes les ressources d’un génie puissant, qui a su éviter les cris rauques et les gestes étranges.</p>
+          <p style="txt_Normal">Sur le second plan, il faut retenir Mlle Marie Leconte, une attendrissante Murraina, qui raconte avec des larmes encore un peu boulevardières la mort de son enfant, Mlle Rachel Boyer, roturière accueil mante aux pauvres chrétiens, de Féraudy, marchand de monstres costumé en triboulet, et Paul Mounet qui, dans le rôle de l’esclave Latro, s’est fait applaudir pour l’élégance robuste de sa silhouette. Ajoutez que Georges Berr a dessiné un spirituel croquis de buveur pleurnichard et que Jacques Fenoux, pour remplacer son chef d’emploi Leloir, a appris en vingt-quatre heures les longues tirades du sentencieux Zytophanès.</p>
+          <p style="txt_Normal">Si le talent des interprètes faisait le succès d’une œuvre dramatique, la Martyre irait aux nues. Elle s’arrêtera en route, sur des coteaux très modérés.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

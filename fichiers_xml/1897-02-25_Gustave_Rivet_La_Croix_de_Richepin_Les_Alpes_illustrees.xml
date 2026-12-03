@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1897_12</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">25/02/1897</term>
+        <term type="title">La Croix de Richepin</term>
+        <term type="author">Gustave Rivet</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Les Alpes illustrées</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Gustave Rivet, « La Croix de Richepin » <hi style="typo_Italique" rend="italic">Les Alpes</hi>
+							<hi style="typo_Italique" rend="italic">illustrées</hi>, 25 février 1897, p. 20.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">La croix de Richepin. Souvenirs. C'était aux dernières années de l’Empire ; une centaine de jeunes gens étaient réunis dans la cour de l’École normale, rue d’Ulm. Les examens d’admission allaient commencer.</p>
+  <p style="txt_Normal">On appelle les candidats suivant l’ordre alphabétique, et chacun va prendre sa place dans la vaste salle des Actes. — On en est aux R.</p>
+  <p style="txt_Normal">« Richepin » — « Rivet ». — Nous montons l'escalier, et nous nous asseyons côte à côte devant la table de travail, où nous allons couvrir le papier de dissertations, de vers latins, de thèmes grecs et de discours.</p>
+  <p style="txt_Normal">Nous nous connaissions déjà, Richepin et moi, pour nous être rencontrés, aux sorties du dimanche, dans une brasserie du quartier où fraternisaient les barbistes, les Louis-le-Grand, les Charlemagne, — aspirants à Normale. — Un bonjour, un serrement de main, et nous voilà au travail.</p>
+  <p style="txt_Normal">Toute une semaine, six heures par jour, nous « faisons de la copie, en latin, en français, en grec ! Nous révélons rétrospectivement les secrets de la diplomatie européenne à propos de la ligue d'Augsbourg, nous écrivons des articles critiques sur Corneille, nous alignons des hexamètres dont eussent souri Virgile et Claudien, nous accentuons plus ou moins de travers un grec que n’eût pas compris Démosthène. Fébriles, courbés sur notre tâche, notre silencieux labeur n’était coupe que de quelques « Ça va-t-il ? » murmurés à voix basse...</p>
+  <p style="txt_Normal">Puis, le concours fini, Richepin entrait à l'Ecole et je restais à la porte, accablé sous le poids de deux barbaries grecs et d’une insuffisante analyse de la <hi style="typo_Italique" rend="italic">Raison pure</hi> de Kant.</p>
+  <p style="txt_Normal">Déjà, dès ce moment, s'affirmait le caractère si personnel et si indépendant de Richepin. Ni la discipline de l’Ecole, ni l’enseignement classiquement correct et académique n'étaient pour lui plaire. La vie réglée et calme du professeur ponctuel ne lui apparaissait pas non plus comme un bien séduisant avenir ; il avait la passion de vivre. Son intelligence éprise de modernité ne pouvait se momifier dans l'étude des anciens. Il n’était pas depuis un an à l’Ecole qu'il donnait sa démission pour se jeter dans la vie littéraire, c’est-à-dire dans l’aventure.</p>
+  <p style="txt_Normal">Après la guerre et la Commune, au temps où je pioche en Sorbonne la licence, sous Halzfeld et Legouez, sous Aderer et sous Guérard, entre deux leçons, dans la brasserie du Rhin, en face du magasin Fontaine, où avait eu lieu la fameuse explosion de pirate, je retrouve Richepin alors secrétaire de la rédaction et presque rédacteur en chef d’un journal d'avant-garde.</p>
+  <p style="txt_Normal">Il s’est jeté à corps perdu dans la lutte. Son tempérament révolutionnaire le fait se battre à la fois contre la réaction politique, contre l’art poncif, et il arbore, provoquant, le drapeau du naturalisme.</p>
+  <p style="txt_Normal">De temps en temps il apparaît au cénacle du café Voltaire où, riches d’espérances et de chimères, nous allions, entre camarades, discuter les œuvres et les hommes, parler des livres écrits ou à écrire, dire des vers, et voir l’avenir rose dans le rêve bleu de la fumée de nos cigarettes.</p>
+  <p style="txt_Normal">Là, auprès de Claudel et de Paul Arène, viennent Mérat et Valade, Emile Blémont et Pierre Elzéar, Bollinat, Lafaegtte, d’autres encore. Là, Richepin amène Bouchor et Raoul Ronchon. Et ce sont des après-midi rares et délicieuses, celles où chacun dit le poème de la veille ou le dernier sonnet. Là, Richepin offre à nos enthousiasmes des pages de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, qui allait appeler sur lui à la fois l'attention des lettrés, les dénonciations de la bégueulerie et les sévérités de la justice.</p>
+  <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> comparait devant des hommes graves, qui sous une rigide austérité, cachent souvent l'hypocrisie de leurs humaines faiblesses, ou de leurs vices. — Haro sur le jeune audacieux qui jette au vent du ciel les gais refrains île sa chaude jeunesse ; Haro sur cette chanson qui, parmi nos pudeurs de convention, apparaît débraillée et la gorge nue ! Haro surtout sur ces va nu-pieds révolutionnaires dont les propos effarouchent le bourgeois ! Et un bon arrêt rassure la société, venge la morale — et prive de ses droits civiques un homme qui s’inscrira parmi les maîtres écrivains de ce temps.</p>
+  <p style="txt_Normal">Les années passent ; dans sa vie bohémienne, Richepin est à Marseille en 1879.</p>
+  <p style="txt_Normal">Mes amis littéraires Clovis Hugues et Tancrède Martel, rédacteurs de la Jeune République, ont fait recevoir au théâtre du Gymnase un drame de moi.</p>
+  <p style="txt_Normal">Richepin est avec eux, et pendant que les exigences du métier me clouent à Paris, mes trois amis mettent ma pièce en scène et se font les parrains dévoués de ma <hi style="typo_Italique" rend="italic">Marie Touchet</hi>.</p>
+  <p style="txt_Normal">C'est à Marseille que Richepin se marie, et c'est de là que, revenu à Paris, il reprend sa marche ininterrompue dans le succès.</p>
+  <p style="txt_Normal">Aux beaux livres succèdent les beaux drames. Il se repose du roman par le théâtre, et du théâtre par les œuvres lyriques. Depuis quinze ans, il accumule les œuvres sur les œuvres, s’affirme un des écrivains les plus féconds, les plus variés et les plus puissants : à l’analyse du romancier, il joint le tempérament du dramaturge ; I gai et bouffon, puissant et tragique, il a le don de la vie, de l'éloquence, du lyrisme. Un a dévoré ses livres, on a ri ou pleuré et palpité à ses pièces...</p>
+  <p style="txt_Normal">Et hier, à l’Odéon, au moment où rideau tombait sur le dénouement large et triste de ce superbe et douloureux <hi style="typo_Italique" rend="italic">Chemineau</hi>, dans lequel le poète a incarné son intime passion d’aventures et son amour pour les gueux et les chevaliers errants, — comme des tableaux qu’illumine un brusque éclair, tous à la fois me sont apparus ces souvenirs que je rappelle. J’ai revu cas vingt-cinq années passées ; les luttes, les efforts, le labeur obstiné de l’artiste, sa lente ascension, et, depuis dix ans, le grand succès venu, triomphal, si juste, si mérité, ne devant rien à la cabale, à l’intrigue. à la camaraderie ou à la mode !</p>
+  <p style="txt_Normal">Et je me disais, en m’indignant, que la sévérité d’une partiale justice empêche aujourd'hui le gouvernement de la République de donner au jeune maître cette sorte de consécration officielle de son talent, ce bord fie ruban rouge qui n'ajoute rien à la gloire, mais qu’un Etat se doit à lui-même de donner à ceux qui sont glorieux.</p>
+  <p style="txt_Normal">Donc, il faudrait en finir avec cette question !</p>
+  <p style="txt_Normal">Est-ce que l’arrêt des juges furibonds et réactionnaires d’il y a vingt ans va lier pour | toujours les Athéniens artistes et libres que nous sommes ? Ne va-t-on pas effacer de notre histoire littéraire cette page aussi bête que celle du procès fait par l’Empire à <hi style="typo_Italique" rend="italic">Madame Bovary ?</hi>
+						</p>
+  <p style="txt_Normal">Pendant que le président de la République félicitait la vaillante troupe de l’Odéon et que la foule vibrante acclamait le nom de l’auteur, je songeais encore que s’il m'était permis de conseiller le ministre des Beaux-Arts, je lui dirais : « Quand viendra la centième de <hi style="typo_Italique" rend="italic">Chemineau</hi>, allez au théâtre de l’Odéon, et là, au foyer, entouré des artistes qui disent si bien les beaux vers du poète, donnez la croix à Richepin ! »</p>
+  <p style="txt_Normal">Gustave Rivet.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
+

@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1900</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1900-05-20</term>
+        <term type="title">Les Chansonniers des Gueux, Richepin – Bruant</term>
+        <term type="author">Jeanne Tullio</term>
+        <term type="publisher">La Fronde</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jeanne Tullio, « Les Chansonniers des Gueux, Richepin – Bruant », <hi style="typo_Italique" rend="italic">La Fronde</hi>, 20 mai 1900, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">II.</p>
+          <p style="txt_Normal">Avec Bruant, nous voici dans la rue, et rien que dans la rue. D’échappées sur la nature, point ; à peine quelque brève vision de « Montmertre », du temps qu’on ne « sacrécœurait pas sur la Butte déserte ». toujours, et toujours les pavés de la grande ville avec leurs tristes floraisons de vice et de souffrance. Le gueux, ici, est à la fois plus misérable et plus lugubre, il est dépouillé de tout prestige, il est tel qu’en réalité. Richepin le voyait en poète et mêlait un peu de pourpre à ses haillons ; Bruant, lui, le voit en observateur et en philosophe, et nous le peint crûment, sans rien atténuer.</p>
+          <p style="txt_Normal">Ce n'est plus seulement le rôdeur de grand chemin, le mendiant qui passe devant nous ; c'est la fille, liée à son souteneur, c'est le voleur, l'assassin ; et les silhouettes s'esquissent, simples, horribles et vraies, et nous allons de La Chapelle à Ménilmontant, de Saint-Lazare à la Hoquette. Des monologues, des chansons, des récits, parfois très courts écrits dans la langue atrocement vulgaire mais prodigieusement imagée, de ce peuple spécial ; jamais de réflexions, pas un commentaire et pourtant une philosophie profonde est l'essence même de toutes ces petites pièces. Considérer Bruant comme un simple curieux des bas-fonds parisiens, un admirable artiste qui possède à merveille le langage, les mœurs et les habitudes du trottoir, serait ne le comprendre qu'à moitié ; Bruant est tout cela, en effet, mais il est de plus un grand philosophe, un ironiste, un sensible aussi, chez qui les idées humanitaires et libérales tiennent une large place, et cela très simplement, sans grands mots ni étalage de principes. Sa philosophie se dégage d'ailleurs sans effort de ce qu'il décrit, de ce qu'il raconte ; le fait seul de s'être incliné vers ces lamentables existences de la prison et du bouge, d'avoir suivi, étape par étape, l'odyssée de la prostituée : d'avoir compati aux souffrances physiques et morales de « Biribi » et des « Bat d'Af' » dit assez la pitié sincère, l'indulgence éclairée et compréhensive qui préside à l'œuvre de Bruant.</p>
+          <p style="txt_Normal">Après la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> pourtant si puissante et déjà si pleine de vérité, il restait quelque chose à faire, il restait à écrire Dans la rue. Mais après Bruant, les gueux nous semblent définitivement saisis et campés dans toutes leurs allures et sous tous leurs aspects. Peut-on, en quelques traits, mieux silhouetter le pâle et sinistre voyou, celui qu'on rencontre sur les boulevards extérieurs, assassin présent, passé ou futur, face blême, cravate voyante et pas traînard ?</p>
+          <quote rend="quotation" style="txt_Citation">Il était un peu sans façon,</quote>
+          <quote rend="quotation" style="txt_Citation">Mais c'était un joli garçon :</quote>
+          <quote rend="quotation" style="txt_Citation">C'était l'pus beau, c'était l'pus chouette,</quote>
+          <quote rend="quotation" style="txt_Citation">
+            <quote rend="quotation" style="txt_Citation">A la Villette.</quote>
+          </quote>
+          <quote rend="quotation" style="txt_Citation">Il était pas c’qu’y a d'mieux mis,</quote>
+          <quote rend="quotation" style="txt_Citation">Il avait pas des beaux habits</quote>
+          <quote rend="quotation" style="txt_Citation">l's'rattrappait su'sa casquette,</quote>
+          <quote rend="quotation" style="txt_Citation">
+            <quote rend="quotation" style="txt_Citation">A la Villette.</quote>
+          </quote>
+          <quote rend="quotation" style="txt_Citation">Il avait deux p'tits yeux d'souris,</quote>
+          <quote rend="quotation" style="txt_Citation">Il avait deux p'tits favoris,</quote>
+          <quote rend="quotation" style="txt_Citation">Surmontés d'eun' fiu' rouflaquette,</quote>
+          <quote rend="quotation" style="txt_Citation">A la Villette.</quote>
+          <quote rend="quotation" style="txt_Citation">Et cet autre, jovial et bon enfant, enchanté de son « métier » :</quote>
+          <quote rend="quotation" style="txt_Citation">C'est comm'ça qu'c'est l'vrai moyen </quote>
+          <quote rend="quotation" style="txt_Citation">D'dev'nir un bon citoyen :</quote>
+          <quote rend="quotation" style="txt_Citation">On grandit. sans s'fair'de bile,</quote>
+          <quote rend="quotation" style="txt_Citation">A Belleville ;</quote>
+          <quote rend="quotation" style="txt_Citation">On cri’ : Viv'l'indépendance !</quote>
+          <quote rend="quotation" style="txt_Citation">On a l'cœur bath et content,</quote>
+          <quote rend="quotation" style="txt_Citation">Et l’on nage dans l’abondance,</quote>
+          <quote rend="quotation" style="txt_Citation">A Ménilmontant</quote>
+          <p style="txt_Normal">Et cet autre encore, beaucoup moins gai, qui jette en passant sa plainte à l'insouciante société :</p>
+          <quote rend="quotation" style="txt_Citation">A présent, où qu'vous voulez qu'aille ?</quote>
+          <quote rend="quotation" style="txt_Citation">Vous vouleriez-t-y que j'travaille ?</quote>
+          <quote rend="quotation" style="txt_Citation">J'pourrais... j'ai jamais appris...</quote>
+          <quote rend="quotation" style="txt_Citation">Va falloir que j'vole ou que j'tue...</quote>
+          <p style="txt_Normal">Et beaucoup d'autres, vraiment trop « nature » pour que nous puissions en parler ici, les pièces intitulées : <hi style="typo_Italique" rend="italic">Les Petits Joyeux</hi>, <hi style="typo_Italique" rend="italic">Coquette</hi>, <hi style="typo_Italique" rend="italic">A la Villette</hi>, <hi style="typo_Italique" rend="italic">A Montpernasse</hi>, <hi style="typo_Italique" rend="italic">Belleville-Ménilmontant</hi>, Aux <hi style="typo_Italique" rend="italic">Batd’Af</hi>, <hi style="typo_Italique" rend="italic">A Montrouge</hi>, <hi style="typo_Italique" rend="italic">Lézard</hi>, <hi style="typo_Italique" rend="italic">A la Glacière</hi>, sont non seulement à lire tout entières, mais à relire et à méditer ; elles contiennent toute l'histoire et toute la philosophie du souteneur, les hauts et les bas de son existence, ses férocités et ses attendrissements, ses ambitions et ses théories; elles disent son origine et expliquent son rôle, de même que : <hi style="typo_Italique" rend="italic">A Batignolles, A la Bastille, A Grenelle, Les Marcheuses, Concurrence A Saint-Lazare</hi>, évoquent toute la fille, son enfance, ces débuts sa triste jeunesse sa vieillesse plus lamentable encore, son horrible métier et ses dégoûts et ses amours, et ses prisons. Oh ! la lugubre chanson des <hi style="typo_Italique" rend="italic">Marcheuses</hi>, où tout, paroles et mélodie, concourt à nous donner une impression si navrante et si forte, à faire passer, devant nos yeux pleins de pitié et d'horreur, le sinistre défilé de ces créatures humaines, de ces femmes qui n'ont rien à elles, pas même leur corps, et qu'une société soi-disant civilisée parque, sans espoir d'évasion, dans le plus effroyable des bagnes :</p>
+          <p style="txt_Normal">A's sont des tas </p>
+          <p style="txt_Normal">Qu'ont pas d'appas,</p>
+          <p style="txt_Normal">Et qui n'ont pas </p>
+          <p style="txt_Normal">L'sou dans leur bas.</p>
+          <p style="txt_Normal">Pierreuses,</p>
+          <p style="txt_Normal">Trotteuses</p>
+          <p style="txt_Normal">A’s marchent l’soir,</p>
+          <p style="txt_Normal">Quand il fait noir,</p>
+          <p style="txt_Normal">Sur le trottoir,</p>
+          <p style="txt_Normal">Les ch’veux frisés,</p>
+          <p style="txt_Normal">Les seins blasés,</p>
+          <p style="txt_Normal">Les reins brisés,</p>
+          <p style="txt_Normal">Les pieds usés,</p>
+          <p style="txt_Normal">Pierreuses,</p>
+          <p style="txt_Normal">Trotteuses,</p>
+          <p style="txt_Normal">A's marchent l'soir,</p>
+          <p style="txt_Normal">Quand il fait noir,</p>
+          <p style="txt_Normal">Sur le trottoir,</p>
+          <p style="txt_Normal">…………………………….</p>
+          <p style="txt_Normal">Christ aux yeux doux</p>
+          <p style="txt_Normal">Qu'est mort pour nous,</p>
+          <p style="txt_Normal">Chauff’la terre oùs –</p>
+          <p style="txt_Normal">— Qu'on fait leurs trous</p>
+          <p style="txt_Normal">Pierreuses</p>
+          <p style="txt_Normal">Trotteuses,</p>
+          <p style="txt_Normal">A's marchant l’soir,</p>
+          <p style="txt_Normal">Quand il fait noir,</p>
+          <p style="txt_Normal">Sur le trottoir,</p>
+          <p style="txt_Normal">Est-ce qu'il n'y a pas, dans ce couplet final, une tendresse et une pitié profondes pour ces malheureuses ?</p>
+          <p style="txt_Normal">L'affreux amour, à la fois plein de bassesse, d'oubli de soi-même et de dévouement, que la fille a pour son « p'tit homme » ne saurait être mieux dépeint, en quelques mots, que dans cette lettre datée de Saint-Lazare :</p>
+          <quote rend="quotation" style="txt_Citation">Mais pendant c'temps-Ià, toi, vieux chien, </quote>
+          <quote rend="quotation" style="txt_Citation">Quéqu'tu vas faire ?</quote>
+          <quote rend="quotation" style="txt_Citation">Je n'peux t'envoyer rien de rien,</quote>
+          <quote rend="quotation" style="txt_Citation">C'est la misère ;</quote>
+          <quote rend="quotation" style="txt_Citation">Ici tout l’monde est décavé</quote>
+          <quote rend="quotation" style="txt_Citation">Faut trois mois pour faire un linvé,</quote>
+          <quote rend="quotation" style="txt_Citation">A Saint- Lazare.</quote>
+          <quote rend="quotation" style="txt_Citation">Vrai. d'te savoir comm'ça, sans l'sou,</quote>
+          <quote rend="quotation" style="txt_Citation">Je m’fais eun’bile !...</quote>
+          <quote rend="quotation" style="txt_Citation">T’es capab’ de faire un sal’coup,</quote>
+          <quote rend="quotation" style="txt_Citation">J'suis pas tranquille ;</quote>
+          <quote rend="quotation" style="txt_Citation">T’as trop d’fierté pour ramesser</quote>
+          <quote rend="quotation" style="txt_Citation">Des bouts d’cigare</quote>
+          <quote rend="quotation" style="txt_Citation">Pendant tout l'temps que j'vas passer</quote>
+          <quote rend="quotation" style="txt_Citation">A Saint-Lazare</quote>
+          <p style="txt_Normal">Puis, un élan de tendresse, un souvenir d’enfance, un coin de poésie. comme elles en ont presque toutes dans leurs pauvres âmes :</p>
+          <quote rend="quotation" style="txt_Citation">J’finis ma lette en t'embrassant,</quote>
+          <quote rend="quotation" style="txt_Citation">Adieu, mon homme,</quote>
+          <quote rend="quotation" style="txt_Citation">Malgré qu'tu soy' pas caressant,</quote>
+          <quote rend="quotation" style="txt_Citation">Ah ! j't'ador'comme</quote>
+          <quote rend="quotation" style="txt_Citation">J'adorais l’bon Dieu comm'papa,</quote>
+          <quote rend="quotation" style="txt_Citation">Quand j'étais p'tite,</quote>
+          <quote rend="quotation" style="txt_Citation">Et qu'j’allais communier à</quote>
+          <quote rend="quotation" style="txt_Citation">Sainte Marguerite</quote>
+          <p style="txt_Normal">Jeune la fille est la proie des mâles ; vieille, elle est réduite à la misère, à la charité d'autrui,</p>
+          <quote rend="quotation" style="txt_Citation">Aujourd’hui qu’j’ai pus d’position,</quote>
+          <quote rend="quotation" style="txt_Citation">Les régiments m’font eun’pension,</quote>
+          <quote rend="quotation" style="txt_Citation">On m’laisse manger à la gamelle,</quote>
+          <quote rend="quotation" style="txt_Citation">A Grenelle</quote>
+          <p style="txt_Normal">Ou bien encore elle reste jusqu’à la fin l’esclave et la chose de son souteneur, qui al roue de coups et souvent même finit par la tuer.</p>
+          <quote rend="quotation" style="txt_Citation">Alle avait pus ses dix-huit ans,</quote>
+          <quote rend="quotation" style="txt_Citation">All’était pus jeune d’puis longtemps,</quote>
+          <quote rend="quotation" style="txt_Citation">Mais a’faisait encor’la place,</quote>
+          <quote rend="quotation" style="txt_Citation">A Montpernasse</quote>
+          <quote rend="quotation" style="txt_Citation">……………………………………………</quote>
+          <quote rend="quotation" style="txt_Citation">A travaillait sans aucun goût,</quote>
+          <quote rend="quotation" style="txt_Citation">Des fois a faisait rien du tout,</quote>
+          <quote rend="quotation" style="txt_Citation">Pendant qu’j’étais dans la mélasse,</quote>
+          <quote rend="quotation" style="txt_Citation">A Montpernasse</quote>
+          <quote rend="quotation" style="txt_Citation">……………………………………………………</quote>
+          <quote rend="quotation" style="txt_Citation">Pour boire a m’trichait su’l’gâteau,</quote>
+          <quote rend="quotation" style="txt_Citation">C’est pour ça qu’j’y cardais la peau,</quote>
+          <quote rend="quotation" style="txt_Citation">Et que j’y ai crevé la paillasse,</quote>
+          <quote rend="quotation" style="txt_Citation">A Montpernasse.</quote>
+          <p style="txt_Normal">………………………………………</p>
+          <p style="txt_Normal">Mais il n’y a pas que des prostituées et des Alphonses, dans l’œuvre de Bruant : il y a aussi de pauvres diables, il y a ceux qui sont miséreux, sans plus, mais qui le sont bien. Ecoutez le pauvre côtier qui, tout en marchant, converse avec son cheval, aussi vieux et aussi las que lui ; il est plein d’une triste philosophie, le bonhomme ; il sait bien que son destin n’est pas gai, et qu’un lui faudra peiner jusqu’à son dernier souffle. </p>
+          <p style="txt_Normal">JEANNE TULLIO</p>
+          <p style="txt_Normal">(<hi style="typo_Italique" rend="italic">A suivre</hi>)</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

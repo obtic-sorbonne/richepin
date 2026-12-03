@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1897</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1897-05-04</term>
+        <term type="title">promenades et visites – Le petit Parnasse : Raoul Ponchon</term>
+        <term type="author">Adolphe Brisson</term>
+        <term type="publisher">Le Temps</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Adolphe Brisson, « promenades et visites – Le petit Parnasse : Raoul Ponchon », <hi style="typo_Italique" rend="italic">Le Temps</hi>, 4 mai 1897, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">J’ai résolu de faire visite aux bons poètes qui se se balladent sur le pavé de Paris. Il en est encore quelques-uns qui ne possèdent pas d’immeubles dans l’avenue de Villiers et vivent à la grâce de Dieu, selon la loi naturelle. Ils chantent, hument le parfum des rôtisseries et trouvent bien toujours un cabaret hospitalier où s’abriter contre les éléments et étancher la soif qui les dévore... Tout de suite j’ai pensé à M. Raoul Ponchon qui est un des excellents écrivains que nous ayions. Sa physionomie est fort attachante. Il est célèbre à divers titres. Et d’abord il appartient à l’histoire littéraire. Ses amitiés de jeunesse, le long commerce qu’il entretînt avec Jean Richepin et Maurice Boucher ont inspiré à ceux-ci des strophes qui, sans doute, ne périront pas. Ponchon, Bouchor, Richepin étaient si étroitement unis que leurs noms s’amalgamaient et confondaient fraternellement leurs syllabes. Ponchon se muait en Ponchin, Bouchor en Bouchon et Richepin — déjà somptueux — en Richepor. Chacun des trois compagnons a suivi sa destinée. Jean Richepin, de sa verve intarissable, alimente la Comédie-Française et sauve les Odéons en péril. Maurice Boucher évangélise le peuple. Raoul Ponchon est demeuré I’aède qui passe, un refrain aux lèvres. Cet homme extraordinaire ne se nourrit que de son art ; il n’est pas sous-chef de bureau et n’émarge au budget d’aucune administration. Il est poète exclusivement. Et cela l’honore. Depuis douze ans, la chronique rimée qu’il publie au <hi style="typo_Italique" rend="italic">Courrier français</hi> suffit à tous ses besoins. S’il collabore, en outre, au <hi style="typo_Italique" rend="italic">Journal</hi>, ce n’est point par esprit de lucre. Il a cédé à de pressantes sollicitations. Et je ne serais pas éloigné de croire qu’il est un peu gêné par cet excès de richesses. Qu’en ferait-il, je vous prie ? II n’a pas le dessein d’acheter un yacht. Et, certes, il possède d’assez grands moyens de séductions et un physique assez agréable pour inspirer l’amour désintéressé. N’a-t-il pas lui-même, en des vers retentissants, proclamé la gloire conquérante de son nez ? </p>
+          <quote rend="quotation" style="txt_Citation">Mon nez, on te prendrait pour un soleil couchant. </quote>
+          <quote rend="quotation" style="txt_Citation">Et souvent, crois-le bien, j’ai peur en te mouchant </quote>
+          <quote rend="quotation" style="txt_Citation">De changer quelque chose à la belle harmonie </quote>
+          <quote rend="quotation" style="txt_Citation">Que-te donna le vin, ce merveilleux génie. </quote>
+          <quote rend="quotation" style="txt_Citation">Oui, tu montres, mon nez, aux buveurs ébaubis </quote>
+          <quote rend="quotation" style="txt_Citation">L’incomparable éclat des plus brûlants rubis.</quote>
+          <quote rend="quotation" style="txt_Citation">Ah ! ce n’est certes pas en suçant de la glace </quote>
+          <quote rend="quotation" style="txt_Citation">Que j’aurai fait de toi l’ornement de ma face, </quote>
+          <quote rend="quotation" style="txt_Citation">Le délicat joyau dont je m'enorgueillis, </quote>
+          <quote rend="quotation" style="txt_Citation">O rival des brugnons tout fraîchement cueillis ! </quote>
+          <quote rend="quotation" style="txt_Citation">C’est en te barbouillant d’automnale tisane, </quote>
+          <quote rend="quotation" style="txt_Citation">De vin, robuste et frais comme une paysanne, </quote>
+          <quote rend="quotation" style="txt_Citation">De vin pourpre et doré, d’inéluctable vin </quote>
+          <quote rend="quotation" style="txt_Citation">Auprès de quoi, de qui, tout n’est qu’un songe vain, </quote>
+          <quote rend="quotation" style="txt_Citation">Et qui fait, quand il coule, un guilleret ramage </quote>
+          <quote rend="quotation" style="txt_Citation">Comme d’oiseaux fleuris échappés de la cage. </quote>
+          <quote rend="quotation" style="txt_Citation">C’est, à force de traire et de traire les pots </quote>
+          <quote rend="quotation" style="txt_Citation">Qui feraient ô combien d’innombrables troupeaux, </quote>
+          <quote rend="quotation" style="txt_Citation">De ce jour, mon nez, où je fis ta connaissance,</quote>
+          <quote rend="quotation" style="txt_Citation">Que je t’aurais donné cette belle assurance </quote>
+          <quote rend="quotation" style="txt_Citation">Et ce vif incarnat et cet air de bonheur, </quote>
+          <quote rend="quotation" style="txt_Citation">Toi, mon seul patrimoine, ô toi, ma croix d’honneur !</quote>
+          <p style="txt_Normal">Il faut tenir compte de l’hyperbole. Raoul Ponchon exagère, par coquetterie, l’importance de son nez. Ce nez n’en est pas moins un nez considérable. Et j’avais un vif désir de le contempler de près. — Vous rencontrerez Ponchon, n’a-t-on dit, à l’hôtel du Périgord, place de la Sorbonne, où il habite, voilà tantôt dix-huit ans. Il n’a jamais voulu quitter la chambre qu’il y occupe ; les propriétaires se le passent de main en main. Il fait partie du fonds de commerce. Il vous recevra cordialement, mais ayez soin d’arriver de bon matin.</p>
+          <p style="txt_Normal">Je me suis présenté à l’« hôtel du Périgord. J'y suis allé à l'aube ; j’y suis retourné au crépuscule. Et je n’ai pas aperçu le nez de Ponchon. « —M. Ponchon est sorti. — M. Ponchon n’est pas rentré. » Le digne aubergiste, voyant ma peine, a ajouté en baissant la voix, comme s’il craignait d’être entendu. « Poussez jusqu’au café de Cluny. Il y prend, d’ordinaire, l’apéritif. » Le café regorgeait de consommateurs. Mais le nez de Ponchon n’y était pas. Je me suis approché d’un personnage, qu’à ses longs cheveux j’ai cru reconnaître pour un nourrisson des Muses, et lui ai demandé s’il savait que l’auteur de la « chronique rimée » dût venir s’abreuver, ce jour-là même, en cet établissement... Un pâle sourire erra sur ses lèvres. « Ponchon ? me dit-il, nous ignorons où il est et ce qu’il devient. Quelque mystère est entré en sa vie. Une inquiétude le chasse des endroits civilisés. Je le soupçonne de perpétrer un drame pour le second Théâtre-Français. Il jette aux passants des regards hostiles. C’est à peine s’il daigne adresser la parole aux camarades. » Je priai l’obligeant esthète de vouloir bien accepter un bock, au nom de Raoul Ponchon. Et, pendant une heure, il voulut bien me parler de lui, et me donner sur sa vie et son caractère des indications intéressantes. — Ponchon, observa-t-il, possède une capacité stomacale remarquable. Et, dans ma bouche, cet éloge ne saurait être suspect. J’ai la prétention d'être un buveur solide, mais il m’a vaincu. C’est lui que détient le record de la beuverie. D’ailleurs, le mot « boire » lui est si doux qu’il lui a dédié un de ses poèmes :</p>
+          <quote rend="quotation" style="txt_Citation">Le joli mot que voilà. </quote>
+          <quote rend="quotation" style="txt_Citation">Boire ! qu’en pensez-vous ? </quote>
+          <quote rend="quotation" style="txt_Citation">Boire ! Moi je suis tout prêt à croire </quote>
+          <quote rend="quotation" style="txt_Citation">Qu’aucun ne vaut celui-là</quote>
+          <quote rend="quotation" style="txt_Citation">C’est le verbe d’excellence </quote>
+          <quote rend="quotation" style="txt_Citation">Qui doit dissiper la nuit, </quote>
+          <quote rend="quotation" style="txt_Citation">C’est tout ce que dit le bruit </quote>
+          <quote rend="quotation" style="txt_Citation">Et que pense le silence, </quote>
+          <p style="txt_Normal">— N’en doutez pas, poursuivit mon voisin ; on ne loue avec cette ferveur que ce qu’on aime, un des morceaux les plus achevés de Ponchon lui fut inspiré par la cave d’un de ses amis, une cave vénérable, située dans les ruines d’un couvent. Ponchon allait parfois s’y recueillir et il en rapporta cette merveille, que vous n’avez pas oubliée : </p>
+          <quote rend="quotation" style="txt_Citation">Ma cave est à coup sûr la reine </quote>
+          <quote rend="quotation" style="txt_Citation">Des caves de la chrétienté ; </quote>
+          <quote rend="quotation" style="txt_Citation">C’est la chapelle souterraine </quote>
+          <quote rend="quotation" style="txt_Citation">D’une ancienne communauté. </quote>
+          <quote rend="quotation" style="txt_Citation">Elle est sise au bout de la ville, </quote>
+          <quote rend="quotation" style="txt_Citation">Loin des voitures, loin des bruits, </quote>
+          <quote rend="quotation" style="txt_Citation">Dans un quartier aussi tranquille </quote>
+          <quote rend="quotation" style="txt_Citation">Que l’eau qui dort au fond d'un puits</quote>
+          <quote rend="quotation" style="txt_Citation">Sous cette obscure et digne voûte, </quote>
+          <quote rend="quotation" style="txt_Citation">A cinq mètres de profondeur, </quote>
+          <quote rend="quotation" style="txt_Citation">Le vin se dore et se veloute </quote>
+          <quote rend="quotation" style="txt_Citation">Avec une sage lenteur, </quote>
+          <quote rend="quotation" style="txt_Citation">Un frais parfum de violettes </quote>
+          <quote rend="quotation" style="txt_Citation">Me monte au nez quand j’y descends ;</quote>
+          <quote rend="quotation" style="txt_Citation">Je ne sais pas de cassolettes </quote>
+          <quote rend="quotation" style="txt_Citation">Où brûle un plus suave encens. </quote>
+          <quote rend="quotation" style="txt_Citation">La chapelle a donc, par le diable ! </quote>
+          <quote rend="quotation" style="txt_Citation">Toujours sa destination ; </quote>
+          <quote rend="quotation" style="txt_Citation">Et plus d’un saint considérable </quote>
+          <quote rend="quotation" style="txt_Citation">Y reçoit ma dévotion. </quote>
+          <quote rend="quotation" style="txt_Citation">D’une arachnéenne dentelle </quote>
+          <quote rend="quotation" style="txt_Citation">Leurs bienheureux corps sont couverts </quote>
+          <quote rend="quotation" style="txt_Citation">Et je vois leur âme immortelle </quote>
+          <quote rend="quotation" style="txt_Citation">Qui s’épanouit au travers.</quote>
+          <quote rend="quotation" style="txt_Citation">Ils sont là, dans les tabernacles, </quote>
+          <quote rend="quotation" style="txt_Citation">A l’abri de l’humidité. </quote>
+          <quote rend="quotation" style="txt_Citation">Quelques-uns me font des miracles ? </quote>
+          <quote rend="quotation" style="txt_Citation">Je le confesse en vérité. </quote>
+          <quote rend="quotation" style="txt_Citation">Comme je dis mes patenôtres </quote>
+          <quote rend="quotation" style="txt_Citation">Au moins cinq ou six fois par jour, </quote>
+          <quote rend="quotation" style="txt_Citation">Cela fait que ces bons apôtres </quote>
+          <quote rend="quotation" style="txt_Citation">N’attendent pas longtemps leur toux </quote>
+          <p style="txt_Normal">— Pourquoi faut-il (continua l’esthète qui était en veine de critique littéraire) que ce délicat poème se termine par une strophe grossière qui semble un hoquet d’ivrogne après un bon repas. Ponchon blesse souvent ainsi l’élégance. N’empêche qu’il ne soit un artiste accompli. Son vers, un peu trop net, à mon gré, a la solidité, la franchise de tour du vers classique. Il est construit selon les règles de Despréaux et gonflé des sucs de notre vieille langue française. Ponchon s’est imprégné de Villon, de Rabelais, de Mathurin Régnier, de La Fontaine. Et son talent, comme sa santé, offre un parfait équilibre. Il y a en lui quelque chose de sain, de robuste, la belle humeur de l’homme qui digère bien, l’allégresse qui naît du bon fonctionnement des organes. Et les excès même qu’il se permet, les facéties trop drues qu’on lui peut reprocher ne sont que l’expansion de ses énergies intimes…</p>
+          <p style="txt_Normal">Si Raoul Ponchon a résisté victorieusement aux milliers de « quarts » absorbés, à l’atmosphère des brasseries, aux fatigues du noctambulisme, il le doit à ses qualités de marcheur. Le juif-errant, qui marchait tout le jour sans s’arrêter, marchait avec moins d’entrain que Raoul Ponchon. C’est qu’il était contraint de marcher. Raoul Ponchon marche pour le plaisir. Il a accompli des tours de force, dont le plus étonnant est le <hi style="typo_Italique" rend="italic">retour d'Amiens</hi>. Mais, cette aventure mérite d’être contée en détail. </p>
+          <p style="txt_Normal">Un jour donc, Raoul Ponchon et Maurice Bouchor entreprennent un petit voyage. Ils se rendent à Amiens, dans l’intention d’étudier sérieusement la cathédrale de cette ville célèbre — et ses pâtés. A peine sont-ils arrivés que Bouchor reçoit une dépêche qui le rappelle à Paris. « Nous reprendrons le train à quatre heures du matin... » Ponchon y consent... D’ici là on, s’arrange à passer le temps du mieux possible. Enfin à trois heures après minuit on se dirige vers la gare. La saison était douce, la nuit étoilée, une fraîcheur délicieuse montait de la campagne. Ponchon emplissait ses poumons de ces senteurs. </p>
+          <p style="txt_Normal">— Alors, dit-il à son compagnon en le conduisant sur le quai, tu vas t’enfermer dans cette absurde voiture ? </p>
+          <p style="txt_Normal">— Et toi, pareillement, je suppose ? » </p>
+          <p style="txt_Normal">Ponchon se mit à rire. </p>
+          <p style="txt_Normal">— Oh ! moi, s’écria-t-il, je rentre à pied. Je déteste le chemin de fer. Bouchor n'insista pas, pensant que Raoul Ponchon avait des raisons particulières de prolonger son séjour en Picardie. — A tantôt, lui dit Ponchon. Et tandis que Bouchor a accommodait dans le coin de son compartiment, avec l’intention d’y piquer un somme réparateur, Ponchon, ayant retroussé le bas de son pantalon, son baluchon sur l’épaule, son bâton de cornouiller en mains, s’engageait héroïquement sur la route nationale. Les astres s’éteignent, le soleil parait, Ponchon va toujours, droit devant lui, d’un pas égal ; les kilomètres succèdent aux kilomètres. A mi-chemin, comme il s’était arrêté pour souffler un brin, il s’informe d’un village pittoresquement situé sur la colline prochaine. — Ça ? c’est. Ponchon, répond le gargottier. — Vous dites ? — Je dis : ça, c’est Ponchon. — II y a un village en France qui porte mon nom » Ponchon ne put résister au désir d’explorer « son village ». Ponchon s’en alla vider un pot à Ponchon. Et la bière de Ponchon parut à Ponchon délicieuse. Puis, après ce léger détour, il reprit la route de la capitale et se remit à dévorer les lieues. Il toucha vers le milieu de la nuit suivante aux fortifications. Là, son ardeur l’abandonna. Il héla une voiture et s’y laissa tomber plus mort que vif. Lorsqu’il voulut descendre devant l’hôtel du Périgord, il reconnut que ses jambes étaient complètement ankylosées. Il avait le droit d’être fier de son exploit, et pourtant il n’était pas satisfait, il avait honte de sa défaillance. — Revenir d’Amiens et s’écrouler dans un fiacre. J’eusse dû tenir jusqu’au bout. Je suis déshonoré !… Ponchon jura d’avoir plus d’énergie une autre fois. Mais il n’a pas jugé à propos de recommencer l’expérience. Telle est l’histoire authentique du retour d’Amiens. Après me l’avoir narrée, l’aimable buveur du café de Cluny conclut : — Il est sept heures, il se peut que Raoul Ponchon n’ait pas fini de marcher. S’il ne marche pas, vous le trouverez attablé chez Louis, un marchand de vin du carrefour Gaillon, où il prend le repas du soir.</p>
+          <p style="txt_Normal">Quand je pénétrai chez Louis, au carrefour Gaillon, je discernai devant le comptoir quelques personnages coiffés de chapeaux en toile cirée et qui avalaient, en se dandinant, des chopines de vin rouge. C’étaient les cochers de la station voisine. Mais, parmi cette « canaille », je cherchai vainement le nez royal de Raoul Ponchon. Je sortis de la boutique et fut accosté par le peintre Z..., ex-sociétaire des hydropathes, vieux complice de Sapek, et qui possède sur le bout du doigt son quartier latin. Et, derechef, nous devisâmes de Raoul Ponchon. Et le Ponchon qu’il me présenta ne ressemblait point à celui de tout à l’heure. </p>
+          <p style="txt_Normal">— Ne tombez pas dans l’erreur commune, qui fait que l’on juge les écrivains d’après leurs écrits. Vous vous imaginez en lisant ses vers gourmands que Ponchon est une sorte de goinfre, sans cesse en godaille. Détrompez-vous… Sauf un penchant assez vif qui l’incline à tarir les chopes, sans toujours y être contraint par une impérieuse nécessité, Raoul Ponchon est le plus sobre et le plus régulier des hommes. Depuis quinze ans il n’a pas oublié d’envoyer chaque semaine sa copie au <hi style="typo_Italique" rend="italic">Courrier français.</hi> Il s’accommode de la nourriture dont se contentent les gens du commun. Il ne dédaigne pas les crus de la Bourgogne et du Bordelais, mais il s’en prive et se délecte au petit bleu d’Argenteuil, qui est fort agréable, dans la saison chaude. Il chérit, il est vrai, les fins cigares de la Havane, mais il fume aussi le cigare démocratique à deux sous. Toute sa « gueulerie » ne se dépense qu’en littérature. Ponchon est, au fond, un timide, un sentimental. Il a composé des vers d’amour qui sont d’une suavité singulière ; je conviens qu’ils ne sont pas dépourvus de sensualité. Raoul Ponchon n’oublie pas que le corps est le vêtement de l’âme et qu’une âme semble d’autant plus belle qu’elle s’incarne dans un beau corps. Mais que de gentillesse dans l’expression de son désir ! Cela n’offense point, tant cela est ingénu : </p>
+          <quote rend="quotation" style="txt_Citation">Ton corps est un jardin impérial. </quote>
+          <quote rend="quotation" style="txt_Citation">Toutes les fleurs s’y donnent rendez-vous, </quote>
+          <quote rend="quotation" style="txt_Citation">Les roses qu’on rêve et les œillets fous : </quote>
+          <quote rend="quotation" style="txt_Citation">C’est floréal, germinal, prairial.</quote>
+          <quote rend="quotation" style="txt_Citation">Dans ce jardin d’amour tout embaumé </quote>
+          <quote rend="quotation" style="txt_Citation">Et plein du gai tumulte du printemps, </quote>
+          <quote rend="quotation" style="txt_Citation">Il est des nids perdus et palpitants </quote>
+          <quote rend="quotation" style="txt_Citation">Pour les baisers, ces beaux oiseaux de mai. </quote>
+          <quote rend="quotation" style="txt_Citation">Sur tes seins blancs voici les lis éclore, </quote>
+          <quote rend="quotation" style="txt_Citation">J’entends tinter des muguets dans ta bouche </quote>
+          <quote rend="quotation" style="txt_Citation">Et dans tes yeux, où le faste se couche. </quote>
+          <quote rend="quotation" style="txt_Citation">S'épanouit une lointaine flore. </quote>
+          <quote rend="quotation" style="txt_Citation">Et de tes pieds aux doigts de sucre rose </quote>
+          <quote rend="quotation" style="txt_Citation">A tes cheveux qui passent l’hyperbole, </quote>
+          <quote rend="quotation" style="txt_Citation">Se mariant à mainte fleur mi-close,</quote>
+          <quote rend="quotation" style="txt_Citation">L’on voit grimper te grâce, vigne folle. </quote>
+          <p style="txt_Normal">Le vrai Ponchon est un amant enthousiaste non seulement de la beauté féminine, mais de toute beauté. Il s’exalte pour les formes et pour les idées. Il adore la nature et s’attendrit devant les fleurs. Promenez-vous au bois de Boulogne, dans les allées où poussent les violettes, vous y découvrirez Raoul Ponchon. Ainsi parla le peintre, ex-sociétaire des hydropathes... J’ai suivi son conseil, je suis allé au bois. J’ai vu les violettes. Et je n’ai pa3 vu Raoul Ponchon. </p>
+          <p style="txt_Normal">Mais en revenant du bois, je suis monté chez Jean Richepin. Mon illustre ami, toujours jeune et superbe, la taille pincée dans sa culotte et son gilet de velours, s’amusait à rimer quelques strophes, pour j se faire la main avant déjeuner. Au nom de Ponchon, ce fut une effusion de tendresse... Songez que ! Ponchon est son frère d’armes ; qu’ils ont vécu côte à côte aux jours des débuts. Aussi loin que remontent ses souvenirs Richepin aperçoit auprès de lui, ; le crâne chauve et le nez loyal de Ponchon. Il lui révéla sa vocation. Ponchon était vaguement inscrit ; comme étudiant à la Faculté de droit ou de médecine, il se reposait des cours qu’il ne suivait pas, en s’occupant de littérature. « — Comment t’y prends-tu pour ; faire des vers ? demanda-t-il à Richepin. — Essaye ! Ce n’est pas bien difficile. » Ponchon, qui était fort latiniste, entreprit une traduction des <hi style="typo_Italique" rend="italic">Géorgiques</hi> qu’il brûla plus tard, dans une minute de découragement et qu’il eut tort de détruire, car elle renfermait des pages supérieures. Il ne s’était pas attaché au sens étroit et précis des mots. Il avait voulu donner par des équivalents, la sensation de l’original. Et cette tâche vaillamment accomplie, était très honorable pour un débutant. — Tu en sais autant que moi, lui dit Richepin. Travaille... » Ponchon travailla, et il continue de travailler ; et il n’est jamais content de ce qu'il a produit. Il y a des jours où il est très malheureux. On le supplie de tirer un volume de son œuvre éparpillée. On n’a pu l’y résoudre et vaincre sa répugnance : « Ce qui parait dans le journal n’a pas d’importance. Il y a du bon et du mauvais. Tout est oublié le lendemain. Le livre dure et c’est très grave... » Jean Richepin a déployé une énergie sur humaine pour triompher de ses scrupules. — Ecoute, lui a-t-il déclaré. Je comprends que le choix à faire t’embarrasse. Je m’en charge. J’enverrai la copie à l’impression. Je corrigerai les épreuves. Je donnerai le bon à tirer. Et je t’apporterai le premier tome paru. Je ne te demande pour ma peine, qu’un exemplaire de luxe, sur grand papier... La perspective des droits d’auteurs à toucher n’a pas désarmé Raoul Ponchon. Il a fallu user de ruses pour l’amener à signer un traité avec le <hi style="typo_Italique" rend="italic">Journal</hi>. Et l’idée de la responsabilité qu’il encourt en publiant deux chroniques rimées par semaine l'épouvante. Et c’est pourquoi il se dissimule et ne se montre plus chez Louis, au carrefour Gaillon, et dans les cafés du pays latin où ii avait ses habitudes. La seule satisfaction qu’il retire de ce surcroît de besogne, est de griller des « puros » de Upmann et de Henry Clay. Le havane est son délice. Il a confessé ce péché mignon. I1 l’a avoué à son nez, à son nez précieux, qui est dépositaire de ses secrètes pensées : Et quand, pour te flatter, en flocons diaphanes </p>
+          <quote rend="quotation" style="txt_Citation">Je fais monter vers toi l’encens bleu des havanes, </quote>
+          <quote rend="quotation" style="txt_Citation">Tu brilles au travers en pourpoint précieux. </quote>
+          <quote rend="quotation" style="txt_Citation">Tel doit être, vêtu de pourpre, dans les cieux, </quote>
+          <quote rend="quotation" style="txt_Citation">Jupiter porte-foudre et dompteur des orages. </quote>
+          <quote rend="quotation" style="txt_Citation">Resplendissant parmi des vagues de nuages. </quote>
+          <p style="txt_Normal">Jean Richepin a réuni la collection à peu près complète des poésies de Ponchon. Il y a là-dedans une trentaine de pièces qui sont des chefs-d’œuvre d’anthologie. Richepin m’a montré de lui une <hi style="typo_Italique" rend="italic">sextine</hi> qui est la plus achevée qui existe en notre langue. Et ces morceaux sont très variés. Ponchon qui ma nie la satire avec rudesse et qui a mené une si vive campagne contre les persécuteurs du <hi style="typo_Italique" rend="italic">Courrier français</hi>, trouve des accents d’une émotion pénétrante quand il s’adresse aux humbles, à ceux qui souffrent et qui ont besoin d’être consolés. Il ne leur tient pas de discours pompeux, il leur parte avec bonté, et de choses familières. S’il loue les vertus du vin, il veut qu'elles profitent à tout le monde, et surtout aux pauvres gens : </p>
+          <quote rend="quotation" style="txt_Citation">II faut que les petits, les humbles et les gueux </quote>
+          <quote rend="quotation" style="txt_Citation">En barbouillent aussi leurs estomacs rugueux ; </quote>
+          <quote rend="quotation" style="txt_Citation">Il faut qu'aux quatre coins de la terre de France, </quote>
+          <quote rend="quotation" style="txt_Citation">Ceux que courbe la tâche et que tord la souffrance, </quote>
+          <quote rend="quotation" style="txt_Citation">Pendant que nous prenons, nous autres, du bon temps, </quote>
+          <quote rend="quotation" style="txt_Citation">Puissent boire ce vin qui leur donne vingt ans, </quote>
+          <quote rend="quotation" style="txt_Citation">Sans le payer jamais des deux yeux de leur tête... </quote>
+          <quote rend="quotation" style="txt_Citation">… Quand on fut à te peine on doit être à la fête. </quote>
+          <p style="txt_Normal">Brave Ponchon ! ..... Comme je traversais, hier, après souper, les solitudes de la place du Carrousel, je distinguai un petit homme légèrement bedonnant, coiffé d’un chapeau melon à bords plats, crânement planté sur l’oreille... C’était luit... R paraissait absorbé dans de profondes méditations. De temps à autre, il levait son nez mirifique vers la voûte constellée. Je compris qu’il s’entretenait avec la Muse. Et je m’abstins de l’aborder, ne voulant pas troubler son invocation.</p>
+          <p style="txt_Normal">Adolphe Brisson</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

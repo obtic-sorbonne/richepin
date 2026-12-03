@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1897_6</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">17/02/1897</term>
+        <term type="title">Les Théâtres</term>
+        <term type="author">Un Monsieur de l’Orchestre</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Figaro</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Un Monsieur de l’Orchestre, « Les Théâtres » <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 17 février 1897, p. 3.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Odéon : Le Chemineau, drame en vers, en cinq actes, de M. J. Richepin. </p>
+  <p style="txt_Normal">Tant le soir de la première que dans l'après-midi de la répétition, j'ai entendu, sous les studieuses galeries de l'Odéon, bibliothèque en plein vent, de vives discussions à propos du <hi style="typo_Italique" rend="italic">Chemineau</hi>. J'aime ces discussions autour d'une œuvre dont on affirme le mérite et la valeur par la critique même. Mais il m'a paru que le tort commun des discuteurs était de croire qu'il n'y a qu'un théâtre, qu'une forme de théâtre ; ceux qui plaisent le mieux à leur goût. L'amateur de théâtre gai trouve « crevant » tout ce qui n'est pas un vaudeville farceur ; l'ibsénien n'admet pas une action claire, uniquement passionnelle ; l'anti-ibsénien a le tort de vouloir exclure le rêve et la préoccupation de l'au-delà ; l'ami de la poésie grogne à la réalité, et le réaliste à la poésie. De là, d'inutiles malentendus. L'éclectisme, qui n'exclut ni le choix ni l'enthousiasme, est plus sage, admettant qu'il y a dix formes d'art dramatique, et sachant prendre plaisir à chacune d'elles, quand elle est aux mains d'un artiste ou même d'un bon et habile ouvrier. </p>
+  <p style="txt_Normal">Ainsi, pour le <hi style="typo_Italique" rend="italic">Chemineau</hi>. J'ai entendu dire par des amateurs de pièces corsées : « Mais c'est une action enfantine, qui ressemble à toutes les paysanneries de G. Sand ! » par les amateurs de « tranches de vie » : « Mais c'est le contraire de la vérité, ces paysans !... Non seulement, ils parlent en vers, mais ils ont des sentiments que les terriens ignorent et philosophent sur le devoir comme en Sorbonne ! » Et ainsi de suite. J'ai même entendu qualifier le <hi style="typo_Italique" rend="italic">Chemineau</hi> de livret d'opéra-comique et d'exercice de rhétorique. Je veux bien. Seulement, c'est d'une bonne rhétorique et j'aime mieux une bonne déclamation de rhétorique qu'une œuvre de génie — manquée. Et le public a été de cet avis, faisant à l'auteur un tel succès que, contraint et forcé, j'imagine, il a dû paraître lui-même sur la scène ! Il y a, d'ailleurs, dans le <hi style="typo_Italique" rend="italic">Chemineau</hi>, un peu plus que ce que je viens de dire et une pièce même qui n'est pas sans habileté. Un chemineau, vous le savez, c'est un ouvrier de campagne errant, faisant un peu tous les métiers. Celui-ci les sait tous. Pour le moment, moissonneur habile et entraînant les hommes par ses chansons, il a scié les blés chez le fermier maître Pierre. Incidemment, il a guéri ses bestiaux malades et fait un enfant à Toinette, la servante. Pour toutes ces raisons, Pierre aussi bien que Toi nette voudraient garder le chemineau au pays. Mais celui-ci est un fantaisiste in traitable qui fuit dès qu'il sent quelque menace pour sa liberté. Que si M. Richepin ne nous laisse pas entrevoir qu'il est bohémien quelque peu, c'est que les tziganes ont compromis leur renom par leur ardeur à accepter des installations permanentes... </p>
+  <p style="txt_Normal">Vingt ans se passent. Toinette, déjà aimée au prologue par le paysan François, est épousée par lui sitôt après le départ du volage chemineau. Un fils est né, Toinet, que tout le monde tient pour le fils de François, sauf maître Pierre, qui sait le secret de Toinette. et a voulu s'en servir pour garder le chemineau. François, jadis garçon de ferme chez Pierre, est devenu petit propriétaire. Pierre lui en veut et le hait. Et, entre ce Capulet et ce Montaigu, s'interpose en vain Juliette, je veux dire Aline, la fille de Pierre, qui aime Toinet. Mais les pauvres enfants se sont en vain fian cés, avec le consentement de Toinette. Le riche et orgueilleux Pierre ne veut pas donner sa fille au fils de son ancien valet. Et quand François, déjà malade et frappé d'une attaque, demande raison à Pierre non tant de son refus que du mépris qu'il témoigne pour Toinet, Pierre lui répond que sa fille n'est pas pour le bâtard du chemineau. A l'insulte, ou à la révélation, François fait un effort suprême, se lève de. son fauteuil et retombe, frappé d'une seconde attaque. </p>
+  <p style="txt_Normal">Le refus de Pierre, la maladie de François ont jeté Toinet dans un désespoir affreux qui le pousse à chercher l'oubli dans l'ivresse. C'est ainsi que nous le voyons venir, pour boire, au cabaret de Thomas, où la brave patronne, Catherine, le fait coucher et dormir à l'ombre, dans la grange. Là vient le chercher sa mère, inquiète, qui se couche à ses côtés et veille sur son sommeil. Et voilà que survient le chemineau, vieilli, mais chantant toujours sa chanson. Il ne reconnaît pas même le village témoin de ses amours d'autrefois ! Mais Thomas et son compère Martin, avec qui il boit un verre, se remémorent ce chemineau avec qui ils travaillèrent jadis. Il se retrouve alors, se rappelle le passé. Il apprend le drame qui a éclaté chez François, jadis son rival et son ennemi, et comment en est victime ce Toinet qui est peut-être son fils. Il veut parler au gars, le connaître au moins. Catherine, qui a quelque soupçon de la vérité, s'arrange de façon à ce que le chemineau revoie aussi Toinette : repris par les souvenirs, saisi de pitié pour son ancienne amie et pour son enfant — car il ne doute plus de sa paternité — le chemineau reste. Il arrangera tout. </p>
+  <p style="txt_Normal">Ceci forme un petit drame simple, exquis par sa simplicité même. Ce ne sont que des tableaux de la vie champêtre, un peu arrangés par un Florian romantique, mais délicieux, une fois qu'on est entré dans une convention qui n'est même pas plus de la convention que celles du théâtre a rosse ou réaliste. J'aime moins les derniers actes. Le chemineau conquiert les bonnes grâces de Pierre en guérissant ses vaches une fois encore. De plus il lui fait peur en se laissant prendre pour un sorcier. Toinet épouse Aline, et le vieux François meurt, pendant la nuit de Noël. Avant de mourir, resté seul avec le chemineau, il lui ordonne d'épouser Toinette. Mais le chemineau, épris de liberté, se sauve, laissant François à l'agonie. Il se sauve par la neige et même sans chapeau. C'est excessif. Le parti pris littéraire reparaît. On n'est pas, en Brie, Touranien à ce degré ! Et malgré les beautés de la forme, qui est presque toujours égale à elle-même, ces deux actes ont été plus froidement accueillis. </p>
+  <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Le Chemineau</hi> n'en reste pas moins une œuvre intéressante, d'un joli travail, qui sera écoutée avec plaisir par ceux à qui les pures lettres suffisent pour l'intérêt d'une soirée. Elle est bien jouée par M. Chelles, tout à fait vrai, pittoresque et émouvant dans le rôle de François. C'est M. Decori qui, incarne le chemineau. Je l'ai beaucoup goûté dans les premiers tableaux. Ce n'est peut-être pas sa faute si, quand il est avec Pierre, il tourne au Tabarin, car Tabarin hanta M.Richepin, dont j'aime bien mieux l'admirable émotion que la gaieté un peu factice et savante. M. Janvier joue en réaliste très sûr maître-Pierre, ce riche et dur fermier, dont le rôle est la part faite à la réalité. Enfin, M. Garbagni et M. Prince font un couple amusant de paysans madrés, madrés jusqu'à ne pas ignorer eux-mêmes qu'ils sont drôles. Il ne faut pas oublier M. Denel, excellent dans Toinet. Le principal, presque le seul rôle de femme est tenu par Mme Segond-Weber qui y est remarquable, et n'aura guère, pour jouer le théâtre moderne, qu'à se faire un peu plus simple. Je n'ai pas grand'chose à dire de Mlle Archainbaud (la cabaretière) et j'aime mieux ne rien dire du tout de Mlle Meuris, qui joue Aline. </p>
+  <p style="txt_Normal">Henry Fouquier. </p>
+  <p style="txt_Normal">P.-S. — Je ne puis que signaler une séance intéressante de la Bodinière, où, sous le pseudonyme de J. de Sainctré, un avocat qui porte un nom estimé dans le monde théâtral et qui a été, je crois, sous-préfet, comme tout le monde, a débuté à la fois comme conférencier et comme chanteur. Double succès dans les « chansons anciennes » et les « rondes populaires», ainsi que pour Mme A. Bonheur, qui lui donnait la répliqueavec sa grâce ordinaire. — H. F.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
+

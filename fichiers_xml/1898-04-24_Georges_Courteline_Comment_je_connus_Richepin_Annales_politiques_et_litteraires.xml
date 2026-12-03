@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898_5</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">24/04/1898</term>
+          <term type="title">Comment je connus Richepin</term>
+          <term type="author">Georges Courteline</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Annales politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Courteline, « Comment je connus Richepin », <hi style="typo_Italique" rend="italic">Annales politiques et littéraires</hi>, 24 avril 1898, p. 260.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Je me rappelle comment je connus Jean Richepin et je ne puis m''empêcher de sourire, non sans un peu de mélancolie, à mon ingénuité d'antan. A mesure que, marchant vers la vieillesse, on s'éloigne de cet autre Soi qui fut ce demi-dieu, <hi style="typo_SC" rend="small-caps">un jeune homme</hi>, on se reprend à l'aimer pour ces mêmes sentiments qui nous l'avaient fait prendre en haine ; ses candeurs et ses emballements également exaspérants, ses pudeurs de jeune mariée, ses ardentes fièvres de lycéen pataugeant pour la première fois dans les terres de l'indépendance, et sa même aveugle passion pour tout ce qui est l'extravagance, la chimère, le paradoxe ou le pourpoint de velours grenat. Ainsi, par la pensée, on revoit avec plaisir de vieux amis laissés de côté comme ennuyeux et dont on se dit, une pointe de repentir à l'âme :</p>
+          <p style="txt_Normal">— Un peu simples, un peu nigauds, mais si honnêtes gens, au fond !... </p>
+          <p style="txt_Normal">Richepin, au temps où je parle, venait de publier coup sur coup<hi style="typo_Italique" rend="italic"> la Chanson des Gueux, les Caresses, les Morts bizarres, Madame André</hi>, et nous, les jeunes enthousiastes, sortis depuis trois mois du collège et le cerveau encore bourré des alexandrins du théâtre classique, nous nous étions précipités sur ces pâtures si nouvelles en affamés de lettres que nous étions. La pittoresque saveur de ces Gueux dont se mariaient les savantes brutalités à des délicatesses charmantes, toute cette poésie robuste, vibrante, éblouissante de verbe, de sève, de' jeunesse, nous avait parfaitement grisés. Puis de multicolores potins étaient parvenus jusqu'à nous, de fantaisistes racontars exaltant l'étrange bohème de la bande lyrique et chevelue dont le poète., tout jeune homme alors, était le chef : ses soi-disant exploits dans les fêtes publiques où il passait pour s'être maintes fois mesuré avec des athlètes formidables., l'anneau d'or dont on prétendait qu'il se cerclait le biceps comme les patriciennes antiques, et caetera, et caetera. On jugera donc de l'émotion où défaillirent nos âmes candides, quand tout à coup, un soir d'hiver, nous nous trouvâmes nez à nez avec lui dans une brasserie des parages de l'Odéon ; le Médicis, si je ne me trompe. Tombés en ce nid avec l'intention d'y achever niaisement une soirée bêtement commencée, nous y avions fait une entrée à sensation le coup de la file indienne ; vous savez ce que je veux dire. Graves et silencieux, sans un mot, les mains aux épaules l'un de l'autre, nous serpentions depuis un instant autour des tables du café, quand l'un de nous qui connaissait Richepin pour l'avoir vu quelques jours avant, au Voltaire, en la compagnie de Mérat, de Valade et de Raoul Gineste, le reconnut et nous le signala, et aussitôt, bouleversés, nous nous laissâmes choir au hasard des sièges qui se trouvaient là, navrés d'avoir été pincés en flagrant délit de polissonnerie par le poète que nous avions accoutumé de révérer à l'égal d'un dieu. Ce dieu-poète, à vrai dire, — je me hâte de l'ajouter, — ne semblait point offusqué autrement. Les coudes au marbre de la table, il causait, de tous points semblable à une personne naturelle, à une espèce de Silène coiffé d'un chapeau à bords plats, qu'à sa face large et lumineuse nous devinâmes être Raoul Ponchon. Aussi bien n'avions-nous de regards que pour Richepin, dont les épaules d'Héraclide nous emplissaient d'admiration. Et si la toquée du logis faisait, en nos cerveaux, des siennes !... A cette heure, — et je parle de quinze ans —je revois et pourrais dépeindre en ses plus infimes détails le vêtement qu'il portait ce soir-là, son melon aux ailes troussées et son vaste ulster gris souris. Même, l'un de nous affirma distinguer, sous la manche du vêtement, le relief de son bracelet d'or ! Et tout de suite, en une ruée d'emballement, nous décidâmes de lui écrire. — Une plume ! de l'encre ! du papier ! Cependant, flairant un complot, le dos tendu à des surprises, le poète des Caresses et son compagnon de table commençaient à s'étonner. Ils échangeaient de sourds propos, se lançaient de discrets coups d'œil, tandis que moi, la plume aux doigts, « conseillé ici, sommé là, ne sachant plus auquel entendre, je tâchais à synthétiser en une forme irréprochable l'esprit de cette collaboration un tant soit peu surabondante. Enfin, achevé tant bien que mal, le poulet fut transmis par la main même des grâces à son glorieux destinataire, puis dix minutes, qui nous parurent autant de siècles — si j'ose parler un tel langage — s'écoulèrent. Quelles angoisses !... Les choses, au reste, avaient tout l'air de tourner mal. Renversé dans la molesquine d'une banquette et fumant une cigarette, Jean Richepin, du bout des lèvres, souriait à Raoul Ponchon, lequel s'était emparé de notre lettre, qu'il lisait, relisait et relisait encore, comme avide de nous humilier de sa curiosité narquoise. Soudain le dieu se décida. Négligemment il attira à lui un buvard qui traînait à portée de sa main, et moins d'une minute après nous lisions avec stupeur cette réponse aussi laconique qu'imprévue :</p>
+          <p style="txt_Normal" rend="TEI_localcentreitalique">« Moi aussi, j''admire beaucoup le talent de M. Jean Richepin. Malheureusement je n'ai pas l'honneur de l'être.</p>
+          <p style="txt_Normal" rend="TEI_localcentreitalique">» VINCENT BÉLENI,</p>
+          <p style="txt_Normal" rend="TEI_localcentreitalique">» Tissemant, 11, Grande-Rue. »</p>
+          <p style="txt_Normal">Ceci nous cassa bras et jambes. Non que nous puissions douter, certes ! -Point. Notre juste ahurissement, compliqué d'indignation, venait de ce qu'on nous prenait pour des échappés de rhétorique, pour des calicots, peut-être !... Des calicots !... A cette pensée, un frisson d'horreur nous secoua ; en un déchaînement de blasphèmes et d'imprécations étouffés s'épanchèrent nos sombres rancunes. Nous ne pouvions garder ce soufflet ! C'était Ponchon, l'infâme Ponchon, qui avait suggéré au poète des Gueux la pensée de nous humilier aussi cruellement, et, pénétré de cette évidence, je vouai du fond de mon cœur à l'exécration des humains l'être exquis et bon entre tous dont je m'honore d'être aujourd'hui l'ami et pour lequel je professe une admiration si grande. Enfin nous nous apaisâmes ; un second courrier rédigé séance tenante remit toutes' choses au point, contenant le sonnet ci-dessous « que les CALICOTS priaient M. Vincent Béléni de vouloir bien transmettre à M. Jean Richepin avec l'expression de leurs meilleurs sentiments ». Je le donne pour ce qu'il vaut et m'est avis qu'il ne vaut pas cher. Le voici :</p>
+          <quote rend="quotation" style="txt_Citation">Les modernes Pommes-de-pin</quote>
+          <quote rend="quotation" style="txt_Citation">Refusent à ma pénurie,</quote>
+          <quote rend="quotation" style="txt_Citation">Pour y tramer ma rêverie,</quote>
+          <quote rend="quotation" style="txt_Citation">Leurs longues tables de sapin.</quote>
+          <quote rend="quotation" style="txt_Citation">Et bien souvent, à court de pain,</quote>
+          <quote rend="quotation" style="txt_Citation">Comme Tragal, de Vacquerie,</quote>
+          <quote rend="quotation" style="txt_Citation">Je berce, hélas ! ma faim qui crie,</quote>
+          <quote rend="quotation" style="txt_Citation">Avec tes vers, ô Richepîi !</quote>
+          <quote rend="quotation" style="txt_Citation">Que veux-tu? dans le grand partage</quote>
+          <quote rend="quotation" style="txt_Citation">J'ai reçu, moi, pour tout potage,</quote>
+          <quote rend="quotation" style="txt_Citation">Le ciel nuageux de Paris,</quote>
+          <quote rend="quotation" style="txt_Citation">Les espoirs fous dont je me leurre,</quote>
+          <quote rend="quotation" style="txt_Citation">les mélodrames où je pleure,</quote>
+          <quote rend="quotation" style="txt_Citation">Et la misère, — dont je ris.</quote>
+          <p style="txt_Normal">Richepin lut ces vers, les serra, et nous remercia de loin, d'un sourire. Un instant plus tard il partait ; nous-mêmes, malades d'émotion, nous regagnions nos petits chez-nous par les rues étroites et désertes du quartier Latin, baigné de lune, et toute la nuit je fis des rêves imbéciles d'archanges barbus, vêtus d'ulsters, et de chérubins que coiffaient des melons de feutre aux ailes troussées. Ah ! nous ne revivrons jamais ces années-là !</p>
+          <p style="txt_Normal">GEORGES COURTELINE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

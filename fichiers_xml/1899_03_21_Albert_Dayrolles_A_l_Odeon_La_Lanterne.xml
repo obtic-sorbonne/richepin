@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1899</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1899-03-21</term>
+        <term type="title">A l’Odéon</term>
+        <term type="author">Albert Dayrolles</term>
+        <term type="publisher">La Lanterne</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Albert Dayrolles<hi style="typo_Italique" rend="italic">, </hi>« A l’Odéon », <hi style="typo_Italique" rend="italic">La Lanterne</hi>, 21 mars 1899, p. 1.</head>
+          <p style="txt_Normal">Cette semaine, l'Odéon va donner la première représentation d'une œuvre nouvelle de Jean Richepin intitulée <hi style="typo_Italique" rend="italic">les Truands</hi>. On se rappelle le très grand succès obtenu récemment à ce même théâtre par <hi style="typo_Italique" rend="italic">le Chemineau.</hi></p>
+          <p style="txt_Normal">L'existence libre et vagabonde que menèrent jadis les truands n'est pas sans analogie avec celle des chemineaux. Or, puisque Richepin a si bien saisi et exprimé la nature particulière du chemineau, tout porte à croire qu'il a su évoquer avec une égale intensité les mœurs et les caractères spéciaux des truands.</p>
+          <p style="txt_Normal">Aussi étais-je très curieux de ce nouvel ouvrage, dont ceux qui avaient été à même de le connaître me disaient le plus grand bien.</p>
+          <p style="txt_Normal">Le hasard me favorisa.</p>
+          <p style="txt_Normal">Comme je bouquinais hier sous les galeries de l'Odéon, j'aperçus l'originale silhouette de Richepin se découpant sous le ciel clair : je voyais sa belle tête bronzée de rajah, si fièrement posée sur ses puissantes épaules, souriant à un jeune homme de tournure très originale, qui marchait à ses côtés. Je m'avançai et exprimai à Richepin mon vif désir de connaître sa pièce.</p>
+          <p style="txt_Normal">— Qu'à cela ne tienne ! me répondit-il, entrez avec moi. Vous assisterez à la répétition qui va commencer dans un quart d'heure. Cependant, ajouta-t-il avec un gentil sourire, pas d'indiscrétion.</p>
+          <p style="txt_Normal">Je promis, et, m'empressant de le suivre, je pénétrai sur la scène.</p>
+          <p style="txt_Normal">** *</p>
+          <p style="txt_Normal">Le jeune homme à figure si originale qui accompagnait Richepin était son fils Tiarko. Je ne tardai pas à me convaincre qu'il était très connu et très aimé de tout le personnel de l'Odéon.</p>
+          <p style="txt_Normal">Mme Tessandier l'accueillit avec beaucoup de cordialité, et Décori — qui personnifie le chef des truands comme il incarnait le Chemineau, — le souleva de terre de ses bras robustes et, l'asseyant sur ses épaules, traversa triomphalement la scène.</p>
+          <p style="txt_Normal">Je descendis dans la salle, où je rencontrai aux fauteuils d'orchestre M. Adrien Bernheim, l'aimable commissaire près des théâtres subventionnés, M. Fasquelle, l'éditeur de Richepin et de Zola, M. Félix Décori, l'avocat bien connu, frère du créateur du <hi style="typo_Italique" rend="italic">Chemineau</hi>, Albert Lambert, l'excellent acteur, de si bon conseil pour les débutants, M. Fonville, le secrétaire général du théâtre, et le peintre Stevens.</p>
+          <p style="txt_Normal">Paul Ginisty, en vigilant directeur, arpente la scène, surveille les derniers préparatifs, donne ses instructions au régisseur qui frappe les trois coups d'usage.</p>
+          <p style="txt_Normal">On commence.</p>
+          <p style="txt_Normal">Le décor représente l'intérieur d'une école de théologie au quinzième siècle. Voûtes en ogives. Les escholiers sont assis sur des bottes de paille. Le professeur — représenté par M. Cornaglia — est en chaire. Il prononce un discours en latin, et interpelle dans cette langue les élèves inattentifs ou indociles. On sait que Richepin, en sa qualité d'ancien élève de l'école normale est excellent latiniste.</p>
+          <p style="txt_Normal">L'effet de ce début est très original.</p>
+          <p style="txt_Normal">Mais, voici les Truands ayant à leur tête leur chef, Robin Costeau, c'est-à-dire Décori.</p>
+          <p style="txt_Normal">Aussitôt la figure de Richepin s'anime. Il voit se dérouler devant lui la foule de ces êtres aux idées libres et indépendantes avec lesquels il éprouve comme une sorte d'affinité de nature. Il se remue sur son fauteuil, et bientôt, trouvant qu'un mouvement manque d'agitation, qu'il n'y a pas assez de tumulte, il se lève, interpelle les figurants et, ne pouvant tenir en place, se précipite sur la scène où il se démène avec une vivacité toute juvénile.</p>
+          <p style="txt_Normal">Vêtu d'un « complet » gris, en veston, Richepin passe et repasse dans cette foule aux costumes pittoresques, et rien n'est curieux comme le contraste offert par cet habillement tout moderne au milieu des draperies, des manteaux, des loques de couleurs rutilantes portés par les truands.</p>
+          <p style="txt_Normal">** *</p>
+          <p style="txt_Normal">L'acte terminé, tout le monde jacasse, chacun donne son avis, Richepin entreprend un des machinistes.</p>
+          <p style="txt_Normal">— Il faut me changer ces escabeaux, ils sont trop légers, ils gênent les acteurs.</p>
+          <p style="txt_Normal">N'oublions pas que Richepin a joué lui-même son beau drame de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> à la Porte Saint-Martin avec Sarah Bernhardt, et que rien ne lui échappe de ce qui a trait à la mise en scène.</p>
+          <p style="txt_Normal">Pendant ce temps, M. Ginisty cause avec le décorateur M. Chaperon, et fait venir celui qui est chargé de veiller à l'éclairage, afin de mettre la lumière en parfaite harmonie avec les diverses péripéties de l'action.</p>
+          <p style="txt_Normal">On se croirait dans une usine où chacun serait en proie à un travail fiévreux.</p>
+          <p style="txt_Normal">J'entends des éclats de voix derrière moi.</p>
+          <p style="txt_Normal">C'est Richepin qui discute avec Mlle Cora Laparcerie au sujet des divers ornements de sa toilette : « Vos bas sont trop clairs, votre écharpe aussi. » Puis, en poète pour qui les moindres gestes impliquent une intention : « Rappelez-vous que cette écharpe est, en votre qualité de danseuse, votre instrument de travail. Jouez avec elle quand vous parlez ; qu'elle s'allie en quelque sorte à toutes vos préoccupations. » Je remarque que Mlle Cora Laparcerie suit d'un œil très intelligent chacune des observations de Richepin.</p>
+          <p style="txt_Normal">* * *</p>
+          <p style="txt_Normal">« En scène pour le deux » crie le régisseur. La toile se baisse, je descends dans la salle où je trouve le photographe Boyer qui dispose ses appareils. Tout à l'heure on va prendre des vues d'ensemble des principales situations du drame.</p>
+          <p style="txt_Normal">Richepin regagne son fauteuil. Il est à peine assis que je vois arriver notre confrère du Gaulois. M. Ange Galdemar, qui vient demander une interview. Notre confrère, après quelques mots au sujet du rendez-vous à fixer, s'éclipse.</p>
+          <p style="txt_Normal">Mais voici que de nouveau quelqu'un se dirige vers Richepin, un rouleau à la main.</p>
+          <p style="txt_Normal">On apporte les épreuves de la partie musicale qui a été notée par le jeune Tiarko. Je m'informe et sollicite de Richepin quelques indications au sujet de cette partie musicale.</p>
+          <p style="txt_Normal">J'apprends qu'elle a été dictée au café par Richepin a son fils, qui est en ce moment à l'Ecole Niédermeyer, où il parfait son instruction musicale.</p>
+          <p style="txt_Normal">— Allons, Tiarko ! s'écrie Richepin, corrige-moi ces épreuves.</p>
+          <p style="txt_Normal">Le jeune Tiarko saisit le rouleau, le déploie sur ses genoux et se met en demeure de vérifier l'exactitude de la notation.</p>
+          <p style="txt_Normal">Mes yeux se retournent ensuite vers la scène et j'aperçois Mme Tessandier qui frotte avec énergie sa robe sur la table.</p>
+          <p style="txt_Normal">Elle regarde alors avec satisfaction cette robe maculée de taches noires : « Qu'elle consciencieuse artiste ! me dit Richepin.</p>
+          <p style="txt_Normal">Elle culotte sa robe de façon à avoir l'air d'une vraie truande. »</p>
+          <p style="txt_Normal">De nouveau le cri « en scène, en scène » retentit à mes oreilles. Je crains d'être indiscret, je serre cordialement la main de Richepin et je m'esquive.</p>
+          <p style="txt_Normal">Albert Dayrolles.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

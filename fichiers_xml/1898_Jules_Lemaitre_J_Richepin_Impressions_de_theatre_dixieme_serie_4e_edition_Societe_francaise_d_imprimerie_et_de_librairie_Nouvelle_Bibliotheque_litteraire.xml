@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1898</term>
+          <term type="title">J. Richepin</term>
+          <term type="author">Jules Lemaître</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Impressions de théâtre : dixième série, 4e édition, Société française d’imprimerie et de librairie, « Nouvelle Bibliothèque littéraire »</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Jules Lemaître, « J. Richepin », <hi style="typo_Italique" rend="italic">Impressions de théâtre : dixième série, 4e édition</hi>, Société française d’imprimerie et de librairie, « Nouvelle Bibliothèque littéraire », 1898, p. 113-123.</head>
+          <p style="txt_Normal">À l’Odéon : Le Chemineau, drame en cinq actes, en vers, de M. Jean Richepin. — À la Renaissance : La Carrière, comédie en quatre actes et cinq tableaux, de M. Abel Hermant. — Aux « Escholiers » : Le Plaisir de rompre, un acte, de M. Jules Renard. — Lucien Biart.</p>
+          <p style="txt_Normal">Plus il avance dans son œuvre, plus M. Jean Richepin nous apparaît comme une nature merveilleusement simple, robuste et saine, et en même temps comme un exemplaire accompli de culture latine, comme un poète essentiellement « classique » et comme un traditionnaliste irréprochable : ce qui le rend presque unique dans la littérature de nos jours.</p>
+          <p style="txt_Normal">Rien de plus normal ni de plus harmonieux que le développement de cet esprit ; rien de plus conforme ni de plus exactement correspondant aux modifications qu’apporte dans un homme bien sain la succession des années ; et par conséquent rien de plus « décent », au sens latin, que la vie littéraire de ce latiniste.</p>
+          <p style="txt_Normal">À vingt ans, ivre de sa force, il est bohème, insurgé, compagnon et poète des « gueux. » En quoi, déjà, il obéissait à une tradition. Car il se trouve que quelques-uns des pères de notre littérature ont {114} été, au <hi style="typo_SC" rend="small-caps">xv</hi>
+						<hi style="typo_Exposant" rend="sup">e</hi> siècle, au <hi style="typo_SC" rend="small-caps">xvi</hi>
+						<hi style="typo_Exposant" rend="sup">e</hi> et au <hi style="typo_SC" rend="small-caps">xvii</hi>
+						<hi style="typo_Exposant" rend="sup">e</hi> encore, des bohèmes notoires. Bohème, Villon ; bohèmes, Rabelais et Régnier ; bohèmes, Théophile, Cyrano de Bergerac, Saint-Amand, et presque tous les poètes du temps de Louis XIII. M. Jean Richepin, à vingt ans, continue chez nous la littérature et la vie de ces réfractaires qui furent, comme lui, des forts en thème et crachaient aisément du latin.</p>
+          <p style="txt_Normal">Puis, il écrit les <hi style="typo_Italique" rend="italic">Caresses</hi>, poèmes de sensualité toute nue, sans hypocrisie, mais aussi sans perversité ; où, par-delà nos poètes romantiques, et par-dessus les délicatesses, mièvreries et mélancolies que le sentiment chrétien a mêlées chez nous aux choses de l’amour, il renoue avec les érotiques latins qu’il simplifie encore, et écrit le <hi style="typo_Italique" rend="italic">Cantique des cantiques</hi> d’un étalon lettré.</p>
+          <p style="txt_Normal">C’est alors que la chaleur de son sang, l’insolence qui lui vient de son athlétique jeunesse, le pousse à écrire les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Livre décidément retardataire ; non point même positiviste ou darwinien, mais athée avec une étonnante simplicité, et qui, si l’on met à part quelques réminiscences du poète latin Lucrèce, procède simplement du « libertinage » traditionnel des « esprits forts » de l’ancien régime, d’Assoucy ou des Barreaux, et reproduit, dans un autre style, l’impiété sans nuances des Helvétius et autres Naigeons. En sorte que l’anachronisme foncier de ce livre risquerait de nous glacer quelque peu, s’il n’était, bien plutôt que la manifestation {115} d’une pensée, l’éruption d’un tempérament et l’explosion d’une rhétorique. Ce qui est intéressant ici, c’est le poète lui-même ; c’est son geste d’hercule tendant le caleçon à Dieu et à tous les dieux, son altitude de dompteur et de sagittaire, son allégresse de bon peintre et de bon versificateur à entrelacer, par groupes et par grappes antithétiques et pittoresques, les dieux et les déesses de toutes les religions, et à poursuivre leur dégringolade éperdue d’un claquement de strophes à triples rimes. Ce n’est pas la méditation d’un philosophe, oh ! non, mais l’ivresse de Salmonée qui, pour défier Jupiter, pousse ses chevaux et son char sur un pont d’airain retentissant et s’enchante de son propre tintamarre.</p>
+          <p style="txt_Normal">Et bientôt voici le poème de la <hi style="typo_Italique" rend="italic">Mer</hi>, premier annonciateur de sagesse. Car, sans doute, la mer est encore une « gueuse » dont le poète nous décrit symboliquement les faits et gestes dans un langage qui n’a rien de timide ; et les marins sont encore des « gueux », les gueux de la mer ; mais déjà M. Richepin leur pardonne sans difficulté d’être d’âme plus chrétienne que « les gueux de Paris. » Sa fraternelle sympathie pour ces hommes capables de « sacrifice » implique un état de pensée déjà supérieur au matérialisme, tout de même un peu court, des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> ; et nous voyons bien qu’il a déjà consenti, dans son cœur, à écrire le <hi style="typo_Italique" rend="italic">Flibustier</hi>.</p>
+          <p style="txt_Normal">Rien ne s’y opposait : nulle part assurément, ni dans ses <hi style="typo_Italique" rend="italic">Caresses</hi>, ni même dans ses ingénus {116} <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, il n’avait commis le « péché de malice. » Il y a, et sans doute il y eut toujours en lui, sous l’insurgé, un bourgeois excellent, et un Arya sous le Touranien. Ses livres lyriques sont l’œuvre du Touranien, et ses drames ont été écrits par l’Arya ; et c’est très bien ainsi. Outre que le théâtre incline les plus fiers aux concessions, il est naturel de bouillonner à vingt ans et de s’apaiser passé la quarantaine.</p>
+          <p style="txt_Normal">Et c’est pourquoi, l’esprit du poète s’élargissant à mesure qu’il vivait et qu’il se reconnaissait des devoirs, son dernier volume de vers, qui devait s’appeler le <hi style="typo_Italique" rend="italic">Paradis de l’Athée</hi>, a pu paraître sous ce titre plus hospitalier : <hi style="typo_Italique" rend="italic">Mes Paradis</hi>. Ce livre, auquel on a peu rendu justice, me plaît infiniment par une sincérité qui ne craint pas de se contredire, estimant sans doute que nos prétendues contradictions ne sont que des états d’âme successifs, et que notre âme est d’autant plus riche, plus largement humaine, que ces états sont plus divers. Dans la première pièce du livre, l’homme aux yeux de cuivre et au torse d’écuyer, qui a si doctement rugi les Blasphèmes, nous confesse bravement qu’il sent quelque chose de nouveau lui gonfler le cœur, regret, désir, peut-être espoir…</p>
+          <quote rend="quotation" style="txt_Citation">Ceux que j’ai pu blesser naguère en blasphémant,</quote>
+          <quote rend="quotation" style="txt_Citation">Je leur demande ici pardon très humblement.</quote>
+          <quote rend="quotation" style="txt_Citation">Et peut-être en secret que je leur porte envie.</quote>
+          <p style="txt_Normal">Et nous voyons alors lutter l’un contre l’autre, ou, {117} plus justement, nous entendons chanter l’un après l’autre les deux Richepin, le Touranien et l’Arya, le roi des Romanichels et le père de famille, le matérialiste et l’idéaliste, le cynique et le tendre, l’impie et l’aspirant à la foi, le révolutionnaire et, mon Dieu ! le conservateur. Et, finalement, c’est bien l’Arya qui l’emporte, puisque le poète, sans proscrire le paradis de Mahomet ni celui de Rabelais, s’attarde au paradis de la famille, aux joies du foyer, aux veillées sous la lampe et aux gentillesses des enfants qui tettent, dans des pièces aussi « intimes » et aussi touchantes que le permettent la précision dure et un peu martelée de son expression, et tantôt la brutalité, tantôt la curiosité presque fatigante de son vocabulaire. Sans compter que le recueil se termine par un appel évangélique à la fraternité, une exhortation au sacrifice et au don de soi, et par une vision idyllique de l’âge d’or et de la terrestre cité de Dieu, ou, si vous voulez, du paradis de Pierre Leroux et de George Sand.</p>
+          <p style="txt_Normal">Pourquoi non ? Une des idées philosophiques que ce poète, — qui n’est point particulièrement un philosophe, et qui a bien raison, — paraît le mieux sentir et qu’il a le plus fortement exprimées, c’est que notre âme est le produit d’un long passé, et qu’ainsi nous portons en nous une quantité de « moi. » Rappelez-vous, dans les Blasphèmes, la Chanson du Sang, et lisez dans Mes Paradis la pièce qui commence ainsi :</p>
+          <p style="txt_Normal">{118}</p>
+          <quote rend="quotation" style="txt_Citation">Ah ! ce n’est pas deux moi qui sont en moi ! c’est dix,</quote>
+          <quote rend="quotation" style="txt_Citation">Cent, mille, des milliers !</quote>
+          <p style="txt_Normal">Dès lors, quoi d’étonnant que, après le cavalier tartare ou le compère de Villon, M. Richepin ait laissé chanter en lui, pour changer un peu, le poète idyllique et sentimental (<hi style="typo_Italique" rend="italic">le Flibustier</hi>) et presque l’« homme sensible » du siècle dernier (<hi style="typo_Italique" rend="italic">Vers la joie</hi>) ou le bon poète tragique épris d’héroïsme (<hi style="typo_Italique" rend="italic">Par le glaive</hi>) ? Au surplus, les bons sentiments ne peuvent-ils fournir autant d’alexandrins que les autres ? Ne peuvent-ils suggérer autant de tropes, de métaphores, de comparaisons et de rimes opulentes ? Tout revient à dire, en somme, que M. Jean Richepin est un admirable discoureur de lieux communs ; et par là encore il m’apparaît classique.</p>
+          <p style="txt_Normal">Oui, plus j’y songe, et plus je le tiens pour un homme de tradition. À une époque d’inquiétude morale, et de frisson mystique ou néo-chrétien, et d’ibsénisme et de septentriomanie, M. Richepin restait obstinément et étroitement un homme de chez nous ; il s’en tenait, selon les heures, soit au matérialisme imperturbable des bons athées simplistes du <hi style="typo_SC" rend="small-caps">xviii</hi>
+						<hi style="typo_Exposant" rend="sup">e</hi> siècle, soit au naturisme de Diderot ou à l’idéalisme du vieux Corneille. Et, pareillement, tandis que des jeunes gens cherchaient à détendre les règles de notre prosodie et glissaient au vers invertébré, il s’enfermait jalousement dans la versification héritée, il en resserrait encore sur lui les {119} entraves, comme à plaisir et par défi ; il restait, presque seul, fidèle aux petits poèmes « à forme fixe » ; et il en venait, dans <hi style="typo_Italique" rend="italic">Mes Paradis</hi>, à exprimer les angoisses de son âme double en une série de sonnets, de piécettes en tierces rimes, et de ballades, qui à la fois s’opposent deux par deux et alternent régulièrement, et qui présentent une richesse de rimes à laquelle M. Mendès atteint à peine, et que M. Bergerat ne dépasse qu’en rimant en calembours : ce qui fait tout de même bien des symétries combinées !</p>
+          <p style="txt_Normal">M. Jean Richepin est, je crois bien, le plus latin de nos poètes français. Nul n’est plus nourri du lait fort de la Louve. Il a, du latin, la ferme syntaxe, la précision un peu dure, la couleur en rehauts, la sonorité pleine et rude ; jamais de vague ni de demi-teintes. Il a lui-même, dernièrement, avoué ses origines et ses prédilections dans une suite de savoureuses <hi style="typo_Italique" rend="italic">Latineries</hi> où il imitait à miracle ce que la pensée latine a de plus latin : les facéties fescennines, l’invective juvénalienne ou les cyniques jovialités d’un Martial.</p>
+          <p style="txt_Normal">Mais, pour l’avoir tout entier, il faut, après ses « latineries », lire ses chansons et ses contes en forme de complaintes. Car, presque au même degré que la veine classique, ce surprenant mandarin a la veine populaire. Les chansons de la <hi style="typo_Italique" rend="italic">Chanson des gueux et les Matelotes</hi> de la <hi style="typo_Italique" rend="italic">Mer</hi> sont aussi franches et aussi belles, et semblent aussi spontanées que si {120} elles n’étaient pas l’œuvre d’un lettré et qu’elles eussent jailli, tout assonancées, de l’imagination d’un ménétrier ambulant ou d’un mathurin qui aurait le don de la rêverie et du rythme.</p>
+          <p style="txt_Normal">En résumé, ce poète si savant et, pourtant, d’âme peu compliquée ; ce grand humaniste qui est « peuple », cet insurgé qui est un Français de la vieille France ; ce superbe Gallo-Romain ; ce poète d’une rhétorique puissante et claire et de sentiments simples, a précisément ce qu’il faut pour agir sur la foule tout en restant très cher aux lettrés ; et la réussite du Chemineau en est un nouveau témoignage.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Le Chemineau</hi> est un drame rustique, tout plein de « conventions », oui, mais de conventions antiques, vénérables, et qui répondent, chez la plupart des spectateurs, à des illusions héréditaires et charmantes. Les paysans ne se laisseraient peut-être pas prendre au chemineau de M. Richepin, car ils savent par expérience ou ils croient par préjugé qu’un rôdeur des grandes routes est, le plus souvent, un assez mauvais drôle ou un très pauvre diable.</p>
+          <p style="txt_Normal">Or il ne semble pas que ce chemineau-ci ait jamais sérieusement souffert ni de la faim, ni du froid, ni des mauvais gîtes ; et, d’autre part, il est bon, il est intelligent, il sait tous les métiers, il compose des chansons ; et il n’est même pas paresseux et, quand il lui plaît, il lasse les plus durs à la besogne. Mais, si j’appréhende sur ce point la défiance des paysans, {121} quel citadin de petite, vie ou même quel honnête bourgeois résistera au rêve de liberté et de « poésie », superficielle et accessible, évoqué par ce couplet :</p>
+          <quote rend="quotation" style="txt_Citation">… Dis-leur que des pays, ce gueux, il en a cent,</quote>
+          <quote rend="quotation" style="txt_Citation">Mille, tandis que nous, on n’en a qu’un, le nôtre ;</quote>
+          <quote rend="quotation" style="txt_Citation">Dis-leur que son pays, c’est ici, là, l’un, l’autre,</quote>
+          <quote rend="quotation" style="txt_Citation">Partout où chaque jour il arrive en voisin ;</quote>
+          <quote rend="quotation" style="txt_Citation">C’est celui de la pomme et celui du raisin ;</quote>
+          <quote rend="quotation" style="txt_Citation">C’est la haute montagne et c’est la plaine basse ;</quote>
+          <quote rend="quotation" style="txt_Citation">Tous ceux dont il apprend les airs quand il y passe ;</quote>
+          <quote rend="quotation" style="txt_Citation">Dis-leur que son pays, c’est le pays entier,</quote>
+          <quote rend="quotation" style="txt_Citation">Le grand pays, dont la grand’route est le sentier :</quote>
+          <quote rend="quotation" style="txt_Citation">Et dis-leur que ce gueux est riche : le vrai riche,</quote>
+          <quote rend="quotation" style="txt_Citation">Possédant ce qui n’est à personne : la friche Déserte, les étangs endormis, les halliers</quote>
+          <quote rend="quotation" style="txt_Citation">Où lui parlent tout bas des esprits familiers ;</quote>
+          <quote rend="quotation" style="txt_Citation">La lande au sol de miel, la ravine sauvage,</quote>
+          <quote rend="quotation" style="txt_Citation">Et les chansons du vent dans les joncs du rivage,</quote>
+          <quote rend="quotation" style="txt_Citation">Et le soleil, et l’ombre, et les fleurs, et les eaux,</quote>
+          <quote rend="quotation" style="txt_Citation">Et toutes les forêts avec tous leurs oiseaux !</quote>
+          <p style="txt_Normal">Un individu aussi « poétique » que ce chemineau peut faire ce qu’il lui plaît. Le public ne songe point à lui en vouloir quand, à la fin du prologue, ressaisi par la nostalgie de la grand’route, il repart, en laissant dans l’embarras la pauvre Toinette. Et lorsque, vingt ans après, il repasse par le même village, comme on sent bien, en lui, le sauveur attendu ! Toinet, le fils de Toinette et du chemineau, veut mourir parce qu’il aime sans espérance la fille de maître Pierre, un riche fermier. Le chemineau {122} console le pauvre garçon ; et comme il est un peu sorcier et « jeteux de sorts », il fait si bien qu’il épouvante maître Pierre et l’amène ainsi à donner sa fille à Toinet. (La scène est, je crois, la meilleure de l’ouvrage, et la plus colorée.) Après quoi, il reprend son sac ; et en route ! et tant pis pour ceux qui l’aiment ! Il faut bien qu’il chemine, puisqu’il est le chemineau.</p>
+          <p style="txt_Normal">Ce chemineau est excellent. Sa facilité à s’en aller ne le rend point haïssable, parce que l’on comprend que c’est sa libre vie qui lui a fait un si bon cœur. Et les autres, les sédentaires, sont aussi de bien braves gens. Qu’elle est bonne, cette fine Toinette, si indulgente au poète qui l’a séduite et quittée ! Et qu’il est bon, ce François qui, après le départ du poète, a épousé la pauvre fille ! De ce que Toinet, le « gars malade d’amour », et Aline, son amoureuse, ne sont pas très originaux, il ne s’ensuit pas qu’ils ne soient point louchants. La cabaretière Catherine a le cœur sur la main ; Thomas et Martin n’ont pas pour un sou de méchanceté ; et si maître Pierre, le fermier avaricieux, aime un peu trop l’argent, il aime encore mieux sa fille.</p>
+          <p style="txt_Normal">Qu’est-ce à dire ? Le chemineau ressemble aux bohèmes rustiques de George Sand ; il contient, seulement un peu moins de vérité. Les autres sont beaucoup plus proches des laboureurs de <hi style="typo_Italique" rend="italic">la Mare au Diable</hi> ou de la <hi style="typo_Italique" rend="italic">Petite Fadette</hi> que des rustres tragiques de M. Émile Zola ou des paysans exacts de {123} M. Jules Renard. En d’autres termes, le chemineau est une figure de romance, et les autres sont des personnages d’opéra-comique. C’est à merveille. Je ne me dissimule point que cela pouvait être banal. Mais la force, ici, et j’ajoute la sincérité, sauvent tout. Le banal, entre les mains d’un poète, grandit et devient l’« universel » ; et M. Jean Richepin est poète. Son dernier drame est un opéra-comique éminent, en très beaux vers, en vers d’un curieux travail, où des vocables de terroir varient industrieusement la trame du plus « littéraire » des styles ; une œuvre d’un caractère tout ensemble classique et populaire. Le Chemineau est, au bout du compte, une très large et assez dramatique variation sur le thème des Bohémiens de Béranger ; et de là son succès éclatant.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1898</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1898-04-23</term>
+        <term type="title">Théâtres – Comédie-Française : La Martyre, drame en 5 actes et en vers de M. Jean Richepin</term>
+        <term type="author">Hippolyte Lemaire</term>
+        <term type="publisher">Le Monde illustré</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Hippolyte Lemaire, « Théâtres – Comédie-Française : <hi style="typo_Italique" rend="italic">La Martyre</hi>, drame en 5 actes et en vers de M. Jean Richepin », <hi style="typo_Italique" rend="italic">Le Monde illustré</hi>, 23 avril 1898, p. 337.</head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">La Comédie-Française nous a donné la première représentation de <hi style="typo_Italique" rend="italic">La Martyre</hi>, drame en cinq actes et en vers de M. Jean Richepin. Il convient de louer d’abord le soin et le goût très artistique qui ont présidé à la mise en scène de cet important ouvrage. Chacun de ces actes nous montre un tableau très intéressant de la vie romaine vers la fin du premier siècle et la distribution réunit les noms des principaux artistes de la maison. Le spectacle, par son relief pittoresque, par l’harmonieux effet des décors et des costumes, autant que par le mérite très réel et très soutenu de l’interprétation, est d’une belle impression d’art et fait réellement honneur à la Comédie-Française. On peut même dire que ce sont des représentations comme celle-là qui justifient l’institution de la Comédie, critiquable à tant de points de vue, car elles font bien comprendre que nulle part ailleurs on ne pourrait atteindre à un ensemble aussi complet, aussi fondu, dans une manifestation d’art dramatique. </p>
+          <p style="txt_Normal">Quant au drame lui-même, je dois confesser que je n’ai point su démêler d’abord ce que je crois être les véritables intentions de l’auteur. Non que sa pièce manque de clarté ! Elle est au contraire d’une simplicité lumineuse et c’est sans doute pourquoi la composition générale en apparaît naïve au point de sembler digne à peine de quelque « apprenti rhétoricien » plutôt que d’un poète amoureux de l’original, souvent jusqu’à l’étrange. Mais ce n’est là qu’une apparence. </p>
+          <p style="txt_Normal">Si le scénario de <hi style="typo_Italique" rend="italic">La Martyre</hi>, envisagé dans ses grandes lignes, nous laisse je ne sais quelle impression de banalité, de déjà vu, je crois que c’est parce que nous n’apercevons pas nettement l’idée générale qui relie toutes les parties de ce scénario et qui donne à chacune d’elles une signification spéciale à la fois plus élargie et plus particulière. Et cette idée, très grande et très simple aussi, c’est que l’unique force qui donne l’impulsion à toute l’activité humaine, c’est la force d’amour. </p>
+          <p style="txt_Normal">A ce moment même où le monde antique va crouler pour faire place à un monde nouveau, le poète a voulu montrer que la seule loi immuable qui règle la destinée de l’homme, la seule qui décide de son heur et de son malheur, de ses joies et de ses peines, de sa vie et de sa mort, c’est la grande, l’univque, l’éternelle loi d’amour. </p>
+          <p style="txt_Normal">Si l’on examine l’œuvre de M. Jean Richepin en se plaçant à ce point de vue, comme je l’ai fait après réflexion, on y découvre une ordonnance très harmonique, une unité supérieure qui en relève singulièrement la valeur. Pourquoi cette ordonnance et cette unité n’apparaissent-elles pas d’abord ? C’est sans doute la faute de l’auteur qui n’a pas su les dégager avec assez de relief. Elles sont pourtant dans l’ouvrage puisqu’on finit par les y découvrir. Mais le poète, après l’austère labeur de la conception première, s’est tellement amusé, dans sa virtuosité, aux détails de l’exécution, qu’il a masqué sous l’accumulation des brillantes fioritures la solide charpente initiale de l’édifice et qu’on n’aperçoit plus dans l’ensemble que le dessin conventionnel de son ornementation. </p>
+          <p style="txt_Normal">M. Richepin est donc en quelque sorte sa propre victime ou plutôt la victime de son extraordinaire habileté d’arrangeur de mots, d’inventeur d’images et de jongleur de rimes. On est tenté de dire de lui ce que Longin a dit d’Euripide : « qu’il est plus heureux dans l’arrangement de ses paroles que dans le sens de ses pensées ». Cherchons donc le sens de ses pensées. </p>
+          <p style="txt_Normal">La riche patricienne Flammeola s’ennuie, et s’ennuie jusqu’à vouloir mourir, de n’avoir rien à désirer au monde, c’est-à-dire de ne pas aimer. Son père adoptif, le philosophe Zythophanès, ne souffre que de l’ennui de Flammeola.</p>
+          <p style="txt_Normal">Si Flammeola était heureuse, il serait heureux, d’abord parce que c’est un sage qui porte le bonheur en lui et puis parce qu’il aime Flammeola ; c’est sa dernière flamme d’amour qui brûle dans son vieux cœur de philosphe. Son amour très épuré, presque idéal est désintéressé et généreux. Il sait bien ce qui manque à Flammeola et il cherche de tous ses efforts à lui procurer un objet d’amour quel qu’il soit, un être qu’elle puisse aimer. Sur ses ordres le vendeur de monstres, Sphoragamas, vient exhiber ses pièces les plus rares.</p>
+          <p style="txt_Normal">Flammeola achète une vierge scythe, délicieusement blonde et blanche, Thomrys, et une magnifique brute, le gladiateur Latro, qui a doubles muscles et double glaive. Mais ce qui l’a le plus intéressé, c’est l’exhibition de deux chrétiens, le doux Johannès et le farouche Arnus que Shporagamas lui a aussi amenés comme des bêtes curieuses. Elle est vite pénétrée par l’éloquence de Johannès qui chante d’une voix passionnée les délices de l’amour divin et l’infinie bonté de Christ mort sur la croix pour le salut des hommes. Zythophanès suit avec ravissement le progrès de son enthousiasme. Elle va aimer cet apôtre, elle est sauvée !</p>
+          <p style="txt_Normal">D’autre part, Latro, le gladiateur, sorte de bête fauve humaine, fils d’une louve et d’un bandit, a voulu être vendu à Flammeola parce qu’il l’aime depuis qu’il l’a aperçue un jour où une troupe de brigands dont il faisait partie avait attaqué sa litière. Il la suite comme un dogue fidèle dont les deux glaives sont des crocs terribles et son être tumultueux frémit de passion et de haine contre Johannès. </p>
+          <p style="txt_Normal">Enfin Thomrys, la blonde vierge scythe, s’est violemment éprise du gladiateur qu’elle ne quitte non plus que son ombre. Son amour à elle est concentré et son visage reste impassible, mais au-dedans d’elle la fureur amoureuse n’en est que plus violente et exalte ses instincts de perfidie et de ruse. Dédaignée par Latro, elle déteste sa maîtresse Flammeola d’un de ses glaives pour lui ravir le ciel chrétien avant le baptême et se transperce lui-même de son second glaive. Cependant l’agonisante Flammeola a la force de se traîner jusqu’au crucifié qui l’attire à lui et la baptise avec « l’eau rouge de son sang ». Ce dernier tableau est d’une {338} impression tragique un peu pénible, mais non sans grandeur.</p>
+          <p style="txt_Normal">Il me faudrait plus de place qu’il ne m’en reste pour entrer dans le détail des beautés poétiqques de cette action dont je n’ai pu retracer que l’essentiel. Il m’en faudrait plus encore pour vous énumérer tous les mérites de l’interprétation : la grâce amoureuse, si païenne et si moderne pourtant, c’est-à-dire si vivante d’une vraie émotion, de Mlle Bartet (Flammeola), l’onction évangélique, la belle éloquence, et la rayonnante bonté de M. Mounet-Sully (Johannès) ; la superbe et terrifiante plastique de M. Paul Mounet dans le personnage de la magnifique brute Latro, qui est peut-être le mieux dessiné et le plus vivant de tous : l’austérité redoutable de M. Worms dans le rôle du sombre Arnus, précurseur évident des terribles moines tortionnaires du moyen âge ; la beauté perverse et la perfidie cruelle de la Thormys que représente Mlle Moreno ; la philosophie sereine et profondément humaine de M. Leloir (Zythophanès). Presque tous les interprètes mériteraient d’être cités avec éloge. </p>
+          <p style="txt_Normal">Hippolythe Lemaire.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
