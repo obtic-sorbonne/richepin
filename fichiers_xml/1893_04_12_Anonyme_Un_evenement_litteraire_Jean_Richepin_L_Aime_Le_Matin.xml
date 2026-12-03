@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1893</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1893-04-12</term>
+        <term type="title">Un événement littéraire – Jean Richepin, L’Aimé</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Matin</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Un événement littéraire – Jean Richepin,<hi style="typo_Italique" rend="italic"> L’Aimé</hi> »<hi style="typo_Italique" rend="italic">, Le Matin</hi>, 12 avril 1893, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews</p>
+          <p style="txt_Normal">Jean Richepin vient de publier un nouvel ouvrage chez les éditeurs Charpentier et Fasquelle : <hi style="typo_Italique" rend="italic">L'Aimé</hi>.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">L'Aimé</hi> est un grand roman de psychologie et d'aventures contemporaines, exposant des théories toutes nouvelles sur le donjuanisme ; c'est une œuvre d'observation spontanée plutôt que d'observation voulue, dont la conception d'ensemble est exclusivement cérébrale, ce qui n'empêche pas certains passages d'avoir été pris en pleine réalité. Cette innovation littéraire de l'éminent écrivain aura certainement un retentissant succès.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

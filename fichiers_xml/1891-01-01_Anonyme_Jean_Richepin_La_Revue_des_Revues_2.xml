@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1891-01-01</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Revue des Revues</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Jean Richepin », <hi style="typo_Italique" rend="italic">La Revue des Revues</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> janvier 1891, p. 39.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Nouvelle Revue</hi> publie, sous la signature de M.J.B Gausseron, une étude sur Jean Richepin et son œuvre. Notre confrère rappelle les durs débuts du poète qui, comme bien d'autres, n’est arrivé à se faire connaître et à sortir des marais de la bohème qu'après avoir passé par Sainte-Pélagie.</p>
+          <p style="txt_Normal">Nous détachons une page de cette étude, celle où le critique analyse par le détail et apprécie les qualités de style de celui qui a eu son moment de vogue et de très grande vogue dans le public lettré.</p>
+          <p style="txt_Normal">« Je voudrais ajouter, à cette revue des œuvres de Jean Richepin, l’étude de ses procédés d’écrivain, comme un critique d'art qui a quelque pratique étudie un peintre dans ses procédés de palette et de pinceau. Je voudrais analyser la structure de son vers et de sa phrase, l’usage qu’il fait de l’allitération et de la répétition et de ce que les Allemands appellent le <hi style="typo_Italique" rend="italic">leitmotiv</hi>, ses coupes inattendues, hardies, curieuses, amusantes parfois, savantes toujours, les rythmes oubliés ou condamnés qu’il restaure et réhabilite, ceux qu’il invente et dont il tire des effets saisissants et nouveaux. Mais il faut me hâter vers la conclusion et ne toucher à ces questions qu’en courant.</p>
+          <p style="txt_Normal">» Richepin n’est pas un néologiste. Il connaît trop bien les ressources infinies de la langue pour l’encombrer de fausses richesses. L’orfèvre qui a sous la main un coffret regorgeant de vraies pierres précieuses ne va pas couler et tailler des verroteries. Toutefois, quand se présente le besoin d'un terme concis et pittoresque, le poète n'hésite pas à en créer un, qu’il frappe au bon coin de la logique et de l’analogie : ou bien il applique à un mot déjà fait un sens spécial, que ce {248} mot n’a pas d’ordinaire ou qu’il n’a plus. Il y a des violences que la langue accepte sans colère des maîtres écrivains, dont l’amour l’a domptée.</p>
+          <p style="txt_Normal">» Mais si Richepin ne recherche pas le néologisme, il fuit le purisme comme la peste. Aussi a-t-il ouvert ses poèmes tout grands au torrent argotique, aux termes populaciers et canailles, aux mots mis en quarantaine par les lexicographes vénérables comme vils ou grossiers. Les dialectes spéciaux des ouvriers de terre ou de mer, des gens de métier, des rôdeurs de barrières, des voyous et des pègres, ont droit de cité chez lui.</p>
+          <p style="txt_Normal">» Le javanais, le largonji et toutes les variétés du parler bigorne lui ont livré leur secret, à ce point que, pour en permettre l’intelligence au lecteur, il a dû appendre à sa <hi style="typo_Italique" rend="italic">Chanson des Gueux </hi>un glossaire argotique. Mais c’eût été peu que de prendre ces vocables excentriques, si l’artiste n’avait pris en même temps la manière de s’en servir. De là les élisions, les abréviations, les accords fantaisistes, les orthographes phonétiques, où les mots se déforment comme dans la bouche des personnages mis en jeu. »</p>
+          <p style="txt_Normal">Ainsi, dans ses poèmes comme dans ses romans, Richepin, dès qu’il fait parler ses acteurs, transcrit fidèlement leur langage. Il ne passe pas leur vocabulaire à l’étude, ne coud pas leurs phrases, ne désinfecte pas leur jargon. Marie-Pierre s’exprime comme un gas du Croisic, et la Glu comme une habituée des cafés de nuit des boulevards. Gleude, la Guédébinque, le mercanti, le Wallon ont chacun, dans Miarka, le langage de son milieu, de sa race, de sa profession. Tombre et Grimblot dialoguent comme dans les coulisses. Le vieux Mickloche, de Césarine, et son compatriote Angyal parlent un français de Hongrois qu'ils sont, et le capitaine de Roncieux, homme de discipline et de devoir, met sa dureté et son obstination dans les mots qu’il mâche et crache en soufflant comme un sanglier. Enfin, dans le <hi style="typo_Italique" rend="italic">Cadet</hi>, le dialecte de la Thiérache règne en maître, bien plus que dans <hi style="typo_Italique" rend="italic">Miarka</hi>, où l’origine et la position sociale des personnages sont si diverses ; ainsi Mathurine, pour ne citer qu’elle, graisse et sale son patois de toutes les gravelures sans lesquelles il n’y a pas, dans, le pays, de bonne et plaisante conversation.</p>
+          <p style="txt_Normal">Ce procédé, Richepin ne l’a pas inventé, mais il l’a adopté sans réserve et mis en œuvre avec une connaissance et une intelligence des variations linguistiques que bien peu possèdent à ce degré.</p>
+          <p style="txt_Normal">« En poésie, il a, ce n’est pas trop dire, été le tronc d’où ont surgi les mille pousses d’un art nouveau. Désormais la démocratisation du vocabulaire poétique ne connaît plus aucune barrière. Cette révolution, commencée par Victor Hugo, Richepin l'achève, la porte à ses limites extrêmes, plus loin, j’imagine, que ne l’eût voulu l'initiateur, et, de l’autorité de son talent, lui donne la définitive consécration. »</p>
+          <p style="txt_Normal">Malheureusement, comme le furent de grands écrivains, de célèbres artistes, Richepin semble être dans la période de déclin. Le Jean Richepin d’aujourd'hui n'est plus celui d’hier. Sa plume devient lourde, et, partant, moins intéressante.</p>
+          <p style="txt_Normal">La cause de cette décadence, c’est la forme. Jean Richepin, comme le regretté Théodore de Banville, négligeant l’idée s’attache trop à la forme.</p>
+          <p style="txt_Normal">La forme vieillit, l'idée reste toujours</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

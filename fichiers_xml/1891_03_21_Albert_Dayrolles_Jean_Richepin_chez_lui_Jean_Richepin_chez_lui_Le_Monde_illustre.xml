@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1891-03-21</term>
+        <term type="title">Jean Richepin chez lui</term>
+        <term type="author">Albert Dayrolles « Jean Richepin chez lui »</term>
+        <term type="publisher">Le Monde illustré</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Albert Dayrolles « Jean Richepin chez lui », <hi style="typo_Italique" rend="italic">Le Monde illustré</hi>, 21 mars 1891, p. 227.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Quand une œuvre lyrique se produit sur une grande scène, on dirait que le compositeur seul est en cause et le librettiste passe parfois inaperçu. On dira du <hi style="typo_Italique" rend="italic">Mage</hi> : « l'opéra de Massenet », et, dans un certain public, le nom de M. Richepin, le vrai créateur du poème mis en musique, sera bientôt oublié. Nous tenons à réparer en partie cette injustice en donnant, à côté du portrait au burin de <hi style="typo_Italique" rend="italic">M. Massenet chez lui</hi>, le portrait à la plume de <hi style="typo_Italique" rend="italic">M. Richepin chez lui</hi>, qu'a bien voulu nous communiquer M. Albert Dayrolles après une visite au sympathique auteur du beau scénario du <hi style="typo_Italique" rend="italic">Mage</hi> dont la part est grande dans la réussite de l'œuvre.</p>
+          <p style="txt_Normal">Le librettiste, du Mage, c'est Jean Richepin, le poète aux vers colorés et sonores. Il aborde pour la première fois l'opéra. Et cependant, en voyant toutes les ressources décoratives dont on peut disposer à notre académie de musique, il avait eu souvent la tentation d'écrire une œuvre prêtant à une mise en scène tout éclatante de luxe. Cette occasion vient de lui être offerte avec le <hi style="typo_Italique" rend="italic">Mage</hi>, et le goût de Richepin pour la couleur a trouvé dans ce sujet à se donner amplement carrière.</p>
+          <p style="txt_Normal">Il y a parfaite harmonie entre la vigueur de ton déployée par le brillant poète en ses volumes, et la prédominance de la note rouge qui se remarque en son intérieur, dans son home.</p>
+          <p style="txt_Normal">Richepin porte chez lui une vareuse rouge, et dans sa chambre de travail, le plafond est tendu d'une étoffe de même nuance. Il faut reconnaître, du reste, que cette couleur sied, on ne peut mieux, à cette tête brune, ornée de cheveux noirs abondants, très frisés.</p>
+          <p style="txt_Normal">L'ensemble du costume est fort élégant. Ce n'est pas le vulgaire pantalon, mais la culotte courte grise dont se revêt notre poète. Des bas marron foncé sont attachés au-dessus du mollet par des rubans de soie noire. La taille est souple, élancée, fièrement cambrée. Les yeux sont d'une teinte curieuse : ils ont des reflets vieil or. Le regard est assuré, mâle, droit, franc. L'accueil ouvert, très cordial.</p>
+          <p style="txt_Normal">Richepin habite auprès des fortifications, après la place des Ternes, rue Galvani, 9, une charmante petite maison précédée et terminée par un jardin. C'est la demeure du sage. Il y a deux étages. C'est au second que travaille l'auteur du <hi style="typo_Italique" rend="italic">Mage</hi>. Il se tient dans un fauteuil à dossier très élevé et écrit avec une plume d'or tout ce qui est prose. La plume d'or a ceci d'agréable, qu'elle conserve toujours la même écriture, ne se gâte pas, ne s'oxyde pas.</p>
+          <p style="txt_Normal">A la poésie, sont réservées les plumes de cygne, qui forment un bouquet d'envolée lyrique, placé près de la fenêtre.</p>
+          <p style="txt_Normal">Aux murs de ce cabinet de travail, des volumes sont rangés sur des étagères. Bien des livres sont habillés de reliures à faire pâmer d'aise des bibliophiles. Il y a certain maroquin rose, délicatement enfermé dans son étui, qui est une véritable caresse pour l'œil.</p>
+          <p style="txt_Normal">Tout, dans cet intérieur, offre du reste un aspect artistique. Dans le salon, des étoffes japonaises, à broderies multicolores ; dans la salle à manger, des dessins de la Chanson des gueux joliment encadrés et harmonieusement groupés. Il n'est pas jusqu'aux deux enfants du poète, qui n'apportent à l'esprit une impression d'art. Ils ont, l'un et l'autre de longs cheveux bouclés, taillés à la manière des Enfants d'Edouard. L'aîné, Jacques, âgé de onze ans, a la physionomie attentive et réfléchie, le regard intelligent et profond.</p>
+          <p style="txt_Normal">Le second, Tiarko, un ravissant <hi style="typo_Italique" rend="italic">bambino</hi> de sept ans, a une petite mine éveillée, malicieuse, et ressemble à ces petits anges espiègles auxquels se plaisait le pinceau de Murillo.</p>
+          <p style="txt_Normal">Quand on pénètre dans cette maison, il semble que l'on soit très loin de Paris, dans une villa printanière, toute remplie du gai ramage des oiseaux chanteurs, fleuries des roses nouvelles, et comme embaumée d'un délicieux parfum de poésie !...</p>
+          <p style="txt_Normal">ALBERT DAYROLLES.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

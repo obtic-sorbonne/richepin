@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1893_3</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">15/06/1893</term>
+          <term type="title">Jean Richepin et le Parnasse</term>
+          <term type="author">Paul Vérola</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Plume</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Paul Vérola, « Jean Richepin et le Parnasse », <hi style="typo_Italique" rend="italic">La Plume</hi>, 15 juin 1893, p. 261-262.</head>
+          <p style="txt_Normal">Il y a sept ou huit semaines <hi style="typo_Italique" rend="italic">La Plume </hi>a honoré le Parnasse d’une oraison funèbre, fort remarquable, d’ailleurs. Mais, avec une exubérance de néophyte, l’auteur de cette oraison voit volontiers des Parnassiens dans tous les poètes qui n’ont plus son âge.</p>
+          <p style="txt_Normal">Croyez-m’en, Monsieur Jean Carrère, laissons Drumond briser les miroirs de crainte d’y apercevoir des juifs et sachons reconnaître l’art même dans les régions que nous n’habitons pas. Car, songez-y, si ceux qui nous ont précédés avaient senti comme nous sentons, avaient été ce que nous sommes, où serait notre raison d’être ? La splendeur de la chair peut exister auprès de la splendeur d’un marbre et si des muscles qui tressaillent ont leur beauté, une vierge qui sommeille n’est pas laide à voir. Je connais malheureusement trop peu votre œuvre pour savoir si vous êtes muscle ou marbre et je ne sais vraiment à quel terme neutre arrêter mon hypothèse quand vous enveloppez dans le même linceul l’impassible Leconte de Lisle et le volcanique Jean Richepin. Car ce que nous disons aujourd’hui du Parnasse, la génération de Richepin le disait il y a quelque vingt ans alors qu’elle opposait les « vivants » aux immobiles. Rimbaud et Ponchon parlaient déjà ainsi ; demandez à Verlaine. Et c’est le plus vivant de ces vivants, que nous traiterions de froid rhéteur ? C’est celui qui a hurlé d’immortels blasphèmes ; celui qui enseigne à ses enfants que l’académie est une cour sale où l’on ne peut pénétrer sans que, de quarante fenêtres, quarante vieillards crachent épaissement jaune sur vous ; celui qui suit l’inspiration de chaque minute, lâchant les plus effarants vocables sans souci du scandale, c’est lui, lui, l’enfant mal élevé qui fait peur aux bourgeois, c’est lui que nous verrouillerions dans le Parnasse, uniquement parce que sa palette est riche en couleurs et qu’il farde avec éclat de robustes pensées ? – Il en est tant aujourd’hui qui passent leur vie à maquiller des poupées faites pour les vitrines des coiffeurs ; il en est tant pour qui le maquillage est le but même de l’art !</p>
+          <p style="txt_Normal">Si Richepin met à contribution tout l’arsenal de la langue française, il n’oublie jamais, du moins, que le mot n’a de valeur que par le relief qu’il donne à une pensée. La recherche du mot pour le mot, de la sonorité pour la sonorité, ne serait compréhensible que si la musique n’existait pas. L’auteur de « La Glu » n’est donc ni un rhéteur ni un jongleur de mots. Toute son œuvre, au contraire, est faite d’emballements.</p>
+          <p style="txt_Normal">Peut-être pense-t-on que l’âge est venu calmer cette fougue puisque de nos jours, paraît-il, l’on est vieux à quarante ans ? Et quand cela serait ? L’œuvre qui est faite ne demeure-t-elle pas intacte ? De ce que Victor Hugo, dans sa tombe, ne sculpte plus de vers, ne rugit plus de drames, faut-il nier Ruy Blas ? Faut-il nier la légende des siècles ? La fleur serait-elle sage en cherchant querelle au fruit, Le fruit existe, tandis qu’une gelée tardive peut réduire à néant les promesses de la fleur. Impuissants aujourd’hui, les génies d’hier ont éternellement droit au respect.</p>
+          <p style="txt_Normal">Quant à Richepin, lui, il est resté plus jeune, plus audacieux, plus indépendant que beaucoup d’entre nous. Je n’en veux pour {262} preuve que son dernier roman, « L’Aimé ». Lisez-le sans parti-pris, comme il convient à des gens qui, ayant la steppe devant eux, n’ont pas besoin d’abattre quelques chênes épars pour se soûler d’horizons. Serions-nous à tel point petits que nous disparaissions si nous laissons quelqu’un debout à nos côtés ? Sans crainte, avec bonhomie, les anciens n’hésitent pas à se montrer au milieu des jeunes : les jeunes voudraient-ils avoir l’air de redouter les comparaisons que ces rapprochements peuvent faire naître ?</p>
+          <p style="txt_Normal">Jadis, certes, à l’époque bien peu lointaine où les cerveaux avaient quelque peine encore à admirer dans un même art deux tempéraments différents, j’ai dit, oui ! il fallait démolir avant de créer. Puisqu’il n’y avait de soleil et d’air que pour un art ; me direz-vous, était inéluctable. Mais à notre heure où les préjugés, en art, sont fourbus, sinon morts ; où les plus étranges élucubrations ne parviennent même plus à étonner le public, c’est priver son travail d’un temps bien précieux, c’est vouloir à tout prix, vraiment, en guise de nouveau, ressusciter l’époque d’Hernani et de l’Assommoir que de chercher à tomber nos aînés. En quoi nous gênent-ils, je vous le demande, si notre rêve est différent du leur ? Homère ne peut porter ombrage à Shakespeare et Molière peut vivre en fort bonne intelligence avec Corneille.</p>
+          <p style="txt_Normal">Richepin, précisément, n’obéit à aucune école, ne relève que de ses impulsions ; quelle école pourrait-il bien entraver ? Il faut lire « L’Aimé » pour se convaincre de son anarchie esthétique : ce livre devrait certainement se mouler à un plan longuement muri ; on sent la ligne tenace dans les premiers chapitres ; puis, graduellement le cerveau de l’auteur s’échauffe, gronde, et ce n’est plus, jusqu’à l’avant-dernier chapitre, qu’une série d’emballements fiévreux où l’intrigue disparaît, puis émerge pour sombrer et reparaître, comme un troupeau de dauphins dans un mer de tempête. Et malgré ce chaos, après la lecture, ces vagues écumeuses ont jeté dans la mémoire des types d’un dessin très ferme, tels que ceux du vieux pion Fourguisse, de la machiavélique Morgange et de la vieille bonne auvergnate. Franchement, Monsieur Carrère, je vous invite à lire « l’Aimé » après avoir relu les « Blasphèmes » et vous serez surpris de trouver tant de vagabondage d’imagination, tant de hardiesse dans certaines conceptions physiologiques, tant d’audace juvénile, enfin, chez un vieillard de quarante-quatre ans.</p>
+          <p style="txt_Normal">Paul Vérola</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

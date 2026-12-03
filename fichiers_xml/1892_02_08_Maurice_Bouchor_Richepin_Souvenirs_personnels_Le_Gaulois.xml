@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1892</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1892-02-08</term>
+        <term type="title">Richepin – Souvenirs personnels</term>
+        <term type="author">Maurice Bouchor</term>
+        <term type="publisher">Le Gaulois</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Bouchor, « Richepin – Souvenirs personnels », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 8 février 1892, p. 1.</head>
+          <p style="txt_Normal"><lb/>Voilà donc mon vieil ami, mon cher compagnon de jeunesse sur le point de réaliser ce rêve prodigieux : un grand drame en vers, en cinq actes, joué à la Comédie-Française ! Faut-il que nous soyons vieux ! Ce fameux drame, on le conçoit dans la fleur de l’adolescence ; on l'écrit un peu plus tard–car il faut bien, d'abord, publier quelques volumes de vers, flâner, boire des bocks, voir du pays et, lorsqu'il est écrit, on le dépose discrètement entre les mains de M. l'administrateur général. En attendant le jour de la lecture, on lance à travers le monde une pluie de chroniques, cinq ou six romans, des poèmes variés ; on se marie, on a quelques enfants ; on entreprend de nouveaux voyages.</p>
+          <p style="txt_Normal">Vient le jour solennel ; vous êtes acclamé par ces messieurs du comité, et invité, avec les plus touchantes formules de politesse, à repasser après corrections faites. Vous partez d'assez méchante humeur mais enfin, comme il n'y a pas moyen de faire autrement, vous laissez le manuscrit dormir deux ans, non sans vous livrer à toute sorte de travaux, engendrer d'autres petits êtres et vous faire la main en donnant diverses pièces aux théâtres du boulevard, voire même deux ou trois comédies à la maison de Molière, qui entrebâille sa porte avant de l'ouvrir toute grande. Ces choses-là font prendre patience ; et, lorsqu’a eu lieu la réception du drame en seconde lecture, il ne s'écoulera plus guère que quatre ou cinq ans avant qu'il soit répété, joué, diversement accueilli par la presse et le public. L'adolescent s'aperçoit que son crâne se dénude vers le sommet, que sa barbe et ses cheveux s'argentent ; la quarantaine a sonné ; et, s'il prétend faire jouer dix à douze drames, et que les choses doivent suivre le même train, il faudra qu'il vive les jours du chêne, les siècles de Mathusalem…</p>
+          <p style="txt_Normal">C'est pourquoi nous sommes si vieux ; et la première de Richepin me reporte à vingt ans en arrière. La passion du théâtre, nous l'avions dès lors, et nous la satisfaisions à notre manière. Que de souvenirs me reviennent ! Ce fut dans l'atelier du peintre Tanzi que nous jouâmes mes premiers essais, auprès desquels les drames les plus féroces des contemporains de Shakespeare sembleraient des berquinades. Richepin était l'âme de ces représentations. Avec une complaisance inouïe, il apprenait les plus interminables rôles, et, pour les faire valoir, il déployait un génie d'acteur dont peu de tragédiens seraient capables. Les autres rôles de mes pièces n'étaient guère moins bien tenus. Ponchon y jouait les poètes errants, et j'avais soin que son personnage eût toujours soif, pour qu'il pût se rafraîchir en scène. Comme au seizième siècle anglais, les rôles de femmes étaient tenus par des hommes, et je sais un grave conseiller d'Etat qui joua le rôle d'une sœur incestueuse dans certaine de mes affabulations.</p>
+          <p style="txt_Normal">***<lb/>Bientôt, le vieil atelier de la rue des Carrières ne nous suffit plus, et Richepin se révéla cette fois devant la presse comme auteur en même temps que comme acteur. Quelques Parisiens ont dû garder le souvenir de cette curieuse représentation donnée rue de La Tour-d'Auvergne en 1873. On y joua deux exquises comédies : le <hi style="typo_Italique" rend="italic">Duel aux lanternes</hi>, de Paul Arène, et la <hi style="typo_Italique" rend="italic">Ronde de nuit</hi> d'Ernest d'Hervilly. Ponchon eut, comme personnage muet, un succès mérité ; c'était un alguazil bien rubicond. Près de lui figurait Forain, dont le rôle, dans toute la pièce, se bornait à ces trois mots « C'est ma manche ! » Mais comme il les faisait valoir ! </p>
+          <p style="txt_Normal">Quant à Richepin, après avoir joué dans les deux comédies, il incarna le principal personnage de son drame l'<hi style="typo_Italique" rend="italic">Etoile</hi> écrit en collaboration avec le pauvre André Gill. Cette pièce était sortie tout entière d'une ligne énigmatique, découverte dans une comédie attribuée à Shakespeare Tu seras mon petit enfant rouge. Je vous laisse à penser si elle était truculente. Richepin jouait le personnage d'un fou, qui assassine son « petit enfant blanc » pour en faire un « petit enfant rouge ». L'émotion tragique était déjà puissante dans cette bizarre fantaisie, et le vers digne du futur auteur de <hi style="typo_Italique" rend="italic">Nana Sahib</hi> et de <hi style="typo_Italique" rend="italic">Par le Glaive</hi>.</p>
+          <p style="txt_Normal">On fut assez dur pour Richepin dramaturge, bien qu’il eût pris soin d’amadouer la critique par un délicieux prologue, où il disait, en s’adressant aux tigres « que la presse abrite dans ses jungles » :  Sans trop vous endormir, pourtant, faites ronron…</p>
+          <p style="txt_Normal">En tant que comédien, il eut un succès d'enthousiasme ; et peut-être, auteur et acteur, éprouva-t-il ce soir-là une plus intense émotion que celle qui l'étreindra ce soir… D'autres souvenirs me reviennent. Nous voici, Richepin et moi, seuls dans une vaste maison que nous avions louée à Guernesey, à la campagne, près d'un moulin à vent. Nous avions quatorze chambres, hantées par des spectres et pleines de gémissements. La nuit, nous faisions des rondes. Des coups de vent ébranlaient toute la baraque une vache mugissait dans le voisinage ; la mer lointaine nous envoyait sa plainte monotone. Et, du matin au soir, dans une haute salle meublée de deux pupitres, que Richepin lui-même avait fabriqués et sur lesquels nous écrivions debout, nous ne cessions d'épancher des vers et de la prose. Richepin revenait de Sainte-Pélagie, où, pour se distraire, il avait écrit millier de vers. Âge de fécondité ! Rien, dans la vieille maison de Guernesey, ne venait interrompre nos veilles studieuses. Seul, un perroquet nous tenait compagnie. Sa plus grande joie était d'imiter le bruit des plumes courant sur le papier, les brusques arrêts nécessités par la réflexion, les ratures faites rageusement puis, de nouveau, la plume reprenant sur le papier sa course fiévreuse. Il imitait tout cela en broyant du grain qu'il prenait dans sa mangeoire et rejetait sans l'avaler. Ce devait être fort difficile, et l'imitation était si parfaite que nous nous y laissâmes prendre le mieux du monde. Un jour que j'avais la cervelle vide, j'écoutais grincer et raturer une plume d'oie imaginaire. « Ce diable de Richepin ! me disais-je ; comme il bûche »</p>
+          <p style="txt_Normal"><lb/>Et, me retournant, je le vis qui me regardait, plein d'admiration pour ma fertilité. C'est ainsi que nous découvrîmes la fraude du perroquet.</p>
+          <p style="txt_Normal"><lb/>Était-ce la solitude, l'air de la mer, les cubes de viande rouge que nous engloutissions ? Je ne sais mais nous étions féroces. Richepin, qui fait tout ce qu'il veut, avait fabriqué des arcs et des flèches armées de pointes de plomb. Lorsque nous étions ivres de travail, nous descendions au jardin pour y prendre l'air, et notre jeu favori était de nous larder de flèches, comme deux saints Sébastiens. Elles volaient avec assez de lenteur pour que nous pussions préserver nos yeux ou baisser la tête à leur passage mais nous avions le corps couvert de bleus.</p>
+          <p style="txt_Normal">C'étaient aussi de terribles discussions pendant lesquelles, montre en main, chacun parlait cinq minutes, pour accabler l'autre de ses arguments. Richepin soutenait brillamment des thèses qui seraient peu goûtées ici, et que je réfutais le moins mal qu'il m'était possible. Quoique je fusse alors bien loin de vérités supérieures que j'ai entrevues depuis, il me reprochait, avec le pressentiment de ma future conversion, la tiédeur de mon matérialisme. Je répliquais, à mon tour, que je trouvais inutile de faire une bouillie de dieux imaginaires. Des heures se passaient à ces joutes d'éloquence. Puis nous soupions fraternellement, les meilleurs amis du monde, et le travail recommençait.</p>
+          <p style="txt_Normal">Nous avions une tour, haute comme un second étage, où chacun de nous montait lorsqu'il avait terminé un poème. L'autre se mettait en bas, dans le jardin, formant à lui seul l'auditoire de son ami, qui jetait au vent les strophes éperdues. De temps à autre, un paysan, dans quelque champ voisin, levait la tête avec inquiétude et un veau beuglait de douleur en réponse à nos alexandrins.<lb/>Lorsque nous étions au travail, nous ne levions guère le nez que pour nous demander une rime ou nous soumettre une expression douteuse. Là, je trouvai toujours Richepin homme de bon conseil et ouvrier impeccable. Sa merveilleuse habileté, il est des gens qui la lui reprochent. Parbleu ! Mais, en dépit de toute l'inspiration du monde, on n'est pas un grand poète sans la maîtrise de son art. Michel-Ange, Bach, Wagner, Hugo, furent des virtuoses prodigieux.<lb/>Vous avouerai-je qu'en écrivant ces notes, au hasard du souvenir, je pense un peu à autre chose ? Malgré ma robuste confiance en mon ami et l'admiration passionnée que m'inspire sa nouvelle œuvre, je me trouble en pensant à ce que la représentation de ce soir aura pour lui de décisif.<lb/>Eh bien, la maîtrise dont je parlais vient de rendre à Richepin un bien grand service. Samedi je ne divulgue rien en le disant les trois premiers actes de <hi style="typo_Italique" rend="italic">Par le Glaive !</hi> furent accueillis triomphalement. D'où vient qu'aux deux derniers actes, dont le pathétique s'élève, en maint endroit, jusqu'au sublime, l'attention du public parut fléchir ? C'est qu'ils contenaient une trop grande richesse d'épisodes, trop de scènes fortes et émouvantes qui se nuisaient. Un autre n'aurait jamais eu le temps de se retourner, le courage d'élaguer ce qui était superflu, malgré l'extrême beauté des détails. Richepin a été impitoyable pour les longueurs de son œuvre, et sa main d'infaillible ouvrier n'a pas eu une hésitation. Il a taillé dans le vif. Une longue scène a disparu, d'habiles coupures ont été faites, un tableau entier a sauté. Les admirables scènes de la fin ont été mises en pleine lumière, et le triomphe de l'œuvre est assuré. Bravo, mon vieux camarade !</p>
+          <p style="txt_Normal"><lb/>MAURICE BOUCHOR</p>
+          <p style="txt_Normal"/>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

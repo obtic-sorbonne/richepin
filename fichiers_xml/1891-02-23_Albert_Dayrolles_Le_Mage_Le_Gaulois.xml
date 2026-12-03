@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891_3</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">23/02/1891</term>
+          <term type="title">Le Mage</term>
+          <term type="author">Albert Dayrolles</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Gaulois</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Albert Dayrolles, « Le Mage », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 23 février 1891, p. 1-2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Demain reprennent, à l'Opéra, les répétitions d'ensemble du <hi style="typo_Italique" rend="italic">Mage</hi>. Cette œuvre, due, comme on sait, à la collaboration de Richepin et Massenet, est de celles qui ont le don de piquer la curiosité du public.</p>
+          <p style="txt_Normal">Quel peut être le fruit résultant du travail commun de deux personnalités aussi dissemblables ?</p>
+          <p style="txt_Normal">On connaît la prédilection de Richepin pour les sujets âpres et violents. Massenet se complaît, au contraire, aux mélodies caressantes. </p>
+          <p style="txt_Normal">Un lien, toutefois, les unit : le goût très accusé chez l'un et l'autre pour la couleur. C'est là, sans doute, qu'il faut chercher le secret de cette collaboration qui nous vaut le <hi style="typo_Italique" rend="italic">Mage</hi>.</p>
+          <p style="txt_Normal">Ce <hi style="typo_Italique" rend="italic">Mage</hi> offre ceci de particulier qu'au point de vue de l'action il est, pour Massenet, un retour vers les régions qui lui lurent si favorables à ses débuts à notre Académie de musique. Le <hi style="typo_Italique" rend="italic">Mage</hi> a, en effet, pour cadre l'Orient, tout comme le <hi style="typo_Italique" rend="italic">Roi de Lahore</hi> qui fut, on s'en souvient, la première œuvre de Massenet jouée à l'Opéra. Cette coïncidence est toute fortuite, car le compositeur avait été sur le point de prendre pour texte de ses rêveries musicales l'antiquité grecque. Il s'était proposé de décrire à nouveau les gracieux paysages de l'Hellade et avait eu même, dans ce but, de longs entretiens avec Victorien Sardou.</p>
+          <p style="txt_Normal">Ce projet souriait beaucoup à l'auteur de <hi style="typo_Italique" rend="italic">Thermidor</hi>. Il avait choisi pour thème des fragments de l'<hi style="typo_Italique" rend="italic">Odyssée</hi> ; malheureusement, on ne parvint pas à s'entendre et tout fut laissé de côté. Massenet était décidé à ne plus collaborer qu'avec ses librettistes ordinaires, lorsqu'un beau jour son éditeur, Hartman, lui conseilla de demander à Richepin son drame <hi style="typo_Italique" rend="italic">Par le Glaive</hi>, destiné à la Comédie-Française. Massenet se taisait un scrupule de tenter pareille démarche. Hartman alla lui-même trouver Richepin, qui se vit dans la nécessité de décliner l'offre mais il remit le manuscrit du <hi style="typo_Italique" rend="italic">Mage</hi>. Et ce ne fut pas sans regret, car Richepin espérait faire jouer ce <hi style="typo_Italique" rend="italic">Mage</hi> sur un de nos principaux théâtres de drame. « Malheureusement les directeurs n'ont aucun goût pour les pièces en vers, cette forme, leur déplaît, me disait hier encore le poète du <hi style="typo_Italique" rend="italic">Mage</hi>.</p>
+          <p style="txt_Normal">– Etes-vous au moins satisfait de 1a façon dont votre œuvre est montée à l'Opéra ?</p>
+          <p style="txt_Normal">– Oh ! très satisfait. Je n'ai qu'à me louer de tout le monde.</p>
+          <p style="txt_Normal">– Où se passe l'action ?</p>
+          <p style="txt_Normal">–Dans les environs de Bakhdi, résidence du Roi (personnage excellemment interprété par Martapoura), et dans les montagnes qui séparent la Perse de la Sibérie.</p>
+          <p style="txt_Normal">– Pouvez-vous me faire le récit de l'action ? </p>
+          <p style="txt_Normal">– Je n'y vois pas d'inconvénient, car il n'est pas toujours facile de saisir toutes les péripéties d'un drame quand l’action est constamment détournée par l'intérêt musical.</p>
+          <p style="txt_Normal">Richepin se mit donc, de la meilleur grâce du monde, à me narrer son œuvre. En suivant cette narration, je vois très nettement se dégager une pensée philosophique qui domine tout le drame : c’est la prééminence de l’idée de vérité {2} parvenant à subjuguer le cœur et conquérir les esprits. Le mage Zarastra, prêchant la bonne pureté dans la montagne, se concilie, en effet, un grand nombre de prosélytes, et il finit par triompher de la séduisante Varedha, dont les attraits ne sauraient suffire à une âme virile, éprise des splendeurs de la vie morale.</p>
+          <p style="txt_Normal">Massenet n'a pas écrit d'ouverture. Le rideau se lève sur un très beau décor de Rubé et Jambon, représentant le camp de Zarastra. </p>
+          <p style="txt_Normal">Ce décor est occupé par un cadre gigantesque dont le branchage garnit toutes les frises, et, par la tente du chef placée à 1a droite du spectateur</p>
+          <p style="txt_Normal">Je demande à Richepin si, dès cet acte, nous aurons quelque heureuse surprise musicale</p>
+          <p style="txt_Normal">– Oui, me répond-il. Il y a une scène entre Zarastra et Varedha où cette dernière chante une phrase mélodique adorable, que vous retrouverez ensuite à plusieurs reprises dans le corps de l'ouvrage.</p>
+          <p style="txt_Normal">Voici la-scène.</p>
+          <p style="txt_Normal">Et Richepin me tend la brochure où je lis ces vers, d'une admirable envolée poétique, et qui ont pour le lecteur tout l'attrait de l'inédit : </p>
+          <p style="txt_Normal">ZARASTRA</p>
+          <p style="txt_Normal">Va-t’en ! Va-t'-en ! Ne sais-tu pas</p>
+          <p style="txt_Normal">Que ta déesse m'épouvante</p>
+          <p style="txt_Normal">Et que loin d'elle et de toi, sa servante,</p>
+          <p style="txt_Normal">J'ai toujours détourné mes pas ? </p>
+          <p style="txt_Normal">VAREDHA</p>
+          <p style="txt_Normal">Pourquoi ? Pourquoi lui rester rebelle ?</p>
+          <p style="txt_Normal">Par elle tous les cœurs sont domptés.</p>
+          <p style="txt_Normal">C'est la déesse des voluptés.</p>
+          <p style="txt_Normal">Je suis sa prêtresse et je suis belle.</p>
+          <p style="txt_Normal">Ecoute ! Ses mystères divins</p>
+          <p style="txt_Normal">Troublent la raison comme des vins</p>
+          <p style="txt_Normal">Dont l'enivrante odeur vous embrase.</p>
+          <p style="txt_Normal">Ah ! laisse-toi par eux embraser !</p>
+          <p style="txt_Normal">Laisse-toi, par l’oiseau du baiser, </p>
+          <p style="txt_Normal">Ravir au paradis de l’extase.</p>
+          <p style="txt_Normal">On retrouve dans ces vers la suavité harmonieuse des mélodies de Massenet. Il est certain que le compositeur d’Esclarmonde a dû en être facilement inspiré. </p>
+          <p style="txt_Normal">Le second acte est divisé en deux tableaux. Ce sont d’abord les souterrains de la Djahi. Il y a là un effet décoratif curieux, obtenu par un escalier qui descend des frises et se perd dans les dessous du théâtre. Varedha (Fierens) en descend les degrés. Elle est accablée par le désespoir et veut se tuer. Mais son père (Delmas) se précipite au devant d’elle, et lui dit que le Dieu lui a suggéré un moyen d’empêcher Zarastra d’épouser Anahita (Lureau-Escalaïs), dont Varheda est jalouse.</p>
+          <p style="txt_Normal">Anahita est la reine des Touraniens. Vaincue par Zarastra. elle est ramenée par lui prisonnière, et c'est le vainqueur qui, fort épris d'elle, devient maintenant son captif. </p>
+          <p style="txt_Normal">Varedha adopte le moyen préconisé par son père, car elle ne saurait se faire à l'idée de voir Zarastra appartenir à une autre…</p>
+          <p style="txt_Normal">Ici, changement à vue des plus rapides, supérieurement exécuté, malgré la complexité du décor. Tout le mérite en revient à l'habileté du chef machiniste Vallenot.</p>
+          <p style="txt_Normal">On est sur la place publique de Bakhdi, et l'on célèbre avec pompe la gloire du vainqueur Zarastra. Survient Varedha, oui met à exécution le projet de son père. Coup de théâtre qui donne lieu à un superbe finale, tout éclatant de sonorités et très mouvementé.</p>
+          <p style="txt_Normal">Le troisième acte se passe dans la montagne sainte. Ce décor est de Lemeunier. C'est le premier que peint cet artiste pour l'Opéra un début qui aura du retentissement. Ce décor est très vaste et exige un nombre considérable de portants pour l'éclairer.</p>
+          <p style="txt_Normal">En jetant les yeux sur la brochure, je m'aperçois d'un effet de mise en scène qui, à cet acte, va faire le bonheur de M. Antoine. L'Opéra se rallie aux avis du directeur du Théâtre-Libre. Tous les choristes chantent le dos tourné au public. C’est juste d'ajouter qu'il y a à cela une raison plausible, c'est que les fidèles sont en adoration devant la montagne sainte. Dans cet acte, l'élément religieux et les violences de la passion forment un contraste des plus dramatiques. Je trouve un hymne de Zarastra d'un radieux éclat que je ne puis résister au plaisir de citer :</p>
+          <p style="txt_Normal" rend="TEI_local_centre_gras">Zarastra</p>
+          <quote rend="quotation" style="txt_Citation">O mes premiers fidèles,</quote>
+          <quote rend="quotation" style="txt_Citation">Avec moi répétez</quote>
+          <quote rend="quotation" style="txt_Citation">Un hymne qui vers Dieu s'envole à tire d’ailes </quote>
+          <quote rend="quotation" style="txt_Citation">Comme un oiseau chanteur montant dans les clartés.</quote>
+          <quote rend="quotation" style="txt_Citation">………………………………….</quote>
+          <quote rend="quotation" style="txt_Citation">…………………………………..</quote>
+          <quote rend="quotation" style="txt_Citation">Heureux celui dont la vie</quote>
+          <quote rend="quotation" style="txt_Citation">Pour le bien aura lutté toujours,</quote>
+          <quote rend="quotation" style="txt_Citation">Car son âme est ravie</quote>
+          <quote rend="quotation" style="txt_Citation">Au bonheur éternel des célestes séjours. </quote>
+          <quote rend="quotation" style="txt_Citation">Les douleurs qu'il eut sur la terre</quote>
+          <quote rend="quotation" style="txt_Citation">Ils deviendront, là-haut, des voluptés sans fin. </quote>
+          <quote rend="quotation" style="txt_Citation">S'il eut soif, c'est le vin qui toujours désaltère ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et c'est le pain servi pour jamais, s’il eut faim. </quote>
+          <quote rend="quotation" style="txt_Citation">O sort divin de celui sans trêve</quote>
+          <quote rend="quotation" style="txt_Citation">Contre Ahriman aura nourri le feu !</quote>
+          <quote rend="quotation" style="txt_Citation">II va joyeux, au ciel conquis vivre son rêve, </quote>
+          <quote rend="quotation" style="txt_Citation">Vêtu de gloire et d'or comme son Dieu.</quote>
+          <p style="txt_Normal">Le quatrième acte renferme le ballet. Le décor a été peint par Lavastre et Carpezat. Ce ballet a ceci de particulier d’être, à lui tout seul, une sorte de petit drame et de se poursuivre sans discontinuité, c'est-à-dire de ne point offrir l'aspect d'un divertissement sans lien, sans intérêt scénique. Les journaux en ont déjà fait connaître le scénario je crois donc inutile d'y revenir. Qu'il me suffit d'ajouter qu'il y aura là une série de costumes des plus chatoyants pour l'œil. L'ouvrage comprend six cents costumes, dessinés par Bianchini et où la fantaisie la plus capricieuse s'allie au goût le plus exquis. </p>
+          <p style="txt_Normal">Le décor du cinquième acte est le même que le précédent ; seulement, cette fois, la ville est détruite, eh ruines elle a été incendiée par les Touraniens.</p>
+          <p style="txt_Normal">Le drame, ici, se resserre ; plus de chœurs, seuls les trois principaux personnages en présence. Dans ces dernières scènes, l'idée philosophique que j'ai signalée plus haut se précise et prend corps en quelque sorte, dans la lutte entre les ancien dieux, personnifiés par Varedha, secondée par la statue de la Djahi, la déesse de la volupté, qui joue ici un rôle actif, puis entre Zarastra, représentant le dieu de Vérité, que vient exalter et fortifier l'amour pur et sain d'Anahita, mis en opposition avec la passion malsaine et dégradante de la courtisane.</p>
+          <p style="txt_Normal">Cette conception donne aux péripéties du drame un caractère de grandeur qui n'est pas habituel aux livrets d'opéra. De plus, l'interprétation viendra mettre en relief avec une grande puissance tout le côté pathétique du drame.</p>
+          <p style="txt_Normal">Mme Fierens sera, parait-il, superbe dans le rôle de Varedha. Au second tableau du second acte et à la fin de l'opéra, elle témoigne d'une rare vigueur d'accent. Mme Lureau-Escalaïs égrènera ses notes les plus éclatantes tout le long du rôle d'Anahita et, quant à Vergnet (Zarastra) et Delmas, le grand-prêtre Amhron, père de Varedha, ils sont l’un et l'autre tout bouillants d'ardeur et personnifient dans la perfection les deux personnages qu'ils ont à interpréter.</p>
+          <p style="txt_Normal">Telles sont les attractions diverses qui seront offertes au public d'ici quelques jours dans le temple élevé à l'art par M. Garnier,</p>
+          <p style="txt_Normal">Albert Dayrolles</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1891_12</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">10/05/1891</term>
+        <term type="title">Ah ! Malheur !</term>
+        <term type="author">Louis Besse</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Tintamarre</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Louis Besse, « Ah ! Malheur ! » <hi style="typo_Italique" rend="italic">Le Tintamarre</hi>, 10 mai 1891, p.6.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Jean Richepin est de nouveau poursuivi.</p>
+  <p style="txt_Normal">Un petit journal de province ayant reproduit un conte extrait de son beau livre <hi style="typo_Italique" rend="italic">Truandailles</hi>, voilà toute la magistrature sur pied pour chercher des poux sur la tête à un écrivain qui ne lui a cependant jamais montré que son... mépris.</p>
+  <p style="txt_Normal">Le plus dégoûtant de l’aventure, c'est que ce sont toujours les chenapans qui ont à la bouche les mots de dignité et de gloire nationales, dont la pudeur s'effarouche du talent d'un maître.</p>
+  <p style="txt_Normal">Le poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> a maintenant une notoriété trop universelle pour que son cas nous le rende un peu plus intéressant. Sa toute-puissance a triomphé des imbéciles et des jaloux. Une nouvelle condamnation ne lui ferait pas plus de tort qu'une nouvelle cabale. D'ailleurs, nous sommes complètement, rassurés sur son sort. Les juges ne frappent que les vaincus. Ils auront peur de Richepin.</p>
+  <p style="txt_Normal">Mais nous notons au passage ce numéro de la série des saletés légales parce que, s'il s'agissait, d'un inconnu ou d'un méconnu, la justice (???) pourrait commettre un crime de plus et envoyer le malheureux rejoindre les Desprez au cimetière.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
+

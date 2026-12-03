@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1893</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1893-03-07</term>
+        <term type="title">Vélo</term>
+        <term type="author">Le « Vélo »</term>
+        <term type="publisher">« Jean Richepin », Le Vélo</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Le « Vélo », « Jean Richepin », <hi style="typo_Italique" rend="italic">Le Vélo</hi>, 7 mars 1893, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site Retronews.</p>
+          <p style="txt_Normal">Qui donc aurait dit, il y a trois ans, alors que la vélocipédie était en butte à toutes les railleries, qu’on verrait un de nos grands poètes consacrer par quelques-uns de ses beaux vers la gloire de coureurs vélocipédiques ? Les temps sont bien changés.</p>
+          <p style="txt_Normal">Est-il besoin de présenter à nos lecteurs notre invité d’aujourd’hui ? Qui ne connaît Jean Richepin, au moins par ses œuvres ? Pour ceux qui ne savent du poète que ce qu’en révèlent ses livres, donnons quelques notes biographiques sur celui qui peut passer pour l’un des successeurs les plus désignés de Victor Hugo.</p>
+          <p style="txt_Normal">Jean Richepin est né à Médéah (Algérie) en 1849. Fils d’un médecin militaire, il fit ses études à Paris puis entra à l’École Normale ; mais pendant la guerre de 1870 le professorat parut un peu plus calme à sa nature active et après avoir dirigé quelque temps un journal à Besançon, il s’engagea comme franc-tireur dans une des compagnies de l’armée de Bourbaki. </p>
+          <p style="txt_Normal">A partir de 1873, Richepin commence à se faire connaître en récitant ses poésies dans diverses réunions littéraires : puis paraît la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, et le nom du poète se répand dans le public.</p>
+          <p style="txt_Normal">Rappelons, pour la forme, que notre Invité d’aujourd’hui est l’auteur de ces merveilleux recueils de vers intitulés les <hi style="typo_Italique" rend="italic">Caresses</hi>, les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, la <hi style="typo_Italique" rend="italic">Mer</hi> ; qu’il a publié comme romancier : <hi style="typo_Italique" rend="italic">La Glu, Madame André, Césarine, Miarka </hi>et <hi style="typo_Italique" rend="italic">Braves Gens</hi> ; qu’il a donné au théâtre : <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> un superbe drame joué à la Porte-Saint-Martin et dans lequel il a tenu lui-même le principal rôle à côté de Sarah Bernhardt : le <hi style="typo_Italique" rend="italic">Flibustier</hi> et <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> représentés à la Comédie-Française.</p>
+          <p style="txt_Normal">Jean Richepin, qui est doué d’une très grande vigueur physique, est ardemment épris de tous les exercices du corps. Il jongle avec des poids aussi facilement qu’avec les rimes, et cette force lui a permis d’acquérir une expérience de la vie que bien d’autres écrivains se contentent de puiser dans les livres.</p>
+          <p style="txt_Normal">Richepin a navigué comme matelot à bord d’un bateau marchand où, a-t-il raconté, on le traitait comme un mousse.</p>
+          <p style="txt_Normal">De cette rude vie maritime il a rapporté des impressions vivaces, un amour profond de la mer qu’il a exprimés en de merveilleux petits poèmes où semblent parfois retentir encore le bruit des vagues ou le gémissement de la brise.</p>
+          <p style="txt_Normal">Jean Richepin est, comme on voit, aussi merveilleusement doué au point de vue physique qu’au point de vue intellectuel. Nous avons dit déjà que l’auteur des <hi style="typo_Italique" rend="italic">Caresses</hi> est un fervent adepte de la vélocipédie. Il a fait, l’an passé, à bicyclette, avec son jeune fils, une grande tournée de trois mois sur les côtes de Bretagne. Avec un tel homme, on peut se douter de ce qu’a été un semblable voyage. Ni les chemins vicinaux qu’on venait de réempierrer, ni le sentiers sablonneux et rocheux, ni les venelles défoncées sous bois ou à travers champs n’ont effrayé le poète qui a, du reste, conservé le meilleur souvenir de cette tournée à bicyclette.</p>
+          <p style="txt_Normal">SONNET </p>
+          <quote rend="quotation" style="txt_Citation">Pour répondre à certains railleurs</quote>
+          <quote rend="quotation" style="txt_Citation">Riez de nous, ô pols, gras à lard, hydropiques,</quote>
+          <quote rend="quotation" style="txt_Citation">Culs de plomb ! Moquez-vous ! Riez bien ! Redoublez !</quote>
+          <quote rend="quotation" style="txt_Citation">Les beaux Grecs, au cerveau d’artiste, aux reins râblés,</quote>
+          <quote rend="quotation" style="txt_Citation">En raffolaient aussi des coureurs olympiques.</quote>
+          <quote rend="quotation" style="txt_Citation">Ce qui n’empêchaient point leurs glaives et leurs piques,</quote>
+          <quote rend="quotation" style="txt_Citation">Quand, sur eux, se ruaient cent peuples rassemblés,</quote>
+          <quote rend="quotation" style="txt_Citation">D’entrer comme des faulx dans ces monstrueux blés</quote>
+          <quote rend="quotation" style="txt_Citation">Et de besogner ferme à des moissons épiques.</quote>
+          <quote rend="quotation" style="txt_Citation"/>
+          <quote rend="quotation" style="txt_Citation">Car en glorifiant les athlètes vainqueurs</quote>
+          <quote rend="quotation" style="txt_Citation">Ils savaient que les corps vaillants font les grands cœurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Et donc ils en poussaient l’amour jusqu’au délire.</quote>
+          <quote rend="quotation" style="txt_Citation">Sans honte, à ces humains ils dressaient des autels,</quote>
+          <quote rend="quotation" style="txt_Citation">Pour Corre et pour Terrot, Pindare eût pris sa lyre,</quote>
+          <quote rend="quotation" style="txt_Citation">Où chanteraient encore leurs deux noms immortels.</quote>
+          <p style="txt_Normal">J<hi style="typo_SC" rend="small-caps">ean </hi>RICHEPIN</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

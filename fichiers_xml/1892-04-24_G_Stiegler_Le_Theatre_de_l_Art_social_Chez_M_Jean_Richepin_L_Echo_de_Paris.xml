@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1892_6</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">24/04/1892</term>
+          <term type="title">Le Théâtre de l’Art social – Chez M. Jean Richepin</term>
+          <term type="author">G. Stiegler</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Echo de Paris</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">G. Stiegler, « Le Théâtre de l’Art social – Chez M. Jean Richepin », <hi style="typo_Italique" rend="italic">L’Echo de Paris</hi>, 24 avril 1892, p. 2.</head>
+          <p style="txt_Normal">L'« Art-Social ! » Tel est le nom d'un nouveau théâtre qui doit, dit-on, ouvrir ses portes prochainement avec un drame en vers, de M. Roinard.</p>
+          <p style="txt_Normal">M. Jean Richepin a promis d'écrire un prologue, pour définir l'esprit et les tendances de cette entreprise littéraire. </p>
+          <p style="txt_Normal">Je suis allé demander à l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> quelques explications sur le projet qu'il veut bien patronner. </p>
+          <p style="txt_Normal">Aux Ternes, près des fortifications, une élégante maisonnette précédée d'un jardinet, derrière, dans un assez vaste enclos qui se donne des allures de parc avec ses beaux arbres et ses pelouses vertes, en laissant voir à peine un coin de basse-cour où picorent des poules, se dresse un pavillon isolé, tranquille retraite que l'on croirait à cent lieues de Paris et où le poète trouve le loisir et la paix nécessaires pour polir 1a riche ciselure de ses rimes. </p>
+          <p style="txt_Normal">Le vaste cabinet de travail aux murs jaspés de reliures multicolores, apparaît semblable à la bibliothèque d'un vieux château, avec sa haute cheminée encadrée de chêne sculpté où les grosses bûches pétillent confortablement dans l'âtre, et l'illusion est complétée par la haute stalle moyennâgeuse à têtes de chimère dans laquelle Richepin est assis comme sur un trône, les jambes enfouies sous une riche peau d'ours noir. </p>
+          <p style="txt_Normal">L'aspect du Touranien révolté est énergique. Les yeux vifs brillent sous d'épais sourcils ; la mâchoire est puissante ; les narines s'ouvrent largement comme pour aspirer l'acre souffle des bises qui a bistré le teint ; la broussaille des cheveux frisés, presque crépus, mange le front dont luit seulement une bande étroite, et la veste de flanelle couleur pourpre, qui étincelle sur le corps vigoureux, semble le guidon trempé de sang qui ralliait, dans les chevauchées intrépides, les Huns forcenés lancés contre les Aryas blancs. Mais des poils de neige qui commencent à nuancer la barbe noire, courte et fournie, et puis je ne sais quoi de posé dans toute la personne avertissent que la maturité a calmé la fougue du fier nomade aux courses intrépides. Richepin interrompt complaisamment la page où s'allongent les lignes inégales que trace son écriture robuste, appuyée et un peu pâteuse. </p>
+          <p style="txt_Normal">— M. Gabriel de la Salle, qui dirige une revue intitulée l'<hi style="typo_Italique" rend="italic">Art social</hi>, a eu l'idée de fonder un théâtre nouveau qui porterait le même titre. Il est vrai que mon ami Roinard a écrit pour la circonstance un drame en vers et que j'ai promis un prologue d'ouverture. Quel est le plan, quelles sont les tendances, quel est le programme du directeur, je vous avoue que tout cela est encore un peu vague, comme sont d'ordinaire les théories et les projets. Mais cela se précisera peu à peu, à mesure que nous entrerons dans la période d'exécution. D'une manière générale, voici ce que nous voulons faire : un théâtre qui soit à la fois littéraire et populaire et qui se proposé d'élever le niveau moral des spectateurs. </p>
+          <p style="txt_Normal">L'entreprise est surtout artistique ; elle n'est nullement financière. M. Gabriel de la Salle a l'intention de le monter par des actions qui ne vaudront pas plus d'un franc ou deux chacune et qui donneront aux souscripteurs le droit d'assister aux représentations. Je sais qu'il songeait à s'installer au théâtre Beaumarchais, mais voilà cette salle démolie et j'ignore où il transportera ses pénates. </p>
+          <p style="txt_Normal">— C'est donc une manière de Théâtre-Libre que vous voulez faire, à l'instar d'Antoine.</p>
+          <p style="txt_Normal">— Comme organisation, oui, ou à peu près. Comme esprit, ce sera exactement le contraire. Le Théâtre-Libre s'adresse à des raffinés, à des gens du monde, à des littérateurs qui savent tout et que tout lasse, et qui en sont venus à la recherche de la grossièreté parce qu'ils sont blasés universellement. Bien loin de nous tourner vers ceux-là ; nous nous adressons aux petits, aux humbles, aux ignorants et nous voulons les élever au grand Art. Est-ce possible ? Peut-on écrire des œuvres qui satisfassent à la fois les lettrés et les ignorants ? Je le crois, Eschyle et Aristophane écrivaient pour tout le monde indistinctement, mais les citoyens d'Athènes avaient tous reçu la même éducation. Les pièces de Shakespeare étaient applaudies à la fois par des gens très instruits et par la populace la moins cultivée. Pourquoi ne chercherions-nous pas aujourd'hui le même succès ? Au Théâtre-Français ce ne sont pas les spectateurs des places chères qui s'emballent le plus, ce sont au contraire ceux du paradis, et ce sont surtout ceux-là qui m'intéressent, ces petits, ces naïfs. Je serais très désireux que, au 14 juillet, on donnât <hi style="typo_Italique" rend="italic">Par le Glaive</hi> en représentation gratuite, pour juger de l'effet sur un public populaire. Nous n'écrivons pas assez pour ce public-là, qui est le vrai. Le désir de plaire au public lettré des premières, —public si éclairé, si fin, si subtil — nous entraîne trop souvent à des recherches minutieuses et sans vraie grandeur, qui s'adressent à l'esprit, pas assez au sentiment. </p>
+          <p style="txt_Normal">— Est-ce que vous préparez une pièce pour ce nouveau théâtre, avec les idées dont vous m'entretenez? </p>
+          <p style="txt_Normal">— Pas encore. Je suis occupé à terminer un volume de vers qui paraîtra en octobre.</p>
+          <p style="txt_Normal">— Le titre ? </p>
+          <p style="txt_Normal">— Mes Paradis, C’est le complément ou, si vous le voulez, la consolation des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Vous savez que dans les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>,<hi style="typo_Italique" rend="italic"> </hi>dont on a reproché le pessimisme, je montrais la misère de l'âme humaine qui a vainement cherché l'origine et la fin des choses, qui n'a trouvé de but ni de raison à la vie, et que cette amère déception désoriente et plonge dans le désespoir. Comment en effet l'homme, ; qui est un être fini, pourrait-il deviner l'absolu et l'infini ? Il ne peut concevoir l'au-delà, et il est écrasé, brisé et torturé par la constatation de son impuissance et de son néant. Tel est le sens général de ces poésies détachées qui forment mon premier poème philosophique. </p>
+          <p style="txt_Normal">Dans mon nouveau volume, <hi style="typo_Italique" rend="italic">Mes Paradis</hi>, qui n'est pas non plus didactique, je montre que l'homme, sans se préoccuper des vaines, recherches de l'absolu, peut être heureux néanmoins par les jouissances limitées que nous goûtons ici-bas, jouissances de toutes natures, non seulement grossières ou égoïstes, mais physiques, artistiques, morales ; pour être heureux il suffit d'aimer, dans le sens le plus large du mot, d'aimer tout et aussi de se faire aimer. Bien plus, je n'interdis même pas les rêveries philosophiques — et ceci qui paraît une contradiction avec l'idée des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, n'en est pourtant pas une : — on peut s'embarquer pour le pays des chimères, bâtir des systèmes sur la destinée de l'homme, échafauder des théories sur notre origine. Mais qu'on ne soit pas dupe de son imagination ; qu'on ne prenne pas des songes pour la réalité ; le jour où l'on s'apercevra qu'on s'est trompé et où la bulle de savon aura crevé, loin d'en pleurer, que l'on se contente d'en sourire, comme d'un deuil insignifiant et prévu. A cette condition, nous pouvons être heureux… ou peu s'en faut. Telle est l'idée de <hi style="typo_Italique" rend="italic">Mes Paradis</hi>. </p>
+          <p style="txt_Normal">— Je vois ouvert sur votre, table la <hi style="typo_Italique" rend="italic">Conquête du Pain</hi>. Puisque nous parlons de bonheur, pensez-vous que les anarchistes vont nous y conduire ? </p>
+          <p style="txt_Normal">— Ce livre est très intéressant, plein de vues ingénieuses et de nobles sentiments mais il est écrit par un rêveur, un chercheur d'absolu, un mystique. Kropotkine et Elisée Reclus sont deux généreux esprits, qui se croient athées et qui sont au contraire tout empreints de religiosité ; le dieu qu'ils adorent inconsciemment c'est l'humanité. Leur égalité est un rêve. Le corps social est composé d'hommes, comme le corps humain est composé de cellules. Chaque cellule dans notre organisme est différenciée par sa nature et par sa place : elles ne sont pas égales entre elles ; il y a des cellules cérébrales qui ont des fonctions nobles ; il y a d'autres cellules dans... des places beaucoup plus infimes. Cela est injuste et les dernières envient avec raison les premières ; mais c'est la condition de notre existence. De même pour le corps social. Ces rapports peuvent-ils être modifiés ? L'égalité peut-elle être réalisée ? J'en doute, hélas !</p>
+          <p style="txt_Normal">D'ailleurs, je n'en veux pas aux révoltés ; je comprends leur plainte, leur indignation, leurs réclamations. La cellule qui fait partie d'un ulcère peut dire : « Périsse le corps tout entier ! Que m'importe à moi ? Mon sort est injuste et cruel. Je ne serai toujours pas plus mal que je ne suis. » Elle peut détruire. C'est plus facile que d'améliorer. Mais qui sait où nous allons ? Ceux qui parlent d'égalité sont bien puissants. Les rêveurs qui l'ont promise au monde, vers le quatrième siècle, ont trouvé dans cette chimère la plus forte assise du christianisme. Ils n'ont pas abouti. Mais notre époque ressemble beaucoup à cette inquiète période d'incubation. </p>
+          <p style="txt_Normal">— Un dernier mot. Jouissez-vous, enfin, de vos droits civils et politiques. </p>
+          <p style="txt_Normal">— Je n'en sais rien. Pelletan affirme que oui, à cause de l'amnistie. Mais je n'ai fait et ne ferai jamais au ministère aucune démarche pour m'en assurer. Il y a vingt ans, on a envoyé <hi style="typo_Italique" rend="italic">au sieur Richepin </hi>un papier pour l'avertir qu'il était poursuivi. Si l'on veut, qu'on envoie aujourd'hui, au même sieur, un autre papier pour l'informer qu'il est amnistié. Pour moi, je ne bouge. Je possède l'exemplaire de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, sur lequel les magistrats ont noté les passages qui leur semblaient répréhensibles : il devrait être aux archives ; mais je n'ai pas besoin de dire au public comment il est venu entre mes mains. Il y a des annotations à mourir de rire. Voici un des vers incriminés dans une pièce sur l'hi ver ; </p>
+          <p style="txt_Normal">Le vent, sous les collets des messieurs boutonnés </p>
+          <p style="txt_Normal">Mettait des cents d'épingles. </p>
+          <p style="txt_Normal">Faut-il avoir l'imagination pervertie pour voir là une intention lubrique ! Je me suis souvent demandé à quelles pratiques pouvaient bien se livrer ces messieurs du parquet. </p>
+          <p style="txt_Normal">— Et reverrons-nous bientôt le texte intégral de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. </p>
+          <p style="txt_Normal">— Quand mon éditeur voudra. Je suis prêt. D'ailleurs je ne demanderai jamais rien pour moi au gouvernement. Je tutoie Bourgeois qui est mon camarade de collège. Il a, sur ma prière, décoré, mon ami Bouchor, ce qui m'a fait grand plaisir. Mais pour moi, je ne veux être jamais ni décoré ni académicien et ma condamnation ne me pèse guère. Je souhaite de m'adresser directement au public sans autre appui que celui de mes œuvres. </p>
+          <p style="txt_Normal">« Puissions-nous trouver dans le théâtre de l'Art-Social un nouveau public plus nombreux, plus instinctif, plus neuf, plus candide, plus accessible à toutes les impressions et sur qui les poètes exercent leur crédit avec plus d'autorité. » </p>
+          <p style="txt_Normal">G. STIEGLER.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

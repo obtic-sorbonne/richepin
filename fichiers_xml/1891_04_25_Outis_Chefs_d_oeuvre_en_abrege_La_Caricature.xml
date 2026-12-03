@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1891-04-25</term>
+        <term type="title">Chefs-d’œuvre en abrégé</term>
+        <term type="author">Outis</term>
+        <term type="publisher">La Caricature</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Outis, « Chefs-d’œuvre en abrégé », <hi style="typo_Italique" rend="italic">La Caricature</hi>, 25 avril 1891, p. 3.</head>
+          <p style="txt_Normal"/>
+          <p style="txt_Normal" rend="ad_local_centre-normal">SONNET RICHEPIN</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Ce qu'il me faut, à moi poète, c'est l'extrême,</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">— L'extrême en bien, l'extrême en mal, l'extrême en tout :</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Ce bon juste milieu, que la gent bourgeoise aime,</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Ne fut et ne sera jamais fait pour mon goût.</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">La médiocrité ? Zut ! — Seigneur ou bohème,</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">C'est bien. Ils ont tous deux la fièvre, et leur sang bout ;</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Rêve ou réalité, leur objet est le même :</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">C'est l'au-delà que craint le sage et veut le fou...</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Le fou, qui, d'après nous poètes, est le sage ; Le fou, qui, se moquant du public comme il faut, Dans son ciel noir ou bleu monte toujours plus haut ;</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Le fou, qui veut les pleurs pu le rire au -visage, Et qui, sauf à crever devant que vienne l'âge, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Aura goûté la vie et su ce qu'elle vaut.</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">OUTIS.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

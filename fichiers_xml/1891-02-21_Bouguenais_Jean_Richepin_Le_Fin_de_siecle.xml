@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">21/02/1891</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Bouguenais</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Fin de siècle</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Bouguenais, « Jean Richepin », <hi style="typo_Italique" rend="italic">Le Fin de siècle,</hi> 21 février 1891, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jean Richepin n’est pas électeur. — Il est privé de cette douce satisfaction, si chère à des tas de coquins et d’idiots : déposer une ou deux fois par an, un bout de papier maculé d’un nom, dans des boîtes pas propres qui s’appellent des urnes électorales. Pas électeur ! C'est-à-dire que le conseiller municipal de son quartier ne le tient qu’en médiocre estime, et ne le gratifie point chaque hiver d’une belle invitation au bal de l’Hôtel de Ville. Il y a quatorze ans, Richepin publiait un livre qui se trouve dans la bibliothèque de tout honnête homme et de tout lettré : la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, cette moderne et vibrante épopée, pleine de sève et de sang, une œuvre bien venue, robuste, qui subsistera encore quand, depuis longtemps tout le fatras des rimailleurs contemporains, même académiciens, aura été vendu au kilog chez les marchands de vieux papiers. Or, il se trouva des juges, qui ne s’appelaient pas Toutée, et qui, cependant trouvèrent que la morale avait été gravement atteinte par ces vers : </p>
+          <quote rend="quotation" style="txt_Citation">Je suis le fils d’une gueuse </quote>
+          <quote rend="quotation" style="txt_Citation">Qui, dans ses désirs, fougueuse </quote>
+          <quote rend="quotation" style="txt_Citation">Comptait ses maris par cents ; </quote>
+          <quote rend="quotation" style="txt_Citation">Si bien que les médisants </quote>
+          <quote rend="quotation" style="txt_Citation">M’appellent nœud de vipères, </quote>
+          <quote rend="quotation" style="txt_Citation">Enfant de trente-six pères, </quote>
+          <quote rend="quotation" style="txt_Citation">Sans compter tous les passants. </quote>
+          <quote rend="quotation" style="txt_Citation">Je n’ai pas connu la fille </quote>
+          <quote rend="quotation" style="txt_Citation">Qui m’a fait cette maquille </quote>
+          <quote rend="quotation" style="txt_Citation">De me cacher mon papa. </quote>
+          <quote rend="quotation" style="txt_Citation">Lorsque la mort l'attrapa </quote>
+          <quote rend="quotation" style="txt_Citation">Elle ferma la paupière </quote>
+          <quote rend="quotation" style="txt_Citation">En dansant de la croupière </quote>
+          <quote rend="quotation" style="txt_Citation">Sans dire : <hi style="typo_Italique" rend="italic">Mea culpa</hi>. </quote>
+          <quote rend="quotation" style="txt_Citation">Moi, depuis, je cours les villes, </quote>
+          <quote rend="quotation" style="txt_Citation">Tout plein de façons civiles</quote>
+          <quote rend="quotation" style="txt_Citation">Cherchant mon père avec soin, </quote>
+          <quote rend="quotation" style="txt_Citation">J’ai fouillé partout, bien loin </quote>
+          <quote rend="quotation" style="txt_Citation">Et, ma foi, je désespère </quote>
+          <quote rend="quotation" style="txt_Citation">De jamais trouver ce père, </quote>
+          <quote rend="quotation" style="txt_Citation">Une aiguille dans du foin ! </quote>
+          <quote rend="quotation" style="txt_Citation">En attendant il faut vivre </quote>
+          <quote rend="quotation" style="txt_Citation">Et payer quand on est ivre, </quote>
+          <quote rend="quotation" style="txt_Citation">Donc, je vole. C’est charmant ! </quote>
+          <quote rend="quotation" style="txt_Citation">Et c'est bien mon droit vraiment. </quote>
+          <quote rend="quotation" style="txt_Citation">Car si je vole à la ronde, </quote>
+          <quote rend="quotation" style="txt_Citation">C’est ce monsieur Tout-le-Monde. </quote>
+          <quote rend="quotation" style="txt_Citation">L’ancien mari de maman. </quote>
+          <p style="txt_Normal">Et le poète vaillant, sincère, dont les œuvres ne fleuraient point les écœurants parfums pourléchés sous des robes de marquises, mais avaient d’âcres senteurs, plus capiteuses et plus saoulantes, dont les vers étaient un nouvel et superbe ornement à notre littérature anémiée, fut condamné ; il fit un mois de prison, fut privé de ses droits civils. </p>
+          <p style="txt_Normal">Or malgré l’acharnement de la justice, Richepin, qui est un mâle, a marché droit son chemin ; il a continué son œuvre, a chanté de nouveaux vers : <hi style="typo_Italique" rend="italic">la Mer</hi>, <hi style="typo_Italique" rend="italic">les Blasphèmes</hi>, et les admirables poèmes qu’il sème en les colonnes du <hi style="typo_Italique" rend="italic">Gil Blas</hi>. Il a écrit des romans qui s’appellent <hi style="typo_Italique" rend="italic">la Glu, Braves Gens, le Cadet</hi> ; il a pris d’assaut une des meilleures places — malgré la condamnation, malgré la privation de droits civils et politiques. Chaque fois que la justice a fourré son nez dans la littérature, sous prétexte d'enlever les immondices, cette pauvre vieille n’a fait que des bêtises, sinon des infamies. Au lieu d’emporter et de jeter au dépotoir les écrits vraiment malpropres, elle s’est attaquée aux œuvres fortes, aux plus merveilleuses pages de Flaubert, de Richepin ; elle a traité comme un criminel ce pauvre et si jeune Desprez dont le talent naissant s’était révélé en une puissante étude : <hi style="typo_Italique" rend="italic">Autour du Clocher</hi>. Elle a tué cet adolescent en ces prisons où elle engraisse les voleurs, les assassins, les maquereaux. </p>
+          <p style="txt_Normal">On a dit ces derniers jours que Jean Richepin allait être lavé, judiciairement, de la condamnation qui le frappa jadis, qu’on lui restituerait le droit de voter. Est-ce possible qu’on convienne enfin, dans le monde judiciaire, administratif, bureaucratique, que la justice est une aveugle, qui frappe à tort à travers, et dont on doit réparer les injustices ? car ce n’est pas une faveur qu’on accordera au poète des gueux, en le réhabilitant. </p>
+          <p style="txt_Normal">Ce sera tout simplement une phénoménale bêtise que le garde des sceaux effacera ; une tache qu’il enlèvera de la robe graisseuse de sa pupille Thémis, la vieille fille rageuse, acariâtre, hautaine, qu’on ne respecte plus, et dont on lève publiquement les jupes — non pour adorer jusqu’en ses plus secrètes hideurs la peu respectable coquine, mais pour lui administrer le seul hommage qu’elle mérite ! une bonne et vigoureuse fessée. </p>
+          <p style="txt_Normal">BOUGUENAIS.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

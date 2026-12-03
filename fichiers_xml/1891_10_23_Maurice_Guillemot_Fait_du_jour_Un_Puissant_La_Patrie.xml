@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1891-10-23</term>
+        <term type="title">Fait du jour – Un Puissant</term>
+        <term type="author">Maurice Guillemot</term>
+        <term type="publisher">La Patrie</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Guillemot, « Fait du jour – Un Puissant », <hi style="typo_Italique" rend="italic">La Patrie</hi>, 23 octobre 1891, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La reprise à la Comédie-Française, — si éprouvée par l’<hi style="typo_Italique" rend="italic">Ami de la Maison </hi>(qui ne le fut pas), — de la pièce de Richepin, <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, replace devant l’objectif de l'actualiste cette silhouette très originale de poète, cette fière et musclée personnalité de puissant, qu’est et demeure le chantre des <hi style="typo_Italique" rend="italic">Gueux</hi>, de <hi style="typo_Italique" rend="italic">la Mer</hi>, des <hi style="typo_Italique" rend="italic">Caresses </hi>; parmi l'incolore et fade multitude des écrivaillons et des rimeurs de maintenant, parmi toutes ces doublures sans talent, sans originalité qui essaient de sauter du tremplin du journalisme dans l’arène de la littérature dramatique ou autre, celui-là, c’est l'athlète aux veines saillantes, aux membres toujours bien en forme, — c’est un <hi style="typo_SC" rend="small-caps">puissant</hi>.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Combien lointaines les aventures pittoresques des débuts, ces chevauchées fantaisistes dans des mondes divers, ces incursions au pays de l'argonchie, ces en-allées aventureuses sur l'Océan, ces séjours bienheureux aux roulottes des Romani !</p>
+          <p style="txt_Normal">L’homme qui, à certains soirs de mélancolie sous la lampe familiale, regrette peut-être encore ces paradis perdus, s’est assagi avec les années, et besogne à présent son bon labeur de lettres en une existence calme qu’égayent parfois comme de souvenirs de liberté les <hi style="typo_Italique" rend="italic">rra</hi> et les <hi style="typo_Italique" rend="italic">fla</hi> du tambour dont il joue en dilettante. Oui, c’est amusant, ces bruits de fête ou de guerre, ces roulements de parade qui crépitent au haut de la maisonnette dans le cabinet de travail du poète ; lui, est étrangement vêtu d’une ample robe de chambre rouge à boutons d’acier, complément très naturel de sa tête énergique de prince indien, les cheveux crépus en toison rebelle, la barbe mangeant la peau brunie par les hâles de la mer.</p>
+          <p style="txt_Normal">Des fenêtres la vue s’étend sur l’automnal décor d'un grand parc abandonné, le ciel bas de Paris tout hachuré par les linéaments japonais des branches que la rafale dénude ; les habitations du quartier lointain, de l'autre côté du chemin de fer de ceinture, sont indistinctes, et les talus pelés, comme enlaidis de taies, cachent la triste banlieue parisienne, les taudis de la route de la Révolte, les usines de Levallois dont les longues cheminées empuantit et noircissent l’atmosphère. A l'entour immédiat ne vient aucune rumeur taquine ou distrayant, peu de voitures, pas de passants, nulle agitation et les matinées sont fécondes de belle prose et de vers sonores, pour le poète qui dès patron-minette se met au travail.</p>
+          <p style="txt_Normal">Non loin Bergerat paradoxise, Besnard <hi style="typo_Italique" rend="italic">besnardise</hi>, et Audran pianote ; c’est un coin très artiste, là-bas, au bout de l’avenue de Villiers ; Henri Becque jadis en était, qui maintenant retourné à la rive gauche, achève ses <hi style="typo_Italique" rend="italic">Polichinelles</hi> dans un très vieil hôtel imposant et silencieux de la rue de l'Université.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Richepin, Coquelin, Scapin, toute cette euphonie de désinences est bien artiste et bien parisienne ; une voix qui claironne en de beaux vers les fantaisies d'un humoriste moliéresque, du bon esprit gaulois, un bel organe de scène, un fameux talent de styliste, telle la trilogie. Bravo !</p>
+          <p style="txt_Normal">Depuis la mort de Victor Hugo, le grand porte-lyre, le vers français, qui pour beaucoup n’est qu’une façon d’ouvrager de la prose, n’a trouvé qu’en Richepin le dompteur jamais las.</p>
+          <p style="txt_Normal">Fi des sonnets, des odes vite essoufflées, des alexandrins s’en allant deux à deux d’un train-train monotone, des faits-divers rimaillés, des saynètes à dire, lui, Richepin, il a le souffle, l’envergure, et la magie de son verbe égale la richesse de sa pensée, lui seul maintenant est capable de fondre ces coulées de mots, ces grandes pièces d’art faites d'un seul jet ; il a retrouvé pour le théâtre, qui s'enmodernise d’un réalisme terre à terre, — les superbes manières du temps de Hernani et de Ruy-Blas, et il est dans son œuvre dramatique des tirades qui évoquent la grande époque.</p>
+          <p style="txt_Normal">Son dialogue très vivant par la façon dont le rythme est coupé l’est rendu plus encore par tout l'esprit qui y scintille de mille paillettes ; Richepin n’a pas emprunté qu’un titre à Poquelin, — encore la même désinence ! — il lui a pris aussi un peu de sa verve endiablée ; ses personnages existent, se remuent, s'agitent, intéressent, passionnent, on les connaît après les avoir vus, on s’en souvient, « ils sont, parce qu’ils sont ».</p>
+          <p style="txt_Normal">Quel est donc le sujet de ce <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, prétexte à cet article ? Rien ou presque rien ; l’analyse qu’on en voudrait faire ne serait pas compliqué ; mais cela vaut par un exquis badinage, par un régal d’art très spécial ; c’est avec un souffle moindre que furent écrits le <hi style="typo_Italique" rend="italic">Passant</hi> de Coppée et le <hi style="typo_Italique" rend="italic">Baiser</hi> de Banville, je ne parle qu’au point de vue de la forme, car dans la pièce reprise au Théâtre-Français, il y a un véritable fond de comique et de bon comique, greffé il est vrai sur l’ancêtre génial, Molière ; cette scapinade n'a pas dégénéré, et certaines pages en sont tout à fait délicieuses.</p>
+          <p style="txt_Normal">*** </p>
+          <p style="txt_Normal">Ici deux gars s’aimaient jusqu’à la pâmoison</p>
+          <p style="txt_Normal">Et cela m’a valu trente jours de prison !</p>
+          <p style="txt_Normal">C'est ainsi que dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> censurée, Richepin a suppléé aux quelques vers abolis par le rigoriste d’gantas ; cette condamnation paraît invraisemblable aujourd'hui à qui relit le passage incriminé ; on en avait vraiment de la pudibonderie à l’époque !</p>
+          <p style="txt_Normal">Et voilà pourquoi le poète romancier n'est pas décoré; la fooôrme exigerait, paraît-il, qu'un décret fut rendu pour annuler cette perte des droits civils et de la Légion d’honneur; rendez-le, mon Dieu, on gracie tant de criminels que celui-là pourrait bien être du nombre, et tout le monde applaudira à cette remise des choses en leur place ; parmi l’incolore et fade multitude des écrivaillons et des rameurs de maintenant, parmi toutes ces doublures sans talent, sans originalité, qui essaient de sauter du tremplin du journalisme dans l’arène de la littérature dramatique ou autre, celui-là, c’est l’athlète aux veines saillantes, aux membres toujours bien en formes, c’est un <hi style="typo_Italique" rend="italic">puissant</hi>.</p>
+          <p style="txt_Normal">Maurice Guillemot.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1891-12-02</term>
+        <term type="title">“Fin-de-siècle” acquitté</term>
+        <term type="author">Georges Brégand</term>
+        <term type="publisher">Le Fin de siècle</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Brégand, « “Fin-de-siècle” acquitté », <hi style="typo_Italique" rend="italic">Le Fin de siècle</hi>, 2 décembre 1891, p. 1.</head>
+          <p style="txt_Normal">
+            <hi style="typo_gras" rend="bold">(Suite de notre enquête.)</hi>
+          </p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">CHEZ JEAN RICHEPIN </p>
+          <p style="txt_Normal">– Comment ! les <hi style="typo_Italique" rend="italic">Marrons pornographes</hi> sont poursuivis, s'exclama le vigoureux poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> ! Que me dites-vous là ? Voyons, c’est une plaisanterie, confessez-le ; en tous cas elle est bien mauvaise. </p>
+          <p style="txt_Normal">Et Jean Richepin tourne et retourne avec stupéfaction le numéro du <hi style="typo_Italique" rend="italic">Fin de Siècle</hi> que nous lui montrons sans pouvoir arriver à trouver l'intention délictueuse du dessinateur. </p>
+          <p style="txt_Normal">— Voyez-vous, nous dit-il après s'être remis de sa surprise, plus je réfléchis, et plus je demeure convaincu que l’obscénité n’est que dans l'œil de celui qui la découvre. — Je suis dessinateur et, chastement, parce que je la trouve belle et de formes pures, je dessine une femme nue... il est bien évident pour moi que les gens sur la chair desquels mon dessin fera de l’effet sont des libidineux. J'ai toujours protesté contre de pareils abus de la justice et je protesterai toujours. Il y a vraiment dans le cas présent un abus parfaitement qualifié : le dessin de Balluriau est charmant, délicatement enlevé, ne renferme pas un atome de nu, et on le poursuit ! </p>
+          <p style="txt_Normal">Dans la voie où s’engage le Parquet il n’y a pas de limite. Que vont devenir alors les dessinateurs ? Ils ne pourront même plus représenter un jardin, car on sera toujours libre de leur dire que les arbres qu’ils reproduisent ont des positions obscènes ! </p>
+          <p style="txt_Normal">Ah ! l’hypocrisie qui a envahi la société contemporaine fait faire de belles choses ! Jamais on n’a vu une pareille crise de grotesque pudibonderie. Après des poursuites pareilles nous n’aurons plus le droit de nous moquer de la pudeur britannique. Qu’allons-nous devenir si nous allons chercher à Londres des enseignements sur notre vie publique </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

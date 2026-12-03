@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1892</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1892-02-09</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">Maurice Bouchor</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Bouchor, « Jean Richepin », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 9 février 1892, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">J'avoue très humblement que j'ai les doigts un peu gourds pour tenir la plume agile du journaliste. D'habitude, je retourne la mienne sept fois dans l'encrier avant d'en ramener une épithète : mauvais précédent pour improviser une page, sentie et juste, sur un beau caractère, un merveilleux talent, une œuvre que je crois très haute et qui m'est chère. Pourtant j'accepte avec gratitude l'occasion offerte de dire en peu de mots ce que je pense de Jean Richepin. Cela soulage le cœur, lorsqu'on aime un homme et qu'on l'admire depuis vingt ans, de le dire une fois sans réticence. Tant pis pour ceux qu'attriste une louange sincère donnée à autrui.</p>
+          <p style="txt_Normal">Il est vrai que l'amitié qui nous lie, Richepin et moi, peut me rendre suspect. La chronique, parfois occupée de bien petites choses, et les preuves que Richepin m'a données devant tous de cette amitié, en paroles ou en actes, ne me permettraient pas de la dissimuler, si je tentais de le faire pour donner plus de prix à mon éloge. Quel remède à cela ? Avouons de bonne grâce que ces lignes sont écrites par un ami. Aussi bien, m'eût-on demandé mon sentiment sur Richepin, si une intime affection ne m'unissait a lui ? D'autres eussent parlé du poète avec plus de compétence ou d'autorité. Puis, ne convient-il pas de retourner le jugement usité en pareil cas ? Je n'admire pas Richepin parce qu'il est mon ami ; c'est au contraire la magnifique aurore de son talent qui m'éblouit, il y a vingt ans, et qui m'at- tira vers lui avant que la pratique de sa fidèle amitié m'eût fait sien pour toujours.</p>
+          <p style="txt_Normal">C'est un souvenir qui m'émeut encore. Barbiste de quinze ans, déjà fort barbu, je traversais, un jeudi de promenade, le jardin du Luxembourg ; mon compagnon (jeune frère de Paul Bourget) et moi-même nous étions rivés ensemble comme deux alexandrins à rimes plates, et nous devisions des séduisantes et bizarres nouveautés du Parnasse. Richepin, à peine envolé de l'École normale, nous rencontra ; comme il connaissait mon camarade de chaîne, une rapide présentation eut lieu, à l'insu du pion qui affectait de se promener, le pauvre homme, sans avoir rien de commun avec notre lamentable bande. Toute la nuit je rêvai de Richepin. Il incarnait pour moi ce qu'ingénument je voulais être : le poète, celui qui vit « pour l'amour du laurier » et qui est sûr de le cueillir, l'être inspiré dont la parole douce et forte subjuguera la foule et traversera les siècles. Richepin « portait fièrement la honte d'être beau », suivant une ingénieuse expression de Mendès ; et personne de notre petit groupe, en le voyant pour la première fois, ne douta jamais de son triomphe prochain.</p>
+          <p style="txt_Normal">Certes, la mâle beauté de Richepin lui a suscité beaucoup d'ennemis. C'est trop naturel. Rien que ses cheveux, ses noirs cheveux, qui ont l'impudence de friser- ils s'obstinent à le faire, malgré la quarantaine et la tonsure — ne dénotent-ils pas un insupportable poseur ? et ces yeux de cuivre ? et ce teint de bistre ? et cette barbe légère, laissant voir le menton énergique, cette barbe de prêtre oriental, croyez-vous que ce soient chose naturelle ? Avons-nous affaire à Lucius Vérus ou à Caracalla, ou à quelque prince du Touran, ou peut- être au Syrien frisé, savant dans les choses occultes, « qui mange du tambour et boit de la cymbale ? » Eh bien, non ; nous avons affaire à un homme qui est la simplicité même, mais en qui la nature a réalisé une harmonie assez rare, tant elle est parfaite, du dedans et du dehors.</p>
+          <p style="txt_Normal">Richepin sent le poète d'une lieue ; sa tête, autant que son œuvre, témoigne de ce qu'il est. Qu'y faire ? Il faut se résigner. Je l'ai vu tondu ras, en petites moustaches comme un sous-officier, glabre comme un acteur ; de toutes ces facons il me sembla déguisé. Pour être parfaitement naturel, il faut qu'il soit la vivante image de ce Tiarko que, dans un de ses romans, il fait apparaître à Miarka, la fille à l'ourse, dans toute la splendeur d'une barbare et mystérieuse royauté.</p>
+          <p style="txt_Normal">Si le premier aspect de Richepin m'avait émerveillé, je le fus bien plus encore lorsque je connus ses vers. Comme poète, il ne ressemblait à aucun de ceux qui formaient alors un groupe un peu trop homogène. Il se détachait de tous par la netteté, la vigueur, l'éclat de ses images ; d'une façon encore plus saisissante, par la source de son inspiration. Il allait au peuple, et a ce que le peuple a de plus vrai ; l'âme de la foule était en lui, il en savait toutes les rêveries et toutes les colères. Ce n'est pas une petite gloire pour Richepin d'avoir écrit des chansons, autrement savoureuses que toutes celles qu'on fit avant lui, et que nul écrivain, selon moi, n'a égalées depuis. Il y en a, dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et dans la Mer, qui sont de purs chefs-d'œuvre, sans rien qui sente l'artificiel ou l'imitation. Grâce à un instinct qu'il me faut bien qualifier de génial, car c'est le mot juste, Richepin a retrouvé les sources vives de l'inspiration populaire ; et il a écrit des chansons qui, par la profondeur de l'émotion comme par la perfection de la forme, méritent de vivre éternellement.</p>
+          <p style="txt_Normal">J'admirai aussi, sans nulle restriction, le métaphysicien que Richepin était à ses heures, et les splendides blasphèmes qu'il lançait contre le ciel. Depuis, ma philosophie s'est passablement modifiée, et je crois que celle de Richepin n'est pas restée aussi entière qu'elle était. Il voit plus large qu'au temps de ses juvéniles ardeurs de Polyeucte à rebours ; son esprit s'est apaisé tandis que son cœur se faisait plus humain et plus pro- fond. Je me rappelle en souriant que des niais crurent morte notre amitié parce que, dans une préface restée célèbre, Richepin me reprochait tendrement mon sang bleu d'Arya et mes six mille ans d'hérédité dévotieuse. Excusez du peu ! Mais n'est-il pas bien saugrenu de croire que des rêveries sur la spiritualité de l'âme ou l'éternité de la matière peuvent porter atteinte a une inviolable amitié ? Je pense, d'ailleurs, que nul blasphème ne saurait atteindre Dieu, et que les beaux vers le glorifient toujours. Aucun poète de la génération actuelle n'a la puissance de Richepin, la splendeur de ses images, l'emportement de son lyrisme. Ses odes révoltées sont toujours traversées par un souffle qui les purifie.</p>
+          <p style="txt_Normal">Je ne suis pas grand clerc en matière de roman; mais je puis dire que, là encore, Richepin a prouvé la force, l'éclat, la diversité de son admirable talent. <hi style="typo_Italique" rend="italic">Madame André</hi> est une étude psychologique de premier ordre ; le début et la fin de Césarine sont, à mon avis, ce qui a été écrit de plus vrai, de plus fort, de plus poignant en fait d'impression sur la Guerre et sur la Commune. On ne peut douter un seul instant que cela ait été vu, vécu, souffert. Dans ces pages toutes simples, d'une extrême intensitéde vision et d'émotion, Richepin a fait acte de grand prosateur.</p>
+          <p style="txt_Normal"><lb/>Je n'ai rien dit encore de l'auteur dramatique. Que Richepin ait le don du théâtre à un rare degré, cela fut évident dès sa première pièce, la Glu — en dépit de certaines critiques très âpres qui ne l'empêchèrent point d'avoir la vie longue et de passionner la foule. Richepin put ensuite donner une forme tangible à son idéal de poète, lorsqu'il fit représenter Nana-Sahib, qu'il joua lui-même d'une façon inoubliable. Ce n'était point un chef-d'œuvre ; mais que de froids chefs-d'œuvre, selon la for- mule, je donnerais pour ce magnifique élan de lyrisme, pour ces cris jaillis du cœur, pour cette poésie ardente comme un soir de l'Inde !</p>
+          <p style="txt_Normal"><lb/>Ainsi que tout poète qui songe à incarner ses rêves, Richepin voulait être joué à la Comédie-Française. Sa place était marquée d'avance dans la maison de nos classiques. On le fit un peu at- tendre, comme il sied, avant de l'admettre à tenir l'affiche toute une soirée, et je ne le regrette pas trop, puisque, pour amuser son impatience, on lui laissa écrire deux pièces charmantes, Monsieur Scapin et le Flibustier. L'une est un badinage exquis, que seul pouvait signer l'incomparable artiste qu'est Richepin ; l'autre, une idylle populaire pleine de naturel et de tendresse, fleurant bon le vent du large, et traversée par une saine, une robuste gaieté.</p>
+          <p style="txt_Normal">Voici enfin que le poète va satisfaire sa plus intime ambition. Ce soir même il verra vivre, palpiter sur les planches, les personnages d'un drame conçu de- puis longtemps, écrit il y a plus de cinq années, d'abord reçu a demi, courageusement remanié, enfin accepté d'une façon définitive. Il ne m'appartient pas de parler de cette œuvre. Je la sais grande et noble, vivifiée de tout ce que Richepin a en lui d'humaine passion, de tendresse virile, d'héroïque enthousiasme.</p>
+          <p style="txt_Normal">L'issue sera-t-elle une victoire ? Certes, je le crois fermement, bien que je n'ignore pas quelle bizarre Providence préside au sort des batailles dramatiques ; et, ce soir, mon cœur battra plus fort que celui de Richepin, confiant, malgré sa modestie, dans la vitalité de son œuvre. Il peut se dire qu'il aura toujours le dernier mot</p>
+          <p style="txt_Normal"><lb/>MAURICE BOUCHOR</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

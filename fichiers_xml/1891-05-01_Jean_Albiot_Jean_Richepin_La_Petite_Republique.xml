@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1891-05-01</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Jean Albiot</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Petite République</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Albiot, « Jean Richepin » <hi style="typo_Italique" rend="italic">La Petite République</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mai 1891, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Est-ce assez bête, ce procès fait à Richepin ! II n’en sera pas moins le maître littérateur puissant, rayonnant de santé et de belle humeur, celui qui, de nos contemporains, communie le plus souvent à la table de maître François. En vérité, les hommes de loi de notre pays ont-ils juré de reculer les limites du ridicule et de la mesquinerie méchante ? Dieu sait pourtant s’ils ont l’habitude de laisser passer une occasion de se signaler. Qu’arrive-t-il ? — Est-ce ignorance d’un cancre de robe, qui pour avoir trouvé dans une publication aux intentions obscènes un article de Richepin, s’est figuré que Richepin collaborait à cette publication ? Cet homme, qui aurait dû interroger et s’instruire avant de prendre une résolution aussi grave, ne saurait-il pas que l’œuvre d’un littérateur est, du jour où elle est devenue publique » la disposition de tous ? Si un malpropre quelconque s’avisait de faire illustrer, avec tous les détails que comporte le sujet, la page de Gargantua où les servantes de Grandgousier discutent sur les attributs de leur jeune maître, le parquet mettrait-il en cause Jean-François Rabelais en même temps que l’éditeur de l’œuvre et le dessinateur ? Ce serait vraiment drôle, et pourtant pas plus drôle que ce que nous voyons se produire aujourd’hui. Jean Richepin collabore-t-il au journal Fin de Siècle ? Non. Jean Richepin a-t-il été consulté sur la publication d’un article de lui dans ce journal ? Non. — Quel juriste oserait poursuivre, avec le gérant de ce journal, Jean Richepin, devenu complice sans se douter seulement de l’existence et de ce journal et de ce gérant ? Je ne suis pas de ceux qui invoquent à tout propos la raison d’Etat ; cependant le garde des sceaux aurait grand tort, ici, à mon avis, de laisser commencer une procédure déshonorante pour le corps judiciaire qui est sous sa dépendance. A moins que la magistrature n’ait voulu répondre à la fière déclaration de Jean Richepin, à propos de la condamnation encourue pour la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, qu’il ne daignait pas demander sa réhabilitation, que c’était à la justice qui l’avait condamné à aller vers lui, qu’il n’était ni d’humeur ni de tempérament à faire le premier pas vers elle. Voyez-vous un grincheux, en quelque coin du parquet, disant : Eh ! bien, nous allons lui montrer qui nous sommes, à cet écrivain ! Encore une fois, même en cette hypothèse, ce procès n’aura pas lieu. Douteriez-vous du bon sens de M. Fallières, ministre de 1a justice ? </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

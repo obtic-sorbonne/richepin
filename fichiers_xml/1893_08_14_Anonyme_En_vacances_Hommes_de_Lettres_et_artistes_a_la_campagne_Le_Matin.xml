@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1893</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1893-08-14</term>
+        <term type="title">En vacances – Hommes de Lettres et artistes à la campagne</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Matin</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « En vacances – Hommes de Lettres et artistes à la campagne », <hi style="typo_Italique" rend="italic">Le Matin</hi>, 14 août 1893, p. 1.</head>
+          <p style="txt_Normal">
+            <hi style="typo_gras" rend="bold">Les poètes – Un éditeur encourageant – Des Ternes au Port-Blanc – Une lettre de M. Richepin – Une muse en sommeil – Farniente général.</hi>
+          </p>
+          <p style="txt_Normal">Pour faire des vers, il faut avoir des rentes ou faire de la prose pour s'en procurer. Cet axiome de vérité vitale nous revenait, hier, en entendant un gros éditeur, flatteusement dénommé le père nourricier des nourrissons des Muses, nous exposer sa sollicitude à l'égard des poètes novices. </p>
+          <p style="txt_Normal">– Je reçois, en moyenne, quatre cents manuscrits, plus ou moins, en vers, par an, nous disait-il. Le printemps, qui grise les cervelles, est naturellement l'époque la plus féconde. Si le rapport de mon lecteur attitré est favorable, j'entre en pourparlers avec l'auteur et, suivant le format, le nombre de pages, les caractères, le papier qu'il désire, cela lui coûte de huit cents à mille francs l'édition de 500 volumes.</p>
+          <p style="txt_Normal">– Lui <hi style="typo_Italique" rend="italic">rapporte</hi>, vous voulez dire </p>
+          <p style="txt_Normal">– Pas du tout. Un recueil de poésies est un cadeau qu'on fait à ses amis et non une affaire commerciale. Il s'en vend vingt, dix, cinq ou pas du tout et, en cas de succès, de 20 à 60 francs de recettes brutes, soit 700 à 900 francs de perte. Les versificateurs que nous-pouvons éditer à nos frais sans trop de risques, et auxquels nous allouons un tant pour cent sur la vente, sont à peine une dizaine. </p>
+          <p style="txt_Normal">– Murger avait donc raison de plaindre ses camarades de bohème, lorsque les vers s'y mettaient.</p>
+          <p style="txt_Normal">– Oh oui.</p>
+          <p style="txt_Normal">Il est bien évident que ceux des chasseurs de rimes dont nos questions sont venues troubler les villégiatures rêveuses ne s'appellent ni Rodolphe, ni Schaunard mais, tout bourgeoisement, MM. Jean Richepin, José-Maria de Heredia, etc., solides routiers ou écrivains vendables.</p>
+          <p style="txt_Normal">
+            <hi style="typo_gras" rend="bold">Chez M. Richepin.</hi>
+          </p>
+          <p style="txt_Normal">9, rue Galvani, aux Ternes, nous cherchons en vain, à travers les feuillages du jardin spacieux, aux fenêtres flanquées de volets verts de la maison blanche, les cheveux bruns bouclés, la barbe en pointe, la robe rouge ornée de boutons dorés, qui constituent le physique et le costume d'intérieur du maître du lieu.</p>
+          <p style="txt_Normal">– Monsieur est à la mer, avec madame, ses enfants et le chien, répond un brave jardinier aux oreilles agrémentées d'anneaux d’or.</p>
+          <p style="txt_Normal">Deux jours après, nous recevions la lettre suivante</p>
+          <p style="txt_Normal">Port-Blanc, à la Fourbûrie, en Saint-Lunaire (Ille-et- Vilaine)</p>
+          <p style="txt_Normal">Mon cher confrère,</p>
+          <p style="txt_Normal">Je suis, comme tous les ans, à la mer pour quatre mois. Je me lève à l'aube, me couche à neuf heures et demie, vis en plein air et au soleil, le plus que je peux. Marche, chasse, pêche, bicyclette En préparation un drame, une comédie. Mais, surtout, la dernière mise au point de <hi style="typo_Italique" rend="italic">Mes Paradis</hi>, volume de vers annoncé voilà tantôt dix ans, dont je suis en gésine depuis et qui paraîtra sûrement dans les premiers jours de 1891. Il fait suite et pendant aux <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. </p>
+          <p style="txt_Normal">Jean Richepin. </p>
+          <p style="txt_Normal">Le sujet du drame en vers est emprunté à l'époque de la Jacquerie titre provisoire : les <hi style="typo_Italique" rend="italic">Jacques </hi>; la comédie est moins avancée. Il est probable que, suivant l'habitude de l'auteur qui garde longtemps ses œuvres, comme il nous l'écrit, « en gésine », la fable et le titre définitifs n'en seront dévoilés que lors de l'enfantement parfait. Quant au <hi style="typo_Italique" rend="italic">Flibustier</hi>, de l'Opéra-Comique, que la lettre, en sa modeste brièveté, passe sous silence, on sait que c'est la pièce du Théâtre-Français, en alexandrins, telle quelle, allégée de deux cents vers environ, que le compositeur russe César Gui a transformée en comédie lyrique.</p>
+          <p style="txt_Normal">Rendons à César ce <hi style="typo_Italique" rend="italic">cui</hi> lui appartient, ajoutait, en un récent communiqué, le désintéressé librettiste.</p>
+          <p style="txt_Normal" rend="ad_local_normal_gras">Lyrisme et cyclisme.</p>
+          <p style="txt_Normal">– Comment, interrogera plus d'un, ces travaux se concilient-ils avec la marche, la chasse, la pêche, le cyclisme ?</p>
+          <p style="txt_Normal">La vie de Richepin va se charger de répondre :</p>
+          <p style="txt_Normal">Né en Algérie, au cours, d'un séjour passager de son père, chirurgien-major de l'armée, il a gagné, sous un rayon de soleil, non seulement l'amour des rythmes et des costumes flamboyants, mais cette passion des exercices du corps que célèbrent les chants de là-bas. Une fois, il s'en ira lutter avec un hercule de foire. Maintenant, les courses folles en bicyclette, qu'un chroniqueur féru d'à-propos qualifierait de Pégase d'acier, le transportent. Entre temps, il chante, il compose ; il a joué autrefois, à la Porte-Saint-Martin, le principal rôle d'une <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> de son cru ; il fait parler, à l'occasion, des marionnettes pour amuser ses deux fillettes et son garçon. Il est vrai que, s'il travaille huit heures par jour pendant des semaines, il n'alignera pas un vers ou une phrase pendant des moitiés de mois.</p>
+          <p style="txt_Normal">– Quand je me sens, en train, racontait-il, quand la pièce, les romans longtemps mûris sont à la période d'éclosion, j'écrirais, sans efforts et sans ratures, aussi bien sur un coin de table d'hôtellerie villageoise que dans ma maisonnette des Ternes.</p>
+          <p style="txt_Normal">Voilà l'existence journalière de Richepin au Port-Blanc, augmentée de cette douceur qu'il ne s'occupe, en ce moment que de vers. Ce qui n'empêche pas, malgré son aversion pour le langage courant, que le romancier de <hi style="typo_Italique" rend="italic">Madame André</hi> et de <hi style="typo_Italique" rend="italic">l'Aimée </hi>ne soit l'un de nos premiers prosateurs. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

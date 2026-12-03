@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1892</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1892-11-27</term>
+        <term type="title">Chez Jean Richepin</term>
+        <term type="author">Jacques Daurelle</term>
+        <term type="publisher">Le Journal</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jacques Daurelle, « Chez Jean Richepin » <hi style="typo_Italique" rend="italic">Le Journal </hi>27 novembre 1892, p. 2.</head>
+          <p style="txt_Normal">Étant dans le voisinage de la rue Galvani, pouvais-je ne pas aller chez Jean Richepin qui, je ne l'ignorais point, doit dire une poésie à l'inauguration du buste de Banville ? Il est vrai que je n'ignorais pas davantage quelles difficultés il faut vaincre avant de parvenir jusqu'au « farouche touranien ». Heureusement, il est, parfois, des accommodements, même avec Jean Richepin. J'ai donc pu l'aborder. Je l'ai trouvé à son bureau de travail, en costume combien peu bourgeois : veston rouge, sandales rouges, jarretières rouges ajustant une culotte noire à des bas noirs.</p>
+          <p style="txt_Normal">— Vous venez en rédacteur du <hi style="typo_Italique" rend="italic">Journal</hi>… Très bien fait, votre journal…. Oui, vraiment, très bien fait... et digne de son grand succès… Je le devinais, au reste, connaissant le talent de votre directeur…</p>
+          <p style="txt_Normal">– Et je viens causer un peu avec vous de Banville.</p>
+          <p style="txt_Normal">— Je l'ai beaucoup connu et je l’aimais beaucoup. C'est le seul littérateur dans l'intimité duquel je me suis complu, car je ne vais jamais chez mes confrères, je les connais tous, mais ne les fréquente pas : je vis en sauvage.</p>
+          <p style="txt_Normal">— Vous allez, je l'espère, me confier sur Banville quelques souvenirs personnels ?</p>
+          <p style="txt_Normal">— On a tout écrit sur lui. Cependant, je puis vous rappeler qu'il m'avait chargé de lire aux artistes de l'Odéon une pièce de lui, <hi style="typo_Italique" rend="italic">Esope</hi>, une pièce en vers, en trois actes, d'une envolée sublime. Porel devait la monter dans un délai assez bref. Il a déménagé, et ses successeurs ne me parlent de rien. Encore une fois, cette pièce de Banville est admirable. La Comédie-Française devrait la réclamer et la jouer. Je suis sûr que Mounet-Sully remplirait à merveille le premier rôle, bien qu'il s'agisse d'Esope, c'est-à-dire d'un personnage au corps contrefait. Mais dans ce corps contrefait habitait une âme élevée, un peu triste, à laquelle Banville a prêté des paroles superbes. »</p>
+          <p style="txt_Normal">Je transmets à M. Jules Claretie et à Messieurs de la Comédie l'idée de Jean Richepin, qui, j'en suis sûr, sera trouvée excellente par eux et par tous nos confrères. </p>
+          <p style="txt_Normal">JACQUES DAURELLE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

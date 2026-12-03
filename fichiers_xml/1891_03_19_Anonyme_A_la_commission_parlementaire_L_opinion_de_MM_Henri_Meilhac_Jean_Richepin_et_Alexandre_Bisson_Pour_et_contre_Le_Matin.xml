@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1891-03-19</term>
+        <term type="title">A la commission parlementaire – L’opinion de MM. Henri Meilhac, Jean Richepin et Alexandre Bisson – Pour et contre</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Matin</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « A la commission parlementaire – L’opinion de MM. Henri Meilhac, Jean Richepin et Alexandre Bisson – Pour et contre », <hi style="typo_Italique" rend="italic">Le Matin</hi>, 19 mars 1891, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">M. Henri Meilhac a dit que, vu les tendances de plus en plus manifestes du public à rechercher les scènes grivoises et risquées au théâtre, il fallait craindre que ce goût du public exerçât une influence sur les auteurs et les poussât à satisfaire ce penchant.</p>
+          <p style="txt_Normal">Or, a conclu l’auteur de <hi style="typo_Italique" rend="italic">Ma Cousine</hi>, la censure est nécessaire pour arrêter les auteurs et le public sur cette pente.</p>
+          <p style="txt_Normal">M. Jean Richepin a formellement demandé l’abolition de la censure, en se défendant d’en faire une question personnelle. L’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> a déclaré ne pas voir pourquoi on empêchait les auteurs de mettre à la scène ce qui leur convenait. </p>
+          <p style="txt_Normal">« Ce n’est pas, a-t-il dit, pour que le public ne soit pas choqué, puisqu’en certains lieux on autorise des spectacles qui peuvent effaroucher la pudeur de bien des gens. Ceux qui se trouvent scandalisés par la danse du ventre ou des chansons osées, n’ont qu’à s’absenter d’assister à ces divertissemnts. »</p>
+          <p style="txt_Normal">M. Richepin a soutenu que le public n’avait pas besoin d’être moralisé et qu’en la matière il devait rester seul juge et juge souverain de ce qu’il peut voir et entendre.</p>
+          <p style="txt_Normal">Bref, le librettiste du <hi style="typo_Italique" rend="italic">Mage</hi> a réclamé pour les auteurs, la liberté absolue sous les réserves de droit commun.</p>
+          <p style="txt_Normal">M. A. Brisson s’est prononcé dans le même sens que M. Richepin. Il a toutefois émis l’idée de la constitution d’un jury composé d’auteurs dramatiques, qui formerait une censure absolument consultative.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

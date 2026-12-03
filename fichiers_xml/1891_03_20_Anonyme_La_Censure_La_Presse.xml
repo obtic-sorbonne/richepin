@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1891-03-20</term>
+        <term type="title">La Censure</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Presse</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « La Censure », <hi style="typo_Italique" rend="italic">La Presse</hi>, 20 mars 1891, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">La commission de la censure dramatique</p>
+          <p style="txt_Normal">Déclarations de M. Claretie, Meilhac, Bergerat, Richepin et Bisson</p>
+          <p style="txt_Normal">La commission de la censure dramatique avait convoqué hier MM. Claretie, Meilhac, Bergerat, Richepin et Bisson.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">M Richepin</p>
+          <p style="txt_Normal">M. Richepin s’est déclaré l’adversaire absolu du maintien de la censure et le partisan des plus grandes libertés.</p>
+          <p style="txt_Normal">En demandant l’abolition de la censure, a-t-il dit, je n’en fais pas une question personnelle, j’en parle comme si je n’avais jamais eu aucun démêlé avec elle. Mais pourquoi empêcher les auteurs de mettre à la scène ce qui leur convient ? Pour que le public ne soit pas choqué ou scandalisé ?</p>
+          <p style="txt_Normal">Cependant n’autorise-t-on pas, dans certains lieux de divertissements, des spectacles qui peuvent effaroucher la pudeur de bien des gens ? C’est donc à ceux que scandalisent la danse du ventre ou l’audition de de chansons plus ou moins osées de ne point fréquenter les établissements chorégraphiques ou le café-concert. Selon moi, le public n’a point besoin d’être moralisé malgré lui et il doit, en l’espèce, rester le seul juge et le juge souverain. Je me prononce donc pour l’abolition de la censure, réclamant pour les auteurs une liberté absolue, sous les réserves, bien entendu, du droit commun.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

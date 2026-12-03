@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1892</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1892-10-07</term>
+        <term type="title">La Recherche de la vérité</term>
+        <term type="author">Jean Frollo</term>
+        <term type="publisher">Le Petit Parisien</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Frollo, « La Recherche de la vérité », <hi style="typo_Italique" rend="italic">Le Petit Parisien</hi>, 7 octobre 1892, p. 1.</head>
+          <p style="txt_Normal">On fait grand bruit à Londres du cas d'un romancier anglais, M. Morley-Roberts, qui vient de revêtir le costume des portefaix quais de la Tamise. L'intention de M. Morley-Roberts est d'écrire un livre où sera dépeinte l'existence du peuple londonnien, et il a voulu la connaître dans tous ses détails. C'est pour être certain de ne pas commettre d'erreur qu'il s'est mêlé au monde des ouvriers. Vivant avec eux, accomplissant le même travail, mangeant dans leurs cabarets, couchant dans leurs taudis, il n'aura qu'à dire ce qu'il a vu pour être sûr de ne pas altérer la vérité. </p>
+          <p style="txt_Normal">Cette recherche du document exact n'est pas nouvelle. Avant M. Morley-Roberts, plus d'un écrivain français s’est placé, comme on dit, dans la peau du bonhomme dont il voulait parler. On peut dire qu'à à l'heure qu'il est, tout romancier qui se respecte, qui a le souci de sa réputation, ne met la main à un ouvrage que lorsqu'il a visité, étudié, examiné avec soin le milieu dans lequel il place ses personnages. </p>
+          <p style="txt_Normal">Il en est plus d'un qui, à l'exemple de M. Morley-Roberts, se sont mêlés à ceux dont les mœurs et les usages offraient à leurs yeux un spectacle digne de leur plume. N'en a-t-on pas vu même qui, tour a tour, se sont fait matelots, comédiens nomades, débardeurs, et même bohémiens ? Ce fut le cas de M. Jean Richepin, dont les transformations successives ont souvent intéressé le public.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Au temps où il écrivait son roman de <hi style="typo_Italique" rend="italic">Miarka, la Fille à l'Ourse</hi>, M. Jean Richepin fit la connaissance d'une famille de Romanitchels, – ou bohémiens, – en compagnie de laquelle il vécut assez longtemps. Lui-même, d'ailleurs, a raconté cette aventure. Les Romanitchels, dont il était devenu l'ami, allaient de foire en foire, disant la bonne aventure, faisant des tours de force et de cartes, improvisant des concerts. M. Richepin s'engagea bravement dans leur troupe, et en route !</p>
+          <p style="txt_Normal">Il ne tarda pas à être expert dans le métier. Il excellait particulièrement dans les tours de cartes, suffisamment, à coup sûr, pour être un escamoteur passable au regard des paysans chez qui les Romanitchels allaient battre l'estrade. Et il y avait aussi les tours d'adresse, poids, sauts périlleux, bouteilles maniées en équilibriste et en jongleur. Comme besogne courante, M. Richepin corsait de sa voix de baryton les chœurs dont le chef de la troupe, nommé Rasponi, chantait le ténor, tandis que la mère fioriturait sur un crin-crin et que les deux filles grattaient frénétiquement les cordes d'une guitare et d'une mandoline. </p>
+          <p style="txt_Normal">Chemin faisant, le jeune et déjà célèbre écrivain notait tous les détails de cette vie aventureuse, il apprenait le langage des bohémiens, il consignait avec soin toutes ces étrangetés qui font de Miarka un livre à la fois si curieux et si exact.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">M. Richepin avait à un tel point accepté son rôle qu'on avait fini par le prendre pour un bohémien sincère. Partout où la bande passait, il se trouvait un peintre pour s'écrier « Oh ! par exemple, voilà bien le vrai type ! », et le romancier devait alors consentir il s'improviser « modèle ». Aux environs de Fontainebleau, près de Barbizon, où, comme on sait, vient s'installer durant l'été toute une colonie de « rapins », il eut même un tel succès qu'il dut poser une vingtaine de fois pendant une seule journée. </p>
+          <p style="txt_Normal">Il voulut enfin échapper cette « portraicture » enragée, et il prit congé de ses amis les bohémiens ; mais quel ne fut pas son étonne ment, une heure après son départ, de se voir rejoindre par l'une des filles de Rasponi ! </p>
+          <p style="txt_Normal">–Veux-tu m'emmener avec toi ? lui demanda-t-elle ; nous nous marierons.</p>
+          <p style="txt_Normal">« Mon amour des Romanitchels n'allait pas jusque-là, disait plus tard M. Richepin. Je partis pour Paris tout seul. Et de mon aventure, il ne me reste qu'un très curieux souvenir, et aussi la joie de retrouver assez souvent, encore aujourd'hui, mon portrait dans les tableaux intitulés <hi style="typo_Italique" rend="italic">Halte de Bohémiens</hi>.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

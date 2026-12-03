@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1892</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1892-02-05</term>
+        <term type="title">Les Trois mousquetaires</term>
+        <term type="author">Jules Lemaître</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jules Lemaître, « Les Trois mousquetaires », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 5 février 1892, p. 1.</head>
+          <p style="txt_Normal">Richepin ! Ponchon ! Bouchor ! Ce furent d'effrénés compagnons et des mécréants farouches. Ils s'abandonnaient furieusement à la joie païenne de vivre. Ils adoraient et embrassaient la Matière ; ils s'y vautraient lyriquement ; ils avaient d'horrifiques et pittoresques impiétés ; ils étaient débauchés et athées avec une magnifique allégresse de révolte.</p>
+          <p style="txt_Normal">Maurice Bouchor écrivait :</p>
+          <quote rend="quotation" style="txt_Citation">Je suis un bon vivant, très joyeux et très doux,</quote>
+          <quote rend="quotation" style="txt_Citation">Qui se moque du Pape et de la Sainte-Ampoule.</quote>
+          <p style="txt_Normal">Jean Richepin roulait la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> sous sa toison d'astrakan. Et Raoul Ponchon vivait dans Paris comme un jeune Silène dans les forêts innocentes.</p>
+          <p style="txt_Normal">***<lb/><lb/>Vingt ans après...</p>
+          <p style="txt_Normal">Lundi dernier, galerie Vivienne, l'histoire de sainte Cécile nous était contée par le moyen de très jolies marionnettes ; et cela était très pur, très édifiant ; et l'héroïque vierge y était précisément glorifiée pour avoir méprisé et détesté tout ce que nos trois compères chantaient il y a vingt ans.</p>
+          <p style="txt_Normal">L'auteur de ce Mystère n'était autre que Maurice Bouchor, et c'était lui qui récitait, de sa voix chaude et veloutée, le rôle du martyr Valérien, que l'amour de Cécile conduisit à l'amour de Dieu. Et sans doute Jean Richepin, fatigué par les répétitions de son nouveau drame, manquait, cette fois, à la fête, et Raoul Ponchon y tenait le personnage d'un païen plein d'astuce et de goinfrerie : mais, l'an dernier, dans le Mystère de la Nativité, c'était un vieux berger aussi dévot que jovial qui parlait par la bouche de Ponchon, et Richepin prêtait sa voix de cuivre au plus pieux des rois mages ; et il y a deux ans, dans le Mystère de Tobie, le vieux Tobie, c'était Ponchon, et l'ange Raphaël, c'était Richepin.</p>
+          <p style="txt_Normal">***<lb/>Comment en cet or pur le plomb s'est-il changé ?</p>
+          <p style="txt_Normal">dirai-je en massacrant le vers de Racine.</p>
+          <p style="txt_Normal">C'est d'abord que, par ce temps de généreuse curiosité, les âmes des artistes vont s'assouplissant de plus en plus. Elles sont devenues capables de comprendre plus de choses, afin d'en pouvoir aimer davantage. Elles vont ou elles reviennent à tout pour jouir de tout, et, comme il est dit dans la <hi style="typo_Italique" rend="italic">Prière sur l'Acropole</hi>, elles conçoivent divers genres de beauté.</p>
+          <p style="txt_Normal">Mais c'est surtout que les trois compères ont vécu, et que la vie attendrit, améliore et élève ceux qui ne sont pas méchants. ; C'est aussi qu'il ne faut jamais désespérer du salut de ceux qui sont vraiment poètes. Car, outre que la poésie, si on la considère comme un métier, suppose de nos jours un notable et méritoire désintéressement, elle implique la faculté d'être ému, la puissance d'aimer, l'intelligence et le goût de l'ordre et de l'harmonie. Il n'y a point de poésie sans générosité d'âme et sans le don de sortir de soi. Qui ne sent la profonde beauté de l'âme de Lucrèce, le plus incroyant, le plus négateur des grands poètes ?</p>
+          <p style="txt_Normal">***<lb/><lb/>Voilà pourquoi, après la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, après le beau poème retardataire, et plus amusant que terrible, des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, Jean Richepin, excellent père de famille et citoyen irréprochable, a écrit la pure et touchante idylle du <hi style="typo_Italique" rend="italic">Flibustier</hi>. L'ancien pourfendeur des religions a compris la grâce des âmes simples et pieuses, et leur soumission à l'idéal chrétien. Et, puisque <hi style="typo_Italique" rend="italic">Par le Glaive</hi> est un drame « héroïque », il y a donc apparence que le poète des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> y célèbre des vertus inspirées par ce qui lui faisait autrefois tant d'horreur. Et qui sait ? peut-être que le nom de Dieu même y sera prononcé avec respect et avec amour, comme celui de la Source ; de toute vertu, de toute force et de toute consolation.</p>
+          <p style="txt_Normal">Palinodie ? Non pas. Richepin est à la fois et impie et pieux. Ses écrits du <hi style="typo_Italique" rend="italic">Gil Blas </hi>nous montrent qu'il n'a renoncé ni à la glorification de la vie naturelle, ni à la révolte contre les dieux et contre Dieu. Mais il a l'imagination et le cœur assez larges pour embrasser des conceptions du monde différentes ou même opposées ; et, d'ailleurs, il ne se soucie que de beauté. Et - quand nous ne le connaîtrions que par ses ouvrages - seule, sa vertu professionnelle et sa probité, tantôt d'excellent poète et tantôt de rhéteur savant et scrupuleux, suffirait à nous imposer l'estime.</p>
+          <p style="txt_Normal">Il est, dans toute la force du terme, « le bon écrivain », qui sans doute reste au-dessous du saint et du héros, mais qui pourtant occupe déjà un très honorable degré de l'échelle morale.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal"><lb/>Quant à Maurice Bouchor, sa transformation a été plus complète. Comment s’est-elle opérée ? Il nous le raconte, dans la préface des Symboles, avec une grave et charmante ingénuité. Je ne puis vous en citer qu'un passage, mais bien significatif :</p>
+          <p style="txt_Normal">« ... J'ai dit quelle était ma philosophie (le matérialisme) : je m'aperçus enfin qu'elle ne me suffisait pas. Elle me fermait l'intelligence de beaucoup de choses. Pour n'en citer qu'un exemple, l'œuvre de Dante resta lettre close pour moi, tant que mes idées furent les mêmes. Tout ce qui relevait de la morale, tout ce qui touchait à la foi religieuse m'était suspect ; et même dans les œuvres de passion toute pure, je ne me livrais pas entièrement à mon émotion, parce que, toujours imbu de cette idée, qu'il ne faut pas être dupe, je voulais expliquer par les calculs de l'intérêt les plus irrésistibles mouvements d'une âme généreuse, les héroïques délicatesses de l'amour, les sacrifices accomplis au nom du devoir. </p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Ayant compris que la doctrine où je voyais la vérité était faite pour ni abaisser l'esprit et me rétrécir le cœur</hi>, je résolus de n'en pas tenir compte dans mon appréciation des œuvres d'art et de m'abandonner à tout cé qui serait capable de m'émouvoir. Mais comment se passionner pour des transcriptions, si admirables qu'elles soient, de choses où l'on ne trouve pas un intérêt vital ? Je me rendis compte que, si je voulais augmenter les plaisirs de mon esprit, rien, pas même la vertu, ne devait m'être indifférent. »</p>
+          <p style="txt_Normal">Ainsi, le ferment secret du progrès spirituel de Bouchor, ç'a été le sentiment du beau dans l'univers physique et dans les œuvres des hommes... (Oh ! que les bons clercs du moyen âge avaient raison de croire au salut de Virgile, parce que Virgile a fait d'inoubliables vers ! ...) Bouchor est devenu « croyant » afin de pouvoir comprendre et aimer toutes les manifestations de la beauté. C'est d'abord d'une souffrance esthétique que lui est venue son inquiétude morale, puis son besoin de foi. Ce genre de « conversion » me paraît assez original et bien de ce temps-ci. C'est comme qui dirait la conversion par la littérature. Depuis, Bouchor n'a cessé d'avancer dans la perfection morale. L'âme la plus pure et la plus doucement austère respire dans tous ses derniers écrits. Dieu le veut ! est une pieuse tragédie sur les croisades ; <hi style="typo_Italique" rend="italic">Michel Lando</hi> est l'histoire d'un révolutionnaire absolument vertueux. Enfin, l'auteur des Chansons joyeuses semble s'être donné pour tâche de nous remémorer, par ses graves et exquises marionnettes, les plus sublimes légendes qui aient consolé l'humanité et celles qui contiennent les plus belles explications du monde. Après <hi style="typo_Italique" rend="italic">Tobie</hi>, après <hi style="typo_Italique" rend="italic">Sainte Cécile</hi>, après <hi style="typo_Italique" rend="italic">la Nativité</hi>, il nous promet l'histoire de Çakia Mouni. J'estime ces naïves résurrections plus efficaces qu'une prédication directe. C'est Bouchor qui, est « l'apôtre ».</p>
+          <p style="txt_Normal">Il a beaucoup voyagé, à l'exemple des philosophes antiques, des Grecs qui allaient en Egypte interroger les prêtres. Il a visité ce que la planète a de plus nouveau : l'Amérique, et Ce qu'elle a de plus ancien : l'Inde et Ceylan. Il a conversé avec les moines bouddhistes de l'île sacrée. Et, comme eux, il s'abstient de viandes, par respect de la vie et amour des bêtes.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Et Ponchon ? Des trois compagnons, c'est lui qui a le moins changé. Toutefois il s'est rangé, lui aussi, en quelque façon. Sa bohème s'est pliée à certaines habitudes de régularité bourgeoise. C'est presque avec une exactitude de notaire qu'il envoie tous les huit jours, au <hi style="typo_Italique" rend="italic">Courrier Français</hi>, ses admirables vers burlesques, les plus spontanés et les plus beaux qu'on ait faits depuis Scarron et Saint-Amand.</p>
+          <p style="txt_Normal">Pour le reste, il a continué de vivre selon son humeur. Sa sagesse pantagruélique est supérieure aux lois. Et peut-être, en effet, a-t-il le droit de les ignorer, étant plus inoffensif et plus ingénu que nous ne sommes, et n'ayant presque rien en lui de ce qui a rendu nécessaire l'établissement des lois. Une société composée de Ponchon – pourvu que le ciel lui donnât le pain et le vin - n'aurait nul besoin de codes.</p>
+          <p style="txt_Normal">Ponchon n'est pas seulement le plus « artiste » des bachiques et des funambulesques. Il y a de la piété dans l'accent dont il célèbre les dons de la bonne nature. Il y a de la vertu dans son aversion de bohème pour les hypocrisies et les conventions. Il y a de l'innocence dans l'ignorance où il est de sa nudité. Et il y a presque du génie dans son caprice, dans ce laisser-aller fécond en trouvailles prodigieusement comiques, dans cet abandon total à son démon intérieur... </p>
+          <p style="txt_Normal">Son désintéressement est admirable. Il n'a jamais publié un livre. Il n'a jamais consenti à écrire dans un journal. Il habite, paraît-il, depuis douze ou quinze ans, la même chambre garnie d'un tranquille hôtel de la rive gauche. Il est parfaitement exempt d'ambition et de vanité. Avec sa calvitie, sa barbe, son nez socratique, il promène à travers la vie l'âme en fleur d'un enfant...</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Et, donc, Dieu les recevra tous trois dans son paradis, le bon poète, le saint et le sage (le sage et le saint étant d'ailleurs, eux aussi, de bons poètes, et le bon poète n'étant point le contraire d'un sage) ; oui, tous les trois, Richepin. Bouchor et Ponchon, ou, pour imiter une amusette de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, Richepon, Bouchin et Pouchor, ou, si vous préférez, Richepor, Bouchon et Ponchin. Il les accueillera, dis-je, encore que sur les trois, deux aient un peu trop ignoré la pudeur. Mais ces deux-là seront sauvés en considération du troisième et par le mystère de la réversibilité des mérites. H y a d'ailleurs, comme nous l'a enseigné le Prospéro du Collège de France, plusieurs manières de faire son salut. Et le tout, voyez-vous, c'est de ne pas être « un mufle » (je donne au mot toute la richesse de sens qu'il a prise de notre temps).</p>
+          <p style="txt_Normal"><lb/>Jules Lemaître</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

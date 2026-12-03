@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1891-04-05</term>
+        <term type="title">Un homme par semaine</term>
+        <term type="author">Pichenette</term>
+        <term type="publisher">Le Tintamarre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pichenette, « Un homme par semaine », <hi style="typo_Italique" rend="italic">Le Tintamarre</hi>, 5 avril 1891, p. 3.</head>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Jean Richepin</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Celui-là c'est un homme, un vaillant, un robuste,</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Tête ardente, cerveau solide, large buste,</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Crinière de lion, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Fils des fiers Gitanos, libres comme l’espace, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Et qui n'ont pour tout bien, comme l'aigle qui passe,</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Que la rébellion !</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Il n'est d'aucune école et ne veut reconnaître </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Ni convention, ni drapeau, ni Dieu, ni maitre ;</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Il est lui, rien que lui ; </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">De simple vérité son esthétique est faite, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Et sur son œuvre qui resplendit jusqu'au faîte,</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Nul rayon faux n'a lui. </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Il sait dompter les mots, les river à sa chaîne, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Les faire soupirer d'amour, rugir de haine</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Ou bondir furieux ; </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Tel Orphée, autrefois, aux accents de sa lyre </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Charmait au seuil des bois les fauves en délire</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Et les oiseaux des cieux. </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Des damnés de l'enfer social, les pauvres hères, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Qui chanta, qui gémit, qui hurla les misères</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">En vers tonitruants ? </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">C'est lui, dont la pitié sur eux est grande ouverte, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Dans la langue des dieux mêlant la langue verte</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">A l'argot des truands. </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Nul n'aime plus que lui Paris, ce désert d'hommes, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Qui résume et confond les Thèbes, les Sodomes</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Et les Romes aussi. </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Il en sait tous les coins riants, les vieilles rues, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Le pavé raboteux, les beautés, les verrues</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Et le soleil transi. </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Mer, sombre, mer, ô gouffre aux antiques rivages, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Quel mystère au poète, avec tes cris sauvages</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">As-tu donc dévoilé ? </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Il connaît ta colère et ton rire innombrable, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Et la berceuse voix du flot léchant le sable</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Sous le ciel étoile. </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Après avoir écrit drame, roman, chronique, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">I1 veut ce double emploi : ses vers mis en musique,</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Parure d'opéra.</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Prodigue, il jette aux yeux de la poussière d'astre </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Et dans la nuit des temps évoque Zoroastre</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Baptisé Zarastra. </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Traversant en vainqueur notre littérature, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Car il est une des forces de la nature,</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Le chantre des sans-pain </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Bâtira quelque jour une cosmogonie </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Sur les débris de Pieu, vieux mythe à l'agonie, </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Fini par Richepin !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

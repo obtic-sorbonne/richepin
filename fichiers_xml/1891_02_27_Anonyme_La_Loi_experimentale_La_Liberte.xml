@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1891-02-27</term>
+        <term type="title">La Loi expérimentale</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Liberté</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « La Loi expérimentale », <hi style="typo_Italique" rend="italic">La Liberté</hi>, 27 février 1891, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">La commission qui s’occupe de l’éternelle question de la censure, paraît vouloir prolonger indéfiniment ses travaux. Elle a décidé d’ouvrir une enquête où elle entendra un certain nombre d’auteurs dramatiques, de gens de lettres, de directeurs de théâtre, etc., c’est-à-dire tous ceux qu’elle considère comme plus particulièrement intéressés dans la question. Nous nous permettrons de lui dire qu’elle va perdre, en agissant ainsi, beaucoup de temps sans utilité appréciable. Elle aura grand plaisir, sans doute, à faire comparaître devant elle Alexandre Dumas, Vacquerie, Victorien Sardou, Banville, Zola, Goncourt, Meilhac, Camille Doucet, et d’autres encore qui sont, avec eux, les maîtres et les illustres de la littérature et de la scène modernes. Ce sera, en effet, pour elle, un régal que d’entendre ces hommes de talent et d’esprit exposer leurs théories dans cette forme imagée et charmante qui distingue généralement les princes de lettres.</p>
+          <p style="txt_Normal">Les séances où ces intéressantes auditions auront lieu réuniront, à coup sûr, tous les membres de la commission. Mais ils n’auront rien à y apprendre, car tous les écrivains convoqués ont déjà eu une foule d’occasions de faire connaître publiquement leur sentiment sur le maintien ou la suppression de la censure. Les journaux ont été pleins de lettres et d’interviews où tous ceux qui sont appelés devant la commission ont dit hautement ce qu’ils pensent. Il est peu probable qu’ils aient changé d’opinion dans l’intervalle, il suffisait de recueillir ce qui a été publié sous leur nom et en leur nom pour que l’enquête fût faite.</p>
+          <p style="txt_Normal">D’ailleurs, la question est si ancienne, elle a été si souvent agitée et rebattue, qu’il n’y a plus rien de nouveau à dire pour ou contre. La commission peut avoir et doit avoir là-dessus une conviction arrêtée. Nous comprenons difficilement qu’elle ait encore besoin de s’entourer de tant de conseils pour prendre une décision. </p>
+          <p style="txt_Normal">Ce qui est plus étrange que les institutions de la commission, c’est de voir se produire, dans son sein, des propositions singulières qui attestent à quel point les idées ont de peine à s’y fixer. Elle est saisie d’un projet dont l’exposé seul semble devoir faire justice. Il consiste à faire une expérience d’un an ou de dix-huit mois pendant lesquels la censure sera supprimée provisoirement. On verra ce qu’il en résultera. Si l’effet est jugé favorable, on décidera la suppression définitive. Sinon, on rétablira le régime actuel.</p>
+          <p style="txt_Normal">De toutes les combinaisons fantaisistes, celle-là l’est indubitablement le plus. Conçoit-on une loi expérimentale qui laisserait tout en suspens et s’appliquerait à simple titre d’essai ? Jamais pareille chose ne s’est vue dans notre législation. Le législateur doit avoir, en toute chose, une pensée arrêtée, une volonté ferme. Il n’est pas créé pour faire des expérimentations <hi style="typo_Italique" rend="italic">in animâ vili</hi>. Il est tenu de savoir ce qu’il veut et de le décréter résolument. </p>
+          <p style="txt_Normal">Et puis, que pourrait-on tirer de l’expérience proposée ? Comment la fera-t-on ? Qui en sera juge ? Le hasard pourra faire que, pendant l’année expérimentale, il ne se produise aucun fait, il ne soit joué aucune pièce qui permette de se rendre un compte exact. Alors que fera-t-on ? Prolongera-t-on le provisoire ? Ce serait le cas de se rappeler le proverbe d'après lequel, chez nous, « rien ne risque plus de devenir définitif que le provisoire ». Ce projet bizarre ne supporte pas l’examen. Il sera sans doute écarté sans grand débat. </p>
+          <p style="txt_Normal">Un projet, plus sérieux peut-être, consiste à enlever à la censure son caractère préventif et essentiellement artistique, pour en faire simplement un moyen répressif. Il ne s’agirait plus d’autoriser ou d’interdire d’avance la représentation d’une œuvre dramatique, mais seulement de veiller à ce que l’ordre ne soit pas troublé à son occasion et de la suspendre si elle cause trop de désordre. Ce ne serait plus, comme aujourd’hui, une question d’art mais une question d’ordre. Pai suite, au lieu de rester dans le service des beaux-arts, la surveillance des théâtres serait confiée au service de la Sûreté générale et passerait du ministère de l’instruction publique au ministère de l’intérieur. </p>
+          <p style="txt_Normal">Il peut y avoir là une idée digne d’être étudiée, mais, encore une fois, pour résoudre le problème, la commission de la censure n’a besoin ni d’enquête ni d’expérimentation ; elle doit être assez éclairée pour pouvoir se prononcer.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

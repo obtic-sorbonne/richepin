@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1892</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1892-04-16</term>
+        <term type="title">Théâtre des Célestins</term>
+        <term type="author">X. « Théâtre des Célestins »</term>
+        <term type="publisher">Le Passe-Temps</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">X. « Théâtre des Célestins », <hi style="typo_Italique" rend="italic">Le Passe-Temps</hi>, 16 avril 1892, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Pour nous présenter sa troupe de drame, la direction ne pouvait faire un meilleur choix que celui de <hi style="typo_Italique" rend="italic">La Glu</hi>, de Richepin, représentée cette semaine.</p>
+          <p style="txt_Normal">Non pas que <hi style="typo_Italique" rend="italic">La Glu</hi> soit un chef-d’œuvre – les chefs d’œuvre ­– les chefs d’œuvre sont rares dans tous les genres – mais c’est un drame qui a le grand mérite de ne pas être coulé dans le moule banal, et n’être écrit – on sait que Richepin est un poète – dans une belle langue dont se soucient médiocrement les dramaturges de profession. Pour ce motif , <hi style="typo_Italique" rend="italic">La Glu</hi> a un intérêt particulier, et a le grand mérite d’offrir un spectacle attrayant même aux spectateurs dont la tendresse est pour la comédie et que la redondance et la déclamation dont on fait usage dans le drame ont le don d’agacer.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Glu</hi> a trouvé aux Célestins d’excellents interprètes, dans Mmes Murat et Ollivier, MM. Hattier, Garnier et Charlay.</p>
+          <p style="txt_Normal">L’effet de ce drame a été très grand, et les représentations qui ont suivi la première ont confirmé le succès.</p>
+          <p style="txt_Normal">Ce dont il faut louer la direction c’est du soin qu’elle apporte à tous les détails de la distribution et de la mise en scène. On voit qu’elle se préoccupe de faire du bon théâtre, et elle y réussit. Le public le sait déjà, et chaque jour, il vient plus nombreux. J’ai la conviction que cet hiver – quelques nouveautés aidant – les Célestins retrouveront leurs fidèles habitués d’antan, qu’on en avait chassé par les pièces s’immobilisant pendant un mois sur l’affiche.</p>
+          <p style="txt_Normal">Nous n’avons à Lyon qu’un seul théâtre pour y représenter les divers genres, comédies, vaudevilles, drames et – si ce théâtre veut remplir sa mission – la variété dans ses spectacles lui est logiquement imposée.</p>
+          <p style="txt_Normal">On sait qu’en présence de succès obtenu par <hi style="typo_Italique" rend="italic">Œdipe Roi</hi>, M. Mounet-Sully avait promis de donner une seconde représentation à Lyon de la tragédie de Sophocle. Cette promesse qui n’a pu s’effectuer – par suite de diverses circonstances – à la date d’abord fixée, a reçu cette semaine sa réalisation ; avec cette modification que la représentation a eu lieu non au Grand-Théâtre – pris par les débuts de l’Opéra – mais aux Célestins ; mais aux Célestins comme au Grand-Théâtre si la recette, faute d’espace, a été moindre, le succès de Mounet-Sully a été le même. </p>
+          <p style="txt_Normal">Je ne puis que signaler rapidement l’heureux début, fait dans <hi style="typo_Italique" rend="italic">l’Aventurière</hi>, par M. Fabrice, grand premier rôle. Son succès a été complet.</p>
+          <p style="txt_Normal">X.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

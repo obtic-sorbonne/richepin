@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1891-05-02</term>
+        <term type="title">Chronique – Richepin récidiviste</term>
+        <term type="author">Léon Millot</term>
+        <term type="publisher">La Justice</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Léon Millot, « Chronique – Richepin récidiviste », <hi style="typo_Italique" rend="italic">La Justice</hi>, 2 mai 1891, p. 1.</head>
+          <p style="txt_Normal"/>
+          <p style="txt_Normal"> Ne pouvant plus, comme aux jours anciens de l'empire, sauver la Société, la magistrature française se rattrape en vengeant la morale. Elle a jadis frappé Cladel, que la postérité, pleine de stupeur, sera tenue de considérer comme un pornographe, Louis Desprès, qui en est mort, et Richepin. Nous rappelions dernièrement la condamnation de l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Il avait été question, il y a quelques mois, de grâcier le poète. Il avait déclaré catégoriquement qu'il refuserait cette faveur qu'il n'accepterait même pas une amnistie. Ce qu'il voulait, c'était que le jugement fût cassé. Malheureusement il est définitif, et il n'existe dans la loi de notre pays aucune ouverture possible à son annulation.</p>
+          <p style="txt_Normal">Mais la justice ne lui en réservait pas moins une surprise. Cet homme, qui refusait les présents de l'Artaxercès gouvernemental, était évidemment, un suspect. Il n'était pas possible qu'il restât sur son premier crime, et il était facile de le pincer au demi-cercle de la récidive. Il suffisait de le surveiller pendant quelque temps pour le prendre en flagrant délit de lubricité littéraire.</p>
+          <p style="txt_Normal">La prose de Richepin fut mise en observation, et ces jours-ci la magistrature que l'ancien continent nous envie se frotta les mains. On le tenait. On y avait mis le temps, c'est vrai, car il y a plus d'un an que le morceau incriminé – un conte – avait paru dans un volume intitulé <hi style="typo_Italique" rend="italic">Truandailles</hi>. Mais il venait d'être reproduit dans un périodique. La morale est en définitive une question de format. Ce qui est licite dans l'in-douze ou l'in-octavo est subversif dans la feuille de journal. Et voilà pourquoi l'auteur de <hi style="typo_Italique" rend="italic">Truandailles </hi>vient de comparaître devant un juge d'instruction sous l'inculpation d'outrage aux bonnes mœurs.</p>
+          <p style="txt_Normal">Peut-être suffira-t-il de dénoncer cette tentative ridicule pour la faire avorter dans l’œuf. À supposer que <hi style="typo_Italique" rend="italic">Truandailles</hi> portât préjudice à la morale publique, il fallait poursuivre le volume lorsqu'il a paru. Personne ne s'expliquera que la justice ait à ses besicles des verres différents, qui lui font trouver coupable dans le journal ce qu'elle autorise dans le livre. Personne ne comprendra qu'il lui faille un an pour découvrir dans une œuvre des allusions libidineuses ou des peintures obscènes. En tous cas, il semble qu'elle aurait dû y regarder à deux fois avant de poursuivre M. Richepin, ou, pour mieux dire, il aurait dû être tabou pour la justice française.</p>
+          <p style="txt_Normal">Tout le monde est en effet d'accord aujourd'hui pour considérer comme inique la condamnation prononcée contre la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Nous laissons de côté la question de principe, le droit supérieur pour l'écrivain, pour le lettré qui n'a rien de commun avec les pornographes de <hi style="typo_Italique" rend="italic">l'Evénement parisien</hi>, dépeindre ce que bon lui semble dans la forme qui lui plaît. Nous nous en tenons pour le moment à la question de fait. II est constant que les pièces condamnées pourraient être enseignées dans les pensionnats de demoiselles, si on les compare au répertoire de-certains cafés-concerts et aux nouvelles qui paraissent dans certains journaux. Si on publiait demain <hi style="typo_Italique" rend="italic">Fils de Fille</hi> dans une feuille dont les lecteurs aiment à être émoustillés par un conte à la cantharide, cela paraîtrait poncif et ferait l'effet d'une gomme chaude à la fleur d'orange. M. Richepin n'en est pas moins privé de ses droits civiques, et il n'existe pas de moyen d'effacer l'absurde sentence. Le poursuivre dans ces conditions, faire un récidiviste de ce condamné, sur lequel pèse un injuste arrêt, est une de ces plaisanteries, qui pour être bonne, doit être excessivement courte.</p>
+          <p style="txt_Normal">On ne saurait donc approuver trop énergiquement la fière déclaration par laquelle M. Richepin accueille l'annonce des poursuites. Il affirme son droit absolu – le nôtre à tous – à la liberté d'expression, il déclare que rien ne le fera renoncer à ce droit. « Si l'on s'entête, écrit-il, à nier ma liberté, je m'entêterai à l'affirmer théoriquement et pratiquement. Récidiviste je suis et récidiviste je serai, sans bravade, mais sans peur non plus, chaque fois que ma conscience littéraire me commandera de l'être pour donner à ma pensée la forme qui lui convient ». Et il fait remarquer qu'à la troisième récidive il devient passible de la relégation – ce qui d'ailleurs ne l'effraye pas. « Jusque-là, s'il le faut, j'irai. »</p>
+          <p style="txt_Normal">Nous sommes assuré que le gouvernement de la République ne permettra pas qu'on pousse l'odieux dans le ridicule jusqu'à cette extrémité ; mais si elle ne dépendait que de la magistrature française, nous ne serions pas très éloigné de considérer la chose comme faite.</p>
+          <p style="txt_Normal">Léon Millot</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

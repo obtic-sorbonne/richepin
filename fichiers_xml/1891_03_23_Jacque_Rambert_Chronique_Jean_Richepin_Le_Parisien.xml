@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1891-03-23</term>
+        <term type="title">Chronique – Jean Richepin</term>
+        <term type="author">Jacque Rambert</term>
+        <term type="publisher">Le Parisien</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jacque Rambert, « Chronique – Jean Richepin » <hi style="typo_Italique" rend="italic">Le Parisien</hi>, 23 mars 1891, p. 1.</head>
+          <p style="txt_Normal">Ce sera, je le crois et je le souhaite, un très grand et très long succès que le Mage à l'Opéra. Devrons-nous en attribuer uniquement la cause à la musique d’ailleurs savante, harmonieuse et fort en progrès, de M. Massenet ? Quelque mélomane féroce, dont l’oreille écoute exclusivement le son des instruments et la voix des chanteurs, pourra le penser ainsi. Mais celui qui tient compte de l’action, de l’intrigue, de lettre des sentiments réservera une large part de ses compliments à M. Jean Richepin. Trop souvent les libretto de grand opéra furent l’œuvre de manufacturiers littéraires, travaillant à tant l'heure ou la ligne. En voici un bien fait pour nous indemniser à lui seul de toutes les inepties réunies de MM. Scribe, Mazère et Empès.</p>
+          <p style="txt_Normal">Une chronique sur le librettiste du Mage me réjouit doublement. Elle constitue d’abord un sujet bien actuel, ce qui devient rare par ce temps de téléphone, d’agences officielles et officieuses, d’informations à grande vitesse ; elle me permet en outre de causer à loisir d’un écrivain préféré.</p>
+          <p style="txt_Normal">M. Richepin se souvient-il des quelques mois qu’il passa, voici déjà de longues années, à Marseille dans cette gaie et hospitalière capitale de la Provence ? Celui qui écrit ces lignes eût occasion de le voir souvent à cette époque. Il était jeune, bien jeune ; mais il a néanmoins gardé, au fond de sa mémoire, le souvenir de cette athlétique carrure, de cette tête puissante, et aussi, d'une causerie aimable, spirituelle, et d’une très sincère bonté. Exubérant, tout en dehors, quelque peu méridional à ce point de vue, à maintes reprises, M. Richepin occupa l’attention de ses contemporains. Ses aventures d’homme qui se moque du qu’en dira-t-on ont alimenté la verve des chroniqueurs, Peu d'entre ces derniers ont sérieusement étudié en lui le littérateur complexe qu’il est. Et Dieu sait s'il en vaut la peine ! Un seul, et non des moins huppés, Jules Lemaître, y a songé. Je relisais hier, avec le vif désir de le trouver juste et bien pensé, l’article qui figure dans la troisième série des contemporains. Il est difficile de mieux tourner autour d’un sujet sans y entrer. Une élégante paraphrase, de jolis mots à effet, une série d’évolutions, un tour de force en un mot, c’est encore la meilleure appréciation qu’on puisse donner des vingt pages de prose de Lemaître. Avec son air de tout deviner, j’imagine que le sémillant feuilletoniste des <hi style="typo_Italique" rend="italic">Débats</hi> ne comprend souvent pas, ce qui explique les allures incertaines de sa critique</p>
+          <p style="txt_Normal">Avant tout, M. Richepin est poète. C’est sa qualité dominante, le trait principal de son tempérament littéraire. Et ce n’est point là un éloge banal, que l’on puisse adresser à beaucoup. Tels produisent régulièrement leur volume de vers, sont de l’Académie, monopolisent la faveur publique et méritent au plus le titre d’ouvriers : ils cisèlent mieux que d’autres, grâce au travail et à l’habitude, de vieilles rengaines usées. La vision nouvelle des choses, ce flair qui vous conduit sur des chemins encore inexplorés, le don de l’expression leur manquent.</p>
+          <p style="txt_Normal">Or, n’est-ce point cet ensemble de qualités qui font une œuvre vraiment poétique ? M. Richepin les possède et au degré voulu. Cette fameuse chanson des gueux, qui scandalisa si fort une furibonde magistrature et mena son auteur à Sainte- Pélagie, est d’une largeur magistrale, d’une superbe envolée ; et parfois quelle fraîcheur dans l'inspiration, quelle délicatesse dans la nuance ! D’aucuns, amis de la morale et des saines doctrines, s’attarderont encore à blâmer le choix du sujet et les brutalités de la forme.</p>
+          <p style="txt_Normal">Laissons dire ces honnêtes gens, lecteurs attitrés des bons ouvrages, mais qui se procurent en cachette les petits livres galants des libraires d’Amsterdam. Et la <hi style="typo_Italique" rend="italic">Mer</hi> ! N’y a-t-il pas dans ce volume une vigueur descriptive autrement puissante que dans l’ouvrage analogue d’un poète, d’ailleurs aujourd’hui oublié, Joseph Autran ? La verve n’a pas baissé dans les <hi style="typo_Italique" rend="italic">Caresses</hi> et les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> deux recueils d’inspirations très différentes. On n’a point encore oublié les pieuses indignations que suscita la franche brutalité du second.</p>
+          <p style="txt_Normal">M. Richepin est encore conteur et romancier, la <hi style="typo_Italique" rend="italic">Glu</hi> et <hi style="typo_Italique" rend="italic">Madame André</hi>, telles sont, jusqu’à ce jour, ses deux œuvres les mieux venues. Dans ce genre, si cultivé maintenant, M. Richepin est un observateur et un observateur très fin, très clairvoyant, connaissant à fond les dessous de la vie, les passions, le cœur enfin. Il est un psychologue, robuste d’apparence, au fond délicat, et qui ne se croit pourtant pas obligé de donner dans l’alambiqué filandreux où M. Bourget finit par perdre le peu de clarté qu’il avait à ses débuts. Observateur, M. Richepin ne se confine pas dans le système, aujourd’hui de mode, qui proscrit l’imagination et ne veut que le document, le vécu, si bien que nombre de romans actuels semblent dus à la collaboration d’inspecteurs de police et de médecins légistes.</p>
+          <p style="txt_Normal">Auteur dramatique justement applaudi, M. Richepin compte parmi ses succès <hi style="typo_Italique" rend="italic">Macbeth</hi>, <hi style="typo_Italique" rend="italic">Nana Sahib</hi>, le <hi style="typo_Italique" rend="italic">Flibustier</hi>, <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, et, depuis lundi, le libretto du Mage. Il ne ressemble à aucun des fournisseurs en renom de nos théâtres. Ce n’est pas l’homme de la thèse et de la plaidoirie en action qu’est Dumas. Il n’est pas davantage l’écrivain soigné, propret, aux petites phrases spirituelles du <hi style="typo_Italique" rend="italic">Monde où l'on s’ennuie</hi> : je ne lui connais pas non plus d’usine dramatique, où se préparent les articles d’exportation, telle qu’en possède une l’heureux bourgeois berlinois qui a nom Sardou. Non : il a la conception, large, grande : il a surtout l’exécution parfaite, presque classique. Avec sa puissance d’expression lyrique, il prodigue dans ses pièces les belles images éclatantes. Le vers est soigné, d’une forme pure, correcte, coulé dans le moule du <hi style="typo_SC" rend="small-caps">xvii</hi><hi style="typo_Exposant" rend="sup">e</hi> siècle. On sent que l’écrivain a par devers lui de fortes études littéraires. Beaucoup s’en moquent à cette heure ; qu’ils seraient aises au fond de les posséder !</p>
+          <p style="txt_Normal">Que nous donnera maintenant M. Richepin ? une comédie, un roman, des vers ? Quelle que soit l’œuvre, elle a sa place marquée dans la bibliothèque des lettrés. Pour moi, je la placerai à côté de ses aînées, sur le plus bas rayon, avec ces auteurs qui sont des amis, que l’on aime d’autant plus qu’on les relit plus souvent.</p>
+          <p style="txt_Normal">Jacque Rambert.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

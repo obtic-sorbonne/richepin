@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1892</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1892-02-13</term>
+        <term type="title">Semaine théâtrale</term>
+        <term type="author">Julius</term>
+        <term type="publisher">La Revue diplomatique</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Julius, « Semaine théâtrale », <hi style="typo_Italique" rend="italic">La Revue diplomatique</hi>, 13 février 1892, p. 10. </head>
+          <p style="txt_Normal"><lb/>La Comédie-Française a donné lundi la première représentation de <hi style="typo_Italique" rend="italic">Par le glaive</hi>, drame en<lb/>cinq actes ; M. Richepin n'en est plus à donner les preuves de la facilité avec laquelle il écrit des vers aux rimes sonores, à la facture nerveuse et puissante.</p>
+          <p style="txt_Normal">Ce serait presque une injure que de constater simplement l'abondance des « beaux vers » dans le drame qu'il vient de nous donner. Cela, personne ne le contestera et chacun a été heureux de saluer au passage de superbes morceaux de poésie où l'on sentait passer le souffle qui animait, le génie de Victor Hugo. Le sujet choisi par M. Richepin devait l'entraîner malheureusement dans des sentiers battus. C'est en somme ce thème déjà connu d'un peuple asservi par le despotisme d'un tyran et qui recouvre la liberté grâce à l'héroïsme de quelques-uns.</p>
+          <p style="txt_Normal">Est-il besoin de dire que l'interprétation a été excellente en tout point ? Les trois rôles principaux sont interprétés par les frères Mounet et par Mlle Bartet, à qui l'on a fait fête. Mais il serait injuste de ne pas citer auprès d'eux MM. Silvain, Albert Lambert, Laroche, Leloir, Dupont-Vernon, Mines Dudley, Amel et la petite Gaudy. <hi style="typo_Italique" rend="italic">Par le glaive</hi> a été monté avec un luxe digne d'éloges. Les décors sont de toute beauté. Les costumes, signés Bianchini, sont de pures merveilles, par leur luxe, leur originalité, leur élégance, et c'est le succès le plus complet qu'ait jamais remporté le jeune artiste. </p>
+          <p style="txt_Normal">En somme, très brillante soirée pour Richepin et pour la Comédie-Française.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

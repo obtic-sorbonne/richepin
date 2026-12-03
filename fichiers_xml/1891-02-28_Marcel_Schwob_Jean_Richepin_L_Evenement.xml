@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1891_4</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">28/02/1891</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Marcel Schwob</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Événement</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Marcel Schwob, « Jean Richepin », <hi style="typo_Italique" rend="italic">L’Événement, </hi>28 février 1891, p. 1. </head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Vers 1876, les bonnes gens parlaient de lui avec de mystérieux sous-entendus. Il avait déjà sa légende, qui s’est cristallisée depuis. On disait qu’il avait été chassé de l’Ecole normale pour des faits scandaleux. Une nuit, on avait trouvé la chapelle de l’Ecole éclairée de flambeaux, et, près de l’autel, Jean Richepin avec trois femmes clandestinement introduites, le misérable ! Le directeur de l’Ecole, averti, après une semonce morale, avait incontinent mis le coupable dehors, avant le jour. Les parents de Richepin avaient refusé de lui laisser réintégrer le toit paternel. Alors ce vagabond, avec Ponchon pour mauvais génie, Bouchor pour bon ange, avait promené ses méfaits des bouges de la Cité aux bouges des boulevards extérieurs. Il avait paradé dans les foires, levé des poids, et couru la campagne par le centre, par l’est, derrière Bourbaki, par l'ouest, jusqu’à Nantes. Là, sur le quai, comme il regardait avidement les cambuses des voiliers les poches vides, le ventre creux, un bon capitaine avait pris pitié de lui. On l’avait embarqué pour aider la manœuvre. Il se trouva que le mauvais garçon était poète. Il fit des chansons pour le cabestan, pour le hâlage, pour le tangage, pour le roulis, pour le vent dans les dunes, pour les bordées de gabiers, pour la mère des compagnons, l’hôtesse qui vend du riquiqui et les boujarons des pauvres matelots, pour les noyés bouffis chevauchant les chevaux verts de la marée, qui secouent leurs crinières d’écume. Puis, revenu à Paris, il était tombé dans une vie très basse, très noire, à peine illuminée par les braises du nez de Ponchon. Il avait rimé en argot, le malfaiteur. Il avait chanté les amours simples des gens qui ne se marient pas, le libertin. L’éditeur Decaux publia ces horreurs avec le titre : <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>.</p>
+          <p style="txt_Normal">Le livre passa sous les yeux de la censure. Les magistrats le jurent, terrifiés, un crayon bleu à la main. Les robes noires et les robes rouges marquent. Les choses obscènes avec du bleu. Ils effacèrent ce tableau exquis : <hi style="typo_Italique" rend="italic">Idylle de pauvres</hi>.</p>
+          <p style="txt_Normal">Ils ôtèrent cette pièce d’orfèvrerie : <hi style="typo_Italique" rend="italic">Ballade de joyeuse vie</hi>.</p>
+          <p style="txt_Normal">Ils tressaillirent, indignés, devant cette phrase :</p>
+          <quote rend="quotation" style="txt_Citation">….Le vent dans les collets</quote>
+          <quote rend="quotation" style="txt_Citation">Des messieurs boutonnés fourre des cents d’épingles.</quote>
+          <p style="txt_Normal">On a retrouvé ce vers et cet hémistiche triplement entourés de la marque bleue dans l’exemplaire de la censure. Quelle était l’obscénité sous-entendue ? Si personne ne la voyait, eux, du moins, ils avaient l'habitude, ils la reconnaissaient. Le vent — nous comprenons ; les collets — nous vous entendons bien. —- Des messieurs boutonnés, — nous saisissons l'allusion. Des épingles ! —quelle fureur sadique !</p>
+          <p style="txt_Normal">Ceci était le comble, d’autant plus que les vers du poète étaient dirigés contre « l’hiver, tueur de pauvres gens ». L’éditeur, l’imprimeur, le poète furent traduits en police correctionnelle. L’avocat de Richepin était M<hi style="typo_Exposant" rend="sup">e</hi> Christian, le substitut du procureur, M. Bloch. Jean Richepin — le scélérat — n’osa même pas se justifier. Et le président, après les plaidoiries, l’apostropha ainsi :</p>
+          <p style="txt_Normal">— « En somme, vous avez <hi style="typo_Italique" rend="italic">sciemment</hi> écrit des vers <hi style="typo_Italique" rend="italic">obscènes</hi> ? »</p>
+          <p style="txt_Normal">— « Obscènes ? dit Richepin, je n’en sais rien ; peut-être qu’ils vous paraissent ainsi ; sciemment, non — car je ne me doutais pas qu’ils l'étaient ! »</p>
+          <p style="txt_Normal">— » Cela suffit, reprit le président, vous avez la conscience large. »</p>
+          <p style="txt_Normal">Et il envoya Jean Richepin rejoindre pendant un mois ceux qu’on disait être ses camarades. Les vers condamnés disparurent des éditions, et à leur place on put lire, entre deux lignes de points :</p>
+          <quote rend="quotation" style="txt_Citation">………………………………………………..</quote>
+          <quote rend="quotation" style="txt_Citation">Ici deux gueux s’aimaient jusqu’à la pâmoison</quote>
+          <quote rend="quotation" style="txt_Citation">Et cela m’a valu trente jours de prison.</quote>
+          <quote rend="quotation" style="txt_Citation">…………………………………………….. </quote>
+          <p style="txt_Normal">Telle est la légende de Richepin, qui a eu cette conclusion féroce.</p>
+          <p style="txt_Normal">Mais elle est fausse, cette légende, pour laquelle vous l’avez condamné, magistrats de 1876 ! Car ce ne sont pas les vers que vous avez frappés, — je ne puis le croire, — l’art ne relève pas de vous, et vous le sentez bien, et vous le savez bien, et la hauteur de votre jugement, ne s’étend pas à reconnaître dans un dessin un bras d’avec une jambe. C’est la vie du réprouvé que vous avez voulu flétrir. Ses vers, la plupart des gens, ceux qui ne sont escroqués ni de cerveau ni de corps, peuvent les lire des deux mains. Mais sa vie, n’est-ce pas ? ce manque de respect pour le sanctuaire de l’Ecole normale, cette existence aventureuse dans un pays qui est réglé par des lois, sous un maréchal ennemi de la fraude, voilà qui ne se pouvait, supporter.</p>
+          <p style="txt_Normal">Aussi vous avez sévi ferme. « Allez, Richepin, et ne péchez plus. Ne rimez plus de ballades pour la joyeuse vie ; ne permettez plus au vent de fourrer des cents d'épingles dans les collets des messieurs boutonnés. L’habitude de la cellule adoucit, dit <hi style="typo_Italique" rend="italic">l’imitation de Jésus-Christ</hi>, et, pour vous tenir en lisières, on vous ôtera vos droits civiques. Vous avez voulu vivre hors notre société ; nous vous mettons hors la loi. »</p>
+          <p style="txt_Normal">Mais elle est fausse, cette légende, magistrats de 1876 ! Jean Richepin, après avoir terminé ses études au lycée Napoléon, à seize ans, est entré à l’Ecole normale en 1868. Il était le premier de la section des lettres. Ni femmes, ni chapelle, ni renvoi ; mais il fut licencié, avec les autres, en août 1870, après deux ans d’école. Il fit l'apprentissage de la vie, durement, dans l'armée de l’Est, et battit en retraite sous Bourbaki. Comme il n’avait jamais voulu se donner à l’enseignement, il ne retourna pas rue d’Ulm. Il étudia les bohèmes, le pavé de Paris, la terre poussiéreuse des grand’routes; il voyagea, deux fois, avec des caravanes de saltimbanques. A Nantes, sur le quai, il paya son passage à bord d’un caboteur, prit goût à la manœuvre, fréquenta les matelots, fit la connaissance d'un charpentier de marine ; et ce brave garçon le fit loger, à Bordeaux, chez la mère des compagnons.</p>
+          <p style="txt_Normal">Certes, il y eut une surprise, au débarquement sur les docks de Bordeaux. Richepin, la peau dorée au soleil, les yeux étincelants de paillettes sous sa tignasse noire frisée, les mains charbonneuses, tomba dans les bras de son camarade d’Ecole normale, Ernest Dupuy, qui rêvait près de la mer à son poème des <hi style="typo_Italique" rend="italic">Parques</hi>. L’un, entré dans l’existence par le bout pratique, avait trempé les poésies de la <hi style="typo_Italique" rend="italic">Mer</hi> à la poussière humide des embruns ; l’autre, élève de Sully Prudhomme, contemplateur et théoricien, s’était déjà retiré avec Lucrèce vers ces hauteurs sereines d’où il plaignait le fourmillement inutile des hommes. Richepin a ravi violemment les dieux au ciel, pour les porter dans le cœur et dans les sens des êtres animés. Dupuy considère ces dieux impassibles, au delà des murs flamboyants de l’univers, et gémit sur leur éternelle absence de douleur. Misère et paradis ici-bas, dit l’auteur des Blasphèmes ; misère ici, dit l’auteur des Parques, et point de paradis en haut. Deux poètes philosophes, qui ont deux conceptions de la vie ; mais Ernest Dupuy, chevalier de la Légion d’honneur, a été chef de cabinet d’un ministre de l’instruction publique ; Jean Richepin, privé de ses droits civiques, n’a pu que devenir le grand artiste qu’on sait.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Aujourd’hui on propose d’amnistier le poète. Mais il n’a pas accepté le jugement ; il ne peut pas accepter la grâce. Son art n’a pas été sali par les condamnations officielles ; des fonctionnaires de l’administration ne sauraient le purifier.</p>
+          <p style="txt_Normal">Dans sa petite maison rose pâle, avec des volets verts, assis tout en haut, le buste dressé sur sa grande chaire sombre, droite, dure, appuyé sur un coussin de soie jaune brochée, les yeux pleins d’une lumière de métal, il peint des lettres noires qui font des mots sanglants sur les feuilles ; près de lui bâille une haute boite dorée où il jette ses papiers ; la lumière du ciel lui vient par deux baies opposées; et ces lettres, tracées par sa plume à bec large, formeront demain les vers resplendissants du <hi style="typo_Italique" rend="italic">Mage</hi>, dans quelques mois les poèmes rutilants de <hi style="typo_Italique" rend="italic">Mes Paradis</hi>. Qu’importe à ce jeune roi de Tourân, qui siège si fièrement sur son trône bariolé, une tache rouge à sa boutonnière, puisqu’il a tant d’étoffes chatoyantes à ses meubles, et tant d’or à ses prunelles, et tant de paroles multicolores à ses vers ?</p>
+          <p style="txt_Normal">Marcel Schwob.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

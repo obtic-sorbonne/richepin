@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1892_1</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1891</term>
+          <term type="title">Jean Richepin et J.-H. Rosny</term>
+          <term type="author">Bijvanck Willem Gertruc Cornelis</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Un hollandais à Paris en</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Bijvanck Willem Gertruc Cornelis, « Jean Richepin et J.-H. Rosny », <hi style="typo_Italique" rend="italic">Un hollandais à Paris</hi>
+						<hi style="typo_Italique" rend="italic">en 1891</hi>, 1892, p. 184-194.</head>
+          <p style="txt_Normal">{184} Le jugement que portait Richepin sur l’œuvre de ses confrères était imprégné d’une bonhomie que certes l’on n’aurait pas cherché chez le poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>.</p>
+          <p style="txt_Normal">Et l’entretien dans son cabinet de travail, ouvert des deux côtés au soleil, était une véritable récréation de l’esprit, fatigué par les récriminations haineuses de la bataille littéraire qui ailleurs allait son train de sarcasmes en dénigrements et de dénigrements en injures personnelles.</p>
+          <p style="txt_Normal">Jules Renard mit la conversation sur le <hi style="typo_Italique" rend="italic">Cadet</hi>, de Richepin. Ce roman, comme l’on sait, est l’histoire d’un génie raté, qui se venge de l’injustice du sort en prenant d’abord l’honneur, puis la vie à son frère aîné, dont il n’a reçu que des bienfaits ; il meurt à son tour, abhorré des hommes, en fauve solitaire. Récit saisissant, qui n’a qu’un seul défaut, c’est qu’il y a manque d’unité dans le ton général de l’ouvrage : parce que la passion du Cadet pour la terre. — et c’est une influence de la <hi style="typo_Italique" rend="italic">Terre</hi> de Zola, — y apporte un élément lyrique qui {185} aurait pu aussi bien rester hors de la trame du récit et de l’action des personnages. D’ailleurs, le drame vous empoigne par la vérité psychologique de ses situations.</p>
+          <p style="txt_Normal">— « On en parle rarement », dit Renard, « et il me semble pourtant que c’est le plus fort de vos livres. »</p>
+          <p style="txt_Normal">— « Le livre est dur », dit Richepin, et il se carra dans son fauteuil comme pour s’aider à surmonter intérieurement cette dureté dont il s’accusait. « Il a été dur à faire, et il est resté dur à lire. On n’a plus le temps de s’occuper d’un livre pareil. Nous ne lisons plus, parce que nous ne pouvons pas tout lire. Je fais de mon mieux : mais voyez où j’en suis resté dans le roman de Huysmans, <hi style="typo_Italique" rend="italic">Là-Bas</hi>, un livre pourtant qui mérite bien d’être étudié. Combien de choses neuves il nous apporte et quelle application immense au sujet que l’auteur s’est proposé ! Le Cadet aussi m’a coûté une peine infinie ; c’est un livre tout en dedans, qui a mis du temps à sortir. Mais qui donc, je vous le demande, peut y prendre goût ?</p>
+          <p style="txt_Normal">« On s’attend à autre chose de ma part. Ils veulent que je reste poète. On me pardonne un roman comme <hi style="typo_Italique" rend="italic">Miarka</hi>, parce que le récit est poétique, comme ils disent, et qu’il faut bien passer quelque chose à la fantaisie d’un poète. Pour le reste, non.</p>
+          <p style="txt_Normal">« Dès qu’on a percé, les Parisiens mettent une étiquette à votre nom, et ils ne souffrent pas que {186} l’on s’écarte du rôle pour lequel ils vous ont désigné. À présent, comme je frappe à trois portes à la fois, ils m’en tiennent deux fermées.</p>
+          <p style="txt_Normal">« Et ils ont raison peut-être », poursuivit-il de sa voix douce. « Ça console toujours les autres de pouvoir se dire : Poète, oui, nous l’admettons, mais il n’a eu que des échecs au théâtre ou dans le roman quand il a essuyé de rivaliser avec Zola et Daudet. Être poète, ça suffit bien, je pense.</p>
+          <p style="txt_Normal">« Il y a des hommes de grand talent, qui ne peuvent pas se faire à l’idée que leurs œuvres soient relativement impopulaires ; Rosny, par exemple. Celui-là n’a jamais pu comprendre pourquoi ses romans n’ont pas eu autant d’éditions que ceux d’Ohnet. Il a écrit expressément son roman à clef <hi style="typo_Italique" rend="italic">le Termite</hi>, parce qu’il croyait qu’en y introduisant des personnes vivantes il donnerait de l’actualité à ses livres et le peu de succès que <hi style="typo_Italique" rend="italic">le Termite</hi> a obtenu auprès du public ordinaire lui a causé une grande déception. »</p>
+          <p style="txt_Normal">— « C’est la façon embarrassée dont Rosny exprime sa pensée, qui lui barre la route du vrai succès », dit Renard. « Il ne sait pas dire simplement et précisément ce qu’il veut. Pour moi, il y a une ligne très prononcée, qui sépare les esprits nets de ceux qui tâtonnent et qui ne sauront jamais trouver qu’un équivalent à peu près suffisant à leur pensée. Quiconque est né en-deçà de cette ligne ne parviendra jamais, quoi qu’il fasse, à vaincre la difficulté inhérente à son talent. {187} Il est vraiment regrettable qu’à notre époque le nombre des auteurs qui sont nés du mauvais côté aille toujours en croissant. »</p>
+          <p style="txt_Normal">— « Il ne faut pas exagérer le cas de Rosny », dit Richepin. « Il a fait certainement un progrès énorme, surtout dans ce sens-là, avec son dernier roman, Daniel Valgraive, et le livre me plaît de plus en plus.</p>
+          <p style="txt_Normal">« Il s’y trouve encore bien des passages qui, au premier abord, ne me semblent pas clairs. Mais en revanche j’y ai remarqué des choses, qui sont vraiment d’un artiste, et d’un grand artiste. Non, je crois que l’obscurité des phrases que l’on reproche à Rosny vient d’une tout autre cause. Rosny continue encore à s’instruire : il apprend toujours ; la science l’attire et il recueille partout de nouveaux matériaux. De là vient qu’une moitié de ses notions est mal digérée, tandis que l’autre moitié a pris sa forme définitive et mûrie. Il pense qu’on peut aller toujours en avant ; pour moi, au contraire, passé la trentaine, l’homme a sa provision d’idées complète ; il doit savoir marcher sur ses propres pieds et ne pas s’empêtrer aux lisières des manuels scientifiques, qu’on renouvelle tous les jours. C’est là le véritable moyen de faire entrer la confusion dans le cerveau le mieux équilibré.</p>
+          <p style="txt_Normal">« Y-a-t-il donc encore tant de choses à apprendre ? Mais tout est déjà dit et trouvé, — je parle naturellement pour nous, littérateurs et romanciers. {188} L’évolution entière de la prose de notre siècle est renfermée dans ce grand modèle de style, que Chateaubriand nous a laissé en ses <hi style="typo_Italique" rend="italic">Mémoires d’outre-tombe</hi>. Plus je relis ce livre, et plus je vois que tout est là. Tous les raffinements dans le choix des mots et dans la construction des phrases y sont déjà appliqués en tant que le génie de la langue les admet. Le procédé que nous croyons avoir inventé, de figurer par une image vivante une action abstraite et de caractériser un mouvement général, nous le rencontrons déjà chez Chateaubriand et mis en œuvre par un maître du métier. Nous n’avons qu’à le suivre et à nous inspirer de lui. »</p>
+          <p style="txt_Normal">Cette dernière observation ne me satisfait qu’à demi. Non pas que je doute de sa justesse, mais mon esprit se refuse à admettre toutes les conséquences qui en découlent, d’après l’opinion de Richepin. Aussi, je ne vois pas ces choses-là du même œil que l’artiste qui sent le besoin d’une base solide pour y construire l’édifice parfait de son œuvre et qui, pour atteindre le sommet auquel il aspire, doit forcément circonscrire le champ de son travail. L’art, tel que le critique le considère, n’est pas exclusivement la propriété de l’artiste individuel : c’est l’œuvre d’ensemble d’une période où tous concourent pour leur part, et il me paraît être l’expérience qu’entreprend la société entière pour humaniser la vie.</p>
+          <p style="txt_Normal">{189} Alors la marche en avant et les tentatives diverses deviennent d’un intérêt prépondérant : et l’art absolu, quelle que puisse être sa signification pour l’artiste et pour celui qui cherche des jouissances immédiates, ne vient qu’après. L’artiste ne peut négliger complètement ce principe de progrès sous peine de ne produire que de l’art mort. Aussi le véritable artiste, quelle que soit la doctrine qu’il soutienne, no court guère le risque de se momifier : son esprit est toujours en tension, il guette les impressions de toutes parts, et, s’il se cloître dans sa tour d’ivoire, il prend bien soin d’ériger un observatoire tout en haut.</p>
+          <p style="txt_Normal">Richepin lui-même en est la meilleure preuve. Qu’est-ce donc que le <hi style="typo_Italique" rend="italic">Cadet</hi>, ce livre dur, — notez bien que c’est le même terme qu’employait Verlaine pour caractériser Bonheur, — ce livre dur qui n’avait pas donné à son auteur de plaisir pendant l’exécution, ni après qu’il l’avait terminé ?</p>
+          <p style="txt_Normal">Par sa conception, ce roman sort du cadre où se limite d’ordinaire le récit des romans. L’évolution des événements est absolument transposée de l’extérieur à l’intérieur de l’âme même du personnage principal. Il vit sa vie à lui ; les choses du dehors n’ont point de prise sur son cœur, si ce n’est qu’elles y éveillent des sentiments opposés à ceux que l’on attendrait.</p>
+          <p style="txt_Normal">Tous les événements extérieurs qui le touchent ont un retentissement faux ; si l’on est aimable pour lui, il en conçoit de l’humiliation ; si une {190} femme lui donne son amour, il se livre à cette passion, mais avec l’arrière-pensée d’assouvir sa haine contre son bienfaiteur ; tout ce qui lui arrive se transforme et se dénature, et c’est une fatalité à rebours qui le dirige en sens contraire de ce que les événements semblaient vouloir.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Le Cadet</hi> est un esprit aigri, ce qui ne veut pas dire qu’il soit méchant ; peut-être même qu’au fond les bonnes inclinations l’emportent sur les mauvaises ; mais ces bons mouvements, les premiers, sont souvent les plus dangereux, parce qu’ils lui montrent que, quoi qu’il fasse, il ne sera jamais d’accord avec son entourage. En un mot, Richepin nous a montré dans ce roman l’isolement de plus en plus marqué d’une âme humaine au milieu de son monde.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Le Cadet</hi>, — et c’est ici que nous remarquons l’influence des idées ambiantes sur l’esprit de l’artiste, — présente quelque analogie dans le sujet avec Daniel Valgraive, de Rosny. Rosny est fait d’autre matière et bâti d’autre façon que Richepin. Il peut sembler maladroit, pédant, grotesque et exagéré, mais il est poussé par une force qui jaillit du fond de sa personnalité.</p>
+          <p style="txt_Normal">Le mouvement est sa devise ; et il marche en avant, à travers dictionnaires et, encyclopédies, pour saisir le secret de la vie tel qu’il se dévoile aussi bien dans l’existence individuelle que dans le groupement des masses. Dans un de ses premiers livres, le Bilatéral, il a donné ce qu’il y {191} avait de meilleur en lui. La langue en est trouble ; mais à chaque instant, hors de l’arrière-fond obscur du livre, se dégagent des scènes d’une telle puissance et d’une telle intimité de sentiments, que l’esprit qui anime le tout se révèle à notre conscience à travers la confusion des mots.</p>
+          <p style="txt_Normal">Le Bilatéral est le centre de l’œuvre entière de Rosny ; c’est de là que rayonnent ses autres livres où il essaye de comprendre l’existence en l’envisageant bilatéralement, des deux côtés.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Daniel Valgraive</hi>, comme <hi style="typo_Italique" rend="italic">le Cadet</hi>, est l’histoire d’un solitaire : c’est la confession d’un raté de la vie.</p>
+          <p style="txt_Normal">L’existence n’a pas voulu de lui ; grâce à sa constitution maladive, il a été condamné à mourir de bonne heure et il le sait. Le monde autour de lui s’agite, intrigue, se fait des méchancetés et des mamours : lui, il souffre. Il observe avec la sensibilité propre aux malades ce qui se passe dans son entourage, et il est forcé de se tenir en dehors de tout, parce qu’il n’a point le droit d’exister. Ses nerfs exaspèrent chaque sensation jusqu’à la souffrance, et sa mort prochaine, dont le secret reste enfermé dans son cœur, lui interdit de se plaindre.</p>
+          <p style="txt_Normal">La fatalité semblerait l’obliger à prendre sa revanche, en le vouant à un égoïsme féroce, tout comme elle paraissait devoir amener le Cadet à la franchise et à la bonhomie. Mais ici comme là, les circonstances poussent le caractère dans une direction opposée à leur courant. Daniel Valgraive {192} apprend à vaincre sa sensibilité ; il oublie ses griefs et finit par se convaincre que ce qui est voué à la mort ne compte guère, si on le compare à la vie. Tout plein de ces pensées, il arrange ses affaires de façon que ceux qu’il aime trouvent la route aplanie devant eux, et, longtemps avant que la mort vienne le saisir, il dénoue d’une main délicate les liens qui le rattachent à sa famille et à ses amis.</p>
+          <p style="txt_Normal">Il ne le fait point d’un cœur léger et les circonstances ne lui viennent nullement en aide. Il est loin d’être un ange, et jusqu’à la fin les passions mauvaises l’obsèdent ; mais dans ses moments les plus noirs une voix intime lui crie que malgré ses fureurs secrètes la bonté en lui aura gain de cause sur l’égoïsme, parce que bonté cela veut dire droiture et vérité. C’est, un bilatéral. Quand la balance semble pencher du côté de l’étroitesse de cœur, il met en contrepoids les idées qui le rattachent à tout ce qui est impersonnel et éternel, et l’équilibré est rétabli.</p>
+          <p style="txt_Normal">Non pas que cet équilibre rappelé de toute force dans son âme lui rende la belle harmonie perdue dans ses relations avec le monde : non, trois fois non. Tout ce qu’il entreprend pour se mettre sur le pied de justice avec son entourage le repousse de plus en plus vers sa solitude morale ; il se sent séparé de sa famille, de son amour, de son amitié, par un pouvoir malin, d’autant plus réel qu’il a fait les derniers sacrifices pour l’apaiser. Il n’y a {193} pas de raison, dirions-nous, pour qu’un faible rayon de bonheur ne vînt se glisser au chevet du lit de mort de Daniel Valgraive, et pourtant c’est seulement dans cet instant suprême qu’il s’aperçoit de toute l’étendue de son malheur et de son isolement : pauvre victime de son mauvais sort !</p>
+          <p style="txt_Normal">La conclusion du livre est cruelle, mais elle ne blesse pas les fibres du cœur : elle les irrite plutôt en nous faisant éprouver ce fouettement du sang que l’on ressent quand on est porté soudainement sur une grande hauteur.</p>
+          <p style="txt_Normal">Et l’impression totale du livre est plus complète et plus simple à la fois que celle du <hi style="typo_Italique" rend="italic">Cadet</hi> de Richepin. Tout en étant plus vague et moins bien encadré, le roman de Rosny nous touche plus directement. Enveloppés dans leur brouillard, les personnages semblent reculer à une grande distance de ma vue, et pourtant ils sont près de mon cœur.</p>
+          <p style="txt_Normal">Évidemment le rôle que remplit le livre n’est pas le même aux yeux des deux auteurs. Pour Richepin le livre n’est fini que lorsqu’il est complet en soi, achevé et orné dans tous ses détails, tandis que Rosny, plein de son sujet et convaincu de l’intérêt qu’il nous inspire, se fie à nous pour suppléer aux lacunes de son récit. Il compte sur nous comme ses collaborateurs.</p>
+          <p style="txt_Normal">Et l’émotion que nous ressentons à la lecture de son roman provient pour une grande part de ce qu’il nous a suggéré d’y ajouter nous-mêmes.</p>
+          <p style="txt_Normal">{194} Le livre, comme l’auteur, a pour devise le mouvement, et il force notre esprit à se mettre en marche.</p>
+          <p style="txt_Normal">Vers quel but ? Est-ce que l’auteur le sait lui-même ? Comme sa préface nous l’assure, la direction de son esprit se montrera plus clairement dans un livre prochain qu’il prépare. Avertissement superflu peut-être. Nous croyons volontiers qu’il ne s’arrêtera pas au milieu de sa route ; et nous sommes prêts à le suivre.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

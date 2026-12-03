@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1892</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1892-02-14</term>
+        <term type="title">Par le Glaive !</term>
+        <term type="author">Maurice Lefevre</term>
+        <term type="publisher">Le Monde Artiste, journal illustré</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Lefevre, « Par le Glaive ! », <hi style="typo_Italique" rend="italic">Le Monde Artiste, journal illustré</hi>, 14 février 1892, p. 114-118.</head>
+          <p style="txt_Normal" rend="ad_local_centre_gras">L’auteur</p>
+          <p style="txt_Normal">S’il est un nom sympathique entre tous, c’est bien celui de M. Jean Richepin. A quelque école qu’on appartienne, l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, de <hi style="typo_Italique" rend="italic">Nana Sahib</hi> et du <hi style="typo_Italique" rend="italic">Flibustier</hi> est toujours assuré d’un bon accueil. Il bénéficie d’une grâce singulière : on ne se lasse point, depuis un temps déjà si long, de l’entendre appeler le bon poète. C’est qu’instinctivement on sent qu’il est, plus que tout autre, de notre race gauloise, ce descendant lointain des mages du Touran ; c’est qu’on le devine éperdument épris du beau langage et des beaux pensers, et que tout ce qu’il reste d’athénien au fond de notre cœur tressaille à la lecture de ses nobles et robustes vers et salue d’enthousiasme au passage cet Alcibiade d’élégante et mâle allure.</p>
+          <p style="txt_Normal">Jeunes gens, nous dévorions la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, et nous entonnions, joyeux, emballés, l’espèce de marche guerrière ou seulement frondeuse qui nous transformait à nos propres yeux en révolutionnaires à tous crins. Car il avait suffi d’un livre, de quelques vers, pour réhabiliter la Rue, la Rue d’où tout vient, où tout retourne, l’Agora des grands ancêtres, la place publique où s’échangent les idées, où se fait le commerce des âmes.</p>
+          <p style="txt_Normal">Hommes, nous avons suivi l’entraînement, et notre poète répond encore à nos pensées, les traduit superbement, nous donne l’illusion d’un réveil d’idées endormies au fond de nous-mêmes. Nos pères avaient Lamartine, nos mères eurent Musset, le grand Hugo lui-même est déjà loin de nous. Nous avons Richepin, dont le livre est un ami de toutes les heures, un confident, un traducteur de sensations, un truchement entre l’art et ses obscurs adorateurs. </p>
+          <p style="txt_Normal">Au physique, qui ne connaît cette tête si souvent portraicturée ? Qui n’a été charmé par ce visage énergique, où deux yeux pleins d’une infinie douceur mettent une tendresse mélancolieuse ? Qui ne connaît ce casque d’ébène, chaude toison sur qui la neige tombe hâtivement, mais sous laquelle vit et fermente l’idée frileuse ?</p>
+          <p style="txt_Normal">Au moral ? Un doux, un patient ! et un fort. Il veut et veut bien, solidement, sans faiblesse. C’est après une réflexion lente, sérieuse, qu’il s’est formé un vouloir que rien désormais ne saurait ébranler. Entre mille dons, il possède un des plus précieux : la persuasion ! Alors, il se fait tendre, insinuant, sa voix a des caresses ; il trouve des arguments irrésistibles, et en arrive à exercer une véritable dictature.</p>
+          <p style="txt_Normal">Aux répétitions de <hi style="typo_Italique" rend="italic">Par le Glaive</hi>, il a obtenu tout ce qu’il voulait ; interprètes, costumiers, décorateurs, metteur en scène, chacun a été obligé de céder, et s’est exécuté de bonne grâce.</p>
+          <p style="txt_Normal">Avec cela doué comme pas un, artiste jusqu’au bout des ongles. Il y a dans le drame une exquise chanson, la musique est du poète, les vers sont du musicien.</p>
+          <p style="txt_Normal">Voici le jugement porté sur le poète homme de théâtre par l’administrateur général de la Comédie-Française.</p>
+          <p style="txt_Normal">« Richepin, nous dit M. Jules Claretie, lit admirablement, chaudement. Peu de gestes, mais très justes. Il chanterait s’il le fallait. Il arrive sur la scène avec sa pièce dans la tête, sachant ce qu’il veut, ayant <hi style="typo_Italique" rend="italic">vu</hi> son drame en l’écrivant. Il tâtonne peu, sait ce qu’il veut, le veut avec une fermeté polie. Il sait par cœur son œuvre et pourrait, ce soir, jouer indifféremment le rôle de l’un des frères Mounet. Il est très agréable et très malléable, travaillant sur le terrain, capable de refaire, vite et bien, comme tous les forts. »</p>
+          <p style="txt_Normal">Après cet éloge, il n’y a plus rien à ajouter.</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">L’œuvre </p>
+          <p style="txt_Normal">C’est demain lundi que la Comédie-Française donnera la première représentation si attendue de son drame nouveau. La place glorieuse que le poète a su conquérir donne à l’apparition de chacune de ses œuvres un puissant intérêt. Mais <hi style="typo_Italique" rend="italic">Par le Glaive</hi> est peut-être plus, qu’aucune autre de ses pièces, l’objet de la curiosité générale. Il n’y a pas moins de cinq ans qu’on en parla pour la première fois et, depuis cette époque, il en fut presque mensuellement question au chapitre des nouvelles théâtrales. <hi style="typo_Italique" rend="italic">Par le Glaive</hi> a donc fait beaucoup de bruit avant sa naissance, et les indiscrétions du théâtre permettent d’estimer qu’il en fera plus encore dans le cours de son existence. </p>
+          <p style="txt_Normal">C’est en 1887 que le drame fut lu au Comité {115} pour la première fois. L’aréopage ne lui fit que grise mine, et le reçut à correction. On disait sous le manteau que les frais en perspective étaient trop considérables. On disait sous le manteau que les frais en perspective étaient trop considérables</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
