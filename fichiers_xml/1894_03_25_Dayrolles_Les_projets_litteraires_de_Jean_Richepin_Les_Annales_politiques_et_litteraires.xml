@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1894</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1894-03-25</term>
+        <term type="title">Les projets littéraires de Jean Richepin</term>
+        <term type="author">Dayrolles</term>
+        <term type="publisher">Les Annales politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Dayrolles, « Les projets littéraires de Jean Richepin », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 25 mars 1894, p. 180-181.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews</p>
+          <p style="txt_Normal">... Je me promenais aux alentours de la gare Saint-Lazare, curieux de l'incessant va et-vient qui s'y produit, lorsque mon attention fut attirée par une superbe tête de radjah, émergeant de la fenêtre d'une voiture. Était-ce un noble envoyé de l'Inde qui, désireux de l'incognito, se faisait véhiculer dans un modeste fiacre ? Je m'avançai et reconnus Richepin. Au moment où j'allais l'appeler, son pacifique coursier s'arrêta.</p>
+          <p style="txt_Normal">Richepin, m'apercevant :</p>
+          <p style="txt_Normal">— Venez donc avec moi, je rentre à la maison, nous prendrons le chemin de fer ensemble.</p>
+          <p style="txt_Normal">— Très volontiers !</p>
+          <p style="txt_Normal">Et nous voilà gravissant tous deux l'escalier qui conduit aux salles d'attente. Dès que nous fûmes installés en wagon, la conversation s'engagea.</p>
+          <p style="txt_Normal">— Eh bien ! fis-je, vous devez être satisfait du succès de votre nouveau volume de vers.</p>
+          <p style="txt_Normal">— Mes Paradis ! Je souhaite que le public leur témoigne autant de bienveillance qu'à mes précédents recueils.</p>
+          <p style="txt_Normal">— Et le théâtre, vous ne l'abandonnez pas ?</p>
+          <p style="txt_Normal">— Du tout ! car j'ai en ce moment cinq pièces qui seraient très rapidement achevées, s'il se trouvait des directeurs désireux de les jouer.</p>
+          <p style="txt_Normal">— Mais, il me semble que vous ne devez avoir que l'embarras du choix !</p>
+          <p style="txt_Normal">— Détrompez-vous ! Malgré le succès qui a accueilli <hi style="typo_Italique" rend="italic">Par le Glaive</hi> à la Comédie-Française, aucun directeur de théâtre ne m'a demandé une œuvre nouvelle. Aussi, je fais du roman, du journalisme, alors pourtant que mon plus vif désir serait de me consacrer au théâtre.</p>
+          <p style="txt_Normal">….Et Richepin me développant ses projets à cet égard, je demeure frappé de la parfaite conformité des sujets scéniques choisis par lui, avec les traits caractéristiques de sa personnalité. Alors que tant d'auteurs s'évertuent vainement en des compositions incompatibles avec leur nature, lui, va droit à ce qui convient à son tempérament littéraire. </p>
+          <p style="txt_Normal">Il me parle d'une Salomé où revivra la pompe décorative d'une époque si fertile en incidents pittoresques. Le personnage de Salomé, tel qu'il le comprend, offrira pour le public une très vive attraction. Richepin m'entretient encore d'une œuvre très mouvementée sur la Jacquerie, et il rêve d'un Catilina où il s'efforcerait de reconstituer, avec une entière fidélité, le tableau de ces jours troublés où apparaît, gonflée de vanité, la figure radieuse de Cicéron. On se rend compte de l'intérêt tout particulier que présenterait un semblable sujet traité par un normalien qui a écrit la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et la <hi style="typo_Italique" rend="italic">Mer.</hi></p>
+          <p style="txt_Normal">... Pendant que nous devisions ainsi sur ces divers projets, le train s'arrêtait à la station de Courcelles. </p>
+          <p style="txt_Normal">Nous descendons et, en quelques minutes, nous atteignons la coquette propriété que possède Richepin, rue Galvani. Cette propriété a pris de l'extension et s'espace aujourd'hui sur une large étendue de terrain. D'abord, l'hôtel acquis au début et qui comprend le salon, la salle à manger, la cuisine et les chambres à coucher, puis, derrière, un très beau jardin où retentissent les cris joyeux de deux jeunes garçons se livrant avec ardeur à une course effrénée. A gauche s'élève une gracieuse maisonnette où est installé le cabinet de travail du poète. Nous y montons, et là, au milieu d'un amoncellement de bouquins aux reliures fantaisistes, j'aperçois un manuscrit portant comme titre <hi style="typo_Italique" rend="italic">Vers la Joie.</hi></p>
+          <p style="txt_Normal">— C'est une nouvelle pièce que vient de recevoir à l'unanimité le comité de la Comédie-Française ?</p>
+          <p style="txt_Normal">— Oui. C'est une comédie, d'ailleurs très gaie. Elle a été écrite rapidement et a, en quelque sorte, jailli de moi-même. Les rôles, comme vous voyez, y sont nombreux. Presque toute la troupe comique de la Comédie-Française donnera. Le premier acte s'ouvre par un conseil de ministres. Le second acte se passe dans les champs. Il y aura là une chanson entonnée par des paysans et dont j'ai composé la musique. </p>
+          <p style="txt_Normal">Je demande à Richepin de me la faire entendre. Il s'assied devant un gentil petit piano, — don de Hartmann, l'éditeur du <hi style="typo_Italique" rend="italic">Mage</hi>, et qui a figuré dans la loge de Mlle Sybil Sanderson pendant les représentations d'Esclarmonde, — et d'une voix mâle entame cette chanson. Elle est d'un rythme très franc, très décidé. Les paysans sont en train de travailler à la terre. L'un d'eux commence le premier couplet ; un autre, survenant, dit le second, et le refrain est repris en chœur. L'effet de cette mélodie, nette de contours, et d'allure caractéristique, sera certainement très vif.</p>
+          <p style="txt_Normal">— Et le sujet ?</p>
+          <p style="txt_Normal">— Oh ! je ne puis vous l'exposer en détail !</p>
+          <p style="txt_Normal">Pensez donc que la lecture de ma pièce a duré trois heures !</p>
+          <p style="txt_Normal">— Mais enfin, ne pourriez-vous m'en indiquer les grandes lignes ?</p>
+          <p style="txt_Normal">— L'impression générale qui s'en dégage, c'est celle d'une réaction contre certaines tendances exagérées de notre époque à {181} s'éloigner de plus en plus de la réalité. Je prêche le retour à la bonne nature.</p>
+          <p style="txt_Normal">— Où se passe l'action ?</p>
+          <p style="txt_Normal">— Dans un milieu imaginaire. Afin d'avoir toute liberté, j'ai préféré un cadre de fantaisie.</p>
+          <p style="txt_Normal">D'après l'idée que je viens de vous exposer, vous voyez qu'il y aura comme deux parties qui, se présentant d'abord alternativement, arriveront à se fondre, l'une se passant dans le milieu factice d'un palais, l'autre en pleine campagne.</p>
+          <p style="txt_Normal">— Et quand l'œuvre sera-t-elle jouée ?</p>
+          <p style="txt_Normal">— Je l'ignore encore. Mais j'espère qu'on ne me fera pas trop attendre et que je n'aurai pas à subir les longs retards de <hi style="typo_Italique" rend="italic">Par le Glaive.</hi> Vous ne pouvez vous figurer combien ces atermoiements énervent le tempérament et sont nuisibles à la production ! Tenez ! quand on pense que Maurice Bouchor a depuis longtemps déjà une pièce reçue à la Comédie-Française et qu'on ne trouve pas le moyen de la jouer. Remarquez cependant qu'elle n'a qu'un acte !... Le nom de Bouchor réveille dans l'esprit de Richepin le souvenir des folles aventures de sa jeunesse. Il en parle avec une simplicité et une cordialité vraiment charmante. C'est ainsi que dans notre conversation à bâtons rompus, il me conte la façon dont ils se lisaient jadis mutuellement leurs poésies.</p>
+          <p style="txt_Normal">Ils habitaient alors une pittoresque propriété, à Guernesey, agrémentée d'une tour.</p>
+          <p style="txt_Normal">Partant de cette idée que tout poème est fait pour être largement déclamé, ils se postaient à tour de rôle au sommet de la tour, et là, celui qui était chargé d'incarner l'aède, lisait à l'autre, placé tout en bas et représentant l'auditoire, les strophes lyriques aux retentissantes sonorités, en cherchant à dominer le tumulte des éléments. </p>
+          <p style="txt_Normal">Les passants, témoins de ce spectacle bizarre, le contemplaient non sans inquiétude ; aussi la demeure des deux poètes s'était-elle attirée dans le pays le surnom de maison des fous !</p>
+          <p style="txt_Normal">— Ah ! tout cela est bien loin ! me dit Richepin avec un sourire mélancolique ; mais, voyez-vous, c'est encore là le plus heureux temps !</p>
+          <p style="txt_Normal">Et je pris congé de lui sur cette évocation de joyeux souvenirs.</p>
+          <p style="txt_Normal">ALBERT DAYROLLES</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

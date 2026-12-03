@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1895_15</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">12/11/1895</term>
+          <term type="title">La Vie Littéraire : Flamboche</term>
+          <term type="author">Paul Gistiny</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Paul Gistiny, « La Vie Littéraire : Flamboche », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 12 novembre 1895, p. 2.</head>
+          <p style="txt_Normal">M. Jean Richepin a le sens de l’époque.</p>
+          <p style="txt_Normal">Ses romans modernes, eux-mêmes, sont épiques. Avec lui, tout s'exaspère, tout devient formidable ou truculent. Le poète qu'il est, jouant familièrement avec le grandiose, n'est pas, ne peut être l'homme des demi-teintes, des patientes subtilités d'analyse. Non pas qu'il n'observe, qu'il ne pénètre, mais toutes ses observations cuisent, brûlent, ardent dans le creuset de sa puissante imagination, et, par l'espèce de fatalité de son original tempérament, il est amené à créer des types encore plus qu'à les étudier. Il est tout fougue et toute couleur. Et voyez, pour ne parler que de ses récents livres.</p>
+          <p style="txt_Normal">Une vieille fille, trônant au fond d'un antique cabinet de lecture, bonne et pitoyable, se vouant à la tâche d'adoucir les derniers jours d'un mourant, se transforme en une créature sublime, presque farouchement sublime, dans le décor, d'ailleurs superbe, des deux sièges de Paris (<hi style="typo_Italique" rend="italic">Césarine</hi>). Un mauvais bougre, fils de paysans, détraqué par son éducation de citadin, qui n'a fait de lui qu'un raté, jalouse son frère, un fermier à son aise, lui garde rancune même des services qu'il reçoit de lui, retrouve en sa vilaine âme, le vieil instinct de la possession de la terre et, dans la hâte de l'héritage attendu, finit par supprimer son aîné.<hi style="typo_Italique" rend="italic"> </hi>Il<hi style="typo_Italique" rend="italic"> </hi>est l'incarnation de l'envie, de la haine ; c'est un beau monstre (<hi style="typo_Italique" rend="italic">Le Cadet</hi>). Un jeune homme, fils d'une courtisane et d'un prêtre défroqué, doué d'une irrésistible force de séduction, l'employant pour le mal, se bornant, cependant, à chercher la conquête de la fortune, se change en sorte de dieu, instrument du destin (l’<hi style="typo_Italique" rend="italic">Aimé</hi>).</p>
+          <p style="txt_Normal">Œuvres bizarres, troublantes, séduisantes, d'un incomparable artiste. Mais les personnages sont toujours des monstres, dépassant les proportions de l'humanité, dans le bien ou dans le crime. Ils forment quelque chose comme une galerie, magnifique, au reste, de tératologie.</p>
+          <p style="txt_Normal">Et des monstres, en voilà encore dans <hi style="typo_Italique" rend="italic">Flamboche</hi>, un livre guère moins touffu et complexe que les précédents. Une histoire de perfide captation d'héritage se métamorphose en un combattue se livrent des géants. On n'accusera pas M. Richepin de voir la vie moderne plate et mesquine. Tout ce qu'il peint est énorme, il met de l'Amérique partout.</p>
+          <p style="txt_Normal">Flamboche, c'est le surnom donné à un jeune garçon, Louis-Jacques-Robert de Mériendel, fils d'un étrange aventurier et d'une ivrognesse anglaise, ramassée un jour par celui-ci. Mériendel, le père, fit tous les métiers, brûla sa vie par les deux bouts, ruina les siens, eut la réputation du plus déterminé garnement qui fût, et, un beau jour, par une revanche de la destinée, dont il n'eut pas beaucoup le temps de s'étonner, finit dans la peau d'un quasi-millionnaire, ayant, au cours de son existence chimérique, découvert une mine d'or. Après quoi, il mourut dans un asile d'aliénés, où il avait été insidieusement enfermé, à la suite de quelqu'une de ces excentricités qui lui étaient coutumière. Au fond, un exalté, un emporté, un violent; mais un vaillant, un généreux, valant mieux, en dépit de ses. irrégularités, que bien des raisonnables. Flamboche, à quinze ans, se trouve n'avoir plus pour famille que son tuteur, le grave M. Ferdinand-Hugues de Mériendel, son oncle. S'il est « grave », en effet, celui-là ! Ancien magistrat, ancien consul, député, directeur de l'austère journal la <hi style="typo_Italique" rend="italic">Conscience</hi>, président de la « Ligue pour le relèvement moral des arts !»</p>
+          <p style="txt_Normal">Seulement, sa gravité, sa respectabilité, l'extrême considération dont il jouit, la surface considérable qu'il présente, n'empêchent pas que ce ne soit une canaille. Mais, vous l'entendez, une canaille comme il ne s'en peut trouver que sous la plume de M. Richepin.</p>
+          <p style="txt_Normal">Le premier « monstre », le voici.</p>
+          <p style="txt_Normal">M. de Meriendel a une faculté de haine tout à fait prodigieuse. IL a haï son frère parce qu'il fut naguère l'enfant préféré, parce que des folies le dépouillèrent de la fortune patrimoniale, dont il ne lui resta rien, enfin parce qu'il faillit, par sa réputation scandaleuse, nuire à la rectitude de sa carrière, à lui. Et l'ironie, l'ironie qu'il ne pardonne pas, n'est-ce pas que ce cerveau brûlé, que ce gâcheur, que cet outrancier, ait laissé un énorme héritage qui lui passe sous le nez ? Comment n'exécrerait-il pas ce petit Flamboche, en qui semblent revivre l'insouciance, la franchise, la générosité, les ardeurs paternelles ? Oui, oui, il est l'Ennemi.</p>
+          <p style="txt_Normal">C'est bien en ennemi qu'il le traitera, mais doucement, hypocritement, avec d'infernales traîtrises. Et, pour poursuivre cette œuvre de lente vengeance, qui doit être en même temps une œuvre de réparation à son profit, il a une associée admirable en une vieille gouine, Gisette, ex-prostituée, ex-verseuse de brasserie, et, ajoute M. Richepin, « ex-patronne d'un <hi style="typo_Italique" rend="italic">Fleurs et Plumes</hi> à un entresol de la rue de la Lune », dont il a fait sa maîtresse et, mieux encore, son âme damnée, sa ténébreuse confidente.</p>
+          <p style="txt_Normal">Second monstre, on n'est pas plus « monstre » que Gisette, encore que, en ses heures de rêverie, elle ait un regret, celui de n'avoir pas été tout à fait « rupine », comme lui disait naguère son souteneur dont elle était la marmite et qui lui proposait un beau crime, franchement « travaillé ». C'est sa seule mélancolie. Mais la vie en a décidé autrement, et a fait, d'elle la compagne respectée d'un homme infiniment respectable. Que voulez-vous, on manque parfois sa vocation !</p>
+          <p style="txt_Normal">Mais il y a des crimes qui, sans scandale, se « travaillent » aussi assez joliment. Tel celui que préparent les deux complices contre Flamboche. Ce petit-là, ils l'ont condamné à mort, autant parce qu'il est le fils de son père que parce qu'il est très riche et qu'il faut trouver le moyen d'hériter de lui. Mais comment s'y prendre ? M. de Meriendel est un artiste en son genre. Il veut ce raffinement d'être aimé par sa victime. En perdant Flamboche, il veut être plaint, il trouve piquant d'être le bourreau qu'on console.</p>
+          <p style="txt_Normal">Vous imaginez que ces deux inclytes bandits, aux dehors vénérables, vont faire, en collaboration, de « la belle ouvrage », Gisette, conseillère sûre, comme toujours, fait adopter ce plan : Flamboche, avec les égards qui sont dus à un jeune millionnaire, sera placé dans une institution très « chic », l'institution Chugnard. Gisette répond de ce Chugnard, un ancien ami à elle, « une intelligence d'élite », un de ces hommes avec qui on s'entend discrètement, à demi-mot. Au reste, elle le tient par certains fâcheux secrets. Chugnard obéira, on peut s'en fier à lui. Rien de plus simple d'ailleurs que ce qu'on exige de lui (mais le baron de Meriendel n'est pas si sot que de s'être dévoilé !) Chugnard, dans sa fantaisiste pension, donnera à son élève une de ces éducations libres qui mènent en peu de temps un adolescent au tombeau ! Que si, par hasard, il résiste, il sera si délicieusement pourri que M. de Meriendel goûtera d'infinis délices de vengeance tirées de longueur, a assister à ses chutes futures. Chugnard (troisième monstre), crapuleusement joueur, toujours à bout de ressources, que n'ont jamais retenu les scrupules, capable de tout, semble envoyé par l'enter même pour être le mentor à rebours désiré par le baron et Gisette.) Cet ancien professeur (M. Richepin a un faible pour ces figures de bohèmes de l'Université) comprend parfaitement, sous les onctueux artifices de M. de Meriendel, ce qu'on attend de lui. Il se méprise si fort lui-même que rien ne l'étonne plus : l' « affaire » lui va. Et voici Flamboche introduit à l'institution, parmi les quelques élèves dont les prédécesseurs furent jadis les plus assidus clients de Gisette, au temps où elle était établie rue de la Lune.</p>
+          <p style="txt_Normal">Seulement, ce monstre-là, personnage furieusement complexe (et peut-être, par la, plus près de la vérité), n'est pas, lui, un monstre complet. Il l’éprouve en subissant, à son insu, la séduction de loyauté, de bravoure jeune qui se dégage de Flamboche, et, au lieu qu'il prenne sur lui une influence perverse, c'est Flamboche qui prend sur Chugnard un singulier ascendant. Le vieux chenapan se retrouve, non sans surprise, quelque chose comme une conscience. Il se met noblement, purement — sentiments assez nouveaux pour lui — à chérir ce gamin, avec sa belle droiture, sa robuste sincérité et — c'est un mot qu'affectionne M. Richepin — son dédain du « muflisme ». C'est Flamboche qui a fait la conquête de Chugnard, et Chugnard, trahissant avec entrain le baron et Gisette, bien qu'avec des précautions subtiles, se donne la joie, tout comme s'il n'était pas un vieux drôle, de cultiver avec passion la fleur de chevalerie, la noblesse d'âme native de cet enfant. Que de ruse, par exemple, dans le double jeu qu'il joue pour abuser ceux qui le payent pour faire le mal !</p>
+          <p style="txt_Normal">Cette fois, pourtant, il aurait la tentation de révéler à Flamboche les pièges qui lui sont tendus par son oncle et par sa tante, car, entre temps, le baron a épousé Gisette, qui l'a soigné avec un merveilleux dévouement dans une maladie horrible, complaisamment décrite, avec le luxe d'un traité des affections de la peau à l'usage des internes de l'hôpital Saint-Louis. Mais quoi ! il se sent aimé par Flamboche, et, cette affection que lui porte le jeune homme, c'est sa réhabilitation, à ses yeux. Faut-il lui avouer que, d'abord, il trempa dans le hideux complot ?</p>
+          <p style="txt_Normal">Le dessous de ce Chugnard est, vous le supposez bien, de la part de M. Richepin, des plus curieux et des plus pittoresques. C'est, en ce déchu, la montée d'une bonté naturelle qu'il découvre en lui, qui n'avait été que voilée par les épreuves de sa vie hasardeuse, d'un, respect pour les choses propres qui le gagne, lui qui n'en a guère fait que de malpropres. Comment, en quelques années, c'est ce petit Flamboche qui a opéré ce miracle ? Chugnard a pour lui un dévouement de chien, une tendresse quasi-maternelle. Quelle jouissance pour lui à le voir si crâne, si solidement trempé pour la vie, son Flamboche !</p>
+          <p style="txt_Normal">Ah ! le bon tour qu'il a joué au baron et à sa gueuse !... Mais c'est trop beau ; ce rêve d'être un bravo homme, ayant à lui, oui, vraiment à lui, un fils tendrement élevé.</p>
+          <p style="txt_Normal">Un autre raté, pion dans la pension, demeuré parfaitement abject, celui-là, le répugnant Laffouace, pas bête, pourtant, s'est enquis, s'est renseigné, a formé un plan machiavélique, et, avec la prudence qui convient, il dénonce au baron la conduite de Chugnard, conduite diamétralement contraire à ses instructions secrètes. C'est, au reste, proprement lui livrer Chugnard, car celui-ci peut être responsable, devant les tribunaux, d'une certaine histoire de prêt fait à Flamboche par un usurier, encore que Chugnard n'en soit pas coupable. C'était une idée de la bonne et imprudente mère Chugnard, une brave créature, tout cœur et toute naïveté, s'adressant à Flamboche, en une inspiration désespérée, pour qu'il sauvât la pension menacée par les créanciers.</p>
+          <p style="txt_Normal">Chugard n'aura pas impunément bravé le baron. Celui-ci prendra son temps, seulement. Pour le moment, il dispose autrement ses batteries, toujours en feignant pour Flamboche la plus chaude affection. Ce nouveau plan consiste à faire émanciper Flamboche, afin qu'il ait la disposition de sa fortune et que de savantes manœuvres l'en dépouillent, puis à trouver un prétexte de rupture. Eh bien, Gisette n'est-elle pas là ? Avec un art de vieille courtisane, elle appellera ce jouvenceau, lui inspirera une passion ingénue… Puis un flagrant délit, une séparation violente. C'est le pauvre Flamboche qui semblera avoir tous les torts.</p>
+          <p style="txt_Normal">Et c'est tout ce qui arrive, en effet. La tardive confession de Chugnard lui ouvre les yeux, mais de Chugnard lui-même il peut douter à présent. Un immense dégoût lui emplit le cœur, une lassitude immense s'empare de lui. A qui se fier ? La flèche du Parthe du baron, est-ce que cela n'a pas été de lui laisser croire, par un faisceau de « preuves » savamment ourdies, que Chugnard, le dévoué, le purifié Chugnard le trompait aussi ? Quel apprentissage de la vie pour Flamboche ! il est ruiné, il se retrouve isolé, n'ayant été entouré que de gens abominables… et ceux-là mêmes qui ne l'étaient pas foncièrement le furent un moment. Mais un conseil, alors un peu mystérieux, qu'il a retenu de son père, chante à ses oreilles :</p>
+          <p style="txt_Normal">« - Poitrine, petit, toujours et quand même, poitrine avec ton âme ! » Eh bien, il poitrinera ! » Et son dernier mot, alors qu'il s'embarque pour le Cap, fuyant Paris avec délices, c'est : « Je suis content tout de même, parce que je ne suis pas un mufle ! »</p>
+          <p style="txt_Normal">Tout ceci remuant, grouillant, fourmillant d'épisodes savoureux, avec une faculté de grossissement qui est, comme on voudra, défaut ou qualité, qui donne en tout cas, une gaillarde originalité à ce roman tumultueux et bizarre, avec une richesse de verbe éclatante, une impétueuse abondance d'images. Mais, s'il ne cédait un peu volontiers à ce goût du démesuré, M. Richepin ne serait plus lui — et, franchement, ce serait bien fâcheux.</p>
+          <p style="txt_Normal">PAUL GINISTY</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

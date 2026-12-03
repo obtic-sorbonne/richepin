@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1894_3</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <tagsDecl/>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">14/10/1894</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Charles Mauras</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Cocarde</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Charles Mauras, « Jean Richepin », <hi style="typo_Italique" rend="italic">La Cocarde</hi>, 14 octobre 1894, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La Comédie-Française donnera ce soir, <hi style="typo_Italique" rend="italic">Vers la joie</hi>. C'est le temps et le lieu de nous occuper de M. Jean Richepin. M. Jean Richepin est un être extraordinaire ; c'est les faits-divers qui l’annoncent. L'auteur de <hi style="typo_Italique" rend="italic">Vers la joie</hi> a coutume de stupéfaire ses visiteurs par l'imprévu de ses costumes, la férocité de ses chiens, le merveilleux de ses relations de voyage. Avec cela il fait des vers. Les bons interviewers en pâment. Je lis dans un journal : « Il sait à la fois rimer une ballade et faire une malle ou bâtir une maison. C’est un être extraordinaire » Voilà le ton et le refrain. Nous sommes enchantés d’apprendre que les Parisiens désireux d’acquérir une bonne malle ou d’habiter une maison confortable et bien située peuvent s’adresser à M. Richepin. Mais nous savons depuis longtemps que cet habile fabricant de malles, ce maçon diligent, est incapable, en poésie, de se tirer du médiocre, et, puisque l’occasion se présente, nous le disons. La vie littéraire de M. Richepin se divise en deux périodes d’à peu près égale durée. La première n’est peut-être pas dénuée de toute valeur. Il y a dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, dans les <hi style="typo_Italique" rend="italic">Caresses</hi>, dans les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> d’assez agréables poèmes ou les façons de Baudelaire, de Musset et de ce pauvre Théodore de Banville ne sont point trop mal imitées : les répertoires de l’argot et de la chanson populaire y sont aussi pillés avec une espèce de goût. En des temps éloignés, les hommes de l’art recherchaient en M. Richepin un curieux ragoût de romantisme et de parnasisme, relevé d’une ardente rhétorique de professeur. Imaginez M. Eugène Lintilhac poète, et rimant ses dissertations. Au demeurant, disait Lemaître, c’est un bel animal. </p>
+          <p style="txt_Normal">Mais l’animal avait trop couru les écoles. Avec une étrange clairvoyance de jugement, M. Brunetière, qui a d’ordinaire moins de bonheur auprès des poètes, remarquait qu’on ne pouvait lire une page des Blasphèmes sans que le fond et la forme fissent songer à de vieilles lectures ; et il saluait au passage du Musset, de l'Hugo, du Lamartine, du Lucrèce et tout ce qui fourmille d’ancien et de moderne dans les moindres fragments de M. Richepin : </p>
+          <p style="txt_Normal">Crierons-nous là-dessus au plagiat, ajoutait M. Brunetière A Dieu ne plaise ! Les lecteurs savent le peu de cas que nous faisons de ce genre de reproches et c'est ici quelque chose de bien plus grave à nos yeux. Réminiscences de fort en thème et souvenirs de rhétoricien <hi style="typo_Italique" rend="italic">plutôt qu’imitations voulues</hi>, ce sont, en effet, les marques d’une imagination naturellement pauvre et qui ne trouve rien dans son fond que ce que les modèles y ont successivement déposé. Ces dépôts, toutefois, c’était encore quelque chose près de rien, et, bien que surprenants chez ce « vivant », ce « brutaliste », chez cet ennemi des morts et ce prêcheur de sauvagerie poétique, ils le vendaient presque tolérable au lecteur. Une période de lamentable décadence commença malheureusement pour M. Jean Richepin dès la publication de la Mer. La Mer marque assez bien le point où notre auteur a perdu jusqu’au sens le plus élémentaire de la versification. C’est dans la Mer qu’il demandait doctoralement : </p>
+          <p style="txt_Normal">Par quels chemins passa la substance ternaire, </p>
+          <p style="txt_Normal">Puis quaternaire pour s’albuminoïder </p>
+          <p style="txt_Normal">Et s'agréger vivante… </p>
+          <p style="txt_Normal">et il se répondait à lui-même que ce chemin c'était peut-être l’Ammoniaque ou le subtil Azote... </p>
+          <p style="txt_Normal">Ou n’est-ce pas plutôt par le cyanogène ? disait-il en se ravisant. </p>
+          <p style="txt_Normal">Ces misères s’accentuèrent après <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> (qui n’est pas sans mérites) dans le <hi style="typo_Italique" rend="italic">Flibustier</hi>, dans <hi style="typo_Italique" rend="italic">Par le Glaive</hi>, dans ces ridicules <hi style="typo_Italique" rend="italic">Paradis</hi> à qui on a fait un succès l’année dernière, nul ne saurait dire pourquoi ; et ce que nous savons de <hi style="typo_Italique" rend="italic">Vers la joie</hi>, les centons que l’auteur a bien voulu en détacher pour les journaux, les couplets de chansons que divers reporters fredonnent font augurer que M. Jean Richepin n’est pas près de sortir de 1’espèce d’anesthésie littéraire qui l’a frappé. </p>
+          <p style="txt_Normal">L’humanité commande de désirer sa guérison ; mais peut-être que l’intérêt bien entendu des lettres françaises devrait faire plutôt souhaiter que l’auteur de Nana Sahib continue à multiplier les mauvais vers. Ces mauvais vers sont moins dangereux que les médiocres. </p>
+          <p style="txt_Normal">Charles Maurras.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

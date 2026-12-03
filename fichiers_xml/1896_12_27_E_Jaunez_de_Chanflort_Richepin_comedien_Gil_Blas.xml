@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1896</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1896-12-27</term>
+        <term type="title">Richepin comédien</term>
+        <term type="author">E. Jaunez de Chanflort</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">E. Jaunez de Chanflort, « Richepin comédien », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 27 décembre 1896, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Depuis quelque temps, on parle beaucoup d'une nouvelle pièce de Jean Richepin — <hi style="typo_Italique" rend="italic">Chemineau</hi> — reçue à l'Odéon et dont les répétitions vont commencer prochainement. Parmi tous les bruits qui ont couru au sujet de cette pièce, il en est un qui a plus particulièrement attiré l'attention.</p>
+          <p style="txt_Normal">Certaines personnes, en effet, ont prétendu que Richepin jouerait lui-même, comme il avait fait lors de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> avec Sarah Bernhardt. Désireux de savoir ce qu'il en était, nous nous sommes rendus auprès de Richepin qui nous a reçus avec sa cordialité habituelle et qui a bien voulu éclaircir les doutes que nous avions encore.</p>
+          <p style="txt_Normal">Laissons-le parler : « Je n'ai aucunement, nous a-t-il dit, l'intention de jouer moi-même. J'ai confié le rôle principal à mon ami Decori. Si j'ai appuyé beaucoup pour son entrée à l'Odéon, c’était dans cette intention, car Decori avec son expérience d'homme et d'acteur me semble devoir saisir d'une façon plus parfaite les divers sentiments du Chemineau et s'initier comme je le veux au caractère semi-tragique de cet être qui souffre, qui pleure, mais dont la misère est éclairée parfois d'un rayon de soleil.</p>
+          <p style="txt_Normal">» Si l'on a pu croire un instant que je jouerais moi-même, cela vient sans doute d'une réponse que j'ai faite en public à quelqu'un qui me disait que Decori n'était point apte à chanter les quelques chansons que j'ai intercalées dans le cours de ma pièce. – Eh bien ! s'il le faut, ai-je répondu, je les chanterai moi-même ! »</p>
+          <p style="txt_Normal">Il est un fait certain, que Richepin, avec sa nature ardente, ne s'arrêterait pas pour si peu, et, comme il nous l'a si bien dit lui-même : « Je suis libre, je tiens à ma liberté et rien ne m'empêchera, si bon me semble, de me produire en public pour y créer des rôles de ma composition. Applaudi par les uns, je peux être sifflé par les autres, car tout acteur a ses admirateurs et ses ennemis ; mais qu'importe, je réponds de mes actes, je ne fais partie d'aucune académie, j'assume sur moi seul toutes les responsabilités, et si, acteur, je mérite le blâme, personne ne pourra me crier : « Halte-là ! vos insuccès retombent sur vos collègues, comme la faute d'un seul retombe sur toute une famille ».</p>
+          <p style="txt_Normal">On reconnaît bien là l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, dont l'énergique caractère n'admet aucune entrave.</p>
+          <p style="txt_Normal">E. Jaunez de Chanflort</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

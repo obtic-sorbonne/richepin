@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1895_9</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1895-06-01</term>
+          <term type="title">M. Jean Richepin</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Matin</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « M. Jean Richepin », <hi style="typo_Italique" rend="italic">Le Matin</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> juin 1895, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site Retronews.</p>
+          <p style="txt_Normal">Une démarche superflue - Amnistié depuis 1889 - <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>
+						</p>
+          <p style="txt_Normal">On se souvient qu'à propos de l'amnistie votée par les Chambres à la suite de l'élection de M. Félix Faure comme président de la République, M. Clovis Hugues fit une démarche auprès du chef de l'État en vue d'obtenir que plusieurs catégories de condamnés, et notamment M. Jean Richepin, fussent admis au bénéfice de ladite amnistie.</p>
+          <p style="txt_Normal">M. Félix Faure promit de demander au garde des sceaux d'examiner le cas du poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>.</p>
+          <p style="txt_Normal">Or, hier, M. Trarieux, avisant à la Chambre M. Clovis Hugues, a déclaré qu'après examen du dossier, il avait constaté que M. Jean Richepin était amnistié depuis 1889, la loi d'amnistie s'étant appliquée à des délits d'outrages aux mœurs commis par la voie de la presse ou du livre. Le ministre de la justice a ajouté que le casier judiciaire du poète était donc vierge et que, par suite, il jouissait de tous ses droits civils et politiques.</p>
+          <p style="txt_Normal">Et M. Richepin ne s'en doutait pas. Pourtant, on assure que le poète ne se considérera comme réellement amnistié que le jour où il pourra publier sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> dans son intégralité premières à cet égard, on peut soutenir, au point de vue juridique, que ce n'est pas l'œuvre qui a été condamnée, mais sa publication seule. Rien ne semble donc empêcher M. Richepin de publier de nouveau sa chanson intégrale. Toute la question est de savoir si le parquet jugerait devoir sévir comme jadis, et, de plus, en admettant une poursuite, si les juges d'aujourd'hui condamneraient comme leurs prédécesseurs.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

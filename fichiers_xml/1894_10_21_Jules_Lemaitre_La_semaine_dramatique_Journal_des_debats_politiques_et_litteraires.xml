@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1894</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1894-10-21</term>
+        <term type="title">La semaine dramatique</term>
+        <term type="author">Jules Lemaître</term>
+        <term type="publisher">Journal des débats politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jules Lemaître, « La semaine dramatique », <hi style="typo_Italique" rend="italic">Journal des débats politiques et littéraires</hi>, 21 octobre 1894, p. 1-2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">C'est entendu : <hi style="typo_Italique" rend="italic">Vers la joie</hi>, c'est la revanche des Aryas sur les Touraniens. Mais tout de même je trouve que là-dessus certains Aryas, critiques de leur métier, ont triomphé bien durement. Oui, il est facile, trop facile, d'opposer au Richepin de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, des <hi style="typo_Italique" rend="italic">Caresses</hi> et des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, le Richepin du Flibustier, de <hi style="typo_Italique" rend="italic">Par le glaive</hi>, et surtout de <hi style="typo_Italique" rend="italic">Vers la joie</hi>. Oui, après les arsouilles, les « dos », les escarpes, les révoltés du ruisseau, le poète a célébré les marins vertueux et les fières princesses qui immolent leur amour au salut de la patrie. Après avoir blasphémé Dieu et tous les dieux, et injurié en dix mille vers ce qui pourtant était à ses yeux un pur néant, il lui est arrivé de faire dire par un personnage qui a évidemment toute sa sympathie : Ne parlez jamais mal de Dieu ni de la mer. Et, si vous vous rappelez les hennissements d'étalon des <hi style="typo_Italique" rend="italic">Caresses</hi>, vous serez surpris presque autant que ravi par la scène d'amour du troisième acte de Vers la joie, si douce, si pure, si chaste, et où le mot d'amour n'est même pas prononcé. Ecoutez Jouvenette : </p>
+          <quote rend="quotation" style="txt_Citation">Ce que j'éprouve est doux et triste tout ensemble, </quote>
+          <quote rend="quotation" style="txt_Citation">C'est votre voix surtout qui m e trouble, iI me semble. </quote>
+          <quote rend="quotation" style="txt_Citation">Oui, c'est cela vraiment. Car, encore une fois, </quote>
+          <quote rend="quotation" style="txt_Citation">Vos paroles me sont... très loin. Mais votre voix,</quote>
+          <quote rend="quotation" style="txt_Citation">C'est quelque chose qui se plaint, qui me pénètre, </quote>
+          <quote rend="quotation" style="txt_Citation">Qui... Je ne sais plus… </quote>
+          <quote rend="quotation" style="txt_Citation">C'est comme ces chansons que parfois on entend, </quote>
+          <quote rend="quotation" style="txt_Citation">Lointaines, dont le sens vous échappe, et pourtant </quote>
+          <quote rend="quotation" style="txt_Citation">Dont l'air vous prend au cœur et d'un accent si tendre, </quote>
+          <quote rend="quotation" style="txt_Citation">Que sans avoir compris on pleure à les entendre. </quote>
+          <p style="txt_Normal">Le poète se contredit ? En plein, et c'est de quoi je lui sais gré. Il se contredit sans mesure ni prudence, parce que, avec toute sa science des mots et tout son profond artifice d'écrivain, il est, au fond, parfaitement sincère et ingénu. <hi style="typo_Italique" rend="italic">Naturam sequere</hi>, il n'a point d'autre devise. Or, il est naturel, pour un homme de constitution normale, et même normalienne, de bouillonner à vingt ans, et de s'apaiser passé la quarantaine. On est à vingt ans roi de bohème et l'on ne respecte rien : on est, à quarante, père de famille et l'on se met à respecter diverses choses. On ne cesse pas d'être poète pour cela : car, si la révolte, l'insolence, l'aventure et le rut ont leurs beautés, les sentiments de famille, l'amour de la terre natale, la mélancolie et la résignation ont aussi leur grâce. Et cette sorte de déménagement moral a été d'autant plus facile à l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> qu'il ne fut jamais aussi grand « penseur » que ses préfaces le disent. Il a accepté et aimé, dans les saisons successives de sa vie de brave homme, ce par quoi elles se prêtaient à une expression plastique, et il a moins changé d'idées que de « thèmes ». Enfant coiffé de boucles serrées et noires, puis d'un astrakan raréfié et adouci, il est, il fut, il reste un enfant robuste et dru, d'une « rhétorique » prodigieuse. Prenez le mot au meilleur sens et ne l'opposez point au mot de « poésie ». Il est devenu très difficile, depuis Homère, d'être poète sans être aussi rhéteur. </p>
+          <p style="txt_Normal">... Si vous avez lu <hi style="typo_Italique" rend="italic">Mes Paradis</hi>, ce conte bleu de <hi style="typo_Italique" rend="italic">Vers la joie</hi> ne vous aura pas trop étonné. Dans la première pièce du livre, le poète nous dit qu'il sent quelque chose lui gonfler le cœur, regret, désir, peut-être espoir... </p>
+          <quote rend="quotation" style="txt_Citation">À coup sûr, ce n'est plus l'hymne à l'extase folle </quote>
+          <quote rend="quotation" style="txt_Citation">Qui vers le paradis religieux s'envole </quote>
+          <quote rend="quotation" style="txt_Citation">En lançant à la terre un délectable adieu </quote>
+          <quote rend="quotation" style="txt_Citation">Pour monter s'abîmer au sein même d'un Dieu.</quote>
+          <quote rend="quotation" style="txt_Citation">A ces paradis-là peu d'âmes croient encore. </quote>
+          <quote rend="quotation" style="txt_Citation">Ames d'enfants, que leur naïveté décore, </quote>
+          <quote rend="quotation" style="txt_Citation">Et que j'ai pu blesser naguère en blasphémant, </quote>
+          <quote rend="quotation" style="txt_Citation">
+            <hi style="typo_Italique" rend="italic">Je leur demande ici pardon très humblement</hi>
+          </quote>
+          <quote rend="quotation" style="txt_Citation">
+            <hi style="typo_Italique" rend="italic">Et peut-être en secret que je leur porte envie </hi>
+          </quote>
+          <p style="txt_Normal">Et, dans une série de sonnets, de petits poèmes en tierces rimes, et de ballades, qui à la fois s'opposent deux par deux et alternent régulièrement, et qui présentent une richesse de rimes que Catulle Mendès atteint à peine et que Bergerat ne dépasse qu'en rimant en calembours, (que de symétries combinées !) nous voyons lutter savamment l'un contre l'autre le Touranien et l'Arya, le matérialiste, et l'idéaliste, le cynique et le doux, l'impie et l'aspirant à la foi, Jean Richepin et Marie Richepin, car c'est aussi son nom. Et, finalement, c'est bien l'Arya qui l'emporte, puisque le poète des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, sans proscrire le paradis de Mahomet ni celui de Rabelais, s'attarde au paradis de la famille, aux joies du foyer, aux veillées sous la lampe et aux gentillesses des enfants qui tettent, dans des pièces aussi « intimes » et aussi touchantes que le permettent la précision dure et martelée de son expression et tantôt la brutalité, tantôt la curiosité presque fatigante de son vocabulaire. Sans compter que le recueil se termine par un appel évangélique à la fraternité, une exhortation au sacrifice et au don de soi, et par une vision idyllique de l'âge d'or et de la terrestre cité de Dieu. </p>
+          <p style="txt_Normal">Dès lors, M. Jean Richepin était mûr pour les innocences retrouvées de <hi style="typo_Italique" rend="italic">Vers la joie</hi>. Pourquoi non ? Les bons sentiments ne peuvent-ils fournir autant d'alexandrins que les autres ? Ne peuvent-ils suggérer autant de tropes, de métaphores, de comparaisons et de rimes opulentes ? Alors ?... Une des idées philosophiques que ce poète, — qui n'est point particulièrement philosophent qui a bien raison, paraît le mieux sentir et qu'il a le plus fortement exprimées ; c'est que notre âme est le produit d'un long passé, et qu'ainsi nous portons en nous une quantité de « moi ». Rappelez-vous, dans les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, la <hi style="typo_Italique" rend="italic">Chanson du sang</hi>, et lisez dans <hi style="typo_Italique" rend="italic">Mes Paradis</hi> la pièce qui commence ainsi : </p>
+          <quote rend="quotation" style="txt_Citation">Ah ! ce n'est pas deux moi qui sont en moi ! C'est dix,</quote>
+          <quote rend="quotation" style="txt_Citation">Cent, mille, des milliers !</quote>
+          <p style="txt_Normal">Dès lors, quoi d'étonnant que, après le cavalier touranien ou le compère de Villon, M. Richepin ait laissé chanter en lui, pour changer un peu, l' « homme sensible », l' « amant de la nature » et le doux optimiste du siècle dernier, et qu'il ait écrit un conte qui participe un peu des ingénieuses moralités de Marivaux et beaucoup des berquinades de Florian et des florianeries de Berquin? </p>
+          <p style="txt_Normal">Dans <hi style="typo_Italique" rend="italic">Arlequin poli par l'amour</hi>, l'amour donne de l'esprit à ce rustaud d'Arlequin, mais sans que cet esprit gâte son cœur : car, pour épouser une bergère, il refuse d'épouser mieux qu'une reine : une fée. Dans <hi style="typo_Italique" rend="italic">la Nouvelle Colonie</hi>, les femmes renouvellent contre les hommes la révolte de Lysistrata. A la fin, l'un des maris s'avise d'un stratagème : « Ma dame, dit-il à l'instigatrice de la rébellion, on vient d'apercevoir une foule innombrable de sauvages qui descendent dans la plaine pour nous attaquer. Nous avons déjà assemblé les hommes ; hâtez-vous, de votre côté, d'assembler les femmes, et commandez-nous !... Voilà des armes que nous vous apportons. » Aussitôt le bataillon féminin perd contenance. « Va te battre, dit la virago à son mari, je vais à notre ménage. » Et ses compagnes de l'imiter. (Voir <hi style="typo_Italique" rend="italic">Marivaux, sa Vie et ses Œuvres</hi>, par Gustave Larroumet.) Dans le <hi style="typo_Italique" rend="italic">Triomphe de l'amour</hi>, Léonide, reine de Sparte, nièce d'un usurpateur, aime le jeune Agis, fils du roi détrôné. Elle se déguise en garçon, va trouver Agis dans la retraite où il est emprisonné, se fait aimer de lui, se fait reconnaître, et ramène à Sparte, en grande pompe, l'héritier des rois légitimes. C'est donc l'amour vainqueur de l'intérêt et de la raison d'Etat. Etc... </p>
+          <p style="txt_Normal">Ces très jolis contes et apologues ne sont ni plus originaux par le fond, ni plus riches d'idées et de substance philosophique que <hi style="typo_Italique" rend="italic">Vers la joie</hi>. Il s'agit ici et là, au bout du compte, de revenir à la nature. Précepte excellent, et un peu vague : que d'explications il y faudrait et que de <hi style="typo_Italique" rend="italic">distinguo !</hi> Et c'est, ici et là, le même optimisme intrépide et riant, la même convention dans la peinture de la « vie naturelle ». Les paysans de M. Richepin diffèrent très peu des paysans de Florian et de Favart. Ceux de Sardou dans <hi style="typo_Italique" rend="italic">Nos Bons Villageois</hi> sont, auprès de cela, effrayants de vérité. D'autre part, vous m'accorderez bien que M. Richepin n'est pas moins poète que Favart, Florian, Berquin, ni même que Marivaux. D'où vient donc qu'il y ait tant d'incertitude et de mélange dans le plaisir que son conte bleu nous a donné ? C'est d'abord que ce conte bleu n'est pas « harmonieux ». Les disparates y abondent. Nous sommes ballottés de l'opérette moderne à la farce moliéresque, de la farce à la {2} pastorale, de la pastorale au drame, du drame au poème symbolique. Le premier acte a le tort de rappeler et de faire regretter la <hi style="typo_Italique" rend="italic">Duchesse de Gérolstein</hi>, cet authentique petit chef-d'œuvre. Puis, c'est une dis pute de médecins àla façon de Molière, devenue glaciale, on ne sait pourquoi. Puis, c'est fine réminiscence directe du Médecin malgré lui, quand le subtil Bibus persuade à la fermière Thérèse que Truguelin et Agénor sont de fins bergers, mais qu'ils ont cette manie de ne le vouloir pas reconnaître. Puis, c'est un quiproquo de bas vaudeville et de parade, quand Agénor et Truguelin croient que la fermière leur offre de l'argent pour coucher avec eux. Et tous ces épisodes mal fondus forment ensemble deux actes dont la froideur nous a presque découragés le premier soir. La suite est bien meilleure, et belle par endroits. Mais enfin, ce qui conviendrait le mieux ici, ce serait évidemment la grâce fine et avisée d'un Marivaux, la grâce facile et molle d'un Favart, la naïveté fleurie d'un Florian. Il y faudrait partout comme un sourire aisé. Ne le demandez point au robuste rhéteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Il semble que la poésie ou, si vous voulez, la versification et le style de M. Jean Richepin soient trop forts, trop durs de couleur, trop durs de son, trop arrêtés de contours, trop véhéments de geste pour un sujet si léger et si chimérique. Son naturalisme même, très sincère, très fougueux, est trop lucrétien, et d'autres fois trop indou, et fait comme des éclaboussures trop crues à travers la bleuâtre berquinade. Il y a, souvent, une sorte de disconvenance entre la matière, qui est chose de rêve ou de demi-songe, et la forme bruyante, tendue, concrète jusqu'à l'exaspération, et qui nous heurte et nous secoue, quand il faudrait nous bercer. Ecoutez le couplet de Bibus sur le vin, morceau excellent en soi, mais dont la couleur a tant do rehauts et le mouvement tant de saccades, et si pressées, que l'on demande grâce et qu'on a envie de dire à l'auteur : « Moi, quand je me f... à rêver, j'aime pas qu'on me bouscule. » </p>
+          <p style="txt_Normal">Un secret, mes enfants, oh ! oh !... Mais je vous aime </p>
+          <p style="txt_Normal">Et vous dirai comment ça se fabrique. On sème, </p>
+          <p style="txt_Normal">A ras de terre, autour d'un petit vieux serpent </p>
+          <p style="txt_Normal">Qui se tortilie avec des bras verts en grimpant, </p>
+          <quote rend="quotation" style="txt_Citation">On sème, écoutez bien ! Quoi ? De la sueur d'homme, </quote>
+          <quote rend="quotation" style="txt_Citation">Beaucoup, dame, de la sueur, beaucoup, tout comme </quote>
+          <quote rend="quotation" style="txt_Citation">S'il en pleuvait, le front coulant en arrosoir. </quote>
+          <quote rend="quotation" style="txt_Citation">Et bien des jours, et dès le matin jusqu'au soir ! </quote>
+          <quote rend="quotation" style="txt_Citation">On y met du soleil aussi ! De préférence </quote>
+          <quote rend="quotation" style="txt_Citation">L'espèce qui pour nous a nom : soleil de France, </quote>
+          <quote rend="quotation" style="txt_Citation">Le vieux petit serpent tortillant ses bras verts, </quote>
+          <quote rend="quotation" style="txt_Citation">Il lui pousse partout des mains, aux doigts couverts </quote>
+          <quote rend="quotation" style="txt_Citation">D'ampoules noires qui sont pleines d'une eau claire. </quote>
+          <quote rend="quotation" style="txt_Citation">On les coupe ! On les jette à la faire lanlaire </quote>
+          <quote rend="quotation" style="txt_Citation">Dans un cercueil de bois, où soi-même on descend. </quote>
+          <quote rend="quotation" style="txt_Citation">On y chante des mots magiques, en dansant. </quote>
+          <quote rend="quotation" style="txt_Citation">Et quatre mois plus tard à son tour on s'arrose </quote>
+          <quote rend="quotation" style="txt_Citation">De l'éiixir, couleur du sang et de la rose, </quote>
+          <quote rend="quotation" style="txt_Citation">De l'élixir vivant, miraculeux, divin !... </quote>
+          <quote rend="quotation" style="txt_Citation">Gardez-moi le secret !... Ça s'appelle du vin ! </quote>
+          <p style="txt_Normal">Ecoutez maintenant le discours final du prince, qui renferme la « moralité » de l'ouvrage : </p>
+          <quote rend="quotation" style="txt_Citation">Maintenant, devant toi, peuplé, faisons largesse </quote>
+          <quote rend="quotation" style="txt_Citation">
+            <hi style="typo_Italique" rend="italic">De la leçon que j'offre aux âmes d'aujourd'hui. </hi>
+          </quote>
+          <p style="txt_Normal">(En montrant le peuple d'un geste large ) : </p>
+          <p style="txt_Normal">C'est par l'amour qu'il faut se retremper en lui ; </p>
+          <p style="txt_Normal">C'est de la terre, où sa sueur perle en rosée, </p>
+          <p style="txt_Normal">Que remonte la sève à la plante épuisée ;</p>
+          <p style="txt_Normal">Il en est le profond, l'immortel réservoir. </p>
+          <p style="txt_Normal">Et c'est ce que je veux à tous, bien faire voir </p>
+          <p style="txt_Normal">Par une image claire et que chacun comprenne, </p>
+          <p style="txt_Normal">En te manifestant fille des champs et reine, </p>
+          <p style="txt_Normal">Reine au milieu des tiens devenus mes parents, </p>
+          <p style="txt_Normal">Toi qui m'as reverdi le cœur, toi qui me rends </p>
+          <p style="txt_Normal">La jeunesse, l'espoir, l'avril où tout, repousse, </p>
+          <p style="txt_Normal">0 mon bien, mon amour, ma promise, ma douce, </p>
+          <p style="txt_Normal">Ma Jouvenette, ma Jouvence, ma clarté ! </p>
+          <p style="txt_Normal">Oh ! Oh !... Diable ! diable !... Ne vous semble-t-il pas que l'air est bien solennel pour la chanson, et que ce sont là bien des embarras pour un conte bleu ? Cela convie à le prendre au sérieux. Et si on le prend au sérieux, que de choses à dire ! Celles, précisément, qu'a dites mon ingénieux confrère Léon Bernard-Derosne, – juste, mais sévère. </p>
+          <p style="txt_Normal">Car, enfin, le second et le troisième acte sont sans doute un peu languissants (et peut-être le sont-ils moins à l'heure qu'il est, si on a su les réduire); mais la scène de l'aveu est exquise; mais la fin du quatrième acte est d'un bel emporte ment; mais le bon Bibus, frère du bon Patience de la bonne Sand, dit partout des choses savoureuses; et quelles rimes! et quelle sûre syntaxe ! et quel vocabulaire copieux et franc ! et quelle bonne langue, loyale et regaillardissante dans sa précision peu moelleuse ! et, pour parler avec la saine trivialité chère à M. Jean Richepin, quel « métier » du tonnerre de Dieu ! </p>
+          <p style="txt_Normal">En somme, le seul reproche à lui faire, c'est de ne s'être point aperçu que ses dons ne trouvaient point, ici, exactement leur emploi. Une fantaisie, oui ; shakespearienne, ça nous est égal, mais rabelaisienne plutôt ; une fantaisie un peu rudement naturaliste, truculente, « entripaillée comme il faut », non point dans le bleu, mais largement campée et appuyée sur la terre ferme, une espèce de Falstaff, si vous voulez, voilà ce que nous attendions de lui sur la foi de son titre, voilà ce qu'il est le plus apte à nous fournir, et voilà assurément ce qu'il nous donnera un de ces jours. Assez bêlé, Arya ! Nous avons le cynisme de l'avouer : c'est le Touranien qu'il nous plairait maintenant de réentendre. </p>
+          <p style="txt_Normal">On vous a suffisamment indiqué la donnée très simple et sans quiproquos (Dieu merci !) de <hi style="typo_Italique" rend="italic">l'Enlèvement de la Toledad</hi>. Les détails sont joyeux. J'aime le directeur lettré de café-concert qui évolue si naturellement du proxénétisme au symbolisme. J'aime la petite grue indolente qui, ayant passé des magasins du Printemps au café-concert « pour moins se fatiguer », s'aperçoit de son erreur, voit avec épouvante pour combien de gens il lui faut « être gentille », mais n'en devient pas moins, du jour au lendemain, « une grande artiste », car il y a beaucoup de mystère dans ces choses. Puis, l'Espagne du tambourin, des <hi style="typo_Italique" rend="italic">olle</hi> et des tordions de hanches nous amuse toujours. Louons très fort M. Huguenet, et M<hi style="typo_Exposant" rend="sup">mes</hi> Maurel, Burty, Gallois et Simon-Girard. Le succès de la <hi style="typo_Italique" rend="italic">Toledad</hi> paraît devoir égaler celui de Joséphine et de Carabin : c'est tout dire. ... Nous sommes dans un moulin abandonné. Une vieille dame aveugle est as sise sur une chaise, dans les ténèbres. Le traître l'a attirée là pour l'étrangler. Mais, pendant qu'il va surveiller les abords du moulin, la vieille dame aveugle passe, en tâtonnant, dans une chambre voisine. Arrive la propre fille du traître. Elle tombe en syncope à l'endroit même où était assise la vieille dame. Rentre le traître ; et, comme nous sommes toujours dans les ténèbres, il va étrangler sa fille sans le savoir... Soudain, il la re connaît à la lueur d'un éclair... Nouvel éclair : c'est la jeune fille qui, à son tour, reconnaît son père dans le hideux assassin... Affolée, elle se jette par la fenêtre... La toile se baisse, puis se relève ; et alors nous voyons la roue du moulin, une vraie roue, et qui tourne, et à laquelle s'accroche, en criant, la jeune personne noyée... Et c'est le point culminant du mélodrame : la Fée Printemps. Vous irez vous informer du reste à l'Ambigu, car c'est un mélodrame qui en vaut beaucoup d'autres et qui a été très applaudi. Et M<hi style="typo_Exposant" rend="sup">lles</hi> Meuris, et Esquilar vous plairont quand même, dans des rôles qui ne leur conviennent pas du tout. Bertrande est une douce et innocente petite fille, qui soigne très bien un vieil oncle curé. Une autre nièce du saint homme, mariée et parisienne, Mauricette, envahit le presbytère. Mauricette déniaise et dégèle Bertrande, et lui fait avouer qu'elle aime un jeune homme du voisinage.... La conclusion s'impose. L'égoïsme du bon curé résiste un peu ; mais il cède bientôt à ce verset rencontré dans son bréviaire : « Laissez venir à moi les petits enfants. » C'est frais, c'est doux, c'est vraiment joli ; plus joli, je vous en préviens, que le commun de ces piécettes à qui l'on a coutume d'accorder ce facile éloge ; bref, c'est joli « pour de bon »&gt;. Et c'est joué à ravir par la verdissante Varly (Mauricette), la douce Wissocq (Bertrande) et l'onctueux Gornaglia (l'abbé). </p>
+          <p style="txt_Normal">L'Odéon a donné hier soir un drame de Mme Daniel Lesueur : <hi style="typo_Italique" rend="italic">Fiancée</hi>. </p>
+          <p style="txt_Normal">Voici la fable en deux mots : Le comte de Morlay, qui a quarante ans, aime tendrement, ardemment, singulièrement, une jeune fille de dix-huit ans, Lysiane, qu'il appelle sa fille, et qui ne l'est pas (comment cela ! ce serait trop long à expliquer). Un voisin, M. de Piral, amoureux de Lysiane, a deviné ce secret et ce qu'il y ai au fond, de la tendresse paternelle de Morlay... Fou de jalousie, il tue le comte d'un coup de fusil, dans des conditions telles, que c'est un garde-chasse qui est accusé du meurtre. Mais Lysiane, plus clairvoyante que le juge d'instruction, devine que l'assassin est M. de Piral ; elle le surprend au moment où il essaye de faire disparaître les traces de son crime, et elle l'oblige à se tuer. </p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Fiancée </hi>se compose donc d'un drame romanesque et d'un drame judiciaire. Il y a, dans le premier, des gaucheries et, dans le second, des habiletés trop voyantes ; mais du mouvement, de l'intérêt, même de la force dramatique. Je suis presque sûr que le public s'y plaira. Je reviendrai sur cette pièce, qui n’est point indifférente. </p>
+          <p style="txt_Normal">M<hi style="typo_Exposant" rend="sup">lle</hi> Wanda de Boncza et M. Jacques Fénoux ont joué les rôles de Lysiane et de Piral avec une belle ardeur de jeunesse, le charme d'un talent en fleur et qu'on voit déjà grandir. Très bon et très sûr, M. Albert Lambert, dans le rôle difficile de Morlay ; pittoresque et vrai, M. Rameau, dans celui du garde-chasse Séverin. Je répète que M. Rameau est un de nos meilleurs comédiens. Et je loue à la hâte, mais bien sincèrement, Mme Crosnier, cela va sans dire, et Mlle Piernold et M. Darras. </p>
+          <p style="txt_Normal">Jules LEMAITRE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1896</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1896-01-27</term>
+        <term type="title">Considérations sur le cabotinage, poètes &amp; comédiens</term>
+        <term type="author">Lamoignon</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Lamoignon, « Considérations sur le cabotinage, poètes &amp; comédiens »,<hi style="typo_Italique" rend="italic"> Gil Blas</hi>, 27 Janvier 1896, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Edmond Rostand, l'auteur des <hi style="typo_Italique" rend="italic">Romanesques</hi>, est revenu hier de Marseille, où il était allé pour dire lui-même au théâtre, au profit des miséreux, les jolis vers de sa comédie frêle. Ce n'était d'ailleurs pas son début de comédien : pendant les vacances, à Luchon, il avait déjà joué l'acte galant qu'a mis en vogue le Théâtre-Français, et là-bas, dans cette ville de joie qu'avec ses pareilles on a coutume d'appeler hypocritement villes d'eau, la très gracieuse madame Rostand lui donnait elle-même la réplique, ne dédaignant pas de prendre pour un soir, comme l'on met un maquillage, une âme artificielle de coquette. A Paris, il y a quelques jours à peine, M. Georges Courteline a représenté la <hi style="typo_Italique" rend="italic">Peur des Coups</hi>. On se souvient d'avoir applaudi à la Porte-Saint-Martin M. Jean Richepin dans <hi style="typo_Italique" rend="italic">Nana Sahib</hi>.</p>
+          <p style="txt_Normal">C'était donc ou jamais, l'occasion de savoir si le poète dramatique a raison de revêtir le costume du comédien pour interpréter son œuvre ; et pour une enquête sommaire j'ai couru chez Jean Richepin.</p>
+          <p style="txt_Normal">JEAN RICHEPIN</p>
+          <p style="txt_Normal">Dès mon entrée dans le sanctuaire où devant un haut bureau et sur un fauteuil beau comme une chaire, travaille le poète des <hi style="typo_Italique" rend="italic">Gueux</hi>, j'ai compris tout de suite à quel bon comédien je venais m'adresser.</p>
+          <p style="txt_Normal">Le poète s'est levé dans son manteau monacal ; il a descendu les degrés qui donnent à sa table juchée sur une estrade une allure approchée d'autel, et, dans un geste de théâtre, le corps en avant, le bras allongé : « Veuillez vous asseoir », m'a-t-il dit. Puis, il a parlé de la sorte :</p>
+          <p style="txt_Normal">« – Mais oui, c'est une bonne chose que les poètes jouent leurs œuvres. Voyez les premiers dramaturges ! les tragiques grecs ont joué ; Eschyle et Sophocle étaient des acteurs ; Shakespeare et Molière des comédiens parfaits. Vous me dites que Corneille ignorait même du théâtre tout ce qu'on nomme les ficelles ; c'est vrai, mais c'est une exception. En vérité, c'est excellent qu'un poète soit comédien : il a créé les personnages : il a vécu la vie de chaque ; il peut mieux que personne traduire cette vie par les gestes appropriés et l'intonation qui convient.</p>
+          <p style="txt_Normal">» Et n'allez pas croire, comme on croit souvent, que, parmi les romanciers, les plus grands soient ceux qui, dans leurs ouvrages, se peignent eux-mêmes et eux toujours ; ils se plaisent à contempler comment leur moi se modifie ; les femmes mêmes de leurs romans ne sont autres que leurs femmes ; chez elles ils l'étudient encore. Remarquez bien, je vois prie, que je ne nomme personne. Je dis seulement que Balzac, que Flaubert sont plus grands artistes. On leur reproche quelquefois de ne pas être bien sincères ; quelle ridicule manie ! Quand Hugo se met dans la peau de Jean Valjean, il est sincère, il est sincère Claude Frollo ; Quasimodo il est sincère. Comment voulez-vous que le dramaturge qui possède ainsi tous ses rôles, ne les vive pas à la perfection ?</p>
+          <p style="txt_Normal">» Du reste, les poètes seuls disent bien leurs vers. Qu'un bon acteur, dans un salon, dise des vers avec talent, si le poète vient ensuite, et s'il les redit, il sera toujours meilleur que le comédien. Quant au jeu, il s'acquiert bien vite, quoi qu'en dise M. Sarcey qui répète toujours : « Apprenez, apprenez. » On apprend tout seul ou l'on n'apprend pas. Dès son premier essai au théâtre, la <hi style="typo_Italique" rend="italic">Jalousie du Barbouillé</hi>, Molière s'est révélé grand poète dramatique ; le peu qu'il a acquis ensuite compte à peine. Si le poète a vraiment le don du théâtre, il se sent à l'aise dès l'abord. Voyez Courteline : il est étonnant ; Edmond Rostand joue à ravir. Si Sardou voulait jouer, quel merveilleux comédien !</p>
+          <p style="txt_Normal">» Pour moi, j'aime beaucoup jouer. J'ai d'abord tenu un rôle dans une pièce en vers, <hi style="typo_Italique" rend="italic">l’Etoile</hi>, que j'écrivis avec André Gill. Dans <hi style="typo_Italique" rend="italic">Nana Sahib</hi>, j'ai joué encore ; voici dans quelles circonstances :</p>
+          <p style="txt_Normal">» On avait fait des frais énormes pour monter proprement la pièce ; au dernier moment, un des interprètes tombe malade ; personne pour le remplacer. Que faire ? Je connaissais de mon drame tous les rôles par cœur et je les avais tous vécus. J'ai pris le rôle. Je devais justement figurer un Indien : je n'ai rien changé à mon visage : mes cheveux, ma barbe, mon teint bronzé, tout était bien dans la nuance ; je ne me suis pas maquillé. Et je m'en suis, ma foi ! tiré comme j'ai pu. »</p>
+          <p style="txt_Normal">On sait que M. Richepin s'en est tiré de la façon la plus heureuse. Le poète, en conclusion, me dit en me serrant la main : « A moins de n'avoir aucun don pour le théâtre, le poète acteur a chance de plaire bien plus que le comédien de profession.</p>
+          <p style="txt_Normal">Du reste, cette tentative est un retour à la nature, à la vérité. »</p>
+          <p style="txt_Normal">MOUNET-SULLY</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1896</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1896-02-08</term>
+        <term type="title">La Vache enragée</term>
+        <term type="author">Louis Gaillard</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Louis Gaillard, « La Vache enragée », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 8 février 1896, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">JEAN RICHEPIN</p>
+          <p style="txt_Normal">Naguère plus soucieux de vers que d’interviews, j’allais chaque dimanche tailler bavette avec le puissant poète des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Peu avare de confidences, il racontait volontiers les histoires de Vache enragée dont il fut le héros. Elles étaient toujours originales. Témoin celle-ci :</p>
+          <p style="txt_Normal">Un jour étant à Londres, dans une profonde débine et le ventre creux, il alla se faire embaucher dans les <hi style="typo_Italique" rend="italic">horses guard</hi>. Le sous-officier racoleur, heureux de posséder un si bel homme, lui paya à déjeuner. Au dessert, Richepin profita de l’ivresse du soldat pour s’esquiver.</p>
+          <p style="txt_Normal">Voici, n’est-ce pas ! une histoire piquante, mais vouloir les raconter toutes, serait entreprendre une besogne gigantesque. Jean Richepin qui, malgré sa vie d’aventures, trouva le temps d’écrire de merveilleux poèmes, a défini d’un mot, les professionnels de la vache enragée :</p>
+          <p style="txt_Normal">-Ce sont des mangeurs d’étoiles.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

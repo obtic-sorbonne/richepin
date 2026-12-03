@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1895_3</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1895</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Bernard Lazare</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Figures Contemporaines : ceux d’aujourd’hui, ceux de demain</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Bernard Lazare, « Jean Richepin », <hi style="typo_Italique" rend="italic">Figures Contemporaines : ceux d’aujourd’hui, ceux de demain</hi>, 1895, p. 9-13.</head>
+          <p style="txt_Normal">M. Richepin a perverti plusieurs générations de normaliens, il a troublé bien des rhétoriciens, chagriné bien des bonnes âmes. Ces temps sont passés, et désormais il ne pervertit, ne chagrine et ne trouble plus personne, mais il étonne toujours. Il représente pour nous des âges abolis et sa présence est précieuse.</p>
+          <p style="txt_Normal">Grâce à Jean Richepin, nous concevons les gilets rouges, les lycanthropes, ceux qui hurlaient à la lune, blasphémaient le ciel, insultaient à la terre, bravaient les hommes {10} et les éléments. Nous les concevons et, faut-il le dire, nous les chérissons. Sous leur défroque conventionnelle, malgré leur barbe hirsute et leurs cheveux désordonnés, nous devinons de bons garçons, de sages et égoïstes bourgeois.</p>
+          <p style="txt_Normal">Car ils furent tous des égotistes, nos aïeux de la première d’Hernani et c'est en cela que M. Richepin leur ressemble. Il n'a guère pitié que de lui dans son œuvre, de ses détresses, de ses déboires, de ses amours. Il a été le Touranien farouche perdu au milieu des aryas. Le fier bohémien qui hait les gens en place, le terrible nomade campé parmi les civilisés. Le bruit de sa querelle avec Dieu a rempli le monde, et comme il fut touchant en cette attitude d’Ajax attendant une foudre entêtée à ne pas venir. Il en a {11} gardé du prestige le voir si crâne, on a oublié qu'il niait ce qu'il insultait et qu'il appelait des carreaux auxquels il ne croyait guère.</p>
+          <p style="txt_Normal">N'importe, il était sincère en blasphémant, comme il est sincère aujourd'hui en vagabondant par les paradis. Son allure de matamore seyait à sa prestance, il revêtait le seul costume qu'il pût porter, et ce costume était bien à lui, rouge, ample les pans de sa grande cape claquaient ainsi que de fiers drapeaux : les drapeaux de Touran ; et Richepin traversait le monde au milieu des clameurs, des cris d'effroi et de stupeur. </p>
+          <p style="txt_Normal">Son exubérance séduisait et charmait en le voyant on disait : Ils étaient bien, nos pères, ils étaient vaillants et hardis, un peu {12} bruyants, vantards, tapageurs et capitans, mais c'étaient de bonnes âmes, âmes candides, aimant les gueux, les pauvres diables, les belles filles, les fleurs des champs, les petits oiseaux et les grandes batailles contre les moulins à vent. Ils frappaient d'estoc et de taille, et, s'ils ne se souciaient guère de savoir où portaient les coups, ils n'en frappaient pas moins fort. C'était une façon comme une autre de développer son moi, de l'exalter, de le parer en tous cas, de l'embellir par une fiction un peu enfantine, mais touchante et aimable. </p>
+          <p style="txt_Normal">On ne pratique plus aujourd'hui cette méthode, on en redoute l'excès, et c'est pour cela que Jean Richepin a des airs d'ancêtre, un ancêtre qu'on ne suit pas, {13} mais qu'on regarde avec complaisance, peut-être même avec admiration, ou du moins avec sympathie. Quand on parle de lui, on prend un ton d'oraison funèbre, mais le ton d'une oraison émue, dans laquelle on parle surtout des vertus qui furent solides et non des défauts qui furent trop nombreux.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

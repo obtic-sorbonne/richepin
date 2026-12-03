@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1896_10</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">02/07/1896</term>
+          <term type="title">Chez M. Jean Richepin</term>
+          <term type="author">Pierre Neblis</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pierre Neblis, « Chez M. Jean Richepin », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 2 juillet 1896, p. 2-3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Dans un petit pavillon tout entouré de jardins, à l'abri des mille bruits de la rue, sous l'ombre protectrice de hauts arbres, dans l'artistique et élégant cabinet de travail, je causais hier avec M. Jean Richepin.</p>
+          <p style="txt_Normal">La conversation tomba sur le drame qu'il vient de lire à la Comédie-Française. J'interrogeai aussitôt.</p>
+          <p style="txt_Normal">— Qu'est donc votre <hi style="typo_Italique" rend="italic">Martyre</hi> ?</p>
+          <p style="txt_Normal">— Une noble romaine, riche, adulée, fêtée, blasée, lasse de sa vie trop heureuse et sans cesse en quête de quelque sensation nouvelle.</p>
+          <p style="txt_Normal">C'est cet état d'âme — assez fréquent chez les peuples à certaines époques et comparable au souffle de mysticisme qui passe sur notre fin de siècle — qui la pousse à chercher la foi et à se faire chrétienne.</p>
+          <p style="txt_Normal">Cette conversion ne va pas sans souffrances, sans douleurs, avec des alternatives de doute et de croyance. Telle est l'idée même de ma pièce.</p>
+          <p style="txt_Normal">» Certains ont laissé entendre, à ce propos, que le choix de mon titre ne saurait être définitif en raison du drame de M. d'Ennery, joué à l'Ambigu. Je n'ai pas jugé à propos de rectifier, mais je conserve le titre choisi d'autant que le drame de l'Ambigu s'appelle <hi style="typo_Italique" rend="italic">Martyre</hi> tout court et le mien la <hi style="typo_Italique" rend="italic">Martyre</hi>.</p>
+          <p style="txt_Normal">» Il ne s'agit pas, en effet, d'une jeune fille malheureuse et martyrisée, d'un cas isolé, comme l'héroïne de M. d'Ennery, mais d'une professionnelle de la souffrance, et, n'était le roman de Châteaubriand j'eusse préféré l'appellation les <hi style="typo_Italique" rend="italic">Martyrs</hi>.</p>
+          <p style="txt_Normal">— A quelle époque se passe l'action ?</p>
+          <p style="txt_Normal">– A la fin du premier siècle de l'ère chrétienne, sans date précise, car ce n'est pas une œuvre historique, mais de pure invention, j'ai voulu montrer en faisant ressortir le contraste, le milieu élégant et le milieu populaire de Rome.</p>
+          <p style="txt_Normal">Le premier acte se passe dans les jardins d'une villa de patricienne, le deuxième dans un quartier populeux à la Suburre, le troisième dans les Catacombes, le quatrième dans une salle de palais et le cinquième à l'Amphithéâtre.</p>
+          <p style="txt_Normal">» Je suis arrivé, pour les décors et les costumes, a de très curieuses reconstitutions, les vêtements n'auront rien de ceux de la tragédie classique qu'on est habitué à voir.</p>
+          <p style="txt_Normal">- Et vos interprètes ?</p>
+          <p style="txt_Normal">- La distribution n'est pas encore arrêtée, mais j'aurai certainement les deux Mounet et mademoiselle Bartet.</p>
+          <p style="txt_Normal">» Maintenant, il ne me reste plus qu'à attendre la mise en répétition, et, à la Comédie-Française, il faut savoir être patient.</p>
+          <p style="txt_Normal">» Certes, je n'ai pas à me plaindre, je suis un de ceux qui font partie de la Maison, quiy sont le plus joués, eh bien, en dix ans, je n'ai fait représenter que quatre pièces.</p>
+          <p style="txt_Normal">» Que voulez-vous ; pour le poète il n'y a plus que la Maison de Molière aujourd'hui ; il ne saurait se faire jouer ailleurs ; l’Odéon même a négligé les pièces en vers.</p>
+          <p style="txt_Normal">» Heureusement qu'avec les nouveaux directeurs, Paul Ginisty et Antoine, deux lettrés délicats, nous verrons se rouvrir toutes grandes les portes du second Théâtre-Français.</p>
+          <p style="txt_Normal">» Les poètes sont vraiment dans un état d'infériorité manifeste vis-à-vis des prosateurs. Ceux-ci, en dehors des deux grands théâtres nationaux ont encore les scènes du boulevard ; le Vaudeville, le Gymnase dont les artistes forment un ensemble de tout premier ordre, mais allez donc y faire jouer des œuvres en vers ! Il n'y faut pas songer.</p>
+          <p style="txt_Normal">» La poésie exige des qualités spéciales que l'on n'acquiert que par une pratique presque constante, aussi est-ce seulement rue Richelieu que les artistes savent dire le vers.</p>
+          <p style="txt_Normal">» Certes, on ne peut qu'être fier et heureux de {3} se voir jouer à la Comédie, mais c'est bien moins lucratif que de tenir l'affiche dans un théâtre du boulevard.</p>
+          <p style="txt_Normal">« Jamais la province ne reprend les œuvres poétiques jouées chez Molière, tandis que le moindre succès du Gymnase ou du Vaudeville est monté dans toutes les grandes villes, en France et même à l'étranger ».</p>
+          <p style="txt_Normal">— Avez-vous donc complètement renoncé aux pièces en prose ?</p>
+          <p style="txt_Normal">— Nullement, et il se pourrait même que, la saison prochaine, je donne au Vaudeville une comédie dramatique dont le rôle principal sera joué par madame Réjane. Mais ce n'est qu'un projet très vague encore. Il y a eu des pourparlers, ils sont même assez avancés ; toutefois, il n'y a rien de conclu.</p>
+          <p style="txt_Normal">» En attendant, je pars après-demain pour les bords de la mer, où je vais me reposer ».</p>
+          <p style="txt_Normal">PIERRE NEBLIS</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

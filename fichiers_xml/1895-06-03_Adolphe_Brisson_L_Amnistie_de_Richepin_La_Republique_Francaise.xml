@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1895_12</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">03/06/1895</term>
+          <term type="title">L’Amnistie de Richepin</term>
+          <term type="author">Adolphe Brisson</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La République Française</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Adolphe Brisson, « L’Amnistie de Richepin », <hi style="typo_Italique" rend="italic">La République Française</hi>, 3 juin 1895, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le bon poète Jean Richepin ne veut pas être amnistié. Ou, du moins, il réclame une amnistie plus complète que celle qui lui est offerte. Vous vous rappelez sa mésaventure. Il venait de publier en 1876 sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. On poursuivit cet ouvrage au nom de la morale publique. Le poète fut sévèrement frappé. Il subit une condamnation qui le rendait inéligible et indécorable ; il eut, en outre, la douleur de voir son pauvre livre déchiqueté et meurtri par les juges. <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> fut amputée de plusieurs morceaux auxquels l’auteur tenait essentiellement et qui lui devinrent, à dater de ce jour, encore plus chers. Vingt ans se sont passés sur ces choses. M. Trarieux, garde des sceaux, a déclaré, l’autre semaine, que M. Jean Richepin était rétabli dans ses droits politiques et civils, ce qui veut dire, en termes très clairs, que le gouvernement compte bientôt lui témoigner son estime en fleurissant de rouge sa boutonnière. Mais Jean Richepin est plus exigeant : il demande l’autorisation de rétablir dans sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> les passages qui y furent supprimés. Et son raisonnement est fort spécieux : </p>
+          <quote rend="quotation" style="txt_Citation">Puis-je me considérer comme amnistié, écrit-il, tant que mon livre ne l'est pas ? Avouez que non, que j'ai le devoir de protester toujours et quand même ; que si j’ai l’air d’y mettre de l’entêtement, ce n’est vraiment pas ma faute, mais bien celle de la loi, et que cette loi enfin (sauf le respect que je lui dois) est absurde. </quote>
+          <p style="txt_Normal">Nous voyons bien ce qui chagrine Jean Richepin. Il ne l’avoue pas expressément, mais nous pouvons le deviner. Il regarde autour de lui ce qui se public dans les livres, dans les journaux, ce qui se crie dans la rue, ce qui s’affiche chez les libraires ; il compare ces productions aux vers qui excitèrent en 1876 tant d’indignation, et il s’aperçoit que ces vers, malgré leur extrême crudité, sont loin d’égaler le libertinage des chroniques et des contes qui s’étalent impunément aujourd’hui à la première page des grands journaux de Paris. Il a le sentiment d’une grosse injustice commise à ses dépens. « Comment, dit-il, mes amis X... et Z... (ne les nommons pas !) publient tous les matins des histoires à faire rougir des singes et qui n’ont pas même l’excuse d’être écrites en bon français, et l’administration ferme les yeux sur ces vilenies ! Et elle voudrait m’empêcher de rétablir le texte intégral de mes <hi style="typo_Italique" rend="italic">Gueux !</hi> C’est trop fort ! » Et les yeux de Jean Richepin lancent des éclairs ! Et de terribles imprécations grondent sous sa voix sonore ! Que Jean Richepin soit, ou non, autorisé à rééditer sans coupures sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, cela n’a plus beaucoup d’importance, au point où nous en sommes arrivés. Il est certain que les chenapans mis en scène par le poète avec une verve si pittoresque sont plus francs du collier et peut-être moins malsains que les jeunes princesses et que les notairesses de tels et tels chroniqueurs. Depuis quelques années, nous avons roulé, avec une effrayante rapidité, sur la pente de la polissonnerie. Nous n’en avons guère conscience, nous autres Parisiens qui sommes entraînés dans le tourbillon des événements et qui n’avons pas le temps de comparer ni de réfléchir.<hi style="typo_Italique" rend="italic"> </hi>Il faut, pour nous ouvrir les yeux, qu’un incident com me celui de Richepin mette brusquement en opposition le présent et le passé. Les braves gens qui habitent la province ne sont pas, comme nous, blasés sur la déliquescence de notre littérature, et nous recevons d'eux quelquefois des leçons qui nous donnent à penser. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

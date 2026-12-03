@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1895_6</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">08/03/1895</term>
+          <term type="title">Pas de Grâce</term>
+          <term type="author">Georges Bertal</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Rappel</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Bertal, « Pas de Grâce », <hi style="typo_Italique" rend="italic">Le Rappel</hi>, 8 mars 1895, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Parmi les questions à l'ordre du jour, il y en a une qui intéresse particulièrement le monde littéraire. Clovis Hugues l'a traitée hier dans une conférence très chaude, très vibrante, qui lui donne encore plus d'actualité.</p>
+          <p style="txt_Normal">On se demande si Jean Richepin qui a été condamné en 1873 à un mois de prison pour son premier livre de vers, la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, ne va pas enfin recouvrer ses droits civils dont il est privé depuis cette condamnation.</p>
+          <p style="txt_Normal">Si le président de la République le veut, le poète frappé comme indigne pour la franchise de son lyrisme, ne sera plus bientôt hors la loi ; il redeviendra un citoyen au même titre que son épicier, son tailleur ou son valet de chambre, un homme de lettres pouvant être décoré aussi facilement que M.</p>
+          <p style="txt_Normal">Chose ou M. Machin, pouvant même aller s'asseoir dans un fauteuil académique, « la plume au chapeau et l'épée au côté. »</p>
+          <p style="txt_Normal">En sera-t-il plus inspiré ? je ne crois pas ; mais M. Brunetière, par exemple, aura pour lui plus de considération ; son concierge aussi le saluera plus bas. Et c'est bien quelque chose, dans la vie d'un écrivain, que d'être estimé à la fois par le directeur de la Revue des Deux-Mondes - et par un pipelet deux extrêmes qui se touchent !</p>
+          <p style="txt_Normal">x</p>
+          <p style="txt_Normal">Un de nos confrères alla demander au sénateur Bérenger ce qu'il pensait de la question. — il n'en pensait rien, il ne pouvait rien en penser ; peut-être connaissait-il le nom de Jean Richepin pour l'avoir lu dans le Temps ou le3 Débats, mais c'était tout.</p>
+          <p style="txt_Normal">— Cependant, insista notre confrère, le volume condamné, cette fameuse Chanson des gueux ?</p>
+          <p style="txt_Normal">- Hein ? quoi ? interrompit l'ineffable sénateur, qu'est-ce que c'est que ça, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> ?</p>
+          <p style="txt_Normal">Ça, monsieur Bérenger, n'en déplaise à votre pudeur bien connue, c'est un chef d'œuvre qui vivra plus longtemps que les lois élaborées dans vos commissions législatives et qui servira mieux notre gloire que tous les discours sénatoriaux ; ça, c'est un livre plein de jeunesse et d'ardeur, de vaillance et d'originalité, où les vagabonds, les affamés et les réfractaires nous apparaissent comme la personnification de la Misère éternelle l</p>
+          <p style="txt_Normal">Si cette Chanson des gueux a été jugée immorale, c'est qu'on ne s'est pas donné la peine de la lire avec attention, en s'élevant au-dessus des hypocrisies de notre époque, car sous une forme archiloquienne, parfois brutale, toujours violente, il est vrai, on eût découvert beaucoup de pitié, de tendresse et de compassion.</p>
+          <p style="txt_Normal">Mais immoral ou non, ce volume reste curieux dans ses outrances et superbe dans ses audaces. Quant au maître qui l'a conçu, on fera bien de le grâcier, s'il désire sa grâce; seulement, il gagnerait peut-être à rester le « gueux » qu'on a rayé des listes électorales, qu'on repousserait à l'Académie française et qu'on dédaigne à la Légion d'honneur.</p>
+          <p style="txt_Normal">Il n'a pas besoin de la bienveillance du pouvoir; il arriverait par elle, sans doute, aux dignités officielles, mais il a mieux que cela. Il a le respect de ceux qui savent encore apprécier la toute-puissance des beaux vers ; il a les bravos de la foule qui va voir jouer ses drames remplis de magnifiques envolées ; il a aussi, maintenant, la fortune que peut donner le travail, et la sérénité que donne l'indépendance. -</p>
+          <p style="txt_Normal">A quoi bon désirer davantage ? Et, d'ailleurs, que ferait-il de sa grâce ? Il doit tenir bien plus à sa condamnation qui fut son premier titre d'honneur et le commencement de sa gloire. De lui, simple gueux par vocation, elle a fait le roi des gueux, le porte-drapeau de tous les descendants de ces bohémiens, de ces</p>
+          <p style="txt_Normal">stropiats, de ces béquillards, de ces misérables enfin qui ont été immortalisés par le pinceau de Murillo et de Callot, par les vers ou la prose de Villon, de Mathurin Régnier et de Victor Hugo !</p>
+          <p style="txt_Normal">x</p>
+          <p style="txt_Normal">Que Jean Richepin reste donc privé de ses droits civils ; cela l'empêchera de voter pour des candidats législatifs ou municipaux, mais cela ne saurait l'empêcher d'écrire des romans comme la Glu, des drames comme Nana-Sahib, et des poèmes comme la Chanson du sang.</p>
+          <p style="txt_Normal">Jean Richepin ne peut pas devenir Monsieur Richepin, il ne peut pas imiter le Scapin qu'il a ridiculisé lui-même dans une étincelante comédie où il le montre débitant ce couplet à Dorine :</p>
+          <quote rend="quotation" style="txt_Citation">Le bon temps, c'est celui des digestions calmes.</quote>
+          <quote rend="quotation" style="txt_Citation">J'ai su me faite un lit de lauriers et de palmes.</quote>
+          <p style="txt_Normal">Dis-tu. Laisse-moi donc y dormir. C'est si boat Je ne veux point finir, aventurier barbon,</p>
+          <quote rend="quotation" style="txt_Citation">A tendre mon vieux casque ainsi qu'un Bélisaire</quote>
+          <quote rend="quotation" style="txt_Citation">Et puisque j'ai vaincu la faim et la misère,</quote>
+          <quote rend="quotation" style="txt_Citation">Je n'ai plus qu'à vieillir, tranquille, gras et dont, </quote>
+          <quote rend="quotation" style="txt_Citation">Comme Cincinnatus quand il plantait ses choux.</quote>
+          <p style="txt_Normal">Non ! Richepin ne doit pas finir dans la peau d'un bourgeois ; il ne doit pas cacher sa crinière sous un bonnet de coton et renoncer à son titre de réfractaire. Si on lui offre sa grâce, le mieux qu'il ait à faire, c'est de la refuser. Du reste, en le condamnant, on a voulu frapper ses vers frénétiquement audacieux ; s'il acceptait aujourd'hui d'être gracié, il aurait l'air de renier ses colères, ses révoltes, ses passions, ses enthousiasmes, - toute sa jeunesse l</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

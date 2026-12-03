@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1896_7</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">17/03/1896</term>
+          <term type="title">La Vie Littéraire, livres de jeunesse</term>
+          <term type="author">Jacques Nargaud</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jacques Nargaud, « La Vie Littéraire, livres de jeunesse », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 17 mars 1896, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Les livres de jeunesse ne sont pas de ceux qu'on doive lire dans un esprit de critique chaussant de lunettes trop clairvoyantes un nez fureteur à l'excès ; il ne s'agit pas, le scalpel en main, de les disséquer ni de les jeter par morceaux dans la balance d'une justice éclairée, mais surtout rigoureuse. En effet, on n'autopsie que les morts et rien n'est plus vivant que ces livres !</p>
+          <p style="txt_Normal">Ils sont la manifestation sans contrainte de facultés qui, avec le temps, s'affirmeront autres, s'atrophieront ou se tremperont ; en attendant et quoiqu'il en doive advenir, les cisailles de la critique n'ont pas là de quoi s'escrimer : ce serait contre de primes fleurs de trop grossières armes.</p>
+          <p style="txt_Normal">Primes fleurs, essais maladroits ou timides, ou péchant par exhubérance à défaut de proportion, — mais ces livres ont l'attrait d'une ébauche, d'une épreuve avant la lettre. C'est moins l'écrivain qu'il faut y chercher que l'homme. Par exemple, on y trouve l'homme tout entier, en pleine franchise ; il s'y donne sans pose, naïvement, presque sans savoir, avec la confiance de la jeunesse. Tout à l'heure, quand il aura porté à ses lèvres la coupe d'amertume ; quand il aura vu de plus près la mascarade sanglante de la Vie, il mettra aussi un masque, mais maintenant il est à visage découvert. Regardez-le ! Prenez-le puisqu'il se livre !</p>
+          <p style="txt_Normal">Bientôt il ne serait plus temps. Ce sera trop tard quand il aura l'expérience qui fournit les moyens sinon de déguiser sa pensée — ce qui répugne à certains, — du moins de l'habiller, de la parer. Et aussi bien ce ne sera point peine perdue.</p>
+          <p style="txt_Normal">Outre le plaisir qu’on peut goûter à suivre le développement des racines mystérieuses du talent, il y a celui de pressentir, devant l'homme qui est déjà, l'écrivain qui n'est pas encore.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Quelqu'imparfaits que soient ces livres, et ils le sont forcément — car ce n'est que par une exagération lyrique pour plaire aux mères qu'il est des <hi style="typo_Italique" rend="italic">enfants sublimes</hi> ! — ces livres en apprennent bien davantage sur l'être intime de l'écrivain que la plus sincère autobiographie.</p>
+          <p style="txt_Normal">Les autobiographies ne s'écrivent qu'après coup, sur le déclin, quand on est arrivé à l'heure où, la Mort se dressant déjà au bout du chemin et vous faisant signe, c'est en arrière que l'on se plaît à regarder. Ce sont des médailles de soi-même qu'on frappe soigneusement pour la Postérité, et l'habileté acquise de l'artiste y tempère sa sincérité ; on se fait sa légende ; on se raconte avec complaisance tel qu'on souhaite persister dans la mémoire des hommes et non tel qu'on fut vraiment. Et, en somme, a-t-on réellement conscience de ce qu'on était au début ? Serait-ce possible après tant de départs vers des horizons divers, tant d'arrivées imprévues, tant de batailles, de défaites, de fausses victoires, de revanches ? On a alors sur soi-même un attendrissement bien compréhensible et suivant que la vie vous a été plus ou moins clémente, plus ou moins marâtre, on se repêtrit à nouveau dans l'attitude d'un héros de roman, dominateur comme Napoléon ou foudroyé comme Prométhee.</p>
+          <p style="txt_Normal">Si l'on veut avoir un portrait de l'homme, et qui dit l'homme dit l'écrivain, un portrait ressemblant et sans retouche, ce n'est ni dans les autobiographies, ni dans les anecdotes amicales qu'il faut l'aller chercher. Mais on le trouvera souvent dans l'œuvre de la jeunesse.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Telles sont les réflexions que nous suggère, a propos de son auteur, le dernier livre paru de M. Jean Richepin. Dernier paru de par des hasards sans nombre et après des péripéties de toutes sortes, narrés a grands traits en une amusante préface, — paru d'hier mais écrit depuis vingt-cinq ans.</p>
+          <p style="txt_Normal">On pourrait recommencer pour Jean Richepin, avec ce seul livre des Grandes Amoureuses, auquel nous faisons allusion, ce qu'il fit lui-même, pour Jules Vallès, en ses Etapes d'un réfractaire, où il le raconta vu à travers son œuvre, mais vrai, vivant, comme un portrait peint de main de maître d'après nature.</p>
+          <p style="txt_Normal">Et c'est justement ce que nous voudrions tenter ici, toutes proportions gardées et dans la mesure que ne saurait dépasser un article de journal. Cette investigation s'annonce comme d'autant plus piquante que le livre où nous allons avoir à glaner n'est pas autre chose qu'un faisceau de courtes études historiques plus ou moins poétiquement dramatisées, et semble, par sa nature même, aux antipodes des sujets qui paraissent les plus propres aux révélations que nous nous proposons de provoquer. Mais — et ceci n'est pas pour nous réconforter peu et nous inciter à ne point persévérer ! — la préface nous apprend que l'auteur « n'a rien retranché, rien ajouté, rien modifié à cette production de sa jeunesse. » Voilà qui est parfait !</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">C'est vers 1872 que Jean Richepin écrivait les études aujourd'hui groupées en volume. Nous avons eu la bonne fortune d'en feuilleter le manuscrit, d'une écriture cursive nette, penchée, harmonieuse. Peu de ratures. Il ferait le régal d'un graphologue qui y savourerait la sûreté hâtive d'un auteur en pleine possession de son sujet. Du prix de ces études, dit Richepin, « j'ai vécu parfois des trois semaines, tranquille, sans souci d'argent, ma sébile pleine de tabac, tout à la joie de rimer, à l'espoir d'être un brave artiste, à l'orgueil de croire que j'en étais un ».</p>
+          <p style="txt_Normal">Quelques-unes de ces biographies légendaires ne sont que l'amplification d'une matière fournie par la Bible ; mais d'autres lui ont « vraiment pris beaucoup de temps et exigé au fort bûchage ».</p>
+          <p style="txt_Normal">Si celles de la première catégorie nous laissent deviner déjà le rhéteur qu'on a jeté si souvent depuis à la tête de M. Richepin, — comme si le rhéteur ne commençait pas où commence l'écrivain ! — celles de la seconde catégorie, les plus nombreuses, nous le révèlent homme de lettres consciencieux traduisant des textes latins, grecs, apprenant exprès l'italien et allant, pour se documenter, de la dissertation de Depping et de Francisque Michel aux mystérieux sonnets de Michel-Ange.</p>
+          <p style="txt_Normal">Il serait évidemment facile de noter les taches que l'écrivain, pressé par l'aiguillon du pain à gagner, encore incomplètement maître de son outil, a laissées çà et là et nous n'y manquerions certes pas, la critique étant chose bien douce, si nous n'avions mieux à faire.</p>
+          <p style="txt_Normal">La particularité de l'esprit de Richepin qui se manifeste d'abord à nous au cours du livre que nous feuilletons ensemble c'est, dès les premières pages consacrées à Hélène, — l'irrespect.</p>
+          <p style="txt_Normal">Sans aller, comme Vallès, jusqu'à vouloir envoyer le vieil Homère aux Quinze-Vingts, Richepin est prêt à claquer des mains à la parodie en musique qui s'appelle la Belle Hélène. Non, pour lui, Offenbach n'est pas un sacrilège ; Richepin n'est pas de ces « dévots rétrospectifs » qui « traiteraient aisément Melhac de vandale et Halévy d'iconoclaste ». Il estime qu'il est permis de rire des plus grandes choses, il est permis de parodier le génie et même on ne peut parodier que lui ».</p>
+          <p style="txt_Normal">Pas plus que respectueux du temps passé, Richepin n'est enthousiaste du temps présent. La mesquinerie ambiante lui fait hausser les épaules ; la mesquinerie en toutes choses et surtout dans le mal l'exaspère. Et si des pars crient au scandale c'est beaucoup de bruit pour rien ! « C'est une pitié d'entendre appeler Siècle de Corruption notre dix-neuvième siècle sanglé dans son habit noir, couronné d'un tuyau de poêle, commerçant, industriel, travailleur, grippe-sou avec sa mine de quaker et son odeur de boutique. »</p>
+          <p style="txt_Normal">Comme s'il espérait ainsi s'évader de son temps, qui ne le satisfait en rien et ne répond à aucune de ses aspirations de liberté, d'épanouissement, il faut voir avec quelle exaltation le jeune écrivain de vingt ans « se prend à songer aux prodigieuses saturnales qui durèrent plusieurs siècles et qu'on appelle la Décadence romaine ». Et il n'est pas bien surprenant qu'en de telles dispositions d'imagination, il s'arrête avec enthousiasme à tout ce qui touche Néron « le- plus complet comme empereur de décadence ». Il ne tentera pas de disculper le monstre ; seulement « il l'étudié comme un des phénomènes de notre espèce » et il s'avoue « ébloui, stupéfié » et n'hésite pas à proclamer bien haut qu'« il faut y mettre du parti-pris moral ou de l'hypocrisie pour ne pas être saisi d'une étrange admiration ».</p>
+          <p style="txt_Normal">Tout à l'heure Richepin écrira que c'est « un affamé-de nouveau », que « ce qu'on ne peut mettre en doute, c’est l'amour de l'art, l'enthousiasme spirituel qui poussait Néron en toutes choses ».</p>
+          <p style="txt_Normal">Et à plein cœur il épousera cette mauvaise cause, mauvaise et insoutenable pour quiconque n'a pas « oublié ce qu'on est convenu d'appeler la morale de l'histoire ; fait litière des vertus politiques et des vertus privées ».</p>
+          <p style="txt_Normal">Nous avons à peine besoin de lire entre ces lignes pour comprendre qu'aux yeux de Richepin est déjà absous et plus qu'absous, même digne de louange, celui qui est en quelque chose excessif, tout « cerveau frénetique » se jetant droit au but ; mais nulle part comme en ce passage qui suit n'apparaît la conception shakespearienne de l'artiste que Richepin se faisait alors et se fait sans doute encore à l'heure qu'il est :</p>
+          <p style="txt_Normal">« Quant au goût de Néron pour le théâtre, où il aimait à jouer des rôles, et pour le cirque, où il excellait comme cocher, n'est-ce point là précisément l'indice d'un cœur de poète ? Quel est le poète digne de ce nom qui n'a pas eu, au moins une fois dans sa vie, ce curieux désir de la popularité immédiate, cette vanité du triomphe remporté sur le public pris corps à corps ? Tous les poètes, tous les artistes, tous les épris de ces fumées qui s'appellent le beau et la gloire, tous ont rêvé d'être comédiens, saltimbanques, vêtus d'oripeaux et de paillons, exposés vivants à l’œil ébloui du monde.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Si après cela il était besoin d'insister davantage sur l'intérêt qu'il y a parfois, sinon toujours, à consulter les œuvres de jeunesse pour pénétrer plus avant l'âme intime de l'écrivain, comprendre ses avatars, il ne nous resterait plus maintenant, ce qui serait une tâche aisée avec lui, qu'à montrer Richepin accentuant les tendances que nous venons de mettre à vif, affirmant sans broncher d'une ligne son idéal de la première heure, et s'en approchant coûte que coûte de plus en plus en une vie et par des œuvres « de flamme et de tumulte » où l'Action est la sœur du Rêve !</p>
+          <p style="txt_Normal">JACQUES NARGAUD</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

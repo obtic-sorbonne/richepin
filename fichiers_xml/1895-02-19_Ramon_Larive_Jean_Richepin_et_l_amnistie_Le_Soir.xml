@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1895_4</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">19/02/1895</term>
+        <term type="title">Jean Richepin et l’amnistie</term>
+        <term type="author">Ramon Larive</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Soir</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Ramon Larive, « Jean Richepin et l’amnistie » <hi style="typo_Italique" rend="italic">Le Soir</hi>, 19 février 1895, p. 1.</head>
+  <p style="txt_Normal">M. Clovis Hugues, on le sait, s’emploie, et de façon très active, à obtenir pour Jean Richepin le bénéfice des lois de clémence, de pardon et d’oubli votées par les Chambres à la fin du mois précédent. Mais l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, l’ouvrier de tant de beaux vers, refuse toute amnistie que n’accompagnerait, point l'autorisation officiellement donnée de rétablir dans une édition définitive les passages que les magistrats de 1876 jugèrent immoraux et pour lesquels on le condamna.</p>
+  <p style="txt_Normal">1876 ! Dix-neuf ans déjà depuis que Richepin perdit ses droits civiques ! Les faits ignorés peut-être de la génération nouvelle galeux d'être rappelés. Et nous n’avancerons rien qui ne nous ait été, hier, confirmé par le poète lui-même.</p>
+  <p style="txt_Normal">Toute sa vie, Richepin se souviendra des trois auges devant lesquels il comparut et du jeune substitut qui occupait le siège du ministère public. Celui-ci eut, dans ce qui lui servit de réquisitoire, des aperçus inénarrables. De même, le président était bien bizarre dans sa façon de diriger les débats : il traitait le prévenu comme un malfaiteur des plus dangereux, et à de certains moments son mépris était accablant. Pensez donc ! Richepin était prévenu d’outrages aux mœurs ! Quelle faute pour le digne homme obligé de l’interroger ! II eut, ce président, un mot bien remarquable :</p>
+  <p style="txt_Normal">« Il est bien entendu, dit-il, qu’il y a préméditation. En écrivant la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, vous aviez l’intention arrêtée d’outrager la morale publique... »</p>
+  <p style="txt_Normal">Richepin qui, à l’époque, était jeune, violent, faillit sauter à la figure du juge :</p>
+  <p style="txt_Normal">« Tenez-vous donc tranquille, ne cessait de lui répéter Decaux, son éditeur, qui, assis à côté de lui, était poursuivi comme complice. Tenez-vous tranquille, vous n’aurez que six mois, tandis que si vous injuriez le tribunal...... »</p>
+  <p style="txt_Normal">Richepin fut condamné. On l’envoya à la Santé : il eut toutes les peines du monde à obtenir de faire sa peine à Sainte-Pélagie.</p>
+  <p style="txt_Normal">Dans sa bibliothèque, Richepin possède l’exemplaire de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, qui servit pour instruire l’affaire ; ce volume a été dérobé au greffier, longtemps après l’audience, par un étudiant Il a passé de main en main, mais son authenticité est incontestable : au milieu, on voit le trou qu’a fait l’aiguille lorsqu’on a attaché les différentes pièces du dossier.</p>
+  <p style="txt_Normal">Le livre est annoté au crayon bleu, et, chose curieuse ! des vers sont incriminés pour lesquels le ministère public n’a pas demandé de condamnation. C’est que le juge, sa moisson d’horreurs une fois faite, il a pensé qu’elle était trop considérable..., il a élagué : cela a dû lui coûter beaucoup. Mais il a été contraint de s’y résoudre.</p>
+  <p style="txt_Normal">Trois vers dans lesquels le poète, après avoir comparé la terre à une mère, parle de « testons » et de « matrice », ont été soulignés par le vertueux juge. Mais où l’indignation du magistrat n’a plus connu de bornes, c’est devant ces deux vers : </p>
+  <p style="txt_Normal">……………Le vent, dans les collets </p>
+  <p style="txt_Normal">Des messieurs boutonnés, souffle des cents d’épingles. </p>
+  <p style="txt_Normal">Deux coups de crayon ! Pourtant, ce passage à l'audience ne fut pas incriminé. Et je le comprends, car on eut eu bien de la peine à prouver qu’en les écrivant, l’auteur avait outragé la morale. N’importe, le juge d’instruction devait être un raffiné. Plus loin, Richepin nous a montré la grande tirade du prêtre qui a fait les frais du réquisitoire. En travers de la page, un non s’étale avec un point d’exclamation :</p>
+  <p style="txt_Normal">— Et ne vous y trompez pas, nous a dit Richepin, cela ne veut pas dire qu’il n’y a pas lieu à poursuites. Bien au contraire, c’est le non indigné de l'homme qui se dit : « Inutile de lire davantage, on ne saurait aller plus loin dans l’obscénité. »</p>
+  <p style="txt_Normal">Le plus curieux, c’est que les passages incriminés mis à l'index par les juges, étaient moins « raides » que ceux qui furent ajoutés dans une nouvelle édition parue après le jugement.</p>
+  <p style="txt_Normal">De tout ceci il résulte qu’un tribunal ordinaire ne devrait jamais avoir à se prononcer sur des questions d’art ou de littérature. Si parfois des pénalités sont nécessaires, si l’on ne veut point, sous le prétexte de respecter les droits de l’écrivain, laisser le champ libre aux malheureux qui spéculent sur le goût de certaines gens pour certaines polissonneries, alors ce sont des hommes de lettres qui doivent être chargés du soin de faire la différence, à titre d’experts, tels, dans les crimes de faux les experts en écriture.</p>
+  <p style="txt_Normal">Et tenez pour certain que, quelles que soient les jalousies, les envies, les inimitiés, les rancunes qui existent dans notre profession, nous serions toujours mieux jugés, avec plus d’équité, plus d’impartialité, que par les magistrats ordinaires des tribunaux correctionnels.</p>
+  <p style="txt_Normal">Ramon Larive</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
+

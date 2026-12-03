@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1895_7</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">10/03/1895</term>
+          <term type="title">Le Poète des Gueux</term>
+          <term type="author">Valensol</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Petit Parisien</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Valensol, « Le Poète des Gueux », <hi style="typo_Italique" rend="italic">Le Petit Parisien</hi>, 10 mars 1895, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du Site RetroNews.</p>
+          <p style="txt_Normal">Il y a dans Paris un homme de lettres, poète vibrant, romancier apprécié, dramaturge applaudi, dont tout le monde estime le caractère et qui cependant se trouve depuis vingt ans privé de ses droits civils et politiques. C'est Jean Richepin. A vrai dire, il ne paraît pas s'en soucier et ne souffre guère de l'ostracisme qui pèse sur lui.</p>
+          <p style="txt_Normal">Néanmoins, la situation morale de cet écrivain que nos Ministres vont acclamer au Théâtre-Français et qu'une ancienne condamnation pour délit de presse relègue dans les limbes de la société (c’est une manière de parler), présenta une anomalie qui fait injure à l'esprit de justice dont cette société se targue. L'écrivain, s'il voulait, aurait le droit de commenter avec quelque acrimonie les hommages qu'il reçoit et de se gausser des philistins qu'il voit associer aussi bizarrement « un tel excès d'honneur et tant d'indignité Mais M. Richepin s'abstient. Sans daigner remarquer la ronce que la magistrature a mêlée à ses lauriers, il poursuit brillamment sa carrière. Il va son chemin de poète et croirait s’humilier en demandant une grâce dont, personnellement, Il ne ressent pas le besoin. Un autre poète, M. Clovis Hugues, s'est ému de cette abnégation. Député, il s'est adressé aux pouvoirs publics afin qu'ils mettent un terme à une situation aussi cruelle qu'anormale. Il doit même faire ces jours-ci une conférence dans laquelle il exposera les premiers résultats de ses démarches.</p>
+          <p style="txt_Normal">On ne peut douter que M. Richepin ne soit, dans le plus bref délai, amnistié et relevé de l'étrange posture qu'un jugement du Tribunal correctionnel lui a assignée voici près de vingt ans. C'est la Chanson du Gueux qui lui valut cette condamnation pour outrage à la morale. Un critique ayant affirmé que ce livre était non seulement un mauvais livre, mais une mauvaise action », dame Thémis crut devoir requérir contre l'audacieux, et l'on vit se renouveler au Palais la scène bien connue où l'avocat impérial Pinard, se voilant la face, dénonçait jadis Flaubert à la vindicte publique et s'écriait. La couleur générale de l'auteur, permettez-moi de vous le dire, c'est la couleur lascive. » Richepin fut condamné à un mois de prison et à cinq cents francs d'amende. Deux pièces de vers furent supprimées dans le recueil et quelques vers retranchés de deux autres, moyennant quoi le livre, qui connut des éditions successives, se vendit avec plus de succès qu’auparavant.</p>
+          <p style="txt_Normal">Flaubert avait été acquitté en 1856. On s'étonne que Richepin ne l'ait pas été sous la République. Car, pas plus que l'auteur de Madame Bovary n'a fait dans ce roman l'apologie de l'adultère, dépouillé par lui de toute poésie, l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> n'a idéalisé le vice et le vagabondage. En des vers d'une énergie brutale, il nous peint au contraire la misère des gueux dans toute son horreur. Il ne nous cache aucune de leurs plaies qu'il a sondées, et son seul souci est de nous donner un tableau vrai des barbares dessous où grouillent les rôdeurs qu'il a observés et avec lesquels il a même vécu. Dans les chansons des mendiants des champs, aux cris de pitié se joignent les menace »</p>
+          <quote rend="quotation" style="txt_Citation">Aux petiote qui ont bien faim.</quote>
+          <quote rend="quotation" style="txt_Citation">Les petiots claquent des dents.</quote>
+          <quote rend="quotation" style="txt_Citation">Ohé il faut qu’ils entrent.</quote>
+          <quote rend="quotation" style="txt_Citation">vous mangez là dedans,</quote>
+          <quote rend="quotation" style="txt_Citation">Bonnes gens,</quote>
+          <quote rend="quotation" style="txt_Citation">Box n'ont rien dans le ventre.</quote>
+          <quote rend="quotation" style="txt_Citation">Ouvrez la porte</quote>
+          <quote rend="quotation" style="txt_Citation">Aux peliots qu'ont un briquet.</quote>
+          <quote rend="quotation" style="txt_Citation">Les petiots grincent des dents.</quote>
+          <quote rend="quotation" style="txt_Citation">One les durs d'oreilles 1</quote>
+          <quote rend="quotation" style="txt_Citation">Nous verrons là-dedans,</quote>
+          <quote rend="quotation" style="txt_Citation">Bonnes gens,</quote>
+          <quote rend="quotation" style="txt_Citation">Si le feu vous réveille.</quote>
+          <p style="txt_Normal">Le vieux « stropiat » qui, clopin-clopant, parcourt les villages, est aussi le jeteur de sorts :</p>
+          <quote rend="quotation" style="txt_Citation">Mes braves bons messieurs et dames.</quote>
+          <quote rend="quotation" style="txt_Citation">La vache qui vêle ou la femme,</quote>
+          <quote rend="quotation" style="txt_Citation">Si je le dis, son fruit mourra.</quote>
+          <quote rend="quotation" style="txt_Citation">Paster noster Ave Maria I</quote>
+          <quote rend="quotation" style="txt_Citation">Ayez pitié</quote>
+          <p style="txt_Normal">C'est de la vie réelle, cela. Toute la gamme les sourdes colères s'y retrouve, à coté des cris de joie que provoquent les aubaines, car les pauvres gens ont leurs jours ensoleillés aussi. Ecoutez les trimazots et les trimouzettes (les vagabonds du grand trimard, en argot : la grande route), qui vont de porte en porte chanter le classique au gui l’an neuf :</p>
+          <quote rend="quotation" style="txt_Citation">Bonjour, bon an, les bonn’s gens.</quote>
+          <quote rend="quotation" style="txt_Citation">Que l’bon Dieu vous console.</quote>
+          <quote rend="quotation" style="txt_Citation">Bonjour, bon an, les bonn’s gens, </quote>
+          <quote rend="quotation" style="txt_Citation">V’là les mangeux de fav’rolle</quote>
+          <quote rend="quotation" style="txt_Citation">V’là les mendigots, les indigents.</quote>
+          <p style="txt_Normal">Le Chant des glaneurs, la Ballade du bon gueux qui rôde en pillant les poulaillers et les caves, l’Odyssée du vagabond sont de vraies poésies où rayonnent les contentements intimes. Pourquoi les misérables maudiraient-ils leur destinée, s'ils tiennent à la vie qu'ils mènent ? « Nulle part, même aux deux, un me sont mieux que sur terre. Le poète eu a recueilli l'aveu.</p>
+          <p style="txt_Normal">Ses monologues des gueux de Paris, les voyous, les chevaliers de la loupe, tes benolts sont écrits en vers naturalistes semés d'expressions argotiques que vingt chansonniers ont depuis imites. On y trouve une originalité vérftable. Ce ne sont pas des poèmes composés à coups de lexique Fadeur a pris soin de nous le dire dans une préface : « Toutes mes chansons du pays de Largonji (argot) ont chanté dans ma tète comme des choses vécues, au cours ou au retour de mes visites à ce pays bizarre, et elles sont venues au monde telles quelles, costumées à la mode de leur pays, avec leur défroque originale, sans que j'eusse besoin de les rhabiller au décroche-moi-ça des dictionnaires. »</p>
+          <p style="txt_Normal">Ce pays de l'argot, Richepin l'a longuement exploré en etfetet il a pu dire non sans raison dam le prologue de sou livre, eu il appelle autour de lui une cour de loqueteux et de vagabonds</p>
+          <p style="txt_Normal">Je suis du pays dont vous êtes.</p>
+          <p style="txt_Normal">Le poète est le Roi des Gueux.</p>
+          <p style="txt_Normal">Il les a aimés, ces gueux qu'il a côtoyés, il s'est épris de leur indépendance farouche, il s'est expliqué c leur manière étrange de résoudre le problème du combat de la vie, leur existence de raccroc sur les marges de la société et aussi leurs besoins d'oubli, d'ivresse, de joie ». Et il a décrit tout cela ; il a dit leurs chansons d'ivrognes et leurs réflexions de gredins.</p>
+          <p style="txt_Normal">Et on l'en a puni Devait-il donc déguiser l'allure de ces malheureux et rendre acceptable le triste rang qu'ils occupent C'est pour le coup qu'il eut commis, ce nous semble, une mauvaise actlo0.l</p>
+          <p style="txt_Normal">M. Clovis Hugues n'aura pas de peine défendre la cause du poète. Elle est déjà toute gagnée devant l'opinion. </p>
+          <p style="txt_Normal">Valensol</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

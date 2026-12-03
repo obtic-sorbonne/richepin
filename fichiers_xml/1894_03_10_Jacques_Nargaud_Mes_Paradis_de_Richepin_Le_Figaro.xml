@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1894</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1894-03-10</term>
+        <term type="title">Mes Paradis de Richepin</term>
+        <term type="author">Jacques Nargaud</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jacques Nargaud, « Mes Paradis de Richepin », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 10 mars 1894, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews</p>
+          <p style="txt_Normal">Si sollicitée que puisse être quotidiennement de partout l'attention du public plutôt blasé, un volume de vers signé Jean Richepin n'apparaît pas à la vitrine des libraires sans arrêter le passant. Aussi bien <hi style="typo_Italique" rend="italic">Mes Paradis</hi>, œuvre plus complexe qu'aucune des précédentes du poète, semblent-ils justifier plus que jamais cet intérêt</p>
+          <p style="txt_Normal">Dans ce livre, dont le Supplément du Figaro publie ce matin les bonnes pages, c'est l'homme actuel qui tient toute la scène avec ses terribles luttes intérieures.</p>
+          <p style="txt_Normal">L’homme !... Si on veut voir un portrait vraiment ressemblant de Richepin ce n'est pas à l'étalage mêlé des marchands de photographies qu'il faut l'aller chercher. On le trouvera bien plutôt dans la galerie d'un autre maître poète, Théodore de Banville, qui, d'une plume lyrique, a évoqué cette curieuse physionomie :</p>
+          <quote rend="quotation" style="txt_Citation">Ce chanteur à la toison noire et au visage couleur d’ambre a pris le parti de ressembler à un prince indien, sans doute afin de pouvoir écouler, sans attirer l’attention, un tas de perles, de rubis, de saphirs et de chrysolithes. Ses sourcils droits se rejoignent presque et ses yeux enfoncés, aux prunelles grises, striées et cerclées de jaune, sont comme dormants et troublés à l’ordinaire, et dans la colère lancent des éclairs d’acier. Le nez petit, presque droit, terminé en bille, a les narines mobiles et très expressives ; la bouche petite, rouge, bien {390} modelée et dessinée, finement voluptueuse et amoureuse, les dents courtes, étroites, blanches, bien rangées, solides à manger du fer, donnent une originale et virile beauté au poète des <hi style="typo_Italique" rend="italic">Caresses.</hi> La longueur avancée du menton disparaît sous la jolie barbe frisée et fourchue, et cachant sans doute un haut et large front, du sommet du crâne se précipite jusque sur les yeux une mer aux flots pressés : c’est l’épaisse et brillante et noire et onduleuse chevelure.</quote>
+          <p style="txt_Normal">Et de même que prince indien, Richepin serait aussi bien un empereur romain de la décadence, la chevelure crêtée de saphirs et de rubis, cuirassé d'or et drapé d'opulentes étoffes étoilées de pierreries, avec une rouge pivoine à la main en guise de sceptre, tel d'ailleurs qu'en une heure de fantaisie l'a représenté Georges Rochegrosse ? de même qu'il est encore lui sous le tricot de mathurin dans lequel l'a peint Tanzi.</p>
+          <p style="txt_Normal">Richepin a pour les bijoux l'amour d'un Barbare et il pourrait jeter plusieurs fois à la mer l'anneau du doge de Venise sans appauvrir ses doigts chargés de bagues qui, lorsqu'il parle, font des gestes de feu. D'un Barbare aussi est son amour du rouge et de couleurs éclatantes, que son œuvre reflète en ces tons crus qui font se cabrer le bon goût.</p>
+          <p style="txt_Normal">Si le poète de Mes Paradis réalise physiquement une figure idéale du Poète, cela n'est évidemment pas sa faute et nous n'entendons pas lui faire une auréole de sa plasticité ; mais il n'était pas indifférent de noter qu'il a su rester ce qu'il était en face de la laideur et de la platitude ambiantes, puisque c'est là, à notre sens, qu'est le secret d'une partie de sa puissance, et nous disons puissance parce que le charme que le poète exerce est, pour Richepin, tout de violence et de virilité. Et, au fait, n'est-ce pas grâce à cela et uniquement à cela, qu'il a pu, dans son œuvre, être lui sans réticences et afficher une crânerie qui n'avait rien à craindre du ridicule, puisque celui-ci s'arrête et ne peut plus mordre où il y a proportion, harmonie, entre l'œuvre et l'homme ?</p>
+          <p style="txt_Normal">Richepin est un esprit essentiellement aventureux, amoureux de la vie et de l'action, nomade et, plus que pas un, aimanté par le nouveau, l'inconnu. Oui, certes, c'est un fils de roi, comme le disait Veuillot, mais de sang bohémien, et qui n'aime pas à fouler deux fois le même sol et à qui il répugne de se répéter.</p>
+          <p style="txt_Normal">Une fois un moule heureux inventé ou retrouvé, il pourrait y couler indéfiniment sa pensée ; combien d'autres ont ainsi, à force da cogner sur le même clou, lassé l'indifférence du public, qui n'aime pas à être désorienté, et forcé le succès, sinon la gloire ! Mais, au moment où celui-là, plus homme pratique qu'artiste, commencerait à se faire des rentes en exploitant toujours et encore la veine rencontrée et ne l'abandonnerait qu'épuisée, Richepin, lui, la délaisse pour courir follement à la conquête d'Amériques nouvelles.</p>
+          <p style="txt_Normal">S'il n'y a plus guère sans doute, de durables lauriers à couper le long des chemins où il a passé, on peut y faire fleurir des louis d'or et pousser des gros sous à la pelle. C'est ainsi qu'au théâtre la Glu a devancé le théâtre-Libre ; que Bruant s'est improvisé l'Homère de Dans la Rue, moins de dix, ans après la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> à laquelle il a surtout l'air d'ajouter de nouveaux couplets, fortement imprégnés des premiers ; que Yann Nibor enfin, qui ne s'en défend peut-être pas, épela ses Récits dans les Matelots de la Mer.</p>
+          <p style="txt_Normal">Jacques Nargaud.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

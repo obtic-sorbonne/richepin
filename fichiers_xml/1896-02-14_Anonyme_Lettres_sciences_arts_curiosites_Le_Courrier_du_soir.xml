@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1896_5</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">14/02/1896</term>
+          <term type="title">Lettres, sciences, arts, curiosités</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Courrier du soir</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Lettres, sciences, arts, curiosités », <hi style="typo_Italique" rend="italic">Le Courrier du </hi>soir, 14 février 1896, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">De nos jours, un poète a ressuscité l’argot dans la poésie, c’est Monsieur Jean Richepin en sa « Chanson des Gueux », le plus original de ses livres.</p>
+          <p style="txt_Normal">C’est peut-être après avoir lu ce hardi et heureux essai que M. Georges Delesalle conçut le dessein décomposer un « Dictionnaire argot-français et français-argot ». </p>
+          <p style="txt_Normal">Ce ne pouvait être qu’un immense travail ; M. Richepin, dans une belle préface qu’analyse M. Perret dans la « Liberté », nous apprend que M. Delesalle mourut à la peine.</p>
+          <p style="txt_Normal">« L’argot, dit encore M. Richepin, est comme un organisme vivant en perpétuelle décomposition et recomposition » ; l’argot est difficile à fixer, parce qu’en réalité il ne se fixe point ; « il meurt, renait, flotte, fuit, échappe à la notation ».</p>
+          <p style="txt_Normal">Il n’est point composé que du bizarre lexique, non écrit de la bohème ; les expressions et les images populaires viennent s’y mêler sans cesse, langue usuelle des foules, il est mobile comme elles.</p>
+          <p style="txt_Normal">Cependant, on peut relever en preuve frappante de ses origines troubles dans le milieu des vagabonds, des chevaux de l’aventure et des coupures de bourses : c’est que largot n’a presque point de mots pour exprimer les sentiments honnêtes et les actions droites.</p>
+          <p style="txt_Normal">Si, par exemple, dans la « langue verte » d’à présent, vous avez la curiosité de savoir comme est désigné un brave homme, vous trouverez que c’est un « pante » ; il n’y a point d’autre terme dans le dictionnaire français-argot.</p>
+          <p style="txt_Normal">Cherchez à présent le mot « pante » dans le dictionnaire argot-français, vous trouverez : « individu, bourgeois, poltron, homme sans énergie.</p>
+          <p style="txt_Normal">D’où il résulte qu’en argot, l’homme de bien est celui qui n’aurait point la force de faire le mal.</p>
+          <p style="txt_Normal">En revanche, reportez-vous au mot de « vaurien » ou encore à celui de « voyou » ; alors vous compterez sept ou huit synonymes : fripouille, galapiat, boucaneuse, gouapeur, galvaudeux, etc.</p>
+          <p style="txt_Normal">Ces rapprochements ont un sens clair et quelque petit sel.</p>
+          <p style="txt_Normal">Il arrive même que ces dénominations du coquin et de ses variétés se revêtent d'une couleur héroïque ; dans l’argot moderne, le chef de voleurs est un « aigle blanc ».</p>
+          <p style="txt_Normal">Il est rare, en effet, que les volés aient quelque droit à être comparés à ce superbe volatile, mais ce qui frappe ici, c’est que l’action de voler, est magnifiquement désignée dans la langue de la « confrérie ».</p>
+          <p style="txt_Normal">Il y a des « aigles blancs » à la tête des bandes de « romanitchels » qui exploitent les paysans et les badauds des villes et qu’on trouve surtout dans les fêtes foraines. </p>
+          <p style="txt_Normal">Le dictionnaire de M. Delesalle nous apprend que beaucoup sont déjà pourvus de la *** d’aisance ; il y en a des propriétaires.</p>
+          <p style="txt_Normal">Ayant commencé dès l’âge le plus tendre par être de pauvres « pégriots » (apprentis voleurs), ils font leur chemin et finissent en bons « pantes », réconciliés avec la vie régulière, l’ordre, l’économie, les autorités, prêts à invoquer le « mec de la rousse », si on les vote à leur tour, et même fréquentant l’église, la maison du « mec des mecs » qui est le bon Dieu.</p>
+          <p style="txt_Normal">La bohème est donc un moyen de parvenir comme un autre ; la société connaît et tolère d’autres moyens qui ne sont pas plus légitimes.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

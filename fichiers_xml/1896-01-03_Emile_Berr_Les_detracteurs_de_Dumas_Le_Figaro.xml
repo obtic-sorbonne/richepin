@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1896_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">03/01/1896</term>
+          <term type="title">Les détracteurs de Dumas</term>
+          <term type="author">Emile Berr</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Figaro</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Emile Berr, « Les détracteurs de Dumas », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 3 janvier 1896, p. 5.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">L’incident littéraire de la semaine est une consultation donnée sur Dumas fils par les « écrivains nouveaux ».</p>
+          <p style="txt_Normal">L’idée en est venue à un de nos confrères, « écrivain nouveau » lui-même, M. Rémy de Gourmont, qui publie aujourd’hui, dans le <hi style="typo_Italique" rend="italic">Mercure de France</hi>, les quatre-vingt-une réponses qui lui sont parvenues.</p>
+          <p style="txt_Normal">Je ne puis ici qu’en transcrire quelques menus fragments, mais très caractéristiques. Il n’y a pas à se le dissimuler ; les « écrivains nouveaux » n’aiment pas Francillon !</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Mauvaise presse, en somme. La question est maintenant de savoir ce que penseront de Dumas, dans vingt-cinq ans, « les jeunes » qui viennent de l’étriller de si belle façon ?</p>
+          <p style="txt_Normal">Je me souviens que vers 1872, au quartier latin, nous entourions un jour un étudiant – notre aîné – dont les yeux flamants, la barbe luisante et la carrure d’athlète émerveillaient notre jeune groupe. On parlait d’Alfred de Musset, et le bel étudiant proclama qu’il était lamentable qu’un garçon aussi bien doué pour l’art dramatique que le fut Musset eût gâté son affaire en écrivant des vers. Nous nous regardions, déconcertés… « Qui est-ce ? Comment s’appelle-t-il ? » Et quelqu’un me souffla à l’oreille : « Jean Richepin ».</p>
+          <p style="txt_Normal">Emile Berr.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

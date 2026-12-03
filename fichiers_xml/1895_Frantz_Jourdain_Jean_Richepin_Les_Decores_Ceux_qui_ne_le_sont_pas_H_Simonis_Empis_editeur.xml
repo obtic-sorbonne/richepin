@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1895_1</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1895</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Frantz Jourdain</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Les Décorés : Ceux qui ne le sont pas, H Simonis Empis, éditeur</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Frantz Jourdain, « Jean Richepin », <hi style="typo_Italique" rend="italic">Les Décorés : Ceux qui ne le sont pas</hi>, H Simonis Empis, éditeur, 1895, p. 177-181.</head>
+          <p style="txt_Normal">Une des victimes de la magistrature que l’Afrique Centrale nous envie, car on doit posséder une dose colossale de naïveté dans ces contrées dépourvues de tramways et d’émissions panamiques.</p>
+          <p style="txt_Normal">Comme pas mal d’écrivains d’une certaine valeur — tels que Baudelaire, les de Goncourt, Flaubert, Bonnetain, Descaves et d’autres que j’oublie — Richepin a été traîné sur le banc de l'<hi style="typo_Italique" rend="italic">infamie</hi>, à côté d’escarpes et d’escrocs.</p>
+          <p style="txt_Normal">Afin d’éviter une fâcheuse confusion, je tiens {178} — en passant — à prévenir les étrangers désireux de visiter nos tribunaux et de se tenir au courant de nos mœurs, qu’il existe un moyen excellent de distinguer un homme de lettres d’un aigrefin : la plupart du temps, les premiers ont la boutonnière vierge de décoration, et les seconds sont officiers, commandeurs ou grand-croix de la Légion d’honneur.</p>
+          <p style="txt_Normal">Au dix-huitième siècle on comblait de faveurs « les beaux esprits » ; actuellement on préfère leur octroyer des casiers judiciaires. C’est plus économique.</p>
+          <p style="txt_Normal">Je reprends. Accusé, non sans fondements, d’avoir publié la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> — un livre superbe de fougue et de crânerie, — le poète alla pourrir sur la paille humide des cachots.</p>
+          <p style="txt_Normal">Il aurait composé pour un café-concert une inepte obscénité qu’il se serait vu gratifié des palmes académiques, au jour de l’an. L’événement eût été désagréable, mais plus hygiénique, car l’air raréfié de la prison devait étioler ce {179} robuste garçon à la poitrine et aux bras de discobole, aux cheveux crêpus, aux yeux de braise, au teint cuivré, qui ressemble à un Indien égaré dans un complet européen.</p>
+          <p style="txt_Normal">Et cependant je ne sais si, à cause de son imprévu, cette villégiature forcée — intra muros — n’a pas amusé Richepin. Du sang bohémien, du sang tzigane coule dans les veines de ce « Touranien » qui se promena longtemps avec un bracelet d’or au bras, qui préfère la robe de chambre écarlate à l’habit noir, qui joua, à la Porte-Saint-Martin, le principal rôle dans son drame de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, et dont les sautes brusques déroutent l’observateur le plus perspicace.</p>
+          <p style="txt_Normal">Pas facile, en effet, d’immatriculer cet irrégulier qui n’a retenu de chaise à l’année dans aucune église ; son talent à facettes multicolores brille et s’éteint sans qu’on sache pourquoi ni comment. Naturaliste dans <hi style="typo_Italique" rend="italic">la Glu</hi>, romantique dans <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, romanesque dans <hi style="typo_Italique" rend="italic">Miarka</hi>, il culbute lourdement {180} dans le vieux mélo en compagnie du <hi style="typo_Italique" rend="italic">Chien de garde</hi>. Après avoir trouvé des accents admirables quand il écrit les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> et <hi style="typo_Italique" rend="italic">la Mer</hi>, il commet un roman sensiblard comme les <hi style="typo_Italique" rend="italic">Braves gens</hi> où, dans le ronronnement d’une intrigue éculée, surgit — à propos de bottes — une pantomime qui vous étreint et vous passionne, une pantomime de rêve, folle, terrifiante, extraordinaire, angoissante, enthousiasmante. Est-ce donc le même homme qui, en 1873, passe en correctionnelle pour avoir lancé ce vaillant cri de pitié et de révolte appelé <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi>, et qui, en 1888, offre <hi style="typo_Italique" rend="italic">Le Flibustier</hi> à l’admiration des demoiselles bien sages ?</p>
+          <p style="txt_Normal">On pourrait affirmer qu’il existe un, deux, trois, quatre Richepin, que dis-je ? une compagnie de Richepin, Richepin and C<hi style="typo_Exposant" rend="sup">o</hi>. — Je serais médiocrement étonné d’apprendre que l’auteur des <hi style="typo_Italique" rend="italic">Morts bizarres</hi>, socialiste hier, soit allé aujourd’hui s’enterrer à la Grande Chartreuse ; qu’il ait été faire sauter, à {181} coups de dynamite, la monarchie chinoise ou qu’il se soit placé à la tête d’une bande de partisans dans le but de reconquérir le saint sépulcre ; qu’il ait accepté une chaire de littérature dans un lycée de jeunes filles ou qu’il ait produit un chef-d’œuvre. Demain, sera-t-il Dieu, table ou cuvette ? Oublions <hi style="typo_Italique" rend="italic">Vers la joie</hi>, et demandons à sœur Anne si elle ne voit rien venir.</p>
+          <p style="txt_Normal">Mais ces à-coups n’ont jamais pour mobiles de bas calculs d’intérêt personnel ; car Richepin reste aussi sincère dans ses accalmies que dans ses tempêtes, dans ses reculades que dans ses emballements.</p>
+          <p style="txt_Normal">En résumé, un consciencieux, un probe, un fier, un véritable littérateur doublé d’un brave homme.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

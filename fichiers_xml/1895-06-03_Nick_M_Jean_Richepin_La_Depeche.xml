@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1895_11</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">03/06/1895</term>
+          <term type="title">M. Jean Richepin</term>
+          <term type="author">Nick</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Dépêche</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Nick, « M. Jean Richepin », <hi style="typo_Italique" rend="italic">La Dépêche</hi>, 3 juin 1895, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site Retronews.</p>
+          <p style="txt_Normal">M. Jean Richepin nous a présenté son portrait dans son livre fameux les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> où il est dit qu'il a « les yeux de cuivre, un torse d'écuyer et le mépris des lois ». Sur ce torse, M. Jean Richepin porte une tête massive que couronnent des cheveux abondants et bouclés et à laquelle une barbe à double pointe donne ce caractère touranien qui est celui par où se distingue ce maître du verbe, ce forgeron de rimes dont la forge est toujours flamboyante. Bien avant les Blasphèmes, M. Richepin avait écrit la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> où l'on trouve des couplets si puissants et des couples si éperdument amoureux. L'amour de ces couples perdit le poète devant les magistrats. Traduit à leur barre, il fut condamné, et désormais l'édition de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> comporte une page de points avec ces deux alexandrins :</p>
+          <quote rend="quotation" style="txt_Citation">Ici deux gueux s'aimaient jusqu'à la pâmoison,</quote>
+          <quote rend="quotation" style="txt_Citation">Et cela me valut trente jours de prison.</quote>
+          <p style="txt_Normal">Cela valut encore à l'écrivain la perte de ses droits politiques. L'amnistie de 1889 semblait bien avoir eu pour conséquence un effacement général qui s'étendait aux poètes eux-mêmes. Mais on n'était pas d'accord sur ce point. M. Camille Pelletan consulta un jour le garde des sceaux qui répondit que pour lui la question ne faisait aucun doute. M. Jean Richepin était amnistié, Mais M. T ravi eux, quelque temps après, soutint que l'amnistie n'effaçait pas le délit d'outrages aux mœurs. Absous pour l'un, le mâle poète restait condamné pour l'autre. Enfin, M. Clovis Hugues — on se doit de ces petits services entre poètes — voulut bien prendre en main la cause de son confrère, et M. Trarieux a enfin reconnu — cela date d'hier — que M. Richepin était amnistié. On pourra donc décorer celui qui a fait <hi style="typo_Italique" rend="italic">Mme</hi>
+							<hi style="typo_Italique" rend="italic">André</hi>, les <hi style="typo_Italique" rend="italic">Caresses</hi>, <hi style="typo_Italique" rend="italic">Mes Paradis</hi>, qui est au répertoire du Théâtre-Français avec le <hi style="typo_Italique" rend="italic">Flibustier</hi>, <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> et <hi style="typo_Italique" rend="italic">Vers la Joie</hi>, celui enfin qui est un des plus brillants représentants de la littérature actuelle.</p>
+          <p style="txt_Normal">On pourra le décorer. Mais, entre nous, je crois qu'il se soucie fort peu de l'être. Le ruban ni l’académie ne l’empêchent de dormir. M. Jean Richepin reste Touranien, indépendant et fantasque. Un jour, on apprit qu'il s'était fait trappiste et, bien que la nouvelle fût fausse, elle ne surprit personne. Qui sait vers quels pays nouveaux sa fantaisie entraînera demain ce poète à la voix de cuivre ?</p>
+          <p style="txt_Normal">Nick.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

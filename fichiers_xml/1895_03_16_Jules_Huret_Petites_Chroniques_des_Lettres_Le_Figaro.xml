@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1895</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1895-03-16</term>
+        <term type="title">Petites Chroniques des Lettres</term>
+        <term type="author">Jules Huret</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jules Huret, « Petites Chroniques des Lettres », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 16 mars 1895, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site Retronews</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">M. Jean Richepin a entamé une œuvre de longue haleine qui sera divisée en plusieurs livres, chacun formant un roman complet L'ensemble aura pour titre général : <hi style="typo_Italique" rend="italic">Histoire d'un Aventurier Contemporain.</hi></p>
+          <p style="txt_Normal">Dans le premier volume de cette série, qui paraîtra en avril, <hi style="typo_Italique" rend="italic">Flamboche</hi>, et qui touche au monde des affaires et de la presse, sont racontées les origines, l'adolescence et l'éducation de Jean-Louis-Jacques-Robert-William de Mérindal, dit Flamboche, et la catastrophe matérielle et morale qui en fait un aventurier. </p>
+          <p style="txt_Normal">M. Richepin avait le choix !</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1896</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1896-06-24</term>
+        <term type="title">Richepin</term>
+        <term type="author">Camille de Sainte-Croix</term>
+        <term type="publisher">Paris</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Camille de Sainte-Croix, « Richepin », <hi style="typo_Italique" rend="italic">Paris</hi>, 24 juin 1896, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">C’est avec un violent plaisir que l’autre semaine, rôdant sous les arcades de la Comédie-Française et passionnément anxieux de certaine résolution de MM. les sociétaires du comité, je vis enfin sortit tout joyeux de l’épreuve, celui que je guettais ainsi : soit Jean Richepin. J’avais su qu’il lirait ce jour-là devant ce jury, un nouveau grand drame. Parmi la génération des hommes faits d’aujourd’hui, Jean Richepin est assuré ment le poète dramatique sur lequel on peut le mieux pronostiquer pour une belle gloire et par conséquent celui auquel on demande le plus, celui qu’on mesure aux plus étroites exigences et qui, chaque fois, passe sous les évaluations attentives les plus jalouses, les plus sévères. Il faut pourtant être de bien mauvaise volonté pour ne pas aimer en Jean Riche pin une merveilleuse réussite de la Nature. Ce rude homme qui, placé du premier coup au premier rang, et qui, depuis plus de vingt ans, toujours droit à sa place, n'a jamais faibli ni diminué, mérite vraiment, avec une loyale affection, beaucoup d'admiration. Sont-ils si nombreux parmi les mieux placés pour atteindre le faite du portique, ceux qui en peuvent tenter la traversée périlleuse, saufs des sollicitations vertigineuses et des tentatives d’en-bas, — en comptez-vous beaucoup de ceux-là qui, sans tourner la tête, sans baisser le regard, vont toujours, aisés et d’aplomb, aussi sereins dans cette passe du succès qu’ils turent torts pour s'y hausser. De belle prose et de beaux vers, voilà ce qu’apporte au public Jean Richepin. Prose pittoresque, solide, ingénieuse, grassement nourrie de sentiments et d’idées, la prose tranche de <hi style="typo_Italique" rend="italic">Madame André</hi> et de l'<hi style="typo_Italique" rend="italic">Aimé</hi>, celle de tant de romans bigarrés et de contes imprévus, celle, si primesautière, des <hi style="typo_Italique" rend="italic">Morts Bizarres</hi> et des <hi style="typo_Italique" rend="italic">Truandailles</hi>, et celle, si émouvante, du <hi style="typo_Italique" rend="italic">Pavé</hi>, la prose de Jean Richepin est assurément une des plus importantes, des plus riches en saveurs et en couleurs. Pour les vers, lyriques ou dramatiques, épiques ou bacchiques, ils sont d’un poète-né, mais aussi d’un poète formé selon les rites sacrés du culte de l'Esprit et du culte de la Forme. </p>
+          <p style="txt_Normal">Richepin est de son temps ; il aime les choses et les êtres d’aujourd'hui ; il ne méconnait ni leurs types, ni leurs modes ; mais c’est surtout parce qu’il a des sens et que tout cela en les frappant rebondit sur son imagination. Toutefois, si ces influences sont manifestes, elles ne sont ni absorbantes ni prépondérantes : car Richepin n’est pas que de son temps. </p>
+          <p style="txt_Normal">Il eut dès ses premières années de littérature beaucoup de faits et de traits où je me suis longtemps plu à voir revivre — toutes nuances observées entre un encyclopédiste et un poète — les façons et l’âme d’un rude ancêtre que nous aimons bien, le doute et puissant Denis Diderot. Relie figure, santé robuste, complexion ardente, généreuses facultés pour le travail et le plaisir, jeunesse de bravades et de coups de force, tout cela, chez Richepin comme chez Diderot, n’aura pas été que des espérances. </p>
+          <p style="txt_Normal">La maturité active, vaillante, féconde de l’écrivain accompli, du rimeur éprouvé s’est, depuis, épanouie tout personnellement en jets magnifiques de sève et de flamme. </p>
+          <p style="txt_Normal">A présent, ce qui frappe le plus, ce qu’on peut admirer davantage en cette mâle physionomie, c'est le crâne caractère de fierté qui la différencie et l’isole impérieusement, l'érigeant comme un beau phare orgueilleux parmi le flux des mœurs courantes. Richepin, sans hostilités mais sans camaraderies, s’affirme et se garde solitaire. Ses conceptions, comme sa vie, son style comme son allure portent ce fier et rare cachet de la solitude, bonne couveuse des indépendances innées {2} que maintient et qu’embellit le sain effort des méditations personnelles.</p>
+          <p style="txt_Normal">Ni conciliant, ni intraitable, mais peu coudoyeur et très écarté des polémiques intrigantes, voilà donc un poète dramatique bien campé pour travailler en toute aisance de ses facultés et de sa conscience, un homme comme il en faut au premier plan de la scène française pour bien maintenir notre race littéraire dans sa tradition de vastes et généreuses tendances, puis, aussi, pour la défendre contre la facilité des déchéances auxquelles on la sait si follement sujette.</p>
+          <p style="txt_Normal">Richepin, qui n’est pas plus un <hi style="typo_Italique" rend="italic">poète lauréat</hi>, selon la formule des coutumes mortes, qu’un <hi style="typo_Italique" rend="italic">prince des poètes, </hi>selon de toutes récentes innovations ; Richepin, qui possède cependant toutes les fortes vertus et toute la complexe prestance d’un <hi style="typo_Italique" rend="italic">grand premier</hi>, apparaît voué à des destinées plus nettes. Simplement, clairement, vigoureusement, il poursuit cette ascension très sûre, sans faiblesse ni trouble.</p>
+          <p style="txt_Normal">Il y eut l’an dernier dans sa carrière une brève crise, toute fortuite, qui eut laissé quelque autre las et décontenancé, mais qui lui servit plutôt à montrer tout le ressort et toute la ressource de ses dons. C’est à ce signe que l’on distingue quiconque est animé d’une juste foi en sa réelle force – signe certain des victorieux et des invulnérables.</p>
+          <p style="txt_Normal">Pour cette raison même et pour d’autres qu’on ne saurait dire qu’en une étude étendue, analysant la valeur de l’homme et de son œuvre, il importe de se réjouir pleinement du bel éclat promis au nouvel ouvrage de Jean Richepin.</p>
+          <p style="txt_Normal">La Comédie-Française qui, par sa constitution, ses traditions et tant de rares éléments, possède en principe tout ce qu’il faut pour être, quand elle se place sous le bon vent, le plus heureux théâtre du monde ne saurait qu’être félicitée d’avoir distingué en Richepin le poète contemporain sur lequel elle peut le plus sûrement et le plus brillamment compter pour l’illustrer en ces années d’incohérences et d’effarements où il fait bon naviguer avec des pilotes de sang-froid qui voient juste, loin et haut. </p>
+          <p style="txt_Normal">Camille de SAINTE-CROIX</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

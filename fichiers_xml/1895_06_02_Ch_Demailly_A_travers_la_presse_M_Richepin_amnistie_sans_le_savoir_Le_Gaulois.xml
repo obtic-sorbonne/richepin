@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1895</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1895-06-02</term>
+        <term type="title">A travers la presse – M. Richepin amnistié sans le savoir</term>
+        <term type="author">Ch. Demailly</term>
+        <term type="publisher">Le Gaulois</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Ch. Demailly, « A travers la presse – M. Richepin amnistié sans le savoir », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 2 juin 1895, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Temps</hi> élucide le cas de M. Richepin, amnistié depuis 1880, sans le savoir</p>
+          <p style="txt_Normal">A propos de l'amnistie votée par les Chambres à la suite de l'élection de M. Félix Faure à la présidence de la république, M. Clovis Hugues fit, on s'en souvient, une démarche auprès du chef de l’État, afin d'obtenir que certaines catégories de condamnés pour outrage aux bonnes mœurs, notamment l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, M. Jean Richepin, fussent admises au bénéfice de cette amnistie.</p>
+          <p style="txt_Normal">M. Félix Faure tint la parole qu'il avait donnée de faire tout spécialement examiner le cas de M. Richepin par le ministre de la. justice, et, hier, dans les couloirs de la Chambre, M. Trarieux annonçait à. M. Clovis Hugues que M. Jean Richepin était amnistié depuis.1880.</p>
+          <p style="txt_Normal">En effet, un arrêt de la chambre civile de la Cour de cassation du 5 juin 1883 a décidé que le « condamné pour outrage à la morale publique et aux bonnes mœurs par paroles proférées publiquement, en vertu des articles 1<hi style="typo_Exposant" rend="sup">er</hi> et 8 de la loi du 17 mai 1819, sur la presse, a été compris dans la loi du<hi style="typo_Italique" rend="italic"> Il</hi>juillet 1880 qui a prononcé l'amnistie pour tous les délits de presse, et qu'en conséquence ce condamne a repris la jouissance de ses droits électoraux et doit être inscrit sur la liste électorale ». </p>
+          <p style="txt_Normal">Mais ce qui a créé une confusion, d'ailleurs fort naturelle, c'est que la même chambre civile, le 18 avril 1888, a décidé que la disposition de l'article 15, paragraphe 6 du décret du 3 février 1853, en vertu de laquelle les individus condamnés pour outrages aux bonnes mœurs ne doivent pas être inscrits sur les listes électorales, n'a été abrogée par aucune loi postérieure.</p>
+          <p style="txt_Normal">D'autre part, un arrêt delà chambre criminelle du 21 juin 1884 : portait que l'outrage aux bonnes mœurs « a été rejeté hors de la loi qui régit la presse et constitue un délit spécial prévu par la loi spéciale du 2 août 1883 ».</p>
+          <p style="txt_Normal">M.Richepin avait été poursuivi antérieurement à la loi de 1881 sur la presse et à la loi de 1882. L'arrêt de la chambre civile du 5 juin 1883, visant l'amnistie, lui est donc applicable.</p>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Matin</hi> ajoute:</p>
+          <p style="txt_Normal">Et M. Richepin ne s'en doutait pas !</p>
+          <p style="txt_Normal">Pourtant on assure que le poète ne se considérera. comme réellement amnistie que le jour où il pourra. publier sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> dans son intégralité première. A cet égard, on peut soutenir, au point de vue juridique, que ce n'est pas l'œuvre qui a été condamnée, mais sa publication seule. Rien ne semble donc empêcher M. Richepin de publier de nouveau sa chanson intégrale.</p>
+          <p style="txt_Normal">Toute la question est de savoir si le parquet jugerait devoir sévir comme jadis, et, de plus, en admettant une poursuite, si les juges d'aujourd'hui condamneraient comme leurs prédécesseurs.</p>
+          <p style="txt_Normal"/>
+          <p style="txt_Normal"/>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

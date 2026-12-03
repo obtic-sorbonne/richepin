@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1896_9</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">02/07/1896</term>
+          <term type="title">Une matinée chez Jean Richepin</term>
+          <term type="author">Albert Dayrolles</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Lanterne</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Albert Dayrolles, « Une matinée chez Jean Richepin », <hi style="typo_Italique" rend="italic">La Lanterne</hi>, 2 juillet 1896, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews</p>
+          <p style="txt_Normal">J'allai ces jours derniers chez Richepin le féliciter du chaleureux accueil obtenu par la lecture de son nouveau drame à la Comédie-Française. Je le trouvai un livre à la main, devant sa fenêtre ouverte, dans son pittoresque cabinet de travail. La lumière entrait à flots et se jouait sur les rayons de la bibliothèque contenant des reliures de nuance variée, d'un goût très curieux.</p>
+          <p style="txt_Normal">C'était le matin, et du jardin sur lequel donne le cabinet de travail, s'élevaient des senteurs embaumées unies au joyeux caquetage des oiseaux. L'impression était délicieuse.</p>
+          <p style="txt_Normal">– Vous êtes merveilleusement ici pour travailler, lui dis-je.</p>
+          <p style="txt_Normal">– Croyez bien aussi que je ne m'en fais pas faute. J'ai, outre ma besogne régulière de journaliste, un grand nombre d'ouvrages en tram : des recueils de poésies à terminer des contes, des nouvelles à réunir, des études en préparation, des pièces de théâtre, etc.</p>
+          <p style="txt_Normal">– A quel genre d'œuvres vous adonnez-vous avec le plus de plaisir ?</p>
+          <p style="txt_Normal">– Aux œuvres dramatiques. J'ai plusieurs pièces toutes prêtes et quantité de sujets à l'état d'ébauche.</p>
+          <p style="txt_Normal">Et Richepin, m'entraînant dans un coin de son cabinet de travail, me fit voir nombre de manuscrits dont les titres éminemment suggestifs éveillèrent ma curiosité.</p>
+          <p style="txt_Normal">Je me mis à parcourir rapidement ces pages toutes étincelantes de beaux vers et ne pus m'empêcher de songer aux plaintes incessantes des directeurs de théâtres sur la pénurie d'ouvrages !</p>
+          <p style="txt_Normal">Que ceux qui sont embarrassés aillent voir Richepin. Leur indécision changera de nature, et ils n'auront plus que le seul embarras du choix !</p>
+          <p style="txt_Normal">Avis aux nouveaux directeurs de l'Odéon et à M. Baduel que le départ de Coquelin peut laisser perplexe pour sa prochaine saison. Qu'ils nous rendent le drame en vers et se rappellent que deux des plus grands succès de ces dernières années ont été <hi style="typo_Italique" rend="italic">Par le glaive</hi> ! à la Comédie-Française et <hi style="typo_Italique" rend="italic">Pour la Couronne</hi> à l'Odéon !</p>
+          <p style="txt_Normal">Comme je demandais à Richepin de m'autoriser à prendre copie de quelque fragment des œuvres que je feuilletais.</p>
+          <p style="txt_Normal">— « Laissez, laissez donc, fit-il, c'est assez s'occuper de moi. Causons d'autre chose, et parlons, tenez, si vous le voulez bien, de ce beau <hi style="typo_Italique" rend="italic">Songe</hi> de Pierre Patrix que j'étais en train de relire quand vous êtes arrivé. Quel noble et fier langage et quelle surprenante façon de penser chez un homme « de qualité » du dix-septième siècle, comme il le rappelle au reste lui-même dans sa pièce de vers. »</p>
+          <p style="txt_Normal">Et Richepin, reprenant le volume qu'il avait quitté, se mit à déclamer de sa voix mâle et sonore ce superbe dizain, qu'écrivit Patrix vers sa quatre-vingtième année :</p>
+          <quote rend="quotation" style="txt_Citation">Je rêvais cette nuit que, de mal consumé, </quote>
+          <quote rend="quotation" style="txt_Citation">Côte à côte d'un pauvre on m'avait inhumé </quote>
+          <quote rend="quotation" style="txt_Citation">Et que, n'en pouvant pas souffrir le voisinage, </quote>
+          <quote rend="quotation" style="txt_Citation">En Mort de qualité, je lui tins ce langage </quote>
+          <quote rend="quotation" style="txt_Citation">— « Retire-toi, coquin ; va pourrir loin d'Ici ; </quote>
+          <quote rend="quotation" style="txt_Citation">Il ne t'appartient pas de m'approcher ainsi. »</quote>
+          <quote rend="quotation" style="txt_Citation">— Coquin ? me répond-il, d'une arrogance extrême, </quote>
+          <quote rend="quotation" style="txt_Citation">Va chercher tes coquins ailleurs, coquin toi-même !</quote>
+          <quote rend="quotation" style="txt_Citation">Ici, tous sont égaux ; je ne te dois plus rien</quote>
+          <quote rend="quotation" style="txt_Citation">Je suis sur mon fumier, comme toi sur le tien. »</quote>
+          <p style="txt_Normal">Cette poésie d'allure si fière et à la fois si curieuse d'inspiration et d'expression, prenait en passant par la bouche de l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> une merveilleuse intensité d'accent. Ah ! il n'y a décidément rien de tel que les poètes pour mettre en valeur et faire saillir les qualités d'une belle pièce de vers ! Jamais un acteur, si doué et si expérimenté qu'il soit, ne parviendra à procurer les mêmes sensations !</p>
+          <p style="txt_Normal">D'autres poètes du dix-septième siècle aussi peu répandus que Pierre Patrix furent ainsi largement mis à contribution en cette agréable matinée.</p>
+          <p style="txt_Normal">En quittant Richepin, je réfléchissais aux lacunes et aux tendances étroites de notre éducation universitaire dont Fin fluence est parfois si obstinée et si prolongée !</p>
+          <p style="txt_Normal">Bien des opinions nous sont imposées par la routine scolaire. La plupart des professeurs se bornent, en effet, dans les lycées et collèges, à transmettre à leurs élèves les notions telles qu'elles leur furent inculquées sans en vérifier la valeur, et cela, pourrait-on dire, dans l'intérêt même de l'élève qui échouerait indubitablement ses examens, s'il s'avisait de hasarder quelque idée dépourvue de l'estampille officielle.</p>
+          <p style="txt_Normal">Les jurys d'examen ne sont-ils pas composés des vétérans du professorat qu'il importe de ne pas troubler dans la quiétude de leurs habitudes intellectuelles ? Ainsi donc de générations en générations, on s'en va repétant les mêmes formules sans trop se soucier des progrès réalisés avec le temps.</p>
+          <p style="txt_Normal">C'est ainsi, par exemple, qu'il est admis que notre littérature a pour seul représentant autorisé, au XVIIe siècle, une demi-douzaine d'écrivains sur lesquels chacun doit se modeler.</p>
+          <p style="txt_Normal">Malgré les tours surannés qu'ils emploient et à rencontre de l'évolution de la langue, ce sont eux dont doivent exclusivement s'inspirer les élèves. Et cependant si un jeune homme s'avisait de se conformer avec une rigoureuse exactitude à la langue poétique de Corneille, Racine, Boileau ou Molière, il risquerait fort de n'être pas lu ou prêterait à la raillerie, si d'aventure on le lisait.</p>
+          <p style="txt_Normal">Mais ce n'est pas là le seul tort de ce choix exclusif d'auteurs. Un des autres nombreux inconvénients est de fausser dans l'esprit de l'élève, l'idée qu'il doit se faire du dix-septième siècle.</p>
+          <p style="txt_Normal">Cette époque, exaltée au détriment de toutes les autres, apparaît comme figée dans une manière raide, compassée, majestueuse, essentiellement pourvue de' sereines qualités constituant l'esprit classique. Or, à qui veut y pénétrer en faisant abstraction des préjugés scolaires, hier des surprises sont réservées.</p>
+          <p style="txt_Normal">Des individualités aussi hardies, aussi libres que celles dont foisonnent les deux siècles suivants s'y rencontrent ! Des tendances littéraires, analogues aux nôtres s'y discernent !</p>
+          <p style="txt_Normal">En ce qui concerne seulement le domaine de la poésie, un jeune littérateur de talent, M. Paul Olivier, va faire paraître prochainement un volume ayant pour titre <hi style="typo_Italique" rend="italic">Cent Poètes</hi>, où il donnera des extraits de quantité d'écrivains de cette époque, peu connus ou considérés comme dénués dl goût et plus ou moins ridiculisés par Boileau. Plusieurs de ceux dont je parlais avec Richepin, au cours de notre entretien, figureront dans ce recueil.</p>
+          <p style="txt_Normal">Ne serait-il pas à souhaiter que les programmes scolaires si largement hospitaliers à Boileau, — regardé comme l'arbitre du bon goût — fussent un peu plus ouvert aux écrivains de talent victimes de soi, dédain ou de ses railleries ?</p>
+          <p style="txt_Normal">La jeunesse studieuse de nos écoles gagnerait tant au point de vue de la finesse d'appréciation littéraire qu'au point de vue de la largeur des idées.</p>
+          <p style="txt_Normal">Albert Dayrolles.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

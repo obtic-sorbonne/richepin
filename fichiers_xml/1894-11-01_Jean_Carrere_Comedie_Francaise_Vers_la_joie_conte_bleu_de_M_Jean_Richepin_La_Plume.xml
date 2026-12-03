@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1894</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1894-11-01</term>
+          <term type="title">Comédie-Française. – Vers la joie, conte bleu de M. Jean Richepin</term>
+          <term type="author">Jean Carrère</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Plume</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Carrère, « Comédie-Française. – Vers la joie, conte bleu de M. Jean Richepin »<hi style="typo_Italique" rend="italic"> La Plume</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> novembre 1894, p. 460-461.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Comme la nuit était étoilée et que l’air était frais et doux mon ami Jacques Lancedor et moi, nous déambulâmes au sortir du théâtre et nous nous primes à deviser sur le propos de la Pièce que nous venions d’entendre.</p>
+          <p style="txt_Normal">Je m’essayai vaguement à l’ironie : </p>
+          <p style="txt_Normal">— « Celui qui voudra, dis-je, dans l’avenir, écrire l’histoire du goût littéraire durant ce dernier quart de siècle, n’aura qu'à consulter les ouvrages de M. Jean Richepin. L'auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et du <hi style="typo_Italique" rend="italic">Flibustier</hi>, des <hi style="typo_Italique" rend="italic">Blasphèmes </hi>et des <hi style="typo_Italique" rend="italic">Caresses </hi>est en effet l’instrument le plus précis par quoi nous connaissons les changements de l’atmosphère intellectuelle. Et Dieu sait s’il y a eu des bouleversements atmosphériques depuis vingt ans ! Ainsi nous fut marqué le petit vent moderniste et argotique avec les <hi style="typo_Italique" rend="italic">Gueux</hi>, la pluie naturaliste avec la <hi style="typo_Italique" rend="italic">Glu</hi>, la bise psychologique avec <hi style="typo_Italique" rend="italic">Madame André</hi>, le calme idyllique, cher aux lectrices de Loti, avec le <hi style="typo_Italique" rend="italic">Flibustier </hi>et la <hi style="typo_Italique" rend="italic">Mer</hi>, l’orage matérialiste avec les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, et tout récemment, la neige symbolico-mystique avec <hi style="typo_Italique" rend="italic">Mes Paradis</hi>, Voici maintenant que nous est annoncé le beau fixe de la lumière renaissante, puisque a paru <hi style="typo_Italique" rend="italic">Vers la joie</hi>.</p>
+          <p style="txt_Normal">« Pour ma part, j’ai trop souvent appelé et prédit ce retour du soleil et de l’allégresse pour ne pas me grandement réjouir de voir mes pronostics officiellement confirmés par notre baromètre national ! »</p>
+          <p style="txt_Normal">Mon excellent ami Lancedor me regarda avec quelque dédain, et, haussant ses robustes épaules, me dit :</p>
+          <p style="txt_Normal">— Attention, mon cher, vous « parisianisez » ! il est amusant de faire des mots, passé minuit, sur l’avenue de l’Opéra où ne vont plus que des sergents de ville, mais gardez vous d’écrire pareilles balivernes.</p>
+          <p style="txt_Normal">— Alors vous croyez à la sincérité de M. Richepin ? </p>
+          <p style="txt_Normal">— Absolument, mon cher ami. Je considère l’auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> comme un des plus sincères parmi les écrivains de ce temps Mais il lui est impossible d’écrire une œuvre personnelle et viable. Il ne peut être qu'un préteur et jamais un créateur A chaque tentative nouvelle, très franchement il croit trouver sa voie, et, chaque fois il apparaît qu’il marche dans sa voie d’autrui. Nul plus que lui n’a l'intention d'avoir un jardin qui lui soit propre, et il ne peut que glaner dans les champs du voisin.</p>
+          <p style="txt_Normal">« Voilà pourquoi <hi style="typo_Italique" rend="italic">Vers la Joie</hi>, maintenant, comme hier <hi style="typo_Italique" rend="italic">Par le Glaive</hi>, comme jadis <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> est une œuvre incomplète, bâtarde et stérile, et, malgré tout l'effort, malgré même tout le talent de poète, ne dépasse pas les portes du théâtre et n’agite rien hormis les nerfs des spectateurs.</p>
+          <p style="txt_Normal">— Fort bien ; mais comment conciliez vous ces deux mots : un poète sincère et un rhéteur ?</p>
+          <p style="txt_Normal">— Mon cher ami, vous êtes sans doute un démocrate épris de la doctrine des droits de l'homme et croyant {461} avec tous les jobards de ce siècle que l'on surgit tout à coup poète, et que chaque voyou du pavé parisien peut devenir un inventeur de mondes de par les éternels principes. Tous égaux devant la <hi style="typo_Italique" rend="italic">Loa</hi> ! par conséquent tous égaux devant les dons du génie ! Je vous étonnerai donc bien en vous disant qu’à mon avis il faut plus de mille ans pour faire un <hi style="typo_Italique" rend="italic">Poète</hi>.</p>
+          <p style="txt_Normal">« Tout puissant créateur n'est que l'étalon d'une antique race, longtemps chevillée dans le sol, et qui, de génération en génération, s'est imprégnée des splendeurs de la civilisation et de la nature, et a versé, dans les sens et dans l’âme de l'enfant suprême, en éblouissantes images, le séculaire dépôt de tous les rêves, de tous les désirs et de tous les espoirs accumulés.</p>
+          <p style="txt_Normal">« Tant vaut la race, tant vaut le poète. Et ceux-là qui portent dans leur sang mille et mille ans de vie harmonieuse seront naturellement supérieurs à ceux dont les aïeux étaient des barbares.</p>
+          <p style="txt_Normal">« Je suis d’autant plus à l'aise pour émettre ces idées à propos de M. Richepin, que lui-même, très-crânement il ailleurs, a revendiqué sa filiation, et s’est posé en touranien à la face des Aryens qu’il hait.</p>
+          <p style="txt_Normal">« Or c'est justement parce qu’il est le descendant de cette race errante qu'il rôdera toujours, sans y pouvoir pénétrer, devant les temples de Minerve.</p>
+          <p style="txt_Normal">« D’où les sortirait-il, les rêves féconds que portaient en leur cerveau les Sophocle, les Virgile, les Racine ? Dans quelles réminiscences ancestrales trouverait-il ces hauts-reliefs, ces portiques et ces colonnes dont il fleurirait la ville choisie ?</p>
+          <p style="txt_Normal">« Une seule fois il a été vraiment grand poète : c'est lorsque dans ses <hi style="typo_Italique" rend="italic">marches touraniennes</hi> il a hurlé sa passion de maudit crachant à la face des fils de la terre.</p>
+          <p style="txt_Normal">Ah ! que n’est-il demeuré le rude chanteur de son orageuse famille ?</p>
+          <p style="txt_Normal">« Il a voulu prendre part aux fêtes des Aryas, et voilà qu’il n'y peut jouer que le rôle d'amuseur.</p>
+          <p style="txt_Normal">« Comme les zingaris, ses frères, il soulève des poids, gonfle les biceps, et clame des boniments devant les laboureurs qui reviennent de l'œuvre.</p>
+          <p style="txt_Normal">« Alors qu’il veut édifier à son tour, il advient qu'il est condamné à vivre au seuil des maisons bâties par les autres, et, ce sincère poète, est, de par sa race, réduit au métier de rhéteur.</p>
+          <p style="txt_Normal">« Plaise au public, qu’il réjouit un moment, de lui jeter les gros sous et les médailles. Nous autres, qui voyons plus loin, nous avons le devoir de rappeler à M. Richepin son origine, et d’expliquer pourquoi il est l'éternel voyageur à la poursuite des idées.</p>
+          <p style="txt_Normal">« Et de même que les cites laborieuses et fécondes où l’humanité s'épanouit sous la splendeur d’harmonieux portiques, laissent grouiller, le long des remparts, ces tribus pillardes et stériles, qui traînent, sur les routes, la malédiction de la terre — de même on voudra bien permettre à des poètes de souche pure, n'empruntant qu'aux traditions vingt fois séculaires de leur race les images dont ils décorent leurs rêves d’avenir, de regarder, non sans quelque tristesse, passer, hors des vergers aux pommes d'or que fertilisa la beauté créatrice, ce poète de grands chemins. »</p>
+          <p style="txt_Normal">Ainsi parla mon ami Jacques Lancedor, et, comme les étoles commençaient à pâlir, il ne me laissa pas le temps de lui répondre.</p>
+          <p style="txt_Normal">JEAN CARRÈRE</p>
+          <p style="txt_Normal"/>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

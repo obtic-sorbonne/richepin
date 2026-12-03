@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1895</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1895-03-03</term>
+        <term type="title">La Semaine artistique (Lettres et Beaux-Arts)</term>
+        <term type="author">Pierre Sandoz</term>
+        <term type="publisher">Le Monde Artiste</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pierre Sandoz, « La Semaine artistique (Lettres et Beaux-Arts) », <hi style="typo_Italique" rend="italic">Le Monde Artiste</hi>, 3 mars 1895, p. 117.</head>
+          <p style="txt_Normal">A l'heure où le cabinet Ribot usait de clémence envers des libertaires politiques de toutes nuances, Jean Richepin demeurait privé de ses droits civils pour avoir écrit, jadis, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, son véritable chef-d'œuvre. Nous déclarons, avec Clovis Hugues et tant d'autres, « qu'il ne faut pas qu'un tel homme soit sous le coup d'une telle injustice ».</p>
+          <p style="txt_Normal">Une mesure de bienveillance sera prise, paraît-il, à l'égard d'un des plus grands écrivains modernes, si le condamné d'il y a vingt ans, veut bien commencer par demander humblement sa grâce !</p>
+          <p style="txt_Normal">Quelle sottise et quelle triste ironie ! On n'est pas plus bête et plus méchant, car si le merveilleux poète, le seul qui sut se montrer vraiment personnel depuis Baudelaire, pouvait s'abaisser à mendier une grâce, c'est qu'il se reconnaîtrait avoir été coupable. Or, par sa carrière déjà si remplie, Jean Richepin a prouvé qu'il ne fut jamais un bas calculateur, non plus qu'un esprit amoureux de trivialités. Il ne s'agit donc pas d'un pardon, mais d'un acte de justice, et je veux croire qu'avant longtemps la généreuse initiative de Clovis Hugues sera sanctionnée par un décret.</p>
+          <p style="txt_Normal">Mais le plus curieux, en cette affaire, c'est que les journalistes qui provoquèrent l'ire des juges en aboyant aux chausses du poète, ceux-là même qui le poussèrent par les épaules sur les bancs de la correctionnelle, ont aujourd'hui des tendresses aussi profondes que tardives pour leur ancienne victime. Car, il n'y a pas à le nier : c'est la presse qui fit condamner Jean Richepin, la presse hypocrite et prétentieuse, abominablement servile et lâche aussi, trop souvent.</p>
+          <p style="txt_Normal">Parmi tous les hommes interviewés sur le nouveau cas d'amnistie, il n'en est qu'un seul, M. Brunetière, qui persiste à n'avoir « aucune opinion, sur n'importe quelle matière, vis-à-vis des journalistes ». Ce bilieux gaffeur pétri de suffisance, a classé sans nul doute au nombre des poètes méprisables, l'auteur des Blasphèmes. Vous m'en voyez ravi. Richepin réhabilité, redevenu citoyen de Lutèce, et n'ayant pour tout ennemi que M. Brunetière, ce sera drôle !</p>
+          <p style="txt_Normal">Pour en revenir aux critiques des grands quotidiens qui continuent, en bien des cas, à mener l'opinion publique, il me plaît, pour démontrer qu'ils causèrent un préjudice considérable à Jean Richepin, de narrer un souvenir.</p>
+          <p style="txt_Normal">C'était au moment de la publication de La Mer. J'habitais Genève et j'avais été le premier à répondre à un sot article du <hi style="typo_Italique" rend="italic">Journal des Débats</hi> visant cet ouvrage superbe, quand le hasard me fit rencontrer avec quelques-uns des plus acharnés puristes genevois. Au cours d'un entretien littéraire, je lus mon article paru la veille dans la <hi style="typo_Italique" rend="italic">Revue Moderne</hi>. On me conspua. Quoi ? j'osais défendre un cynique, un corrupteur d'âmes, un ignoble dépravé ? Oui, dépravé ! Comment pouvais-je prétendre le contraire, puisque « les gens les plus sensés de Paris l'avaient fait condamner pour de sales actions ! »</p>
+          <p style="txt_Normal">Je n'insistai pas, c'eût été inutile. Mais j'organisai plusieurs réunions et, après avoir fait appel aux jeunes, je fis connaître publiquement les pages les plus belles des <hi style="typo_Italique" rend="italic">Caresses,</hi> de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> et de la <hi style="typo_Italique" rend="italic">Mer</hi>.</p>
+          <p style="txt_Normal">Quinze jours plus tard, les œuvres de Jean Richepin se vendaient couramment à Genève et les poètes du cru se lançaient dans l'imitation.</p>
+          <p style="txt_Normal">Cette veulerie de jugement personnel que j'ai constatée à l'étranger, d'autres l'ont pu voir ici, dans les milieux où l'hypocrisie tient lieu de morale. Il est grand temps que le critique de métier se mette à respecter l'indépendance intellectuelle. Richepin, de cerveau puissant et d'âme haute, en homme supérieur qu'il est, n'a pas trop souffert de la haine aveugle et, grâce à sa prodigieuse énergie, il a su engranger ses vouloirs et les imposer dans la poésie pure, sur le théâtre, dans le roman, au grand public qui n'admet point qu'on régente ses sensations. Mais d'avoir été vilipendés par des médiocres d'autant plus audacieux qu'ils ploient l'échine en face des puissants de la dernière heure, combien de libres esprits se sont éteints, déroutés par l'injustice et combien sont tombés torturés par le doute affreux qu'on leur avait glissé dans l'âme !</p>
+          <p style="txt_Normal">PIERRE SANDOZ.</p>
+          <p style="txt_Normal"/>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

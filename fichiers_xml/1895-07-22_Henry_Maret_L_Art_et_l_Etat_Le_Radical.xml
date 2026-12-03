@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1895_13</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">22/07/1895</term>
+          <term type="title">L’Art et l’Etat</term>
+          <term type="author">Henry Maret</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Radical</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henry Maret, « L’Art et l’Etat », <hi style="typo_Italique" rend="italic">Le Radical</hi>, 22 juillet 1895, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews</p>
+          <p style="txt_Normal">S'il est vrai que Richepin ait envoyé promener ceux qui lui offraient la croix, et ait répondu qu'il préférait que les imbéciles qui ont condamné son livre, et qui, eux, sont probablement décorés, permissent d'y rétablir les passages supprimés, je l'en félicite de tout mon cœur.</p>
+          <p style="txt_Normal">D'abord parce qu'il a absolument raison de ne pas reconnaître l'autorité de ces professeurs de vertu, qui s'imaginent avoir reçu la mission de protéger une morale, dont ils se moquent pas mal dans le privé, et ensuite parce qu'il donne à ses confrères une leçon de dignité personnelle.</p>
+          <p style="txt_Normal">Je n'ai jamais compris, pour ma part, qu'un homme de lettres de quelque valeur attachât une importance quelconque à un petit bout d'étoffe, qui n'ajoute rien ni à son mérite ni à sa considération. Je m'explique parfaitement qu'un notaire de province, qui traduit Horace, ou qu'un de ces publicistes bizarres, qui n'ont jamais rien publié, et dont personne n'a jamais entendu parler, soit très fier d'être distingué par un ministre, qui d'ailleurs ne l'a jamais lu, et se promène dans sa ville natale, en se proclamant poète de par la grâce d'un chef de bureau. Mais qu'est-ce que cela peut bien faire aux hommes de talent, et je me demande quel intérêt peuvent avoir des Dumas, des Sardou, et tant d'autres, à devenir les égaux de Potin et d'un petit employé au cabinet ?</p>
+          <p style="txt_Normal">Pensez-vous que la gloire d Homère fût beaucoup plus considérable si nous apprenions aujourd'hui qu'un magistrat de Smyrne ou de Phocée, tombé depuis longtemps dans l'oubli, lui avait-fait cadeau d'un morceau de drap pour le récompenser ? Je ne vois pas bien le Dante rencontrant Virgile aux enfers, et s'informant de son grade dans je ne sais quelle bureaucratie du temps. « Comment, monsieur, vous n'en aviez point ? .Vous ne valez donc pas Priscus, ou Aurélius, qui en avaient. »</p>
+          <p style="txt_Normal">Ces croix de chevalier, d'officier, de commandeur, constituent chez nous la hiérarchie la plus étrange. C'est presque la réalisation de l'idée napoléonienne, le rêve de transformer les écrivains en fonctionnaires. Un tel serait chef, un autre sous-chef ; Victor Hugo n'aurait peut-être été que commis principal. Il faudrait laisser ces amusettes aux enfants. Les hommes qui se mêlent d'être supérieurs aux autres, soit dans les lettres, soit dans les arts, soit dans la politique, s'ils sont vraiment supérieurs, sont supérieurs à tout cela. Les académies sont déjà une bêtise, à plus forte raison les décorations.</p>
+          <p style="txt_Normal">Un homme n'est rien, il est tout. Mais dès qu'il se mêle d'être quelque chose, il entre dans le rang et doit accepter les supériorités comme les infériorités.</p>
+          <p style="txt_Normal">Quand Mendès est chevalier, le voilà moindre que Tartempion, qui est officier. Est-ce qu'il peut y avoir un classement des talents ? Seule, la postérité peut le faire, et encore !</p>
+          <p style="txt_Normal">Si je cite Mendès, c'est parce que je sais pertinemment que Mendès n'y tenait pas du tout. S'il y avait tenu, il y a beau temps que ce serait fait. Mais il en est qui y tiennent, qui recherchent, qui quémandent, qui postulent ; et c'est pour ceux-là que j'écris, car ce sont ceux-là qui m'étonnent. </p>
+          <p style="txt_Normal">Ceci dit, je ne demande pas mieux que de féliciter, non les nouveaux promus, car je ne félicite jamais personne pour ces vétilles, mais M. Poincaré, dont les choix sont intelligents. Ce jeune ministre sait non-seulement bien écrire et compter, comme il appartient, mais c'est un homme de goût ; et, s'il avait un meilleur directeur des beaux-arts, ou qu'il pût s'occuper en personne de cette branche de son administration, il y ferait, je crois, d'assez bonne besogne. Un Mécène n'est certainement pas à dédaigner ; seulement, nous sommes arrivés à une époque où les arts n'ont guère besoin de</p>
+          <p style="txt_Normal">Mécène. Ils n'ont qu'une chose à demander à l’Etat, la liberté.</p>
+          <p style="txt_Normal">C'est pourquoi j'estime que Richepin a tenu le fier langage qu'il faut tenir, quand il a dit :</p>
+          <p style="txt_Normal">« Vos distinctions honorifiques me touchent peu. Je ne réclame qu'une chose du gouvernement, c'est qu'il me laisse exprimer ma pensée comme je l'entends, et à mes risques et périls. Si j'ai mal fait, le public saura me le dire, et je ne reconnais pas d'autre juge. »</p>
+          <p style="txt_Normal">Il n'en est pas d'autre, en effet, pour quiconque a l'honneur de tenir une plume. C'est au livre qu'on regarde l'écrivain, et non à la boutonnière.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
