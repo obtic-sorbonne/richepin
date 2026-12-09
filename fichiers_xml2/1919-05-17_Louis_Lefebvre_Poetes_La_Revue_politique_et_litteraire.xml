@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1919_10</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">17/05/1919</term>
+          <term type="title">Poètes</term>
+          <term type="author">Louis Lefebvre</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Revue politique et littéraire</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Louis Lefebvre, « Poètes », <hi style="typo_Italique" rend="italic">La Revue politique et littéraire</hi>, 17 mai 1919, p. 308.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">L'harmonie dont je parle, entendons bien qu’elle elle n’est point toute dans la musique des mots : il faut pour devenir poésie, qu’elle donne un son plus large et plus profond. Autrement, le premier virtuose venu serait un poète. Et cela n’est pas.</p>
+          <p style="txt_Normal">Peu d’hommes à l’heure actuelle, possèdent les ressources de leur art aussi complètement que M. Jean Richepin. La carrière de cet écrivain est, d’ailleurs, à signaler aux regards des débutants, pour qu’ils en retiennent tel enseignements qu’exigera, à celle heure initiale où l’on choisit une voie, le choix qu’ils auront fait.</p>
+          <p style="txt_Normal">Oui ne se rappelle les bruyants débuts du normalien en rupture d’Ecole, touranien par adoption, la Violence habile de ses Blasphèmes et leur rapide succès, né de cette violence même ? Je ne dirai point que ces vers sont dans toutes les mémoires ; sauf peut-être quelque hémistiche trop typique qu’il me serait difficile de transcrire ici. Mais on sait le bruit qu’ils ont fait. Et je vis dans la constante crainte que l’une des jeunes et charmantes auditrices habituelles de M. Jean Richepin rencontrant, par hasard, ce volume célèbre de son maître, ne l’ouvre pour prolonger, par un louable zèle, la leçon de l’après-midi. Personne n’ignore, en effet, le rôle actif où se dévoue, maintenant, l’auteur des Blasphèmes, et qu’entre tant de tâches, il a élu la plus gracieuse, qui est d’enseigner les jeunes filles.</p>
+          <p style="txt_Normal">Entre tant de tâches ! Car l’activité littéraire de M. Jean Richepin fut grande et variée.</p>
+          <p style="txt_Normal">Les œuvres sont nombreuses et diverses, qui jalonnent la route depuis le départ de la rue d’Ulm, et cette brève apparition sur les planches, aux côtés d’une illustre tragédienne, jusqu’à l’Académie. La Chanson des gueux, Les Caresses, La Mer, y montrent un habile et curieux mélange de lyrisme, de réalisme et de farouche indépendance. M. Richepin joue là, avec une inlassable vigueur, d’un instrument de cuivre d’où il tire parfois des sons éclatants. Et, encore que cet instrument ne m’émeuve pas, les hommes autour de lui s’arrêtent volontiers. Mme André n’est point un roman négligeable. Le Flibustier, Par le glaive, Le Chemineau ont obtenu, au théâtre, de durables succès, et ce sont des pièces for bien faites. On ne doit dénier à M. Jean Richepin ni une incontestable abondance, ni une réelle habileté. Voilà, oui, voilà un excellent ouvrier, apte à des besognes multiples, — et travailleur.</p>
+          <p style="txt_Normal">Son récent volume, Poèmes durant la Guerre, en donne une preuve nouvelle : ce sont, plutôt que des poèmes, des discours et des à-propos rimés — fort congrûment — chaque fois, depuis 1914, que l’occasion permettait ce travail ou qu’on le demandait même à M. Jean Richepin.</p>
+          <p style="txt_Normal">On comprend en lisant le recueil, toute l'importance de la place que son auteur occupe aujourd’hui dans la Société. </p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

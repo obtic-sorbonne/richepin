@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1923_11</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">24/07/1923</term>
+        <term type="title">Quelques poètes</term>
+        <term type="author">Henri de Régnier</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Figaro</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Henri de Régnier, « Quelques poètes », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 24 juillet 1923, p. 3.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">C'est avec un vif embarras et une réelle confusion que j'entreprends cette chronique, car je me trouve en présence d'environ cent, vingt-sept volumes ou plaquettes de vers. Us sont là, devant moi, formant un respectable amas et je prends à les considérer un profond sentiment de mon impuissance. Chacun de ces volumes, chacune de ces plaquettes m'inspirent de la sympathie. Certains, par la singularité de leurs formats et de leurs titres ajoutent à cette sympathie de la curiosité ; d'autres sollicitent mon intérêt, quelques-uns s'imposent à mon admiration. Tous méritent mon attention puisqu'ils représentent tous un effort désintéressé. C'est pourquoi cette sorte de respect que je ressens toujours à l'aspect d'un volume de vers m'en fait souvent différer la lecture. Pour lire dès vers et les goûter comme il faudrait, on aurait besoin de circonstances un peu particulières. On voudrait autour de soi de la paix et du silence. On souhaiterait du loisir et que la vie en suspens vous laissât momentanément en dehors de ses obligations et à l'abri de ses rumeurs. C'est alors que la voix des poètes devrait s'élever pour que l'on en écoutât bien le timbre et, l'harmonie, pour que l'on en appréciât tout le pathétique, toute la pureté. </p>
+  <p style="txt_Normal">Je ne puis, certes, que trouver fort louable ce sentiment de respect attentif envers les poètes, car je l'éprouve, mais, l'éprouvant, j'en connais les inconvénients. A force de différer, pour la cause que je viens, de dire, des lectures auxquelles on désirerait des conditions un peu spéciales et d'attendre le moment propice on finit par les laisser s'accumuler et par se trouver dans l'impossibilité d'y faire face. Malgré un sincère désir de rendre à la poésie, ou ses poètes, l'hommage qu'on lui doit on est forcé de restreindre cet hommage. Or, c'est, justement, ce qui m'arrive aujourd'hui. Pendant de longs mois j'ai attendu ce loisir qui m'eût permis la lecture raisonnée et complète de ces volumes de vers parmi lesquels je n'en ai pu choisir que quelques-uns pour leur donner place en ce feuilleton qui, autrement, fût devenu une simple nomenclature et un simple dénombrement. </p>
+  <p style="txt_Normal">Et cependant, malgré la restriction que je m'impose et la concision où je m'oblige, il m'est, infiniment agréable de rencontrer tout, d'abord le verveux, pittoresque et éloquent recueil que vient de publier M. Jean Richepin. M. Richepin qui, l'an dernier, nous donnait les <hi style="typo_Italique" rend="italic">Glas</hi>, nous offre cette année les <hi style="typo_Italique" rend="italic">Interludes</hi>, témoignant ainsi de son amour toujours fécond pour la muse et de son culte toujours fervent de la poésie. Si M. Jean Richepin s'est fait parfois le romancier de haute couleur et, le conteur que l'on sait, s'il a sacrifié avec éclat à l'art dramatique, il n'en a pas moins continué avec une énergique constance son œuvre lyrique. C'est donc à elle que nous ramènent les <hi style="typo_Italique" rend="italic">Interludes</hi> et c'est le poète admiré de <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi>, des <hi style="typo_Italique" rend="italic">Caresses</hi>, de <hi style="typo_Italique" rend="italic">la Mer</hi> que nous retrouvons en ces poèmes tour à tour familiers, amusants, superbes, fantaisistes, éloquents, écrits dans une langue drue et saine, aux images toujours expressives et qui attestent un impeccable métier. Dans ces poèmes des <hi style="typo_Italique" rend="italic">Interludes</hi>, dont beaucoup sont des vers « de circonstance », de circonstances intimes et privées ou de circonstances officielles, M. Jean Richepin se montre toujours le parfait artiste à qui n'échappe aucun des secrets du vocabulaire et de la syntaxe. </p>
+  <p style="txt_Normal">Cette solide et robuste virtuosité, qui est une des caractéristiques de M. Jean Richepin, lui permet de vivifier ses moindres inspirations. Entre ses mains, de simples « jeux » prennent une forme intéressante et des sujets de « commande » revêtent-une valeur lyrique. Il en est ainsi des <hi style="typo_Italique" rend="italic">Neuf grandes Odes </hi>qui forment le centre du volume de M. Richepin. Il célèbre tour a tour la millième représentation de Carmen, l'Exposition de 1900, Banville et Hugo, la Vigne et la Langue française et les thèmes imposés ne gênent nullement sa verve abondante et généreuse qui lance, enfle, colore les strophes avec une merveilleuse aisance. Mais dans ses <hi style="typo_Italique" rend="italic">Interludes</hi>, M. Jean Richepin ne fait pas que « pindariser ». Aux grands morceaux s'adjoignent des pièces « pédestres », chansons, épitres, odelettes, sonnets, ballades, dont certaines datent des années de jeunesse du poète et, dont, les plus récentes sont également jeunes de verdeur verbale et de noueuse vitalité. En les intitulant <hi style="typo_Italique" rend="italic">Interludes</hi>, M. Jean Richepin a tenu à fixer lui-même leur place dans son œuvre lyrique a laquelle ils constituent un appoint, précieux en la complétant de certaines nuances qui s'y fondent et s'y incorporent et dont, elle se diversifie pour noire agrément. Ce lui de ses Interludes est de la plus sympathique qualité et s'ajoute à notre admiration pour le beau poète qu'est demeuré M. Jean Richepin</p>
+  <p style="txt_Normal">[…]</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

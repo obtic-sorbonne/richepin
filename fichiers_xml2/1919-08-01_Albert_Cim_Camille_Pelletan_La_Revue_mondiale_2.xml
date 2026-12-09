@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1919</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1919-08-01</term>
+          <term type="title">Camille Pelletan</term>
+          <term type="author">Albert Cim</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Revue mondiale</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Albert Cim, « Camille Pelletan », <hi style="typo_Italique" rend="italic">La Revue mondiale</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> août 1919, p. 256.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">A l’époque où Camille Pelletan suivait les cours de l’Ecole des Chartes, il s’était intimement lié avec Jean Richepin, et tous deux, dans toute la vigueur et le feu de la jeunesse, se plaisaient aux exercices physiques, voire aux prouesses d’équilibristes et de clowns, aux « tours de force ». Richepin, avec son étonnante virtuosité, cette admirable facilité qu’il possède pour tous les genres de travail et d’exhibition, — il a été acteur, on se le rappelle, — était même passé maître dans ces exploits, et nul mieux que lui ne savait marcher sur les mains, faire la voltige, l’arbre fourchu ou le saut périlleux, se désarticuler et se désosser. Il y avait surtout un certain tour appelé le crapaud ou la grenouille, qu’il avait enseigné à son féal Pelletan, et qui était des plus drôles. Il consistait à se passer les deux jambes derrière la tête et à les croiser en ramenant les pieds sur les épaules et sous le menton, ce qui donnait au corps ainsi tordu, bistourné, disloqué et comme roulé en boule, le plus singulier aspect.</p>
+          <p style="txt_Normal">Le vaillant et intrépide Camille avait fini par exécuter ce tortillement ou enroulement, à « faire le crapaud », avec une grande habileté, mais, de l’aveu de tous leurs camarades ou condisciples, il était loin d’égaler Richepin.</p>
+          <p style="txt_Normal">Des années s’écoulèrent. Jean Richepin publia l<hi style="typo_Italique" rend="italic">a Chanson des Gueux</hi>, <hi style="typo_Italique" rend="italic">la Glu</hi>, <hi style="typo_Italique" rend="italic">Miarka</hi>, <hi style="typo_Italique" rend="italic">les Blasphèmes</hi>, autant de chefs-d’œuvre ; il devint le père de l’école brutaliste, en attendant que l’Académie lui ouvrît ses portes. Pelletan, lui, muni de son diplôme d’archiviste paléographe, collabora au <hi style="typo_Italique" rend="italic">Rappel</hi> et à nombre d’autres feuilles, publia divers volumes, dont une très remarquable histoire des derniers jours de la Commune, la Semaine de mai, puis entra au Parlement comme député d’Aix-en-Provence. Mais il demeura toujours fidèle aux lettres, et, à travers la parole vibrante de l’orateur comme sous la plume du publiciste, on retrouve toujours le lettré et l’érudit, respectueux de la pureté de la langue et épris dru beau style. Comme l’a bien dit le délégué de la Société des gens de lettres, Jean Jullien, aux obsèques de Camille Pelletan, « ses adversaires oubliaient les virulences de ses attaques pour admirer l’art avec lequel elles étaient conduites ».</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

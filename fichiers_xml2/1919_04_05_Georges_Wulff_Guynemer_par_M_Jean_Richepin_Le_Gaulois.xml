@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1919</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1919-04-05</term>
+        <term type="title">Guynemer par M. Jean Richepin</term>
+        <term type="author">Georges Wulff</term>
+        <term type="publisher">Le Gaulois</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Wulff, « Guynemer par M. Jean Richepin », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 5 avril 1919, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Guynemer, le légendaire Guynemer, car il est déjà entré dans la légende, a été chanté hier par Jean Richepin c'est dire qu'il trouva un interprète digne de sa gloire</p>
+          <p style="txt_Normal">« Le jeune et prodigieux héros », ce sont les expressions mêmes dont s'est servi le poète pour parler de son modèle, était à la fois un doux et un violent ; violent, comme ces chevaliers errants d'autrefois dont nous avons lu dans notre jeunesse les belles histoires.</p>
+          <p style="txt_Normal">Ah quelles belles, charmantes, héroïques et en même temps spirituelles lettres que celles que cet enfant écrivait dans l'intervalle de ses incroyables batailles de l'air. Ici, l'héroïsme parle sans emphase, en quelque sorte inconsciemment. Guynemer avait l'âme d'un paladin, mais il l'ignorait. M. Jean Richepin, en nous lisant ces lignes qui sentent la poudre, nous a admirablement fait connaître leur auteur et il faut l'en remercier.</p>
+          <p style="txt_Normal">Lorsque la guerre éclata, Guynemer avait dix-neuf ans à peine. Il voulut s'engager, mais, son apparence délicate empêcha longtemps la réalisation de son désir. « Dussé-je me cacher dans un camion automobile, disait-il, j'irai au front. » Enfin, grâce aux démarches de son père, ancien officier, on consentit à le prendre, comme élève mécanicien dans un camp d'aviation. Tels furent les débuts de l'homme, du très jeune homme qui devait tant faire parler de lui !</p>
+          <p style="txt_Normal">Le jour de sa première sortie marqua sa première victoire. Il descendit un aviatik après un combat furieux. Son capitaine, le capitaine Gérard, le complimenta de la façon suivante « Vous êtes un rude type vous ne déparez pas la collection ! » On sait que les fantassins n'éprouvaient pendant la guerre qu'une sympathie très limitée pour les aviateurs, qu'ils trouvaient, trop envahissants. Guynemer échappa à cette singulière prévention et le conférencier nous a lu à ce propos la lettre que lui adressait un colonel au nom de tout son régiment.</p>
+          <p style="txt_Normal">La vie et la carrière magnifique de Guynemer sont connues la tâche de M. Jean Richepin a consisté, encore une fois, à nous montrer le héros intime, tout en ne négligeant pas, loin de là, son côté glorieux. Avons-nous besoin de dire avec quelle éloquence, quelle noblesse il en a parlé ? Mais s'étendre sur le talent oratoire de l'auteur du Chemineau, n'est-ce pas véritablement superflu ?</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

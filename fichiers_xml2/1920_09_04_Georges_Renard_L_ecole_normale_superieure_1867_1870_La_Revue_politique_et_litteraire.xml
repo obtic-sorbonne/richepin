@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1920</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1920-09-04</term>
+        <term type="title">L’école normale supérieure (1867-1870)</term>
+        <term type="author">Georges Renard</term>
+        <term type="publisher">La Revue politique et littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Renard, « L’école normale supérieure (1867-1870) », <hi style="typo_Italique" rend="italic">La Revue politique et littéraire</hi>, 4 septembre 1920, p. 513-518.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Je passe sur des détails qui me sont exclusivement personnels et sur l’emploi de mes vacances de 1868. Ces vacances se prolongèrent au-delà du terme ordinaire. L’Ecole, qui en avait grand besoin, avait été réparée, remise à neuf, et les travaux n’étaient pas encore terminés au commencement de novembre. Enfin, nous rentrions, revenant des quatre coins de la France, bourrés d’histoires à nous conter les uns aux autres, et pleins d’entrain, d’espoir, d’en-avant. Les rêves roses qui peuplent les cervelles saines des jeunes gens de vingt ans semblaient nous guider sur une route fleurie vers de lointains horizons bleus.</p>
+          <p style="txt_Normal">La seconde année d’Ecole était, en ce temps-là, la plus agréable et la plus féconde. Elle ne se terminait point par un examen. On pouvait lire, travailler à l’aise et, au lieu de parcourir en hâte et en troupe les chemins battus, flâner dans les sentiers où poussent les fleurs sauvages, les herbes folles et les idées juvéniles ! Elle promettait à nos esprits, trop longtemps tenus en laisse et soumis à un entraînement trop rigide et trop continu, un délassement nécessaire, mieux que cela, un développement libre, spontané, joyeux, vraiment personnel.</p>
+          <p style="txt_Normal">Puis nous étions façonnés à notre coquille ; nous en connaissions les bons et les mauvais côtés, nous n’avions plus à faire cet effort d’adaptation qui est toujours plus ou moins pénible.</p>
+          <p style="txt_Normal">Sans doute le personnel de nos camarades était renouvelé. Nos anciens s’étaient envolés, et la vie allait les disperser dans les directions les plus différentes ; j’en ai revu quelques-uns au cours des années, Maurice Croiset au Collège de France, Lavigne et Martine en exil, Boutroux, devenu membre de deux académies. Il en est beaucoup d’autres que je n’ai jamais revus, Patenôtre qui fut ambassadeur Benjamin Buisson dont la carrière s’est déroulée à Tunis ; Marion, Gazier, Lantoine que la Sorbonne attendait. Ils avaient été remplacés par des nouveaux et parmi eux je retrouvais de vieux camarades de lycée, Colsenet, Crozals, B. Zeller, Lippmann, Bizos, Richepin, gymnaste acharné, passant la plupart de ses récréations avec son ami Lane à faire des poids et du trapèze, à mesurer et à augmenter la grosseur de ses biceps, cassant les carreaux les soirs où il rentrait gris, jouant le tour à un camarade barbu (Pierre) qui était revenu dans le même état de lui raser une de ses joues pendant son sommeil ; puis des inconnus destinés à devenir des amis, le maigre et fin Charles Bayet, Gustave Bloch, cacique de nos conscrits, aussi épais de corps que solide d’esprit combien d’autres avec qui se nouaient des relations plus ou moins étroites, plus ou moins éphémères !</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

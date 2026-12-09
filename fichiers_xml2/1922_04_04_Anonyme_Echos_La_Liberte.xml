@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1922</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1922-04-04</term>
+        <term type="title">Echos</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Liberté</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Echos », <hi style="typo_Italique" rend="italic">La Liberté</hi>, 4 avril 1922, p.2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Hier soir, les Optimistes se sont réunis en un banquet sous la présidence de M. Jean Richepin. Car les Optimistes, pour soutenir leur optimisme, éprouvent de temps en temps le besoin de festoyer en commun. </p>
+          <p style="txt_Normal">Au dessert, M. Jean Richepin prononça quelques paroles, trop brèves au gré des convives. « Nous n’avons pas de chance ! » murmurèrent-ils en chœur. Puis on dansa aux accents variés d’un jazz band nègre. </p>
+          <p style="txt_Normal">« ça nous donne des idées noires ! » se confièrent les couples moroses. </p>
+          <p style="txt_Normal">A la sortie de cette charmante fête, les Optimistes retrouvèrent la pluie. « La vie n’est plus tenable ! » s’écrièrent-ils avec des larmes dans la voix. Car l’on peut être optimiste et, par moment, ne pas trouver l’existence drôle…</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

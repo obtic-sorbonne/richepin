@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1918</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1918-10-16</term>
+        <term type="title">La débâcle touranienne</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Mercure de France</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « La débâcle touranienne », <hi style="typo_Italique" rend="italic">Mercure de France</hi>, 16 octobre 1918, p. 765.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Autrefois, M. Jean Richepin se vantait volontiers de son origine touranienne. C’est fini maintenant. Devenu poète national sans avoir de grands dons – et combien il faut l’en louer – pour la poésie officielle, le poète de <hi style="typo_Italique" rend="italic">la Chanson des gueux </hi>chante aujourd’hui « l’obstiné poilu », fait rimer plusieurs fois dans un quart d’heure « monde » avec « bête immonde », bref, il s’ennuye. Où est le temps – heureux âge – où il pouvait en toute innocence du cœur et croyant la chose possible parler dans un poème de « squelettes de phallus ». On était fort comme un Turc. Aujourd’hui il vaut mieux parler d’autre chose. La double défaite des Bulgares Turcomans et des Turcs de Palestine a ôté tout son charme à l’origine touranienne. Il n’y a plus qu’un académicien qui conserve quelque indulgence pour la Turquie, c’est M. Pierre Loti qui évoque parfois non sans plaisir Azyadé et d’autres fantômes d’Orient.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

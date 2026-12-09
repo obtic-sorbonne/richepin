@@ -1,0 +1,141 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1919</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1919-04-17</term>
+        <term type="title">Les Livres</term>
+        <term type="author">Paul Souday</term>
+        <term type="publisher">Le Temps</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Paul Souday, « Les Livres », <hi style="typo_Italique" rend="italic">Le Temps</hi>, 17 avril 1919, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La préface de M. Jean Richepin se recommande par sa brièveté d’abord, puis par une rare modestie. « Non, pas même ! écrit-il. Pas une préface, en vérité ! Rien qu’un bref et modeste avertissement ! » Le mot ne fait rien à l’affaire : avertissement ou préface, il est vrai qu’on y trouve ces qualités précieuses. « La plupart de ces poèmes, pour ne pas dire tous, explique-t-il, ne sont, en somme, que des pièces de circonstance, demandées à un poète faisant sa partie dans une cérémonie publique. » Gœthe professe qu’il n’y a que des poésies de circonstance, mais c’est dans un sens plus large. Les vers que M. Jean Richepin réunit dans ce volume sont des à-propos, faits sur commande, des espèces de cantates officielles, parfois de simples pages d’album. On ne peut donc y attacher une extrême importance, ni y chercher l’occasion d’un jugement d’ensemble sur l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> et de la <hi style="typo_Italique" rend="italic">Mer</hi>. C’est intéressant, au point de vue historique, comme témoignage de ce qu’il fallait dire pendant la grande guerre devant un public français moyen, bourgeois et populaire, tel que celui des grandes réunions où se produisait M. Jean Richepin, se constituant son propre interprète ; on sait qu’il a un remarquable talent de diction, servi par un art consommé, voire par d’ingénieux artifices, et qu’il aurait pu être sociétaire de la Comédie s’il n’avait préféré l’Académie française. Pour les amateurs, il est curieux, en outre, de noter la façon dont M. Jean Richepin s’en est tiré, et le style qu’il a cru devoir adopter dans l’exercice de ces fonctions de poète, lauréat ; car il en a bien assumé la charge et le titre seul lui a manqué.</p>
+          <p style="txt_Normal">Il serait impossible de critiquer sévèrement des vers destinés à figurer dans des albums ou des livres d’or offerts à la reine Alexandra d’Angleterre, au roi et à la reine des Belges, etc...; ou des quatrains d’envoi pour cadeaux de Noël aux soldats du front ; ou des strophes exhortant les auditeurs à acheter les petits drapeaux belges, dont la vente servait à secourir les réfugiés ; ou des odes à la Serbie, à l’Italie, à la Roumanie, à la Grande-Bretagne et à son ambassadeur, aux drapeaux de France et d’Amérique, aux soldats des Etats-Unis, à l’âme de Rome, aux Algériens, aux victimes des Gothas, aux poilus, à la Marne, à l’Arc de Triomphe, etc... M. Jean Richepin a traité tous les thèmes indiqués, décerné toutes les louanges nécessaires, et parfaitement concilié le protocole avec la poésie lyrique. Il n’est jamais inutile d’avoir, du tact, On distingue, d’ailleurs, un accent de sincérité dans ces poèmes de facture. M. Jean Richepin n’exécute pas laborieusement un pensum : il est manifestement en communion avec les foules pour lesquelles il travaille. Et d’abord on doit l’en féliciter, attendu qu’il n’y avait rien que de noble, de juste et de raisonnable dans ces sentiments collectifs. C’est très bon signe, pour un poète ou un orateur, que de savoir en de pareils temps, chez une telle nation, faire vibrer l’âme populaire. Ce qu’on pourrait seulement ajouter, c’est que cette âme si droite et si généreuse est forcément un peu simple, et qu’au point de vue littéraire elle se contente, souvent d’assez peu. Le problème est d’imprimer à la matière qu’elle fournit une formé de beauté supérieure, qui lui reste pourtant accessible. C’est ce que font en général les grands poètes, qui ne se confinent pas volontiers dans des cénacles ; et en ce qui concerne notamment ce genre difficile du poème patriotique, c’est ce qu’a fait Victor Hugo. M. Jean Richepin n’atteint pas à ces hauteurs : il ne descend pas trop bas non plus. Il s’adonne ici à l’éloquence, plutôt qu’à la poésie proprement dite : il côtoie la prose, ou même y verse délibérément, mais il garde une fermeté et une vigueur d’accent, Où l’on voit qu’il a su profiter de ses études classiques. C’est bien l’œuvre d’un ancien normalien, qui au fond, sans peut-être s’en rendre compte, en est toujours resté à Malherbe et à Jean-Baptiste Rousseau, et qui a su le <hi style="typo_Italique" rend="italic">Conciones</hi> par cœur. Il n’y a point de mal, car il est bon que la production d’une époque soit un peu variée ; et les aptitudes naturelles ou acquises de M. Jean Richepin ont trouvé là un excellent emploi. Après tout, l’extrême simplicité est souvent le parti le plus sage : </p>
+          <quote rend="quotation" style="txt_Citation">O soldats de l'humanité, </quote>
+          <quote rend="quotation" style="txt_Citation">De la Justice et de la France. </quote>
+          <p style="txt_Normal">Cela est bien dit et résume tout en va de même de ceci : </p>
+          <quote rend="quotation" style="txt_Citation">Drapeau tout à la fois et de notre patrie </quote>
+          <quote rend="quotation" style="txt_Citation">Et de l’Humanité contre la Barbarie... </quote>
+          <p style="txt_Normal">A chercher des raffinements, on eût peut-être tout gâté. Peut-on mieux s’exprimer, parlant à la Belgique, qu’en ces termes : </p>
+          <quote rend="quotation" style="txt_Citation">O petit peuple à la grande âme, </quote>
+          <quote rend="quotation" style="txt_Citation">Par qui le droit sera vainqueur ! </quote>
+          <p style="txt_Normal">Avec ces mots ou ces phrases de tout le monde, adroitement versifiés, M. Jean Richepin réussit à bien rendre, par exemple, notre reconnaissante affection pour nos frères belges. Il est communicatif et émouvant, au plus juste prix. Du reste, il ne se refuse pas toute envolée. La Roumanie l’a, particulièrement inspiré à cet égard et, en son honneur, il est redevenu poétique pour célébrer, lui dit-il,</p>
+          <quote rend="quotation" style="txt_Citation">L’essence de ton âme, ô rose d’Orient, </quote>
+          <quote rend="quotation" style="txt_Citation">Que Rome un jour greffa sur une âpre êglantine.</quote>
+          <p style="txt_Normal">Dans l’<hi style="typo_Italique" rend="italic">ode Aux Latins</hi>, notre commune aïeule la Grèce est brillamment invoquée ; il y a un beau mouvement dans l’hommage aux dieux helléniques, toujours vivants, dans l’anathème contre les Barbares, monstres échappés à Héraklès, et dans le serment final, par Salamine et Marathon ! On remarquera avec, plaisir que M. Jean Richepin, très ardemment patriote ; cela va de soi, évite les déclamations intempérantes du bellicisime et de l’impérialisme. Au glaive, il préfère le flambeau, et s’il admet que le flambeau redevienne glaive, c’est uniquement par la nécessité de défendre la civilisation. L’ennemi n’est pas maudit en soi, comme ennemi-né, à cause de sa race, mais à cause de ses crimes, M. Jean Richepin n’enseigne pas les haines nationales, mais l’horreur des atrocités et de l’oppression. Il exalte </p>
+          <quote rend="quotation" style="txt_Citation">Rome, dont l’héritage a mis en notre main </quote>
+          <quote rend="quotation" style="txt_Citation">Ce sceptre, d’être les soldats du genre humain ! </quote>
+          <quote rend="quotation" style="txt_Citation">Non pour régner, mais pour vouloir, en équilibre, </quote>
+          <quote rend="quotation" style="txt_Citation">Tous les peuples heureux, chaque peuple étant libre. </quote>
+          <quote rend="quotation" style="txt_Citation">Il annonce la justice, la liberté, — et la paix : </quote>
+          <quote rend="quotation" style="txt_Citation">... Gloire à celle </quote>
+          <quote rend="quotation" style="txt_Citation">Dont le rêve a pour but la paix universelle.</quote>
+          <p style="txt_Normal">Il flétrit l’Allemagne parce qu’elle fait la guerre pour la guerre. M. Jean Richepin veut la guerre pour la paix, pour le triomphe des droits de l’homme et du droit des nations. Et les soldats de ces quatre ans lui paraissent plus grands que tous les plus fameux héros qui les ont précédés dans l’histoire, parce qu’ils n'auront pas seulement remporté des victoires magnifiques sur les armées adverses, mais sur le principe même de ces tueries ; </p>
+          <quote rend="quotation" style="txt_Citation">Car ce que vous aurez tué, vous, c’est la Guerre !</quote>
+          <p style="txt_Normal">Si l’on prend garde, d’autre part, que dans la pièce sur le <hi style="typo_Italique" rend="italic">Miracle de la Marne</hi>, M. Jean Richepin déclare </p>
+          <quote rend="quotation" style="txt_Citation">…qu’il y eut un miracle, en effet, </quote>
+          <quote rend="quotation" style="txt_Citation">Et que c’est toi, soldat de la France, qui l’as fait, </quote>
+          <p style="txt_Normal">on ne refusera pas du moins, à son recueil ces deux mérites éminents : la mesure et le bon sens.</p>
+          <p style="txt_Normal">Si ce genre civique et cette espèce de musique militaire convenaient assez bien au talent de M. Jean Richepin, M. Henri de Régnier tout au contraire y était fort mal préparé. Celui-ci n’a jamais été touranien, gueux, chemineau, ni orateur du forum : c’est un symboliste raffiné et un peu isolé dans une élégante tour d’ivoire, avec tout le confort moderne. L’auteur des <hi style="typo_Italique" rend="italic">Poèmes anciens et romanesques</hi>, des <hi style="typo_Italique" rend="italic">Jeux rustiques et divins</hi>, des <hi style="typo_Italique" rend="italic">Médailles d’argile</hi>, de <hi style="typo_Italique" rend="italic">la Cité des eaux</hi>, a coutume de chanter les nymphes, les cygnes et les fontaines, les bergers de Sicile et les grandes ombres de Versailles ; il sait faire sonner la lyre, d’un pouce bien appris et tirer de la flûte des mélodies subtiles ; il n’avait pas encore embouché le clairon ou la trompette épique, ni suivi l’école de tambour. Aussi n’a-t-il pas affronté les assemblées comme M. Jean Richepin, et n’a-t-il écrit que pour, être lu. Mais ses thèmes sont forcément ceux de son confrère, et l’on découvre quelques analogies entre ces deux nouveaux ouvrages de deux poètes qui se ressemblent habituellement si peu... </p>
+          <quote rend="quotation" style="txt_Citation">Martyrs du Droit luttent contre la Barbarie... </quote>
+          <p style="txt_Normal">Cet Alexandrin et ces majuscules, qui sont de M. Henri de Régnier, pourraient être de M. Jean Richepin. Il faut vérifier avec soin pour être sûr de ne pas confondre. D’ailleurs, cela est bien pensé, et ne pouvait être dit plus uniment On pourrait seulement se demander s’il valait la peine de le dire en vers, sans futilité immédiate de rehausser une fête et d’entraîner un auditoire. </p>
+          <quote rend="quotation" style="txt_Citation">Aujourd’hui toi soldat, laboureur ou poète, </quote>
+          <quote rend="quotation" style="txt_Citation">Quel qu’il soit, ouvrier de la ville ou du champ, </quote>
+          <quote rend="quotation" style="txt_Citation">Prolétaire, bourgeois, collabore à son rang </quote>
+          <quote rend="quotation" style="txt_Citation">A la grande œuvre, chaque jour se complète. </quote>
+          <p style="txt_Normal">C’est effectivement ainsi que nous avons gagné la partie. Mais pourquoi cette honnête prose est-elle rimée, surtout par un poète qui repoussait avec mépris la théorie du vers presque pédestre, à la Boileau, et ne l’admettait au contraire que résolument ailé ? Il y a deux conceptions de la poésie : l’une qui la rapproche de la prose, l’autre qui veut l’en éloigner le plus possible. M. Henri de Régnier a toujours professé la seconde : il a, cette fois, un peu pratiqué la première. Il lui arrive aussi, peut-être parce qu’il en avait soudain, conscience, de vouloir à tout prix corriger cette grisaille et de forcer la note. Les quatre vers que je viens de citer sont les premiers d’un sonnet. Voici le second quatrain : </p>
+          <quote rend="quotation" style="txt_Citation">La page qu’il écrit, la gloire la répète </quote>
+          <quote rend="quotation" style="txt_Citation">Et l’écho la redit, à l’écho plus vibrant ; </quote>
+          <quote rend="quotation" style="txt_Citation">L’encre dont il se sert n’est autre que son sang ; </quote>
+          <quote rend="quotation" style="txt_Citation">La plume qu’il emploie est une baïonnette. </quote>
+          <p style="txt_Normal">Aimez-vous beaucoup cette truculence ? Et n’y a-t-il pas quelque chose de pénible dans l’image suivante : </p>
+          <quote rend="quotation" style="txt_Citation">Laisse-nous humblement, laisse-nous, ô Patrie, </quote>
+          <quote rend="quotation" style="txt_Citation">Baiser tes beaux pieds nus qui marchent dans le sang. </quote>
+          <p style="txt_Normal">Ici l’on eût préféré que le même sentiment s’exprimât en termes plus prosaïques. Il y a, d’ailleurs, dans ce petit volume, des choses charmantes, où se retrouve le meilleur Régnier. Voici comment parle un blessé convalescent : </p>
+          <quote rend="quotation" style="txt_Citation">J'écoute de nouveau la source qui murmure, </quote>
+          <quote rend="quotation" style="txt_Citation">L’oiseau léger qui chante en s’envolant là-bas,</quote>
+          <quote rend="quotation" style="txt_Citation">Les mille bruits confus de la futaie obscure </quote>
+          <quote rend="quotation" style="txt_Citation">Et le son de ma voix et l’écho de mon pas. </quote>
+          <p style="txt_Normal">C’est simple aussi, mais délicieux. M. de Régnier insiste, et fait dire à son jeune soldat, échappé à la mort : </p>
+          <quote rend="quotation" style="txt_Citation">Mais qu’ait été mon front frôlé de sa grande aile, </quote>
+          <quote rend="quotation" style="txt_Citation">Il m’en reste un orgueil dans rime et dans l’esprit </quote>
+          <quote rend="quotation" style="txt_Citation">Et la vie à Jamais me semblera plus belle </quote>
+          <quote rend="quotation" style="txt_Citation">De tout ce qu’a souffert mon corps endolori.</quote>
+          <p style="txt_Normal">Soit encore ! Et les vers sont beaux. Mais on voit que l’émotion douce n’est qu’un court épisode dans ce recueil et que M. Henri de Régnier, semblant se faire scrupule de s’y attarder, retourne bien vite à l’héroïsme farouche. Tout au rebours de ce qu’on aurait pu croire, c’est même lui qui a une tendance à l’exagération, tandis que M. Jean Richepin s’en défendait mieux. Pourquoi s’écrier :</p>
+          <quote rend="quotation" style="txt_Citation">Héros, Je vous salue et ne vous pleure pas ? </quote>
+          <p style="txt_Normal">Ne peut-on saluer avec le même respect, le même enthousiasme, et pourtant s’attendrir sur cette jeunesse fauchée ? Pour le jour des morts, le poète déclare que ce jour est beau : </p>
+          <quote rend="quotation" style="txt_Citation">A vous, fils belliqueux de la patrie en armes, </quote>
+          <quote rend="quotation" style="txt_Citation">Nous n’apporterons pas de regrets et de lames ; </quote>
+          <quote rend="quotation" style="txt_Citation">Devant vous nos genoux ne doivent pas plier. </quote>
+          <quote rend="quotation" style="txt_Citation">C’est debout qu’il convient de vous porter envie, </quote>
+          <quote rend="quotation" style="txt_Citation">Car, lorsque l’on repose à l’ombre du laurier,</quote>
+          <quote rend="quotation" style="txt_Citation">La Gloire fait la Mort plus belle que la Vie.</quote>
+          <p style="txt_Normal">Sans doute ! Et c’est cornélien, c’est romain. Mais nous sommes moins stoïques, et n’en valons pas moins pour cela. Nos fils n’étaient pas belliqueux : ils n’en ont eu que plus de mérite, étant attaqués, à soutenir si vaillamment une guerre qu’ils n’avaient pas voulue.</p>
+          <p style="txt_Normal">Plus acceptante et même amusante, parce qu’il s’agit d’une pièce familière et goguenarde, est la réponse du poilu à qui l’on suppose des aspirations au repos :</p>
+          <quote rend="quotation" style="txt_Citation">Mon désir a pour limites </quote>
+          <quote rend="quotation" style="txt_Citation">De recommencer le jeu, </quote>
+          <quote rend="quotation" style="txt_Citation">Car, après tant de marmites, </quote>
+          <quote rend="quotation" style="txt_Citation">C’est fade, le pot au feu ! </quote>
+          <p style="txt_Normal">On entend bien que ce goût de militarisme romanesque ne doit pas être pris tout à fait à la lettre. La beauté morale chez le guerrier consiste à ne pas guerroyer par plaisir, mais par devoir, et à en sentir toute l’horreur tragique. C’est alors que nous pouvons l’admirer et le vénérer pleinement lorsque, dans, tranchée, il ne se proclame pas malheureux !</p>
+          <quote rend="quotation" style="txt_Citation">Car je sens dans l’ombre moire, </quote>
+          <quote rend="quotation" style="txt_Citation">Si je m’endors, harassé, </quote>
+          <quote rend="quotation" style="txt_Citation">La Patrie aux yeux de gloire </quote>
+          <quote rend="quotation" style="txt_Citation">Qui baisa mon front glacé. </quote>
+          <p style="txt_Normal">M. Jean Cocteau appartient à une plus jeune, toute jeune génération et à une toute autre école. Ayant composé le scénario d’une pantomime, <hi style="typo_Italique" rend="italic">Parade</hi>, jouée aux ballets russes avec de la musique de M. Erik Satie et des décors cubistes, M, Jean Cocteau est considéré comme le frère d’armes ou le coreligionnaire de Picasso et de Georges Braque. Mais même si l’on ne comprend pas très bien le cubisme des peintres, on en constate du moins l’existence de fait. On n’est pas bien sûr qu’il puisse exister, autrement que par métaphore, un cubisme littéraire. </p>
+          <p style="txt_Normal">Le nouveau <hi style="typo_Italique" rend="italic">Poème</hi> de M. Jean Cocteau, le <hi style="typo_Italique" rend="italic">Cap de Bonne-Espérance</hi>, est principalement consacré à la mémoire de l’aviateur Roland Garros. Comme M. Marinetti, il aime l’actualité, la vie moderne, les machines et les inventions scientifiques. Les symbolistes étaient plutôt ruskiniens. Mais c’est au symbolisme que semble, se rattacher surtout la nouvelle manière de M. Jean Cocteau. Mallarmé avait déjà supprimé la ponctuation, entrevu des mises en pages étranges, violemment exclu tout Cliché. M. Jean Cocteau va jusqu’à éliminer la syntaxe, à procéder par suite de mots sans lien logique (ce qui est proprement du petit nègre) et à tomber dans la suite de syllabes sans signification précise (c’est-à-dire dans l’onomatopée, ou langage des animaux). Ainsi l’extrême raffinement rejoint l’ingénuité primitive. Il ne faut pas décourager systématiquement les essais, d’où peut sortir du nouveau. Il est certain, du reste, que M. Jean Cocteau possède des dons remarquables, un sens aigu du rythme, du trait caractéristique et de l’image qui résumé. On se demande néanmoins s’il fait le meilleur usage de son talent. Attendons. Il vient de publier aussi, sous ce titre : <hi style="typo_Italique" rend="italic">le Coq et l’Arlequin</hi>, un petit recueil de notes d’esthétique fort curieuses, fort spirituelles, et rédigées dans une prose immédiatement intelligible. J’y reviendrai. (Paul Souday).</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

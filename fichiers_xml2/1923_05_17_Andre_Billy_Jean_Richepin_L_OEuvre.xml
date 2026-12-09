@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1923</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1923-05-17</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">André Billy</term>
+        <term type="publisher">L’Œuvre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">André Billy, « Jean Richepin », <hi style="typo_Italique" rend="italic">L’Œuvre, </hi>17 mai 1923, p. 1<hi style="typo_Italique" rend="italic">.</hi></head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">... Un fracas d'applaudissements salua l'entrée sur la scène du music-hall de Damia, au pâle et tragique visage, à la robe de velours noir sur laquelle tranche l'ivoire mat des bras tour à tour ballants et tordus...</p>
+          <p style="txt_Normal">— Je vais vous chanter, dit Damia, Les deux ménétriers, de Jean Richepin.</p>
+          <p style="txt_Normal">Un gouffre de silence se creusa dans l'immense salle et Damia, chanta la chanson fameuse :</p>
+          <quote rend="quotation" style="txt_Citation">Et les blancs ménétriers.</quote>
+          <quote rend="quotation" style="txt_Citation">Sur leurs noirs chevaux sans mors.</quote>
+          <quote rend="quotation" style="txt_Citation">Sans selle et sans étriers,</quote>
+          <quote rend="quotation" style="txt_Citation">Ont laissé dormir les morts,</quote>
+          <p style="txt_Normal">Projetés en arrière et raidis dans le simulacre du tombeau, les bras, de Damia donnaient une forme visible au dernier vers. C'était superbe. Des gens criaient, on eût dit d'effroi. Cependant, au fond d'une avant-scène, Jean Richepin se cachait de son mieux. Car il est reste fidèle au music-hall, aux chanteurs, aux acrobates, aux saltimbanques, à toute sa chère « miseloque » :</p>
+          <quote rend="quotation" style="txt_Citation">Princes, seigneurs à la détrempe.</quote>
+          <quote rend="quotation" style="txt_Citation">O les drôles de pistolets.</quote>
+          <quote rend="quotation" style="txt_Citation">Mais quels vins de rêve ça lampe. </quote>
+          <quote rend="quotation" style="txt_Citation">Comme je les aime... Aimez-les,</quote>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Interludes</hi>, page 219. </p>
+          <p style="txt_Normal">Le volume vient de paraître. Et c'est en lisant la Ballade fermant le livre et pour que ceux qui ne chérissent pas les comédiens ne m'en veuillent point, de glorifier la miseloque, que je revois le poète dans l'avant-scène du music-hall, sous sa couronne de cheveux gris et bouclés, qui le fait ressembler à un saint Pierre des vieux livres, le visage creusé de méplats énergiques et sillonné de rides martiales, le buste mince et droit dans la vareuse sombre étoilée de rouge à la hauteur du troisième bouton. </p>
+          <p style="txt_Normal">On connaît mal Jean Richepin. Des légendes successives et contradictoires ont complètement brouillé sa physionomie. Pendant longtemps, on n'a vu que le bohémien, le chemineau, l'homme au « torse d'écuyer, », l'ennemi des lois. Ensuite, on n'a plus vu que l'académicien-conférencier. Deux personnages également conventionnels, également faux. Le vrai Richepin est aussi éloigné du bohémianisme d'opéra-comique que de l'académisme pour jeunes filles pâtes. Le vrai Richepin, c'est le poète, c'est l'artiste, c'est le grand lettré, c'est l'homme follement désintéressé qu'il est resté jusque sur le penchant de l'âge et dont il ne faut pas s'étonner qu'il soit assez mal compris de la nouvelle-génération littéraire, si positive, si bourgeoise, Si vieille avant la quarantaine, si sage. Il est vrai que chaque génération subit sa fatalité et que la nôtre, sous ce rapport, n'a été que trop bien partagée. Mais le temps passera, la roue tournera, d'autres jeunesses surgiront qui renieront celle-ci. Je ne doute point qu'alors on n'aime en Jean Richepin une conception romanesque de la vie digne d'être reprise et, maintenue.</p>
+          <p style="txt_Normal">Cette conception, Jean Richepin l'a dans le sang. Ne l'a-t-il pas héritée de son ancêtre, le violoneux ménétrier (étrange obsession de certains mots...) qu'il célèbre dans <hi style="typo_Italique" rend="italic">Interludes</hi> en strophes fièrement martelées :</p>
+          <p style="txt_Normal">« Richepin, d'erratique extrace.</p>
+          <p style="txt_Normal">« Violoneux ménétrier... »</p>
+          <p style="txt_Normal">Sur cette antique paperasse </p>
+          <p style="txt_Normal">Tel il se fit notarier. ...</p>
+          <p style="txt_Normal">Pourquoi ? Nul n'en sait plus chipette </p>
+          <p style="txt_Normal">Tout l'acte étant par les souris,</p>
+          <p style="txt_Normal">Grignoté, sauf, je le répète,</p>
+          <quote rend="quotation" style="txt_Citation">Les cinq mots que je retranscris</quote>
+          <quote rend="quotation" style="txt_Citation">« Richepin d'erratique extrace,</quote>
+          <quote rend="quotation" style="txt_Citation">« Violoneux ménétrier... » </quote>
+          <quote rend="quotation" style="txt_Citation">De la date aussi cette trace :</quote>
+          <quote rend="quotation" style="txt_Citation">« Mil cinq cent... quatre février...</quote>
+          <quote rend="quotation" style="txt_Citation">Tu ris de moi ? Bon. Laisse, laisse.</quote>
+          <quote rend="quotation" style="txt_Citation">Moi, j'estime un fameux chopin </quote>
+          <quote rend="quotation" style="txt_Citation">Ces titres de haute noblesse</quote>
+          <quote rend="quotation" style="txt_Citation">Dus au ferlampier Richepin.</quote>
+          <quote rend="quotation" style="txt_Citation">Le jour qu'il m'en fit l'avantage,</quote>
+          <quote rend="quotation" style="txt_Citation">J’ai béni d'un pieux avé </quote>
+          <quote rend="quotation" style="txt_Citation">Son nom, son sang, son héritage,</quote>
+          <quote rend="quotation" style="txt_Citation">Me sacrant Romané-Tchavé</quote>
+          <quote rend="quotation" style="txt_Citation">Car j'en suis, hein, moi, de ta race </quote>
+          <quote rend="quotation" style="txt_Citation">Ma vie est là pour le crier,</quote>
+          <quote rend="quotation" style="txt_Citation">« Richepin d'erratique extrace,</quote>
+          <quote rend="quotation" style="txt_Citation">Violoneux ménétrier.</quote>
+          <p style="txt_Normal">Quelques pages avant, transposant « Ce siècle avait deux ans... » à sa manière plus familière mais non moins épique, il nous donne son acte de naissance :</p>
+          <quote rend="quotation" style="txt_Citation">Fils de soldats ayant des tentes pour maisons </quote>
+          <quote rend="quotation" style="txt_Citation">Du temps qu'on guerroyait encore en Algérie </quote>
+          <quote rend="quotation" style="txt_Citation">Mon enfance nomade et, libre fut fleurie </quote>
+          <quote rend="quotation" style="txt_Citation">D’aventures sans nombre au gré des garnisons, </quote>
+          <quote rend="quotation" style="txt_Citation">Et la grand’ route est ma véritable patrie.</quote>
+          <quote rend="quotation" style="txt_Citation">Comme il faut cependant qu'on naisse quelque part.</quote>
+          <quote rend="quotation" style="txt_Citation">Et qu'on ait sa première étape d'où l'on part. </quote>
+          <quote rend="quotation" style="txt_Citation">J'ai donc la mienne ainsi que vous avez la vôtre. </quote>
+          <quote rend="quotation" style="txt_Citation">Semé dans un endroit, récolté dans un autre, </quote>
+          <quote rend="quotation" style="txt_Citation">C'est à Paris, et j'en suis fier, qu'on me créa. </quote>
+          <quote rend="quotation" style="txt_Citation">Mais quand je vis le jour, c'était à Médéa,</quote>
+          <p style="txt_Normal">Puis il évoque son « papa », qui était chirurgien militaire, comme le papa d'un autre grand romantique, Gérard de Nerval. Puis sa « maman » :</p>
+          <p style="txt_Normal">Voici la consigne sommaire </p>
+          <quote rend="quotation" style="txt_Citation">Dont jamais ne se départit</quote>
+          <quote rend="quotation" style="txt_Citation">A mon égard ma brave mère :</quote>
+          <quote rend="quotation" style="txt_Citation">
+            <hi style="typo_Italique" rend="italic">Poitrine, petit.</hi>
+          </quote>
+          <quote rend="quotation" style="txt_Citation">...................................................</quote>
+          <quote rend="quotation" style="txt_Citation">De toi maman, pour être digne,</quote>
+          <quote rend="quotation" style="txt_Citation">A tous mes fils je l'ai redit,</quote>
+          <quote rend="quotation" style="txt_Citation">Le simple mot de ta consigne :</quote>
+          <quote rend="quotation" style="txt_Citation"><hi style="typo_Italique" rend="italic">Poitrine, petit</hi>.</quote>
+          <p style="txt_Normal">Le vers fait image, évoque le torse moulé dans la vareuse, sombre étoilée de rouge. Mais-il résume mieux encore l'attitude morale du poète et ce que je me permettrai d'appeler sa musculature philosophique. Les derniers poèmes d'<hi style="typo_Italique" rend="italic">Interludes</hi> seraient tous, à citer, à cet égard :</p>
+          <quote rend="quotation" style="txt_Citation">J'ai gagné largement ma vie.</quote>
+          <quote rend="quotation" style="txt_Citation">Et plus encor celle des miens ;</quote>
+          <quote rend="quotation" style="txt_Citation">Mais être un richard qu'on envie</quote>
+          <quote rend="quotation" style="txt_Citation">Répugne à mes goûts bohémiens.</quote>
+          <quote rend="quotation" style="txt_Citation">Les miens, donc, pour tout héritage </quote>
+          <quote rend="quotation" style="txt_Citation">N'auront que mon œuvre et mon nom, </quote>
+          <quote rend="quotation" style="txt_Citation">Plus leur travail, pas davantage.</quote>
+          <quote rend="quotation" style="txt_Citation">En sont-ils tristes ? Sûr que non.</quote>
+          <quote rend="quotation" style="txt_Citation">Car ils n'auront pas l'or pour maître,</quote>
+          <quote rend="quotation" style="txt_Citation">Mais pour serf, tradéridérà,</quote>
+          <quote rend="quotation" style="txt_Citation">Et sur leur tombe on pourra mettre </quote>
+          <quote rend="quotation" style="txt_Citation">Ça que sur la mienne on verra :</quote>
+          <quote rend="quotation" style="txt_Citation">« O Mort, ton nouveau garnissaire </quote>
+          <quote rend="quotation" style="txt_Citation">« T'emmielle, ayant, même au cercueil,</quote>
+          <quote rend="quotation" style="txt_Citation">« Sous le menton de sa misère,</quote>
+          <quote rend="quotation" style="txt_Citation">« Le hausse-col de son orgueil. »</quote>
+          <p style="txt_Normal">La pensée de la mort n'a jamais cessé, de le hanter ; c'est, un des thèmes poétiques qui reviennent le plus fréquemment sous sa plume et il l'a traité dans un sentiment de bravade et de guoguenardise acerbe qui ne rappelle ni la résignation stoïcienne, ni l'effroi chrétien, ni le satanisme byronien, et où il faut voir, en dernière analyse, un frénétique acte de foi optimiste en la vie.</p>
+          <p style="txt_Normal">Tous les poèmes d’<hi style="typo_Italique" rend="italic">Interludes</hi> n'ont pas le caractère d'aveu personnel qui domine dans ceux que j'ai cités. Beaucoup d'entre eux sont des pièces de circonstance, d'une virtuosité magnifique et puissante, d'une richesse de cadences et de vocabulaire, par lesquelles Jean Richepin s'affirme comme le dernier représentant de la grande poésie pindarique. Il apporte d'ailleurs, dans sa façon de frapper la lyre d'Apollon, je ne sais quoi de sportif qui rappelle le coup d'archet grinçant et bondissant du violoneux ménétrier et où ne cesse de se faire sentir le rythme intime de son être valeureux et hardi.</p>
+          <p style="txt_Normal">André Billy</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1922_10</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">03/12/1922</term>
+        <term type="title">Le Sport dans l’Art</term>
+        <term type="author">Léon Plee</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Les Annales politique et littéraires</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Léon Plee, « Le Sport dans l’Art », <hi style="typo_Italique" rend="italic">Les Annales politique et littéraires</hi>, 3 décembre 1922, p. 15.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">C'est la première exposition des Lettres-Arts-Sports, un très opportun groupement qui se propose, comme son président, le maître Jean Richepin, le dit dans son éloquente présentation, « d'élargir l'art par le sport, d'anoblir le sport par l'esprit ». Le poète et ses amis, Georges Bourdon, René Blum, Hugues Le Roux, le comte Clary, le marquis de Polignac, Robert Guillou, Georges Menier, Louis Vauxcelles, et tant d'autres encore, voudraient « réunir en un faisceau les intellectuels, les artistes et les sportifs qui ont trop de tendances à s’ignorer ». Leur rêve serait « d'être auprès des uns les fourriers de la culture physique, et auprès des autres les ambassadeurs de l'intelligence et de l'art ». Ce programme, auquel <hi style="typo_Italique" rend="italic">Les Annales</hi> applaudissent sincèrement, l'ancienne Grèce ainsi que Richepin le rappelle, « l'avait déjà mis en formules ». L'Art et le Sport sont, en effet, des amis de toujours. Dès le stade antique, ils collaborent intimement ; et cette collaboration, après avoir fait la gloire de l'Hellade, de ses temples, de ses palais, déborde encore nos musées. Faut-il rappeler <hi style="typo_Italique" rend="italic">L'Athlète de Lysippe</hi>, celui que le peuple romain reprit à Tibère, les deux <hi style="typo_Italique" rend="italic">Discoboles</hi>, le <hi style="typo_Italique" rend="italic">Jason domptant les Taureaux</hi> <hi style="typo_Italique" rend="italic">de Colchos</hi>, le <hi style="typo_Italique" rend="italic">Faune dansant</hi>, en qui triomphe l'art subtil de surprendre dans une figure le moment où elle « commence et promet le mouvement » ? Plus près de nous. <hi style="typo_Italique" rend="italic">Les Pugilateurs</hi>, de Canova, le grand Vénitien, dont on oublia de fêter le centenaire, ne sont-ils pas un souvenir des jeux Néméens, du drame raconté par Pausanias et qui se joua entre Greugante et Damossène ? Après une lutte incertaine, les deux adversaires conviennent de se porter un dernier coup. Greugante assène sur la tête de son rival un terrible</p>
+  <p style="txt_Normal">coup de courroie. Damossène, à son tour, demande à Greugante de lever le bras gauche, et, serrant les doigts, lui plonge la main presque entière dans le flanc.</p>
+  <p style="txt_Normal">Nous voilà loin des trois cents œuvres si judicieusement groupées à la galerie Barbazanges par notre confrère Louis Vauxcelles, loin des chefs-d'œuvre élevés par la statuaire et la peinture dans tous les temps et tous les pays à la plus grande gloire des sports, de tous les sports.</p>
+  <p style="txt_Normal">Et voici, en un défilé captivant, des coupes antiques. Voici les Hercules des époques les plus lointaines, les peintures si merveilleusement vivantes consacrées par l'artiste indo-persan aux prouesses des fauconniers ; voici les agiles lutteurs japonais, les chasseurs royaux chinois. Puis, vient en rangs pressés la foule des artistes, qui, du Guerchin à du Gardier, se firent les narrateurs des prouesses sportives.</p>
+  <p style="txt_Normal">Goya ouvre, bien naturellement, la marche, avec une <hi style="typo_Italique" rend="italic">Course de Taureaux</hi>, une de ces corridas dont il était passionné jusqu'à se faire chulo et banderillero. Eugène Delacroix le suit avec une tumultueuse Chasse au Lion, toute en rugissements et en fanfares, d'une couleur poussée jusqu'au paroxysme. Carie Vernet, Géricault et de Dreux sont également là avec des chevaux superbes de robe et d'allure. Puis voilà, de Daumier, un morceau d'observation profonde : Les Lutteurs. Oublierai-je Manet, l'autre afficionado, et Renoir, et Claude Monet, dans leurs scènes de canotage, si splendidement lumineuses, et Roll, Besnard, Lucien Simon ?</p>
+  <p style="txt_Normal">A la sculpture, le sport est admirablement représenté par Barye, avec ses deux inoubliables Thésée ; par Landowski et ses deux pugilistes ; par Bourdelle, avec son farouche Héraclès ; par Desbois, avec une réduction de La Femme à l'Arc ; par Degas, enfin, Degas autrement intéressant dans une étude de cheval qui se cabre, se renverse, que dans ses Jeunes Spartiates s'exerçant à la Lutte.</p>
+  <p style="txt_Normal">Que d'œuvres ajoutent encore à l'intérêt de cette première manifestation ! Mais un autre groupement, très intéressant lui aussi, remplit à la même heure les salles de la Galerie Devambez. Je veux parler des <hi style="typo_Italique" rend="italic">Quelques-Uns</hi>, c'est-à-dire de Louis Dauphin, leur animateur, de retour d'Italie, de Venise, dont il rapporte une Porte d'Eau, superbe de coloris ; William Ablett, Jean-Gabriel Domergue, l'énergique Villeboeuf ; Gervèse, qui, de simple humoriste, devient chaque jour un vrai peintre de mœurs ; Cyprien Boulet, Tony et Rachel George-Roux, Guiraud-Rivière, et ce charmant, cet infortuné Munier-Jolain, qui, dans ses petites fêtes galantes, mêlait Verlaine et Watteau. Il broyait sur sa palette un tas de gemmes brillantes. Mais toute réalisation dernière n'était pas permise au grand blessé de guerre, au mourant.</p>
+  <p style="txt_Normal">LEON PLEE</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

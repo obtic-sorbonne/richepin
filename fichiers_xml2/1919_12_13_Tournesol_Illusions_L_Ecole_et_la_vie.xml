@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1919</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1919-12-13</term>
+        <term type="title">Illusions (?)</term>
+        <term type="author">Tournesol</term>
+        <term type="publisher">L’École et la vie</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Tournesol, « Illusions (?) », <hi style="typo_Italique" rend="italic">L’École et la vie</hi>, 13 décembre 1919, p. 184.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Louis Latzarus s’en prend dans l’<hi style="typo_Italique" rend="italic">Avenir</hi> à un de ses confrères qui a qualifié d’ « illusions » l'espoir, caressé par un jeune et nouveau député, de ne plus s’intéresser à la politique, mais aux questions économiques. </p>
+          <p style="txt_Normal">Ah ! si les questions économiques prêtaient aux grands mots eaux grandes phrases vides !</p>
+          <p style="txt_Normal">Jean Richepin assurait jadis qu’il se chargeait de soulever toute une salle en déclamant ceci (ou à peu près) : </p>
+          <quote rend="quotation" style="txt_Citation">Oui, la France, pour nous, sera toujours la France. </quote>
+          <quote rend="quotation" style="txt_Citation">Pour nous, jamais l’échec ne sera le succès. </quote>
+          <quote rend="quotation" style="txt_Citation">Jamais le désespoir ne sera l’espérance.</quote>
+          <quote rend="quotation" style="txt_Citation">Les Français sont toujours Français ! </quote>
+          <p style="txt_Normal">Mais, certes, personne ne fera jamais vibrer son voisin en disant : « Les questions urgentes, ce sont les questions commerciales, financières et industrielles. »</p>
+          <p style="txt_Normal">S’il en est ainsi, c’est bien dommage. Et voilà, sans doute, une raison d’un autre délaissement, du délaissement des questions pédagogiques, qui ne font pas vibrer, mais qui sont pourtant, elles aussi, urgentes.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

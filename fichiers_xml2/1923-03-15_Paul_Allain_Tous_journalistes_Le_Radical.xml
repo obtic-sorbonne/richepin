@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1923_2</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">15/03/1923</term>
+        <term type="title">Tous journalistes</term>
+        <term type="author">Paul Allain</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Radical</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Paul Allain, « Tous journalistes », <hi style="typo_Italique" rend="italic">Le Radical</hi>, 15 mars 1923, p. 1.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Je veux parler des poètes, à propos de cet exquis Théodore de Banville que l'on a fêté hier. Mais oui, nos poètes ont été et sont tous, ou presque tous, journalistes — depuis qu'il y a des journaux.</p>
+  <p style="txt_Normal">Cela prouve que la poésie ne nourrit guère son homme et que, du moins en général, le métier de porte-lyre n'est pas un métier qui enrichit. Les belles rimes, certes, valent beaucoup d'or ; mais on ne les paie pas à leur prix et, s'il veut manger, le poète doit produire plus de prose que de vers.</p>
+  <p style="txt_Normal">Cela prouve aussi que le journalisme peut s'enorgueillir des plus beaux noms de France. Car, au risque de choquer pas mal de gens, je me permettrai de dire qu'une lyre de poète, de vrai poète, efface en éclat les plus nobles blasons.</p>
+  <p style="txt_Normal">Tout récemment, je proposais de prendre pour patron des journalistes le poète Théophile Gautier, qui fut un martyr de la « copie » alimentaire. Banville, lui, ne souffrit pas comme Gautier d'être journaliste ; mettons qu'il s'y amusa, pour nous amuser ; mais enfin, il le fut. Il le fut gentiment, joliment, comme il fut poète, avec des idées quelquefois, pas toujours, peut-être pas souvent, mais avec une fantaisie, une grâce, un charme et une perfection de forme qui ne faisaient jamais défaut.</p>
+  <p style="txt_Normal">Journaliste aussi, surtout à ses débuts, Victor Hugo. Journaliste, à la fin de sa vie, Lamartine succombant sous le faix de ses dettes et de ce Cours de littérature, qui n'était qu'un journal. Journaliste, Baudelaire ; journaliste, au <hi style="typo_Italique" rend="italic">Nain jaune</hi>, l'olympien Leconte de Lisle lui-même. Journalistes, ces deux frères siamois, Catulle Mendès et Armand Silvestre, qui étaient capables d'écrire autre chose que <hi style="typo_Italique" rend="italic">Pour lire au bain</hi> et que les Mésaventures du commandant Laripète.</p>
+  <p style="txt_Normal">Journaliste, Anatole France. Journalistes, François Coppée et le Touranien Jean Richepin, « dont le nom n'a pas de féminin ». Journalistes, Charles Maurras, Henri de Régnier, Fernand Gregh.</p>
+  <p style="txt_Normal">André Rivoire, Fernand Divoire, Ponchon, Marsolleau et combien d'autres qui m'excuseront de ne pas allonger, en les nommant, une liste déjà longue — et des plus probantes.</p>
+  <p style="txt_Normal">Je vous dis que nous pouvons être fiers de tous ces poètes qui sont nôtres.</p>
+  <p style="txt_Normal">Quand on inaugure des plaques et des statues en leur honneur, ne pourrait-on y inscrire qu'ils furent aussi journalistes ?</p>
+  <p style="txt_Normal">Paul ALLAIN.</p>
+  <p style="txt_Normal">P. S. - « Déterminance », m'a fait dire, hier, un aimable typo. Je ne suis pas le père de cet enfant.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1920_3</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">23/04/1920</term>
+        <term type="title">Jean Richepin au cinématographe</term>
+        <term type="author">Pierre Gille</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">La Dépêche coloniale</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Pierre Gille, « Jean Richepin au cinématographe », <hi style="typo_Italique" rend="italic">La Dépêche coloniale</hi>, 23 avril 1920, p. 3.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Jean Richepin au cinématographe. — C'est le premier académicien qui aura fait du cinématographe comme acteur ! Mais Jean Richepin, quoique académicien, n’oublie pas qu’il a été autrefois acteur, et n’oublie pas qu'il a écrit la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Il va tourner lui-même, tout comme Max Linder, tout comme Douglas Fairbancks, tout comme Charlot.</p>
+  <p style="txt_Normal">Parfaitement, Jean Richepin va devenir acteur de cinéma, vedette de l’écran, très vraisemblablement.</p>
+  <p style="txt_Normal">A la suite des pourparlers avec l’un des meilleurs metteurs en scène du moment, Mercanton. Jean Richepin a accepté de « tourner » dans <hi style="typo_Italique" rend="italic">Miarka, la Fille à l’ourse</hi>, aux côtés de Réjane.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

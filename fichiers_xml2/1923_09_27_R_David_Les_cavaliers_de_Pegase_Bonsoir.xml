@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1923</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1923-09-27</term>
+        <term type="title">Les cavaliers de “Pégase”</term>
+        <term type="author">R. David</term>
+        <term type="publisher">Bonsoir</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">R. David, « Les cavaliers de “Pégase” », <hi style="typo_Italique" rend="italic">Bonsoir</hi>, 27 septembre 1923, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Ils sont deux que l’infatigable coursier déposa un jour aux portes du Palais Mazarin, MM. Jean Richepin et Henri de Régnier.</p>
+          <p style="txt_Normal">Depuis lors, Pégase semble avoir oublié le chemin du quai Conti ; il conduit quelquefois les audacieux qui l’enfourchent jusqu’à la devanture d’un libraire, parfois il s’arrête devant un théâtre subventionné, une de ces antichambres de l’immortalité, mais le plus souvent il erre à l’aventure et, lassé d’une charge inutile, s’en débarrasse en quelque carrefour obscur.</p>
+          <p style="txt_Normal">Après qu’il eût porté ces deux poètes aux Immortels qui les ont accueillis, notre Pégase estima qu’il avait assez fait pour assurer la gloire de la Poésie Française.</p>
+          <p style="txt_Normal">« M. Jean Richepin est un écuyer de cirque, ou plutôt un beau saltimbanque — non pas un de ces pauvres merlifiches, hâves, décharnés, lamentables sous leurs paillons dédorés, les épaules étroites, les omoplates perçant le maillot de coton rosâtre étoilé de reprises, — mais un vrai roi de Bohême, le torse large, les lèvres rouges, la peau ambrée, les yeux de vieil or, les lourds cheveux noirs cerclés d’or, costumé d’or et de velours, fier, cambré, les biceps roulants, jonglant d’un air inspiré avec des poignards et des boules de métal ; poignards en fer-blanc et boules creuses, mais qui luisent et qui sonnent. »</p>
+          <p style="txt_Normal">Tel est le portrait que Jules Lemaître traçait en 1887 du poète des Gueux ; le délicat et malicieux Jules Lemaître, après nous avoir promené, cicerone tour à tour ironique et pudiquement effarouché, à travers l’œuvre singulière de M. Jean Richepin, nous avertit prudemment en refermant les portes du fantastique domaine, que le « saltimbanque » est supérieur à l’image qu’il en a présentée.</p>
+          <p style="txt_Normal">M. Jean Richepin est au milieu des académiciens actuels la plus étrange figure qui s’y puisse rencontrer : sa muse, franche ribaude, impudique et débraillée, a survécu à Villon, à Rabelais, à Mathurin Régnier, pour hanter le cerveau de ce vagabond magnifique et ancien normalien de se débattre entre les réminiscences de la littérature classique et les sauvages exigences d’un indomptable tempérament.</p>
+          <p style="txt_Normal">« <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> », les « Caresses, les « Blasphèmes », « La Mer » ont cependant ouvert les portes de l’Académie au poète, saltimbanque, roi de Bohème et bateleur ; les pieux historiens de la <hi style="typo_Italique" rend="italic">Revue des Deux-Mondes</hi>, les chastes industriels qui donnent aux jeunes filles leur pâture littéraire ont pardonné le chantre des souteneurs, mieux, ils l’ont appelé leur frère. Ils ont senti confusément à travers ces bavardages obscènes aux sonorités prodigieuses les manifestations d’un génie véritable ; il est puissant, énorme, redoutable.</p>
+          <p style="txt_Normal">« L’air « qu’il » boit ferait éclater leurs poumons ».</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

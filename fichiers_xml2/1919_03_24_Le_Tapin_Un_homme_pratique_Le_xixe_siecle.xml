@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1919</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1919-03-24</term>
+        <term type="title">Un homme pratique</term>
+        <term type="author">Le Tapin</term>
+        <term type="publisher">Le xixe siècle</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Le Tapin, « Un homme pratique », <hi style="typo_Italique" rend="italic">Le </hi><hi style="typo_" rend=" small-caps italic">xix</hi><hi style="typo_Exposant_Italic" rend="italic sup">e</hi><hi style="typo_Italique" rend="italic"> siècle</hi>, 24 mars 1919, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">L'un de nos plus séduisants conférenciers, le poète Jean Richepin, fut dernièrement sollicité par un imprésario américain d'entreprendre une série de conférences aux Etats-Unis.</p>
+          <p style="txt_Normal">Le « manager » offrait un pont d'or à l’académicien pour traverser l'Atlantique. Le traité fut signé. Aussitôt l'Américain tirant de sa poche un carnet de chèques, y inscrivit la somme fixée et tendit le papier au conférencier.</p>
+          <p style="txt_Normal">- Mais, fit observer Jean Richepin avec malice, c'est toute de même un peu imprudent de votre part de payer si longtemps d'avance. Supposez, par exemple, que je vienne à trépasser en cours de route à bord du paquebot qui me conduira à New-York.</p>
+          <p style="txt_Normal">L'autre réfléchit quelques secondes, puis avec le plus grand flegme :</p>
+          <p style="txt_Normal">- Qu'à cela ne tienne, cher monsieur, je gagnerai tout autant d'argent en exhibant à mon public… feu Jean Richepin !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

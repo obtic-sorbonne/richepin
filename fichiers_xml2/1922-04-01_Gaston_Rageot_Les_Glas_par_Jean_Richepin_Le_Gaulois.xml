@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1922</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1922-04-01</term>
+          <term type="title">Les Glas par Jean Richepin</term>
+          <term type="author">Gaston Rageot</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Gaulois</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Gaston Rageot, « <hi style="typo_Italique" rend="italic">Les Glas</hi> par Jean Richepin », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> avril 1922, p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Comme tous les grands poètes, Jean Richepin a été enflammé, durant sa vie entière, par la passion des mots, des rimes et des rythmes. A l'âge de ses plus troublantes audaces, il y avait, dans sa truculence, autant de cette frénésie verbale et rythmique que de véritable révolte morale. Il jouait avec le vocabulaire autant qu'avec les principes habituels de la conduite humaine.</p>
+          <p style="txt_Normal">Cette passion, certes, n'a pas diminué, et le dernier volume qu'il vient de publier, <hi style="typo_Italique" rend="italic">Les Glas</hi>, est aussi sonore des chants les plus souples, les plus riches, les plus variés aussi paré de rimes hardies et rares aussi nuancé de coupes et de rythmes originaux est savants d'une forme enfin aussi solide, aussi familière et aussi belle que les recueils de jadis. Mais cette passion s'est assagie, ou du moins ne brûle plus que dans une âme devenue plus grave, plus proche de la mélancolie que de la révolte, de la résignation que de la colère. La pièce liminaire « Teintez, les Glas », donne, comme un puissant accord, le ton de l'œuvre entière.</p>
+          <p style="txt_Normal">Toutes les sensations du poète, celles qui jadis l'exaltaient, semblent transposées maintenant dans le mode mineur, simples thèmes à la tristesse et aux regrets. Ainsi s'adresse-t-il au vent d'automne, emportant les feuilles mortes :</p>
+          <quote rend="quotation" style="txt_Citation">Ce qui, par toi, roule aux ornières,</quote>
+          <quote rend="quotation" style="txt_Citation">Ce sont nos amours printanières,</quote>
+          <quote rend="quotation" style="txt_Citation">Nos serments sous les bois d'été,</quote>
+          <quote rend="quotation" style="txt_Citation">Nos baisers longs dans les ravines</quote>
+          <quote rend="quotation" style="txt_Citation">Et toutes les chansons divines</quote>
+          <quote rend="quotation" style="txt_Citation">Où nos rossignols ont chanté.</quote>
+          <p style="txt_Normal">Richepin s'inspire aujourd'hui de la pathétique et simple évocation du Souvenir… Il a parcouru tout le cycle d'une magnifique destinée poétique, connu les pays, les êtres, éprouvé les passions et la gloire, et il a l'impression que ce cycle, maintenant, se ferme et qu'il revient, comme tous les hommes, au point de départ. Il écrit une « épître dans le goût ancien », car la seule chose qui ne change pas dans l'homme, c'est l'humaniste, et, songeant à tous ces horizons vainement parcourus, il conclut :</p>
+          <quote rend="quotation" style="txt_Citation">Tant qu'après avoir fait tout le tour de la terre, </quote>
+          <quote rend="quotation" style="txt_Citation">Aucun ciel, pour vos yeux, n'ayant plus de mystère,</quote>
+          <quote rend="quotation" style="txt_Citation">On revient simplement au coin d'où l'on partit, </quote>
+          <quote rend="quotation" style="txt_Citation">Sous le ciel qu'on voyait quand on était petit. </quote>
+          <p style="txt_Normal">Jean Richepin est un des maîtres de la langue française tous ceux qui aiment le génie de notre nation lui doivent une reconnaissance fervente pour son attachement à notre beau parler et pour son savoir il est aussi le poète qui a su faire chanter tous les instruments de l'orchestre poétique, depuis le fauve olifant de la passion, comme disait Verlaine, jusqu'au violon de la mélancolie et au violoncelle de la douleur. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

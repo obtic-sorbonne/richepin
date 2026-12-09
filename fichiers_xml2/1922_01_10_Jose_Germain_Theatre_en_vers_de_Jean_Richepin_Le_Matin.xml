@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1922</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1922-01-10</term>
+        <term type="title">“Théâtre en vers” de Jean Richepin</term>
+        <term type="author">José Germain</term>
+        <term type="publisher">Le Matin</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">José Germain, « “<hi style="typo_Italique" rend="italic">Théâtre en vers</hi>” de Jean Richepin », <hi style="typo_Italique" rend="italic">Le Matin</hi>, 10 janvier 1922, p. 6.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Nous avons assisté récemment, à la Porte-Saint-Martin, à la reprise du <hi style="typo_Italique" rend="italic">Chemineau</hi>. Et quoiqu'il y eut dans la salle, bon nombre d'anciens combattants, de chemineaux de guerre qui comprennent mal, maintenant l'enthousiaste manie de courir les grandes routes et de préférer la belle étoile au ciel de lit, le célèbre drame faisait grand effet sur le public. C'est que, poète de l'aventure, l'héroïsme, de la féerie ou de la vie paysanne, toujours Jean Richepin pratiqua cet, psychologie franche et saine, intelligible aux foules, et que toujours celles-ci seront sensibles à la sonorité de ce lyrisme d'un de plus grands magiciens du verbe, qui retentit dans ces trois volumes : <hi style="typo_Italique" rend="italic">A travers l'Etoile</hi>, <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, <hi style="typo_Italique" rend="italic">le Flibustier</hi>, <hi style="typo_Italique" rend="italic">Par le Glaive</hi>, <hi style="typo_Italique" rend="italic">Vers la joie</hi>, <hi style="typo_Italique" rend="italic">la Martyre</hi> et <hi style="typo_Italique" rend="italic">le Chemineau</hi>.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

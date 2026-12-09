@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1919_9</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">13/05/1919</term>
+          <term type="title">Revue des livres</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Information financière</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Revue des livres », <hi style="typo_Italique" rend="italic">L’Information financière, économique et politique</hi>, 13 mai 1919, p. 5.</head>
+          <p style="txt_Normal">Et voici encore deux volumes de vers sur la guerre.</p>
+          <p style="txt_Normal">M. Jean Richepin, dans la préface de ses <hi style="typo_Italique" rend="italic">Poèmes durant la Guerre</hi>, écrit modestement que les pièces incluses dans ce livre ne sont que des pièces de « circonstance, commandées à un poète qui fait sa partie dans des cérémonies publiques. Evidemment si M. Jean Richepin devait publier la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, les Blasphèmes et les Caresses, on ne pourrait que malaisément et injustement le juger d’après ces poèmes d’actualité « sur prière ». En les composant, Jean Richepin dut s’asservir à quelques nécessités telles que le caractère officiel des réunions où on le conviait à chanter, les collectivités qu’il avait mission d’animer et qui étaient en proie à des émotions, des angoisses et à des espérances. Ces émotions, ces espérances M. Jean Richepin était invité par les pouvoirs publics à les traduire. L’âme des foules devait se reconnaître, prendre conscience d’elle-même en lui. Son excellente diction vint à son secours : car Jean Richepin est un diseur merveilleux et au surplus l’effet de ses récitations sur le public fut toujours irrésistible. Il restait à savoir ce qui, à la lecture, demeurait de ces déclamations triomphales, et si la personnalité du poète des Gueux et de la Mer avait su dominer, je ne dis pas la banalité des cérémonies, mais leur « officialité ». Poésies de circonstances, certes, mais de quelles circonstances ! Pour avoir été commandées à l’Académicien, elles dépassaient assurément la cantate, et pour être resserrées dans le cadre étroit des cérémonies, qui donc les eût empêchées de s’envoler ? On savait que leur auteur n’était pas de ceux que les heures tragiques avaient pu laisser impassible. C’est pourquoi les <hi style="typo_Italique" rend="italic">Poèmes durant la guerre</hi> valent d’être lus. Et d’ailleurs Jean Richepin y célèbre des rois et des reines qui furent héroïques. Il y vante les mérites de nations qui se sont levées pour une idée. Il élève son vers en faveur de généraux et de soldats — qui furent les vainqueurs de la grande guerre. Il n’oublie ni les drapeaux déchiquetés par la mitraille, ni ces lâches oiseaux de nuit, les gothas. Odes, quatrains, poèmes — Jean Richepin s’y montre partout lyrique, avec verve, enthousiasme, et opportunité. Nulle contrainte apparente en ces expansions poétiques : sa belle sincérité y rachète la commande. Les Châtiments n’avaient pas été demandés à Victor Hugo par Napoléon III : mais ce furent poésies de circonstance, que dictaient les justes passions du jour. Elles sont restées, — et le temps, s’il estompe les haines politiques, n’a point diminué leur valeur.</p>
+          <p style="txt_Normal">Sans atteindre à la hauteur de notre plus grand poète, dans les Poèmes de Guerre, M. Jean Richepin fut émouvant et noblement inspiré autant qu’il convenait. Bien qu’il les eût composés de loisir, M. Jean Richepin aurait pu, se dressant soudain parmi son auditoire, improviser d’enthousiasme et, de verve des pièces où, s’agissant de Belgique il s’écriait :</p>
+          <p style="txt_Normal">O, petit peuple à la grande dame Par qui le droit sera vainqueur. Et il est certain qu’on ne pouvait mieux dire, ni plus simplement. Les amis de la poésie et des lettres trouveront un plaisir d’une autre qualité sinon plus délicat, a lire les vers dédiés aux latins, aux Roumains, à Rome</p>
+          <p style="txt_Normal">...Dont l’héritage a mis en notre main Ce sceptre d’être les soldats du genre humain.</p>
+          <p style="txt_Normal">Mais Jean Richepin n’oublie pas que le but de la guerre, c’est la paix. Et s’il vitupère contre les Allemands, c’est pour leur reprocher leurs méthodes barbares et leur amour de la guerre. Et j’aurais voulu citer la pièce inspirée à Jean Richepin par « le miracle de la Marne » où l’on trouvera des vers dignes d’être retenus par les anthologies qui voudront réserver une place à une période de l’histoire de la poésie française.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1919</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1919-12-29</term>
+        <term type="title">Les Hydropathes</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Matin</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Les Hydropathes », <hi style="typo_Italique" rend="italic">Le Matin</hi>, 29 décembre 1919, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">On ne peut plus douter qu'après les jours de pire angoisse, la paix souriante ne soit venue.</p>
+          <p style="txt_Normal">Hier, le grand amphithéâtre de la Sorbonne, dont ce n'est pas l'instant de réveiller les échos pathétiques, a retenti d'accents inattendus. Devant M. Léon Bérard, ministre de l'instruction publique, et Mme Sarah Bernhardt, de jeunes voix ont chanté en chœur :</p>
+          <quote rend="quotation" style="txt_Citation">Proclamons les principes de l'art,</quote>
+          <quote rend="quotation" style="txt_Citation">Attention, que personne ne bouge</quote>
+          <quote rend="quotation" style="txt_Citation">La terre glaise c'est comme le homard,</quote>
+          <quote rend="quotation" style="txt_Citation">Lorsque c'est cuit, ça devient tout rouge. </quote>
+          <p style="txt_Normal">M. Léon Bérard s'amusait beaucoup Mme Sarah Bernhardt n'avait jamais tant ri et l'on songeait bien peu à l'intuitif M. Bergson. </p>
+          <p style="txt_Normal">Les Hydropathes célébraient l'anniversaire de leur fondation.</p>
+          <p style="txt_Normal">Aux alentours de 1880, les Hydropathes étaient des littérateurs et musiciens qui, fidèles à la rive gauche, à leur cher quartier Latin, décidaient d'établir sur ces bords une concurrence, directe et désintéressée, au Chat-Noir rive-droitier dont le gentilhomme cabaretier Salis inclinait, de plus en plus, à faire une boutique. Les Hydropathes ne se réunissaient pas encore à la Sorbonne ils tenaient leurs assises au Chalet, disparu, de la rue de Rennes, ou dans un débit du quai Saint-Michel. Parmi eux se trouvaient plusieurs illustrations d'aujourd'hui, dont M. Edmond Haraucourt conservateur du musée de Cluny, par amour de la rive gauche, et M. Jean Richepin, qui retrouve sous la Coupole son rival chat-noiresque, M. Maurice Donnay.</p>
+          <p style="txt_Normal">L'idée est jolie des Hydropathes « arrivés d'offrir une fête aux jeunes gens des Ecoles, en souvenir des jeunes hommes qu'ils furent, pour qu'après l'honneur, la vaillance, soit entretenue chez nous la saine tradition du rire et de l'art aimable.</p>
+          <p style="txt_Normal">Si l'on chanta les chœurs de Ch. Cros et de Lorin, on fit entendre aussi les farouches élégies de Rollinat, les vers tremblants de Rodenbach, des chansons du bon Mac-Nab, de Fragerolle et, clamé par Paul Mounet, le cantique de pitié qu'est, sous l'enveloppe narquoise, la <hi style="typo_Italique" rend="italic">Revanche des Bêtes</hi>, de cet Emile Goudeau qui mérita si bien de donner son nom à une place montmartroise. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

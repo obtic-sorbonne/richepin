@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1919</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1919-01-05</term>
+        <term type="title">Réception du maréchal Joffre</term>
+        <term type="author">Pierre de Quirielle</term>
+        <term type="publisher">La Lecture</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pierre de Quirielle, « Réception du maréchal Joffre », <hi style="typo_Italique" rend="italic">La Lecture</hi>, 5 janvier 1919, p. 7.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le tambour académique résonne dans l’enceinte du Palais Mazarin ; il annonce, cette fois, l’entrée du vainqueur de la Marne. Au lieu de suivre le récipiendaire, comme d’habitude, le cortège des académiciens, des membres de l’Institut, dont le nombre est tout à fait inaccoutumé, dont beaucoup ont revêtu l’habit vert, le précède. Le tambour retentit encore : c’est le maréchal en tenue de campagne. Quand il pénètre dans la salle, l’assistance qui s’y presse un peu plus que vous ne l’imaginez lui fait une ovation difficile à décrire ; ce sera la première de celles qui éclateront, unanimes et spontanées, au cours d’une séance exceptionnelle par sa breveté, sa solennité et l’enthousiasme qui n’a cessé de l’animer.</p>
+          <p style="txt_Normal">Quelqu’un avait prédit tout cela, très exactement, il y a plus de trente-trois ans, moins les noms des personnages et des traits de circonstance qu’il ne pouvait prévoir. Ce quelqu’un, c’est Ernest Renan, qui a eu un peu aussi les honneurs de la séance. Recevant Lesseps à l’Académie, il avait alors prédit l’élection du général qui nous ramènerait un jour la victoire ; il avait annoncé que sa réception serait un événement académique d’importance. « Oh ! la belle séance, s’écriait-il. Heureux celui qui la présidera ! » L’heureux directeur d’hier, M. Jean Richepin, est un artiste incomparable pour jouer sur le clavier des effets dramatiques, oratoires et de lecture ; il a tiré de celui-ci tout le parti possible par la manière dont il a lu, amené et détaché cette vision prophétique de Renan.</p>
+          <p style="txt_Normal">« La politique et la guerre, disait encore Renan à l’Académie, le 23 avril 1885, sont de trop hautes applications de l’esprit pour que nous les ayons jamais négligées. » Il citait des exemples. Le 19 décembre 1918, il y avait à l’Académie le président Wilson ; entré avec M. Poincaré, après le maréchal Joffre, il fut accueilli par une ovation qui s’est renouvelée, plus forte, quand le maréchal eut prononcé son nom. Il y avait M. Venizélos. Ce sont des figures qui retiennent l’attention. Que dire de celle que le public prête au maréchal Joffre qui, entre ses deux parrains, M. de Freycinet et M. Hanotaux, lit d’une voix posée et calme le discours qui devait être un éloge de Jules Claretie ?</p>
+          <p style="txt_Normal">Il a beaucoup loué le patriotisme de son prédécesseur ; il a très peu parlé de sa vie et de ses écrits. L’aimable et heureux Claretie a eu le bonheur d’être reçu aussi par Renan avant d’être loué par Joffre. Le premier lui donna quelques paroles de chaleureuse amitié, puis il entama, dans le plus beau langage, une critique assez sévère de la littérature du siècle dernier et de l’œuvre de la Révolution. Le maréchal Joffre a choisi, dans cet autre discours de Renan, un passage qui peut être tourné en faveur de la Révolution pour servir d’introduction à son propre discours académique. Discours qui n’est pas long et qui a transporté l’auditoire ; à côté de l’éloquence simple, il montre assez souvent ce qu’il est permis d’appeler de l’adresse. Il a celle, se distinguant par l’allure et les dimensions des discours d’aujourd’hui, de rentrer ainsi dans la vraie tradition d’autrefois.</p>
+          <p style="txt_Normal">L’éloge du poilu, le tableau de la guerre, l’appréciation de l’effort de toutes les armées alliées, celle de l’effort de l’armée et de la nation françaises, par le maréchal Joffre, ses souvenirs d’Amérique, ce sont des morceaux qui portent. Il a parlé de la loi de trois ans ; il a défendu la préparation et le rôle de l’état-major. Il a loué au passage le maréchal Foch, qui, à son tour, dans quelques mois, viendra prendre séance. Un jour, au grand siècle, Racine a fait l’éloge de Corneille à l’Académie. Les parallèles de ce genre rappellent La Bruyère.</p>
+          <p style="txt_Normal">M. Jean Richepin, qui n’a guère été plus long que le maréchal, a bien comparé la victoire de la Marne aux chefs-d'œuvre de notre littérature classique. Et peut-être ne faudrait-il pas presser de trop près de semblables comparaisons. Mais qui pourrait songer à une objection quand l’éloquence magnifique de M. Richepin les fait vibrer avec la voix qui martelait jadis les alexandrins adaptés de Shakespeare ? On ne sait ce qu’il faut admirer le plus, chez lui, les envolées lyriques ou le talent prestigieux du lecteur. Il dit la Marne, la victoire de France, « la chanson de Joffre » ; il lit les fameux ordres du jour de la Marne. On serait tenté de diviser sa harangue en deux parties : avant la lampe, depuis la lampe. La première a été lue debout, ce qui n’est pas l’usage pour un discours de directeur ; puis il a été contraint de s’asseoir pour lire sous l’abat-jour vert d’une lampe à huile à laquelle fut substituée, quelques instants après, une ampoule électrique dépolie. Au bout de peu de temps aussi l’éloquence du verbe et du geste avait repris toute son ampleur dans la lecture assise de M. Jean Richepin.</p>
+          <p style="txt_Normal">Pierre de Quirielle.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

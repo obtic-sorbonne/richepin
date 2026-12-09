@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1922</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1922-11-07</term>
+        <term type="title">La Vie littéraire – Contes sans morale, par Jean Richepin</term>
+        <term type="author">Henri de Régnier</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henri de Régnier, « La Vie littéraire – Contes sans morale, par Jean Richepin », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 7 novembre 1922, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal" rend="ad_localRetroNews">[…]</p>
+          <p style="txt_Normal">Comme la plupart des poètes modernes, M. Jean Richepin n'est pas sans ravoir ressenti l'influence de Baudelaire. Le poète de <hi style="typo_Italique" rend="italic">La Chanson des gueux</hi> n'est pas sans analogie avec le poète des <hi style="typo_Italique" rend="italic">Bohémiens en voyage</hi>, du <hi style="typo_Italique" rend="italic">Vin des chiffonniers</hi>, du <hi style="typo_Italique" rend="italic">Vin de l’assassin</hi>. M. Richepin a respiré cette atmosphère baudelairienne et elle a passé dans son souffle puissant, mais le violon pathétique de Baudelaire et son orgue liturgique se sont changés aux mains de M. Jean Richepin en un buccin éclatant d'où il tire de vibrantes sonorités. La verve lyrique de M. Richepin, faite d'éloquence et de mouvement, l'emporte loin des jardins clos où Baudelaire cultive ses « fleurs maladives » et distille leurs parfums concentrés. Mais ce n'est pas de M. Jean Richepin poète qu'il doit s'agir ici, c'est de M. Jean Richepin conteur. </p>
+          <p style="txt_Normal">C'est, en effet, un volume de contes qu'il nous propose aujourd'hui, et même de contes « sans morale », ce qui ne veut point dire que ce soient des contes « immoraux » tels que ceux que publia jadis, sous le pseudonyme de Chamipavert, Pétrus Borel, le Lycanthrope. Les <hi style="typo_Italique" rend="italic">Contes sans morale</hi> de M. Jean Richepin ne sont ni moraux ni immoraux et n'ont aucun dessein de prouver ou d'enseigner quoi que ce soit à qui que ce soit. Ils se contentent de nous présenter des hommes et des femmes, des gens en un mot, en des situations singulières, tragiques, mystérieuses, comiques. Ces gens, M. Richepin les tire soit de sa mémoire, soit de son imagination, et nous les peint en traits nets et marqués, en couleurs vives et franches, car il faut qu'ils se fixent rapidement dans notre esprit et que nous nous les représentions avec force. Nous ne devons, en effet, les apercevoir qu'un instant dans l'anecdote où ils figurent et dans l'attitude qu'ils nous offrent. A ces brefs croquis de personnages et d'événements, M. Jean Richepin apporte, avec un art magistral, une ironie amusée et une bonne humeur savoureuse. Les histoires qu'il nous conte sont de l'observation la plus pittoresque ou de la fantaisie la plus imprévue, et M. Richepin nous les conte avec une solide aisance, dans une langue robuste et saine qui, tout en étant écrite, demeure parlée. On sent que M. Richepin a pris plaisir à se souvenir ou à inventer ces courts récits, les uns farouches ou terribles, les autres d'un comique copieux et dru et, d'une irrésistible cocasserie. De ces derniers je ne citerai que « Un Monstre » et l'étonnante farce qui a pour titre « Les Deux Borgnes ». Tout le volume, d'ailleurs, est de belle et verveuse qualité narrative. J'y retrouve le conteur du <hi style="typo_Italique" rend="italic">Coin des Fous</hi> et des <hi style="typo_Italique" rend="italic">Morts bizarres</hi>, et, çà et là, le poète de <hi style="typo_Italique" rend="italic">La Chanson des gueux</hi>. C'est toujours une belle rencontre.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1919_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1919-02-01</term>
+          <term type="title">La Haine nécessaire</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Revue</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « La Haine nécessaire », <hi style="typo_Italique" rend="italic">La Revue</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> février 1919, p. 348.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La haine nécessaire</hi>, par le Commandant Henri Carré. (Maréchal, éd.) Avec son talent incisif et sa documentation coutumière, l’auteur s’efforce de créer une doctrine de haine intégrale à l’égard du peuple allemand d’aujourd’hui et de demain.</p>
+          <p style="txt_Normal">Tout ce qu’on a pu invoquer dans le sens de cette doctrine, le Commandant Carré l’a fait avec une profusion d’arguments.</p>
+          <p style="txt_Normal">Après avoir examiné la « haine allemande », telle qu’elle a été enseignée par ses maîtres, par les ministres de sa religion, par ses chants, par ses images et telle qu’elle a été pratiquée par les femmes et les soldats allemands, l’auteur prêche les bienfaits et les nécessités d’une « haine sacrée » contre une « haine impie ». Il combat les sceptiques, les indifférents, les égoïstes, les théoriciens de la générosité, de même que les partisans de la haine temporaire, les métaphysiciens et les moralistes chrétiens.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Revue</hi> a eu l’occasion d’expliquer sa façon de voir à plusieurs reprises : et les campagnes que nous avons menées contre l’Allemagne non seulement pendant mais aussi avant la guerre, ont suffisamment prouvé que nous n’avons jamais eu à son sujet la moindre illusion. Il nous semble cependant que l’expiation totale des fautes et des crimes commis par l’Allemagne, le principe de restitution territoriale et des réparations rigoureusement appliqué et réalisé, la destruction de son militarisme et la disparition successive de ses instincts antisociaux, finiront par rapprocher l’Allemagne des autres pays civilisés. Après tout, la guerre actuelle n’était point une guerre de races, mais une guerre de mentalités, dont l’opposition pourra s’atténuer avec le temps, afin de rendre la paix « internationale » solide et durable et la société des nations pratique et viable.</p>
+          <p style="txt_Normal">Dans l’intervalle, tous les doctrinaires de la haine rencontreront sans doute parmi les victimes directes ou indirectes de la guerre, un accueil bienveillant et parfois enthousiaste.</p>
+          <p style="txt_Normal">Dans sa courte préface, M. Jean Richepin, renchérit encore sur les idées émises par le Ct Carré. Voici une phrase typique qui mériterait d’être conservée pour l’édification de la postérité :</p>
+          <p style="txt_Normal">« S’il est possible qu’il fleurisse encore quelque part dans l’âme française, une dernière fleur de pitié pour ces brutes, il faut l’en extirper comme une fleur de poison et en faire de la cendre et du fumier... »</p>
+          <p style="txt_Normal">Il nous dit aussi qu’il faut laisser « fleurir en nous la fleur de la haine implacable, sans rémission, sans exception, justicière et vengeresse ayant pour épanouissement suprême l’amour entre tous les enfants de la terre, une fois <hi style="typo_Italique" rend="italic">Caïn exterminé</hi> ».</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

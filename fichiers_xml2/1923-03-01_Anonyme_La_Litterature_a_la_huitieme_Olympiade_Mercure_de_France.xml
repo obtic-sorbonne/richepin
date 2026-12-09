@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1923</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1923-03-01</term>
+          <term type="title">La Littérature à la huitième Olympiade</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Mercure de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « La Littérature à la huitième Olympiade », <hi style="typo_Italique" rend="italic">Mercure de France</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mars 1923, p. 570.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Les organisateurs de la huitième Olympiade qui se tient à Paris en 1924 ont le souci de fournir, à l’exemple de l’antiquité, un champ d’observation aux artistes dans le domaine des Sports. Un jury international décernera aux trois meilleures œuvres de l'Architecture, de la Peinture, de la Sculpture, de la Musique et de la Littérature, la Médaille Olympique de vermeil, d’argent ou de bronze. Bien entendu ne seront admises au concours que les œuvres inédites inspirées de l’idée sportive. Le jury pour la littérature est ainsi composé : Président : M. Jean Richepin. Membres : MM. Gabriel d’Annunzio ; Maurice Barrès ; Henri Bidou ; Johan Bojer; Marcel Boulenger; Albert Bourdariat; le Comte Clary ; le Comte Jean de Castellane ; Paul Claudel; Maurice Donnay ; Robert de Fiers; Jean Giraudoux ; Blasco Ibanez ; Edmond Jaloux ; Jelinek; Rudyard Kipling; Maeterlinck; Mérejkovski; Mme la Comtesse de Noailles ; MM. Jean de Pierrefeu; le Marquis de Polignac ; Marcel Prévost; Henri de Régnier ; Georges Salles ; Tcheng-Loh ; Jacques de Saint Pastou; Albert Thibaudet; Paul Valéry; Mil* Selma Lagerlœf. Les œuvres admises au concours (lyriques, dramatiques ou romanesques) ne devront pas excéder 1000 vers ou 20.000 mots pour la La Commission des Arts de la VIIIe Olympiade a son siège, 30, rue de Grammont, à Paris.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
