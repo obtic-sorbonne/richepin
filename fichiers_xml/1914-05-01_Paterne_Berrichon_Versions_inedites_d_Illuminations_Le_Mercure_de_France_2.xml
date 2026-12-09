@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1914</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1914-05-01</term>
+          <term type="title">Versions inédites d’ « Illuminations</term>
+          <term type="author">Paterne Berrichon</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Mercure de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Paterne Berrichon, « Versions inédites d’ « Illuminations », <hi style="typo_Italique" rend="italic">Le Mercure de France</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mai 1914, p. 28-30</head>
+          <p style="txt_Normal">Les feuillets manuscrits des versions de poèmes d’Arthur Rimbaud qu’on va lire nous ont été communiqués par leur possesseur : M. Jean Richepin. Nous lui en exprimons notre bien vive et très affectueuse gratitude. </p>
+          <p style="txt_Normal">On sait que Jean Richepin compta, un temps, parmi les amis de Rimbaud. C’était en 1872. Rimbaud, après avoir quitté les Parnassiens, était revenu, à diverses reprises, de mai à juillet, faire de courts séjours à Paris. Autour de Jean Richepin se groupaient alors quelques jeunes poètes. Sous la dénomination de « Vivants », dans la bataille littéraire, ils levaient des étendards contre le « Parnasse », contre le groupe de ceux qui, dans la <hi style="typo_Italique" rend="italic">Saison en Enfer</hi>, sont appelés « les amis de la mort ». Il était dans l’ordre naturel des choses que le poète, le prophète des <hi style="typo_Italique" rend="italic">Illuminations</hi>, s’éloignât du clan des Parnassiens si adverse à son caractère et à ses visées, du clan des « arriérés de toutes sortes », des « infâmes infirmes dont le démon ne peut rester qu’aux lieux où l’aumône est sûre », pour venir rejoindre des âmes de volonté plus jeune, plus saine et plus libre. On doit penser que, malgré le peu de durée de ses présences parmi le nouveau groupe, il n’en fut pas le moins exubérant. En tout cas, Richepin garde de lui dans son souvenir une trace ineffaçable, et, dans sa maison, la mémoire d’Arthur Rimbaud est pieusement, célébrée. </p>
+          <p style="txt_Normal">« J’eus—nous écrivait-il récemment — la joie de le connaître assez intimement. Nous le considérions, quelques camarades et moi (Forain, Ponchon, Nouveau, entre autres), comme l’adolescent de génie qu'il était. Nous fûmes seuls, alors, à penser ainsi. Je n’ai jamais changé d’avis là-dessus. J’estime, en particulier, que le grand Verlaine seconde et dernière manière n’eût pas existé sans l’influence de Rimbaud. » Et, en effet, Jean Richepin, non seulement reconnaît et enseigne dans l’intimité et le tête-à-tête la valeur exceptionnelle du poète, mais encore il la proclame souventes fois au cours de ses conférences si suivies. Cela, du reste, nous confirme dans cette opinion : que les Symbolistes, à la suite de Verlaine très injuste dans la biographie des <hi style="typo_Italique" rend="italic">Hommes d'Aujourd’hui</hi>, ont méconnu l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, en qui, derrière le succès et les honneurs actuels, sous le classique manteau, sous la toge romaine, nous voyons, nous, une façon de poète maudit. N’était-ce pas aussi le sentiment d’Arthur Rimbaud, lorsque, en 1891, à Roche, sur son lit de souffrances, il s’intéressait aux proses de Richepin dans les Annales et en recommandait la lecture à sa sœur Isabelle ? L’on aura peut-être, un jour, la preuve de la justesse de cette intuition. </p>
+          <p style="txt_Normal">Encore que les trois premiers des suivants poèmes de Rimbaud ne présentent pas, quant au texte, de variantes très nombreuses et que, seul, le quatrième offre une grande dissemblance avec la version jusqu’ici connue, il nous a paru nécessaire, à cause du dispositif général, indiqué de la main de l’auteur au verso du dernier feuillet, de publier l’ensemble, le tout formé par ces quatre pièces. </p>
+          <p style="txt_Normal">On y reconnaîtra cette sorte de mystique matérialiste qui inspira <hi style="typo_Italique" rend="italic">Mémoire</hi>, poème un peu antérieur et dont nous avons donné une analyse, une explication dans <hi style="typo_Italique" rend="italic">Jean-Arthur Rimbaud, le Poète</hi>. Pourtant, ici, cette mystique n’est pas sans s’orner çà et là de catholicisme : car, qu’il l’ait voulu ou non, Rimbaud ne cessa jamais d’être catholique. </p>
+          <p style="txt_Normal">Les <hi style="typo_Italique" rend="italic">Fêtes de la Patience</hi> semblent avoir été écrites à Paris, un peu après la <hi style="typo_Italique" rend="italic">Comédie de la Soif</hi>, qui, elle, doit être exactement contemporaine de <hi style="typo_Italique" rend="italic">Mémoire</hi> et avoir été écrite, de même que ce dernier poème, à Charleville. Dans ces <hi style="typo_Italique" rend="italic">Fêtes de la Patience</hi>, comme dans <hi style="typo_Italique" rend="italic">Mémoire</hi>, la méthode d’inspiration du poète est tangible. S’il est dans la nature, c’est pour écarter, déchirer le rideau des apparences ; pour se plonger au sein des éléments, dans le mystère même de la création ; pour s’imprégner de ce mystère, le faire sien, et pour nous le restituer. Et cela est sans doute ce qui expliquerait le mieux pourquoi, chez lui, les mots les plus courants prennent un sens si nouveau en même temps que si plein, si complexe en même temps que si dense ; pourquoi ces mots débordent leur texture et viveut d’une telle vie lumineuse et procréatrice. En opposition à la doctrine de l’art pour l’art, qui était de mode en 1872, c’est bien là, comme il l’a indiqué lui-même dans la lettre contenant la théorie du voyant, de l’âme pour l’âme. Et l’étrange et si délicat frémissement de ces vers, dont toute rhétorique est absente, qui ont un rythme de complaintes populaires, de poésie unanime, est obtenu par le jeu le plus subtil de la rime discrète, de l’assonance et de l’allitération dans le nombre et la mesure les plus fuyants et pourtant les plus précis ; il s’adapte et se confond de merveilleuse façon à la présence de la pensée dans l’inconnu, inconnu dont Rimbaud vient d’explorer les profondeurs et les hauteurs, et qu’il veut nous raconter, nous confesser prophétiquement, avec tous ses sens, tout son cœur, toute son intelligence, avec son humanité. </p>
+          <p style="txt_Normal">On retirerait profit — croyons-nous — à confronter les versions publiées dans les <hi style="typo_Italique" rend="italic">Œuvres de Arthur Rimbaud</hi> avec celles-ci, qui leur sont antérieures. Au point de vue de la technique musicale, la comparaison des deux textes d’<hi style="typo_Italique" rend="italic">Age d'Or </hi>est particulièrement instructive. Il semble que ce poème, ici, n’est pas achevé ; la quatrième strophe, que nous reproduisons typographiquement selon que Rimbaud l'a tracée en diverses écritures, paraît être de rédaction provisoire. </p>
+          <p style="txt_Normal">Quant aux conditions temporelles dans lesquelles furent élaborées ces choses, Rimbaud nous en instruit lui-même par la lettre, si remarquable, adressée de Paris à Ernest Delahaye en juin de cette année 1872 (1) et où, entre autres passages très délicats, on lit : « Les rivières ardennaises et belges, les cavernes, voilà ce que je regrette... Maintenant, c’est la nuit que je travaille. De minuit à cinq heures du matin. Le mois passé, ma chambre, rue Monsieur-le Prince, donnait sur un jardin du lycée Saint-Louis. Il y avait des arbres énormes sous ma fenêtre étroite. A trois heures du matin, la bougie pâlit : tous les oiseaux crient à la fois dans les arbres : c’est fini. Plus de travail. Il me fallait regarder les arbres, le ciel, saisis par cette heure indicible, première du matin. Je voyais les dortoirs du lycée, absolument sourds. Et déjà le bruit saccadé, sonore, délicieux des tombereaux sur les boulevards. Je fumais ma pipe-marteau en crachant sur les tuiles, car c’était une mansarde, ma chambre. A cinq heures, je descendais à l’achat de quelque pain ; c’est l’heure. Les ouvriers sont en marche partout. C’est l’heure de se soûler chez les marchands de vins, pour moi. Je rentrais manger, et me couchais à sept heures du matin, quand le soleil faisait sortir les cloportes de dessous les tuiles. Le premier matin, en été, et les soirs de décembre, voilà ce qui m’a ravi toujours ici. — Mais, en ce moment, j’ai une chambre jolie, sur une cour sans fond mais de trois mètres carrés. — La rue Victor-Cousin fait coin sur la place de la Sorbonne par le café du Bas-Rhin, et donne sur la rue Soufflot, à l’autre extrémité. — Là, je bois de l’eau toute la nuit, je ne vois pas le matin, je ne dors pas, j’étouffe. Et voilà. » Ces quelques lignes, nous semble-t-il, autant quoique d’une autre manière que la théorie du voyant, antérieure, expliquent le système de travail employé par Rimbaud pour s’exaspérer l’intelligence jusqu’à la divination et pour placer son esprit au-delà des ordinaires contingences. Avril 1914. </p>
+          <p style="txt_Normal">PATERNE BERRICHON.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

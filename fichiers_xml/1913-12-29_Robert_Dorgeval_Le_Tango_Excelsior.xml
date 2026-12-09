@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913_19</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">29/12/1913</term>
+          <term type="title">Le Tango</term>
+          <term type="author">Robert Dorgeval</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Excelsior</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Robert Dorgeval, « Le Tango », <hi style="typo_Italique" rend="italic">Excelsior</hi>, 29 décembre 1913, p. 9.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal" rend="TEI_local_centre_gras">La pièce nouvelle de M. et Mme Jean Richepin est une comédie de jeunesse et d’amour.</p>
+          <p style="txt_Normal">La vogue du tango ne cesse d’augmenter depuis quelques années. La danse à la mode a reçu sa consécration académique, grâce au discours éloquent de M. Jean Richepin. Elle brillera ce soir au théâtre de l’Athénée. Le Tango, tel est, en effet, le titre de la pièce nouvelle qu'on applaudira. Elle est due à la collaboration de Mme Jean Richepin et de son illustre mari. C'est dire la curiosité qu'elle va susciter.</p>
+          <p style="txt_Normal">Un jour que M. et Mme Jean Richepin virent danser le, tango, ils furent séduits par sa grâce, sa souplesse, sa langueur. L'idée leur vint de porter à la scène un couple très moderne, très jeune, surexcité par la vie rapide, en express, en auto, en aéroplane. L'éminent académicien et Mme Jean Richepin se demandèrent si ce couple a le temps d'aimer. D'aucuns en doutent.</p>
+          <p style="txt_Normal">— C'est un tort, déclarent les auteurs, car l'amour souffle où il veut, d’où il veut, quand il veut, et, précisément, l’amour souffle dans notre pièce, grâce au tango. Nous disons : le tango, car, nous estimons que cette danse marque une époque comme la diligence en désigne une autre. Les thés tango font fureur à Paris, les salons ont tous adopté le pas nouveau qui est discuté, blâmé par les uns, transportant les autres d'enthousiasme.</p>
+          <p style="txt_Normal">» Le Tango est une pièce d'amour et de jeunesse. Un petit prince mélancolique n'aime pas et n'est pas aimé de son épouse. Le prince a dix-huit ans, la princesse seize. Ils sortent ensemble, s'amusent, mais ne s'aiment pas. Cependant, un jour après un tango, l'amour naîtra en eux. Les exigences de la vie moderne n'auront pas absorbé les sentiments qui dormaient dans leurs cœurs. »</p>
+          <p style="txt_Normal">Le Tango aura pour protagonistes Mlles Eve Lavallière et Spinelly. Mlle Eve Lavallière sera le petit prince. On 'sait avec quelle aisance charmante, avec quelle gracieuse désinvolture, avec quelle crânerie spirituelle, la délicieuse comédienne porte le travesti. Le Tango donnera l'occasion à Mlle Lavallière de déployer une fois de plus ses remarquables qualités. Mlle Spinelly incarnera la jeune princesse, dont elle montrera l'âme avec une grande intelligence.</p>
+          <p style="txt_Normal">— ROBERT DORGEVAL.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

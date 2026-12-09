@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913_6</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">09/03/1913</term>
+          <term type="title">Souvenirs de Grand’Route</term>
+          <term type="author">G. Latouche</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Revue pour tous</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">G. Latouche, « Souvenirs de Grand’Route », <hi style="typo_Italique" rend="italic">La Revue pour tous</hi>, 9 mars 1913, p. 146-148.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">C’est M. Jean Richepin qui a fait la quatrième conférence de cette série devant un auditoire des plus nombreux et des plus distingués. Et, lui, le conférencier, applaudi si souvent et sur tant de scènes diverses, avoua qu’il éprouvait une émotion particulière ce jour-là : car il parlait, dit-il, devant le public le plus délicat et il appréciait tout le prix de parler à la <hi style="typo_Italique" rend="italic">Société des Conférences</hi> après Brunetière, Jules Lemaître et Faguet.</p>
+          <p style="txt_Normal">Tout d’abord il nous raconte ses origines et nous apprend qu’il est né dans la Thiérache, capitale : Nouvion. La Thiérache est une petite province, toute petite, puisque sa superficie ne s’étend que sur deux cantons, qui a une physionomie toute particulière. Disons de suite qu’elle est située au nord extrême du département de l’Aisne, sur les confins de la Belgique, à l’endroit où la frontière fait une courbe rentrante et ouvre un passage facile à une armée d’invasion. La rivière, l’Oise, prend sa source un peu plus au nord et cette région où abondent joncs, palmeraies et oseraies, où bruissent mille sources jaillissantes et bruissantes, a, en grande partie, grâce à ses productions agricoles, le monopole de la fabrication des objets d’osier et surtout des paniers, dont on envoie quelques-uns en Angleterre pour les vendre ensuite plus facilement et plus chèrement en France.</p>
+          <p style="txt_Normal">Cette région n’est pas une terre barbare puisqu’elle compte aujourd’hui quatre représentants à l’Académie Française : MM Henri Lavisse, de Régnier, G. Hanotaux et. Jean Richepin.</p>
+          <p style="txt_Normal">Elle a toujours abrité des descendants des anciens cheminots sur ses terres, de ces gens qu’on appelait Romani parce qu’ils se rattachaient à une origine latine et que la légende populaire a baptisés du nom de <hi style="typo_Italique" rend="italic">Romanichels</hi>, et qu’on appelle encore de nos jours des Bohémiens.</p>
+          <p style="txt_Normal">Jean Richepin s’est vanté autrefois, il ne s’en cache pas et ne s’en dédit pas d’avoir du sang de « Romanichel » et de « Bohémien » dans ses veines. De là sa passion d’indépendance, son amour de la vie libre, errante, courant à l’aventure sur les grands’routes.</p>
+          <p style="txt_Normal">Cette passion, il l’a eue dès sa première jeunesse et dès qu’il a fini ses études, il rêve de voyages, de grand air, de courses sous le ciel bleu, sous le ciel étoilé. Se trouvant libre, il « réalise » les livres de prix dorés sur tranche que ses succès littéraires lui ont valu au lycée et c’est avec les six louis ainsi obtenus qu’il a décidé de courir à l’aventure.</p>
+          <p style="txt_Normal">La <hi style="typo_Italique" rend="italic">Foire aux pains d’épices</hi> l’attire parce qu’il y a des baraques de Bohémiens, de Romanichels. Il y passe des après-midi, les yeux braqués sur la baraque, du Père Dubois, un « couteau » qui pèse 300 et par la seule force de son poids l’emporte sur tous les concurrents qu’on lui oppose.</p>
+          <p style="txt_Normal">Posant pour le torse, il se tient devant la baraque, le poing sur la hanche, défiant quiconque de se mesurer avec lui. « A qui le caleçon ? » C’est la formule usitée pour défier l’assistance de s’aligner avec lui. D’ordinaire c’est un compère, un ami de la bande qui se présente et s’arrange de façon à se faire battre afin d’accréditer la renommée de la puissance du lutteur de cette baraque !</p>
+          <p style="txt_Normal">La baraque qui avait attiré les regards de Jean Richepin était alors un peu désemparée. Le patron manquait, ainsi que sa femme : ils étaient tous les deux à l’hôpital. Aussi quand M. Jean Richepin eut exposé à un des Romanichels de la bande, {147} faisant fonctions de chef, son désir de vivre de leur vie et fait sonner sa richesse, les six louis réalisés, inutile de dire qu’il fut accueilli à bras ouverts.</p>
+          <p style="txt_Normal">La Foire aux pains d’épice venait de finir quand le patron, un Italien du nom de Rasconi et sa femme, quittant l’hospice, revinrent à la baraque. Il fut décidé qu’on allait voyager. C’était le rêve du jeune Richepin qui avait alors 24 ans, des bras vigoureux et une santé de fer. Voyager en roulotte sur les grand’s routes, coucher à la belle étoile quand il faisait beau temps, où l’on voulait, sans demander permission à personne !</p>
+          <p style="txt_Normal">Lorsqu’on donnait une représentation dans les petites villes que l’on traversait pour ramasser de quoi vivre, Jean Richepin faisait valoir ses petits talents : il faisait des tours de cartes comme un vrai prestidigitateur, jonglait avec des bouteilles et des couteaux, et chantait des romances. Il était pour la troupe d’un précieux secours.</p>
+          <p style="txt_Normal">A petites journées, on arriva à Nemours, au-delà de la forêt de Fontainebleau. Par hasard, deux rapins en balade rencontrèrent la troupe de Romanichels. Il y avait là des types à croquer pour un peintre : Rasconi le chef, sa femme, une vieille Levantine poussive, leur fille, type sauvage, mais plein de caractère, quelques comparses et Richepin lui-même. Les rapins leur offrirent deux francs chacun s'ils voulaient poser deux heures devant eux. Marché conclu ! L’aubaine était trop belle pour être refusée.</p>
+          <p style="txt_Normal">Le lendemain et les jours suivants tous les rapins de Barbizon (situé sur l’autre lisière de la forêt de Fontainebleau) ayant appris qu’il y avait pas loin d’eux une famille de Bohémiens qui voulaient bien poser pour deux francs (alors que la moindre pose est payée d’ordinaire au moins cinq francs) accoururent à Nemours. C’était la fortune pour cette petite smalah !</p>
+          <p style="txt_Normal">Mais Richepin n’entendait pas s’être engagé avec des Romaniches pour « poser » devant ces rapins et il eut à ce propos une explication assez vive avec le chef de la troupe Rasconi. Furieux celui-ci s’écria tout à coup : « Il y a un chef ici et c'est moi et si tu ne veux pas obéir, gare à toi ! » Et de la main il menaça Richepin. Celui-ci était jeune, ardent, son sang ne fit qu’un tour et il administra une volée à Rasconi qui s’effondra les quatre fers en l’air. Mais rageur et vindicatif comme ses compatriotes, celui-ci, la main sur la lame de son couteau, lui cria : « Tu me le payeras ! »</p>
+          <p style="txt_Normal">Richepin en avait assez. Il lâcha la troupe et revint à Paris, et, ajouta-t-il : « Que de fois, depuis lors, en examinant des toiles portant ce titre : « Halte de Bohémiens sous bois » j’ai retrouvé la tête de mes anciens compagnons et... la mienne ! »</p>
+          <p style="txt_Normal">De retour à Paris, il n’a qu'une idée : mener la vie des Bohémiens, sur mer. Avec ses économies, il va jusqu’à Nantes d’où il espère s'embarquer pour l’Amérique.</p>
+          <p style="txt_Normal">« Je flânais sur les quais, dit-il, quand je rencontrai deux matelots. Je les abordai et leur confiai mes projets.</p>
+          <p style="txt_Normal">— Pour aller en Amérique, me dirent-ils, il faut vous rendre à Bordeaux.</p>
+          <p style="txt_Normal">— Mais comment aller à Bordeaux ? Je n’ai pas le sou.</p>
+          <p style="txt_Normal">— Vous savez bien un métier, vous l’exercerez à bord et payerez ainsi votre voyage.</p>
+          <p style="txt_Normal">— Ma foi, non ! Je ne sais pas de métier. Mais je suis solide et bien campé sur mes jarrets, je pourrai porter des poids lourds...</p>
+          <p style="txt_Normal">— Parfait, répondent les deux matelots, venez trouver notre capitaine, vous déchargerez et embarquerez les marchandises transportées et de cette façon vous payerez votre voyage 1 »</p>
+          <p style="txt_Normal">Ainsi dit, ainsi fait. Et voilà comment j’arrivai à Bordeaux. </p>
+          <p style="txt_Normal">J’y étais depuis le matin lorsque l’après-midi, tandis que je déchargeais, en toilette sommaire, de lourdes caisses, deux messieurs très bien mis, me regardaient avec insistance.</p>
+          <p style="txt_Normal">« Je te dis que c’est <hi style="typo_Italique" rend="italic">lui</hi>, dit l'un. </p>
+          <p style="txt_Normal">— Je te dis que <hi style="typo_Italique" rend="italic">non</hi>, réplique l’autre. </p>
+          <p style="txt_Normal">Je m’avançai : « Parfaitement, c’est bien moi ! » — Ah ! ça, quel métier fais-tu là ? me dirent ces deux Messieurs, deux anciens camarades de l'Ecole normale, dont l’un est mort et l’autre a occupé un des postes les plus élevés dans l’Université.</p>
+          <p style="txt_Normal">Je leur contai mes aventures. Ils m’emmenèrent avec eux. Je vécus de leur vie pendant quelques jours et après qu’ils m’eurent réconforté de toutes manières, je les quittai, muai de quelques ressources et me dirigeai vers Toulouse.</p>
+          <p style="txt_Normal">Là, je rencontrai une troupe de Bohémiens de Bohême et m’engageai avec eux. Ils me conduisirent en Provence, à cette admirable église des <hi style="typo_Italique" rend="italic">saintes Maries de la Mer</hi> où ils firent leur pèlerinage à leur patronne baptisée de ce nom étrange : Sarah la Noire.</p>
+          <p style="txt_Normal">Plus tard Jean Richepin est revenu dans ces parages si pittoresques avec une caravane de lettrés et de félibriges et il a encore prié au sanctuaire des Saintes Maries de la Mer. D’après la légende acceptée avec passion en Provence, Lazare, le ressuscité de l’Evangile, aurait abordé un jour, après que son navire eut été, deux jours et deux nuits, ballotté par la tempête, sur la côte de Provence. A l’endroit même, aujourd’hui miné par les flots, où Lazare aurait mis pied à terre avec les Saintes femmes qui avaient assisté à la passion de Jésus-Christ et à son crucifiement, on éleva une magnifique cathédrale.</p>
+          <p style="txt_Normal">Monseigneur Duchesne a combattu cette Légende comme plusieurs autres. Monseigneur Duchesne est impitoyable pour les croyances populaires quand il ne les trouve pas établies sur des documents d’une authenticité absolue. Mais M. Jean Richepin n’a cure de la critique savante de Monseigneur Duchesne et en dépit de son autorité, rien n’empêchera le chantre des Gueux de croire « à Sarah la Noire, à l’amour qu’il faut avoir pour l’horizon, pour le soleil couchant et surtout pour les légendes lorsqu’elles sont belles et poétiques ».</p>
+          <p style="txt_Normal">Tel est le fonds de la philosophie de Jean Richepin. Mais il n’adore pas seulement les voyages, la vie au grand air, aventureuse du chemineau, il a une autre passion, le tambour ! Et en présence de l’éminent critique qu’est M. Camille Bellague, M. Jean Richepin n’a pas craint de dire qu’il préfère le tambour à toutes les harmonies de Gounod !! Mais sa passion est jalouse comme toutes les grandes passions et il voudrait être seul à battre des baguettes sur une peau retentissante.</p>
+          <p style="txt_Normal">M. Jean Richepin nous confie alors que, jeune, il a été enfant de troupe au 82e régiment de ligne, caserné au fort de Vanves. La première fois qu’on le conduisit au fort deVanves— il demeurait alors auprès du Louvre — il partit en diligence de la rue du Bouloi, comme pour un grand voyage. Les terrains compris entre les forts de Vanves et d’Issy et les fortifications étaient alors des champs cultivés où l’on voyait de ci de là de grandes roues en bois de 1 m. 50 de diamètre à l’aide desquelles on extrayait de la pierre à bâtir des carrières, nombreuses aux environs de Paris.</p>
+          <p style="txt_Normal">Dès qu’il fut enfant de troupe, on lui apprit à battre du tambour. Vous savez la définition du tambour par Chateaubriand : « cette caisse d’airain revêtue d’une peau d’onagre ». En peu de temps le jeune Richepin devint très fort sur le tambour. Il a raconté qu’un jour se promenant autour du fort de Vanves, quand il était déjà lycéen, il entendit tout à coup battre du tambour. « Quel pékin, se dit-il, se permettait, hors du fort, de battre du tambour ». Il s’approche : c'était un vieux grognard retraité. On s’aborde, on cause et bientôt une lutte {148} est engagée : « Au plus habile ! » dit le vieux grognard. Et il passe la ceinture, le baudrier et la caisse au jeune Richepin.</p>
+          <p style="txt_Normal">Quand l’épreuve fut finie, le vieux déclara : « Je joue avec plus de rythme, mais vous avec plus d’art. » Et Richepin de rappeler cette appréciation avec orgueil !</p>
+          <p style="txt_Normal">Vous savez le mot de Napoléon Ier sur le tambour, consigné dans ses « Mémoires » : « Le tambour est un instrument qui ne détonne jamais ! »</p>
+          <p style="txt_Normal">En aimant le tambour avec passion, Jean Richepin est dans la tradition gauloise, celle des soldats de l’Empire, qui fait des enfants de la Thiérache des hommes qui vont droit devant eux, qui ont le goût de l’aventure et de l’énergie et qui représente la vraie civilisation, la civilisation grecque unie à la civilisation chrétienne. </p>
+          <p style="txt_Normal">G. Latouche.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

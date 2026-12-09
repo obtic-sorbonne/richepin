@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1913-11-02</term>
+        <term type="title">La Destinée de M. Jean Richepin</term>
+        <term type="author">Léon Werth</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Léon Werth, « La Destinée de M. Jean Richepin », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 2 novembre 1913, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Je lisais alors les livres de la <hi style="typo_Italique" rend="italic">Bibliothèque Rose</hi>. Jusqu'au soir tombant, assis, devant la fenêtre, dans un petit fauteuil d'osier, je jouais avec les petites filles modèles, je caressais Cadichon et je tremblais de colère et de pitié, quand Mme Fichini giflait cette pauvre Sophie. Mais il y avait sur les rayons de la bibliothèque un livre défendu. Et sans doute les histoires contenues dans ce livre étaient semblables aux histoires que se racontent les grandes personnes, quand elles baissent la voix pour que les enfante n'entendent pas. On m'avait dit : « Il n'y a rien là-dedans d'intéressant pour toi. ».</p>
+          <p style="txt_Normal">J'en rêvais la nuit, de ce livre qui m'eût révélé un monde mystérieux ignoré des enfants. Et un jour que j'étais seul à la maison, je le pris, je l'ouvris, je le lus. C'était un semestre broché des <hi style="typo_Italique" rend="italic">Annales politiques et littéraires.</hi></p>
+          <p style="txt_Normal">Et c'est ainsi qu'à l'âge de dix ans, je connus M. Jean Richepin. J'appris que M. Jean Richepin était une sorte de bohémien, de jongleur et de troubadour. J'admirais M. Jean Richepin, parce que je le supposais semblable aux acrobates du cirque et parce que, sans doute, il pouvait parler aux écuyères, qui sont agiles et qui sont roses entre toutes les femmes. Mais déjà je ne le confondais pas avec les nomades farouches, avec les <hi style="typo_Italique" rend="italic">romani</hi> et les roulottiers des vraies routes. Et je comprenais que si M. Richepin avait une roulotte, elle était confortable autant que celles où logent les propriétaires de carrousels, les forains patentés de la Haute Banque.</p>
+          <p style="txt_Normal">Beaucoup plus tard, j'appris que M. Jean Richepin avait écrit la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, j'avais seize ans. Personne ne parlait plus de ce livre. Mais je le trouvai dans une petite ville de province, chez le notaire. J'avais seize ans et déjà je savais ce que c'était qu'un gueux. Et je méprisai M. Jean Richepin, le Roybet des Gueux.</p>
+          <p style="txt_Normal">* *</p>
+          <p style="txt_Normal">Je n'ose insister sur cette vieillesse de ténor ou de professeur de danse. Je n'ose railler cet homme, qui, à l'âge où les grands artistes commencent à deviner leur art, enseigne la philosophie aux jeunes filles oisives et la danse aux académiciens qui n'ont pas écrit.</p>
+          <p style="txt_Normal">C'est trop facile. Je réserve mon indignation à ceux qui opposent l'académicien d'aujourd'hui au réfractaire d'avant-hier, à ceux qui, tenant M. Jean Richepin pour un loup, lui reprochent d'être devenu berger.</p>
+          <p style="txt_Normal">Un réfractaire. Admirez plutôt en lui la continuité d'une vie sans surprises. Il passe tout naturellement des figures de la vieille rhétorique aux figures du tango. Et la Cour des Miracles, où il promena sa jeunesse, n'est que la cour de l'Ecole Normale supérieure. M. Jean Richepin est le plus parfait élève de la vieille école, de celle qui formait indistinctement des journalistes pour la rubrique de la politique étrangèrie ou la rubrique des nouvelles à la main.</p>
+          <p style="txt_Normal">Toute sa vie, il compila alternativement le <hi style="typo_Italique" rend="italic">Gradus ad Parnassum</hi> et le dictionnaire de la langue verte. Il est de cette génération de professeurs qui s'enorgueillissaient de ne rien savoir et dont la disparition désespère à ce point Agathon, qu'il se fût suicidé, si l'espoir ne lui restait de mourir en quelque expédition coloniale. Des divertissements scolaires de M. Jean Richepin, seul un paléontologiste pourrait aujourd'hui s'occuper sans dégoût. </p>
+          <p style="txt_Normal">Je le plains. Et si jamais il lui arrive d'être seul avec lui-même, peut-être cette pitié lui sera-t-elle plus douce que les éloges académiques dont on récompense ses allocutions aux jeunes filles et aux académiciens. Il est la victime de toutes les erreurs d'une époque.</p>
+          <p style="txt_Normal">Sans doute, il crut à la gloire, telle que l'inventa le Second Empire. Un aréopage de gens d'esprit la distribuait. Et la célébrité qui se créait chez Tortoni se répandait jusque chez les Peaux-Rouges. Et ce fut ainsi, longtemps après la guerre. Le poète dans sa mansarde rêvait d'être aussi connu que Sarah Bernhardt. Ce fut une profession que d'être Célèbre et une solidarité mystérieuse unissait les « notabilités ». Les philosophes dînaient avec les danseuses. Plus tard, quand la publicité eut à son image grossi la renommée, ce fut avec le singe <hi style="typo_Italique" rend="italic">Consul</hi>, le singe le plus célèbre <hi style="typo_Italique" rend="italic">of the World</hi>, que soupèrent les savants, les ministres, les poètes et les métaphysiciens.</p>
+          <p style="txt_Normal">Et pour être célèbre, il fallait étonner ou plaire. On apprenait à écrire, comme un <hi style="typo_Italique" rend="italic">rat</hi> apprenait à danser une danse d'Opéra.</p>
+          <p style="txt_Normal">C'est ainsi que M. Jean Richepin écrivit la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et donna des pièces de théâtre aussi héroïques que celles même de M. François Coppée.</p>
+          <p style="txt_Normal">Et il est de la génération des réalistes ! Et l'on se demande à quelle époque de notre littérature appartient M. Jean Richepin. Par quelle infortune n'a-t-il rien connu des hésitations et des inquiétudes et des recherches de ses contemporains. Toute sa vie le prépare aux discours de distribution de prix, où il excelle aujourd'hui, Toujours, il fut le conciliateur heureux de Ponsard et de Victor Hugo, de Jacques Villon" et de M. Auguste Dorchain.</p>
+          <p style="txt_Normal">Il tenta d'être hors la loi. Hélas ! I1 ne fut jamais que hors la vie. Nul mieux que lui ne fit de la littérature un jeu de patience aux combinaisons commodes. Il assembla, pour la plus grande joie des demoiselles, tous les cubes de la métaphore et du sentiment, en usage dans les familles. Et les claque-patins, direz-vous, et les truands 1 Et les gueux, et leur vermine et leurs guenilles ? Mais ce sont les plaisanteries usuelles du jeu de loto. Elles varient, selon qu'on y joue chez une vieille demoiselle ou à la cantine. Le jeu de loto comporte des audaces. On dit : 22 ou les deux cocottes et le chiffre 13 rime avec Thérèse, dont le caractère est des plus enjoués.</p>
+          <p style="txt_Normal">Ah ! comme je plains M. Richepin ! Des écrivains regardent autour d'eux les hommes et les choses. Leurs phrases, difficiles souvent, tendues, craquant de sens, s'égalent de leur mieux à. l'insaisissable vie. Ils ne filent pas de rondes ritournelles. Mais nous leur pardonnons tout, parce que nous les devinons « en prise uurecte » avec la vie.</p>
+          <p style="txt_Normal">Je sais. On nous dit : « La vie, vous avez toujours ce mot-là à la bouche. Il ne veut rien dire. Seriez-vous capable de le définir ?</p>
+          <p style="txt_Normal">- Mais non, la vie ne se définit pas.</p>
+          <p style="txt_Normal">L'art non plus, Je sais seulement que l'art qui se met en formules ne vaut pas mieux que la politique qui se met en syllogismes. Pourquoi voulez-vous que, pour vivre la vie ou la raconter, nous tentions auparavant de la définir, alors que les physiologistes y ont renoncé. On s'équilibre à elle, comme on peut, de son mieux. Et cela est l'art, la science et toute la morale. Et la vingtième année est si belle, parce que les jeunes gens, qui ne savent rien de la vie, espèrent un jour la saisir en totalité. Plus tard, il se résigneront à ne la toucher que par placée et fragments. Ils feront leur métier d'artiste, de savant ou de coltineur.</p>
+          <p style="txt_Normal">Mais M. Jean Richepin, modestement, écrivit des vers latins. Et maintenant. il conseille l'héroïsme aux jeunes gens et il apprend le tango à M. Jules Lemaître.</p>
+          <p style="txt_Normal">Je plains M. Jean Richepin, qui n'eut jamais vingt ans, pas même à trente ans, pas même à quarante ans, pas même à soixante.</p>
+          <p style="txt_Normal">Léon Werth.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

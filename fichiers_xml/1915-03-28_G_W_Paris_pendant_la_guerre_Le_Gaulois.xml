@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1915_5</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">28/03/1915</term>
+          <term type="title">Paris pendant la guerre</term>
+          <term type="author">G.W.</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Gaulois</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">G.W., « Paris pendant la guerre », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 28 mars 1915, p. 4.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Et tout d'abord, M. Jean Richepin a égrené le chapelet de ses souvenirs. Il a évoqué avec attendrissement ce temps lointain (il y a soixante ans de cela et il a fallu qu'il l'affirmât pour qu'on le crût, tant il y a encore chez lui de force et de vaillance), où, petit enfant, il apprenait à lire dans une école de Belleville. Puis, ce furent des études plus sérieuses le lycée Charlemagne, le lycée Bonaparte, l’Ecole normale</p>
+          <p style="txt_Normal">Sans doute, et on le lui a reproché, il a mené la vie d'un nomade, mais Paris a toujours été son nid. Et c'est bien à Paris qu'il compte fermer les yeux lorsque le jour de l'éternel départ aura sonné !</p>
+          <p style="txt_Normal">C'est que peu de Parisiens connaissent bien Paris comme lui, ce Paris qu'il a vu sous tant d'aspects divers, depuis le Paris de la guerre de Crimée, jusqu'au Paris de la Commune qui s'arrachait lui-même ses entrailles. Et voici le Paris actuel, si différent du Paris d'hier, du Paris d'avant la guerre.</p>
+          <p style="txt_Normal">M. Jean Richepin a brossé de ce Paris imprévu un tableau comme lui seul sait le peindre. Il nous a montré un Paris où tous paraissent se connaître, où il semble qu'on ne fasse plus qu'une seule et grande famille Et il a remercié aussi les pierrots parisiens de ne pas nous avoir quittés, ces pierrots à qui, reconnaissants, nous distribuions hier la mie du pain boulot Ah ce pain boulot, ce pain du peuple, comme le grand poète l'a chanté, comme il nous en a fait concevoir toute la beauté, cette beauté que nous ne soupçonnions pas, nous, les profanes</p>
+          <p style="txt_Normal">Un autre tableau encore. Ce sont les midinettes, les ouvrières de tous métiers qui passent et qui vont gagner leur petite vie. Et puis, des blessés, des éclopés, des mutilés. Et ce spectacle rappelle à M. Jean Richepin les invalides de jadis qu'il contemplait enfant, avec admiration, ces invalides dont quelques-uns avaient vu le grand Empereur 1. M. Jean Richepin nous a aussi parlé de la Marne, de cette étonnante victoire qu'il n'est pas éloigné de considérer comme un miracle. Que disions-nous, il y croit au miracle. N'a-t-il pas répété le cri célèbre de saint Augustin <hi style="typo_Italique" rend="italic">Credo quia absurdum</hi> ?</p>
+          <p style="txt_Normal">Le poète ne pouvait oublier le rôle de la femme française pendant les jours que nous avons vécus, que nous vivons encore. Il lui a rendu l'hommage qu'elle mérite, il a dit tout son dévouement, tout son courage, tout son héroïsme. Et ce n'est pas sans quelque fierté que nous l'avons tous acclamé !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

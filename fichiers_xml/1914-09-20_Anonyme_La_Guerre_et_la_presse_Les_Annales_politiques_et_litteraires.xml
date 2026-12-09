@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1914_8</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">20/09/1914</term>
+          <term type="title">La Guerre et la presse</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Les Annales politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « La Guerre et la presse », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 20 septembre 1914, p. 217-219.</head>
+          <p style="txt_Normal">Jean Richepin, le grand poète, le défenseur ardent de la culture classique, donne à nos soldats la formule d'une prière patriotique capable d'exalter nos combattants d'aujourd'hui, comme elle exaltait, autrefois, les jeunes héros de la Grèce :</p>
+          <p style="txt_Normal" rend="TEI_local_centre_gras">PRIÈRE DE SOLDATS</p>
+          <p style="txt_Normal">Oh ! C'est une prière que peuvent dire tous les croyants, de n'importe quelle foi, et même ceux qui ont pour religion' unique la foi dans le pays. C'est le serment magnifique prêté par vos frères, les jeunes hommes d'Athènes, à leur vingtième année, quand ils devenaient soldats.</p>
+          <p style="txt_Normal">Ils le prêtaient en présence des pères et des mères, entre les mains des magistrats, sans emphase inutile, très simplement et le disaient par cœur, mais du fond du cœur, comme vous le saurez et le direz, jeunes Français, ô Athéniens d'aujourd'hui, qui vous battez aussi pour l'humanité contre les Barbares.</p>
+          <p style="txt_Normal">Voici les mots que prononçait l'adolescent changé en homme, et par lesquels cet homme se sentait changé en héros :</p>
+          <p style="txt_Normal">« Je m'engage à obéir aux lois, à respecter la foi de mes ancêtres, à ne point déshonorer mes armes, à ne jamais abandonner mon compagnon de rang dans la bataille, à combattre jusqu'au dernier soupir pour défendre</p>
+          <p style="txt_Normal">le sol de la patrie, et à laisser enfin mon pays en meilleur état que je ne l'ai trouvé. »</p>
+          <p style="txt_Normal">Apprenez-les, ces simples mots, qu'ils se gravent en traits de flamme au meilleur de votre être, qu'ils soient votre prière du matin et du soir, ô jeunes soldats, ô vainqueurs du sublime Marathon qui s'apprête pour demain, à la honte de la barbarie écrasée, à la gloire de la France, libératrice du monde !</p>
+          <p style="txt_Normal">Au Marathon de l'antiquité, assistait comme jeune soldat le poète qui devait être plus tard le grand Eschyle, le plus grand des tragiques grecs, celui que Hugo a nommé Shakespeare l'ancien. A la fin de sa longue et glorieuse vie, après avoir écrit plus de cent drames, Eschyle fit lui-même son épitaphe, et il n'y mentionna aucun de ses triomphes, estimant, à juste titre, que son unique triomphe avait consisté à être un des combattants de Marathon.</p>
+          <p style="txt_Normal">« Ce monument, dit l'épitaphe, recouvre Eschyle, fils d'Euphorion, Athénien. S'il fut brave, le bois sacré de Marathon et le Mède aux longs cheveux en savent quelque chose. »</p>
+          <p style="txt_Normal">Eh bien ! cette splendide épitaphe, la plus belle qu'un homme puisse avoir sur sa tombe, chacun de vous, ô jeunes soldats, peut et doit la rêver pour ses vieux jours, Il suffit que chacun de vous prête le serment du jeune Athénien, et le sache et le répète comme une prière, du fond du cœur et à plein cœur.</p>
+          <p style="txt_Normal">(Le Petit Journal.) JEAN RICHEPIN.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

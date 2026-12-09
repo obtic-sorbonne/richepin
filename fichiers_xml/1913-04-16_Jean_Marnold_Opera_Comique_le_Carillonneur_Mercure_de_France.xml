@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913_8</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">16/04/1913</term>
+          <term type="title">Opéra-Comique : le Carillonneur</term>
+          <term type="author">Jean Marnold</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Mercure de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Marnold, « Opéra-Comique : le Carillonneur », <hi style="typo_Italique" rend="italic">Mercure de France</hi>, 16 avril1913, p.858-861.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Opéra-Comique : Le Carillonneur, pièce en 4 actes et 7 tableaux d’après le roman de Georges Rodenbach, poème de M. Jean Richepin, musique de M. Xavier Leroux. — Les Grands Concerts. </p>
+          <p style="txt_Normal">On conçoit certes aisément que l’évocation de Bruges-la-Morte ait pu séduire à priori un musicien, et on féliciterait volontiers M. Xavier Leroux d’avoir subi le charme un peu morbide, mais de poésie pénétrante, d’une ambiance dont Georges Rodenbach cultiva l’envoûtement passionné. Cependant il est permis de douter que le Carillonneur, qu’il choisit pour prétexte, fût un sujet bien pertinemment favorable à la transposition dans la scène lyrique. Spécialement depuis l’invasion des véristes, on n’a que trop souvent l'occasion de déplorer l’indigence ou l'inanité psychologique des livrets proposés sous l’étiquette de « drame musical ». Avec <hi style="typo_Italique" rend="italic">le Carillonneur</hi>, ce serait presque le contraire. Tout ici n’est que psychologie, et psychologie fort complexe, exigeant quasiment pas à pas une sorte d’analyse fouillée, délicate, subtile parfois jusqu’à la ténuité, qui n’est guère accessible qu’au roman. Au théâtre, et dans la plus heureuse adaptation, il faudrait qu’on ne perdît pas le moindre mot des paroles chantées avec accompagnement d’orchestre, afin de comprendre et de suivre les phases du vertige d’amour où succombent Joris et Godelieve. M. Leroux jouait ici la difficulté insurmontable. Sans doute, il pourrait objecter l’exemple de <hi style="typo_Italique" rend="italic">Pelléas</hi>. Seulement il y a un tas de différences. D’abord, que l’aventure de <hi style="typo_Italique" rend="italic">Pelléas et Mélisande</hi> est de l’humanité toute nue : deux êtres jeunes et beaux, enfiévrés peu à peu de l’insue joie de vivre, y accomplissent Inconscients leur destinée fatale. La psychologie du Carillonneur s’encombre de scrupules, de mysticisme, de remords, et échapperait difficilement à quelque ratiocination. Par ailleurs, la matière de l’action en est hybride ; l’intérêt s’y veut à la fois partager et confondre entre Bruges-la-Morte et les héros du drame. A la scène, le danger est qu’il en résulte une impression de placage artificiel ; il y manque le temps de nous {858} présenter des gens si fortement enracinés ; de nous montrer la lente cristallisation des divers caractères dans un milieu particulier, exceptionnel, où nous nous trouvons transportés impromptu ; de nous suggérer une connexion qu’on prétend essentielle autrement que par le secours impuissant d’un décor qui n’apparaît que pittoresque. Enfin le plus grave défaut peut-être du sujet était que son tragique dénoûment soit irréalisable au théâtre. On n’y pouvait guère représenter commodément Joris pendu au battant d’une cloche, où son cadavre balancé sonne un glas étouffé, lugubre. Si bien que Godelieve, qui prie désespérée à quelque cinq cents mètres de là parmi la procession des béguines, est obligée de s’écrier pour conclure : « Oh ! je devine !... —Vision hideuse. Je te vois. — C’est le chant de sa chair, cette voix, — De sa chair que meurtrissent les cloches ! ... » Et comme on ne comprend pas grand’chose à ce qu’elle chante et qu’un pareil genre de suicide est assez peu commun pour n’être pas aussi facilement « deviné » par tout le monde, il s’ensuit que la pièce se termine par un rébus indéchiffrable à la plupart des auditeurs ignorant le livret ou la notice explicative du programme. Néanmoins il pourrait bien sembler qu'il y eût dans le Carillonneur la substance d’un drame humain et de couleur locale savoureuse, participant plausiblement de <hi style="typo_Italique" rend="italic">Pelléas et des Maîtres-Chanteurs</hi>. Même sans le génie d’un Wagner ou d’un Maeterlinck, il était peut-être possible d’en abstraire une tragédie ingénument touchante, déroulant le douloureux conflit des âmes dans le cours d’une action vivante et homogène, harmonieusement cohérente en ses contrastes que, comme Nuremberg ailleurs, enclôt et synthétise ici Bruges-la-Morte. M. Xavier Leroux, par malheur, pour en confectionner le poème, s’adressa à M. Jean Richepin, de qui la sensibilité offre assurément fort peu d’analogie avec celle de Rodenbach, et dont l'impéritie dramaturgique s’attesta par surcroît désastreuse en la circonstance. Si la tâche, à la vérité, était à cet égard difficile, on n'aurait tout de même pas imaginé que ce vétéran du théâtre ait pu sans embarras atteindre à un tel comble de la maladresse. Les tableaux se succèdent découpés, on dirait, au petit bonheur, déséquilibrés, tantôt pleins jusqu'à en crever, tantôt vides. Le premier, chez Van Hulle, est gonflé d’une exposition touffue, brutalement hâtive et superficielle. Le second, sur la place du beffroi, avec la foule rassemblée pour élire le carillonneur, fait l’effet d’un hors-d’œuvre oiseux, évoquant Nanterre et ses pompiers bien plutôt que Bruges-la-Morte. Le dernier, sur le quai du Béguinage, se résout en cortèges et en déclamations dans la rue. Depuis la répétition générale, on a heureusement supprimé l’insipide tableau de l’église. Entretemps s’intercalent et s’enchaînent assez gauchement, dans la monotonie d’un décor identique, les trois scènes d’amour ou d’angoisse de Joris et de Godelieve jusqu’au {860} retour de Barbara. Et tout cela se suit quasi sans se toucher, incohérent et disparate, dépourvu même, faute d’un autre lien, de commune atmosphère. M. Jean Richepin était évidemment peu qualifié pour créer celle rêvée par le chantre de Bruges assoupie, mais du moins eût-il pu condescendre à se donner la peine d’essayer de faire œuvre d’artiste. Le livret du Carillonneur paraît avoir été bâclé par-des sous la jambe avec un assez déconcertant mélange de négligence et de préciosité. Il est farci de vers de mirliton, de lieux-communs sertis de rimailleries çatullines, et débite un inépuisable flot de banalités pimentées de pétarades grandiloquentes. Le programme nous avertis sait qu’eu réponse à la requête de M. Xavier Leroux la famille de Rodenbach avait posé la préalable condition que le récit de l’écrivain passât directement de sa forme originale dans la forme musicale ». M. Richepin s’est chargé de rendre ce récit méconnaissable, le dépouillant totalement de sa psychologie comme de son ambiance, en altérant jusqu’à l’intrigue, pour en fabriquer un mélo quelconque, con fus, éparpillé et somnifère, délayé de la plus puérile et creuse rhétorique. Les discours qu’il prête à ces créatures en font d’assez niais, sinon grossiers pantins. En vérité, on ne s’explique guère que Mme Anne Rodenbach ait pu non seulement accepter ce livret, mais se sentir enthousiasmée par le Carillonneur au point de proclamer, dans une lettre ouverte à M. Xavier Leroux, que « la beauté de Bruges s’en trouvait augmentée ». Il est vrai que le destinataire de la missive est le compositeur. Le compliment pourtant n’en étonne pas moins à cet égard qu’à l’autre. Le tempérament de M. Xavier Leroux apparaissait à priori aussi éloigné que celui de M. Richepin de la sensibilité qui fut celle de Georges Rodenbach. L’événement, n’a pas manqué de confirmer fâcheusement l’incompatibilité prévue. La musique du Carillonneur s’atteste remarquablement adéquate au j livret qu’elle illustre, rivalise avec lui de grossière incompréhension psychologique, de fausse emphase, de fadeur et de banalité lamentable, sans que ce verbiage sonore comporte un seul instant la moindre compensation spécifique. L’art de M. Leroux n offrit jamais en soi quelque perceptible intérêt ; il laisse unanimement l’impression de quelque chose d’étrangement oiseux, de quoi la raison d’être échappe, dont la cause et les tins demeurent une énigme. Pourquoi M. Xavier Leroux écrit-il de la musique ? Pourquoi cette musique est-elle imprimée et jouée ? Ce sont là d’inscrutables ! autant d’ailleurs qu’indifférents mystères. Rarement l’impression | s’imposa aussi forte qu’à l’audition de ce Carillonneur. En composant sa partition volumineuse, M. Leroux a manifestement fait un effort, mais qui malheureusement n’aboutit qu’à démontrer sa parfaite impuissance. L’inanité de sou métier égale la vacuité de sa verve. On n’est vraiment pas nul à ce degré. La bonne volonté {861} des interprètes s’évertua vainement parmi tout ce fatras de fastidieuse incohérence. La mise en scène elle-même eu apparut suffisamment gênée pour contribuer au désastre et, à ce point de vue, le concours des carillonneurs en particulier, à propos duquel il eût été si licite pourtant de se souvenir de Wagner, ne fut pas moins cruellement raté que par le musicien. D’un bout à l’autre, on avait bien du mal à se croire à l’Opéra-Comique. On rencontra rarement en cet en droit spectacle aussi glacial, décoration aussi terne, malingre et peu évocatrice, évolution, attitudes et gestes aussi conventionnellement contournés. On ne put que bâiller sans rémission.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

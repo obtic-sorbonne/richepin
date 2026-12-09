@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1915_7</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">28/04/1915</term>
+          <term type="title">La Conférence Richepin à Graslin</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Phare de la Loire</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « La Conférence Richepin à Graslin », <hi style="typo_Italique" rend="italic">Le Phare de la Loire</hi>, 28 avril 1915, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Mardi soir, a eu lieu, à Graslin, la soirée de gala, donnée sous les auspices du « Comité des Représentations-Conférences nationales pour venir en aide aux Victimes de la Guerre ».</p>
+          <p style="txt_Normal">A l’intérêt philanthropique et patriotique incontestable qui s’attache à cette œuvre, venait se joindre encore la présence du grand poète Jean Richepin, aussi la vaste salle du théâtre était-elle remplie par l’élite de la société nantaise.</p>
+          <p style="txt_Normal">L’entrée du célèbre académicien a été saluée par des applaudissements enthousiastes.</p>
+          <p style="txt_Normal">Après avoir remercié l’auditoire de ce sympathique accueil, en des termes choisis, M. Richepin a fait remarquer à l’assistance qu’il ne venait pas lui offrir une distraction — nul, en un tel moment, ne pense à se distraire — mais lui demander sa collaboration h l’effort de nos soldats, qui, là-bas, défendent pied à pied, morceau par morceau, le sol sacré de la Patrie.</p>
+          <p style="txt_Normal">» Nous sommes, dit-il, tous, trop émus, trop étreints par la hantise de cette guerre formidable pour la perdre de vue, un instant. S’il y a, par ci, par là, quelques foyers de dépression, il les faut étouffer avec soin, et se persuader surtout, que la paix prochaine pour être bonne, pour être honorable, doit être complètement déshonorante pour l'ennemi !</p>
+          <p style="txt_Normal">» Ce soir poursuit l’orateur, une seule âme nous unira tous. L’Ame de la foule aux étonnantes puissances. C’est un sentiment religieux qui nous a poussés ici, car cette conférence est un acte religieux, de la Religion de la Patrie, qui ne compte pas un seul athée ! »</p>
+          <p style="txt_Normal">E. M. Richepin entre alors dans le vif de son sujet ; il place sa conférence sous la protection d’autorités plus hautes, dit-il, que la sienne. Celles de deux hommes que rien hier ne semblait devoir rapprocher : Pennino Garibaldi et le cardinal de Matines.</p>
+          <p style="txt_Normal">Il rappelle que le lieutenant-colonel Peppino Garibaldi proclamait naguère, à la Sorbonne, l'union forcée des deux grandes sœurs latines, non dans une sympathie neutre (la neutralité devient vite une lâcheté), mais dans une sympathie active.</p>
+          <p style="txt_Normal">Après la réunion, comme le poète rappelait au jeune héros le souvenir de son illustre père, qu’il avait connu à Dijon, en 70, alors qu’il était lui-même franc-tireur ; Peppino Garibaldi l’assura que le sentiment qui animait les Garibaldiens d’hier, lorsqu’ils vinrent offrir leur épée à la France est le même aujourd'hui ; il y a même quelque chose de plus, puisqu'on a pu voir, en 1914, à la tête d’une compagnie de chemises rouges, avec les galons de capitaine un père jésuite !</p>
+          <p style="txt_Normal">L’orateur se réclame encore du cardinal Mercier, archevêque de Malines, dont il fait un be1 éloge.</p>
+          <p style="txt_Normal">Il flétrit l'Allemagne du nom de « Bête d'Apocalypse », que la France, cette, nation guerrière, jamais prête à la guerre, mais terrible dans ses réveils et qui a pu faire reculer miraculeusement la bête grâce à la rapidité émanante avec laquelle nous nous sommes ressaisis, grâce aussi à la barrière que l'héroïque Belgique, soucieuse de son honneur et respectueuse des traités a, pendant plusieurs semaines, opposée à l'envahisseur.</p>
+          <p style="txt_Normal">Le poète nous parle ensuite du miracle évident, qui se perpétue dans notre Histoire. Miracle de l’Incarnation de l’âme française dans notre Jeanne d’Arc ! Miracle de la conception de la Marseillaise ! Enfin miracle de la bataille de la Marne, qu’il appelle avec humour le miracle du « Poilu ».</p>
+          <p style="txt_Normal">Le « poilu », ce fantassin, qui aujourd'hui étonne le monde, est le descendant, perfectionné des francs archers de jadis, des milices qui combattaient avec Jeanne d’Arc, des soldats improvisés de la Révolution ; le « poilu » se bat aujourd’hui comme, la taupe, dit M. Richepin ; il se battra demain comme l'alouette !</p>
+          <p style="txt_Normal">Le conférencier nous conte ensuite, de sa voix chaude, prenante, de sa voix à soulever les foules, comme on séduit les femmes, comment est éclose la Marseillaise ! Elle fut déclenchée par une série de choses étonnantes : la proclamation de l'Assemblée Législative, le<hi style="typo_Italique" rend="italic"> </hi>11 juillet 1792 : l’enrôlement volontaire organisé à l’instigation du grand Carnot ; la tournée du 2 juillet 1792, la plus belle journée de la Révolution !</p>
+          <p style="txt_Normal">M. Richepin nous montre alors ce que fut cette journée : Le cortège de la Municipalité de Paris à cheval précédé de trompettes, de hérauts et de bannières tricolores, où éclatait la phrase célèbre qui enfanta les prodiges : « Citoyens, la Patrie est en danger ! » : les proclamations aux carrefours, à la foule en délire les registres d’enrôlement, ouverts sur des tables dans la rue, et se couvrant de signatures ; la province suivant l’exemple de Paris ; les prêtres les vieillards, les enfants de moins de 16 ans demandant à courir aux frontières ! Ah ! la grande, la belle, la sainte journée s'écrie l’orateur : Résultat : une armée de six cent mille hommes levée en quelques jours.</p>
+          <p style="txt_Normal">Mais nous voici, ramené par la pensée, chez le Maire de Strasbourg : Diétrich, dans un milieu aimable de repos, d’esprit, d’art et de bonne chère, où fréquentait ce franc-comtois Rouget de l’Isle ; c'est dans ce milieu que fut enfantée la Marseillaise ! Pour les paroles. Rouget de l’Isle semble s’être inspiré de la proclamation adressée par son ami Dietrich à la population de Strasbourg ; ces paroles l’avaient frappé. La musique, il la composa en rentrant chez lui, A la suite d’un dîner abondant où les fumées du champagne avaient, pourtant, exercé leurs ravages. Mme Diétrich harmonisa la musique en la mettant au point, et voilà bien où la chose apparaît toute miraculeuse : Rouget de Lisle n’était ni un musicien de talent, ni un poète de mérite.</p>
+          <p style="txt_Normal">Ce chant merveilleux, entraîneur de peuples, qui faisait trembler tous les tyrans et, disait Michelet, « onduler les pavés des villes », ce chant, né des fumées du champagne mousseux, léger, français, qui est de chez nous, à nous autres à nous seuls, les Allemands ont voulu nous le voler, mettre des paroles boches sur cette musique de feu.</p>
+          <p style="txt_Normal">C'est un aristocrate, un royaliste, un noble d’ancien régime, Théodore de Banville, qui s’est chargé de lui répondre ; en quels vers moqueurs, froids et blessants comme des lames, piquants comme des aiguilles, il s’en est acquitté ! Le conférencier nous le montre en nous lisant les vers vengeurs échappés de la plume du grand poète.</p>
+          <p style="txt_Normal">« Non, ajoute-t-il, la « Marseillaise » restera nôtre : elle est l’écho terrifiant des batailles, le chant de la victoire vengeresse mais magnanime, la marche à l’Étoile. Elle est comme la France, elle ne peut périr, car avec elle périraient la beauté, la liberté, la splendeur de la vie ! »</p>
+          <p style="txt_Normal">M. Richepin clame enfin, en un cri admirable de conviction, qui soulève la salle, sa certitude de la victoire, de voir « l’ennemi bouté hors de France » et l'Allemagne à tout jamais, boutée hors de l’Humanité !</p>
+          <p style="txt_Normal">Des salves de bravos, enthousiasmés, ont salué les dernières paroles de notre grand poète, qui est rappelé et ovationné par les spectateurs.</p>
+          <p style="txt_Normal">La deuxième partie de cette inoubliable soirée fut remplie par une petite comédie patriotique, chantée et parlée, se déroulant dans l'Alsace reconquise, avec les vieilles chansons et les vieilles danses retrouvées, pour la plus grande joie d’un vieux grand-père, ancien soldat, auquel on souhaite sa fête.</p>
+          <p style="txt_Normal">Les artistes de talent qui ont interprété ce petit acte de Richepin en ont su faire comme il convenait le cadre destiné à sertir l'audition du « Chant du Départ » et de la « Marseillaise », écoutés debout par la foule qui remplissait Graslin.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

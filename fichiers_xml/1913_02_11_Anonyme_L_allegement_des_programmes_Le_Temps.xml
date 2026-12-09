@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1913-02-11</term>
+        <term type="title">L’allègement des programmes</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Temps</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « L’allègement des programmes », <hi style="typo_Italique" rend="italic">Le Temps</hi>, 11 Février 1913, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Les programmes des lycées et collèges qu’institua la réforme de 1902 ont passé hier soir dans le grand amphithéâtre de la Sorbonne, une bonne demi-douzaine, de mauvais quarts d’heure. M. Jean Richepin, de l’Académie française ; président de la Ligue pour la culture française et membre du Collège des athlètes, M. Gabriel Bonvalot, président du Comité. Dupleix, M. le docteur Gallois, président de la Fédération des associations de parents d’élèves, M. le docteur Mathieu, au nom de la Ligue pour l’hygiène scolaire, ont usé du droit de « coalition » — le mot fut prononcé — pour faire appel à l’opinion publique et imposer d’abord « l’allégement des programmes ». Honnête coalition et digne de réussir ! — Mais quoi, dites-vous, l’allégement de programmes qui viennent d’être allégés par le conseil supérieur de l’instruction publique ? — Tout juste, les mêmes comités qui avec les corps savants, les ingénieurs, les médecins, les hommes d’affaires, estiment ces programmes mal conçus, les trouvent premièrement trop lourds. Tranchons le mot : il leur paraît que l’Université a eu, l’an passé, la velléité d’y porter les ciseaux et' n’en a rien fait ou presque rien, et d’une main trop timide. </p>
+          <p style="txt_Normal">M. Richepin demande à nos lycées des humanistes capables d’étudier aussi les sciences, mais surtout des esprits clairs, des volontés fortes, des corps alertes : <hi style="typo_Italique" rend="italic">consilio manuque</hi>. </p>
+          <p style="txt_Normal">Et durant toute sa conférence il incarna cet idéal ardemment : tour à tour il apparut épris de Sophocle et de la palestre athénienne ; il fut artiste et poète (car à propos d’éducation, il n’y a qu’un poète pour lire des vers), pédagogue harmonieux et athlète complet. <hi style="typo_Italique" rend="italic">Non multa, sed multum</hi> est sa devise ; et il y ajoute avec plus de raison encore : rien que le meilleur. Même il lui arriva d’invoquer les théories de Montaigne et de Rabelais. Montaigne, peut-être ; quant à Rabelais, hum !... bon programme, un peu chargé. Mais ce qu’il veut, et fermement, ce sont des têtes bien faites et non bien pleines ; et ce qu’il ne veut pas, et non pleins, fermement, c’est que notre jeunesse, sous l’amas des enseignements, devienne toute « niaise, resveuse et rassotée ». M. Gabriel Bonvalot, lui, réclame des hommes de volonté et d’action pour nos colonies. Il a reproduit contre nos programmes d’enseignement secondaire à peu près les mêmes critiques qu’il produisait avant 1902 ; et pour les hommes avertis, l’ironie n’était pas médiocre de considérer qu’après la réforme provoquée par lui et avec les mêmes arguments, il avait aujourd’hui raison bien davantage. A quoi bon rafraîchir sa documentation ? Ne lui suffisait-il pas en effet, hier comme en ce temps-là, de comparer à l'emploi du temps de nos collégiens celui d’une maison ; modèle où les-élèves connaissent un horaire quotidien de huit heures et demie de travail, intellectuel et manuel ? Il s’agit, à la vérité, d’un établissement de jeunes détenus... </p>
+          <p style="txt_Normal">Cette « campagne » qui commence par l’allégement des programmes vise évidemment plus loin. A mesure que le savoir s’étend, si le savoir-est l’objet unique de l’enseignement secondaire, les programmes s’allongent ; et, comme le notait fort justement Gréard, « le danger est de sacrifier l’esprit, aux connaissances ». Toute la question est là. Demander l’allégement des programmes, c’est s’attaquer au principe réaliste et utilitaire qui domine la réforme de 1902. Elle a fait de l’enseignement secondaire une suite de l’enseignement primaire supérieur. Pour préparer les jeunes gens à la vie moderne, on a « primarisé » méthodes et programmes. Des études en partie désintéressées, on les a pliées à un utilitarisme immédiat. Conséquemment, la quantité se substitua à la qualité, la hâte au loisir, l’utilisable, à l’excellent. Nous ne dédaignons pas l’utilitarisme, quand il est en sa place ; mais quand il envahit et dénature l’enseignement secondaire, avec le grand savant Henri Poincaré nous le combattons. </p>
+          <p style="txt_Normal">Pour alléger sérieusement les programmes, il faudrait donc désavouer d’abord l’erreur de 1902, revenir au dessein de façonner l’élite de la jeunesse d’après les disciplines les meilleures — humanités classiques d’abord et surtout latines, une langue vivante et les sciences en suite. On aura toujours un homme adapté à la vie moderne quand on saura de nouveau déposer en lui le fonds intellectuel et moral avec des éléments de choix. Et il sera d’autant plus moderne que par la connaissance de l’antiquité classique il aura élargi son compas intellectuel. Mais des enfants qu’on spécialise dès l’âge de douze ans, on les spécialise pour les bourrer. Or cultiver et bourrer sont deux. — Mais, dira-t-on, cette spécialisation semble au contraire une garantie d’allégement. — Quelle erreur est la vôtre ! Voyez-y plutôt une garantie du contraire. Avant 1902, nous possédions deux enseignements des lycées, le classique et le moderne ; aujourd'hui nous en possédons quatre, dont les programmes sont plus chargés. Notre enseignement secondaire avait une continuité depuis la huitième jusqu’à la philosophie. On l’a scindé en deux cycles ; en sorte que pour la fin de la troisième l’élève, qui ne se destine pas au baccalauréat et qui veut quitter le lycée, soit en possession d’un ensemble de connaissances formant un tout. Et après ? Eh bien, après, dans le second cycle, on entasse sur nouveau frais, ce qui a été entassé dans le premier ; cela s’appelle des études à programmes concentriques. Deux cycles, quatre sections, six baccalauréats n’ont pas, il s’en manque, simplifié les affaires. C’est que, si les spécialisations à cet âge sont dommageables à la culture, il faut encore compter avec les spécialistes. On s’en est bien aperçu en 1902, où l’on parlait déjà d’alléger les programmes qui s’enflèrent à vue d’œil comme les budgets de la Chambre. On l’a constaté encore l’an passé, lorsque avec la meilleure volonté de réussir, le conseil supérieur s’attela à une nouvelle entreprise d’allègement et ne parvînt qu’à opérer une ou deux rognures ici ou là, en ajoutant ailleurs. Chaque spécialiste considère sa spécialité comme intangible, et il la défend ; et, la défendant, il en remet parfois au dieu d’en ôter. Et puis, les diminutions d’heures entraînent des suppressions de chaires et des retards dans l’avancement. Celui-ci soutient la casse et celui-là le séné. C’est l’humanité même, à défaut des humanités. Et c’est ainsi qu’on maintient pour des enfants vingt-quatre heures — et plus — de classes hebdomadaires et des programmes encyclopédiques. La bonne foi est entière, mais le principe faux. En définitive, c’est le principe même d’utilitarisme imposé à renseignement secondaire depuis 1902 qu’il faut atteindre : faute de quoi on n’arrivera à rien. En primarisant les études secondaires, dans le dessein de les moderniser, on en a faussé l’esprit. On emplit ; on ne polit pas. On a pris la tête des enfants pour un entrepôt ; tandis qu’elle est un organe d’intelligence et de volonté. Mais que l’opinion réussisse à forcer la main du Parlement, et l’Université fera tout son devoir, parce que si, assaillie de réclamations différentes et au milieu de tendances diverses, elle a pu parfois hésiter à le connaître, il ne lui coûte jamais de l’accomplir.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

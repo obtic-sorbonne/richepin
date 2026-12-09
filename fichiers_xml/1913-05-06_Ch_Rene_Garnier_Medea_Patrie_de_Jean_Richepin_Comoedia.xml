@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913_10</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">06/05/1913</term>
+          <term type="title">Médéa, Patrie de Jean Richepin</term>
+          <term type="author">Ch. René-Garnier</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Comœdia</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Ch. René-Garnier, « Médéa, Patrie de Jean Richepin », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 6 mai 1913, p. 5.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Au mois d'octobre de l'année 1848, un médecin-major et sa jeune femme gravissaient, au trot de leurs chevaux, la côte assez rapide qui grimpe de Blida, — la ville des roses, - à travers les pittoresques gorges de la Chiffa, jusqu'à Médéa, — la perle du Nador, — située à neuf cents mètres d'altitude.</p>
+          <p style="txt_Normal">A cette époque, le petit chemin de fer qui escalade aujourd'hui ces pentes, tantôt très boisées, tantôt complètement dénudées, n'existait pas encore. Force était donc aux voyageurs qui ne se souciaient pas de se frotter à des Arabes plus ou moins « habités », dans la vieille, patache où Tartarin de Tarascon voyagea, sans le savoir, en compagnie de Bombonnet, de faire la route à cheval ou à mulet.</p>
+          <p style="txt_Normal">Le jeune couple chevauchait donc gaiement lorsque, brusquement, la jument que montait la gracieuse amazone fit un écart et glissa jusqu'au fond du ravin. Par miracle, la jeune femme resta accrochée à un arbuste, au bord de l'abîme et son mari put la tirer de là, plus morte que vive.</p>
+          <p style="txt_Normal">On transporta péniblement la « rescapée » jusqu'à l'hôpital militaire de Médéa, dont son mari venait de prendre la direction, et là, grâce à des soins affectueux et vigilants, elle se remit lentement. Cinq mois après cet accident, le 4 février 1849, la jeune femme mettait au monde un beau bébé : c'était Jean Richepin !</p>
+          <p style="txt_Normal">De sorte que sans l'arbuste providentiel des gorges de la Chiffa. la France ne pourrait pas s'enorgueillir, aujourd'hui, d'un de ses plus grands et plus purs poètes. C'est le cas de dire, avec les Arabes, le mot fataliste « <hi style="typo_Italique" rend="italic">Mektoub</hi> ! »</p>
+          <p style="txt_Normal">C'était écrit !</p>
+          <p style="txt_Normal">Jean Richepin ne fit pas un long séjour à Médéa, Son père ne tarda pas à rentrer dans la métropole et c'est au lycée Napoléon, à Paris, qu'il commença ses études.</p>
+          <p style="txt_Normal">Malgré tout, l'Algérie peut revendiquer fièrement le poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, comme l'un de ses enfants. Elle le doit, car il faut à ce jeune pays des liens solides qui l'attachent à la mère patrie, et l'Algérie a besoin d'avoir ses « grands hommes » qui soient, en même temps de « grands Français ». Il est indispensable que les Algériens aient leurs « gloires » locales mais françaises.</p>
+          <p style="txt_Normal">Dans une poésie Inédite qu'il m'a donnée, Jean Richepin a raconté ainsi sa naissance :</p>
+          <quote rend="quotation" style="txt_Citation">Fils de soldat ayant des tentes pour maisons.</quote>
+          <quote rend="quotation" style="txt_Citation">Du temps qu'on guerroyait encore en Algérie, </quote>
+          <quote rend="quotation" style="txt_Citation">Mon enfance nomade et libre fut fleurie.</quote>
+          <quote rend="quotation" style="txt_Citation">D'aventures sans nombre au gré des garnisons,</quote>
+          <quote rend="quotation" style="txt_Citation">Et la grande route est ma véritable patrie.</quote>
+          <quote rend="quotation" style="txt_Citation">Comme il faut cependant qu'on naisse quelque part </quote>
+          <quote rend="quotation" style="txt_Citation">Et qu'on ait sa première étape d'où l'on part.</quote>
+          <quote rend="quotation" style="txt_Citation">J'ai donc la mienne ainsi que vous avez la vôtre, </quote>
+          <quote rend="quotation" style="txt_Citation">Semé dans un endroit, récolté dans un autre, </quote>
+          <quote rend="quotation" style="txt_Citation">C'est à Paris, et j'en suis fier, qu'on me créa,</quote>
+          <quote rend="quotation" style="txt_Citation">Mais quand je vis le jour, c'était à Médéa.</quote>
+          <p style="txt_Normal">Et si Jean Richepin, auquel la <hi style="typo_Italique" rend="italic">France Nouvelle</hi> vient de faire un accueil triomphal — une véritable apothéose — est fier de sa patrie, au moins autant que de Paris, la grande ville de sa « création »</p>
+          <p style="txt_Normal">Médéa est le pays natal rêvé par un poète.</p>
+          <p style="txt_Normal">C'est une coquette cité qui a toutes les séductions de l'Orient et tout le charme de l'Occident. On dirait un coin de Tunis enchâssé dans un faubourg de Besançon. C'est une sous-préfecture du Jura arrangée à la mauresque. Amalgame très pittoresque.</p>
+          <p style="txt_Normal">Enfouie dans un nid de verdure et de fleurs, entourée de toutes parts de vergers et de vignobles — on récolte là l'un des meilleurs vins d 'Algérie ! — habitée par une population de cultivateurs arabes et européens, braves gens paisibles et accueillants, Médéa est un coin de terre où il fait bon vivre. Et le ciel bleu d'Afrique, dans lequel rayonne le bon soleil bienfaisant, se voile quelquefois de gris sale, comme à Paris, et parfois la terre se couvre d'hermine.</p>
+          <p style="txt_Normal">Mais, dès le mois d'avril, c'est un enchantement. Car contrairement à ce qui se produit — en bas, dans la plaine, les Médéens connaissent la douceur exquise du « printemps qui commence ». C'est une joie que ne connaissent pas ceux qui vivent dans les régions :</p>
+          <p style="txt_Normal">Où rayonne et sourit, comme un bienfait de Dieu Un éternel printemps sous un ciel toujours bleu !</p>
+          <p style="txt_Normal">Ce sempiternel plafond azuré finie à la longue par devenir fastidieux 1</p>
+          <p style="txt_Normal">Miis, à Médéa, on ne connaît pas cette monotonie céleste. Et, quant à la neige des pays de brume succède bientôt celle des pétales odorants des pays de soleil, la patrie de jean Richepin ressemble à - quelque radieuse Parisienne, — 'une Gabrielle Robinne, — qui se serait habilleé en Orientale et qui aurait répandu sur sa chevelure d'or les plus capiteux parfums des sultanes.</p>
+          <p style="txt_Normal">Et n'est-ce pas vraiment une jolie attention de la Providence que d'avoir donné, comme première étape de sa route accidentée, à ce vaillant « Chemineau de l'Idéal » qu'est Jean Richepin, cette coquette petite ville, riante et parfumée, d'un pays méditerranéen, au firmament duquel brille le même soleil que celui de l'Attique.</p>
+          <p style="txt_Normal">Et, si notre vibrant aède est, par son esprit, ses aspirations et ses goûts, un descendant direct de Solon, de Périclès et d'Euripide, qui sait si, dans ce génie, on ne pourrait pas retrouver quelque influence, de cette naissance, si accidentelle qu'elle ait été, au bord de l'incom-parable Méditerranée aux flots, berceau, de l'humanité pensante.</p>
+          <p style="txt_Normal">CH. RENÉ-GARNIER.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

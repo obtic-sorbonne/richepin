@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1915_9</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">20/08/1915</term>
+          <term type="title">Galerie des poilus civils : Jean Richepin</term>
+          <term type="author">Sésame</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Carnet de la semaine</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Sésame, « Galerie des poilus civils : Jean Richepin », <hi style="typo_Italique" rend="italic">Le Carnet de la semaine</hi>, 20 août 1915, n.p.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Depuis que tous nos plumitifs à peu près valides ont coiffé le képi, les directeurs de nos gazettes se sont vus dans l'obligation de réquisitionner les académiciens. Toute feuille qui se respecte doit avoir son « Habit vert », comme elle a son vieux général, ce dernier faisant fonctions de stratège amateur et l'autre de Tyrtée en chambre. Place aux vieux ! C'est donc à nos immortels qu'est dévolu l'honneur d'attiser à coups de plumes la flamme sacrée. Le courant patriotique ouvert par la guerre les a tous galvanisés. Et leur Coupole, qui sommeillait vaguement, s'est transformée en une coupole d'artillerie crachant un feu roulant de belliqueuses apostrophes !</p>
+          <p style="txt_Normal">Or celui qu'on a surnommé le Rempart de la Rhétorique Nationale occupe au sein de cette respectable phalange une des premières, si non la première place.</p>
+          <p style="txt_Normal">L'ancien chantre des gueux n'est plus aujourd'hui que le chantre des poilus.</p>
+          <p style="txt_Normal">Le chantre des poilus... et du Tango, lui reprochent perfidement quelques-uns... Oui, je sais que peu de temps avant que le canon tonnât, il s'intéressa à la danse de perdition qui frappa de vertige tout Paris et risqua de nous laisser sans résistance devant l'agresseur. Je sais qu'au cours de nombreuses incursions qu'il fit à Sans-Souci et à Magic, il suivit d'un œil complaisant les évolutions des couples qui se désarticulaient en cadence sur des rythmes de carte, et, qu'à la suite de cela, l'Athénée monta « Le Tango ». Mais qu'on ne s'y trompe pas ! le Tango d'académicien, où il nous fut donné de voir Mlle Eve Lavallière se livrer à des effets de pyjama, n'était au fond qu’une pièce très morale, une pièce qui, en dépit de son titre dernier cri, et de ses allures cosmopolites, procédait d’une inspiration virile et essentiellement chauvine. Cette présentation d'une société décadente évoluant parmi des décors cubistes ou munichois, avait la valeur d'un avertissement. Le prophétique auteur nous signifiait tout simplement par-là que nous dansions sur un volcan. Et la preuve en est dans ces paroles qu’y prononçait l’officier explorateur Roger d'Orbex, lequel n'était que son porte-voix : « Messieurs, assurez vos chapeaux ! Nous allons avoir l'honneur de charger ». Or, peu après, nous eûmes en effet cet honneur.</p>
+          <p style="txt_Normal">D'autres, encore, reprochent à notre barde national les fantaisies exotiques de sa jeunesse ; ils lui reprochent de s'être affublé d’un chapeau tyrolien et d'un pantalon de hussard hongrois, d'avoir crié et récrié qu’il n’était qu'une sorte de sauvage venu de loin, avec son encolure de barbare et ses yeux de cuivre, qu'il était le descendant de quelque chef de tribu errante, qu'il avait dans les veines du sang de romanichel, de Bohême, du sang de Hun (ô horreur !). Excentricités d'arriviste depuis longtemps pardonnées ! La vérité, la seule, est qu'il est né à Médéah (Algérie. France), qu'il est le petit-fils de paysans touraniens et n'a donc dans les veines que du pur, que du vieux sang gallo-romain, que son père était médecin militaire, qu'il fut baptisé par un ancien zouave devenu prêtre, (ce qui était de bon augure), qu'il passa une grande partie de son enfance à jouer du tambour avec un véritable talent, et qu’en 1870, il s'engagea dans les francs-tireurs de Bourbaki.</p>
+          <p style="txt_Normal">Cette fois-ci M. Jean Richepin avait tout d'abord songé à un poste de conférencier ou de poète sur le front. Ce n'était qu'une place à créer, et qui lui eût admirablement convenu, ses rugissements peuvent aisément dominer le pire fracas des shrapnells. Mais il dut se dire que le temps, hélas, n'est plus où l'humanité, suivant le mot d'Alfred de Musset, allait au combat avec son épée d'une main et sa lyre de l’autre. Il dut se dire que nos poilus ne sont pas très friands de cette littérature à base de poudre, dont ils font tous les frais, et qu'entre deux coups de torchon ils préfèrent sans doute lire le Poil Civil ou se rincer l'œil avec les déshabillés de la Vie Parisienne, les seuls du reste qui leur soient permis. Il dut se dire aussi qu'une seule voix était vraiment digne de les entraîner, celle du canon. Car il négligea de faire des démarches en vue d'obtenir ce poste tyrtéen et se résigna à ne rugir sa prose que devant les jeunes filles et les mamans des « Annales » dont il est un des charmeurs attitrés. C'est donc là qu'il claironna sa charge éclatante et fit revivre à diverses reprises, par d'abondantes citations, les voix ardentes qui, à travers l'histoire, ont sonné la fanfare de l'héroïsme militaire, les voix sublimes de Tyrtée, d'Eschyle, de Hugo, de Michelet, de Jeanne douro, de Danton, du grand magyar Petœfi, de Déroulède... et aussi, et surtout, celle de Jean Richepin.</p>
+          <p style="txt_Normal">J'eus heur d'assister au spectacle de sa première conférence, où sous le tonnerre des applaudissements qui hachaient son verbe en mitraille il se cita lui-même à lyre-larigot, et où confortablement installé, dans son fauteuil, il invoqua en ces termes terribles la guerre purificatrice :</p>
+          <quote rend="quotation" style="txt_Citation">Il est bon que parfois vous vous exterminiez </quote>
+          <quote rend="quotation" style="txt_Citation">Hommes qui pullulez comme un troupeau d’esclaves </quote>
+          <quote rend="quotation" style="txt_Citation">Tue ! A mort ! L’héroïsme est la fleur des charniers... </quote>
+          <p style="txt_Normal">Je m'empresse d'ajouter qu'aussitôt après, pour corriger ce que pouvait avoir d'excessif cet appel à l’extermination universelle, il commenta de façon superbe le « <hi style="typo_Italique" rend="italic">Bella Matribus detestata</hi> » du poète latin.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">En dehors de ces conférences, M. Richepin s'est signalé à l'attention de l'arrière par les nombreuses et magnifiques explosions de sa fureur bochicide. Il a tiré du bouillonnement de son imagination l’idée d'un gaz qui ne sèmerait rien moins que la cécité et la paralysie, une paralysie centrale cela, va sans dire,</p>
+          <p style="txt_Normal">
+            <hi style="typo_gras" rend="bold">(Censuré)</hi>
+          </p>
+          <p style="txt_Normal">Il est en outre l’auteur d'un Chant de Haine qui répond mot pour mot à celui du conseiller de cour Heinrich Vierordt et qu'il suffirait peut-être de propager en Allemagne pour mettre cette dernière à genoux.</p>
+          <p style="txt_Normal">Mais c'est contre le Kaiser, contre l’impérial bandit que sa haine lui a inspiré les accents les plus terribles. Celui-là, il l'a criblé de ses crachats, il l'a déchiré à pleins crocs, il l'a déchiqueté, bien mieux encore qu'il n'avait déchiqueté le nommé Dieu dans les quatre cents pages de ses <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. C'était du reste bien le moins qu’après avoir amoché dans les grands prix le « Père Eternel » qui ne lui avait rien fait, il amochât aussi celui qui se targue d'être son envoyé sur la terre. M. Richepin a, comme on le voit, la spécialité « d'arranger » les divinités.</p>
+          <p style="txt_Normal">Pour mettre la dernière touche à ce portrait, bien inférieur hélas à son modèle, je signalerai encore que M. Richepin a proposé dernièrement la création d'un ordre nouveau, l'ordre du « Stigmate », qui serait réservé aux embusqués, comme la croix de guerre est réservée à nos héros combattants. I1 s'agirait simplement... tout simplement... de marquer au fer rouge l’épaule des criminels « qui nous ont volé le sang qu'ils nous devaient ». Je dois dire que cette idée n'a pas été sans soulever quelques protestations (parmi les costauds de la dixième ligne qui, plus tard se sentiraient un peu gênés par cette marque infamante lorsqu'ils voudraient faire des effets de torse sur nos plages mondaines devant les familles pourvues de filles à marier.</p>
+          <p style="txt_Normal">Mais nous pardonnions facilement à notre grand sonneur d'héroïsme ces quelques écarts d'une imagination terriblement excitée par les événements, et nous saluerons en lui le Tyrtée de l'arrière, celui qui, s’il n’a pas sur son ancêtre grec, sur le Tyrtée du front, l'avantage d'avoir chanté ses strophes au premier rang des poilus, a du moins cet autre avantage de ni être ni contrefait, ni louche, ni boiteux… n'est-ce pas. Mesdemoiselles ?</p>
+          <p style="txt_Normal">Sésame</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

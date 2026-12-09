@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1914</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1914-04-14</term>
+        <term type="title">Un Candidat mal embouché</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Bonnet rouge</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Un Candidat mal embouché », <hi style="typo_Italique" rend="italic">Le Bonnet rouge</hi>, 14 avril 1914, p. 1.</head>
+          <p style="txt_Normal">
+            <hi style="typo_gras" rend="bold">C’EST L’ACADEMICIEN JEAN RICHEPIN</hi>
+          </p>
+          <p style="txt_Normal">M. Jean Richepin est, comme on sait, candidat de la Fédération des gauches, à Vervins. Il paraît que les électeurs manquent d’égard envers le chantre des gueux, car voici que le poète retrouvant sa verve d’antan, se met à les eng… comme un charretier. </p>
+          <p style="txt_Normal">Hué par les citoyens de la commune d’Hirson, où il donnait une réunion, le citoyen académicien répliqua en ces termes :</p>
+          <p style="txt_Normal">« <hi style="typo_Italique" rend="italic">Vous n’être pas des citoyens dignes de ce nom. Vous êtes des esclaves ! Vous êtes des brutes ! Vous êtes des chiens ! Vous êtes des lâches !</hi> »</p>
+          <p style="txt_Normal">Et, les jours suivants, dans ses journaux, le poète faisait servir aux électeurs ces petites aménités : « <hi style="typo_Italique" rend="italic">Misérables. Stipendiés Chacals. Morveux. Gueules d’énergumènes. Bêtes fauves et hurlantes</hi> », etc.</p>
+          <p style="txt_Normal">Toujours truculent, le poète des <hi style="typo_Italique" rend="italic">Blasphèmes</hi></p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

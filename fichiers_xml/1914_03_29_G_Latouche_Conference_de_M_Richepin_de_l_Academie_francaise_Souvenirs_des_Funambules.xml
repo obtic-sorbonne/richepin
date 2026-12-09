@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1914</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1914-03-29</term>
+        <term type="title">Conférence de M. Richepin, de l’Académie française</term>
+        <term type="author">G. Latouche</term>
+        <term type="publisher">Souvenirs des Funambules</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">G. Latouche, « Conférence de M. Richepin, de l’Académie française », <hi style="typo_Italique" rend="italic">Souvenirs des Funambules</hi>, 29 mars 1914, p. 198-199.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Qui a connu les <hi style="typo_Italique" rend="italic">Funambules</hi> ? — Bien peu de personnes et ceux qui les ont connues n’osent plus l’avouer, car c’est avouer un âge bien respectable.</p>
+          <p style="txt_Normal">Jean Richepin n’a pas, lui, de ces coquetteries. N’a-t-il pas toujours eu d’ailleurs toutes les audaces ? N’a-t-il pas été saltimbanque, comme il nous l'a raconté l’année dernière ? Il a donc connu les <hi style="typo_Italique" rend="italic">Funambules</hi>, étant né en 1849, et ce n’est pas encore la vieillesse !</p>
+          <p style="txt_Normal">Les <hi style="typo_Italique" rend="italic">Funambules</hi> était un minuscule théâtre du Boulevard du Temple, ce fameux boulevard qui date de la Restauration, qui commençait à peu près où est aujourd’hui le théâtre de la Porte Saint-Martin pour finir un peu plus loin que la place de la République. Peu à peu, sur ce boulevard, s’élevèrent des théâtres de tout genre, des tréteaux, des baraques de foire... En 1825, une troupe voulut jouer le drame, on ne lui permit qu’à cette condition singulière, c’est que, même les premiers rôles devraient faire une gambade ou le saut périlleux en entrant en scène avant de jouer leur rôle. Dans ces temps, les grands théâtres jouissaient d’une sorte de privilège de fait et on trouvait bien prétentieux de la part d’une troupe nouvelle de vouloir se hausser à jouer le drame ou la comédie. Pour lui faire payer cette audace, on exigea donc que les acteurs paraissent d’abord en bateleurs, en sauteurs, en baladins devant le public. Les premières places coûtaient alors 0 fr. 75. C’était le bon temps !</p>
+          <p style="txt_Normal">Le théâtre dit des <hi style="typo_Italique" rend="italic">Funambules</hi> s’élevait sur la place de la République : on y jouait la pantomime. D’où vient ce nom de Funambules ? Etymologiquement, funambule veut dire « danseur de corde » ; il y avait beaucoup de funambules chez les Romains qui adoraient la danse et les danseurs de corde. Pas de foire, pas de marché sans funambules ! Il y avait des danses gaies, il y en avait d’autres de tristes.</p>
+          <p style="txt_Normal">Peu à peu, ce nom de funambules fut donné au théâtre où l’on jouait la pantomime qui fut, il est permis de le dire d’après les vieux documents, le premier langage de nos grands ancêtres, qui précéda la parole.</p>
+          <p style="txt_Normal">M. Jean Richepin a connu Jean Gaspard, Debureau, le grand Debureau, qu’on appelait le Napoléon de la Pantomime et qui fut la gloire des <hi style="typo_Italique" rend="italic">Funambules</hi>. Il était alors bien jeune — il n’avait que 5 ou 6 ans — et il n’en a pas perdu le souvenir et on devine avec quel charme, quelle grâce, quelle poésie, il évoque cette époque, cet ancien Paris dont le Paris d’aujourd’hui ne donne aucune idée.</p>
+          <p style="txt_Normal">La pantomime était alors à la mode : elle le fut longtemps. Baudelaire et Théophile Gauthier l’adoraient : le premier disait qu’elle constituait la quintessence de la comédie, le second y voyait des symboles et des mystères et il l’appelait un rêve éveillé.</p>
+          <p style="txt_Normal">M. Jean Richepin n’en est pas moins fanatique. Il est de l’avis de Bernardin de Saint-Pierre qui a dit que « la pantomime avait été le premier langage de l’homme ».</p>
+          <p style="txt_Normal">Théodore de Banville trouvait du génie à Debureau qui jouait le rôle de Pierrot dans la Pantomime avec un succès étourdissant. Debureau était adoré du public des Funambules. C’est qu’il en incarnait le côté bon, tendre et naïf, c’est qu’il savait, dans les personnages multiples qu’il représentait, les peindre avec un naturel, une exactitude inimitable et extraordinaire.</p>
+          <p style="txt_Normal">A ce théâtre des Funambules, les grands premiers rôles touchaient quinze francs par semaine. On se demande avec terreur quels pouvaient bien être les émoluments des derniers rôles et des pauvres figurants !</p>
+          <p style="txt_Normal">Debureau eut un fils que connut aussi M. Jean Richepin, mais qui, tout en ne manquant pas de talent, n’allait pas à la cheville de l’auteur de ses jours. Dans cette troupe, il y avait des hommes qui se sont fait connaître plus tard : Rouffe, élève de Debureau le père, la gloire de Marseille. Il fut, avec M. Jean Richepin, r édacteur au Petit Provençal qui depuis... Mais alors ce journal n’avait que deux rédacteurs : Jean Richepin et Rouffe. Quand Rouffe mourut en 1885, Marseille prit le deuil. Un monument en marbre lui a été élevé et rappelle sa gloire.</p>
+          <p style="txt_Normal">Rouffe fut, en effet, un des premiers mimes de son siècle et on peut se demander s’il a jamais été surpassé. Un de mes amis, qui l’a vu et suivi dans sa carrière, me racontait naguère que jamais aucun acteur, même des plus grands, n’avait produit sur lui une impression plus vive que Rouffe. De forme culturale, élégant et distingué, il savait, par ses gestes, vous faire passer par les émotions les plus poignantes de la douleur, de la pitié, de l’angoisse. Son jeu, vraiment classique, était le comble de l’art. Un jour, Francisque Sarcey vint le voir et il se retira émerveillé, lui consacrant un de ces feuilletons qui sacrait un homme pour l’immortalité.</p>
+          <p style="txt_Normal">Il y avait encore dans cette troupe de Debureau père : Becker, le trésorier de la « boite », Calpestri qui n’avait pas son pareil pour bondir sur la scène. C’est à lui qu’on peut appliquer les vers fameux du poète sur le pauvre jeune clown qui voulant toujours sauter plus haut, crève le plafond du ciel et s’en va rouler dans les étoiles !</p>
+          <p style="txt_Normal">« J’en passe et des meilleurs ou plutôt des moins bons ! » Arrivant à ses souvenirs personnels, M. Jean Richepin nous raconte qu’il a composé et joué une pantomime le 28 avril 1883 avec Sarah Bernhardt, pour une œuvre de charité, au Trocadéro, et que la recette atteignit près de 80.000 francs. Clairin avait dessiné le programme. L’orchestre comprenait 30 musiciens sous la direction de Pardi qui passa plus tard à l’Opéra Comique.</p>
+          <p style="txt_Normal">Les rôles de la pantomime étaient tous tenus par des acteurs en renom, des étoiles de grands talents. C’était Sarah Bernhardt qui jouait Pierrot, Mme Réjane qui faisait Colombine, Saint-Germain tenait le rôle d’un gendarme et Daubray, le fameux Daubray du Palais-Royal, celui d’un spadassin. Les deux Mounet, Mounet-Sully et Paul Mounet avaient un rôle.</p>
+          <p style="txt_Normal">Selon la vieille tradition, Pierrot est amoureux de Colombine et veut l’épouser : mais il a des rivaux qui ont soudoyé un spadassin pour le tuer et comme il invente mille ruses pour lui échapper et se défendre, on le fait passer pour fou et on le conduit dans une maison d’aliénés. C’était un très jeune homme, alors inconnu, devenu depuis un acteur célèbre et dont Richepin ne veut pas donner le nom, qui avait le rôle de médecin des aliénés,</p>
+          <p style="txt_Normal">Mais le spadassin ayant débarrassé ainsi de leur rival les prétendants à la main de Colombine, fait mille folies et, à son tour, il est enfermé comme fou et Pierrot est rendu à la liberté et finalement épouse Colombine.</p>
+          <p style="txt_Normal">M. Jean Richepin eut grand’peine à décider Sarah Bernhardt à jouer la pantomime. Elle se récusait, alléguant qu’elle n’avait jamais joué ce genre et qu’il était bien tard, {199} disait-elle, pour adopter un genre nouveau. Elle se rendit enfin aux instances de M. Jean Richepin qui, lui aussi, avait accepté un rôle dans la pièce.</p>
+          <p style="txt_Normal">Le conférencier, dont les souvenirs sont toujours vivants et lui reviennent en foule à la mémoire, raconte ensuite l’histoire d’un théâtre de <hi style="typo_Italique" rend="italic">Marionnettes</hi> qu’il installa avec des amis, rue Vivienne dans un immeuble occupé aujourd’hui par un grand cercle de Paris.</p>
+          <p style="txt_Normal">Le Directeur de ce théâtre était le D<hi style="typo_Exposant" rend="sup">r</hi> Henri Signoret : il avait réuni une troupe remarquable composée de Boucher, Pigeon, Coquelin cadet, Vidal devenu un sculpteur célèbre. Les marionnettes avaient été sculptées — grandeur demi-nature — par des prix de Rome, tandis qu’on les faisait mouvoir sur la scène, les acteurs, dans la coulisse, débitaient les paroles de leur rôle.</p>
+          <p style="txt_Normal">On jouait sur ce minuscule théâtre toute espèce de pièces : les <hi style="typo_Italique" rend="italic">Oiseaux</hi> d’Aristophane et la <hi style="typo_Italique" rend="italic">Tempête</hi> de Shakespeare ; des farces du Moyen-Age et les classiques du <hi style="typo_SC" rend="small-caps">xvii</hi><hi style="typo_Exposant" rend="sup">e</hi> siècle, sans dédaigner le théâtre purement moderne.</p>
+          <p style="txt_Normal">Le jour où ce théâtre ouvrit ses portes au public, la caisse était à peu près vide. M. Richepin composa une sorte de prologue en vers destiné à attirer les amateurs et qui fut très applaudi. Le théâtre connut quelques années de prospérité, puis il disparut un beau jour, la faveur toujours capricieuse du public l’ayant abandonné pour se porter ailleurs.</p>
+          <p style="txt_Normal">M. Jean Richepin donne un souvenir ému à quelques-uns de ses compagnons du théâtre des Marionnettes, notamment à un pauvre diable, un ascète, une sorte de saint laïque qui, en gagnant 1 fr. 50 par jour, trouvait le moyen de faire la charité et de soutenir une famille chargée d’enfants, habitant tout près de lui, dans le quartier perdu de la Butteaux-Cailles. Ce brave homme vivait de rien : un peu de pain et par jour un plat de riz (partagé en deux portions pour le déjeuner et le dîner) et qu’il assaisonnait de queues de harengs pour lui donner du goût !</p>
+          <p style="txt_Normal">Ce pauvre diable mourut non de privations, mais d’avoir voulu... manger comme tout le monde. Un beau jour, il hérita de 10.000 fr. ; c’était une fortune pour lui. Il voulut alors manger de la viande : son estomac rebelle et déshabitué lui causa une maladie d’entrailles dont il mourut en quelques semaines.</p>
+          <p style="txt_Normal">Richepin évoque encore le souvenir d’un théâtre d’ombres où un accompagnateur entonnait des chants militaires et patriotiques, repris par toute la salle, et après avoir salué en passant le Chat noir dont Maurice Donnay a raconté naguère les péripéties, il en arrive à sa conclusion fort intéressante.</p>
+          <p style="txt_Normal">La pantomime semble un peu endormie aujourd’hui, bien qu’elle ait eu encore naguère ses succès avec la belle Otero et Collette Wily ; mais enfin, on la délaisse. Le cinéma lui a été fatal : mais elle redeviendra de mode, déclare énergiquement M. Jean Richepin et elle remportera encore de nouveaux triomphes.</p>
+          <p style="txt_Normal">Les peuples se lassent des bavards, même les Gaulois qui, César le remarquait, il y a deux mille ans, aiment tant la parole publique et ils reviennent au geste, à la pantomime, car « seul, le geste ne déguise pas la pensée, ne la trahit pas ».</p>
+          <p style="txt_Normal">Donc la pantomime ressuscitera, elle est antérieure au « verbe ». La première écriture, chez les peuples primitifs, n’étaient-ce pas des gestes tracés sur le papier ? Voyez, en effet, les premières écritures uniformes. Pour M. Jean Richepin, la pantomime sera le langage de l’avenir et, joignant l’exemple à sa déclaration, il termine sa conférence par des gestes, en portant successivement les mains à son cœur, à son cerveau et en les étendant vers le public qui l’applaudit frénétiquement.</p>
+          <p style="txt_Normal">G. Latouche.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

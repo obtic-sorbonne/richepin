@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1914</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1914-04-16</term>
+        <term type="title">Courrier de Paris</term>
+        <term type="author">Gabrielle Cavellier</term>
+        <term type="publisher">Le Cri du marin</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Gabrielle Cavellier, « Courrier de Paris », <hi style="typo_Italique" rend="italic">Le Cri du marin</hi>, 16 avril 1914, p. 2.</head>
+          <p style="txt_Normal">Paris, 5 avril 1914</p>
+          <p style="txt_Normal">C’est grand’passion, dans les cénacles, que le passage de M. Jean Richepin de la poésie à la politique… Jean Richepin candidat ! Hé, pourquoi pas ? Si Tout-Paris manque à lui pardonner quelque chose, ce ne sera que d’avoir méconnu les électeurs de la Râpée-Bercy qui – au sûr – lui auraient prodigué leurs voix. En attendant, la figure nous reste. Hâtons-nous de la fixer avant que le vilain parlementarisme nous la dénature :</p>
+          <p style="txt_Normal">M. Hugues Le Roux a décrit bien finement, certain jour, M. Jean Richepin : « Un Hun tout chaud descendu de son cheval ».</p>
+          <p style="txt_Normal">Voilà un portrait peu harmonieux, mais exact. Evidemment, Richepin est le dernier des Huns ; sa moustache le prouve autant que sa fougue pourfendeuse. Mais tout chaud, oh ! que oui, davantage encore ! Il est né d’ailleurs à Médéah, ce qui explique bien des choses, et les femmes du pays de Thiérache où il revint, comme l’hirondelle revient invinciblement au nid des ancêtres, l’appelèrent « Mon ch’tio blond », « mon petit blond », probablement parce qu’il avait une forêt de cheveux noirs et deux yeux de braise qui faisaient languir les filles.</p>
+          <p style="txt_Normal">Nul écolier n’est parvenu à la gloire par des chemins plus longs ni plus pittoresques. </p>
+          <p style="txt_Normal">En 1868, Richepin potasse Juvénal à l’Ecole normale. En 1870, il fait le coup de feu dans l’Est parmi un corps de francs-tireurs. En 1871, certaine aurore le voir installé sur le toit de sa maison, lançant des odes à Paris qui flambe depuis la veille. En 1872, il écrit dans les journaux interrompant sa collaboration dès qu’il a vingt louis en poche, se sauvant tout à coup sans crier gare à Londres ou dans quelque trou perdu des bords de l’Océan, à moins qu’il ne racole les clients de l’agence Cook auxquels il a la manie de payer des cocktails dans les bars.</p>
+          <p style="txt_Normal">Portalis, qui dirige des feuilles, sait son homme. Quand il juge Richepin à court de ressources, il envoie les garçons du journal le rechercher dans les garnis à douze sous la nuit où Richepin, panné, a coutume de se réfugier.</p>
+          <p style="txt_Normal">Cependant, le journalisme ne l’intéresse pas. La tête de ce diable d’homme est une boîte à sonnets, et il n’y a pas à dire, il faut que les sonnets sortent. Paris les dédaigne ? Qu’à cela ne tienne ! Il ira les dire aux flots. Le voici à Nantes. Un bateau décharge : – Quand repartez-vous ? – La semaine prochaine – Prenez-moi à votre bord ? – Oui, moyennant cinq cents francs ! – Je n’ai pas un liard ! – Alors, travaillez avec mes débardeurs !</p>
+          <p style="txt_Normal">Richepin vêt la cotte, « turbine », se colle des marrons avec la « coterie », et huit jours après embarque comme matelot. Cette inénarrable odyssée nous vaudra plus tard l’admirable poème qui s’appelle : <hi style="typo_Italique" rend="italic">la Mer</hi>.</p>
+          <p style="txt_Normal">La mer usée, on se retrouve à Montmartre devant des saladiers de vin chaud. Richepin est devenu le chansonnier attitré des noctambules. Il leur improvise au jour le jour des actualités rimées qui lui créent une célébrité. Mais la Roche Tarpéienne n’est pas loin du Capitole. La <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> vaut de la prison à l’auteur pour « outrage aux bonnes mœurs ». Le soir de la libération, tout le Quartier-Latin se porte à Sainte-Pélagie. Un long cortège se forme, Paul Bourget, Maurice Bouchor et André Gill marchant en tête, les étudiants suivant, avec Jean Richepin sur un pavois.</p>
+          <p style="txt_Normal">Malheureusement, le triomphateur est en loques, sans asile, sans argent. Bourget lui offre la moitié de la petite chambre qu’il occupe rue des Plantes. Pour ménager le dernier débris de sa garde-robe, Richepin se taille une manière de simarre dans un vieux rideau, et c’est en cet accoutrement qu’il reçoit les journalistes.</p>
+          <p style="txt_Normal">Temps de triste chère !</p>
+          <p style="txt_Normal">Un jour, Richepin l’ingrat lâche Bourget pour Raoul Ponchon qui lui vante les agréments d’un lavoir abandonné où il vient d’élire domicile. On ne voit plus que Richepin-Ponchon et Ponchon-Richepin, l’un habillé en paysan breton, l’autre (c’est Richepin) coiffé d’un immense sombrero, les doigts chargé de bagues, les poignets et les chevilles cerclés de bracelets. Ils ne mettent point les pieds dehors qu’une escorte anonyme et vague, principalement composée de nègres, les suive. Paris s’amuse, s’intéresse, s’émeut.</p>
+          <p style="txt_Normal">Et ainsi le génie latent se développe-t-il au souffle de la popularité. Richepin revêt la souquenille pour écrire <hi style="typo_Italique" rend="italic">Monsieur Scarpin,</hi> le surcroît pour écrire <hi style="typo_Italique" rend="italic">le Flibustier</hi>, la robe pour écrire <hi style="typo_Italique" rend="italic">Miarka</hi>, la blouse pour écrire <hi style="typo_Italique" rend="italic">Le Chemineau</hi>, le costume de la Basse-Loire pour écrire <hi style="typo_Italique" rend="italic">la Glu</hi>, je ne sais quel autre déguisement pour écrire <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, qu’il s’offre la fantaisie de jouer lui-même avec Mme Sarah Bernhardt, car cet illusionniste se prend soi-même à ses propres fantasmagories et n’est pas encore revenu de ce qu’un soir de septembre 1887, les habitants de Saint-Enogat, près Dinard, le firent s’arrêter parce qu’il s’était affublé d’un manteau écarlate et battait solitairement du tambour sur la plage.</p>
+          <p style="txt_Normal">Il est vrai que, depuis l’Académie est survenue, et il est encore possible que, demain, la Chambre corrobore… à moins que ce soit comme dans une chanson signée de Jean Richepin lui-même :</p>
+          <p style="txt_Normal">« Celle’ » Avais-tu déjà deviné la Politique ô Poète ?</p>
+          <p style="txt_Normal">Gabrielle CAVELLIER</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

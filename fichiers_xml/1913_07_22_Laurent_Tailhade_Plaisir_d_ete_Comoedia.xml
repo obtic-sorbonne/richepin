@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1913-07-22</term>
+        <term type="title">Plaisir d’été</term>
+        <term type="author">Laurent Tailhade</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Laurent Tailhade, « Plaisir d’été », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 22 juillet 1913, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">M. Jean Richepin, de l'Académie française et du <hi style="typo_Italique" rend="italic">Touring Club</hi>, ridiculisa jadis ce parangon de toutes les vertus. L'auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> répandait alors son irrévérence oratoire sur les objets les plus divers, depuis M. de L'Être jusqu'aux épiciers de qui naissent les poètes. Depuis, Jean Richepin s'est grandement assagi. La flanelle de Pécuchet couvre son torse d'écuyer. Il a si peu gardé le mépris des lois qu'il ne demande qu'à législater aux prochaines élections. Nul ne doute qu'avec ces doctrines émollientes un respect ne lui soit venu pour le pêcheur « vierge et martyr », car la pêche à la ligne représente une incarnation de la moralité publique, de la vertu sociale, que dis-je ? de toutes les vertus domestiques si chères désormais au pseudo-tzigane repenti… et baptisé.</p>
+          <p style="txt_Normal">Au surplus, en dehors d'Oppien et du poète auquel nous devons les strophes sur le petit vin des Batignolles, bien des motifs encore font aimer le doux rêveur que, près des claires fontaines, arme la tige des roseaux. N'a-t-il pas, en effet, le secret et la tradition vénérable d'un sport qui, seul, donne à l'artiste, au savant, au travailleur, un repos bienvenu, qui lui permet de vivre une journée entière sans importuner qui que ce soit, en déclamant <hi style="typo_Italique" rend="italic">sotto voce</hi>, des vers même latins, avec, pour unique auditoire, les grenouilles attentives sur les nénuphars au cœur d'ivoire et d'or.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

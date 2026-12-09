@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1915_4</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">22/02/1915</term>
+          <term type="title">Echos</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Journal des débats politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Echos », <hi style="typo_Italique" rend="italic">Journal des débats politiques et littéraires</hi>, 22 février 1915, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">C'est devant une très nombreuse assistance qu'a été donné hier, au théâtre Albert-I<hi style="typo_Exposant" rend="sup">er</hi>, la matinée de gala organisée au profit de la souscription destinée à offrir une épée d'honneur à l'héroïque roi des Belges. M. Jean Richepin a présenté le fac-similé de l'arme ciselée par le sculpteur Pierre Feître. La poignée représente un jeune homme nu, symbolisant la Belgique dépouillée, avec, en mains, la massue qui abattra l'envahisseur. Cette poignée est d'or et s'orne de feuilles de chêne, en émeraudes, avec la date « 1914 » en brillants. Sur la lame, ces deux vers de Richepin : </p>
+          <quote rend="quotation" style="txt_Citation">Droite, sans tache, sans effroi, </quote>
+          <quote rend="quotation" style="txt_Citation">J'ai pour âme ton âme, ô roi. </quote>
+          <p style="txt_Normal">La lame est fabriquée à Saint-Etienne. C'est, a dit Jean Richepin, « une lame non de parade mais de combat, destinée à un roi qui n'est pas un roi de parade, mais un roi guerrier, habitué à faire le coup de feu comme un simple troupier ». A plusieurs reprises le nom d'Albert Ier a été acclamé avec la plus vive émotion et M. Jean Richepin a été fort applaudi.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913_15</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">12/09/1912</term>
+          <term type="title">Le Tango sous la Coupole</term>
+          <term type="author">Swing</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Swing, « Le Tango sous la Coupole », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 12 septembre 1912, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal"/>
+          <p style="txt_Normal">M. Jean Richepin s'est promis de nous étonner. Si nous en croyons les nouvelles de l'Institut, ces messieurs de l'Académie française, réunis hier, ainsi que chaque jeudi d'été, en nombre restreint, ont choisi leur collègue M. Jean Richepin pour faire, au nom de l'illustre compagnie, la lecture publique d'usage au cours de la séance solennelle des cinq académies réunies, le 27 octobre prochain. Jusque-là, rien de spécial : M. Jean Richepin est un éloquent orateur et méritait telle désignation flatteuse, encore qu'il n'assistât pas hier à la séance que présidait M. René Doumic et à laquelle n'étaient présents que quelques fidèles : MM. Frédéric Masson, Etienne Lamy, Paul Hervieu, Melchior de Vogué, Paul Bourget, Denis Cochin, Henry Roujon, Francis Charmes et Gabriel Hanotaux, qui s'occupèrent surtout de ce vieux dictionnaire de la langue.</p>
+          <p style="txt_Normal">Mais où commence le bizarre de l'aventure, c'est dans la suite de l'histoire : M. Jean Richepin, délégué par l'Académie, lira — paraît-il — devant tous les Immortels assemblés, une pièce de sa façon. Une pièce à l'Institut, c'est déjà pas mal, comme innovation surprenante, au lieu de l'habituelle harangue correcte et distinguée. Ce n’est pas tout : cette pièce, écrite par M. Jean Richepin en collaboration avec Mme Jean Richepin — s'il faut en croire les précédentes indiscrétions de l'auteur lui-même — s'appelle : le Tango et a pour sujet cette danse exotique dont les lecteurs de <hi style="typo_Italique" rend="italic">Gil Blas</hi> savent, mieux que tout autre public, les charmes troublants et les risques passionnels. Qu'on se rappelle l'enquête si curieuse parue dans ce journal : et l'édification sera complète.</p>
+          <p style="txt_Normal">M. Jean Richepin veut-il démontrer à ses collègues en immortalité les élégances et les agréments de cette danse que les vulgarités argentines et les libres manières de l'Amérique du Sud, habilement introduites chez nous, ont mise à la mode jusque dans nos meilleurs salons ? Ce serait, pour le tango tant discuté, le jour de gloire définitif, la consécration suprême : l'Académie écoutant et acceptant cette apologie, voilà qui dépasserait tous les prodiges que, dans sa carrière si diverse et si brillante, accomplit M. Jean Richepin.</p>
+          <p style="txt_Normal">Ou bien M. Jean Richepin compte-t-il protester, au nom des vieilles et charmantes traditions françaises, en faveur des pas adorables qui firent les délices de la belle société et qui caractérisaient si joliment la grâce de nos jeunes filles et la distinction de nos jeunes hommes ? Mystère ! Cruelle énigme. M. Jean Richepin, devenu très sportif après avoir été si magnifiquement poète, si splendidement lyrique, est porté vers la politique militariste et sera vraisemblablement candidat à la dépuration au prochain scrutin ; il doit avoir été frappé, séduit, conquis par les audaces troublantes du tango, et sans doute veut-il se consacrer à sa défense, à son apologie, à son triomphe ?</p>
+          <p style="txt_Normal">Attendons que soient précisées les singulières nouvelles académiques touchant cette dissertation, et souhaitons-nous, le jour où M. Jean Richepin lira le Tango, le plus beau spectacle l'année.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

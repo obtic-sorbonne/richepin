@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1913-08-02</term>
+        <term type="title">Jean Richepin, candidat à la Chambre</term>
+        <term type="author">Bing</term>
+        <term type="publisher">La Vie douaisienne</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Bing, « Jean Richepin, candidat à la Chambre », <hi style="typo_Italique" rend="italic">La Vie douaisienne</hi>, 2 août 1913, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Fonds Yves Jacq.</p>
+          <p style="txt_Normal">On apprendra sans grande surprise que M. Jean Richepin – que le Lycée de Douai s’honore d’avoir eu comme élève – projette de poser sa candidature à la Chambre des Députés. Si pendant longtemps, en effet, les poèmes, les romans et les drames de M. Jean Richepin avaient seuls fait sa gloire, voilà que depuis une dizaine d’années il s’est révélé au public comme un puissant orateur. Nous disons bien, « orateur », et non conférencier, et en ceci nous sommes d’accord avec M. Jean Richepin lui-même.</p>
+          <p style="txt_Normal">Dans sa villa de Passy, entourée d’arbres et de silence, il nous répétait encore l’autre jour que les nombreuses conférences qu’il a faites à Paris, en province, à l’étranger, n’avaient été des conférences que de nom. Au vrai, M. Jean Richepin monte d’ordinaire à la tribune sans avoir aucunement préparé sa harangue. Il sait bien son sujet, voilà tout. Mais c’est dans les yeux de ses auditeurs qu’il s’inspire et c’est avec leur émotion, leur élan ou leur résistance qu’il compose ses arguments : le développement de tout son discours dépend de la sensibilité de son auditoire. C’est la caractéristique de l’orateur né.</p>
+          <p style="txt_Normal">Or des hommes politiques notoires l’ayant entendu lui dirent qu’il était bien dommage que cette force oratoire ne fut pas mise au service de l’œuvre parlementaire, laquelle, idéalement au moins, est une œuvre nationale. On le lui redit souvent, et peu à peu, M. Jean Richepin y songea. Et voilà qu’il s’en fut en Corse et que là, il parla de Napoléon comme il sait en parler, avec tendresse et fougue, avec adoration et violence. Depuis ce jour, la Corse l’a adopté, et où qu’il aille, il voit venir à lui des Corses qui déclarent : « Nous sommes venus saluer « notre » grand ami ! »</p>
+          <p style="txt_Normal">– Naturellement, nous dit le poète, parce que j’ai voué à Napoléon une vénération de discipline, on dit de moi depuis quelques temps que je suis un bonapartiste. Je suis peu sensible à cette innocente calomnie. Pourtant je riposterai toujours en affirmant qu’on se méprend, que je suis napoléonien et non pas bonapartiste, que ceci n’est pas cela, et que j’admire en Napoléon le propagateur, à travers le monde, des grandes et fécondes idées de la Révolution française. </p>
+          <p style="txt_Normal">Et même assis dans son calme cabinet de travail, son torse élégant et fort adossé à une cathèdre sculptée et coloriée, même au cours d’une conversation presque familière, M. Jean Richepin, en évoquant l’image de son dieu, a cet accent grave, chaud et vibrant qui fait de lui l’incomparable orateur que nous disions tout à l’heure, cet accent lyrique qui transforme les péroraisons de ses discours en hymne éclatant et rythmé.</p>
+          <p style="txt_Normal">Donc les Corses l’ont élu leur grand ami, et lui aime leur île magnifique et sauvage, qui serait riche si on le voulait, leur île où tant de trésors sont cachés. Il connaît toute la Corse et vous en énumère les ressources qu’il s’agisse de châtaignes ou de chemins de fer, comme un économiste complet. Mais il croit aussi que cette île verdoyante, au passé glorieux, a besoin d’un poète pour la représenter et la défendre contre les métropolitains, – et les Corses, qui ont l’âme épique, le croient certainement avec lui. </p>
+          <p style="txt_Normal">Or, voilà que M. Jean Richepin s’en fut ensuite en Algérie, qui est son pays natal, et que dans sa belle Médéah il parla, et qu’il parla encore dans les grandes villes de la superbe province africaine. Alors les Algériens lui demandèrent aussi de venir parmi eux pour les représenter et les défendre, car les Latins ont l’amour des belles phrases sonores, des sentiments héroïques et généreux. Et M. Jean Richepin a senti battre son cœur : ceux qui faisaient appel à lui n’étaient-ils pas un peu ses frères ? Il voit en eux les fondateurs d’un peuple neuf, d’une grande nation latine, où les Italiens, les Espagnols et les Méridionaux français s’uniront sous l’égide de la France. Il prévoit que dans une cinquantaine d’années, il y aura un langage formé de tous leurs langages mêlés. C’est une civilisation à son éveil, déjà prospère et qui deviendra magnifique… Sur les cultures, les industries, le commerce algériens, M. Jean Richepin est renseigné autant qu’un rapporteur du budget, et l’on devine qu’il met une certaine coquetterie à laisser voir que les chiffres ne lui sont pas des instruments hostiles.</p>
+          <p style="txt_Normal">Enfin, M. Jean Richepin rentrant à Paris y retrouvera des Corses, dont beaucoup habitent le quartier latin. Ils lui firent l’accueil qu’on réserve à ceux qu’on admire et en qui l’on a mis son espoir. Des Parisiens s’étaient joints à ces Corses pour lui dire : « Vous devriez vous faire élire député du quartier latin qui est comme votre seconde patrie, où la jeunesse des écoles vous connaît et vous aime depuis plusieurs générations. Un siège sera peut-être libre dans le 5<hi style="typo_Exposant" rend="sup">e</hi> arrondissement, M. Paul Painlevé ne se représentant pas. Présentez-vous donc devant les électeurs de ce collège ».</p>
+          <p style="txt_Normal">Et M. Jean Richepin n’a pas dit non, mais il a dit aussi et il répète qu’il n’a pas l’intention de poser sa candidature contre M. Painlevé.</p>
+          <p style="txt_Normal">– On a déjà fait de moi, nous dit-il, un adversaire de M. Painlevé. C’est niais et c’est faux. Je connais Painlevé et j’entretiens avec lui des relations de bonne camaraderie. J’estime son esprit et j’admire en lui le savant. Dans la vie publique, je l’approuve moins, car, de même que les mathématiciens, en général, il a le travers de considérer l’existence comme une science exacte, ce qui est un crime contre la poésie des êtres et des choses. Mais enfin, Painlevé n’en est pas moins à mes yeux un savant qui honore son pays, et à aucun moment je n’ai eu l’intention singulière de le combattre…</p>
+          <p style="txt_Normal">Ainsi M. Jean Richepin est bien candidat à un siège législatif, mais il ne sais pas encore quelle circonscription il choisira. Il attend pour se décider que les nombreux amis qu’il compte parmi les hommes politiques illustres se soient concertés et lui aient fait connaître leur avis. Corse, Algérie ou quartier latin, il ira où on lui dira que le devoir est d’aller, car en chacun de ces lieux il y a du dévouement à dépenser, de grandes choses à dire et à faire.</p>
+          <p style="txt_Normal">– Mais, insiste-t-il, j’entends ne rien dépouiller de mes défauts. J’entrerai à la Chambre, si j’y entre, avec toute ma naïveté. Elle sera ma sauvegarde dans les moments difficiles. Je serai celui qui, selon une expression vulgaire mais que tout le monde comprend, « met les pieds dans la plat ». Je crois même que je pourrai déplaire parfois à ceux-là qui me sont chers. Je n’aurai comme objectif que la vérité. A ce labeur, il m’arrivera de dire des bêtises, beaucoup de bêtises peut-être. N’importe, j’aurai fait mon devoir. Je n’aurai aucun lien, aucune attache, aucun parti ne pourra prétendre à me faire agir ou parler. J’ignorerai l’esprit de parti et ne serai esclave que de mon idéal. </p>
+          <p style="txt_Normal">Ainsi nous parla M. Jean Richepin, qui comme on voit aspire à être un politique et pas du tout un politicien, et qui d’avance se réjouit d’avoir à combattre. </p>
+          <p style="txt_Normal">– Déjà l’on m’attaque, dit-il, les uns m’accusent d’être le candidat des prêtres, quand d’autres insinuent que je pourrais bien être celui du diable. On a annoncé qu’on afficherait sur la porte des maisons religieuses des extraits des <hi style="typo_gras" rend="bold">Blasphèmes</hi>, mais « ceux de l’édition de Bruxelles, de l’édition expurgée ». Voilà qui donne le ton de la sottise des gens mal intentionnés. Il n’y a pas d’édition expurgée des <hi style="typo_gras" rend="bold">Blasphèmes </hi>ni de la <hi style="typo_gras" rend="bold">Chanson des Gueux, </hi>ni de Bruxelles ni d’ailleurs. Je ne renie rien, je n’ai jamais rien retiré de ce que j’ai écrit</p>
+          <p style="txt_Normal"> » Au surplus, ces polémiques ne m’effrayent pas. Quant aux réunions contradictoires si tumultueuses qu’elles puissent être, je les affronterai avec plaisir. Il m’est arrivé d’avoir devant moi un public – choisi, il est vrai – mais composé en parties à peu près égales de protestants et de catholiques. Cela se passait à Nîmes, où les « Annales » avaient organisé une conférence. Bien que je ne dusse parler que du « théâtre populaire », on m’avait recommandé d’éviter toute question qui pût toucher aux controverses confessionnelles. Cela m’avait excité à faire tout le contraire. Et je dis à mes auditeurs, que pour créer le théâtre populaire, il fallait une foi commune, et je fus conduit ainsi à juger leurs croyances respectives. Je leur dis des vérités, que sans doute, ils n’entendent pas souvent ; mais je les leur dis à tous. Je leur vantai enfin un Evangile nouveau, un Evangile des droits de l’homme, un Evangile d’union et de concorde, de générosité et de <hi style="typo_gras" rend="bold">justice.</hi></p>
+          <p style="txt_Normal"> » Tous m’applaudirent et par la suite, je fus loué également par la presse protestante et par la presse catholique. Je n’avais eu qu’un mérité, je leur avais dit la vérité. En sortant de la réunion où je venais d’étonner, de troubler ainsi mon auditoire, M. Jules Claretie, qui m’avait écouté, me dit : « Voilà un discours politique : c’est le vrai « discours de concentration ! » Ce sont là des besognes délicates et ardues, mais qui, vous le voyez, ne me déplaisent pas ».</p>
+          <p style="txt_Normal">Et nous avons laissé M. Jean Richepin plein d’enthousiasme et de vigueur, rêvant déjà du grand discours lyrique dont retentiront un jour, sans doute prochain, les murs du Palais-Bourbon</p>
+          <p style="txt_Normal">
+            <hi style="typo_gras" rend="bold">BING…</hi>
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

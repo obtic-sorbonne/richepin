@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1914</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1914-03</term>
+          <term type="title">Solution équivoque et dangereuse</term>
+          <term type="author">René Rambaud</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Réveil du peuple</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">René Rambaud, « Solution équivoque et dangereuse », <hi style="typo_Italique" rend="italic">Le Réveil du peuple</hi>, mars 1914, p. 2.</head>
+          <p style="txt_Normal">Souvent, il arrive que de braves camarades, de bonne foi, nous qualifient nous, les antialcoolistes abstinents, d’exagérés.</p>
+          <p style="txt_Normal">Le modérantisme qui leur paraît suffisant leur semble aussi un moyen plus pratique et plus commode, pour amener les travailleurs à une plus saine et plus exacte conception des bonnes conditions de l’hygiène et de la santé.</p>
+          <p style="txt_Normal">C’est la thèse que soutient aussi depuis de longues années déjà, la Ligue Nationale contre l’alcoolisme. </p>
+          <p style="txt_Normal">L’aventure qui est arrivée à cette dernière le dimanche 21 décembre dernier et que nous allons très brièvement rappeler – car un bon nombre de nos lecteurs la connaissent certainement – va nous montrer une fois de plus où conduit cette doctrine équivoque de modération, quelle interprétation on peut lui donner, quelles conséquences elle peut avoir, quelles conséquences elle a déjà.</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">***</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

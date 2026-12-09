@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1914_7</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">11/07/1914</term>
+          <term type="title">Un ami de la pantomime : Jean Richepin</term>
+          <term type="author">Léo</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Manuel général de l’instruction primaire</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Léo, « Un ami de la pantomime : Jean Richepin », <hi style="typo_Italique" rend="italic">Manuel général de l’instruction primaire</hi>, 11 juillet 1914, p. 516-517. </head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal" rend="TEI_local_justifié_italique">Souvenirs des funambules, Eloge de la pantomime. — Un émule de Debureau. — La mort de Calpestris. </p>
+          <p style="txt_Normal">Jean Richepin aime les forains et il ne s’en cache pas. C’est un milieu qu'il connaît bien pour y avoir vécu et y avoir, aujourd'hui hui encore, des amis. Il a fait, ces temps derniers, à la salle des conférences du boulevard Saint-Germain, une bien curieuse revue de ses souvenirs. Il nous a parlé avec attendrissement des funambules et des mimes qu’il a connus et pour lesquels il a toujours un faible. N’a-t-il pas lui-même composé des pantomimes ?</p>
+          <p style="txt_Normal">La pantomime, nous dit-il, est la vraie comédie humaine, et, bien qu’elle n’emploie pas deux mille personnages comme celle de M. de Balzac, elle n’en est pas moins complète. Avec quatre ou cinq types, elle suffit à tout. Cassandre représente la famille ; Léandre, le bellâtre stupide et cossu qui agrée aux parents ; Colombine, l’idéal ; Béatrix, le rêve poursuivi, la fleur de jeunesse et de beauté ; Arlequin, museau de singe et corps de serpent, avec son masque noir, ses losanges bigarrés, sa pluie de paillettes, représente l'amour, l’esprit, la mobilité, l’audace, toutes les qualités et tous les vices brillants. Pierrot, pâle, mêle, vêtu d’habits blafards, toujours affamé et toujours battu, représente l’esclave antique, le prolétaire moderne, le paria, l’être passif et déshérité qui assiste, morne et sournois, aux orgies et aux folies de ses maîtres.</p>
+          <p style="txt_Normal">Parmi les pierrots qu’il a connus, il y en a eu un dont l’histoire est particulièrement navrante, c’est Calpestris qui fut l’émule du grand Debureau. Richepin assista, sinon à sa mort, du moins au dernier jour de sa vie :</p>
+          <p style="txt_Normal">Ce soir-là, dit-il, le pauvre Calpestris était venu à la foire au pain d’épices, n’ayant pu trouver d’engagement depuis longtemps, la pantomime étant en décadence à ce moment-là, comme cela lui arrive souvent. Elle a des hauts et elle a des bas, heureux, comme disait une épigramme, quand ces derniers lui restent. Lui, ils ne lui restaient même pas. Il était pieds nus, il n’avait pas mangé, il était seul avec son chien et il essayait de trouver un engagement. Mais que paît trouver un vieux pierrot de soixante-douze ans sur un endroit comme la foire au pain d’épices où chacun travaille pour gagner durement sa vie ! Enfin, néanmoins, comme les pauvres gens sont très bons les uns pour les autres, d’une des baraques on lui fit signe de monter sur l’estrade où se fait le boniment ; on l’affubla d’une casaque de paillasse et on lui dit de parler. Il essaya de faire un boniment. La voix n’y {517} était plus, les gestes n'y étaient plus ; il était vraiment tout à fait vieux et perdu, et il descendit en disant : « Non, c'est fini, c’est fini, je ne pourrai plus jamais rien faire, je ne pourrai plus gagner ma vie ». On lui donna une pièce de quarante sous. Ce n’était pas un gros payement, mais la baraque n’était pas riche. Et il s’en alla.</p>
+          <p style="txt_Normal">Or, le lendemain, Richepin apprit par des amis qu’on avait trouvé Calpestris mort sur son grabat — à son septième étage de la rue de Ménilmontant. Il était rentré avec son chien ; il avait dépensé ses deux francs pour acheter une petite saucisse pour son compagnon et du charbon ; il avait allumé le réchaud et on les trouva tous les deux, le matin, morts l’un à côté de l’autre.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

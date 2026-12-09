@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1914</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1914-06-29</term>
+        <term type="title">M. Jean Richepin écrit à M. Raymond Poincaré</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Bonnet rouge</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « M. Jean Richepin écrit à M. Raymond Poincaré », <hi style="typo_Italique" rend="italic">Le Bonnet rouge</hi>, 29 juin 1914, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Fonds Yves Jacq</p>
+          <p style="txt_Normal">
+            <hi style="typo_gras" rend="bold">Ce n’est que pour lui demander… DE DISSOUDRE LA CHAMBRE !</hi>
+          </p>
+          <p style="txt_Normal">Tous les candidats malheureux n’auront peut-être pas cette excellente idée d’écrire à notre président de République… afin qu’il dissolve la Chambre ! Et nous imaginons que si M. Jean Richepin avait eu raison, aux dernières élections, de M. Pascal Ceccaldi, il n’eût point manifesté cette agressive intention…</p>
+          <p style="txt_Normal">Evidemment, les braves gens du bon troupeau ne croiront pas cette nouvelle. Il conviendra, pour éclairer leur religion, de leur rappeler seulement que l’ex-chantre des gueux a fait la même sommation autrefois à M. Paul Deschanel. Pourquoi ne serait-il pas capable de recommencer aujourd’hui qu’il a un récent compte à régler avec la Chambre actuelle, où les braves bougres de l’Aisne n’ont pas voulu l’envoyer ?</p>
+          <p style="txt_Normal">Nous tenons ce renseignement de source sûre. A M. Richepin de le démentir s’il lui plaît…</p>
+          <p style="txt_Normal">Mais non, il ne le fera pas.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

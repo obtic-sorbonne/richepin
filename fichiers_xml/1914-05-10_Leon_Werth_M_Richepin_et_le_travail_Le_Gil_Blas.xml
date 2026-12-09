@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1914_6</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">10/05/1914</term>
+          <term type="title">M. Richepin et le travail</term>
+          <term type="author">Léon Werth</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Léon Werth, « M. Richepin et le travail », <hi style="typo_Italique" rend="italic">Le Gil Blas,</hi> 10 mai 1914, p. 1.<hi style="typo_Italique" rend="italic"> </hi>
+						</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Pour les jeunes personnes qui ont de la lecture, M. Jean Richepin est un Bohémien magnifique, qui traversa le monde, vêtu de pourpre et d'or, dans une roulotte bien jolie à photographier dans les clairières. Il était le roi de la tribu. Et des hommes farouches et bronzés et des gitanes, aux chevelures de nuit sans étoiles, s'empressaient autour de lui, afin de le servir. Pour les récompenser, il leur disait des vers, en frappant, à la césure, sur un gong.</p>
+          <p style="txt_Normal">Mais pour moins théâtrale, la destinée de M. Jean Richepin est infiniment plus tragique : il redouble. Il redouble depuis l'âge de dix-huit ans. Il redouble sa rhétorique. Poète, dramaturge, romancier, académicien, Bohémien, M. Jean Richepin est toujours en Rhétorique A. Il y a la vie, il y a le monde, il y a les hommes. M. Jean Richepin ne connaît ni les hommes, ni le monde, ni la vie. Il tourne dans la cour parfaitement close, poète d'une éternelle Saint-Charlemagne. Et si quelque autre espace que celui de la cour s'offre à son regard, c'est l'espace d'une classe : les bancs, la chaire, le poêle — aperçu par une porte entr'ouverte…</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Ayant abandonné son paradis scolaire, M. Jean Richepin s'est présenté à la députation Cela n'avait rien d'absurde.</p>
+          <p style="txt_Normal">M. Jean Richepin se disait Sans douter : « Beaucoup d'universitaires sont députés. Et moi je représente dans l'Université des traditions qui sont mortes aujourd'hui. Je suis le vers latin lui-même, le vers latin qui fut, pendant des siècles, toute la poésie des régents et de leurs disciples. Et je suis aussi l'Amplification. Je serai le candidat de l'Amplification. »</p>
+          <p style="txt_Normal">Mais l'élève Richepin qui, depuis que la Rhétorique est la Rhétorique, avait toutes les « nominations » à toutes les distributions de prix, pour la première fois ne fut pas nommé. Et le proviseur, qui aimait les jeux de mots, écrivit sur son livret scolaire : « Bulletins insuffisants. »</p>
+          <p style="txt_Normal">Cela n'était pas grave et tous les bancs de toutes les rhétoriques étaient prêts à l'accueillir.</p>
+          <p style="txt_Normal">Mais M. Jean Richepin composa sur son échec un devoir français, sous la forme familière d'une interview. Et il nous donne son opinion sur la liberté, l'égalité, la fraternité et le travail. Le travail, le monotone travail dont sont uniquement remplis les jours de milliers et de milliers d'hommes, le travail lui-même ne contraint pas M. Richepin ft quelque humble réflexion. Sa rhétorique est indéfectible, autant qu'un dénouement présidentiel. Et il met le travail en couplets. de théâtre. Il nous confie ses paroles électorales :</p>
+          <p style="txt_Normal">« …La fraternité ? Je sais ce que c'est. J'ai travaillé comme, vous, avec mes muscles, suivant les coups de tête familiers aux Thiérachiens. J'ai été pêcheur à Dieppe. J'ai été débardeur à Nantes. Et de Nantes à Bordeaux, je payais mon passage en besognant rudement. »</p>
+          <p style="txt_Normal">Et les travailleurs ingrats n'ont pas acclamé M. Richepin. Bien mieux, une a troupe d'ouvriers alcoolisés » est venue « hurler » devant ses fenêtres. Ah ! s'ils ont compris, ces « ouvriers alcoolisés », l'impudeur qu'il y avait à raconter devant eux ces travaux d'amateur, comme ils ont bien fait de hurler !</p>
+          <p style="txt_Normal">M Richepin a été pêcheur et débardeur, comme Louis XVI fut serrurier. Il a travaillé « suivant les coups de tête familiers aux Thiérachiens ». Et il disait cela fièrement, comme une petite actrice bien sage confie à une couturière (t la journée : « Je fais toutes mes robes moi-même. Je suis une travailleuse, moi aussi, une travailleuse de l'aiguille. Oui, je fais moi-même toutes mes robes, toutes les robes que je n'achète pas chez un couturier. »</p>
+          <p style="txt_Normal">Mais le professeur ce rhétorique de M. Jean Richepin ne fui a donc pas appris qu'il y a des hommes pour qui le travail n'est pas un « coup de tête », des débardeurs qui ne débardent pas pour l'unique plaisir de raconter dans les salons et dans les journaux qu'ils ont débardé. Pécheur et débardeur d'école normale, M. Richepin faisait du sport. Il pêchait et il débardait., comme un acteur de cinéma exécute les mouvements d'un métier manuel. Il pêchait comme un petit rentier. Il débardait, comme un recordman. Et l'a. pêche et le débordement et la rente et bien d'autres choses encore, il les a mises en vers latins et en affiches électorales.</p>
+          <p style="txt_Normal">Et c'est de cela qu'il faut le plaindre. Esprit vide, accoutumé depuis l'enfance à une quotidienne amplification, habile aux développements scolaires à déclenchement automatique, il ne saisit rien des plus évidentes, des plus urgentes réalités. Semblable à un régent de collège embauché dans un cirque, il n'est pour lui que des attitudes et des mots. Il ne distingue pas la tragédie du travail quotidien de l'amusement d'un sport ; il confond la pioche, le <hi style="typo_Italique" rend="italic">gradus ad Parnussum</hi>, la pelle et la raquette de tennis,</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Aussi bien, M. Jean Richepin n'éprouve aucune difficulté à résoudre les questions sociales, la question sociale, toutes les questions. Ce qu'il veut, c'est « la vraie République, c'est-à-dire la vraie liberté, la vraie égalité, la vraie fraternité. » Vous entendez bien ; il ne faut pas confondre. Et n'allez pas croire, si par hasard vous aviez l'esprit sans méthode, que M. Jean Richepin veut la fausse liberté. (Non, c'est de la vraie qu'il s'agit. Et pour la fraternité, de même :</p>
+          <p style="txt_Normal">« J'ai été soldat pendant la guerre, confie M. Richepin au <hi style="typo_Italique" rend="italic">Figaro</hi>. Et lorsqu'on s'entasse pour dormir sur le sol gelé, il ne s'agit, pas de savoir si le camarade a des opinions, des goûts, des habitudes. Il faut se serrer les uns contre les autres, et se tenir chaud au dos et au ventre. Eh bien ! la fraternité, la voilà. C'est de se tenir chaud. »</p>
+          <p style="txt_Normal">Le défaut de la fraternité, telle que la conçoit M. Richepin, sociologue, c'est qu'elle n'a pas de raison d'être, pendant l'été.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Et M. Richepin, poète et sociologue, compare les élections de jadis aux élections d'aujourd'hui. Cela pourrait s'intituler l'âge d'or et l'âge de fer. C'est un aimable parallèle. Jadis, les paysans jouaient aux boules et votaient bien.</p>
+          <p style="txt_Normal">Les sylvains et les nymphes se promenaient sur la place du village. Les faunes couraient entre les arbres. Le jour des élections législatives, les hommes, les femmes et les enfants assemblés criaient : « Vive Cérès. Vive Pomone. »</p>
+          <p style="txt_Normal">Et, parfois, des délégations de paysans s'en allaient en pèlerinage, nu-pieds, vers la capitale, afin de supplier quelque académicien d'être leur député. Et le député, quand il venait au village, rendait la justice sous un chêne.</p>
+          <p style="txt_Normal">Aujourd'hui, <hi style="typo_Italique" rend="italic">tempora nubila</hi>, tout est bien changé. Et M. Richepin décrit un Apache de théâtre, un Apache de figuration, qui, pendant une réunion publique, ne cesse de l'insulter Et il a vu aussi un paysan d'almanach qui se bouche les deux oreilles et répète inlassablement :</p>
+          <p style="txt_Normal">– J'veux point changer d'opinion…j'veux point changer d'opinion…</p>
+          <p style="txt_Normal">Mais cela n'est que littérature et politique. C'est quand M. Richepin s'amuse à jouer, au pied levé, le rôle du travailleur manuel, que nous saisissons la misère des exercices scolaires auxquels il se livra et cette impuissance tragique à s'approcher de la vie. « J'ai été débardeur. j'ai été pêcheur... » Et M. Richepin fait penser à ce comédien qui disait à un ami, pleurant sa femme morte :</p>
+          <p style="txt_Normal">- J'ai souffert comme toi, mon vieux. Et dans plus d'un rôle. Et même une fois, j'ai appris, après <hi style="typo_Italique" rend="italic">sa</hi> mort, qu'elle ne m'avait jamais aimé.</p>
+          <p style="txt_Normal">Léon Werth.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

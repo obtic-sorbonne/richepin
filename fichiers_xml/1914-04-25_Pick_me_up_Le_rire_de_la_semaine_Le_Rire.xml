@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1914_4</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">25/04/1914</term>
+        <term type="title">Le rire de la semaine</term>
+        <term type="author">Pick-me-up</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Rire</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Pick-me-up, « Le Rire de la semaine, <hi style="typo_Italique" rend="italic">Le Rire,</hi> 25 Avril 1914, p. 3.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">M. Jean Richepin est, à Paris, un poétique conférencier pour jeunes filles : il leur parle avec lyrisme de l'idéal.</p>
+  <p style="txt_Normal">En Thiérache, M. Jean Richepin est un candidat truculent, rabelaisien, plus qu'audacieux dans ses harangues et surtout dans ses gestes.</p>
+  <p style="txt_Normal">L'autre jour, l'auteur des Gueux a fait devant son adversaire, M. Ceccaldi, un geste que connaissent bien les potaches et qui sert souvent d'argument dans les casernes.</p>
+  <p style="txt_Normal">M. Richepin a Il taillé une basane » à l'actuel député de Vervins : oui, il a osé cette mimique qui rappelle celle du Manneken-piss.</p>
+  <p style="txt_Normal">Et M. Richepin est académicien !</p>
+  <p style="txt_Normal">Que va dire M. René Bazin de ce collègue qui, en public, prend cette attitude <hi style="typo_Italique" rend="italic">shocking</hi> entre toutes ?</p>
+  <p style="txt_Normal">Naturellement, les jeunes filles qui suivent les conférences des Annales, les « cousines d'Yvonne » sont au courant de cet incident électoral. Quelques-unes ignorent peut-être en quoi consiste exactement le geste désormais fameux de M. Richepin.</p>
+  <p style="txt_Normal">Un de ces jours, celui-ci se verra entouré de vierges curieuses qui après l'avoir complimenté comme d'habitude, lui demanderont : </p>
+  <p style="txt_Normal">- Cher maître, voulez-vous être bien gentil?</p>
+  <p style="txt_Normal">- Sans doute, mesdemoiselles.</p>
+  <p style="txt_Normal">- Dites, comment lui avez-vous répondu, à Ceccaldi ?</p>
+  <p style="txt_Normal">- Oh ! mes demoiselles !</p>
+  <p style="txt_Normal">- Cher maître, refaites-le.</p>
+  <p style="txt_Normal">- Quoi, devant vous ?</p>
+  <p style="txt_Normal">— Pourquoi pas ? Nous venons aux Annales pour nous instruire des choses de la vie. Refaites-le, cher maître, refaites-le !</p>
+  <p style="txt_Normal">M. Jean Richepin consultera Cousine Yvonne et M. Adolphe Brisson.</p>
+  <p style="txt_Normal">— Puis-je, leur demandera-t-il, tailler une basane devant ces chères enfants ?</p>
+  <p style="txt_Normal">Et si la direction de l'Université de la rue Saint-Georges l'autorise, M. Richepin taillera des basanes en même temps que des bavettes chaque jour, à deux et à cinq heures, avec récitations poétiques et danses de caractère.</p>
+  <p style="txt_Normal">Et rien ne sera plus parisien.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
+

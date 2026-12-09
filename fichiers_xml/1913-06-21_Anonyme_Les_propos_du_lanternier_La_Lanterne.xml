@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913_13</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">21/06/1913</term>
+          <term type="title">Les propos du lanternier</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Lanterne</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Les propos du lanternier », <hi style="typo_Italique" rend="italic">La Lanterne</hi>, 21 juin 1913, p. 1.</head>
+          <p style="txt_Normal">M. Jean Richepin qui, depuis quelques années, semble vouloir former, à son profit, le trust des conférences, n'a pourtant pas, semble-t-il, trouvé dans cette fièvre d'activité de quoi satisfaire son âme généreuse et ses poumons puissants. M. Richepin estime qu'il ne parle pas assez. C'est pourquoi il songe à entrer au Parlement et veut solliciter, aux prochaines élections, les suffrages des braves gens du cinquième. Le programme de M. Richepin est vague, ce qui prouve que déjà M. Richepin connaît tous les secrets de la politique.</p>
+          <p style="txt_Normal">Le poète des <hi style="typo_Italique" rend="italic">Gueux</hi> se présente comme « candidat patriote et de solidarité humaine ».</p>
+          <p style="txt_Normal">Il n'y a pas encore à la Chambre de groupe « patriote et de solidarité humaine » Aussi M. Jean Richepin se résigne-t-il à faire un groupe à lui tout seul. Il siégera au plafond, comme Lamartine. Il se rangera parmi les « sauvages », ce qui convient à son tempérament. M. Jean Richepin n'a-t-il pas toujours été une sorte de révolté ? Il a blasphémé la religion, la société, la civilisation, que sais-je ? Il a blasphémé tout, sauf l'Académie française.</p>
+          <p style="txt_Normal">Et sauf le Parlement.</p>
+          <p style="txt_Normal">Là, il espère faire de la besogne utile. D'après ses déclarations, il semble qu'il suivra une politique d'extrême-gauche, toutes les fois qu'il ne pratiquera pas une politique d'extrême-droite. Les extrêmes se touchent.</p>
+          <p style="txt_Normal">Et, d'ailleurs, Pégase a des ailes. On ne saurait demander à un poète de se mêler aux discussions terre-à-terre du commun des parlementaires. C'est ce que M. Richepin expliquera aux électeurs du cinquième. Qu'en penseront-ils ? Seront-ils fiers de continuer la tradition, qui veut que toujours un petit nombre de poètes s'occupent de politique ? Lamartine, Victor Hugo. Au quartier latin, où M. Jean Richepin, normalien plutôt indiscipliné, fut populaire, on ne pourra que l'accueillir avec douceur. On se souviendra que Platon couronnait de roses les poètes. On couronnera M. Richepin de roses. Mais, après cette cérémonie, Platon les flanquait à la porte de la République ! Les électeurs du cinquième pousseront-ils le platonisme jusque-là ? M. Jean Richepin la trouverait mauvaise. Il n'a jamais aimé le platonisme, ses vers le prouvent. Délivrez-nous, dit-il,</p>
+          <quote rend="quotation" style="txt_Citation">…des amours platoniques</quote>
+          <quote rend="quotation" style="txt_Citation">Ce qu’il me faut, à moi, ce sont des plats toniques !</quote>
+          <p style="txt_Normal">Et, sans doute, espère-t-il les trouver à la buvette de la Chambre…</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

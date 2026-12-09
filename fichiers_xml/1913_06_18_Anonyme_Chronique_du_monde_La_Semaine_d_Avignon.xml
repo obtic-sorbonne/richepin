@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1913-06-18</term>
+        <term type="title">Chronique du monde</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Semaine d’Avignon</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Chronique du monde », <hi style="typo_Italique" rend="italic">La Semaine </hi>d’Avignon, 18 juin 1913, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">L’inauguration du buste de Paul Mariéton, le poète de la terre provençale, l’ancien chancelier du Félibrige, a eu lieu dimanche, à trois heures, dans le jardin de Florian, à Sceaux, où se trouvent déjà les bustes d’Aubanel, de Paul Arène, de Michel Sextius et de Deluns-Montaud.</p>
+          <p style="txt_Normal">La cérémonie, que présidait M. Jean Richepin et à laquelle assistaient nombre de personnalités méridionales de Paris, a été simple et émouvante. Après la remise du monument au nom du comité, par M. Adrien Frissant à la ville de Sceaux, le commandant Pilate, maire de Sceaux, a répondu en termes choisis ; puis, M. Jean Richepin a pris la parole, et, dans une improvisation brillante, il évoqua la figure de Mariéton, organisateur de fêtes admirables, poète platonicien et fidèle de la civilisation méditerranéenne. On donna alors lecture d’une lettre en provençal adressée le matin même par Frédéric Mistral à M. Adrien Frissant, directeur du « Provençal de Paris ».</p>
+          <p style="txt_Normal">Le poète de Maillane, le Maillanais, comme il dit, avait envoyé des rameaux de laurier dont on couronna le buste de celui que Mistral avait surnommé : « l’archichancelier du Félibrige ». Mlle Madeleine Roche, pour clore la cérémonie, lut de magnifiques strophes de M Joachim Gasquet, un jeune poète provençal, M. Bernard de Montaut récita le « Lion d’Arles, le poème de Mistral, qui se termine par le fameux envoi à Paul Mariéton, beau conquérant.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

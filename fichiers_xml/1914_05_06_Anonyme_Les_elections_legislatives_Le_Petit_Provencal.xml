@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1914</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1914-05-06</term>
+        <term type="title">Les élections législatives</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Petit Provençal</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Les élections législatives », <hi style="typo_Italique" rend="italic">Le Petit Provençal</hi>, 6 mai 1914, p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">M. Jean Richepin ne sera pas candidat au second tour</p>
+          <p style="txt_Normal">Paris, 5 mail</p>
+          <p style="txt_Normal">Un de nos confrères est allé demander à M. Jean Richepin quelles étaient ses intentions pour le second tour :</p>
+          <p style="txt_Normal">- Est-il exact que l’Union républicaine de Caudry, dans le Nord, vous ait offert de poser votre candidature contre M. Le Roy, radical-socialiste, député sortant ?</p>
+          <p style="txt_Normal">- Parfaitement exact, dit l’académicien. La proposition m’a bien été faite, mais elle n’aura pas de suite. J’ai dû, en effet, la décliner, en raison du peu de temps qui reste pour assurer une organisation complète.</p>
+          <p style="txt_Normal">- Votre résolution est définitive ? Accepteriez-vous d’autres propositions si elles vous étaient faites ?</p>
+          <p style="txt_Normal">- Non, d’autres propositions m’ont été faites, à Marseille, et ailleurs, mais je ne m’occupe que de ma plainte en police correctionnelle pour diffamation que j’ai déposée contre M. Ceccaldi. Comme mon avocat, Me Jacques Bonzon a demandé audience à la Cour d’appel d’Amiens pour constater le défaut de M. Ceccaldi et que cela va être incessamment jugé. J’attends avec confiance que justice me soit rendue, et je reste, en l’attente, sur mes positions.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1913-04-06</term>
+        <term type="title">Jean Richepin chez le Tsar</term>
+        <term type="author">Maurice Montabré</term>
+        <term type="publisher">L’Intransigeant</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Montabré, « Jean Richepin chez le Tsar », <hi style="typo_Italique" rend="italic">L’Intransigeant</hi>, 6 avril 1913, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">L’ACADEMICIEN POETE NOUS DONNE A SON RETOUR DE RUSSIE SES IMPRESSIONS DE VOYAGE.</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">–</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">SOUVENIRS ET PROJETS</p>
+          <p style="txt_Normal">A la gare du Nord, 7 heures 35</p>
+          <p style="txt_Normal">Un rapide vient de stopper. Parmi les passagers qui se hâtent de descendre, voici Jean Richepin qui, d’un pas allègre, saute sur le quai. Sa figure si sympathique et si connue le désigne tout de suite à la curiosité générale. L’auteur des Gueux ; a adopté la coiffure nationale des pays qu’il vient de visiter : un bonnet d’astrakan lui descend jusqu’aux yeux, protégeant les oreilles. Et comme je m’empresse de présenter les hommages de l'Intransigeant au poète conférencier qui vient de répandre à l'étranger les richesses de notre littérature nationale, M. Jean Richepin m’invite à l’accompagner en automobile. Avec une extrême bonne grâce il se prête à mon interrogatoire. </p>
+          <p style="txt_Normal">— Oui, mon voyage est fécond en souvenirs. Trop... trop de souvenirs, j’en ai la tête bourrée et quand, je veux les évoquer... </p>
+          <p style="txt_Normal">Quels admirables pays je viens de parcourir ! </p>
+          <p style="txt_Normal">La Russie surtout. J’ai vu, malgré la rapidité de mes randonnées, tout ce que l’on pouvait voir. Ma première étape fut Paris-Moscou. Moscou ! Quelle ville féerique et chatoyante avec son architecture originale, ses dômes dorés, ses flèches et ses toits ! Une chose qui m’a vivement intéressé à Moscou fut l'école d’art décoratif Baguemoff. Des donnes de la plus haute aristocratie s’y trouvent mêlées, pour travailler à des jeunes gens du peuple, âgés de douze à quatorze ans. Ils y façonnent de bien jolis objets d’art : statuettes, bibelots, reliures, gravures... </p>
+          <p style="txt_Normal">Après Moscou, je me rendis à Saint-Pétersbourg. J’y arrivai le même jour que M. Delcassé, mais son train ayant eu du retard, notre ambassadeur ne débarqua dans la capitale que l'après-midi. Néanmoins, le soir même, le diplomate français assistait à ma conférence, et cela m’a été très sensible. Pétersbourg est aussi une ville de grand caractère et m'a frappé. J’ai vraiment une vive admiration pour ce pays russe ! Tout le monde y parle français et les manières, mêmes, sont françaises, ! Et quoique cela puisse paraître curieux de la part de l'auteur des Blasphèmes, ajouta le poète en riant, j’ai passé une nuit de la semaine sainte à assis ter aux services religieux que l'on célébrait en grande pompe. </p>
+          <p style="txt_Normal">– Et votre entrevue avec le tsar, {2} risquai-je alors, suis-je indiscret de vous demander ce qu’elle fût ?</p>
+          <p style="txt_Normal">– Par délicatesse et déférence pour le souverain qui m’a honoré d’une réception particulière, je ne vous rapporterai pas <hi style="typo_Italique" rend="italic">in extenso</hi> la teneur rigoureuse de notre entrevue. Sachez cependant que la conversation n’a roulé que sur des sujets politiques. L’empereur Nicolas m’a renouvelé tous les témoignages de son amitié profonde pour la France. Il ne m’a pas caché la vive satisfaction qu’il éprouve de voir M. Poincaré au pouvoir et m’a fait de notre Président l’éloge le plus flatteur, le plus élevé. Il m’a dit encore, montrant ainsi combien il s’intéressait aux détails de notre régime démocratique, qu’il admirait beaucoup le Président de la République française, assistant en simple académicien aux réunions des quarante.</p>
+          <p style="txt_Normal">Notre entretien a duré trente-cinq minutes et fut des plus cordiaux. Le tsar est vraiment un grand prince, d’une courtoisie affable, d’une douceur très avenante. C’est le type du vrai slave, blond, avec des yeux bleus, une voix chaude et un peu chantante.</p>
+          <p style="txt_Normal">L’empereur m’a semblé de plus grande taille qu’on ne se l’imagine habituellement par des reproductions de ses portraits.</p>
+          <p style="txt_Normal">Il n’y avait que deux audiences chez le tsar, ce jour-là : la mienne et elle du général bulgare Radko Dmitrieff, avec lequel je me suis trouvé pendant trois quarts d’heure dans la salle d’attente des audiences impériales. Comme Radko Dmitrieff ne parle pas le français et que j’ignore la langue russe, c’est le prince Troubetskoï qui, très aimablement, fit l’office d’interprète et dirigea notre conversation.</p>
+          <p style="txt_Normal">Après la Russie, je visitai Copenhague et Stockholm que je connaissais pour y être allé il y a quelque trente ans, et Christiana, où je me rendais pour la première fois. </p>
+          <p style="txt_Normal">Avant-hier je quittai la Scandinavie et j’arrive ce matin, ravi de mon voyage au-delà de toute mesure. J’ai vu, j’ai observé… Ah ! quelle fête pour les yeux et pour la pensée !... J’ai mangé les cuisines nationales des pays que je traversais, les réclamant quand on voulait me les éviter.</p>
+          <p style="txt_Normal">J’ai voyagé seul, ne voulant pas imposer aux miens les fatigues d’un si long voyage. Je repartirai demain soir pour l’Algérie et la Tunisie que je me propose de parcourir en automobile, toujours pour faire des conférences. </p>
+          <p style="txt_Normal">Je rentrerai en mai prochain et me reposerai tout ce mois. Puis je repartirai encore, pour l’Amérique du Sud, emmenant ma famille, cette fois. Et l’hiver prochain je retournerai en Russie…</p>
+          <p style="txt_Normal">– N’écrirez-vous pas vos souvenirs ?</p>
+          <p style="txt_Normal">– Si, je me propose de le faire sitôt que mes occupations me le permettront…</p>
+          <p style="txt_Normal">Mais il était temps que nous laissions quelque repos à M. Richepin, qui nous faisait oublier, par la bonne grâce de sa causerie charmante, que nous étions en train d’imposer une conférence nouvelle à l’éminent écrivain.</p>
+          <p style="txt_Normal">Maurice Montabé.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

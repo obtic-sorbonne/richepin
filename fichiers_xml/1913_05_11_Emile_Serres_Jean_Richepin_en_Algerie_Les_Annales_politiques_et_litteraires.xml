@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1913-05-11</term>
+        <term type="title">Jean Richepin en Algérie</term>
+        <term type="author">Émile Serres</term>
+        <term type="publisher">Les Annales politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Émile Serres, « Jean Richepin en Algérie »<hi style="typo_Italique" rend="italic">, Les Annales politiques et littéraires</hi>, 11 mai 1913, p. 410.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Nous recevons, par nos abonnés d'Afrique, des nouvelles de Jean Richepin, qui vient d'achever son voyage triomphal à travers la Tunisie et l'Algérie.</p>
+          <p style="txt_Normal">Il a reçu l'hommage, qui doit lui être particulièrement doux, des poètes. Partout, des pièces lyriques lui ont été offertes, en même temps que des fleurs à la gracieuse Mme Jean Richepin.</p>
+          <p style="txt_Normal">Le courrier m'apporte une vingtaine de sonnets à lui dédiés. Nous ne pouvons les citer tous. Celui de M. Peretti, de Mahdia, intitulé Salut Lointain, est charmant. Celui-ci, de M. Louis Galard, officier de l'intendance à Blida, donnera une idée de l'accueil fait à l'illustre conférencier :</p>
+          <p style="txt_Normal">Un jour, là-haut, sur le djebel qui se profile, </p>
+          <p style="txt_Normal">Encerclant l'horizon de ton pays natal, </p>
+          <p style="txt_Normal">Ton front resplendira sur le haut piédestal, </p>
+          <p style="txt_Normal">Par-dessus les clameurs de notre tourbe vile.</p>
+          <p style="txt_Normal">Poète, auparavant, partout, de ville en ville, </p>
+          <p style="txt_Normal">Et dans l'immensité du ciel oriental,</p>
+          <p style="txt_Normal">Jette royalement tes strophes de métal, </p>
+          <p style="txt_Normal">— Pendant que devant toi l'humanité défile.</p>
+          <p style="txt_Normal">Tristement, nous vivons sans contempler « la mer », </p>
+          <p style="txt_Normal">Avec un cœur tremblant, avec un cœur amer, </p>
+          <p style="txt_Normal">Dans la crainte des dieux, le besoin des « caresses ».</p>
+          <p style="txt_Normal">Viens donc nous emporter en un élan fougueux, </p>
+          <p style="txt_Normal">Vers les vrais « paradis » dont tu sais tes ivresses ! </p>
+          <p style="txt_Normal">Nous aimons ta « chanson », car nous sommes des gueux</p>
+          <p style="txt_Normal">Louis GALARD.</p>
+          <p style="txt_Normal">Voici, d'autre part, le récit de la réception faite à l'illustre poète par sa ville natale :</p>
+          <p style="txt_Normal">Jean Richepin à Médéa, sa ville natale</p>
+          <p style="txt_Normal">Ce fut l’une des plus radieuses parmi les journées de ce radieux printemps africain. Dès le matin, toute la population de la petite ville était en liesse. Les écoliers, en rupture de classe, se réjouissaient moins peut-être de la venue du maître que du bon tour qu'ils jouaient à leurs professeurs rivés, bien malgré eux, à leur chaire ; car l'autorité académique, qui ignore, sans doute, Jean Richepin, a décidé qu'on ne chômerait pas ce jour-là.</p>
+          <p style="txt_Normal">Cependant, l'impatience gagnait la foule ; et comme l'heure sonnait où le poète était attendu, l'un d'entre nous s'élançait aux nouvelles de toute la vitesse de sa « douze chevaux ». Il revenait bientôt, annonçant que l'hôte arrivait, retardé dans sa course par le charme sauvage et prenant des gorges de la Chiffa, par l'harmonie mugissante du torrent dont les eaux limoneuses servirent à son, baptême. Car Jean Richepin nous l'a raconté : il était encore dans le sein de sa mère ; l'antique patache qui transportait sa famille d'Alger à Médéa versa dans le ravin et, en relevant sa femme évanouie, le père du poète s'écria :</p>
+          <p style="txt_Normal">— Enfant, souviens-toi plus tard que c'est en ce lieu que tu fus baptisé.</p>
+          <p style="txt_Normal">Enfin, le voilà ! On le conduit devant la plaque de marbre entourée de lauriers qui — en attendant le bronze destiné à perpétuer son souvenir — rappelle qu'il « est né ici ». Il écoute une harangue éloquente et émue. Et il répond ; tout se tait, les yeux se mouillent ; les poitrines halettent ; la foule « fruste » et ignorante a vibré ; séduit par la magie du verbe, par la sublime splendeur de la pensée, l'auditoire se transforme, se hausse au niveau du maître, devient digne de lui. Et une acclamation sans fin s'élève de ces cœurs où il a versé l'enthousiasme.</p>
+          <p style="txt_Normal">Puis, c'est le banquet, le repas offert à l'enfant qui, certes, ne fut jamais un enfant prodigue, mais qui, glorieux chemineau de l'art, vécut si longtemps loin de nous pour accomplir ses destinées. Mais il est revenu ! Mektoub ! « C'était écrit ! » Et l'on se réjouit ; c'est une fête de famille où l'on rit, où l'on s'embrasse tout en vidant les coupes de vin du Nador au subtil parfum. Mohamed Sabaoui, le poète musulman, veut lui dire son admiration, mais l'émotion l'étreint ; les paroles qui, d'ordinaire, jaillissent faciles et imagées de ses lèvres s'étranglent dans un sanglot... Mais notre poète a tressailli ; il dit son rêve ; il voudrait pouvoir chanter un jour la France nouvelle, la France qui naîtra de l'union féconde de ceux qui, jadis, se combattirent avec une loyale ardeur et qui, réconciliés) aujourd'hui dans une mutuelle estime, se tendent les bras, veulent s'étreindre, puis se fondre dans un commun amour de la grande patrie.</p>
+          <p style="txt_Normal">Et c'est la fin ! Ce sont les adieux, ou, plutôt, — Jean Richepin nous l'a promis, — l'au revoir. Nulle tristesse ; la beauté d'un pareil jour ne s'en accommoderait point. Et, tandis que le poète s'éloigne, chacun s'en retourne avec de généreuses illusions au cœur.</p>
+          <p style="txt_Normal">EMILE SERRES.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913_1</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1913</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Émile Poiteau</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Quelques écrivains de ce temps</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Émile Poiteau, « Jean Richepin », <hi style="typo_Italique" rend="italic">Quelques écrivains de ce temps</hi>, 1913, p.229-232.</head>
+          <p style="txt_Normal">Jean Richepin ? C'est l'homme à la mode ! Il est de toutes les sociétés littéraires, de tous les comités, de tous les théâtres, de tous les journaux, de toutes les revues. Il est aussi de toutes les excursions littéraires, de toutes les conférences. On le loue, on l'encense, on l'embrasse, on le porte au pinacle, on se l'arrache !...</p>
+          <p style="txt_Normal">Richepin est devenu le conférencier mondain par excellence, le diseur merveilleux, impeccable, le poète au verbe sonore dont la langue est faite à la fois de fantaisie et de lyrisme. - C'est à peine si l'on se souvient que l'académicien d'aujourd'hui, l'homme de lettres illustre, connut un temps de bohême effrénée, d'aventures folles. C'est à peine si l'on se souvient qu'il se proclama jadis le roi des gueux :</p>
+          <quote rend="quotation" style="txt_Citation">Venez à moi claquepatins</quote>
+          <quote rend="quotation" style="txt_Citation">Loqueteux, joueurs de musettes,</quote>
+          <quote rend="quotation" style="txt_Citation">Clampins, loupeurs, voyous, catins,</quote>
+          <quote rend="quotation" style="txt_Citation">Et marmousets et marmousettes,</quote>
+          <p style="txt_Normal">{230}</p>
+          <quote rend="quotation" style="txt_Citation">Tas de traîne-cul-les houssettes,</quote>
+          <quote rend="quotation" style="txt_Citation">Race d'indépendants fougueux,</quote>
+          <quote rend="quotation" style="txt_Citation">Je suis du pays dont vous êtes,</quote>
+          <quote rend="quotation" style="txt_Citation">Le poète est le roi des gueux.</quote>
+          <p style="txt_Normal"> </p>
+          <p style="txt_Normal">Et ce roi des gueux, qui disait de lui-même,</p>
+          <p style="txt_Normal"> </p>
+          <quote rend="quotation" style="txt_Citation">J'ai les os fins, la peau jaune, les yeux de cuivre,</quote>
+          <quote rend="quotation" style="txt_Citation">Un torse d'écuyer et le mépris des lois,</quote>
+          <p style="txt_Normal">nous vantait jadis ses amis ténébreux, les chemineaux, les voyous, les saltimbanques, les trimardeurs et les filles de joie. Aujourd'hui, il est devenu le plus select de nos écrivains modernes, le plus édifiant de nos conférenciers, celui qui fait le plus, on peut le dire, pour la restauration du bon goût et l'assainissement des lettres françaises. Curieux revirement ! Singulier contraste entre une jeunesse folle d'indépendance, relâchée jusqu'à l'excès, une jeunesse endiablée où le poète s'élançait vers les nuages et les tempêtes pour</p>
+          <quote rend="quotation" style="txt_Citation">Plonger dans les éclairs sa tête révoltée</quote>
+          <p style="txt_Normal">et une maturité assagie, pondérée, édifiante sous plus d'un rapport. <hi style="typo_Italique" rend="italic">Tempus fecit...</hi>
+					</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">On a représenté Richepin sous les aspects les plus divers, en chasseur, en bohême, en paysan, en acteur, sur des programmes, sur des affiches, sur des cartes postales. Sa silhouette s'est {231} dispersée dans le monde entier sur lithographie grossière, en supplément des journaux à grand tirage, à l'instar de celle de Loubet ou de Fallières. Tout le monde connaît cette tête puissante et virile, volontiers rieuse, aux yeux de topaze, aux dents blanches, aux cheveux frisés, drus, serrés, s'embroussaillant à la diable, comme une folle végétation. Tout le monde connaît</p>
+          <quote rend="quotation" style="txt_Citation">Ce Syrien frisé qui sait les chansons d'amour.</quote>
+          <p style="txt_Normal">D'aucuns lui trouvent l'air d'un brigand. Mais ils se trompent. Richepin a l'air tout simplement d'un brave homme, robuste de corps et d'esprit, mais original, aimant l'excentrique parfois, et qui a tenu à se faire une tête, à s'estampiller d'un cachet de bizarrerie.</p>
+          <p style="txt_Normal">C'est-il vrai qu'il soit de cette race de nomades qui vont de ville en ville, de village en village et qui vivent de rapines et d'aumônes ? On l'a dit. Lui-même se vante d'être de cette race des Touraniens, de descendre de quelque chef de ces tribus errantes dont la renommée n'est qu'une étoile filante et dont le nom se perd dans l'histoire comme le souvenir de leur passage. Qu'y a-t-il de vrai dans tout ceci ? Est-ce que Jean Richepin est vraiment du sang qu'il réclame ou n'est-il en réalité qu'un Français comme vous et moi, modeste petit-fils de paysan de la Thiérache ? Mystère... Toujours est-il qu'il fit ses études dans les lycées (lycée Napoléon, lycée Douai, lycée Charlemagne, Ecole normale supérieure) comme tout jeune homme qui {232} se destine à une carrière libérale, et que ses aspirations seules et son tempérament le détournèrent de cette voie commune et régulière qu'il trouvait trop monotone.</p>
+          <p style="txt_Normal">Richepin essaya du journalisme, donna des leçons particulières et fut même un jour contraint par la misère de s’engager dans une baraque foraine.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

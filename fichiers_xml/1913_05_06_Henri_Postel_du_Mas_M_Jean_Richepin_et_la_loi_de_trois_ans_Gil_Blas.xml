@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1913-05-06</term>
+        <term type="title">M. Jean Richepin et la loi de trois ans</term>
+        <term type="author">Henri Postel du Mas</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henri Postel du Mas, « M. Jean Richepin et la loi de trois ans », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 6 mai 1913, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Après quelques déclarations de principe établissant son amour de la jeunesse — de la jeunesse qu'il n'a pas encore quittée quoiqu'il en dise — M. Jean Richepin a esquissé une critique rapide de la génération qui nous a précédés. Car M. Richepin faisait hier une conférence patriotique aux jeunes auditrices de l'Université des Annales, et c'est à propos de l'amour de la Patrie que le poète — pourtant résolument indulgent — reprochait à nos aînés certaine paresse, certain manque d'enthousiasme. </p>
+          <p style="txt_Normal">Entre temps, parlant de la littérature qui s'introduisit en France après la guerre, littérature qu'il admire d'ailleurs, M. Richepin fit quelques constatations piquantes : pour lui, Tolstoï a trouvé dans les quarante premières pages de la <hi style="typo_Italique" rend="italic">Chartreuse de Parme</hi> de Stendhal l'essentiel de sa description de la guerre. Dostoïewski n'eût pas existé sans Balzac et Ibsen lui-même procède de Villiers de l'Isle Adam.</p>
+          <p style="txt_Normal">Quant à Jean Richepin, si nous en croyons son aveu, — et il faut l'en croire — ses maîtres vénérés sont Villon, Rabelais, Bossuet. — mais certainement, Bossuet — Boileau, et Verlaine, Verlaine qui descend en ligne directe de La Fontaine.</p>
+          <p style="txt_Normal">Le conférencier, après cet essai de critique littéraire, parla de nos jeunes gens, de ceux qui seront demain des hommes. Il les voit avec sympathie, avec confiance ces jeunes gens. Il espère qu'ils vivront comme vivait Sophocle : en lettrés et en athlètes. </p>
+          <p style="txt_Normal">En tous cas, il a rendu Hommage à ceux qui, au mépris de leurs intérêts personnels, ont accepté et acclamé la perspective de rester un an de plus sous les drapeaux. M. Jean Richepin a lu plusieurs poèmes pour illustrer sa conférence. Il a été fort applaudi.</p>
+          <p style="txt_Normal">Henry Postel du Mas.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

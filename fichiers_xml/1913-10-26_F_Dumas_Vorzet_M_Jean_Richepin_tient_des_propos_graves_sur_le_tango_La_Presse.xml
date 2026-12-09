@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913_16</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">26/10/1913</term>
+          <term type="title">M. Jean Richepin tient des propos graves sur le tango</term>
+          <term type="author">F. Dumas-Vorzet</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Presse</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">F. Dumas-Vorzet, « M. Jean Richepin tient des propos graves sur le tango », <hi style="typo_Italique" rend="italic">La Presse</hi>, 26 octobre 1913, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La nouvelle que Jean Richepin, délégué de l'Académie française, ferait une communication sur le « Tango » au cours de la séance annuelle et publique des Cinq Académies, avait attiré à l'Institut, cet après-midi, une foule nombreuse. </p>
+          <p style="txt_Normal">De l'aveu même des huissiers, onques ne vit tant de pressantes sollicitations affluer dans les bureaux de M. Régnier. Certains n'étaient-ils pas persuadés, et on eut d'ailleurs toutes les peines du monde à les faire revenir sur leur erreur, que la charmante artiste, Mlle Eve Lavallière, exécuterait devant nos « immortels » les différents pas de la danse à la mode ! À deux heures, devant une salle archi-comble, le bureau de l'Institut de France, précédé par M. Va lois, président de l'Académie des inscriptions et belles-lettres, fait son entrée, tandis que les tambours battent aux champs. </p>
+          <p style="txt_Normal">Le bureau s'installe. </p>
+          <p style="txt_Normal">Le premier, M. Valois, prend la parole et rend un éloquent hommage aux confrères disparus au cours de l'année. L'orateur termine en donnant un souvenir ému au docteur Lucas-Championnière qui vient de « mourir subitement et qui, au cours même de cet après-midi, devait prendre la parole, au nom de l'Académie des Sciences. Par un pieux sentiment, le discours du défunt n'a été lu en ses lieu et place par aucun de ses collègues : il fut seulement distribué.</p>
+          <p style="txt_Normal" rend="TEI_local_centre_gras">Les discours </p>
+          <p style="txt_Normal">Au nom de l'Académie des Sciences morales et politiques, M. Henri Welschinger fit ensuite une intéressante et fort documentée communication sur « Napoléon et Tacite », après quoi AL Henry Lemonnier, délégué de l'Académie des Beaux-Arts, lut une notice sur « Girodet et les Héros d'Ossian ». </p>
+          <p style="txt_Normal" rend="TEI_local_centre_gras">« A propos du tango » </p>
+          <p style="txt_Normal">Des applaudissements répétés saluèrent les orateurs : un grand silence se fit et M. Jean Richepin se leva. D'un voix bien posée, bien timbrée, il parla en ces termes : Afin de calmer certains étonnements, poussés jusqu'à l'effarement parfois, voire jusqu'à l'indignation, pour répondre à quelques sévères censeurs plus royalistes que le roi et nous rappelant la gravité sur la simple annonce de la lecture que j'allais avoir l'honneur de vous faire, souffrez que tout d'abord j'affirme combien le sujet de cette lecture, malgré les apparences contraires, non seulement n'a rien de fâcheux où risque de se ravaler votre attention bienveillante, mais se trouve plutôt être un des mieux appropriés qui soient à la solliciter, à la retenir, à lui être une intéressante et riche matière de réflexions en tout genre, et qu'il est digne de vous être soumis sans craindre un emploi futile de vos précieux loisirs, et que chacun de vous est préparé par ses études spéciales à nous y apporter des clartés inestimables, et qu'ainsi, en somme (pourquoi n'aurais-je pas l'audace de dire ma pensée entière?), le seul auditoire compétent devant lequel on puisse et l'on doive parler comme il convient à propos du Tango, c'est, essentiellement, une séance plénière réunissant les cinq classes de l'Institut. L'éloquent académicien se demande en suite quelle est celle des cinq académies qui est la mieux désignée pour s'occuper de la « danse nouvelle ». Sans doute, à première vue, semble-t-il naturel de décider que cette classe privilégiée est l'Académie des Beaux-Arts, de qui relève incontestablement la Danse, y compris le Tango. Et il va de soi que, si l'on s'en tient à la seule technique, la présente lecture réclame, non mon humble voix de profane, mais la voix autorisée d'un confrère appartenant à cette classe qui gouverne les Arts en général, et, donc, la danse en particulier, et, par suite, plus en particulier encore, le Tango. Tour à tour, Jean Richepin attribue à chacune des sections de l'Institut de France, le droit qu'elle peut revendiquer de discuter sur le « Tango ». Il dit même :</p>
+          <quote rend="quotation" style="txt_Citation">Il y a bien, dit l'orateur, une mathématique du Tango. Et voici qui me ramène, repentant et très humble, à celle des cinq classes de l'institut que j'ai presque failli oublier, et à laquelle j'en présente toutes mes excuses, et qui est la plus grave des cinq sans aucun doute, et qui par cela même semble bien la plus éloignée du Tango, et qui néanmoins aurait à nous révéler les plus étranges et les plus troublants arcanes, puisque, par sa Mathématique, le Tango appartient à l'Académie des Sciences. </quote>
+          <p style="txt_Normal">Puis, parlant de l'origine du « Tango », le poète ajoute : </p>
+          <quote rend="quotation" style="txt_Citation">Quant à l'origine étrangère du Tango, il est bizarre qu'on l’incrimine dans ce Paris si hospitalier où, tour à tour, ont fleuri la contredanse anglaise, la valse allemande, la mazurka polonaise, la polka hongroise, la scottish lithuanienne, la redowa tchèque et le boston américain.</quote>
+          <p style="txt_Normal">Et M. Jean Richepin achève en disant que la France est comme la Grèce antique et que seule avec elle, elle reste le pays où la danse est nécessaire à la vie. — Il ne faut voir dans le « Tango » que le regain d'un amour tenace pour la danse dont on doit se réjouir. N'est-ce pas dans ce sentiment que le grand Coudé, pour prendre d'assaut l'imprenable Lérida, y fit grimper ses mousquetaires au chant des violons de Lulli ? Et, pareillement, n'étaient-ils point du même lignage, les vingt-cinq mille bonnets à poils d'Austerlitz qui enfoncèrent le centre ennemi au fifreli des fifres leur sifflant un zigodon ? Ah ! certes, ils l'aimaient, la danse, et ils savaient danser, tous ces héros ! Et voilà pourquoi, du temps où j'étais enfant de troupe, on avait raison de nous enseigner la danse conjointement avec l'escrime. C'est très applaudi que M. Jean Richepin a terminé son discours. La séance a été levée aussitôt après. Ce soir, nos « immortels » se réuniront en un banquet au Palais d'Orsay. </p>
+          <p style="txt_Normal">F. Dumas-Vorzet.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

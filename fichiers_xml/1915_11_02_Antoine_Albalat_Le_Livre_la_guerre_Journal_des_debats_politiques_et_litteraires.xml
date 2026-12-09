@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1915</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1915-11-02</term>
+        <term type="title">Le Livre &amp; la guerre</term>
+        <term type="author">Antoine Albalat</term>
+        <term type="publisher">Journal des débats politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Antoine Albalat, « Le Livre &amp; la guerre », <hi style="typo_Italique" rend="italic">Journal des débats politiques et littéraires</hi>, 2 novembre 1915, p. 3.</head>
+          <p style="txt_Normal">Chroniqueurs et journalistes continuent à réunir en volumes leurs articles publiés au jour le jour sur la guerre. La critique aurait mauvaise grâce, à l'heure qu'il est, de discuter de trop près la qualité littéraire de ces nombreux ouvrages patriotiques qui sont, en effet, un peu monotones et qui se ressemblent tous. Qu'importe le sens des mots ! C'est leur âme que nous cherchons. Il n'y a plus de banalité dès qu'il s'agit de l'amour de la France. Ce qui était autrefois prudhommesque nous émeut sincèrement aujourd'hui. Nous songeons à ce que l'on dit, et non plus à la façon dont, on le dit. On oublie la formule pour retenir l'émotion, et, quel que soit le talent, il faut louer ceux qui écrivent pour nous redonner de l'espoir, relever les courages et raffermir les cœurs. </p>
+          <p style="txt_Normal">Comment ces recueils d'articles ne se ressembleraient-ils pas ? Tout le monde, eu ce moment, pense et dit la même chose. Tant mieux si quelques volumes sortent du lot ordinaire et se distinguent par une forme plus soignée. </p>
+          <p style="txt_Normal">Le livre de M. Paul Margueritte : <hi style="typo_Italique" rend="italic">Contre les Barbares</hi> (3 fr. 50), œuvre d'un ardent patriote et d'un pacifiste désabusé, est certainement, le meilleur recueil, le plus passionné, le plus éloquent qu'on ait publié sur la guerre. L'auteur des <hi style="typo_Italique" rend="italic">Tronçons du glaive</hi> n'a rien écrit de supérieur à ces belles pages sur le peuple allemand, Eckermann et Goethe, la prochaine victoire, les martyrs, les mensonges teutons, la résistance française, et tant d'autres sujets qui forment les étapes et la chronique de cette lutte gigantesque. </p>
+          <p style="txt_Normal">Les <hi style="typo_Italique" rend="italic">Proses de Guerre</hi>, de Jean Richepin (3 fr. 50), sont d'un tout autre genre. Richepin a la colère brutale, familière, truculente. Il écrit dans un style de vieux grognard. C'est le Père Duchêne du patriotisme. L'homme est là tout entier, avec son tempérament de poète, sa fougue d'auteur dramatique, son amour de la justice et ses indignations qui voudraient « s'achever en cri, et le cri souffre de ne pouvoir s'achever en geste ». Richepin est un de ces nombreux Français, épris d'entente et de progrès, dont cette guerre barbare a violemment brisé les rêves de fraternité et de civilisation. </p>
+          <p style="txt_Normal">[…] </p>
+          <p style="txt_Normal">ANTOINE ALBALAT.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

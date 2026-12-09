@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1915</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1915-05-02</term>
+        <term type="title">Paris pendant la guerre, par M. Jean Richepin de l’Académie française</term>
+        <term type="author">G. Latouche</term>
+        <term type="publisher">La Lecture</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">G. Latouche, « Paris pendant la guerre, par M. Jean Richepin <hi style="typo_Italique" rend="italic">de l’Académie française</hi> », <hi style="typo_Italique" rend="italic">La Lecture</hi>, 2 mai 1915, p. 276-277.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La dernière conférence du programme de la Société des Conférences était faite par M. Jean Richepin, et ç’a été un succès triomphal. Il faut l’avoir entendu pour avoir une idée de son empire sur le public. Grand, de forte carrure, le front très développé, une chevelure grisonnante, embroussaillée et crépue, les yeux très vifs, il improvise avec une facilité merveilleuse : aussi a-t-il bien vite empoigné son public par sa verve, son brio, son entrain et son art à faire vibrer les cordes qui résonnent si bien chez nous : le patriotisme et la charité.</p>
+          <p style="txt_Normal">« N’est-ce pas de l’audace à moi, dit-il en commençant, à moi qui ne suis pas Parisien, de parler de « Paris pendant la guerre » ? Je ne suis pas Parisien, il est vrai, les hasards de la vie de garnison — mon père était militaire — m’ont fait naître en Algérie. Mais j’aime passionnément Paris. Je l’aime « jusque dans ses verrues », comme disait Montaigne. J’y ai mon logis, ma demeure et si je parcours beaucoup nos provinces, si on a pu m’appeler « le chemineau de la conférence », je reviens à Paris dès que je le puis, aussi souvent et aussi longtemps que je le puis.</p>
+          <p style="txt_Normal">Je n’ai pas vu le siège de Paris en 1870 : j’étais alors dans la garde impériale. Mais j’en ai eu comme la vision par les souvenirs, le témoignage de nombre de mes amis et notamment de Théophile Gautier. Il y a une page de lui qui m’a toujours paru suggestive à cet égard : c’est celle où il raconte et dépeint un attroupement de Parisiens sur le boulevard, devant la vitrine de Chevet : on y avait exposé au milieu de quelques victuailles une grosse motte de beurre et les Parisiens contemplaient d’un air résigné ce beurre dont ils étaient privés depuis des mois !</p>
+          <p style="txt_Normal">Cette fois, lorsque la guerre éclata, j'étais au bord de la mer ; je m’empressai de revenir à Paris avec tous les miens et je me mis à la disposition de mon ami Gallieni avec qui j’ai été autrefois enfant de troupe.</p>
+          <p style="txt_Normal">Vers la fin d’août et dans les premiers jours de septembre, Paris était d’ailleurs solitaire et charmant. Beaucoup de gens avaient cru devoir fuir Paris par crainte des taupes et des Allemands. — Je ne me permets pas de les juger... Paris était devenu alors un grand village où tout le monde se parlait. Nous avions notre paroisse, Notre-Dame ; notre clocher, la Sainte-Chapelle ; notre borne-fontaine, l’arc de triomphe de l’Étoile.</p>
+          <p style="txt_Normal">Lorsqu’on put craindre que les Allemands fissent le siège de Paris, lorsqu’ils arrivèrent à quelque 25 kilomètres de la cupide, les Parisiens restèrent calmes et stoïques ; ni les taupes, ni l’appréhension d’un siège ne troublèrent les Parisiens. « Disons-le », s’écrie M. Richepin, « nous fûmes vraiment sublimes. Nous pouvons bien le dire, puisque des étrangers l’ont dit. » —M. Richepin cite à l’appui un extrait d’un journal suisse :</p>
+          <p style="txt_Normal">Après les jours d’angoisse, vinrent les jours de confiance et le miracle de la victoire de la Marne. Oui, dit-il, le miracle, car le miracle est ce qui arrive proprement contre les lois de la nature et les prévisions du bon sens, et il en a bien été ainsi dans cette bataille de la Marne, où on a vu tout à coup une armée battant en retaille se retourner, faire front à l’ennemi victorieux, et, après trois jours de lutte héroïque, le forcer à reculer.</p>
+          <p style="txt_Normal">Après nos revers de Charleroi, les Parisiens n’avaient pas oublié leur vieille patronne sainte Geneviève ; ils étaient allés la prier en foule. Ils comptaient bien que, de même qu’autrefois elle avait préservé Paris de la fureur des Huns, elle préserverait encore Paris des hordes germaines du Kaiser, plus redoutables encore que les Huns. Et ils ont été exaucés.</p>
+          <p style="txt_Normal">Pour montrer comment les Parisiens se sont résignés aux exigences de la guerre, M. Jean Richepin exécute une brillante variation sur le « pain bouleau » auquel sont condamnés les Parisiens, ce pain bien meilleur à coup sûr que le pain auquel sont condamnés les Bellinois et même « soi-disant » la famille impériale. (Le pain dit pain bouleau est un pain de 4 livres, long d’environ 65 centimètres, large de 20 et fendu par le milieu dans le sens de la longueur.)</p>
+          <p style="txt_Normal">Après le couplet sur le pain bouleau, couplet sur la "tour Eiffel : — Lorsqu’elle fut construite avec ses quatre pieds géants et son long col d’acier, elle parut à tous esthétique : les artistes surtout trouvaient qu’elle écrasait de sa masse informe tous les autres monuments qui faisaient l’ornement de la capitale, et pour cela on la maudissait. Ah ! nous avons bien changé d’avis depuis la guerre, depuis que nous avons vu les services qu’elle rend à la patrie et de quelle haine la poursuivent ces officiers boches qui s'acharnent à vouloir la détruire avec leurs taupes ou leurs zeppelins !</p>
+          <p style="txt_Normal">L’acharnement des Allemands contre notre tour Eiffel nous fait comprendre combien elle nous est utile : mais elle est armée du haut en bas de mitrailleuses et elle sait se défendre.</p>
+          <p style="txt_Normal">« Tenez, l’autre soir, en rentrant chez moi, dit M. Richepin (qui habite sur les pentes de Passy), j’entendais comme des voix dans les airs, des vibrations étranges, des plaintes et des appels et je m’arrêtai surpris tout d’abord ; mais je devinai bien vite que c’étaient les voix de notre rêve que j’entendais. Ces murmures sonores, ces vibrations d’acier, c’étaient les dépêches, les télégrammes que par la télégraphie sans fil la tour Eiffel envoie aux quatre coins de l’horizon, à nos amis les Russes en Pologne, ou à nos amis les Serbes sur les bords du Danube, ou à nos vaisseaux en danger en mer, ou sur le front en Flandre ou en Argonne, en Champagne ou en Alsace ; par toutes ses fibres d’acier elle leur crie : « Hardi, mes enfants ! hardi, les gais ! »</p>
+          <p style="txt_Normal">Pour finir, M. Richepin signale le réveil du sentiment religieux dans toutes les âmes. Les religions ont repris une force nouvelle ou plutôt elles se sont confondues dans une seule : la religion du patriotisme. « Ce n’est pas moi qui dis cela, s’écrie-t-il ; je n’en aurais ni l’audace, ni la compétence. Je m’abrite derrière les déclarations de l’éminent cardinal Mercier, primat de Belgique. » (Et à ce propos le conférencier fait un grand éloge de ces trois personnalités belges : le roi Albert Ier, le bourgmestre de Bruxelles, M. Max, et le cardinal Mercier.</p>
+          <p style="txt_Normal">Donc, dans cette fameuse lettre pastorale interdite par le gouverneur allemand de Bruxelles, le général von Bissing, le cardinal Mercier, parlant des soldats morts pour la patrie, dit que si on ne peut les comparer aux martyrs parce que ceux-ci sacrifient leur vie sans la {277} défendre, cependant tous les soldats qui offrent leur vie pour la défense et la sauvegarde de leur pays, de la France, sont certains d'aller tout droit au ciel. C’est la religion du patriotisme pratique, jusqu’au sacrifice sublime de la vie !</p>
+          <p style="txt_Normal">A propos du cardinal Mercier, M. Richepin raconte ce joli trait. — Après cette fameuse lettre pastorale, le général von Bissing, ému du bruit qu’elle faisait, envoya un de ses secrétaires près du cardinal. Ce hi-fi lui proposa (en vue de la conciliation) d’écrire au gouverneur ou plutôt de signer une lettre toute rédigée dans laquelle il était déclaré qu’un malentendu s’était élevé entre le gouverneur et le cardinal au sujet des « choses » qui avaient été dites dans sa Lettre, celui-ci, etc. ». Avec une finesse qui échappa totalement à ce lourdaud de secrétaire, le cardinal Mercier répondit qu’il signerait volontiers la lettre, à une seule condition, c’est qu’on y remplacerait le mot « choses » par le mot « vérités ». Le secrétaire était enchanté ; mais le gouverneur, moins épais, comprit la leçon et le projet de lettre fut abandonné.</p>
+          <p style="txt_Normal">Après le cardinal Mercier, M. Richepin cite un passage d’un sermon du P. Sertillanges, prononcé à la Madeleine avec ce titre : La Marche à l'Etoile. « Tout pays, dit-il, a un chant national : le nôtre, c’est la Marseillaise. Autrefois, elle a été un chant de parti, un instrument de manifestations. Aujourd’hui ce n’est plus cela. Ce qui nous paraissait exagéré, boursouflé, outrancier dans ce chant, est devenu, par l’ignoble barbarie, par la férocité cynique du « peuple abject », du peuple allemand, l'expression de réalités vécues. Oui, c’est à la lettre que ces bandits ont égorgé nos enfants, nos femmes, nos vieillards, souillé nos filles, massacré des prêtres sans défense et sans armes et même torturé des prisonniers ! C’est à la lettre que le soldat français combat pour le droit, pour la liberté, pour la civilisation contre le despotisme, la brutalité, la férocité d’ennemis implacables et d'odieux tortionnaires ! »</p>
+          <p style="txt_Normal">G. Latouche</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

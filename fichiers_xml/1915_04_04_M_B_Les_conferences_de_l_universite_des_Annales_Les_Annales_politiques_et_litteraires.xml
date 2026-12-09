@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1915</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1915-04-04</term>
+        <term type="title">Les conférences de l’université des Annales</term>
+        <term type="author">M.B</term>
+        <term type="publisher">Les Annales politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">M.B, « Les conférences de l’université des Annales », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 4 avril 1915, p. 424-425.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">L'Université des Annales a fait entendre deux fois, cette semaine, son conférencier Jean Richepin... Jean Richepin est une force de la nature ; il tient d'elle des dons magnifiques, qui s'épanouissent d'autant mieux que le sujet traiter demande plus de force... L’héroïsme, l'épique, le sublime, sont les mots qui conviennent à son tempérament lutteur et de poète... Jean Richepin un de ces Athéniens dont il parle volontiers et qui passent des plaisirs de la guerre aux jeux de la poésie avec une égale passion... Son verbe, d'une richesse extraordinaire, s'émeut souvent de tendresse. Car Richepin, comme Victor Hugo, aime les enfants ; il aime, dans toutes ses manifestations, la jeunesse, la vie et, par dessus tout, le courage. Les événements actuels sont de ceux qui devaient *** lever son enthousiasme et lui inspirer ses plus beaux morceaux d'éloquence.</p>
+          <p style="txt_Normal">Les auditeurs qui auront entendu Jean Richepin conter le drame de 1870, ce drame qui trouva dans le cœur Victor Hugo un écho admirable — n'oublieront jamais comment un poète, son génie et son cœur, peut entretenir la foi, l'énergie, l'amour d'une nation pour un idéal. Cela donna l'occasion à Jean Richepin d'analyser le **** du poète dans des événements dont l’héroïque réalité dépasse les fictions. Richepin veut que les poètes soient sonneurs d'héroïsme, et non des peintres tableaux.... Il est lui-même un sonneur dont le clairon émeut, transporte et suscite le courage...</p>
+          <p style="txt_Normal">Le « Chevalier de la Revanche », notre Déroulède national, l'homme qui incarne à nos yeux l'idée de Patrie, devait trouver en Jean Richepin un chantre. </p>
+          <p style="txt_Normal">Il parla de ce Don Quichotte qui était brave homme, de ce Français dont la vie fut un cri d'espoir, avec des accents qui arrachèrent des larmes à l'auditoire. Il dit que certaines de ses poésies, de ses chansons de marche, sont si puissantes que leurs paroles suffiraient à entraîner un régiment à la charge ; à la victoire Et il lut ce <hi style="typo_Italique" rend="italic">En Avant !</hi> de telle, sorte toute la salle, debout, acclama le {425} poète et l'ami qui venait, en quelque sorte, de ressusciter l'âme de Déroulède...</p>
+          <p style="txt_Normal">M<hi style="typo_Exposant" rend="sup">lle</hi> Jeanne Déroulède, qui assistait à cette séance, remercia avec une émotion inexprimable le poète, et si Déroulède, de là-haut, a vu couler les belles larmes des soldats, en entendant magnifier son œuvre par un de nos plus grands poètes, il a dû trouver là une belle récompense.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

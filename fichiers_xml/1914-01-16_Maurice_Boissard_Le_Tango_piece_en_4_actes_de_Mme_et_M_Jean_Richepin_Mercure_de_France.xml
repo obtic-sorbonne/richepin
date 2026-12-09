@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1914_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">16/01/1914</term>
+          <term type="title">Le Tango, pièce en 4 actes, de Mme et M. Jean Richepin</term>
+          <term type="author">Maurice Boissard</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Mercure de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Boissard, « Le Tango, pièce en 4 actes, de Mme et M. Jean Richepin », <hi style="typo_Italique" rend="italic">Mercure de France,</hi> n°398, 16 janvier 1914, p. 410-412.</head>
+          <p style="txt_Normal">Le Tango, de Mme et M. Jean Richepin de l’Académie française, ainsi que le proclament les affiches du Théâtre de l’Athénée, est encore l’histoire d’une grand’mère acharnée à pousser dans le même lit ses petits-enfants. Elle y réussit en fin de compte. L’alternative « couchera ? couchera pas ? » se résoud, à l’Athénée comme au Vaudeville, par l’affirmative. On couche. Et le public est satisfait. Encore convient-il de ne rien exagérer de cette satisfaction pour ce qui {411} concerne le Tango. Un ou deux coups de sifflet donnèrent, si je ne m’abuse, le signal des applaudissements. « Je ne me sens pas beaucoup d'entrain pour vous exposer le sujet de la pièce. Il y faudrait de la délicatesse, et j’ai la main lourde, ce soir. En outre, je n’ai pas suivi la représentation avec toute l’attention dont mes fonctions intérimaires de critique dramatique me faisaient un devoir. Je m’ennuyais. J’ai bâillé. Je crois avoir dormi. Soirée maussade entre toutes celles que j’ai passées au théâtre. Je pensais à mon ami Maurice Boissard. Je l’imaginais au coin de son feu, en pantoufles, relisant quelque vieil auteur. Je l’enviais. Je le maudissais de m’avoir pris au piège de son strapontin. Je repensais au désir que j’avais eu de voir jouer et, par conséquent, danser le <hi style="typo_Italique" rend="italic">Tango</hi>. Je me raillais avec amertume. Pourtant, la vérité m’oblige à dire que le spectacle de MM<hi style="typo_Exposant" rend="sup">lles</hi> Lavallière et Spinelly le dansant, ce fameux tango, que je n’avais jamais vu danser, me plut extrêmement. A cet instant, la pièce cessa d’être ridicule, mais elle recommença de plus belle à l’être dès que les acteurs et actrices, le tango dansé, eurent rouvert la bouche. « Je crois que le travesti dans les pièces modernes est une erreur. Une femme en pourpoint, haut-de-chausses et maillot, si défectueuses que soient ses jambes, nous offre au moins cet intérêt qu’elle les montre. Une jambe de femme est toujours une jambe de femme. On y reste difficilement insensible. Mais une jambe de femme dans un pantalon ! Mais une poitrine de femme dans un gilet ! Mais un cou de femme dans un faux-col ! Mais une croupe de femme sous les basques mesquines d’un petit veston à la mode de M. Boutet de Monvel ! L’allure équivoque que tout cela prend ! Et combien plus pénible et plus dégoûtante est cette mascarade quand toute l’intrigue de la pièce repose sur le fait que l’actrice travestie en homme refuse précisément de faire preuve de virilité ! La pensée de M<hi style="typo_Exposant" rend="sup">lle</hi> Lavallière se dérobant au devoir conjugal que lui impose son mariage avec M<hi style="typo_Exposant" rend="sup">lle</hi> Spinelly, voilà ce dont Mme et M. Jean Richepin ont cru bon de nous occuper l’esprit pendant trois heures ! </p>
+          <p style="txt_Normal">« M<hi style="typo_Exposant" rend="sup">lle</hi> Lavallière se tire d’affaire comme elle peut. Elle gesticule, elle cabriole, elle se donne un mal de tous les diables, sans parvenir à dégeler les spectateurs. Pauvre M<hi style="typo_Exposant" rend="sup">lle</hi> Lavallière ! Elle est sympathique, au fond. Elle n’a pas un talent transcendant. Elle a un genre qui plaît, un genre parigot, et elle connaît l’art de s’en servir. C’est quelque chose. Mais M<hi style="typo_Exposant" rend="sup">lle</hi> Spinelly, qu’est-ce qu’elle a, elle ? Rien, rien, et rien. Elle n’est même pas jolie. Elle n’est même pas agréable à regarder. Elle a l’air stupide. Sa mimique la plus expressive consiste à se mettre un doigt dans la bouche, presque dans le nez, à tortiller ses frisettes. Insuffisance déplorable. Quant à sa diction, elle est aux antipodes du naturel et de la grâce. J’en étais confondu.</p>
+          <p style="txt_Normal">{412}</p>
+          <p style="txt_Normal">M. Harry Baur, par contre, mérite tous les éloges pour la silhouette qu’il a su camper d’un précepteur entre deux âges, indulgent, paternel, avec la nuance juste de déférence que réclament les titres princiers de ses deux élèves. </p>
+          <p style="txt_Normal">« Les costumes, la décoration du Tango ont une importance de premier ordre, car ils sont de M. Poiret. M. Poiret est le Napoléon de la couture contemporaine. Mais il m’apparaît un peu comme un Napoléon qui gagnerait incessamment la même bataille. Le soleil d’Austerlitz, s’il se levait tous les jours, finirait par lasser. Ièna, la Moskowa mettent de la variété dans l’épopée napoléonienne. Je veux bien que le Tango soit, pour M. Poiret, une sorte de passage de la Bérézina, mais il en réchappe avec armes et bagages et je prévois qu’il continuera, comme devant, de nous mitrailler en fanfare avec la même bimbeloterie de ballet russe, de déverser sur nous les mêmes avalanches de coussins multicolores. Que de coussins ! Trop de coussins ! Un peu moins de coussins, s. v. p. ! En vérité, notre époque est l’époque du coussin. Il y a eu l’âge de la chaise à porteur. Les premières années de ce siècle passeront dans l’histoire sous le nom d’âge du coussin. </p>
+          <p style="txt_Normal">« Et j’en viens à M. Jean Richepin. J’en viens respectueusement à M<hi style="typo_Exposant" rend="sup">me </hi>Jean Richepin. Qu’est-ce donc qui les a pris ? Le besoin d’argent ? Soit, mais, dans ce cas, que n’ont-ils écrit une pièce gaie, animée, spirituelle, pittoresquement machinée, au lieu de cette flasque intrigue, dont les quatre actes s’étirent d’une façon lamentable, où les couplets patriotiques s’entremêlent aux couplets sentimentaux, où les citations classiques succèdent aux sous-entendus grivois, d’où toute vie, toute vérité est absente, où chaque réplique sonne faux, où l’impression d’artificiel, de factice, de creux, de vide, de néant grandit de minute en minute, au fur et à mesure que ce que je suis bien obligé d’appeler l’action essaie de se dérouler. Le besoin d’argent ? Il excuse tout, sauf de pareilles inepties. M. Jean Richepin — je mets Mme Richepin hors de cause — a commis, avec le Tango, un acte qui devait le déshonorer littérairement, non pas aux yeux des vrais écrivains, pour qui il a cessé depuis longtemps de compter, mais à ceux de ses collègues académiciens, si l’honneur littéraire pouvait entrer comme valeur agissante dans les mœurs de ces gens-là. »</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

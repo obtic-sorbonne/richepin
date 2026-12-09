@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1913_17</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">26/10/1913</term>
+          <term type="title">M. Jean Richepin révèle à ses confrères la beauté du tango</term>
+          <term type="author">Albert Gorey</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Comœdia</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Albert Gorey, « M. Jean Richepin révèle à ses confrères la beauté du tango », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 26 octobre 1913, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">On ne reverra peut-être jamais, sous la Coupole, un 25 octobre comme celui-là…</p>
+          <p style="txt_Normal">Grâce au Tango de Jean Richepin, la séance publique annuelle de l'Institut de France, d'une pompe d'ordinaire si académiquement traditionnelle, est devenue hier la plus parisienne des journées que, de longtemps on ait vues sous la Coupole. Il faut remonter aux réceptions d'Edmond Rostand, de Maurice Donnay, de Jean Richepin lui-même, pour retrouver le spectacle que nous avons eu hier, car c'était bien un véritable spectacle qui se donnait dans le vieux Palais Mazarin et rarement grande première fut si courue.</p>
+          <p style="txt_Normal">Aussi, quelques instants après l'ouverture des portes, tout était-il rempli, des tribunes au centre, sous l'étouffant chaleur entretenue par un calorifère qui brûlait depuis trois' jours et trois nuits.</p>
+          <p style="txt_Normal">La salle ? C'est l'assistance accoutumée des grandes séances académiques, depuis Mme Dieulafoy jusqu'à M. Francis de Croisset ; peu d'immortels, comme toujours : au total, les quarante étaient quatre : MM. Roujon, Mézières, Deschanel et d'Haussonville, à écouter leur confrère.</p>
+          <p style="txt_Normal">Peu d'habités verts aussi, en dehors du bureau^' où avaient pris place M. Noël Valois, président de l'Institut, qui avait à ses côtés M. Etienne Lamy, de l'Académie française, et MM. Bernier, des Beaux-Arts ; Cagnat, des Inscriptions, et Fagniez, des Beaux-Arts.</p>
+          <p style="txt_Normal">Nous serons forcément injuste, comme le public lui-même, qui, il faut bien le dire, pensait au Tango en écoutant le discours d'ouverture d'une si belle tenue de M. Valois, la fine critique de l'œuvre de Girodet par M. Lemonier, l'intéressante étude sur Tacite jugé par Napoléon, que détailla excellemment M. Welschinger.</p>
+          <p style="txt_Normal">Mais la parole est à M. Richepin, et il lui suffit de s'installer à la petite tribune des orateurs pour prendre pleinement possession de l'auditoire tout entier. De cette voix bien timbrée que tout Paris connaît, le geste aisé et si expressif, il commence, et ce sera, pendant une demi-heure, de multiples salves d'applaudissements, terminées par une suprême et interminable ovation.</p>
+          <p style="txt_Normal">Académique et pince-sans-rire, M. Jean Richepin commence par démontrer que, malgré les' apparences contraires, « le seul auditoire compétent devant lequel on puisse et on doive parler comme il convient à propos du <hi style="typo_Italique" rend="italic">Tango</hi> c’est essentiellement une séance plénière réunissant les cinq classes de l’Institut. »</p>
+          <p style="txt_Normal">L’Académie des Beaux-Arts n’est-elle pas toute désignée pour étudier la technique même de la danse ? Les archéologues des Inscriptions et Belles-Lettres ne sont-ils pas les seuls qui puissent suivre l’évolution du <hi style="typo_Italique" rend="italic">Tango</hi> à travers les âges ? N’y a-t-il pas une métaphysique et une mystique de la danse, que les philosophes des Sciences morales sont le plus à même de démêler ? Et l’Académie des Sciences, emme-même, n’arriverait-elle pas à démontrer que le <hi style="typo_Italique" rend="italic">Tango </hi>est la dernière survivance d’une de ces danses sacrées où les prêtres égyptiens et chaldéens figuraient les évolutions de l’Etre et en écrivaient pour les yeux es Initiés la formule mathématique ?</p>
+          <p style="txt_Normal">Ceci posé, M. Richepin s’applique à plaider la cause du <hi style="typo_Italique" rend="italic">Tango </hi>et à le laver des trois grands reproches dont on l’accable : son origine étrangère, son origine populaire et son caractère inconvenant.</p>
+          <p style="txt_Normal">– Inconvenant ? le <hi style="typo_Italique" rend="italic">Tango</hi>, proteste M. Richepin. Ah ! si, comme moi, vous l’aviez vu danser par des princesses ! C’est « un modèle de distinction élégante. » C’est le danseur qui fait la danse.</p>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Tango</hi> vient de l’étranger ? Eh bien mais, et la contredanse anglaise, la valse allemande, le mazurka polonaise, la polka hongroise, la scottish lithuanienne, la redowa tchèque et le boston américain ?</p>
+          <p style="txt_Normal">Reste l’origine populaire du <hi style="typo_Italique" rend="italic">Tango</hi>, populacière même, disent certains moralistes farouches. Ici, l’auteur des <hi style="typo_Italique" rend="italic">Gueux</hi>, d’un geste large et d’une voix chaude, proteste et dit :</p>
+          <quote rend="quotation" style="txt_Citation">Et, au reste, apprenez ceci, puisque vous l'ignorez, à savoir que ces fameuses danses d'autrefois, ces aristocratiques danses de nos ancêtres, si jolies, si fines, si délicates, si gracieuses, ont toutes commencé aussi par être des danses populaires.</quote>
+          <quote rend="quotation" style="txt_Citation">Toutes, oui, toutes, sont de naissance rustique : toutes sont d'anciens branles paysans, de vieilles Batteries inventées par des vilains, toutes, jusqu'au suave menuet, d'abord ronde campagnarde poitevine. jusqu'à la hautaine et charmante gavotte, mise à la mode par la reine Marie-Antoinette, et dont les premières cadences turent rythmées aux claquements des gros sabots chaussant les lourds gars de Bretagne.</quote>
+          <p style="txt_Normal">Mais, et ce va être pour l'orateur l'occasion d'un véritable triomphe, M. Richepin, élargissant le débat, compare le Tango à la Pyrrhique, et, dans une belle envolée, il clame la vertu de « cette Pyrrhique, inventée par Pallas Athènè la sage, cette Pyrrhique exaltée que tous les jeunes gens d'Athènes, après la représentation des Perses d'Eschyle, se mirent à danser comme des fous toute la nuit,,par les places et les rues, et surtout devant les temples, où ils frappaient du poing sur les boucliers suspendus aux portes et redoublaient de sauts frénétiques, en criant éperdument : « patrie ! Patrie ! Patrie ! »</p>
+          <p style="txt_Normal">Tout le monde est debout ; c'est un tonnerre d'applaudissements. Un frisson secoue la salle.</p>
+          <p style="txt_Normal">Eût-on jamais pu penser que tant de grandes choses tenaient dans le <hi style="typo_Italique" rend="italic">Tango ?</hi>
+						</p>
+          <p style="txt_Normal" rend="TEI_local_centre-normal">LA SOIRÉE</p>
+          <p style="txt_Normal">Le soir venu, les membres de l'Institut se réunirent en ce dîner qui, par tradition, termine la journée du 25 octobre : une soixantaine de convives, parmi lesquels MM. Richepin, d'Haussonville, Valois, Charpentier, Widor, le prince Roland Bonaparte, Salomon Reinach, Cormon, etc…, etc…</p>
+          <p style="txt_Normal">Une soirée artistique, au programme fort bien composé, retint ensuite les académiciens qui ne ménagèrent leurs applaudissements ni à Mlle Jane Henriquez, ni à Mlle Henriette Renié, dont le succès se doubla par le septuor de harpe qu'elle dirigea ensuite.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Paix chez soi</hi> terminait le spectacle, devant ce parterre d'immortels, ce fut un véritable triomphe pour Mlle Dussane, charmante de finesse dans le rôle de Valentine, et pour M. Dessonnes, excellent en Trielle.</p>
+          <p style="txt_Normal">Un jour de repos et les membres de l'Institut vont reprendre leurs austères travaux.</p>
+          <p style="txt_Normal">ALBERT GOREY.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
