@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-09-07</term>
+        <term type="title">Le poète et l’historien</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Monde Artiste</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Le poète et l’historien », <hi style="typo_Italique" rend="italic">Le Monde Artiste</hi>, 7 septembre 1912, p. 571.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jean Richepin et Ernest Lavisse se sont rencontrés il y a quelques jours sur les bords du Léman. L'un a fait une conférence et a dit de belles choses sur le pouvoir surnaturel des fées ; l'autre a achevé une convalescence délicate, suite d'une opération chirurgicale.</p>
+          <p style="txt_Normal">Jean Richepin et Ernest Lavisse sont deux académiciens de la Thiérache.</p>
+          <p style="txt_Normal">Jean Richepin ne retourne jamais dans son pays natal qu'il aime pourtant, et où ses grands-parents dorment dans un petit cimetière bien calme. Il s'est contenté d'en décrire les mœurs pittoresques, les bois, les rivières, les étangs et les beaux paysages en des histoires fort touchantes.</p>
+          <p style="txt_Normal">Ernest Lavisse, au contraire, y retourne chaque année, et il parle aux enfants des écoles de Nouvion ; il leur tient un aimable discours, de forme simple, où la pensée conseille de grandes choses.</p>
+          <p style="txt_Normal">Le clair pays où sont nés Jean Richepin et Ernest Lavisse est un des jolis coins de France.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

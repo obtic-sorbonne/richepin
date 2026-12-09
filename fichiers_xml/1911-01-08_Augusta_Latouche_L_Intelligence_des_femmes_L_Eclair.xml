@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911_3</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">08/01/1911</term>
+          <term type="title">L’Intelligence des femmes</term>
+          <term type="author">Augusta Latouche</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Eclair</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Augusta Latouche, « L’Intelligence des femmes », <hi style="typo_Italique" rend="italic">L’Eclair</hi>, 8 janvier 1911, p. 1.</head>
+          <p style="txt_Normal">Au moment où les fameuses discussions de l’Institut mettent à l'ordre du jour la question du mérite intellectuel des femmes, il est intéressant de connaître l’opinion de M. Jean Richepin. J’étais allée lui demander ce que tout Paris, toute la province, l’Europe et les deux Amériques lui demandent en ce moment : une conférence. Le public des conférences est presque toujours en majeure partie composé de femmes.</p>
+          <p style="txt_Normal">L’éminent académicien est ainsi amené à nous parler de la façon dont il envisage l’intelligence féminine, sujet qu’il a particulièrement étudié en vue d’un livre qu’il prépare et où sera traitée la question féministe.</p>
+          <p style="txt_Normal">— A votre avis, lui demandons-nous, l’intelligence de la femme est-elle inférieure à celle de l’homme ou en est-elle seulement différente ?</p>
+          <p style="txt_Normal">— Je dirai plutôt, nous répond-il, qu’il n’y a non pas différence, mais équivalence.</p>
+          <p style="txt_Normal">Elle a plus de sentiment. </p>
+          <p style="txt_Normal">Lui a plus de force. </p>
+          <p style="txt_Normal">Elle a plus d'idées. </p>
+          <p style="txt_Normal">Lui à davantage la direction. </p>
+          <p style="txt_Normal">Et pendant qu’il nous expose son opinion, nous songeons : Serait-ce à conférencier devant les femmes que M. Jean Richepin apprend à mieux apprécier leur esprit ? Après qu’elles l’ont écouté, ne les écoute-t-il pas à son tour ? Et ne leur découvre-t-il pas des ressources intellectuelles qu’il ne leur avait pas soupçonnées ?</p>
+          <p style="txt_Normal">Aussitôt, répondant à cette question non formulée, il nous dit :</p>
+          <p style="txt_Normal">— Mais je considère la femme dès l’antiquité ; alors que l’époux robuste allait à la chasse ou à la guerre, elle restait au logis avec les enfants et les vieillards. Pendant que l'homme dépensait ses forces et sa bravoure au service de sa famille ou de sa patrie, la femme, tout en préparant sa nourriture, en filant la laine, en gardant les troupeaux, songeait paisiblement. Avec qui donc échangeait-elle des idées ? Avec les artistes. C’est-à-dire avec ceux, plus faibles de corps, qui n’avaient pu suivre les autres au dehors. Ainsi entourée de l’esprit simple des petits, de l’expérience des vieux, et surtout de l’ingéniosité des artistes, les idées germaient en elle. L’époux revenait un peu las, mais fier de ses prouesses. Elle lui disait ses pensées, elle développait ses idées en y mêlant son sentiment, et lui, à son tour, la dirigeait.</p>
+          <p style="txt_Normal">Les temps ont passé, les mœurs ont changé ; mais tes attributions de l’homme et de la femme restent les mêmes dans leur principe.</p>
+          <p style="txt_Normal">Et M. Richepin s'interrompt pour consulter le livre qui est maintenant son livre de chevet : l’indicateur des chemins de fer. Revenu ce matin de Bruxelles, où il faisait hier une conférence, il repart ce soir pour Toulouse où il en fera une autre demain.</p>
+          <p style="txt_Normal">Augusta LATOUCHE</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

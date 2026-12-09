@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-10-20</term>
+        <term type="title">Un collège d’athlètes – Culture ou éducation ?</term>
+        <term type="author">Frantz Reichel</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Frantz Reichel, « Un collège d’athlètes – Culture ou éducation ? », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 20 octobre 1912, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Un comité s'est formé dans le but de réaliser un, projet curieux, la création d'un collège d'athlètes. Ce comité es.t compose de MM. Auguste Rodin Jean Richepin, le docteur Weiss, le docteur Boucard, Maurice Colrat, Gabriel Bonvalot et marquis de Polignac. Dans une sorte de manifeste, ce comité vient d'exposer ses intentions. Les voici : </p>
+          <quote rend="quotation" style="txt_Citation">Justement émus par les ravages de l'alcoolisme et de la tuberculose qui atteignent la force française dans ses sources vives, tous les esprits clairvoyants s'inquiètent du remède. Le meilleur moyen de combattre ces fléaux, c'est de généraliser le goût et la pratique des exercices physiques. Il semble qu’un sûr instinct en avertisse la jeunesse. Depuis longtemps déjà, de nombreuses associations, sportives se sont formées à Paris et en province. Elles groupent des milliers de jeunes athlètes, les éduquent el les dirigent. Partout 'où de semblables associations existent, il faut les aider. Partout où elles n'existent pas, il faut les établir. Dans cette intention se sont déjà fondées de grandes fédérations auxquelles nous ne voulons pas nous substituer. Mais pour réaliser pleinement, la renaissance physique, il ne suffit pas d'appeler aux joies salutaires du sport toute la jeunesse des villes et des campagnes. Il nous manque encore un centre d'entraînement, un centre de formation où se prépareront, en même temps que des instructeurs et des entraîneurs, les champions de ces grandes épreuves internationales que la France ne peut pas ignorer et où elle doit reconquérir son rang. A cet effet, nous organisons le « Collège d'athlètes, école de renaissance physique ». Nous avons conscience de préparer ainsi l'amélioration de l'individu et de garantir l'avenir de notre race et sa force créatrice. Il n'y a point, d'antagonisme entre le muscle et l'intelligence. L’admirable exemple de l'antiquité grecque et latine nous inspire, au contraire, et nous guide vers un équilibre harmonieux du corps et de l'esprit. </quote>
+          <p style="txt_Normal">Il y a d'excellentes choses, dans cet appel. Je me plais à constater qu'il est le premier hommage rendu publiquement par un groupe d'hommes éminents à l'œuvre, accomplie pour le bien du pays, par l'Union des Sociétés françaises de sports athlétiques. Fondée en 1887 par le Racing-Club de France, le Stade français et les Francs Coureur qui, créés en 1881, 1882 et 1885, eurent l'initiative du mouvement athlétique et de la régénérescence nationale par l'éducation physique et sportive, l'U.S.F.S.A, a longtemps poursuivi sa tâche patriotique, au milieu de l'indifférence de tous. Vingt-cinq années ont passé, et voici qu'il n'est heureusement plus ridicule d'affirmer qu'il n'y a point d'antagonisme entre le muscle et l'intelligence. Il n'est pas douteux que les sports athlétiques sont, contre l'alcoolisme, le remède le plus efficace. Le jeune homme qu'a conquis la vie si active, si loyale, si généreuse, si ardente, si passionnante des exercices de plein air, le football, la course à pied, le tennis, l'aviron, le hockey, etc., ne passe pas son dimanche au café ; il ignore aussi les promenades sans but, si mauvaises conseillères. La bienfaisante influence des sports n'a point d'ailleurs échappé à ceux qui ont acquis dans l'art de former la jeunesse une expérience redoutée ; et c'est pourquoi l'exemple de l'Union des Sociétés françaises de sports athlétiques fut suivi dans les milieux catholiques, où se fonda un groupement analogue, la Fédération gymnastique et sportive des patronages de France. Si la première fédération groupe près de 200,000 jeunes hommes, la seconde en administre 100,000 peut-être. Mais à côté de ces deux associations, d'autres existent, : la Fédération française d'aviron, l'Union vélocipédique de France, la Fédération cycliste et athlétique de France, la Fédération française de boxe et de lutte, qui travaillent pour la même cause, la santé et la jeunesse par la culture sportive. </p>
+          <p style="txt_Normal">Toutes ces associations ont beaucoup fait; il reste encore beaucoup à faire. Et c'est pourquoi l'initiative du comité qui se propose de créer un collège d'athlètes est, une bonne chose. A vrai dire, je ne crois pas que ce collège servira, au point de vue technique l'athlétisme français au tant, que semblent l'espérer ceux qui l'ont conçu. Mais ceci est secondaire: l'idée est originale ; elle frappe, étonne l'opinion. Elle fera parler de ces jeux violents, de cette éducation physique, qu'on n'avouait qu'en s'excusant, il va peu de temps encore. Elle précipitera leur pratique dans la France entière. Il y a 36,000 communes en France ; il devrait donc y avoir 30,000 associations athlétiques. Il n'y en a pas 4,000. L'œuvre du collège d'athlètes sera regardée avec intérêt et sympathie par tous ceux qui ont suivi, et, suivent la cause de l'éducation physique. Sait-on jamais ce que peut -donner une pareille tentative, sans exemple dans les pays où le sport, occupe une place si considérable, comme en Amérique, en Angleterre ! A la direction de ce collège athlétique sera placé le lieutenant de vaisseau Hébert, qui a combiné d'une façon extrêmement heureuse la culture physique, et l'effort sportif. Le lieutenant Hébert se mettra à l'œuvre dès mars 1913, au lendemain du congrès des Sports et de l'éducation physique, organisé, avec l'appui du gouvernement, à l'Académie de médecine de Paris. Au moment de ce congrès, le lieutenant de vaisseau Hébert présentera, dans le Grand Palais — où se tiendra une exposition des sports — 350 sujets, entraînés par lui afin qu'on puisse juger de sa méthode. Je la sais excellente, et je la crois aussi la meilleure de toutes, mais j’ai bien peur que beaucoup ne confondent — ainsi qu'on le fit, en Suède — la culture physique avec l'effort sportif et l'éducation sportive. Loin de moi l'intention de médire de la culture physique, et d'abord parce que je m'y adonne avec ferveur ; mais si elle est admirable pour sculpter de beaux corps, et si elle est une incomparable hygiène, rajeunissante, elle ne porte pas assez en elle le don de tremper les caractères, de former l'énergie et la volonté.</p>
+          <p style="txt_Normal">Embellir, assouplir son corps par des mouvements rationnels et rythmés, c'est bien, mais le sport a une vertu, en plus : il demande aux individus d'oser se mesurer entre eux ; d'affronter le risque des défaites, et par l'émulation et l'amour-propre il donne le goût et l'énergie des revanches, et comme pour vaincre il faut savoir vouloir et se soumettre aux règles inflexibles du sport, il discipline. N'empêche, le « collège d'athlètes » est un réconfortant signe des temps ; et si à cette tentative il eût été préférable, à mon avis, d'aider directement dans son œuvre l'union des Sociétés françaises de Sports athlétiques, reconnue d'utilité publique depuis mai 1912, il importe d'encourager cette initiative qui a trouvé son mécène dans le marquis de Polignac, créateur du Parc des Sports à Reims. </p>
+          <p style="txt_Normal">Frantz-Reichel.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

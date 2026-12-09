@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-02-06</term>
+        <term type="title">La Conférence de Jean Richepin à Amiens</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Progrès de la Somme</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « La Conférence de Jean Richepin à Amiens », <hi style="typo_Italique" rend="italic">Le Progrès de la Somme</hi>, 6 février 1912, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Les conférences de Jean Richepin n'ont jamais connu que le succès, et l’on peut affirmer que le brillant académicien est un des rares conférenciers de notre temps que l’on entend toujours avec un plaisir renouvelé.</p>
+          <p style="txt_Normal">C'est que les superbes improvisations lyriques que sont ses causeries, comportent toujours de merveilleuses auditions de poèmes que le grand écrivain dit avec l’âme d’un poète et un talent qui égale celui des plus grands artistes contemporains. </p>
+          <p style="txt_Normal">La conférence que Jean Richepin, de l’Académie-Française, nous donnera, ce soir mardi, au Théâtre sur les CHEMINEAUX, s’annonce comme une solennelle manifestation littéraire à laquelle voudront assister tous ceux qui n'ont pas eu l’occasion d’entendre le maître, sur ce sujet, à l’Université des Annales.</p>
+          <p style="txt_Normal">La conférence de M. Jean Richepin réunira le Tout-Amiens des grandes manifestations artistiques et le public fera fête au poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, de la Mer, du Chemineau, et de tant d’admirables pages qui vivront tant qu’il y aura une littérature française.</p>
+          <p style="txt_Normal">C'est aujourd’hui mardi 6 février, à 9 heures du soir, au Théâtre Municipal, qu’aura lieu la conférence de Jean Richepin, sur les CHEMINEAUX. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912_6</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1912-04-01</term>
+          <term type="title">Richepin a parlé de Verlaine</term>
+          <term type="author">André Negis</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Petit Provençal</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">André Negis, « Richepin a parlé de Verlaine », <hi style="typo_Italique" rend="italic">Le Petit Provençal</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> avril 1912, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">C’est Jean Richepin qui a clos la série des conférences des « Amis des Lettres », et c’est presque lui qui l’avait commencée par une admirable causerie sur la Mer, dont les belles périodes sonnent encore à nos oreilles.</p>
+          <p style="txt_Normal">Samedi, Richepin nous parla de Verlaine. Cet admirable prêtre du Verbe, ce ciseleur de phrases, ce joaillier de mots, a eu pour glorifier Paul Verlaine des accents émouvants, et des images d’une délicatesse exquise. Volontairement, il a laissé dans une ombre favorable les défaillances du poète pour n’exalter que son génie, ce génie si profondément français en dépit de la meute des bas imitateurs, des pasticheurs sans vergogne qui firent du Verlaine parce que leurs insuffisances leur interdisaient de faire quelque chose qui fut d’eux.</p>
+          <p style="txt_Normal">Oui, en dépit de ses expressivités, Verlaine est bien à nous ; son vers est français comme est française la prose de Marivaux et de Beaumarchais, et l’on se souvient que M. Herriot, à cette même Société des Amis des Lettres, nous montra, à propos de Marivaux, l’apparentement de ces deux génies : celui de l’auteur du Jeu de l’Amour et du Hasard et celui de l’auteur des Uns et des Autres.</p>
+          <p style="txt_Normal">Au lieu de le diminuer, les imitateurs de Verlaine servirent son clair génie en lui donnant par comparaison toute sa valeur. Si Jean Richepin n’a pas dit cela c'est qu’il a réservé son temps pour réhabiliter Paul Verlaine, aux yeux du gros public, car on sait, que Verlaine eut une existence tourmentée.</p>
+          <p style="txt_Normal">On a tort, de ne point faire toujours chez un artiste les deux parts : celle de l'homme et celle de l’œuvre. La critique moderne dans un prurit de recherches, de dissection, veut à toute force découvrir la vie privée à côté de l’autre et les expliquer réciproquement. Comme si cela était possible ! A ce procédé le génie de l'artiste a tout à perdre, car nous avons encore trop le préjugé de la vie bourgeoise et sommes trop enclins à ne décerner des lauriers qu’aux écrivains qui joignent à leurs livres un certificat de bonne vie et mœurs. Verlaine, heureusement, nous a prouvé ourson pouvait écrire des vers parfumés de la plus pure poésie dans une salle d’hôpital et en prison, le plus sincère des actes de contrition</p>
+          <p style="txt_Normal">C’est là la morale que nous avons tirée de la belle conférence de Jean Richepin Les fervents du pauvre Lélian se sont intimement réjouis de cet éclatant témoignage d’un poète que la chance n’a point rendu injuste et le succès Impitoyable. </p>
+          <p style="txt_Normal">Voici donc la fin de cette saison de conférences. Il faut savoir gré à ceux qui nous donnèrent ces fêtes de l’esprit qui sont dans la vie terriblement positive (le la plus coin mercuriale des villes françaises, comme autant de petites oasis de verdure et de fraîcheur intellectuelle.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

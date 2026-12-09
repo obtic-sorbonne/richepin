@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912_25</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">13/12/1912</term>
+          <term type="title">L’Âme athénienne</term>
+          <term type="author">J. Ernest-Charles</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Excelsior</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">J. Ernest-Charles, « L’Âme athénienne », <hi style="typo_Italique" rend="italic">Excelsior</hi>, 13 décembre 1912, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jean Richepin a rendu la conférence populaire. C'est un grand miracle. En notre pays saturé de conférences, politiques, économiques, sociales, il a fait goûter des foules la conférence littéraire. Peut-être même a-t-il rendu la conférence — je veux dire la littérature — indispensable aux foules. On ne lui en aura jamais une suffisante gratitude. Jean Richepin, notez-le, est une sorte d'apôtre. Il a parcouru le monde afin d'y parler — afin d'y parler français.</p>
+          <p style="txt_Normal">D 'innombrables auditoires ont été émerveillés de sa nombreuse éloquence. Et d'abord on le tint pour un bel orateur très plaisant à regarder. « On n'a pas besoin d'être beau quand on est intelligent », dit un personnage immortel de Georges Feydeau. Mais la beauté est un superflu qui s'ajoute agréablement au nécessaire. Jean Richepin était donc d'abord un bel orateur. On admira ensuite son immense facilité de parole. Oui. Jean Richepin parle avec une infatigable facilité. N'en concevez point d'effroi. La facilité est la qualité essentielle de l'orateur. C'est une qualité malchanceuse : on la méconnaît. Qui donc entreprendra l'éloge, la réhabilitation de la, facilité de parole ? Elle est l'unique garantie du talent oratoire. Méditez ce principe strict, ce précepte fondamental : « Il faut savoir parler pour ne rien dire, si l'on veut être capable de parler pour dire quelque chose. » Jean Richepin est doué d'une facilité de parole vertigineuse. En sa fougue oratoire, il apparaît comme une force de la nature.</p>
+          <p style="txt_Normal">Au surplus, il n'est pas un rhétoricien prompt à se répandre en bavardages vains. Sans doute se laisse-t-il entraîner parfois aux développements !... On louait devant Agésilas un orateur sur son talent à amplifier les petites choses. Agésilas demanda : « Estimeriez-vous un cordonnier qui ferait de grands souliers pour de petits pieds ? » Je ne cite cette anecdote que pour donner tort à Agésilas. Il n'y a aucun rapport entre le cordonnier et le conférencier. Et j'estime, au contraire, que l'art du développement est l'art fondamental du conférencier. Il n'est que de savoir choisir ses développements ou, mieux encore, ses sujets de développement. Jean Richepin les choisit bien. Jean Richepin les choisit très bien. Et sa prestigieuse, exubérance trouve toujours le meilleur emploi possible.</p>
+          <p style="txt_Normal">Je dis : exubérance, mais je veux indiquer seulement par ce mot l'exceptionnelle richesse de ses dons naturels. En effet, l'exubérance de Jean Richepin est très méthodique. Et ce conférencier valeureux est systématique autant que faire se peut. Il connaît les règles et les pourrait enseigner. Il est un maître. Il sait dire. Son geste à sa diction s'accorde. Il est un excellent animateur de phrases... Et ses phrases expriment toujours des pensées ou des faits... L'abondance oratoire de Jean Richepin ne saurait être vide. Il est un lyrique sans doute, et les images surgissent et les métaphores jaillissent. Mais Jean Richepin est un lyrique érudit. En se vouant au lyrisme quotidien de la conférence, Jean Richepin s'est retrouvé le normalien vivant et frémissant qu'il fut naguère et toujours. Sa culture universitaire le soutient. Son érudition exalte et fortifie sa verve. Son goût classique discipline son indépendance. Quand on est éloquent comme Jean Richepin, il n'est pas mauvais d'être savant comme lui.</p>
+          <p style="txt_Normal">Eloquence et science se sont répandues comme à plaisir dans ces études où Jean Richepin a ressuscité l'âme athénienne pour les aimables amies de Mme Adolphe Brisson. Et voici deux volumes de conférences qu'on lira comme on les écouterait, Ne semble-t-il pas, en les lisant, qu'on les écoute encore ?</p>
+          <p style="txt_Normal">Deux volumes de conférences ! Jean Richepin nous conduit de l'Olympe à l'Agora et d'Eschyle à Aristophane. Il nous initie aux mystères d'Eleusis, aux Oracles, à l'Iliade, à l'Odyssée, à Socrate, à Platon, à la tragédie, à la comédie, au drame satyrique. C'est une enthousiaste revue des belles idées et des belles formes grecques.</p>
+          <p style="txt_Normal">Enthousiaste revue, revue minutieuse aussi. Nul orateur, je le crois, n'aurait pu se livrer à des exercices de vulgarisation plus pleine et plus limpide. En somme, ces conférences sont de la vulgarisation, n'est-ce pas ? Mais Jean Richepin nous introduit dans l'intimité de la littérature grecque. Il a vécu, lui, dans cette intimité. Il y vit encore. Il vous fait les honneurs d'un monde familier. Avec quelle bonne grâce verbale vous sert-il ainsi de guide ! Il est heureux que, par son entremise, chacun participe aux trésors d'un domaine que jusque-là il possédait tout seul. Et ce guide diligent devient le plus obligeant des intermédiaires. Ses conférences sont chargées, mais non pas accablées de détails. Tout s'y meut à l'aise, et, Jean Richepin, par son ardeur même, communique à tout une vie nouvelle.</p>
+          <p style="txt_Normal">La sténographie a saisi cette vie et ne l'a point figée. Les conférences de Jean Richepin nous sont transmises telles qu'elles ont été prononcées. « Je ne pouvais espérer, dit-il en une préface qui trahit sa manière oratoire, je ne pouvais espérer que les pages du linceul en papier noirci conserveraient au verbe mort tous les frissons dont il palpite à l'air libre par les inflexions et les timbres de la voix, le ballet volubile des gestes, le feu d'artifice des regards.</p>
+          <p style="txt_Normal">» Pour prendre une image moderne, toute neuve, d'hier, en pensant à cette eau jaillissante du discours, dont les bouillons ardents ont leur source dans, les fonds volcaniques de l'esprit et du cœur, je connaissais trop que cette eau de miracle perd toute sa faculté miraculeuse, dite aujourd'hui radio-activité, une fois qu'elle est mise en bouteilles... » Eh bien! les craintes de l'orateur ont été chimériques, et à être mise en bouteilles l'eau jaillissante des discours n'a rien perdu de ses qualités efficaces. La vie palpite encore là, véhémente, vibrante, intense.</p>
+          <p style="txt_Normal">Jean Richepin rapporte les paroles de Socrate : « Celui qui a la science du juste, du beau et du bon aura-t-il moins de sagesse que le jardinier dans l'emploi de sa semence ? Je ne le crois point. Et alors, il n'ira donc pas sérieusement, après les avoir déposés dans une eau noire, l'encre, les semer à l'aide d'une plume, avec des mots incapables de se défendre eux-mêmes, incapables d'enseigner suffisamment la vérité ; mais il trouvera plus noble de s'en occuper sérieusement et à l'aide de la dialectique, de la parole vivante, animée. Quand il aura rencontré une âme bien préparée comme la tienne, il se réjouira d'y semer et d'y planter avec la science des discours capables de se défendre eux-mêmes et de défendre celui qui les a fait, des discours qui, au lieu de rester stériles, formeront et enfanteront dans d'autres cœurs d'autres discours pour immortaliser la semence du beau et du bien, et donner à tous ceux qui la posséderont le plus grand des bonheurs de la terre. » Ainsi a fait Jean Richepin avec une pieuse allégresse. Et ses conférences sont l'hymne reconnaissant d'un poète éloquent à l'antiquité grecque, source de toute poésie et de toute éloquence... Les conférences de Jean Richepin sur l'âme athénienne sont un chant d'amour — un chant extrêmement documenté, mais non pas moins musical pour cela. « Du moins, s'écrie Jean Richepin, ai-je apporté à cette Grèce mes délices, tout mon désir de son esprit libre, léger, fluide, allègre, aérien, brave, toute ma dévotion à son culte du beau, tout mon amour pour sa grâce, pour son éternelle jeunesse, pour son sourire inextinguible, pour la gloire dont elle reste auréolée à jamais d'avoir été l'avril en floraison de la race méditerranéenne, de cette race où s'est le mieux épanouie l'humanité !... » Certes, de telles phrases restent encore des paroles. On ne les lit pas, on les entend ; et on suit les mouvements de d'orateur frémissant ; et il nous emporte encore, et nous n'avons pas le loisir de le critiquer, nous l’applaudissons.</p>
+          <p style="txt_Normal">J. Ernest-Charles.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

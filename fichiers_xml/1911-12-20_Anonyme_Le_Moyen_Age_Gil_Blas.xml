@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911_23</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">20/12/1911</term>
+          <term type="title">Le Moyen-Age</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Le Moyen-Age », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 20 décembre 1911, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin poursuit avec un succès croissant la série de ses belles conférences, à l'Université des Annales, sur le Moyen-Age. Il parlait hier de cet extraordinaire roman du Renart, qui, selon l'expression de Rutebeuf, mit « la royauté à mal ». Ce fut, à cette époque déjà, l'éternel recommencement ; après le triomphe de la Force, par la féodalité, il y eut dans la bourgeoisie comme un besoin de liberté.</p>
+          <p style="txt_Normal">Usant de l'arme des faibles, les petites gens sapèrent la Toute-Puissance et son règne, par la ruse, la malice, la satire. N'osant point dire leur fait aux barons féodaux, ils prirent le subterfuge de personnages symboliques, et c'est Ysengrin, Hernielure, Brun, Noble, Chantecler, qui se ruent contre la Noblesse, contre l'Eglise, contre toutes dominations.</p>
+          <p style="txt_Normal">M. Jean Richepin, avec ce sujet d’aspect plutôt sévère, trouva le moyen d'être prodigieux de verve, d'éloquence, d'enthousiasme, et son morceau sur l'« alouette de France » souleva la salle. Jean Richepin a accompli le tour de force d'amener les Parisiennes à prendre goût de la vraie littérature et des leçons sérieuses. C'est décidément un poète.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-05-25</term>
+        <term type="title">L’écharpe de Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Monde Artiste</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « L’écharpe de Jean Richepin », <hi style="typo_Italique" rend="italic">Le Monde Artiste</hi>, 25 mai 1912, p. 15.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Non loin du ru de Vaucouleurs, il existe un joli village qui vient d'élire pour maire notre Jean Richepin, le poète des <hi style="typo_Italique" rend="italic">Gueux</hi>, de la <hi style="typo_Italique" rend="italic">Mer</hi> et des <hi style="typo_Italique" rend="italic">Caresses</hi>. Les habitants de Montchauvet ont le droit d'être fiers de compter parmi eux l'orateur éloquent et harmonieux qui sait verser à la foule heureuse, à travers le rire et les pleurs, l'enthousiasme et l'indignation et les émotions, les tendresses, les douleurs, les pitiés et les espérances consolatrices de toute misère.</p>
+          <p style="txt_Normal">Jean Richepin est un de ces hommes que Platon redoutait, un de ceux qui sont la gloire et le conseil, la louange et le blâme, la croyance et le doute, enfin l'ornement le plus rare dont se puisse parer un grand peuple. Voici qu'aux palmes vertes de l'Institut, au ruban rouge de la Légion d'honneur, les habitants de Montchauvet ajoutent pour Richepin l'écharpe bleue, blanche et rouge, insigne des dignités municipales...</p>
+          <p style="txt_Normal">Le suffrage universel a quelquefois du bon sens, — et de l'esprit.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

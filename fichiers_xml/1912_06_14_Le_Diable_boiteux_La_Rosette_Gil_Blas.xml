@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-06-14</term>
+        <term type="title">La Rosette</term>
+        <term type="author">Le Diable boiteux</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Le Diable boiteux, « La Rosette », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 14 juin 1912, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin, depuis qu'il est entré dans la vie mondaine et s'est rallié à l'aristocratie française, obtient tous des honneurs. II est, en effet, très flatteur pour la société contemporaine que ce grand révolté soit enfin venu à ses conventions pour les approuver.</p>
+          <p style="txt_Normal">Élu maire de sa commune, et d'ailleurs aussitôt après empressé à des discours impérialistes retentissants, M. Jean Richepin caressait une nouvelle ambition : être officier de la Légion d'honneur. Cette ambition, il la réalisera. Au 14 juillet prochain, le ministre de l'Instruction publique récompensera le zèle républicain de M. Jean Richepin par la rosette rouge. Tout le monde sera ravi, même M. Jacques Richepin, qui saura, en bon fils, oublier qu'il est candidat à la croix de simple chevalier et attendra que la gloire paternelle soit satisfaite.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

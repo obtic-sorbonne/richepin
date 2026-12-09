@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911_11</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1911</term>
+          <term type="title">Pour la Culture Française</term>
+          <term type="author">Gaston Davenay</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Figaro, 5août</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Gaston Davenay, « Pour la Culture Française », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 5août 1911, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le mouvement d'opinion en faveur des humanités s'accentue chaque jour, et la « Ligue pour la culture française », présidée par M. Jean Richepin, reçoit d'innombrables témoignages de sympathie qui lui viennent de tous les milieux et de tous les partis politiques. Depuis la dernière publication que le Figaro a publiée dans son « Supplément littéraire » du 15 juillet, l'offensive, des partisans de la culture moderne, groupés autour de M. Ferdinand Brunot, les manifestations de MM. Emile Combes et Steeg contre la culture gréco-latine et l'enseignement classique, de nombreux discours de distribution de prix n'ont cessé de ramener l'attention du public sur cette grave question qui n'intéresse rien de moins que l'avenir de l'intelligence française. On a lu entre autres les clairvoyants et éloquents plaidoyers que M. le général Lebon, M. Charles Legrand, président de la Chambre de commerce, et M. Victor Bérard, professeur à l'Ecole pratique, ont prononcé en faveur des humanités, dans différents lycées de Paris. Quelques protestations isolées cependant s'élèvent. Malgré l'avis presque unanime de ses collègues de l'Académie des sciences, de nombreux ingénieurs et inspecteurs des ponts et chaussées et des mines, M. Charles Lallemand a cru devoir défendre l'enseignement moderne au congrès de l'Association pour l'avancement des sciences. A ce propos, la Ligue pour la culture française nous communique la lettre suivante que vient de lui adresser M. Henri Le Chatelier, de l'Académie des sciences, professeur à l'Ecole polytechnique et qui est une sorte de réponse aux arguments des modernistes : </p>
+          <p style="txt_Normal">Je suis très heureux de m'inscrire comme membre de votre Ligue pour la défense de la culture française ; je vous envoie mon adhésion pleine et entière. Dès l'origine d'ailleurs je m'étais associé aux premières manifestations publiques esquissées dans le même but par le comité des Forges de France, par la Société des amis de l'Ecole polytechnique et par la Société d'encouragement à l'industrie nationale. Vous voulez donner une organisation permanente à ces efforts isolés ; c'est la condition indispensable au succès final. La science et l'industrie françaises ont été frappées au cœur par la désorganisation de l'enseignement secondaire définitivement accomplie avec les programmes de 1902. On s'est proposé de remplacer l'ancienne éducation littéraire, considérée comme un article de luxe, par une éducation littéraire devant mieux préparer les jeunes Français à la lutte pour l'existence. On a seulement oublié de consulter les industriels et les commerçants, de leur demander l'indication des qualités intellectuelles et des connaissances scientifiques nécessaires pour réussir dans les affaires. Des avocats, des députés, des professeurs totalement étrangers à ces questions ont redonné une constitution au royaume d'Utopie. Ils ont décidé de faire enseigner aux jeunes collégiens la fabrication de la fonte, de la porcelaine, le transport électrique de la force par les professeurs ne connaissant d'ailleurs pas, le premier mot de ces industries. Ils ont cru faire œuvre de génie en remplaçant la formation intellectuelle, seule utile dans toutes les circonstances de la vie, par l'accumulation dans la mémoire de faits absolument indigestes pour des jeunes intelligences. On peut différer d'avis sur la possibilité de concilier la culture générale de l'esprit avec des études limitées aux histoires et littératures modernes, mais dans un pays civilisé il devrait y avoir unanimité pour protester contre toute atteinte portée sur ces questions à la liberté individuelle. On n'a pas le droit d'interdire les études gréco-latines aux jeunes gens se préparant aux écoles techniques, dans le seul but de sauver la face aux réformes de 1902, en envoyant malgré eux quelques bons élèves dans les divisions de l’enseignement moderne. Les professeurs lettrés des lycées ont eux-mêmes demandé le renforcement des études scientifiques dans la division grécolatine ; le Conseil supérieur de l'Université l'a refusé. Contrairement à des affirmations maintes fois reproduites, on a ainsi enlevé aux classes littéraires nombre de bons élèves et l'on a en même temps abaissé le niveau du recrutement dans les classes de sciences. </p>
+          <p style="txt_Normal">H. Le Chatelier, de l'Académie des sciences.</p>
+          <p style="txt_Normal">L'opinion de M Le Chatelier est, au reste, fortifiée par les adhésions que les chambres de commerce de France, les sociétés industrielles, les commerçants ont adressées spontanément à la Ligue pour la culture française et que nous publions ci-dessous. A L'étranger ne suit pas avec moins d'attention ce mouvement en faveur de notre tradition intellectuelle. Guglielmo Ferrero a dit ici même combien la question de la culture classique française, qui est une question mondiale, préoccupait les esprits en Italie. D'autre part, M. James H. Hyde envoie à M. Jean Richepin, avec sa généreuse souscription de membre donateur, la lettre suivante :</p>
+          <p style="txt_Normal">.... Depuis quelque temps déjà je suis avec intérêt ce mouvement qui, je le constate avec le plus grand plaisir, va grandissant de jour en jour. Je m'associe de tout cœur à cette réaction contre la platitude et l'esprit terre à terre qui se donnent bien à tort l’épithète de scientifique, contre cette étroitesse de vue qui n'accorde d'importance qu'à l'utilité matérielle et immédiate. Quoique étranger de naissance, comme tous ceux qui aiment l'art et l'intelligence désintéressés, je me considère comme un peu Français, et j'étais désolé de voir ma seconde patrie », si je puis dire, envahie par un état d'esprit si hostile à ses traditions et à son génie. C'est ainsi que je vous remercie sincèrement de m'avoir donné cette occasion de vous exprimer combien la « culture française » m'est chère. J'espère qu'il me sera permis d'apporter plus tard un travail personnel à ce mouvement si utile et si digne de succès. </p>
+          <p style="txt_Normal">*** </p>
+          <p style="txt_Normal">Voici enfin quelques adhésions reçues ces jours derniers : Membre donateur (souscription de 1,000 à 5,000 francs) : M. James H. Hyde. Membres adhérents perpétuels (souscription de 100 à 1,000 francs) : S. A. S. le prince de Monaco, MM. Aynard, député, membre de l'Institut ; Emile Lane, Henri Lavedan, de l'Académie française ; comte François-Guillaume de Maigret, comtesse François-Guillaume de Maigret, Emile Rochard, André Sciama. Membres adhérents, cotisation de 1 franc à 100 francs (dans l'ordre d'envoi des adhésions) : Mme Juliette Adam, femme de lettres, Mme Hélène Porgès, artiste-peintre.</p>
+          <p style="txt_Normal">Mlle Katléen Johnston ; MM. Paul Doumer, ancien ministre ; Louis Martin (Var), séna teur; de Lamarzelle, sénateur; Villey-Dosmenrets, professeur à la Faculté de droit de Caen ; Emile Fabre, Pierre de Nolhac, conser vateur du musée de Versailles, •professeur à l'Ecole du Louvre ; Léonce de Larmandie, délégué général de la Société des gens de lettres; Albert Dutard, docteur en droit ; Paul Jarry, président de Sociétés histori ques; H. Poitevin, ingénieur; Poirier tle Narçay, vice-président du Conseil général de la Seiné ; vicomte de Clairval, Comte de Laborde, Jacques Bardoux, professeur à l'Ecole des sciences politiques; F. Michel, agrégé de l'Université, détaché à l'Université de Ilallesur-Sale (Prusse) ; Adolphe Jullien, critique musical au Journal des Débats ; Paul Reynaud, avocat à la Cour ; Damoye, adminis trateur général de, l'Athénée ; J.-S. Bardin, directeur de la Revue française de linguistique; La Bonnàrdière, Paul Meguin, Louis Boiirgès, clerc d'avoué; Léonce âe La BertheUière, ingénieur ; Société des anciens élèves du ly cée de Châteauroux, Raymond Gaurori, Marc Delmas, René Robine, Léon Prieur, avocat à la Cour ; Léon Aubin, René Aubin, Lucien Paté, homme de lettrés ; docteur Sandoz, Paul de Tarde, attaché à la,Banque de Paris et des Pays-Bas ; Emile Collas, directeur du Messager d'Athènes ; Albin Haller, de l'Insti tut; Louis Bernier, de l'Institut; Fossé d'Arçosse, directeur de l'Argus soissonnais ; Louis Tesson, professeur au New England Collège of languages à Boston ; Désiré Ferry, Union des étudiants républicains de Paris, Louis Dirys (Saint-Etienne), Combebiac, chef de bataillon du génie ; général Langlois, de l'A cadémie française ; docteur Georges Robin, Ïrofesseur à l'Ecole dentaire de Paris ; Pierre )ecourçelle, homme de lettres ; A. Bory d'Arnex, Paul Dalomer, Nieï, ouvrier typo graphe, ex-secrétaire de la Confédération gé nérale du travail. Industriels et commerçants : Auguste ïsaac, président honoraire de la Chambre de com merce de" Lyon"; Jean Coigniet, ingénieur, président de la Chambre de commerce de Lyon ; Société française d'incandescence par le gaz (système Auer) ; Raphaël Toutain, îftdustriel ; Baray, constructeur galvanisateur ; Henry Kunkelmann,- Maurice Bouvier, Geor ges Bertrin, Paul Schwaerzel, directeur des Grands. Magasins de la Place Clichy ; J. Latrille, Maurice Hugon, Edouard Plique, J. Kablé, courtier en cotons ; Félix Vanoutryve, fabricant de tissus ; J. Bayoud, fabricant de coutellerie; Alphonse RucH, Léon Truelle, André Vincent, ingénieur; Châmbon-Latïrent, armateur ; ErnestineLëmoigne, CardoUMasson, filateur;,Nugue, miroitier; Georges Juillard-Hartmann, filateur et tisseur, yic.eprésident de la Chambre de Commerce d'Epinal. Les adhésions et les souscriptions sont reçues au siège de la ligue. Gaston Davenay.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

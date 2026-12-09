@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1911-12-05</term>
+        <term type="title">L’« Aile</term>
+        <term type="author">Gaston Deschamps</term>
+        <term type="publisher">de Jean Richepin », Le Temps</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Gaston Deschamps, « L’« Aile » de Jean Richepin », <hi style="typo_Italique" rend="italic">Le Temps, </hi>5 décembre 1911, p. 3-4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Ce nouveau roman de Jean Richepin est un roman psychologique, ou plutôt un roman psychique, très moderne. La psychologie d'autrefois n’eut jamais l’audace ni les curiosités de l’investigation psychique d’aujourd’hui. Les « romans psychologiques » d’il y a vingt ans s’inspiraient presque tous du célèbre traité de M. Garnier sur les Facultés de l’âme. Les romanciers de ce-temps-là connaissaient aussi l’ingénieuse dissertation de Francisque Bouillier sur le Plaisir et la Douleur. Mais ils n’allaient pas beaucoup plus loin. Leur enquête ne dépassait pas les limites où s’exercent les perceptions de la « conscience claire » et du « moi polygonal ». Aujourd’hui, les psychologues d’antan sont dépassés par les modernes apôtres de la psychiatrie. Mlle Geneviève, l'héroïne du nouveau roman de Jean Richepin, parle des « centres polygonaux » avec toute l’autorité d’une lectrice passionnée des beaux ouvrages de M. le professeur Grasset. Elle sait scruter avec une singulière acuité de regard les profondeurs du subconscient. Le parrain de cette jeune fille — un vieux bohème très savant, qui disserte parmi des bocks mousseux, dans les brasseries du quartier latin jusqu’à l’heure nocturne où l’on ferme la devanture de ces établissements — a défini de cent façons plaisantes les vertus mirifiques de ce génie féminin. </p>
+          <quote rend="quotation" style="txt_Citation">La rénovatrice de toutes les formes, c’est Elle. </quote>
+          <quote rend="quotation" style="txt_Citation">Les lois de Newton tiennent dans un petit corollaire d'une des siennes. </quote>
+          <quote rend="quotation" style="txt_Citation">C’est Pascal élevé au cube. </quote>
+          <quote rend="quotation" style="txt_Citation">C’est l’Euclide de la géométrie à n dimensions. </quote>
+          <quote rend="quotation" style="txt_Citation">La vis d’Archimède sans la nécessité du point d’appui, voilà sa pensée. </quote>
+          <quote rend="quotation" style="txt_Citation">La conscience de l'Inconscient, c’est Elle... </quote>
+          <quote rend="quotation" style="txt_Citation">Etc. </quote>
+          <p style="txt_Normal">Quand le père Blaise Yvernaux, ancien candidat à l’Ecole normale supérieure, « recalé » par les maîtres de la rue d’Ulm, ex-préparateur au bachot dans maintes boîtes de la montagne Sainte-Geneviève, proférait ces aphorismes ahurissants en avalant des « demis », des « distingués » et même des « formidables » qui l’acheminaient peu à peu vers un état voisin de l’hébétude, toute une jeunesse pensive et vociférante lui clamait ces apostrophes : </p>
+          <p style="txt_Normal">— Assez ! Assez ! Fermez, l’orateur ! </p>
+          <p style="txt_Normal">— Zut au sirop de palabre ! </p>
+          <p style="txt_Normal">— Un dernier demi dans sa barbe ! </p>
+          <p style="txt_Normal">— Et qu'on la couche, la barbe ! </p>
+          <p style="txt_Normal">— A la Chambre, le père Yvernaux ! </p>
+          <p style="txt_Normal">Le poète des Gueux nous dépeint avec, une verve très pittoresque cette « binette » de vieux bohème universitaire, noctambule et dipsomane que, l’on pouvait rencontrer encore, il y a quelques années, avec des carabins ou des jeunes gens de basoche, et de « cagne » dissertant sur la <hi style="typo_Italique" rend="italic">Conscience de l’Inconscient</hi> ou que le <hi style="typo_Italique" rend="italic">Moi du Non-Moi</hi>, en buvant diverses potions agréablement vénéneuses. </p>
+          <quote rend="quotation" style="txt_Citation">…D’abord le vermout léger, dont l’innocence de vin blanc cuit se teinte de drogue perverse aux subtiles pharmacopées de d’angostura, puis l’amer dont la noirceur de poison ronge le métal des comptoirs et aussi celui des volontés, mais vous volatilise l’âme parmi des vapeurs allègres et dansantes, et enfin la magique absinthe, fleurant toutes les herbes du sabbat, à l’haleine d’anis et de badiane, l’absinthe que l’eau tombée en perles ou jetée en cataracte décompose ou prismatise, et devenant alors une opale fondue, liquide, fraîche et brûlante comme une bouche qui s’épanouirait et s’évanouirait dans un baiser de braise en sorbet, la miraculeuse absinthe, tout ensemble esclave et tyranne, qui vous fait voir achevées les œuvres à entreprendre et vous empêche de vous y mettre, qui supprime l’effort vers les bruits en les plaçant au bout du geste à peine esquissé, qui vous conduit parmi les pires déconfitures avec le sourire de l’orgueil triomphant, pourvu qu’on ne cesse plus de regarder le monde en rose à travers ses yeux verts, l’absinthe qui a pour, dernière étape, après des reposoirs de gloire et d’apothéose, l’anéantissement total de tout sentiment et même de toute sensation dans les béatitudes inconscientes de la paralysie... </quote>
+          <p style="txt_Normal">On voit, par cet exemple curieux, à quel point Jean Richepin s’amuse à exercer, en l’honneur, du vieux Blaise Yvernaux – buveur d’alcool frelaté, mangeur de vache enragée compagnon obstiné des vadrouilles nocturnes du Boul’ Mich’, lyrique improvisateur de palabres truculentes et superlificoquentieuses, roulant de brasserie en Caboulot, reçu, paraît-il, « docteur ès bêtes » chez les sorbonnards pour une thèse sur la <hi style="typo_Italique" rend="italic">Métaphysique de l’Absurde</hi> — toute l’audace d’une virtuosité verbale dont <hi style="typo_Italique" rend="italic">Flamboche</hi>, <hi style="typo_Italique" rend="italic">Lagibasse</hi>, <hi style="typo_Italique" rend="italic">les Truandailles</hi>, <hi style="typo_Italique" rend="italic">la Miseloque</hi> et <hi style="typo_Italique" rend="italic">la Bombarde</hi> n’ont pas épuisé les ressources toujours renouvelées et rajeunies. Richepin, dans une préface célèbre ; a dit que le poète doit être d’abord un « dompteur de mots ». C’était aussi l’avis de Théophile Gautier et de tous ceux qui ont travaillé dans un siècle que dominait le génie prodigieusement « verbo-moteur » de Victor Hugo. Les mots capturés par l’art des bons écrivains ressemblent, en effet, à ces jolis animaux, enfermés et captifs, mais toujours à demi sauvages ; que l’on voit tourner en rond sur le plancher des cages, dans les baraques foraines ou dans les jardins zoologiques. Leur présence suffit à évoquer des visions dont le lointain prestige dépasse infiniment les limites de l’endroit clos où ils nous divertissent par leurs mouvements di vers et par leurs cris variés. Il y a des mots qui rugissent comme le lion ou qui miaulent comme la panthère. Ce sont des voix, tantôt farouches et révoltées, tantôt apprivoisées et obéissantes, que l’on entend bruire, clamer, gronder, tonner, s’insurger ou se soumettre, tour à tour criardes, perçantes, sombres, tumultueuses, rebelles ou disciplinées, dans les profondeurs des dictionnaires où l’autorité des lexicographes et des glossateurs les tient en réserve pour les poètes impatients d’accomplir des prouesses nouvelles et des exploits inouïs. Entre les feuillets de Littré, de Larousse ou d’Hatzfeld et Darmesfeter, on voit comme à travers les barreaux d'une cage, les mots prisonniers, pareils à ces bêtes indociles que les belluaires des cirques romains gardaient pour le triomphe des rétiaires et des mirmillons. Les mots viennent de loin, du fond des forêts et du sommet des montagnes. Les uns sont nés parmi les bûcherons, dans les halliers ténébreux et sous les feuillées humides, auprès des clairières où resplendit en automne la floraison des bruyères de pourpre et des ajoncs d’or ; les autres ont erré d’abord dans la solitude mystérieuse des landes, au bord de la mer ; d’autres ont gardé le goût des neiges alpestres et la couleur azurée des sources froides qui miroitent sur les cimes, près des glaciers. Certains mots sont domestiqués depuis longtemps et vivent chez nous, à portée de notre main, supportant avec une philosophie résignée l’indiscrétion des caresses de leur - maître ou l’injustice des coups que l’humanité méchante distribue aux êtres débonnaires ' qu’elle suppose affaiblis : tels des chiens couchés en niche ou des chats pelotonnés devant l’âtre. Ces mots, rabaissés par un long esclavage à l’humble rang des objets dont nous faisons les ustensiles de notre vie quotidienne, ont perdu dans cette servitude à peu près toutes les grâces de leur liberté première, A force de s’ennuyer à la cuisine, dans la cour auprès du fumier, où dans les pâturages avec les bœufs et les moutons, ils sont devenus presque ennuyeux. </p>
+          <p style="txt_Normal">Ils n’ont plus rien d’ingénu ni de spontané. Les poètes éprouvent naturellement des préférences pour les mots qui se sont développés dans une vie libre et qui ont gardé de leur sauvage existence une humeur suffisamment rétive. Ces mots-là ne portent point la marque du collier. On ne les a jamais menés en laisse. Ils ne sont pas à la merci du premier venu d'entre les scribes. Si on veut leur mettre le frein, ils regimbent, ils renâclent, ils se rebiffent. {4} C’est pourquoi ils sont si amusants. On aime à chercher, comme à la chasse, dans les cachettes où ils vont se blottir, ces chemineaux du vocabulaire, ces vagabonds qui sont toujours en fuite. Ils font des bonds et des cabrioles, ainsi que les chamois traqués par les montagnards des cimes tyroliennes. Ils ont des instincts nomades, comme s’ils étaient les parois siens de sainte Sarah la Noire, patronne des romanichels, et comme s’ils venaient de ces vertigineux horizons de l’Asie centrale, où le poète de <hi style="typo_Italique" rend="italic">Miarka</hi> est sans cesse ramené par une récurrence nostalgique. Richepin nous présente dans ce livre, au cours du récit des aventures de Blaise Yvernaux et de Geneviève Gasguin, toute une collection de mots peu connus, sentant bon le sauvage et qu’il a recueillis dans son pays, sur les coteaux boisés de cette Thiérache où les paysans les plus sédentaires semblent se souvenir parfois de la migration des tribus errantes dont ils furent, en des temps très anciens, les piétons avant-coureurs. </p>
+          <p style="txt_Normal">« Merlifiche » lui plaît d’autant plus que « merlifiche » n’est point catalogué dans les dictionnaires. En Thiérache, dans les conversations des brocanteurs, marchands de peaux de lapin, vanniers, preneurs de taupes, empoisonneurs de rats et de cafards, coquassiers, mercerots ambulants et tous autres gens aimés des philologues pour la saveur de leur langage, on dit « merlifiche », pour désigner les pauvres gens qui furent oubliés, dans la répartition, des biens terrestres et qui vivent d’eau claire, de pain bis et d’espérance en attendant leur part de paradis. </p>
+          <p style="txt_Normal">Quelqu'un qui aurait pu en dire long, et plus long que personne au monde, sur Geneviève et ses dons étranges, et aussi sur ses ascendances mêlant à celles des Gasguin le sang bizarre des Bescheboix, ferlampiers et merlifiches, et encore sur la Thiérache en général, et certaines familles thiérachiennes en particulier, et même sur bien d’autres choses dont cependant on n’eût guère soupçonné. qu’elle dût avoir la moindre notion, c’est tante Aline. Quoiqu’elle n’eût pas du tout l’air d’une femme savante, mais plutôt d’une humble et ignorante bonne femme, et qu’elle le fût au sens strict du mot, puisqu’elle ne savait pas seulement lire et écrire, tante Aline eût été instructive pour plus d’un savant... Le professeur Grasset, notamment, se fût approvisionné auprès d’elle de renseignements curieux, de très précises observations, de souvenirs remontant à des générations immémoriales, touchant les centres psychiques inférieurs... </p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">L’Aile</hi> est une étude romanesque sur « les plus hermétiques mystères de la nature et de instinct ». Nous trouvons dans ce livre l’explication, et pour ainsi dire la clef de plusieurs autres ouvrages de Richepin. Si le poète des <hi style="typo_Italique" rend="italic">Braves gens</hi>, de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, du <hi style="typo_Italique" rend="italic">Flibustier</hi>, du <hi style="typo_Italique" rend="italic">Chemineau</hi>, des <hi style="typo_Italique" rend="italic">Truands</hi>, de <hi style="typo_Italique" rend="italic">Don Quichotte</hi> et de la <hi style="typo_Italique" rend="italic">Route d’émeraude</hi> aime tant les êtres spontanés, naturels et instinctifs, les « merlifiches » par exemple et les « ferlampiers », c’est qu’apparemment il trouve dans les propos des simples « ferlampiers » et des humbles « merlifiches » plus de vérité que dans la grandiloquence des « bonzes en simili-bronze ». S’il se plaît à humilier la science « grégaire », de tel ou tel agrégé devant les divinations d’une petite « merligaudière » devenue, géniale instinctivement, c’est qu’il est préoccupé, lui aussi, par les merveilles de cette connaissance « intuitive » dont l’illustre Bergson expose en ce moment-ci, au milieu d’un applaudissement unanime, le miracle permanent. Tandis que Blaise Yvernaux et son copain Thibaud Gasguin m'arrivent, avec tout leur savoir positif, qu’à être celui-là un bel esprit de brindezingue et celui-ci un raté de laboratoire, les « illuminantes révélations » d’une petite « cattelinette » venue du fond de la Thiérache découvrent la « dématérialisation de la matière » et les premiers principes de cette « aviation radio-active » qui va bientôt, si l’on en choit les bons prophètes « bouleverser le monde de fond en comble ». Les propagateurs de la « philosophie de l’intuition » sont quelquefois exposés au reproche de vouloir proclamer la « faillite de la sicence ». Quelle erreur et quelle injustice ! Ils sont au contraire les véritables défenseurs de la puissance scientifique de l’esprit humain en quête de vérité, puisqu’ils ne veulent rien retrancher du pouvoir de l’intelligence aidée dans son généreux labeur par toutes les vertus intuitives de la sensibilité. Notre système nerveux est une sorte de cinématographe universel, où s’inscrivent des parcelles de réalité qui soigneusement jointoyées comme un jeu de <hi style="typo_Italique" rend="italic">puzzle</hi>, peuvent composer des synthèses merveilleuses... …Le cœur, la raison ! Ces deux ennemis dont Pascal a écrit : « Le cœur a ses raisons que la raison ne connaît pas. » Seulement parfois tout de même ils s’entendent et se fondent. C’est quand l’inconscient et le conscient se baisent sur les lèvres. Et alors naît le génie… </p>
+          <p style="txt_Normal">Jean Richepin nous dit, en terminant, que l’histoire de Geneviève est une « histoire très réelle malgré ses dessous d’étrangeté ». En tout cas, c’est une histoire bien curieuse. </p>
+          <p style="txt_Normal">Gaston Deschamps.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

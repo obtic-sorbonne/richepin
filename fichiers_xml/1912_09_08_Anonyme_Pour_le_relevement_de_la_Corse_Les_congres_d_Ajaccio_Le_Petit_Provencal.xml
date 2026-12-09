@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-09-08</term>
+        <term type="title">Pour le relèvement de la Corse – Les congrès d’Ajaccio</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Petit Provençal</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Pour le relèvement de la Corse – Les congrès d’Ajaccio », <hi style="typo_Italique" rend="italic">Le Petit Provençal</hi>, 8 septembre 1912, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq</p>
+          <p style="txt_Normal">Ajaccio, 7 Septembre.</p>
+          <p style="txt_Normal">La soirée de gala organisée au Théâtre en l’honneur de Jean Richepin a obtenu un succès inouï. Une troupe d’amateurs jouait le <hi style="typo_Italique" rend="italic">Flibustier</hi>, qui valut à l’auteur, une ovation grandiose.</p>
+          <p style="txt_Normal">La dernière séance du Congrès de l’Union générale des Corses est ouverte à 9 heures sous la présidence de MM. Richepin et Poli. M. Pinelli, président de la section d’Ajaccio, émet le vœu que le projet de voie ferrée d’Ajaccio à Calvi, avec embranchement complet, soit mis à l’étude aussitôt que possible. M. Giacomoni prie la Compagnie C.F.D., qui déjà a fait un effort sensible, de tenir ses promesses d’amélioration des services. </p>
+          <p style="txt_Normal">M. Etévenon renouvelle le vœu concernant le tourisme. Tous les vœux émis par le Congrès seront renouvelés au Conseil général.</p>
+          <p style="txt_Normal">M. Richepin a prononcé un vibrant discours, affirmant que tous les vœux justes, émis dans les séances du Congrès, seront bientôt réalisés. Il remercie le peuple corse de sa réception grandiose, qu’il n’oubliera jamais. </p>
+          <p style="txt_Normal">Le banquet clôturant les travaux du Congrès, eut lieu à midi. Deux cents personnes y assistaient. De nombreux toasts ont été portés à la Corse. </p>
+          <p style="txt_Normal">M. Jean Richepin a quitté Ajaccio par le courrier de Marseille, accompagné par les représentants de la colonie corse à Paris. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

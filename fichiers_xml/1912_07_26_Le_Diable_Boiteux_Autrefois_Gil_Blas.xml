@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-07-26</term>
+        <term type="title">Autrefois</term>
+        <term type="author">Le Diable Boiteux</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Le Diable Boiteux, « Autrefois », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 26 juillet 1912, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin, qui reçoit la rosette de la Légion d'honneur, a été fort complimenté, hier, à l'Académie : ses collègues, assez nombreux pour la saison, l'ont entouré et félicité. Il semblait fort content, lui, l'ancien touranien, et il goûtait les délices de ce succès académique.</p>
+          <p style="txt_Normal">C'est ce qui faisait dire à un de ses amis, sans aucune arrière-pensée de blâme, d'ailleurs :</p>
+          <p style="txt_Normal">— C'est étrange comme les hommes changent ! J'ai connu Jean Richepin détracteur enragé de l'illustre Compagnie. L'horreur de l'Académie était chez lui une sorte de hantise. Il s'attachait même à la faire partager à ses enfants. N'avait-il pas imaginé de leur représenter les académiciens comme des espèces de croquemitaines hideux et malfaisants ?</p>
+          <p style="txt_Normal">Quand son petit Jacques faisait le diable :</p>
+          <p style="txt_Normal">— Ah ! Jacques, lui disait-il, prends garde à toi, j'appelle un académicien !</p>
+          <p style="txt_Normal">« Je me souviens de l'avoir vu s'arrêter sur la plage de Deauville devant un paquet d'algues vertes et de varech et taper sur l'épaule de. Jacques :</p>
+          <p style="txt_Normal">— Vois-tu ceci, Jacques ? Sais-tu ce que c'est ? Ce sont des cheveux d'académicien. Il doit y en avoir un près d'ici. Je te recommande donc d'être bien sage. Sinon, je le ferai venir pour qu’il t'emporte.</p>
+          <p style="txt_Normal">Jean Richepin a évolué : le voilà orateur patriotique, membre de l'Institut, officier de la Légion d'honneur, et dans les délais strictement légaux, il sera commandeur !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

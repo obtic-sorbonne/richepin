@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1911-12-06</term>
+        <term type="title">Les romans de la table ronde</term>
+        <term type="author">Romain de Jaive</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Romain de Jaive, « Les romans de la table ronde », <hi style="typo_Italique" rend="italic">Comœdia,</hi> 6 décembre 1911, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Chaque fois que j'entends Jean Richepin, je ne puis m'empêcher de remarquer que nul mieux que lui n'aurait développé le sujet traité et qu'il est vraiment le meilleur de nos conférenciers.</p>
+          <p style="txt_Normal">On pourrait en déduire, sans doute, qu'il n'y a pas de bons sujets de conférence, et qu'il n'y a que de bons conférenciers. Et cette déduction ne peut qu'être fort juste, car j'imagine que si Jean Richepin s'avisait un jour de faire une conférence sur le calcul différentiel ou sur la trigonométrie, il trouverait encore le moyen de nous émouvoir et de nous étonner par son lyrisme </p>
+          <p style="txt_Normal">Cette remarque ne s’adresse pas au sujet de la conférence qu’il faisait hier aux <hi style="typo_Italique" rend="italic">Annales</hi>, sur <hi style="typo_Italique" rend="italic">Les Romans de la Table ronde</hi>, car il pouvait tout à son aise y donner libre cours à la poésie qui anime ses pensées. Je vous laisse même deviner combien les légendes des premiers siècles de la chrétienté situées en la mystérieuse Bretagne ont pu donner l’occasion à Jean Richepin de nous éblouir, et de nous charmer. et je prétends que de tous les enchanteurs dont il a parlé, aucun ne le fut jamais plus que lui, puisqu’il nous a gardés une heure entière dans l’enchantement de sa parole extrêmement colorée, et cela sans artifice aucun, par ses propres moyens, qui sont l’éloquence et la poésie.</p>
+          <p style="txt_Normal">Il nous montra d’abord le roi Artus et ses chevaliers de la Table Ronde, luttant contre le Saxon envahisseur et le vainquant par leur vaillance et leurs vertus. Mais le Saxon asservit tout de même pas la suite le pays de Bretagne, et la légende veut qu’Artus vive encore dans l’île d’Avalon, où le gardent neuf fées, et qu’il reviendra quelque jour venger ses deux Bretagnes.</p>
+          <p style="txt_Normal">Il conta ensuite la poétique légende de Tristan et Yseult, qu’il sut résumer avec une clarté superbe, quelque difficile que soit le tour de force qui consiste à faire tenir en quelques mots une histoire aussi copieuse et aussi compliquée.</p>
+          <p style="txt_Normal">Enfin, il narra ce que l’on sait de l’enchanteur Merlin. C’est le sujet d’un conte en vers qu’il écrira quelque jour – espérons que ce sera bientôt –. Pour lui, Merlin n’a pas été la dupe de Viviane, et voici pourquoi : Merlin savait toutes choses, sauf une. Viviane ne savait rien, sauf une chose. Il se fit que la seule chose que Merlin ignorât se trouva être justement la seule que Viviane connût : qu’une femme, quand elle aime vraiment, peut tout sacrifier à son amour. Viviane apprit de Merlin tous ses secrets, il les lui fit connaître un à un, ne doutant pas qu’elle voulut s’en servir contre lui. Et le jour qu’elle lui demanda son dernier secret, celui qui consiste à enchanter quelqu’un, il le lui donna, sachant que sa puissance tomberait et que viviane alors le quitterait. Tout au contraire, si Viviane l’enchanta, elle l’enferma dans une maison aux murs de diamant et resta auprès de lui. Elle avait atteint son but ; comme elle aimait Merlin, elle voulait le garder pour elle seule. </p>
+          <p style="txt_Normal">Avais-je pas raison de dire que Jean Richepin est le plus enchanteur des enchanteurs ?</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

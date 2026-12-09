@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">03/01/1911</term>
+          <term type="title">Jean Richepin féministe</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Excelsior</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Jean Richepin féministe », <hi style="typo_Italique" rend="italic">Excelsior</hi>, 3 janvier 1911, p. 4.</head>
+          <p style="txt_Normal">L’Illustre académicien nous parle de son « Evangile des Femmes », </p>
+          <p style="txt_Normal">Tout en haut de l'hôtel que hantent les ramiers jouant sur les frontons, Jean Richepin farouche, hirsute, botté de feutre et drapé de velours, travaille…</p>
+          <p style="txt_Normal">Le cabinet est long, voûté comme une nef d'église dans quoi seraient à l'aise des fauteuils Louis XV et des divans arabes... Hugo et Banville, Tolstoï et Bossuet voisinent dans les rayons bourrés de livres.</p>
+          <p style="txt_Normal">Deux chiens se roulent et se mordent sur un coussin de soie.</p>
+          <p style="txt_Normal">— Silence !...</p>
+          <p style="txt_Normal">L'auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> est fatigué. Pourtant, entre deux tournées de conférences — une chaque jour ! — à Pau, à Toulon, à Genève où à Paris, il classe les poèmes de son prochain' recueil : les Glas. _</p>
+          <p style="txt_Normal">Mais surtout, il achève un ouvrage qu'il a entrepris d'écrire voilà dix ans, un livre sur le Féminisme :</p>
+          <p style="txt_Normal">— Mais ne croyez pas que je sois un « féministe » classique, proteste doucement Jean Richepin. Je ne pense pas qu'il y ait égalité entre la femme et l'homme, mais j'essaierai de prouver, je prouverai qu'il y a au moins équivalence :</p>
+          <p style="txt_Normal">» Mon livre, intitulé <hi style="typo_Italique" rend="italic">l'Evangile de la Femme</hi>, ou <hi style="typo_Italique" rend="italic">l’Évangile des Femmes</hi>, je n'ai pas choisi encore, sera d'une formule toute nouvelle : ni essai, ni roman, mais presque un poème en prose de prophétie lyrique, basée sur des observations scientifiques, historiques...</p>
+          <p style="txt_Normal">J'y exalterai toutes les qualités, tous les moyens autres que les nôtres, égaux aux nôtres et propres à la femme, à la femme d'élite, à la femme de génie... telle que je la conçois, telle que je l'espère dans vingt ou trente ans... Et surtout je ne publierai rien de cet ouvrage avant l'édition, en bloc, du volume qui paraîtra au printemps prochain, à la même époque que les Glas.... </p>
+          <p style="txt_Normal">- Que nous attendons depuis des années !... </p>
+          <p style="txt_Normal">- Et qui ne sera pas un livre attristant, quoique écrit sur l'idée de la Mort. Je pense comme les Anciens : « La vision de la Mort est un aiguillon à vivre... » <hi style="typo_Italique" rend="italic">Les Glas</hi> pourraient tout aussi bien s'intituler l'Hymne à la Vie...</p>
+          <p style="txt_Normal">Les chiens se sont endormis sur le coussin de soie, et les ramiers ne battent plus les carreaux de leurs ailes. La nuit enveloppe doucement le profond cabinet de travail. Jean Richepin découvre dans un casier un drame de Vega, qu'il ne connaissait pas, et se met à le lire jusqu'à la nuit complète.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

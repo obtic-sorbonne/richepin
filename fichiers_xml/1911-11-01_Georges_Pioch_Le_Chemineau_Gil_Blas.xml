@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911_16</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">01/11/1911</term>
+          <term type="title">« Le Chemineau</term>
+          <term type="author">Georges Pioch</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Pioch, « « Le Chemineau » à l’Opéra-Comique », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 1 novembre 1911, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La justice, qui ne vient lentement que pour les chefs-d'œuvre, a vite mis le <hi style="typo_Italique" rend="italic">Chemineau</hi> à sa véritable place. L'honneur en demeure à M. Xavier Leroux, qui, comprit que, même dans la plénitude de ses triomphes d'Odéon, cet ouvrage, où la part d'un bon naturel est ostensible et grandiloquente, était déjà sujet de l'Opéra-Comique. Ils sont bien de la Maison du « genre éminemment national », ces paysans enclins au couplet, cette Toinette saturée de romance, le sympathique paralytique François lui-même ; et, surtout, ce Chemineau déclamateur ou bouffon, qui, dans les pires effusions de son idéal anarchique, semble se « tenir à quatre » pour ne pas offrir sa collaboration aux gendarmes. On dirait, tout au plus, d'un gardien de square qui tire une bordée. Propriétaires, dormez !</p>
+          <p style="txt_Normal">Si nous étions davantage de loisir, je m'efforcerais de vous montrer dans l'athlétique Jean Richepin, auteur du Chemineau, les origines du très honorable Jean Richepin filant la quenouille de la conférence historique, littéraire, etc., devant la pudeur rassurée des jeunes filles couvées par Cousine Yvonne Et, mes divagations allant leur train, nous retiendrions ensemble les vers imposants qui font saillie dans le Chemineau : ils sont le propre inépuisable de M. Richepin, dont le vocabulaire est aussi mal réparti qu'abondant et prestigieux..</p>
+          <p style="txt_Normal">Il m'est plus agréable de constater l'allégresse, la bonhomie, la véhémence par lesquelles M. Xavier Leroux a promu le Chemineau à son authentique destinée. Sa musique, qui est d'un maître harmoniste, abonde en sève ; elle est toujours d'un sain agrément ; et, souvent, elle émeut.</p>
+          <p style="txt_Normal">L'Opéra-Comique a fait de cette œuvre une heureuse reprise.</p>
+          <p style="txt_Normal">Elle n’est que justice rendue à M. Xavier Leroux.</p>
+          <p style="txt_Normal">Mlle Mérentié assume le rôle de Toinette, qui est d'interprétation vocale très difficile.</p>
+          <p style="txt_Normal">Soprano dramatique au premier acte, Toinette contient, aux actes suivants, ses mélancolies et son désespoir dans le registre de mezzo-soprano. La voix de Mlle Mérentié, qui est longue, chaude, éclatante et homogène, triomphe de toutes les difficultés. Le chant, chez Mlle Mérentié, est simple, émouvant et juste. Elle a pleinement réalisé la pauvre créature de tendresse et de fécondité où l'Amante et la Mère sont également données et meurtries.</p>
+          <p style="txt_Normal">M. Henry Albers incarne le Chemineau aveu une allégresse, une éloquence et une force étonnantes ; il est le maître absolu de son chant, infiniment souple, comme de son jeu, si persuasivement humain. M. Jean Périer chante admirablement le rôle du paralytique François ; il le réalise, par son art minutieux, à l'instar d'un de ces paysans graves d'aspect, à la peinture delsquels excellèrent les frères Le Nain. M. Salignac avait fait une création supérieure du personnage falot de Toinet ; une erreur de distribution commet, aujourd'hui, à ce rôle M. Dubois, dont le mérite s'est affirmé si grand dans Manon et le Vaisseau Fantôme. Du paysan d'opéra-comique il fait un paysan d'opéra : la parodie s'est aggravée. Mlle Mathieu-Lutz, dont la voix est merveilleusement pure, est parfaite dans le rôle de l'aimée de Toinet. Et M. Vieuille n'est pas moins parfait flans le rôle si volontairement antipathique de Maître Pierre.</p>
+          <p style="txt_Normal">L'orchestre est irréprochable sous la direction de M. Ruhlmann. L'œuvre est irréprochablement mise en scène. Le succès fut grand.</p>
+          <p style="txt_Normal">Georges Pioch.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

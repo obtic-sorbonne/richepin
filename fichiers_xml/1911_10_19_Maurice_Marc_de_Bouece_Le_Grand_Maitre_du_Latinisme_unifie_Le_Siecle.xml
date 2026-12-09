@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1911-10-19</term>
+        <term type="title">Le Grand Maître du Latinisme unifié</term>
+        <term type="author">Maurice-Marc de Boüece</term>
+        <term type="publisher">Le Siècle</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice-Marc de Boüece, « Le Grand Maître du Latinisme unifié », <hi style="typo_Italique" rend="italic">Le Siècle</hi>, 19 octobre 1911, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin est un artiste au grand talent duquel tous les lettrés se plaisaient à rendre hommage ; mais, une fois intronisé à l'Académie française, il a accepté de mener contre la culture moderne la croisade des latinistes unifiés. La pédagogie ne réussit pas à ce poète repenti : Son nom a servi de bouclier aux polémiques les moins académiques et les moins élevées. Il a déclaré la guerre, il en subit les conséquences : témoin des flèches acérées que l'on trouvera ci-dessous et que lui décoche un défenseur exaspéré du génie français. —. R. P. </p>
+          <p style="txt_Normal">Jean Richepin </p>
+          <p style="txt_Normal">II a opté très jeune pour la grande route, la grande route des chemineaux et des gueux, la grande route qui conduit à tout — et s'est embarqué à grand fracas dans la roulotte romanichelle, De ce véhicule désuet, lent mais sûr, il a su descendre au bon moment, comme il tournait le coin du quai. Depuis, le blasphémateur s'est assagi aux travaux sédatifs du dictionnaire. Tout au plus a-t-il pensé devoir encore, dans un suprême regain de vaillance, pousser le cri de guerre de ce « latinisme unifié » qui s'efforce de faire de l'âme avec des mots. Touchante chimère de verbaliste impénitent ; car tenace à l’égale de la Glu la littérature ne se résigna point à lâcher le vieil amant qui l’a tant courtisée. </p>
+          <p style="txt_Normal">Aussi bien, que ne lui suffit-il d'avoir au verbe de beaux temples sonores et vides ? Et pourquoi faut-il que, rugisseur attaché à la ménagerie Brisson, vedette bruyante mais anodine et parfaitement apprivoisée, M. Jean Richepin, de l’Académie française, emploie fructueusement ses dernières années à tirer, à jours fixes et devant des salles combles, de puérils feux d'artifice pour demoiselles. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

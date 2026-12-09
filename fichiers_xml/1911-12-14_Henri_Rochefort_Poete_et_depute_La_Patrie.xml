@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911_22</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">14/12/1911</term>
+          <term type="title">Poète et député</term>
+          <term type="author">Henri Rochefort</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Patrie</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henri Rochefort, « Poète et député », <hi style="typo_Italique" rend="italic">La Patrie</hi>, 14 décembre 1911, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le monde politique et aussi le monde littéraire ont paru très surpris que Jean Richepin songeât à se présenter aux élections prochaines. Il a été, en effet, décidé qu’un homme qui fait de beaux vers est incapable de coopérer à de bonnes lois. Soyez médecin, agriculteur, banquier, banquier surtout ; liquoriste, marchand de draps ou fabricant de semelles en caoutchouc, vous êtes apte à légiférer. Mais si vous avez eu l’imprudence de commettre de beaux drames, comme le Flibustier ou le Chemineau, vous vous trouvez à jamais incapable de siéger au Luxembourg ou au Palais-Bourbon. Être poète, c’est vouloir se faire disqualifier politiquement, et plus vous avez de talent, plus on vous conteste le droit de contribuer à donner des conseils à votre pays.</p>
+          <p style="txt_Normal">M. Couyba seul, qui rimait des chansons plus ou moins sentimentales, a trouvé grâce devant l’aréopage ; sans doute parce qu’il publiait ses romances sous le pseudonyme de Maurice Boukay. Il est convenu que les auteurs dramatiques, en prose ou en vers, n'ont ni idées, ni bon sens, ni rien de ce qu’il fut pour organiser les expéditions du Maroc ou établir les retraites ouvrières, dont un arrêt de la Cour de cassation vient tout récemment de démolir entièrement échafaudage.</p>
+          <p style="txt_Normal">Et ce qu'il est bon de faire remarquer dans l’ostracisme qui frappe toute une classe de la société française, c’est que la plupart de nos politiciens ont commencé par taquiner la muse. On nous sert de temps en temps, dans les journaux, des poésies signées d’anciens ministres et aussi de ministres en exercice. Seulement, commerces fruits de leurs veilles étaient généralement plutôt difficiles à digérer, ils ont abandonné le métier de rieur pour embrasser celui de centre gauche, de radical ou d’unifié, profession qui n’exige ni intelligence, ni littérature, puisqu’il suffit de tenir, aux veilles de scrutins, des réunions électorales où on jure, en se frappant la poitrine, de mourir pour ses convictions, même quand on n’en a aucune.</p>
+          <p style="txt_Normal">La présente d’un lettré comme Richepin au milieu des majoritards, qui prononcent une « belle » escalier et une « grosse » orage, leur rendrait pourtant à eux et à la langue française de signalés services. Mais, par dépit de leur impuissance et de leur nullité, ou tout simplement par inconscience, ils s'obstinent à refuser au littérateur le plus éminent la faculté de concevoir des projets de réformes. Si Homère revenait sur notre globe et se portait à un siège vacant, il serait outrageusement blackboulé. quant à Virgile, les comités lui préféreraient certainement un négociant en guano comprimé.</p>
+          <p style="txt_Normal">L’auteur de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, de la <hi style="typo_Italique" rend="italic">Mer</hi> et de tant d’autres poèmes délicieux mériterait la gratitude de tous ceux qui lisent et qui écrivent, s’il arrivait à triompher de cet état de l’esprit public qui veut que nos lois soient faites par des imbéciles.</p>
+          <p style="txt_Normal">HENRI ROCHEFORT</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

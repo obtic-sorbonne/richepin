@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-07-25</term>
+        <term type="title">Quelques nouveaux décorés</term>
+        <term type="author">Dangeau</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Dangeau, « Quelques nouveaux décorés », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 25 juillet 1912, p. 2.</head>
+          <p style="txt_Normal">JEAN RICHEPIN</p>
+          <p style="txt_Normal">M. Jean Richepin a une poitrine qui appelle, en quelque sorte, les décorations. Qui donc, entre les auditeurs et surtout entre les auditrices du prestigieux conférencier, n'a admiré la belle prestance de l'auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, du touranien de jadis, devenu académicien, mais qui n'a rien abdiqué de sa superbe ?</p>
+          <p style="txt_Normal">Si le poète aussi bien que l'auteur dramatique, si le romancier autant que le conférencier n'étaient également dignes, en M. Jean Richepin, de tous les honneurs, on pourrait supposer que la dignité nouvelle dont le voilà revêtu va aussi à l'ardent défenseur des « humanités », à l'apôtre infatigable qui a répandu de toutes parts la bonne parole en faveur de la culture classique.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

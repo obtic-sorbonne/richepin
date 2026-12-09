@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1911-11-13</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">J. Ernest-Charles</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">J. Ernest-Charles, « Jean Richepin », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 13 novembre 1911, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Et l'on prétend que les Français n'aiment pas les voyages !</p>
+          <p style="txt_Normal">Depuis quelques années, ils courent les terres et les mers, non pas même pour visiter les beaux pays, mais pour y porter la bonne parole, nos écrivains surtout ne sont plus casaniers. Ils entrent en relation avec l'univers pour pérorer. L'Afrique du Nord attend Jean Richepin.</p>
+          <p style="txt_Normal">Le plus curieux de cette petite histoire, c'est qu'on puisse encore trouver des auditeurs, tant on rencontre de conférenciers ! Tant on rencontre de conférencières aussi ! Les femmes, en effet, parlent beaucoup, et cela ne saurait étonner personne. Mais elles ont pris, de nos jours, l'habitude de parler en public, renonçant à cette discrétion, bien vaine, dont se paraient leurs aïeules. Reste-t-il donc quelqu'un pour savoir écouter ? Savoir écouter est aussi difficile que savoir parler.</p>
+          <p style="txt_Normal">Proclamons vite que tous les conférenciers et même, toutes les conférencières, ne savent pas parler. Il m'a été donné comme aux plus privilégiés de nos contemporains d'être témoin de délicieux et lamentables spectacles. Je ne voudrais faire à Mme Jane Dieulafoy nulle peine, même légère ; mais j'ai assisté jadis à une conférence — la langue française est bien pauvre — qu'elle prononça, si j'ose dire, à l'Odéon sur les Enfants d'Edouard, et qui était une bouffonnerie immense, prodigieuse, formidable, navrante, et d'ailleurs respectable infiniment comme toutes les choses très tristes.</p>
+          <p style="txt_Normal">Cette petite personne habillée en croquemort, cachant derrière une petite table, ses petites jambes, et enfouie plus qu'à demi, dans un fauteuil trop vaste pour elle, ayant l’air de disparaître presque entièrement sous la table, lisant d'une voix grêle et pointue une sorte de composition française où il était question du duc de Glocester et d'un certain nombre de gens morts depuis longtemps, ne faisant parvenir jusqu'à l'auditoire que quelques mots incertains, Je public se distrayant de cette lecture puérile par des causeries amicales en petits groupes et souriant modérément, gentiment, indulgemment, et toute cette aventure cocasse se terminant comme un malaise, c'est là un des souvenirs les, plus impressionnants de mon existence.</p>
+          <p style="txt_Normal">Encore Mme Jane Dieulafoy n'ajoutait-elle pas, et pour cause, à l'attrait de sa conférence, la pénible exhibition des chapeaux empanachés ou des robes de la mode prochaine. On jugeait cependant que si cette estimable exploratrice avait eu raison d'aller à Suez ou à Persepolis, elle avait eu tort d'en revenir, les Enfants d'Edouard du moins n'avaient rien gagné à son retour, un nouveau malheur s'ajoutait à leurs infortunes, c'était, en vérité, un malheur de trop.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Hélas ! combien de conférenciers et de conférencières massacrent, non seulement les <hi style="typo_Italique" rend="italic">Enfants d'Edouard</hi>, mais la conférence même. La France est un pays charmant. Il n'est pas de mal qui n'ait immédiatement son remède. L'incapacité vaniteuse des conférenciers et des conférencières a vite fait d'écarter la foule des sottes conférences. La mauvaise conférence est sur le point de mourir en France. Jean Richepin suffirait à faire vivre la bonne.</p>
+          <p style="txt_Normal">Jean Richepin est le grand conférencier de notre âge fécond en paroles. Il parle sur tout. Il parle partout, il parle tout le temps. Les gracieuses amies de Mme Adolphe Brisson l'applaudissent encore, que déjà Richepin est parti pour Lille, ou Lyon, ou Rouen, ou Bordeaux, ou Marseille, ou Toulouse. Il ne connaît plus de frontières. Il franchit les espaces afin de parler plus loin. Les Amériques l'acclameront après-demain. Demain, il va pacifier, par ses discours ailés l'Algérie, la Tunisie, le Maroc, le Cameroun allemand et le Congo belge. Il proclame, avec une conviction exquise et une fierté d'autant plus délectable qu'elle est plus modeste : « Cette année, j'ai fait six mille trois cent soixante-sept conférences », mais Jean Richepin n'est pas plus orgueilleux qu'il ne convient. II n'a pas épuisé sa vaillance et l'an prochain, il parlera davantage encore.</p>
+          <p style="txt_Normal">Laissez geindre les méchants. Ils affirment que Jean Richepin est le commis voyageur de la conférence. Il en est l'apôtre. Il n'est point du tout le Gaudissart du lieu commun, il est le Chrysostome de l'idée générale. Cet orateur a tout ce qu'il faut pour plaire.</p>
+          <p style="txt_Normal">D'abord, il est un très bel homme de conférencier. « On n'a pas besoin d'être beau, quand on est intelligent », dit un personnage immortel de Georges Feydeau. Mais la beauté est un superflu qui s'ajoute agréablement au nécessaire. Cependant, je n'ai pas dit que l'intelligence fût nécessaire. Une certaine spontanéité de l'esprit remplace aisément un certain élan. Jean Richepin a cet élan, et il n'est pas dépourvu de cette spontanéité. Il retient, ravies les auditrices que son physique avantageux enchante justement.</p>
+          <p style="txt_Normal">Et il est sincère en son éloquence lyrique.</p>
+          <p style="txt_Normal">N'en doutez pas, il emploie des procédés oratoires et il a pris l'habitude de chanter aux bons moments quelques couplets d'un effet sûr. Mais ces procédés sont sommaires et presque ingénus. Ils sont légitimes, et jamais ils ne trompent. Au reste, le loyal Richepin est, même en ces instants, emporté par sa sincérité généreuse. Il revit, il recrée ses développements usuels, et il les modifie, et il les assujettit, et il les adapte. Il semble les improviser une fois encore.</p>
+          <p style="txt_Normal">Jean Richepin parle avec une infatigable facilité. N'en concevez point d'effroi. La facilité est la qualité indispensable de l'orateur. C'est une qualité malchanceuse ; on la méconnaît.</p>
+          <p style="txt_Normal">Qui donc entreprendra l'éloge, la réhabilitation de la facilité de parole ? Elle est l'unique garantie du talent oratoire. Méditez ce principe strict, ce précepte fondamental : « Il faut savoir parler pour ne rien dire si l'on veut être capable de parler pour dire quelque chose ».</p>
+          <p style="txt_Normal">Jean Richepin est doué d'une facilité de parole tellement vertigineuse, que les observateurs les plus exercés ne parviennent pas toujours à discerner immédiatement s'il dit quelque chose, ou s'il ne dit rien. En tous cas, il le dit avec une prestigieuse exubérance. Que cette véhémence ne vous soit pas suspecte ; ne vous inquiétez- pas de cette fougue !</p>
+          <p style="txt_Normal">Non, Richepin n'est pas un rhétoricien bavard et fastidieux ; il reste toujours un orateur, ou, si vous préférez, un poète de l'éloquence. En effet, sa sincérité initiale persiste, qui vivifie tout ; Richepin croit à ce qu'il dit : même s'il ne dit rien ou s'il ne dit pas grand'chose. Il n'est pas un comédien. Je vous prie de croire qu'il est un artiste.</p>
+          <p style="txt_Normal">Un brave artiste, souple et riche, vigoureux et, d'aventure, assez fin et qui ne fait pas un sort à chaque mot parce qu'il n'a pas le temps, mais en fait un et des plus heureux, à toutes les phrases qui ont du nombre et presque du rythme ; mieux aux groupes de phrases qui se succèdent en se précipitant et en se pressant, mais ne s'encombrent pas et, au contraire se déroulent en bon ordre de bataille — de bataille encore et déjà de victoire. Ah ! il arrive que Richepin, toujours maître de lui cependant, n'ait plus le pouvoir de s'arrêter. Il développerait parfois à perdre haleine, si un valeureux conférencier comme lui pouvait perdre haleine, mais il développe, il développe, il développe. Richepin parlera-t-il une heure ? parlera-t-il deux heures ? On ne sait. Mais on ne tient pas à savoir. On le suivra jusqu'au bout. Sa prolixité même est entraînante magnifiquement. Jean Richepin se rappelle l'anecdote contée par Plutarque. On louait devant Agésilas un orateur sur son talent à amplifier les petites choses. Agésilas demanda : « Estimeriez-vous un cordonnier qui ferait de grands souliers pour de petits pieds ? » Les souliers que fait Jean Richepin sont quelquefois un peu grands, mais ils sont irrésistibles.</p>
+          <p style="txt_Normal">Triomphes favorables d'un orateur dont la voix cordiale est encourageante comme les idées !</p>
+          <p style="txt_Normal">N'essayez pas d'imiter Richepin. Vous n'avez pas sa prestance et la bonhomie de son jeune regard essentielles à son action oratoire. Mais il connait les règles. Il est un maître.</p>
+          <p style="txt_Normal">Il sait dire ; son geste à sa diction s'accorde.</p>
+          <p style="txt_Normal">Il est un excellent animateur de phrases. Et son abondance même est limpide. Ses causeries, pour tumultueuses qu'elles puissent être, sont méthodiques et claires ; pour creuses qu'elles puissent paraître, elles ne sont pas vides. Jean Richepin, poète au repos, se vouant au lyrisme quotidien de la conférence, s'est retrouvé le normalien, vivant et frémissant, qu'il fut naguère et toujours. Sa culture universitaire le contient, et son érudition exalte et fortifie sa verve. Son goût classique discipline son indépendance.</p>
+          <p style="txt_Normal">Jean Richepin est décidément aussi aimable qu'admirable en son apostolat au jour le jour.</p>
+          <p style="txt_Normal">Réjouissons-nous dans nos cœurs, puisque les modulations caressantes ou grondantes de sa voix musicale se répandent concurremment à Paris, dans les départements, les colonies, les nations étrangères et les pays barbares, et que grâce à elles se propage le culte des belles lettres, — aussi bonnes que belles. Jean Richepin est un bienfaiteur de l'humanité d'aujourd'hui, trop fatiguée pour apprendre et pour penser par elle-même.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

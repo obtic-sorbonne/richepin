@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-10-21</term>
+        <term type="title">Biographies de poètes – Les débuts de Jean Richepin</term>
+        <term type="author">Gabriel Clouzet</term>
+        <term type="publisher">Le Siècle</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Gabriel Clouzet, « Biographies de poètes – Les débuts de Jean Richepin », <hi style="typo_Italique" rend="italic">Le Siècle</hi>, 21 octobre 1912, p. 3. </head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Fils d'un médecin militaire, il naquit en 1849, à Médéa et ne s'arrêta pas pour si peu à sa première étape. Heureux d'être au monde avec une bonne constitution qui lui permettra d'aller loin, d'Algérie il passe en France, toujours dans la poussière des routes, le soleil, le piétinement et les fanfares des troupes en marche. On voit le Midi, la vallée du Rhône. Les yeux du petit s'ouvrent à la splendeur des paysages de la Provence aride et flamboyante, des vallées fécondes du Dauphiné. Et ses oreilles s'ouvrent aussi aux bruits des forêts, des ruisseaux et des cascades ; il retient, comme des musiques différentes, les accents, les idiomes, les chansons des provinces traversées qui demeureront en lui comme le souvenir sonore d'une région et que le poète retrouvera plus tard. Puis, le régiment tient garnison à Lyon et le jeune Richepin fait ses premières études dans une petite pension de la place des Pénitents de la Croix, tandis que son père est médecin à l'hôpital des Collinettes, à mi-coteau de la Croix-Rousse. On vit le camp de Salhonay, les rives de la Saône, et l’on repartit vers le nord. Ses études furent quelque peu décousues, mais le futur poête n'avait pas besoin de maître. </p>
+          <p style="txt_Normal">On était en 1870. Sans ressources, qu'allait-il faire ? Ce que tout le monde fit à cette époque. Il se battit, non pas dans l'armée régulière, mais dans un corps franc de l'armée de l'Est. De ces années de misère et d'héroïsme il devait emporter des sensations inoubliables qu'on retrouvera plus tard dans <hi style="typo_Italique" rend="italic">Césarine</hi>, un de ses meilleurs romans. Il revint à Paris voir une révolution, Paris mitraillé par les canons prussiens et tout fumant des incendies de la Commune. Il se promena dans l'émeute, respira l'âcre odeur de poudre, de sang et de pétrole, et s'enfiévra aux proclamations de Jules Vallès, dont il aimait le style explosible, nerveux, concis, tout, en images violentes et brèves connue des coups de feu dans la nuit. Mais Richepin n'admirait que l'écrivain. Les élans démagogiques ne l'attiraient pas. Il se garde à son art et, pour le moment, une seule chose l'intéresse : écrire, mais écrire à sa guise. Il bataille pour toutes sortes d'idées dans les journaux. Il s'y fait remarquer par sa verve, son observation colorée et spirituelle, sa fougue mordante, l'équilibre et la robustesse de son style. Mais il est toujours et avant tout poète, un poête superbe, inspiré, révolté, ivre de liberté, toujours en quête de nature. Dès qu'il a gagné un peu d'or, il s'enfuit vers la mer, passe la mer, séjourne à Londres, se mêlant aux pires milieux et aux foules cosmopolites pour en recevoir une impression de vie universelle. A ce moment, Jean Richepin n'était d'aucune école : Très incertain sur sa propre destinée, il ne répondait guère aux avances de Vallès qui, ayant reconnu en lui un irrégulier de sa race, l'appelait à Bruxelles pour préparer quelque chose d'intéressant. La politique effraya toujours le poète. Cependant, ce fut l'auteur de <hi style="typo_Italique" rend="italic">L'Insurgé</hi> qui lui inspira son premier livre : <hi style="typo_Italique" rend="italic">Les Etapes d'un réfractaire</hi> (1872), où l'admiration de Richepin pour le grand agitateur est manifeste. Lui aussi sera un insurgé, nous verrons plus loin de quelle manière. Il ne maudira pas l'instruction qu'il a reçue. Il saura s'en servir et ne méprisera ni le latin ni la belle rhétorique. Déjà il a imposé aux groupes intellectuels sa forte personnalité. Il est le chef des Vivants qui marchent, autour de son char : Ponchon, Bouchor, Mérat, Valade, Bourget, Goudeau et combien d'autres, transfuges du Parnasse comme Vicaire et Rollinat. Cependant, le poète souffrait, sans le dire comme il sied à un chef. Depuis trois ans il portait <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> sous son pourpoint, sans trouver un éditeur. Le désespoir faillit le gagner. Il y avait là des poèmes superbes où palpitait toute une jeunesse sang généreux ; il y avait là des plaint tes et des caresses pour tout le monde des gueux, gueux de lettres, gueux de la mer, gueux des champs. Le poète songeait déjà que son avenir n'était pas à Paris, qu'il ferait mieux d'aller chercher aventure et fortune aux pays neufs de l'Amérique du Sud. Mais un éditeur hardi se décida à publier le livre, et Jean Richepin connut enfin la gloire en se voyant octroyer immédiatement un mois de prison, pour quelques vers d'un poème jugée licencieux, et qui, dans les éditions suivantes, furent remplacés par ceux-ci : </p>
+          <quote rend="quotation" style="txt_Citation">Ici deux gueux s'aimaient jusqu'à la pâmoison</quote>
+          <quote rend="quotation" style="txt_Citation">Et cela m'a valu trente jours de prison. </quote>
+          <p style="txt_Normal">Ce fut une clameur indignée aux Hydropathes où trônait Jean Richepin. On riposta au jugement en clamant à la sortie le vers de la ballade : </p>
+          <quote rend="quotation" style="txt_Citation">Le poète est le roi des gueux. </quote>
+          <p style="txt_Normal">On conspua l'ordre moral sur le boulevard. Mais un mois est bien vite passé, et ce fut au retour du prisonnier un redoublement d'enthousiasme. Elle était toujours là, prête à le défendre, la garde fidèle, Ponchon, Bouchor, Maurice Montaigu, Ebstein, Forlier qui finit écrasé sous un omnibus Stéphen Pichon qui devint ministre, te bon Georges Lefèvre, Groskist qui ressemblait à Napoléon I<hi style="typo_Exposant" rend="sup">er</hi> et dont le seul titre de gloire était d'être l'ami de Courbet... toute une bohème auprès de laquelle celle de Pétrus Borel et de Gérard de Nerval est sans relief... et encore cette figure bizarre de Lebiez, cet étudiant, en médecine vêtu d'un pardessus râpé qui lui donnait l'allure de Raskolnikoff, de <hi style="typo_Italique" rend="italic">Crime et Châtiment</hi>. C'est lui qui, avec Barré découpa la laitière de la rue d’Hauteville, méthodiquement, suivant les principes de l'Ecole. Quatre jours après le crime, non encore découvert, il faisait une conférence sur le darwinisme, à la salle d'Arras. Tous les hydropathes étaient là... Quels temps ! Mais pourquoi s'attendrir Jean Richepin n'avait-il pas comprit toutes ces misères intellectuelles et morales, ces déviations de l’être faible dans le crime et dans la révolte. On passe à travers la bohème comme à travers le feu qui vous calcine ou vous purifie. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

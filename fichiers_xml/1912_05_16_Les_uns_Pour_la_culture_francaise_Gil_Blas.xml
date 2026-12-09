@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-05-16</term>
+        <term type="title">Pour la culture française</term>
+        <term type="author">Les uns</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Les uns, « Pour la culture française », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 16 mai 1912, p. 3-4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le comité de direction de la « Ligue pour la Culture française » s'est réuni, hier, sous la présidence de M. Jean Richepin, de l'Académie française.</p>
+          <p style="txt_Normal">Après avoir procédé au renouvellement de son bureau, il a entendu le rapport du secrétaire sur la situation de la ligue.</p>
+          <p style="txt_Normal">« Notre action, dit-il, a eu déjà des résultats appréciables. La commission de l'enseignement, à la Chambre, est chargée d'étudier une révision des programmes établis en 1902. D'importantes modifications ont été réclamées par le conseil supérieur de l'Instruction publique. D'autre part, l'opinion des pères de famille encourage notre mouvement. Les statistiques {4} officielles témoignent d'une faveur croissante à l'endroit des études latines. »</p>
+          <p style="txt_Normal">Aussi le comité de direction a-t-il décide de continuer plus que jamais la propagande pour les humanités et de répandre les travaux et les idées de la ligue, afin d'obtenir une révision complète des programmes secondaires. Il a décidé la publication d'un nouveau bulletin et de deux brochures inédites : Les Humanités et les Médecins, par M. le professeur Grasset, de la Faculté de Médecine de Montpellier ; la Grèce et nous, par M. André Beaunier.</p>
+          <p style="txt_Normal">Ces travaux seront prochainement adressés aux membres de la ligue.</p>
+          <p style="txt_Normal">Les cotisations pour 1912 doivent être envoyées aux secrétaires, 8, rue Drouot, Paris.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

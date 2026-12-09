@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-07-28</term>
+        <term type="title">Gens et choses de Lettres</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Temps</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Gens et choses de Lettres », <hi style="typo_Italique" rend="italic">Le Temps</hi>, 28 juillet 1912, p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin — promu hier officier de la Légion d’honneur, et qui rattrape le temps perdu dans les grades et les dignités — a doté jadis la langue française d’un bien joli mot. C’était en 1877. Son éditeur, Maurice Dreyfous, lui proposa de collaborer à la <hi style="typo_Italique" rend="italic">Revue des Deux Mondes</hi> et porta à Buloz le manuscrit d’une jolie nouvelle, <hi style="typo_Italique" rend="italic">Sœur Doctrouvé</hi>, que le jeune écrivain venait d’achever. Buloz accepta, sous la réserve habituelle : le premier conte d’un débutant n’était jamais rétribué... Jean Richepin était pauvre et fier. Il refusa : « Pas d’argent, pas de nouvelle ! » Et il voulut, sans discuter, reprendre son manuscrit. Buloz trouva que le geste était d’un garçon résolu, s’amusa de la riposte et paya la nouvelle. Or, il y avait, dans cet article, un mot nouveau et bien sonnant qui frappa Littré. Le célèbre lexicographe le recueillit ; et l’année suivante, donnant un supplément à son dictionnaire, il inscrivit : « Chantonnement, sm. Action de chantonner... Qui engourdissaient ses derniers souvenirs comme un chantonnement de vieille nourrice. (J. Richepin. <hi style="typo_Italique" rend="italic">Revue des Deux Mondes</hi>, 15 mars 1877.) » M. Jean Richepin était ainsi désigné — il avait vingt-six ans — pour collaborer au Dictionnaire de l’Académie, et lui fournir des mots de sa façon.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

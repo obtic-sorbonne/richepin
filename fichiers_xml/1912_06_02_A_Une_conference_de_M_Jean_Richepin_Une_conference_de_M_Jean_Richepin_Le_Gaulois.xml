@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-06-02</term>
+        <term type="title">Une conférence de M. Jean Richepin</term>
+        <term type="author">A. « Une conférence de M. Jean Richepin »</term>
+        <term type="publisher">Le Gaulois</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">A. « Une conférence de M. Jean Richepin », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 2 juin 1912, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">L'œuvre du « Théâtre à la Caserne » offrait, hier soir, à la garnison de Paris, sa 150<hi style="typo_Exposant" rend="sup">e</hi> représentation, dans la grande salle du Trocadéro, avec le concours de M. Jean Richepin, de l'Académie française, qui donnait une conférence sur « la Grande Armée ». L'assistance était en grande partie composée de délégations de tous les régiments de la garnison de Paris. Citons dans les loges :</p>
+          <p style="txt_Normal">Princesse de la Moskowa, duchesse d'Albuféra, Princesse Marguerite Murât, baronne de Bourgoing, vicomtesse de Savigny, Mme Edouard Dollfus, duc de Feltre, colonel et vicomtesse Fleury. M. et Mme G. Le Provost de Launay, marquis et marquise de Dion, M. et Mme Thouvenel, M. de Vallée, M. Querenet, M. Gabriel du Tillet, comte de Goyon, etc.</p>
+          <p style="txt_Normal">Les musiques des 103° et 24° d'infanterie jouèrent divers morceaux et notamment la <hi style="typo_Italique" rend="italic">Marche des Bonnets à poil</hi>, qui obtinrent le plus vif succès et soulevèrent de frénétiques applaudissements. </p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Dans un charmant avant-propos, Mme Andrée Forine de Mayerhoffen annonça que M. Jean Richepin ferait revivre aux yeux de l'assistance « les héros qui ont honoré de leur vie, de leur courage et de leur mort la grande épopée napoléonienne ».</p>
+          <p style="txt_Normal">Toute une série de projections des dessins de Raffet montrèrent des types de la Grande Armée, des vues de batailles, l'Empereur à Wagram, à Rivoli, au mont Saint-Bernard. L'apparition de chaque tableau était saluée) par des applaudissements.</p>
+          <p style="txt_Normal">Enfin vint l'éminent maître Jean Richepin, qui, avec un enthousiasme vrai, sincère, communicatif, annonça qu'il parlerait « des héros de la Grande Armée et de leur dieu » Il rappelle que c'est il y a cent ans, en 1812, « la véritable année terrible où, pour la première fois, l'infortune, le désastre commença à décimer la Grande Armée ». D'après le conférencier, Napoléon est dans l'histoire le seul héros qui ait deux effigies et deux légendes, « le meneur d'hommes et, d'autre part, le génie qui faisant la guerre allait répandre dans l'humanité « l'évangile de justice ».</p>
+          <p style="txt_Normal">Il rappelle avec émotion qu'il appartient à la dernière génération qui ait pu connaître et approcher des hommes ayant connu l'Empereur.</p>
+          <p style="txt_Normal">C'est alors une série d'anecdotes des plus attrayantes le brillant poète a des trouvailles d'expression des plus curieuses. Racontant l'histoire d'un vieux brave qu'il connut au Gros-Caillou, dont la poitrine était couverte de cicatrices, bleues, blanches, rouges, de toutes les couleurs, c'était, dit-il, un feu d'artifice de couleurs et de cicatrices Avec quelle bonhomie aussi M. Jean Richepin raconte ne le dites pas », ajoute-t-il qu'il fut enfant de troupe. Il a aussi une jolie allusion à la Marche des Bonnets à poil, au son de laquelle la garde entra dans l'armée ennemie à Austerlitz.</p>
+          <p style="txt_Normal">« Oui, dit-il, le Français est ainsi fait s'il va à la mort, il veut une fleur à la boutonnière, un sourire aux lèvres et danser un rigodon. »</p>
+          <p style="txt_Normal">Pour l'éminent conférencier, « le bûcher de Sainte-Hélène consacre la grandeur de Napoléon, comme le bûcher de Rouen fait Jeanne d'Arc vraiment grande, comme les cadavres de Waterloo consacrent la grandeur de la Grande Armée ».</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Le succès de M. Richepin fut considérable il se retira sous une série interminable d'applaudissements.</p>
+          <p style="txt_Normal">On entendit encore de la musique militaire, une pièce en trois actes de M. Jean Richepin, <hi style="typo_Italique" rend="italic">Le Flibustier</hi>, par des artistes de la Comédie-Française. Enfin la sortie s'est faite pendant que les musiques jouaient Sambre-et-Meuse au milieu du plus vif enthousiasme. </p>
+          <p style="txt_Normal">A.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

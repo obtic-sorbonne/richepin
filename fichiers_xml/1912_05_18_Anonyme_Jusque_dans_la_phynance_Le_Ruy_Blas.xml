@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-05-18</term>
+        <term type="title">Jusque dans la phynance</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Ruy Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Jusque dans la phynance », <hi style="typo_Italique" rend="italic">Le Ruy Blas</hi>, 18 mai 1912, p. 14.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Poète, homme libre aussi, fier, indépendant, Jean Richepin le fut jadis ; son souvenir a droit aux hommages pour la beauté de certains <hi style="typo_Italique" rend="italic">Blasphèmes</hi> et l’allure généreusement éloquente de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>.</p>
+          <p style="txt_Normal">Et puis vint l’habit vert. Des quarante, il en est. Après, bien entendu, avoir quémandé les suffrages de quelque trente-sept mortels immortels, il siégea près de M. Mézières et de M. Thureau-Dangin, collègues d’Hanotaux (Gabriel), l’homme qui fait coffrer les femmes comme il le mérite.</p>
+          <p style="txt_Normal">Jean Richepin voyagea. Le mot de Tailhade dut être créé pour définir sa fonction neuve : il commis-voyagea, portant dans les provinces une parole sacrée et même consacrée.</p>
+          <p style="txt_Normal">Puis, les honneurs municipaux lui furent dispensés, il devint, l’autre dimanche, édite de Montchauvet. Ayant escaladé ces montagnes de gloire, il devait aspirer à d’autres cimes encore : le voici devenu financier, ayant accepté la présidence de la « Société Electrique de Septeuil-Dammartin-en-Serve et extensions ».</p>
+          <p style="txt_Normal">Saluons bas cet omnicompétent dont les titres tiendraient malaisément sur le recto et le verso d’une carte de visite du plus grand format, mais souhaitons que dans la mémoire de générations futures le nom du financier et du conseiller municipal ne fasse pas oublier celui du poète honoraire.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912_13</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1912-07-01</term>
+          <term type="title">Inauguration du monument de Camoëns</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Mercure de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Inauguration du monument de Camoëns », <hi style="typo_Italique" rend="italic">Mercure de France</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> juillet 1912, p. 221-222.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Sur l’initiative de M. Xavier de Carvalho, fondateur et secrétaire général de la Société des études portugaises de Paris, a été inauguré le 13 juin, dans un coin tout fleuri de Passy, non loin du Trocadéro, un buste en bronze de Camoëns, le grand poète portugais qui chanta en des pages immortelles les conquêtes héroïques de ses compatriotes aux Indes. </p>
+          <p style="txt_Normal">Les invités avaient pris place dans une tribune sobrement décorée de drapeaux français et portugais. On y voyait des poètes, des écrivains, des artistes, des diplomates, des membres des colonies portugaise et brésilienne. Les regards se portaient avec une curiosité sympathique sur une charmante Javanaise de dix-sept ans, vêtue de la robe sarong et de la veste badiou : M<hi style="typo_Exposant" rend="sup">lle</hi> Wilma Knaap, que M. René Ghil avait choisie pour réciter son poème <hi style="typo_Italique" rend="italic">A Camoëns.</hi>
+						</p>
+          <p style="txt_Normal">Présidée par M. Jean Richepin, de l’Académie française, la cérémonie se déroula selon le rite habituel de ces manifestations littéraires. Des discours furent prononcés par M. Jean Richepin, qui parla en poète du chantre des <hi style="typo_Italique" rend="italic">Lusiades</hi>, faisant ressortir que le grand poète portugais avait droit de cité à Paris, tant par son génie, par la noblesse de sa vie, que parce {222} qu’il est le poète national d’un pays, qui fut, à une époque de son histoire, le champion de la civilisation latine. Puis il y eut les discours des représentants et délégués de la Société des gens de lettres, de la Société des poètes, de l’Académie brésilienne, de la Société des études portugaises, de l’Académie de Lisbonne, des Universités françaises et de la Société Victor Hugo. M<hi style="typo_Exposant" rend="sup">lle</hi> Wilma Knaap, dont le nom originel Si Sarin’ten' signifie : Porteuse de bijoux, obtint un succès des plus vifs en déclamant d’une voix chantante et avec les gestes retrouvés des danseuses de Java, les vers de M. René Ghil. Ces vers disent : </p>
+          <quote rend="quotation" style="txt_Citation">Camoëns ! ô toi des hommes et du destin, </quote>
+          <quote rend="quotation" style="txt_Citation">Persécuté ! </quote>
+          <quote rend="quotation" style="txt_Citation">Entends-tu, sous Singapour, parmi </quote>
+          <quote rend="quotation" style="txt_Citation">Le sud et les poissons volants, les pleurs qui heurtent </quote>
+          <quote rend="quotation" style="txt_Citation">Le cœur, de mes « gamlong » au sanglot tant gémi, </quote>
+          <quote rend="quotation" style="txt_Citation">Entendis-tu se plaindre et mon île et ma race, </quote>
+          <quote rend="quotation" style="txt_Citation">Moi qui suis née à Java ! </quote>
+          <quote rend="quotation" style="txt_Citation">Où l’on aime qui aime ainsi que le sang va !</quote>
+          <p style="txt_Normal">Après M<hi style="typo_Exposant" rend="sup">lle</hi> Knaap, des artistes de l’Odéon et de la Comédie-Française recueillirent des applaudissements enthousiastes. Le soir, un banquet, présidé par M. Joao Chagas, ministre du Portugal à Paris, réunit à l’Hôtel Continental les invités officiels et plus de cent cinquante convives. Après les dis cours de MM. Joao Chagas, Ferez Caballero, ambassadeur d’Espagne à Paris, Gay, syndic, au nom du Conseil municipal de Paris, Xavier de Carvalho, René Ghil, Martin Nadaud et Jules Bois, une partie artistique termina la soirée.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

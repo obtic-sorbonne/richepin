@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1911-08-01</term>
+          <term type="title">M. Combes et les humanités</term>
+          <term type="author">Un Béotien</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Courrier de la Rochelle</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Un Béotien, « M. Combes et les humanités » <hi style="typo_Italique" rend="italic">Le Courrier de la Rochelle</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> août 1911, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La banalité de la traditionnelle cérémonie de la distribution des prix a été relevée cette année-ci par la personnalité peu banale de M. Combes, qui la présida. Quelque flatteur pour nous que fût l’honneur que M. Combes voulut bien faire à notre bonne ville, les Rochelais auraient tort de se dissimuler que ce choix était surtout destiné à écarter certaine personnalité qui, si remuante soit-elle, n’a pas encore été « adoptée » par les grands hommes de Saintonge qui sont les maîtres de nos destinées politiques. Le choix de M. Combes n’est pas étranger non plus, sans aucun doute, au plan général de la prochaine campagne sénatoriale, qui prouvera une fois de plus la supériorité de la discipline républicaine en Saintonge sur l’anarchique désarroi de la politique tunisienne. Tant pis pour les Rochelais qui exilent leurs grands hommes pour se jeter dans les bras des aventuriers.</p>
+          <p style="txt_Normal">— Soit dit en passant. Une seconde circonstance qui ne manqua pas de donner un certain piquant à cette cérémonie, ce fut la voûte pédagogique — oh ! tout à fait courtoise, avec des armes émoussées par le miel des précautions oratoires — entre le ci-devant grand-maître de l’Université et le professeur chargé du discours d’usage.</p>
+          <p style="txt_Normal">Professeur de Première, humaniste érudit autant que distingué, M. Ville— beau aurait manqué à toutes les traditions en ne faisant pas l’éloge des humanités classiques. Il l’a donc fait avec une chaleur de conviction, avec un activisme du langage et une précision dans la pensée qui sont, en effet, le plus bel éloge de la « culture française » qu’il défend avec un si bel enthousiasme.</p>
+          <p style="txt_Normal">Le piquant de la situation, c’était de tomber sur un ancien grand-maître de l’Université qui revendique justement comme un de ses plus beaux titres de gloire d’avoir été un des plus ardents propagateurs de la culture moderne. L’ambiance de l’actualité conspirait elle-même à donner à cette voûte oratoire ce ragoût spécial qui fait courir dans les vieilles barbes universitaires le sourire roublard des vieilles chattes qui boivent du lait défendu.</p>
+          <p style="txt_Normal">On sait, en effet, que les partisans de ce qu’ils appellent la « culture française » — c’est-à-dire la leur ! — les nationalistes de la pédagogie, puisqu’il faut les appeler par leur nom, ont fondé une ligue qui se propose de restaurer l’antique splendeur du latin, sans lequel, à les entendre, il n’est pas de « culture française » possible. Et il est assez significatif que ce soit précisément Jean Richepin qu’on ait mis à la tête de cette croisade rétrograde, qui a réussi à mettre en branle toutes les vieilles mâchoires de l’Académie française, qui, comme par hasard, et depuis sa fondation, s’est toujours trouvée être la tour d’ivoire des Invalides de toutes les réactions. Jean Richepin donc, ce romantique attardé dans notre siècle, ce normalien qui a quelque peu encanaillé la Muse en la promenant à travers la cour des Miracles, et dont le principal titre de gloire littéraire sera d’avoir pimenté le sel attique du poivre de l’argot, Jean Richepin donc, représente, en effet, et d’une façon tout à fait éminente, — symbolique ! — une certaine culture classique, — oh ! très brillante et superbe, et sonore tant qu’on voudra, mais combien vide de pensée, sous le clinquant de ses oripeaux exprès criards ! — Ah ! pour sûr, qu’on peut lire les œuvres complètes de Jean Richepin sans risquer la méningite... Est-ce cette culture-là que le Temps d’hier déclare être la plus grande ennemie de la creuse rhétorique ? J’ose dire qu’elle est bien bonne ! Eh bien ! tout en étant capables, à nos heures, de savourer comme il sied <hi style="typo_Italique" rend="italic">Les Truandailles</hi> de Jean Richepin, nous sommes quelques-uns à penser qu’il faut à notre époque une viande tout de même un peu moins creuse. Plus libéraux que les classiques dogmatisant, hypnotisés par le rêve catholique de Vanité de culture, nous admettons volontiers, nous autres modernistes, la légitimité de la culture latine, mais nous demandons en revanche qu'ils veuillent bien reconnaître la légitimité de la nôtre, de la culture moderne. quant à la supériorité de la culture latine sur la moderne, nous voulons bien, provisoirement, leur laisser cette fiche de consolation — encore que ce soit une chose à démontrer, — démonstration qui n’a pas encore été faite pour la bonne raison que l’essai loyal des humanités modernes n’a pas encore été possible dans l’Université. En attendant, il faut bien nous contenter, comme preuve de la supériorité de leur culture, des seules affirmations des classiques.</p>
+          <p style="txt_Normal">Or, il se pourrait que cette affirmation ne reposât que sur un simple sophisme, le sophisme d’amour-propre dénoncé par Nicole :</p>
+          <p style="txt_Normal">Principe : je suis un habile homme. Or, je suis le produit de la culture classique.</p>
+          <p style="txt_Normal">Donc, la culture classique est la meilleure des cultures.</p>
+          <p style="txt_Normal">En d’autres termes, il se pourrait que le classique fût, comme le prêtre, selon le mot du philosophe allemand naturellement !) — « prisonnier de l’illusion dont il vit ».</p>
+          <p style="txt_Normal">Comme le dogme catholique, — rapprochement significatif ! — le dogme classique s’appuie sur un double critère : l’affirmation et l’autorité ; ce qui revient au même, au fond, l’autorité (<hi style="typo_Italique" rend="italic">magister dixit</hi>) n’étant que l’affirmation de ceux qui affirment la même chose que moi. quant aux autres, procédé classique, éminemment ! on a soin de les éliminer.</p>
+          <p style="txt_Normal">Et pourtant, la culture moderne peut se réclamer, et dans le camp même des classiques, de témoignages qui valent bien les témoignages contraires.</p>
+          <p style="txt_Normal">Rappelons, pour mémoire, la fameuse conférence contre le latin, faite en pleine Sorbonne par Jules Lemaître, qui ne passe pas généralement pour un béotien, et le livre retentissant du normalien Raoul Frary sur la Question du latin.</p>
+          <p style="txt_Normal">M. Lavisse se demande quelque part (Vue générale de l’Histoire politique de l’Europe) s’il est bien certain que ce soit pour nous un bonheur que César ait vaincu Vercingétorix, nous imposant ainsi le sceau indélébile de la « culture latine » ?</p>
+          <p style="txt_Normal">— « Comment se fait-il que les pays que Rome n’a point conquis et longuement possédés — (les Anglo-Saxons, nos maîtres !) — tiennent aujourd’hui une si grande place dans le monde, qu’ils aient une originalité si forte et cette pleine confiance dans l’avenir ? Est-ce seulement parce qu’ayant moins vécu, ils ont droit à un plus long avenir ? Ou bien Rome a-t-elle laissé après elle des habitudes d'esprit, des façons d’être intellectuelles et morales qui gênent et limitent l'activité ? »</p>
+          <p style="txt_Normal">Nous livrons à la méditation des « classiques » ces graves paroles du directeur actuel de l’Ecole normale supérieure...</p>
+          <p style="txt_Normal">faine enfin, qui n’était pas non plus un « primaire supérieur », dans le volume consacré à l’Eglise et à l’Ecole (dernier volume des Origines), Taine a vigoureusement mis en relief les lacunes de l’esprit classique, auquel attribue tous les méfaits de ce qu’il appelle l’esprit jacobin, qui est <hi style="typo_Italique" rend="italic">l’apriorisme </hi>en matière politique, qui est le contraire, exactement, de l’esprit scientifique, de l’esprit moderne.</p>
+          <p style="txt_Normal">Qui le niera, que ce soit notre vice national, de vouloir plier les faits à nos idées, au lieu d’obéir docilement aux leçons de l’expérience, selon la modeste méthode anglo-saxonne ?</p>
+          <p style="txt_Normal">C’est l’<hi style="typo_Italique" rend="italic">apriorisme</hi> qui proclame qu’il ne nous manque pas un bouton de guêtre alors que rien n’est prêt. Et j'ai bien peur que nous n’en soyons pas tout à fait dégoûtés malgré les dures leçons du passé.</p>
+          <p style="txt_Normal">Faut-il en voir la preuve dans la peine inouïe qu’a l’idée moderne, aujourd’hui encore, à conquérir son droit de cité dans l’Université, depuis près d’un siècle qu’elle y cherche sa voie à travers les pénibles tâtonnements d’expériences systématiquement entravées par l’esprit de routine ?</p>
+          <p style="txt_Normal">Car elle ne date pas d’hier, cette idée moderne, bien qu’elle n’ait pas encore réussi à conquérir sa place au soleil.</p>
+          <p style="txt_Normal">C’est d’abord la fameuse bifurcation de Fortoul, où déjà Schérer voyait « un sentiment confus des questions que notre temps est appelé à résoudre et de la nécessité d’organiser l’enseignement de la démocratie. »</p>
+          <p style="txt_Normal">C’est ensuite l’enseignement secondaire français, l’enseignement spécial de Duruy (élégamment dénommé bestial par les classiques de l’époque) et qui, cependant, était approuvé par le classique Saint-Marc Girardin.</p>
+          <p style="txt_Normal">Duruy, d’ailleurs, avait si peu de confiance dans les lettres pures, qui habitent volontiers, disait-il, entre le ciel et la terre, qu’il ne voulut pas que son fils Georges préparât l’agrégation des lettres et qu’il crut sage de lui imposer le contrepoint des études historiques.</p>
+          <p style="txt_Normal">Et c’est le classique Bersot, mort directeur de l’Ecole normale supérieure, et qui ouvrit la tour d’ivoire aux langues vivantes ; c’est le classique Bersot qui veut que le latin soit exclu de Cluny, l’école normale de l’enseignement spécial ; c’est Bersot qui raillait doucement « les amis craintifs des études classiques, ceux pour qui le plus beau système d’éducation est celui qui les a produits ».</p>
+          <p style="txt_Normal">C’est enfin Jules Simon, le disciple et le continuateur de Duruy, le grand ouvrier de la réforme de 1872, le classique démolisseur des vers latins, qui le premier, a posé franchement la question de la culture moderne, proclamé le droit de cité dans l’Université des sciences et des langues vivantes.</p>
+          <p style="txt_Normal">Chose digne de remarque, c’est au lendemain de nos désastres que la question s’est posée avec le caractère d’une implacable urgence et d’une poignante nécessité. « C’est l’instituteur allemand qui nous a vaincus ! », disait-on couramment alors, comme si on avait l’obscure conscience qu’il y avait dans notre vieille civilisation latine quelque chose de caduc, d’archaïque, de périmé, et qui était écrasé, fatalement, par une civilisation plus jeune et vigoureuse, mieux adaptée, moderne, en un mol.</p>
+          <p style="txt_Normal">Il n’en reste pas moins qu’aujourd'hui même l’idée moderne n’a pas en-, tore réussi à s’imposer, après quarante ans de lutte obstinée, après les réformes successives de 1880, 1890, 1902... dont le tort, il est vrai, — tort irréparable toutefois, — a été d’oublier un peu, dans la lutte pour la vie des sciences et des langues vivantes, la langue vivante précisément qui nous importe le plus, à savoir la langue maternelle ; — oubli, d’ailleurs, dont les modernes ne sont pas absolument responsables, les classiques le savent bien.</p>
+          <p style="txt_Normal">Tort irréparable, disons-nous. Voici comment : mettre chacun dans ses</p>
+          <p style="txt_Normal">meubles à lui, — le classique dans ses meubles anciens, — le moderne dans ses meubles modernes, — mais dans des lycées différents : lycée classique à Rochefort, lycée moderne à La Rochelle, ou vice-versa. Et les professeurs de langues anciennes continueront d’enseigner le français dans les lycées classiques et par les méthodes qu’ils voudront ; mais les professeurs de langues vivantes enseigneront le français dans les lycées modernes et par des méthodes modernes, — qu’ils connaissent bien.</p>
+          <p style="txt_Normal">Et après vingt ans de cette expérience on pourra goûter et comparer, en connaissance de cause. Le régime actuel, F unité de lycée, — toujours l'unité classique ; l’unité, c’est la mort ; la vie, lest la diversité! — le régime actuel, donc, qui consiste à vouloir enseigner tout dans tous les lycées, c’est le chaos, i inénarrable, l’inextricable chaos. C’est, pour employer une image peu classique, mais expressive, le mélange ' systématique des torchons et des sur-</p>
+          <p style="txt_Normal">miettes — les serviettes étant les classiques, et les torchons les modernes — voyez si je suis bon prince ! — système dont le moindre inconvénient est de salir les serviettes, sans pour cela blanchir les torchons.</p>
+          <p style="txt_Normal">Et voilà, — ou à peu près — le discours de M. Combes, ex-grand-maître de l’Université, continuateur des Duruy, Jules Simon, Jules Ferry, tous partisans — et artisans, dirait Péguy — de la culture moderne que, par une coïncidence éminemment significative, M. Steeg, le grand-maître actuel de l’Université, défendait au lycée Henri IV, comme M. Thalamas au lycée de Versailles, à l’heure même où M. Combes le faisait au lycée de La Rochelle.</p>
+          <p style="txt_Normal">Et ce n’était certes pas un spectacle vulgaire, de voir ce vigoureux vieillard de 76 ans se faire, avec une implacable et sereine énergie, — cet âge est sans pitié ! — le champion du modernisme.</p>
+          <p style="txt_Normal">Que l'on pense ce qu’on voudra de l’œuvre et des idées politiques du petit père Combes, on ne m’empêchera pas de saluer et d'admirer en lui une chose qui ne court pas précisément les rues en ce temps d’universelle verrerie : un monsieur qui sait ce qu’il veut et qui l’a voulu — bougrement.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

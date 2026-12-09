@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912_5</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">28/03/1912</term>
+          <term type="title">Université des Annales</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Université des Annales », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 28 mars 1912, p. 5.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin, au retour d'un voyage triomphal à Bucarest, à Athènes où on acclama en lui le poète, le conférencier et aussi les Lettres Françaises, M. Jean Richepin fit hier une conférence sur le « Misanthrope » qui souleva l'enthousiasme du jeune public des Annales. Jamais l'éminent conférencier ne fut plus en verve, et son chaleureux plaidoyer en faveur d'Alceste fut éblouissant et acclamé.</p>
+          <p style="txt_Normal">Il faut voir le « Misanthrope », ce chef-d'œuvre non pas mêlé de commentaires furtifs, non pas joué par des comédiens qui, si bien qu'ils le jouent, sont forcés de le dénaturer — car on ne peut pas deviner toutes les profondeurs qu'il y a sous ces mots si simples, pas plus que sur une eau qui coule, qui miroite et qui reflète tout e qu'il y a, au-dessus, de charmant, de nuages qui passent, on ne peut deviner les profondeurs, les vrais gouffres, quand il s'agit d'un abime avant, comme l'Océan, quelquefois 5.000 mètres de profondeur (et le cœur humain est encore bien plus profond que l'Océan le plus profond} ; il faut voir cette œuvre et la juger non pas comme si nous étions du temps de Louis XIV ni comme si nous étions aujourd'hui ni même comme si nous étions des habitants de la terre ; en réalité, il faudrait pouvoir la juger comme le ferait un habitant de la planète de Mars, par exemple, venant nous visiter pour voir à quel degré de civilisation nous sommes arrivés. Eh bien ! il prendrait notre théâtre comme pierre de touche, et il verrait que, parmi les autres chefs-d'œuvre de l'humanité, depuis Eschyle, Sophocle, Euripide, tous ceux que nous avons étudiés ensemble, les Lope de Vega, les Caldéron que nous étudierons, j'espère, un jour, Shakespeare aussi, et Corneille, et Racine et tous nos grands auteurs, il verrait que dans tous ces drames, si beaux qu'ils soient, il y a toujours un reste (je dis un blasphème, mais aujourd'hui je dis n'importe quoi) un reste de sauvagerie. Même dans Racine, même dans Corneille, on arrive toujours aux coups d'épée, on arrive à la mort, on arrive au poison, dans Phèdre, partout.</p>
+          <p style="txt_Normal">Ici, non ! Ici, tout se passe dans de la pensée, dans des nuances de sentiments : c'est de la pure psychologie. De là vient l'insuccès, toujours, du K Misanthrope » et le futur succès qu'il aura, et le succès qu'il aurait auprès de cet étranger à notre terre venant nous examiner de très loin avec un esprit très supérieur au nôtre ; car il verrait que Ià en réalité, le fond même du drame, l'essentiel du drame y est et y est tout entier ; car le véritable drame, le plus terrible de tous, l'aventure la plus extraordinaire, la plus imprévue, si prévue qu'elle soit, que nous puissions courir en ce monde, c'est l'amour. Croire qu'on aime, mais s'apercevoir qu'on n'est pas aimé, savoir qu'on l'a été, sentir qu'on ne l'est plus, il n'y a rien d'aussi tragique, d'aussi plein de nuances dans le sentiment, dans la souffrance, dans la colère, dans l’héroïsme</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

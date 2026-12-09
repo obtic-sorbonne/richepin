@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-09-06</term>
+        <term type="title">Pour le relèvement de la Corse – Les congrès d’Ajaccio</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Petit Provençal</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Pour le relèvement de la Corse – Les congrès d’Ajaccio », <hi style="typo_Italique" rend="italic">Le Petit Provençal</hi>, 6 septembre 1912, p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. Article recensé par Yves Jacq</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">
+            <hi style="typo_gras" rend="bold">Une entente entre groupements – L’action de M. Richepin</hi>
+          </p>
+          <p style="txt_Normal">Ajaccio, 5 Septembre.</p>
+          <p style="txt_Normal">La présence de l’académicien Jean Richepin a permis un rapprochement entre la Fédération des Syndicats d’Initiative et l’Union Générale des Amis de la Corse. Ce rapprochement fut en partie l’œuvre de M. Gistucci, conseiller général de Bastelica. M. Richepin, convié au banquet qui clôturait les travaux de la Fédération des Syndicats, parla éloquemment des groupements corses qu’il représenta comme des métaux précieux en dissolution ayant fini par faire un mélange représentant enfin un lingot inestimable. M. Grasse parla ensuite, ainsi que MM. Gistucci, Frassetto, Poli, président de l’Union Générale ; Omessa, Casanova, avocats parisiens. Enfin, un Arabe en costume oriental.</p>
+          <p style="txt_Normal">Interpellé par M. Richepin dans sa langue maternelle, l’Arabe répondit en pure français exprimant les sentiments bienveillants de sa race à l’égard de la Corse.</p>
+          <p style="txt_Normal">Ce matin, le Congrès de l’Union Générale des amis de la Corse ouvrit la séance sous la présidence de M. Richepin qui, en président sévère, exigea de la méthode et pria les congressistes, en quelques mots brefs, de s’en tenir à la discussion des affaires et d’abuser plutôt des chiffres que des effets oratoires.</p>
+          <p style="txt_Normal">M. Poli fit un long discours où les parlementaires corses furent un peu étrillés. Il a exposé la misère de la Corse et demande des secours. M. de Pianelli, trésorier-payeur de l’Aveyron, succède à l’orateur. Il s’élève avec des documents contre l’accusation injuste dont souffre le Corse. Au sujet du jury d’expropriation dans les opérations relatives à la construction de la voie ferrée qui nous vaut le retard apprté à la construction de la ligne de Ghisonnaccia à Bonifacio, dont les travaux viennent à peine de commencer. M. Pianelli démontre que les craintes conçues sont injustifiées. En comparaison des appréciations de certains jurys continentaux, les exagérations du jury corse sont peu importantes. </p>
+          <p style="txt_Normal">M. Richepin lève la séance en annonçant que la séance du soir sera présidée par M. Stévenon, délégué du Touring-Club.</p>
+          <p style="txt_Normal">En ville, beaucoup d’animation : les courriers intérieurs amènent des centaines d’individus curieux d’assister aux séances du Congrès et surtout d’entendre Richepin, qui va conférencier sur la légende napoléonienne.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

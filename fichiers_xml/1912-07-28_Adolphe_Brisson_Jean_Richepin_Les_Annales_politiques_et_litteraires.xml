@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912_18</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">28/07/1912</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Adolphe Brisson</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Les Annales politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Adolphe Brisson, « Jean Richepin », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 28 juillet 1912, p. 68.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Voici une rosette tardive mais bien gagnée. Jean Richepin est, depuis Hugo, le plus somptueux, le plus abondant, le plus populaire de nos poètes, le seul qui perpétue la tradition du grand vers lyrique et puisse sans perdre haleine animer de son souffle une épopée. Et ce virtuose, cet humain, il se penche avec une sympathie fraternelle sur les êtres... Il adore la vie. Sa carrière ressemble à un conte de fée, à un roman d'aventures. Et d'abord, savant humaniste, brillant normalien, il s'assimile la moelle des Grecs, des Romains, des vieux Gaulois. Puis il descend dans la rue. Il s'émerveille de ce qu'il y voit, car il a le goût passionné du pittoresque, mais en même temps il s'émeut. Une tendresse l'attire vers les déshérités, dont il partage un moment le rude labeur. Il exècre le terre-à-terre de l'existence bourgeoise. Viril et superbe, il n'appartient pas à notre humanité rabougrie : son torse semble voué à vêtir l'armure, sa main à brandir la lancé des paladins. Cependant, par une étrange anomalie, cet insurgé, ce héros a l'instinct de l'ordre, de la clarté, le sens de l'équilibre, de l'harmonie, le respect des disciplines nécessaires et, en littérature, la haine de l'anarchie. Des liens indestructibles l'attachent au passé. Il se sent Latin. Fils reconnaissant, il embrasse ardemment la cause de <hi style="typo_Italique" rend="italic">l'Alma Mater</hi> ; il se proclame le chevalier de la culture classique. Ses discours, ses leçons sont des modèles de sage ordonnance. C'est sur la solide trame de Pénélope qu'il brode ses étincelantes improvisations. Car il est né orateur. Ce fut sa dernière incarnation, son plus récent miracle. Il ignorait cette force qui sommeillait en lui et n'attendait que l'occasion de jaillir. Elle lui a rendu ses vingt ans. Glorieux chemineau du Verbe, il parcourt l'univers, toujours prêt, jamais las. De toutes parts on l'appelle... Sa généreuse éloquence verse aux peuples le vin de l'enthousiasme, leur apprend à admirer, à aimer les choses de chez nous... L'Etat devait un hommage au plus magnifique de ses ambassadeurs : l'Ambassadeur de la Parole Française. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

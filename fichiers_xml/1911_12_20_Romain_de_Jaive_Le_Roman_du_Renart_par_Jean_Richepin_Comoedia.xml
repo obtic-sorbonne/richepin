@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1911-12-20</term>
+        <term type="title">Le Roman du Renart par Jean Richepin</term>
+        <term type="author">Romain de Jaive</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Romain de Jaive, « Le Roman du Renart par Jean Richepin », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 20 décembre 1911, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Roman du Renart</hi> fournit à Jean Richepin l’occasion de faire une conférence d’un grand intérêt, car rien n’est troublant comme ces contes du Moyen Age, qui sont de précieux documents sur les mœurs de cette époque.</p>
+          <p style="txt_Normal">Et particulièrement le <hi style="typo_Italique" rend="italic">Roman du Renart</hi> est un réel tableau de mœurs aux tendances politiques très marquées. Il narre sous des formes voilées, la grande lutte entre les gens du peuple et les seigneurs, lutte qui ne devait finir qu’en 1789. C’est du Xe au XIIe siècle que furent écrits par de nombreux trouvères, les vingt-six poèmes qui composent le <hi style="typo_Italique" rend="italic">Roman du Renart</hi>. Les noms de deux auteurs seulement sont arrivés jusqu’à nous : Richard de Lison et Pierre de Saint-Cloud.</p>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Roman du Renart</hi> est une véritable épopée dont les personnages étaient des animaux. Il est à remarquer que tous les personnages antipathiques portent des noms germains, des noms francs, tandis que les personnages sympathiques portent des noms bien français. Le loup, par exemple, qui représentait le seigneur, s’appelle <hi style="typo_Italique" rend="italic">Ysengrin</hi>, tandis que l’ours et l’âne s’appellent respectivement <hi style="typo_Italique" rend="italic">Brun </hi>et <hi style="typo_Italique" rend="italic">Baudouin.</hi></p>
+          <p style="txt_Normal">Ce fait est une preuve de plus pour Jean Richepin que le <hi style="typo_Italique" rend="italic">Roman du Renart</hi> a été écrit en France, et il précise même, en Picardie, car il est émaillé de mots anciens qui sont encore du Picard d’aujourd’hui.</p>
+          <p style="txt_Normal">Le Goupil, en vieux français, était le renard, qui ne doit son nom actuel qu’au roman dont il est le héros. Le renard est le bourgeois, fin, astucieux, qui finit toujours par avoir raison de tous, grands et petits.</p>
+          <p style="txt_Normal">Ce sont ces considérations que Jean Richepin a développées avec son grand talent. Il lut plusieurs passages du roman, dans la langue où il fut écrit et ces lectures constituèrent un puissant attrait, grâce à la verve du grand poète.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

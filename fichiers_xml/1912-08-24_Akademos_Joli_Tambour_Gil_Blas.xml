@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912_20</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">24/08/1912</term>
+          <term type="title">Joli Tambour</term>
+          <term type="author">Akademos</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Akademos, « Joli Tambour », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 24 août 1912, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">J'ai été trouver mon vieil ami pour lui demander ce qu'il augure de la dernière séance académique. Rien n'est décidé encore.</p>
+          <p style="txt_Normal">MM. Alfred Capus, André Hallays, Pierre de Nolhac, et peut-être Edmond Perrin seront, vraisemblablement, candidats à la succession de M. Henri Poincaré. Certains font remarquer que le prédécesseur de M. Poincaré fut Sully-Prudhomme, un poète. Et il en va, paraît-il, de l'hérédité académique comme de l'hérédité physique : elle saute souvent une génération. Il conviendrait donc, cette fois, de choisir un poète.</p>
+          <p style="txt_Normal">– Quel candidat, parmi tous ceux dont on cite le nom, aurait donc des chances ? </p>
+          <p style="txt_Normal">– Peuh ! sait-on jamais. dit mon éminent ami.</p>
+          <p style="txt_Normal">Il caressa son front, et sourit. D'un sourire d'académicien naît souvent une anecdote sur un autre académicien.</p>
+          <p style="txt_Normal">- Tenez, reprit mon vieux maître, rappelez-vous l'élection de Richepin. Sa littérature méritait certes bien des épithètes, mais l'épithète « académique » semblait la dernière que l'on eût songé à lui appliquer. L'assaut serait dur. M. Richepin bomba le torse et fit jouer ses muscles. Mais c'est à d'autres moyens qu'il dut avoir recours pour emporter la citadelle.</p>
+          <p style="txt_Normal">« Ainsi, M. de Voguë ne rendait pas toujours au poète touranien la justice qui lui était due. M. Jean Richepin dut cependant rendre visite à M. de Voguë. La conversation fut peu nourrie. M. de Voguë accueillit le candidat avec une courtoisie parfaite, l'invita à s'asseoir, prononça quelques paroles, et le reconduisit jusque dans l'antichambre. M. Jean Richepin comprit que sa démarche, de l'antichambre au salon, du salon à l'antichambre de l'immortel, n'avait guère avancé ses affaires. Il fallait faire donner la garde.</p>
+          <p style="txt_Normal">Mais il n'apercevait point le mamelon derrière lequel elle se cachait.</p>
+          <p style="txt_Normal">« Or, tandis qu'il s'apprêtait à prendre définitivement congé, M. Jean Richepin avisa, pendu au mur, un tambour de forme ancienne.</p>
+          <p style="txt_Normal">— Le joli tambour ! s'écria-t-il.</p>
+          <p style="txt_Normal">— N'est-ce pas ? dit M. de Voguë, un peu froid.</p>
+          <p style="txt_Normal">— Permettez-moi de le regarder de plus près, reprit M. Jean Richepin. Et il s'excusa fort gracieusement, lui qui chantait la bohème, de son goût pour un instrument qui offrait quelque ressemblance avec un tambour de Bohémiens.</p>
+          <p style="txt_Normal">« M. de Vogue, de plus en plus froid, décrocha le tambour. M. Jean Richepin, de plus en plus extatique, le caressa comme un être vivant.,</p>
+          <p style="txt_Normal">— N'est-il pas indiscret de vous demander comment il est en votre possession ? </p>
+          <p style="txt_Normal">— Nullement : c'est le tambour du Royal-Voguë.</p>
+          <p style="txt_Normal">- Ah ! fit M. Richepin d'un ton pénétré.</p>
+          <p style="txt_Normal">Ah ! ne me permettrez-vous pas de jouer un peu ?</p>
+          <p style="txt_Normal">— Faites donc, mais faites donc ! s'écrit M. de Voguë, agacé.</p>
+          <p style="txt_Normal">« Alors, M. Jean Richepin saisit les baguettes, et, avec un art consommé, il exécuta, en demi-teinte, la marche même du régiment de Royal-Voguë ! Dès la première mesure, toute trace d'impatience s'effaça sur le visage de l'académicien. Au bout de quelques secondes, il souriait. M. Jean Richepin regardait, gardait, sur ce visage d'immortel, son ciel qui redevenait serein.</p>
+          <p style="txt_Normal">« Quelques semaines plus tard, M. de Voguë donnait son vote à M. Jean Richepin. Mon vieil ami se tut, puis, me serrant la main :</p>
+          <p style="txt_Normal">— Vous voyez, dit-il, l'œuvre d'un candidat est quelque chose, mais les circonstances, et surtout le parti que l'on en tire, importent bien davantage. Au reste, s'il faut un poète pour le fauteuil de M. Poincaré, M. de Nolhac n'a-t-il pas écrit des sonnets, et M. Capus de petits vers ? Leur violon d'Ingres pourra bien remplacer le tambour du Royal-Voguë.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

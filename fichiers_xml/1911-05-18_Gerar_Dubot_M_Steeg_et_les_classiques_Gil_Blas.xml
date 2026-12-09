@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911_7</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">18/05/1911</term>
+          <term type="title">M. Steeg et les classiques</term>
+          <term type="author">Gérar-Dubot</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Gérar-Dubot, « M. Steeg et les classiques »<hi style="typo_Italique" rend="italic">, Gil Blas</hi>, 18 mai 1911, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. T. Steeg, ministre de l'instruction publique, a été saisi de là pétition suivante ;</p>
+          <p style="txt_Normal">« Monsieur le ministre,</p>
+          <p style="txt_Normal">« Emus de l'infériorité grandissante de la culture générale, que d'excellente esprits viennent de mettre en si vive lumière, et convaincus comme eux qu'il existe une étroite relation entre l'étude des langues anciennes et la persistance du génie français nous avons l'honneur d'attirer votre attention sur une révision nécessaire des programmes de l'enseignement secondaire, élaborés en 1902, lesquels ont à peu près aboli l'étude du latin dans les lycées et en même temps affaibli déplorablement l'étude du français. »</p>
+          <p style="txt_Normal">Elle porte, entre autres signatures, celles de MM.</p>
+          <p style="txt_Normal">Doumic, Henri Lavedan, Emile Ollivier, René Bazin, Jules Claretie, Emile Faguet, Jean (Richepin, Henry Poincaré, Anatole France, membres de l'Académie française.</p>
+          <p style="txt_Normal">M. Steeg vient de répondre en ces termes :</p>
+          <p style="txt_Normal">« Messieurs,</p>
+          <p style="txt_Normal">« La gravité des problèmes que soulève la pétition dont je suis saisi, la notoriété des hommes qui l'ont signée me font un devoir de répondre d'une façon qui ne prête à aucun malentendu.</p>
+          <p style="txt_Normal">« On me demande une révision des programmes de 1902, auxquels on reproche leur dédain de la culture générale et que l'on rend responsables d'une véritable dégradation de la pensée nationale.</p>
+          <p style="txt_Normal">Je ne puis m'associer à ces appréhensions non plus qu'à la sévérité de ce jugement.</p>
+          <p style="txt_Normal">« L'humanisme abstrait du dix-septième siècle, tel qu'il s'était perpétué presque sans changement jusqu'à nos jours, ne répondait plus aux exigences de notre sensibilité, ni aux besoins de la vie pratique. Sa rhétorique était vaine, parce qu'elle dissertait, avec des élégances démodées, sur la nature et sur l'homme, sans chercher à en approfondir la conscience, sans déterminer leurs profonds rapports. Il enseignait une certaine dextérité dans le maniement du lieu commun, à laquelle il est permis de préférer l'art d'énoncer avec simplicité une idée personnelle fortement conçue. L'acquisition de la virtuosité verbale ne veut pas qu'on lui sacrifie l'expansion de la personnalité et la connaissance directe, expérimentale du monde réel. Me sera-t-il permis de rappeler le jugement peut-être excessif que portait sur cet enseignement Maurice de Guérin, qui avait au plus haut point, vous le savez, le sens et la passion de la beauté antique ?</p>
+          <p style="txt_Normal">« J'ai consumé dix ans dans les collèges, et j'en « suis sorti emportant, avec quelques bribes de latin et de grec, une masse énorme d'ennui. Voilà à peu près le résultat de toute éducation de collège en France. On met aux mains des jeunes « gens les auteurs de l'antiquité, c'est bien. Mais leur apprend-on à connaître, à apprécier L'antiquité ? Leur a-t-on jamais développé les rapports de ces magnifiques littératures avec la nature, avec les dogmes religieux, les systèmes philosophiques, les beaux arts, la civilisation des peuples anciens ? A-t-on jamais mené leur intelligence par ce bel enchaînement qui lie toutes les pièces de la civilisation d'un peuple, et en fait un superbe ensemble dont tous les détails se touchent, se reflètent, s'expliquent mutuellement ! Quel professeur, lisant à ses élèves Homère ou Virgile, a « développé la poésie de l'llliade ou de l'Enéide, « par la poésie de la nature sous le ciel de la Grèce ou de l'Italie ? On isole des grands génies, on disloque une littérature et l'on vous jette ses membres épars, sans prendre la peine de vous dire quelle place ils occupaient, quelles relations ils entretenaient dans la grande organisation d'où on les a détachés. »</p>
+          <p style="txt_Normal">« Est-il exact que le français se parle et s'écrive moins purement qu'autrefois ? Il est possible. Notre langue subit le contre-coup des agitations fiévreuses de l'existence actuelle. L'heure n'est point toujours favorable à la recherche minutieuse de l'expression juste, de la propriété des termes, de la précision du style. Le vocabulaire s'est enlaidi de mots mal faits, de locutions incorrectes, de tournures exotiques ; mais cette corruption regrettable du français classique ne saurait être imputée à l'Université et à ses professeurs.</p>
+          <p style="txt_Normal">« L'Université s'est-elle au moins opposée à cette invasion qu'elle ne pouvait repousser ? Si l'on pouvait adresser quelques reproches aux programmes de 1902, ce serait justement d'avoir fait trop de place aux langues mortes et de n'en avoir pas assez fait à la langue vivante qu'il nous importe le plus de connaître, la nôtre. Car, sans nier la filiation évidente qui la rattache à la langue latine, il faut dire bien haut qu'elle a une existence propre, une physionomie originale et des titres de noblesse valant par eux-mêmes. S'il est intéressant de la connaître, dans ses sources, il l'est davantage de l'étudier dans la plénitude de son épanouissement.</p>
+          <p style="txt_Normal">On l'a déjà compris. Sur la demande des professeurs de l'enseignement secondaire, une heure supplémentaire a été consacrée l'an dernier au français. Soyez sûrs que les maîtres choisis qui sont appelés à l'enseigner n'épargnent rien pour faire goûter à leur jeune, auditoire les qualités de tact, d’élégance, de clarté, de distinction qui caractérisent notre langue et qui sont la marque de notre génie national. Mais l'action de nos maîtres ne saurait suffire : un concours, une collaboration précieuse leur est nécessaire : celle de la famille. Or, le langage parlé au foyer paternel, les lectures quotidiennes ne sont pas toujours, peut-être, des modèles de classicisme et de correction grammaticale.</p>
+          <p style="txt_Normal">L'Université a pour fonction de préparer des générations aptes à l'action virile que réclame la vie, ouvertes aux émotions délicates qui en sont le réconfort aux heures de tristesse, la joie aux heures de sérénité. Elle reste en harmonie avec son temps. Des disciplines passées, elle s'ingénie à garder le meilleur tout en s'efforçant d'en créer ne nouvelles, imposées par l'évolution de la société.</p>
+          <p style="txt_Normal">Je suis convaincu que le plan d'études actuel, qui permet à la jeunesse contemporaine de prendre des choses et de l'humanité une conscience plus profonde et lui inspire un sentiment plus juste de la vie réelle, contribuera à affiner les intelligences et leur fera rejeter peu à peu comme autant de tares choquantes, certaines grossièretés, certaines façons médiocres de penser et de dire qui peuvent effectivement froisser aujourd'hui. Par l'Université moderne, l'humanisme ne sera pas détruit, mais élargi, rénové, vivifié ; moins scolastique, il n'en sera que plus humain. Il</p>
+          <p style="txt_Normal">Ainsi, c'est le ministre qui inspire l'esprit moderne. Nous continuerons à préférer l'esprit classique.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

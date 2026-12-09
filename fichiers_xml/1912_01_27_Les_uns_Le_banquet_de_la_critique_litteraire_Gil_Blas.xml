@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-01-27</term>
+        <term type="title">Le banquet de la critique littéraire</term>
+        <term type="author">Les uns</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Les uns, « Le banquet de la critique littéraire », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 27 janvier 1912, p. 4.</head>
+          <p style="txt_Normal">Hier soir a eu lieu, sous la présidence de M. Jean Richepin, le banquet trimestriel de l'Association des Critiques Littéraires.</p>
+          <p style="txt_Normal">Il a été particulièrement brillant.</p>
+          <p style="txt_Normal">- M. et Mme Paul Reboux ; M. et A. Fischer, Emile Langlade, Paul Duprey, F. Loliée ; Mme F. Blaze de Bury ; docteur Cabanès docteur Bloncel ; MM. Maurice Leblanc, Louis Bertrand, Curnonsky, Alexandre Georges, P. Valdagne R. de Bermingham, A. Norühain, H. de Forge, A.-Z.</p>
+          <p style="txt_Normal">Mathot, Jean Rameau, Francis Chevassu, A. Ségard, P. Berret, etc., étaient au nombre des convives.</p>
+          <p style="txt_Normal">Au dessert, Jean Richepin a improvisé un spirituel discours.</p>
+          <p style="txt_Normal">Avec bonne grâce, se plaisantant lui-même, l'auteur du <hi style="typo_Italique" rend="italic">Chemineau</hi>, qui fait encore plus de conférences que M. Faguet ne fait d'articles, se plaint gentiment qu'après une avalanche de louanges, une cascade d'amabilités, on l'oblige encore à parler.</p>
+          <p style="txt_Normal">Lui qui, hier, parla à Nancy, qui parlera demain à Lyon !</p>
+          <p style="txt_Normal">Il donne cependant une définition de la critique qui, dit-il, est une chose amère à avaler, mais les amers sont des toniques.</p>
+          <p style="txt_Normal">Et, comme on revient toujours à sa nature, M. Richepin parle des chemineaux qui, dans leur langage professionnel, font un peu œuvre de critique en se signalant telles ou telles maisons où ils seront plus ou moins bien reçus. Ainsi, la critique se doit de signaler telles ou telles œuvres charmantes, heureuses, délicieuses ou utiles.</p>
+          <p style="txt_Normal">C'est à cette critique-là qu'il lève son verre.</p>
+          <p style="txt_Normal">Et M. Paul Reboux lui a répondu avec non moins d'esprit et de verve :</p>
+          <p style="txt_Normal">« Eh quoi ! dit M. Paul Reboux, j'en suis tout éberlué. M. Jean Richepin, ce voyageur infatigable, cet errant impénitent qui ne cesse de parcourir le monde, d'un élan tel que cet élan le porte souvent jusqu'aux étoiles, M. Jean Richepin, depuis une heure que nous sommes assemblés ici, est demeuré parmi nous. »</p>
+          <p style="txt_Normal">M. Paul Reboux prend ensuite la défense de la critique et des critiques dont on se plaint toujours, disant : « Ah ! du temps de Sainte-Beuve ! » sans penser qu'alors on disait : « Ah ! du temps de la Harpe, ou, auparavant, ah ! du temps de Boileau ! »</p>
+          <p style="txt_Normal">Au fond les auteurs n'admettraient d'être critiqués que par des critiques morts. C'est sans doute pourquoi ils s'efforcent d'anéantir les vivants.</p>
+          <p style="txt_Normal">Mais, Jean Richepin est un homme exquis, et c'est pourquoi M. Paul Reboux termine en affirmant que, pour seule revanche, les critiques disent en face à l'auteur qu'il est, toute l'admiration qu'il leur inspire et tout le bien qu'ils pensent de lui. </p>
+          <p style="txt_Normal">Enfin, après le divertissement de l'esprit ce fut le divertissement des oreilles et des yeux :</p>
+          <p style="txt_Normal">Mimes, Charny, Fey-Lassalle et Suzanne Nova ; MM. Lasalle et Brunot se firent entendre. De jeunes danseuses de l'Opéra : Mlles Mauller, de Craponne, Ganevar et Celron se montrèrent en des attitudes harmonieuses.</p>
+          <p style="txt_Normal">En vérité, ce fut-là, une fête intime, toute de bonne humeur dans une charmante atmosphère de cordialité.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

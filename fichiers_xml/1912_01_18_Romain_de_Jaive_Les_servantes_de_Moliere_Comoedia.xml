@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-01-18</term>
+        <term type="title">Les servantes de Molière</term>
+        <term type="author">Romain de Jaive</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Romain de Jaive, « Les servantes de Molière », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 18 janvier 1912, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jean Richepin a présenté hier Molière comme un des premiers pionniers du féminisme. Et de fait, quelqu'étrange que puisse paraître, à première vue, cette opinion, on ne peut s'empêcher de constater, qu'en effet, Molière a toujours défendu la femme, en lui prêtant les sentiments les meilleurs du caractère humain. Ce trait est d'autant plus admirable chez Molière, qu'il n'eut guère à se louer de celle qui fut sa compagne.</p>
+          <p style="txt_Normal">La femme occupa toujours une place très en vue dans ses pièces. La servante particulièrement y joue un rôle des plus importants. Jean Richepin rappelle que Molière avait à son service une excellente femme qu'il se plût à croquer dans ses œuvres ; il baptisa, même de son nom, Martine, la servante des <hi style="typo_Italique" rend="italic">Femmes Savantes</hi>.</p>
+          <p style="txt_Normal">La plus remarquable figure des servantes du répertoire de Molière est sans doute Dorine.</p>
+          <p style="txt_Normal">Elle est en quelque sorte la « princesse des suivantes ». Dorine joue un rôle prépondérant dans <hi style="typo_Italique" rend="italic">Tartuffe</hi>, en défendant sa jeune maîtresse contre les desseins du perfide personnage.</p>
+          <p style="txt_Normal">Revenant à l'idée développé dans son exorde, Jean Richepin conclut en déclarant que Molière était féministe, qu'il devait considérer la femme comme la racine de la race, car elle possède le cœur, si l'homme a l'esprit. Elle ne doit pas chercher à être l'égale de l'homme, dit le poète. Elle doit rester la mère, celle que les plus grands esprits eux-mêmes invoquent lors des grands événements de la vie, celle à qui on a recours en cas de danger. Et pour œil a elle n'est pas l'égale de l'homme, elle lui est bien supérieure !</p>
+          <p style="txt_Normal">Le conférencier fut longuement applaudi !</p>
+          <p style="txt_Normal">La matinée se termina par l'audition des 2e, 3e, 4e et 5e scènes du Malade Imaginaire, qui étaient interprétées par M. Bernard (Argan), Milles Rovy (Angélique) et Dussane (Toinette).</p>
+          <p style="txt_Normal">Ces trois artistes jouèrent délicieusement ces scènes amusantes et leur succès fut très grand.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911_12</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">07/08/1911</term>
+          <term type="title">M. Jean Richepin répond à M. Brunot</term>
+          <term type="author">R. Bizet</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Intransigeant</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">R. Bizet, « M. Jean Richepin répond à M. Brunot », <hi style="typo_Italique" rend="italic">L’Intransigeant</hi>, 7 août 1911, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Après avoir donné ici même les opinions et les arguments de M. Brunot en faveur de la culture moderne dont il est un des plus notoires représentants, après avoir dit quelles étaient les intentions des partisans de la réforme de 1902, leurs sentiments pacifiques, comment cependant ils comptaient se défendre, nous avons demandé à M. Jean Richepin, le président de la <hi style="typo_Italique" rend="italic">Ligue pour la Culture française,</hi> ce qu’il pensait des déclarations de M. Brunot.</p>
+          <p style="txt_Normal">On sait que M. Richepin a groupé autour de lui nombre de littérateurs et d’hommes de science, c’est donc en lettré aussi bien qu’en pratique théoricien qu’il nous répondu :</p>
+          <p style="txt_Normal">-Je vous assure que nous souhaitons la paix, autant que M. Brunot ; je veux dire que nous désirons qu’une lutte d’idées ne dégénère point en luttes personnelles, stériles et irritantes. C’est la ligne de conduite de la Ligue, aussi ferme que celle qui nous fait rester en dehors de toute politique. Mais, cependant, nous avons la ferme résolution de nous opposer avec énergie au courant d’idées qui entraîne tout notre enseignement secondaire dans une voie bassement utilitaire. Nous y sommes poussés d’autant plus volontiers que chaque jour des professeurs de l’enseignent secondaire viennent à nous, nous dénoncent le mal donc souffre notre jeunesse, et nous encouragent à l’arrêter.</p>
+          <p style="txt_Normal">Maintenant, je vous prie, qu’on ne se méprenne pas sur nos projets. On nous a demandé très nettement si nous voulions la suppression de la section D, sciences langues-vivantes, dans les lycées, et si nous nous proposions de demander l’interdiction de l’accès aux Facultés à quiconque n’aurait pas fait de latin. Qu’on ne supprime pas la section D, soit, mais alors qu’elle ne fasse plus partie de l’enseignement secondaire, qu’elle reste ce qu’elle est : une contrefaçon de l’enseignement primaire supérieur.</p>
+          <p style="txt_Normal">Les nouveaux programmes de 1902 donnent, nous dit-on, une éducation plus conforme aux exigences de la vie moderne. Je n’y contredis pas, au contraire, évitons l’encombrement des carrières libérales, favorisons ceux qui veulent se livrer au commerce et à l’industrie, mais pas de la façon qu’on a employée depuis neuf ans. Car c’est aux carrières intellectuelles que peuvent aspirer aujourd’hui les jeunes gens qui ont reçu une éducation incomplète. Depuis 1902 on a ouvert l’accès des Facultés à une clientèle de plus en plus nombreuse, de plus en plus mal préparée. Qu’on organise sérieusement un enseignement professionnel, qui ne se confondra pas avec l’enseignement secondaire, qu’on établisse l’ordre en un mot, là où règne la confusion, qu’il y ait un enseignement classique fort, qui ne soit pas un assemblage de sections spéciales et que ceux qui sont pressés de gagner leur vie se donnent à un enseignement pratique qui les mettra plus à même de travailler pratiquement. Voilà ce que nous pensons et…</p>
+          <p style="txt_Normal">-Mais trouvez-vous que pour ceux-mêmes qui désirent se livrer aux longues études, l’éducation latine est bien nécessaire ? M. Brunot ne nous a-t-il pas déclaré que les auteurs latins n’avaient pas une valeur particulièrement grande.</p>
+          <p style="txt_Normal">– Pardon, il y a un double profit à étudier les auteurs latins, que n’apprécie pas M. Brunot. Il y a un profit intellectuel et un profit moral. Sans doute la littérature grecque est plus riche, plus {2} inventive, les Latins lui ont tout emprunté, leur fond d’idées et d’images ; mais nous sommes de ceux qui réclament le relèvement des études grecques, qui ne s’opposent pas aux études latines au contraire, puisqu’elles sont intimement liées. Et à ce propos nous sommes heureux de préciser que ce n’es pas seulement pour la défense du latin mais pour la culture gréco-latine, pour les humanités enfin que s’est fondée notre ligue.</p>
+          <p style="txt_Normal">Je ne vous en dirai pas davantage. Je ne veux point disserter. Vous savez quels beaux esprits sont des nôtres, et je crois que la lecture de tous ces noms qui sont les illustrations de notre langue, de nos arts et de nos sciences, en dit plus long que les meilleurs arguments pour l’excellence de notre cause. »</p>
+          <p style="txt_Normal">Et M. Richepin, une dernière fois, nous répète toute sa confiance dans le succès de demain, succès que réalisera, pense-t-il, cette jeunesse enthousiaste qui le suite, l’écoute et doit vaincre.</p>
+          <p style="txt_Normal">R. Bizet.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911_13</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">07/08/1911</term>
+          <term type="title">A propos de Ligues</term>
+          <term type="author">Robert Veyssié</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Robert Veyssié, « A propos de Ligues », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 7 août 1911, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Interviewé - un mot que n'aime pas M. Aderer — par le charmant poète René Bizet, au nom de <hi style="typo_Italique" rend="italic">l'Intransigeant</hi>, M. Jean Richepin — que n'aime pas le professeur Brunot — a répondu :</p>
+          <p style="txt_Normal">— La paix ; nous voulons la paix.</p>
+          <p style="txt_Normal">Puis il a affirmé que la <hi style="typo_Italique" rend="italic">Ligue pour la culture française</hi> était fermement résolue à défendre, non seulement le latin, mais aussi la culture grecque.</p>
+          <p style="txt_Normal">Jusqu'à ce jour, aucune précision n'avait été révélée par M. Jean Richepin sur ses projets touchant la culture grecque.</p>
+          <p style="txt_Normal">J'ai écrit, ici-même, les vœux que formaient la jeune élite des écrivains français, presque tout entière, et l'élite des professeurs de l'Université pour que, dans les lycées, soient fait des commentaires intelligents des chefs-d’œuvre grecques. Nous sommes donc heureux de la précision de M. Jean Richepin.</p>
+          <p style="txt_Normal">Sans doute, cette réforme dans l'enseignement actuel comporte-t-elle aussi l'éducation îles professeurs qui devront se libérer, désormais, du pédantisme stérile des traductions littérales, ennuyeuses et inutiles. Ce que nous voudrions, c'est, par eux, une interprétation et une explication lumineuses des textes aux élèves. L'esprit plus que la lettre.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

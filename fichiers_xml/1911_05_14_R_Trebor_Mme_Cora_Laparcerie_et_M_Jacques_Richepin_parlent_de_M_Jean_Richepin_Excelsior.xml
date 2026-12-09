@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1911-05-14</term>
+        <term type="title">Mme Cora Laparcerie et M. Jacques Richepin parlent de M. Jean Richepin</term>
+        <term type="author">R. Trébor</term>
+        <term type="publisher">Excelsior</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">R. Trébor, « Mme Cora Laparcerie et M. Jacques Richepin parlent de M. Jean Richepin », <hi style="typo_Italique" rend="italic">Excelsior</hi>, 14 mai 1911, p. 9.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Ce fut une véritable fête d'art que le dernier « Vendredi de Femina ». M. Jacques Richepin, le délicat poète, et Mme Cora Laparcerie, la brillante directrice des Bouffes-Parisiens, parlaient, de Jean Richepin, et rien ne fut plus touchant que d'entendre le fils et la belle-fille vanter l'admirable poète qu'est leur père. L'auteur de <hi style="typo_Italique" rend="italic">Cadet-Roussel</hi> narra de délicieuses anecdotes sur l'auteur du <hi style="typo_Italique" rend="italic">Chemineau.</hi> Mme Cora Laparcerie, non satisfaite d'être une exquise conférencière, dit la <hi style="typo_Italique" rend="italic">Déclaration</hi>, Dans <hi style="typo_Italique" rend="italic">les Fleurs</hi>, <hi style="typo_Italique" rend="italic">l’ode à la Rivière</hi> et chanta, au milieu d'une véritable ovation la chanson du <hi style="typo_Italique" rend="italic">Flibustie</hi>r et la chanson de la <hi style="typo_Italique" rend="italic">Glu</hi>. Quand, la directrice des Bouffes s'arrêtait de parler, M. Jacques Richepin continuait la causerie, dont voici l'un des passages les plus applaudis :</p>
+          <quote rend="quotation" style="txt_Citation">Est-ce une raison, parce qu'il est mon père, pour que je n'ose pas dire, moi aussi, la joie, l'orgueil, l'angoisse mêlée d'un brusque étourdissement que j'ai ressentis à la consécration de cette gloire ? Non, certes !</quote>
+          <quote rend="quotation" style="txt_Citation">Je viens donc à lui, comme tous les autres, mêlé à cette foule émue et respectueuse de ses admirateurs ; mais je viens avec ceux des générations nouvelles, avec les grands, les illustres de demain ; et cet hommage lui sera doux entre tous ; car, dans notre admiration qui se recueille, dans notre enthousiasme qui sait réfléchir, il trouvera déjà comme un avant-goût de la postérité.</quote>
+          <quote rend="quotation" style="txt_Citation">Cette postérité devant une œuvre aussi colossale, aussi diverse, aussi apparemment contradictoire, sera bien embarrassée de choisir : elle choisira cependant malgré elle, comme Jean Richepin a écrit malgré lui, une œuvre qui, malgré lui, devait le mener à l'Académie.</quote>
+          <p style="txt_Normal">Le succès des artistes qui prêtaient leur concours à ce « Vendredi » ne fut pas moins grand que celui des conférenciers. Tour à, tour, on applaudit M. Jean Laurent, Mlle Madeleine Roch, qui dit superbement <hi style="typo_Italique" rend="italic">Oiseaux de Passage</hi> et les <hi style="typo_Italique" rend="italic">P'tiots</hi> ; M. Joubé, qui enthousiasma les spectateurs avec le <hi style="typo_Italique" rend="italic">Juif Errant</hi> ; Mlle Madeleine Lély, qui détailla exquisement <hi style="typo_Italique" rend="italic">Du Mouron pour les Petits Oiseaux</hi> ; M. Le Gallo, qui donna une note gaie, puis émue avec <hi style="typo_Italique" rend="italic">les Petits Toutous</hi> et <hi style="typo_Italique" rend="italic">les Vrais Riches</hi>. Mais que dire du succès de M. Gémier, qui, avec <hi style="typo_Italique" rend="italic">Jour de Pluie</hi> et <hi style="typo_Italique" rend="italic">Mon Vieux Lapin</hi>, transporta à tel point la salle qu'il dut venir saluer plus de cinq fois ; de M. Galipaux, avec <hi style="typo_Italique" rend="italic">Mon Vieil Habit</hi>, et de Mme Piérat, jolie à ravir, qui fut comme toujours délicieuse. Mme Héglon, la grande cantatrice, et Mlle Suzanne Cesbron chantèrent avec âme et émotion les Chansons de Miarka, que M. Alexandre Georges accompagnait lui-même ; et M. Dufranne, l'admirable baryton que l'Amérique nous ravit chaque année, avait bien voulu faire sa rentrée à Paris en chantant à ce « Vendredi » avec la jeune et brillante cantatrice Aurore Marcia un duo du <hi style="typo_Italique" rend="italic">Chemineau</hi>, qu'accompagnait M. Xavier Leroux. Leur succès fut éclatant et c'est sur des acclamations que prit fin cette matinée qui fut, grâce à la jolie idée de Cora Laparcerie et Jacques Richepin comme une apothéose de Jean Richepin</p>
+          <p style="txt_Normal">R. TRÉBOR.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

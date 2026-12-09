@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1912</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1912-10-19</term>
+        <term type="title">Shakespeare et Cervantès</term>
+        <term type="author">Romain de Jaive</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Romain de Jaive, « Shakespeare et Cervantès », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 19 octobre 1912, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">De toute l’histoire de l'humanité chrétienne, il n'est point d'époque plus passionnante que celle de la Renaissance, cette aurore de notre civilisation.</p>
+          <p style="txt_Normal">L'étude de cette rénovation de l'esprit humain, dont l'éclosion eut lieu au XIV<hi style="typo_Exposant" rend="sup">e</hi> siècle, occupera une place prépondérante cette année à <hi style="typo_Italique" rend="italic">l'Université des Annales</hi>. Des séries de conférences y seront consacrées à la littérature étrangère à l'Art, à l'histoire de la Renaissance.</p>
+          <p style="txt_Normal">J'aurai occasion tout prochainement de parler ici même des conférences ayant pour sujet l'Histoire de la Renaissance et l'Art de l'époque de la Renaissance. Je me cantonnerai donc aujourd'hui dans l'étude de cette partie du programme ayant trait à la littérature étrangère.</p>
+          <p style="txt_Normal">En emmenant ce programme, je constate que Jean Richepin fera un véritable cours, en douze conférences, sur les deux plus grands génies du XVI<hi style="typo_Exposant" rend="sup">e</hi> siècle : Shakespeare et Cervantès. Avec sa maîtrise, son inégalable talent d'orateur, de conférencier, de poète, de professeur, il disséquera l'œuvre du sublime Shakespeare et celui du génial Cervantès. On peut imaginer à quel point ces conférences seront intéressantes et tout à fait hors pair. Jean Richepin analysant Shakespeare, lisant des scènes des immortels chefs-d'œuvre du grand Will, les « jouent » avec son impressionnant talent et, parfois même, recevant la réplique de Mme Badet ou de Mounet-Sully voilà qui sera bien fait pour laisser un ineffaçable souvenir parmi les auditeurs !</p>
+          <p style="txt_Normal">Dans le cours de ces conférences, il nous parlera du roman de la vie de Shakespeare, de l'Amour Tragique, des grandes Passions, de l’Ambition, de la Haine., de l'Ingratitude dans ses œuvres ; des Comédies de Caractère, des Féeries et du Rêve, etc., il analysera <hi style="typo_Italique" rend="italic">Le Roi Lear</hi>, <hi style="typo_Italique" rend="italic">Hamlet</hi>, <hi style="typo_Italique" rend="italic">Jules César</hi>, <hi style="typo_Italique" rend="italic">Coriolan</hi>, <hi style="typo_Italique" rend="italic">Antoine et Cléopâtre</hi>, <hi style="typo_Italique" rend="italic">La Mégère domptée</hi>, <hi style="typo_Italique" rend="italic">Shylock</hi>, <hi style="typo_Italique" rend="italic">Les Joyeuses Commères</hi> <hi style="typo_Italique" rend="italic">de Windsor</hi>, etc., etc. Bref, il fera l'étude parlée de Shakespeare, la plus complète qui aura jamais été faite.</p>
+          <p style="txt_Normal">Nul génie plus que celui de Shakespeare ne se prête davantage à une semblable étude et Jean Richepin saura exprimer tout le suc, faire ressortir toute l’amertume et aussi toute la splendeur de la gloire de l'immortel poète.</p>
+          <p style="txt_Normal">Comme bien des génies, Shakespeare fut renié par certains, non seulement de son vivant mais encore longtemps après sa mort. Les écrivains du XVIIe et du XVIII<hi style="typo_Exposant" rend="sup">e</hi> siècle lui trouvèrent tous des défauts. Voici quelques-uns des principaux reproches qu'ils lui adressaient : concetti, invraisemblance, jeux de mots, calembours, extravagance, absurdité, crudité, puérilité, enflure, emphase, exagération, clinquant, pathos, recherche des idées, affectation du style, abus du contraste et de la métaphore, subtilité, immoralité, écrire pour le peuple, sacrifier la canaille, se plaire dans l’horrible, n’avoir point de grâce,, n'avoir point de charme, dépasser le but, avoir trop d'esprit, n'avoir point d'esprit, faire trop grand…</p>
+          <p style="txt_Normal">Mais Victor Hugo a dit de lui : « Shakespeare qui est-ce ? On pourrait presque répondre, c'est la terre... La tête de mort passe des mains de Dante dans les mains de Shakespeare ; Ugolin la ronge, Hamlet la questionne. Peut-être même dégageât-elle un sens plus profond et un plus haut, enseignement dans le second que dans le premier ; Shakespeare la secoue et en fait tomber des étoiles !</p>
+          <p style="txt_Normal">« …La place de Shakespeare est parmi les plus sublimes dans cette élite de génies absolus qui, de temps en temps, accrue d'un nouveau venu splendide, couronne la civilisation et éclaire de son rayonnement immense lie genre humain. -Shakespeare est légion. A lui seul, il contrebalance notre beau XVIIe siècle français et presque le XVIII<hi style="typo_Exposant" rend="sup">e</hi>. »</p>
+          <p style="txt_Normal">Jean Richepin, de sa parole colorée, en son langage si pur et si poétique, saura faire revivre, dans des évocations émouvantes tout l’œuvre et tout le génie de ce géant.</p>
+          <p style="txt_Normal">Si l’œuvre de Shakespeare fut copieux, celui de Cervantès le fut beaucoup moins, mais son <hi style="typo_Italique" rend="italic">don Quichotte</hi> et ses <hi style="typo_Italique" rend="italic">Contes</hi> suffisent amplement à lui assurer l’immortalité. Ce sera un véritable régal littéraire que cette étude de la vie de Cervantès et celle de ses personnages, devenu types d’humanité, faite par Jean Richepin. Ces études feront une suite très intéressante aux conférences consacrées à Shakespeare et le contraste entre le poète anglais et l’écrivain espagnol ne sera pas un mince attrait. </p>
+          <p style="txt_Normal">Cette série de douze conférences de Jean Richepin sera complétée par une étude du Tasse faite par l’éminent, spirituel et si érudit académicien qu’est M. Henry Roujon, dont la conférence sera agrémentée d’une audition de Mme Litvinne dans la musique de Glück.</p>
+          <p style="txt_Normal">M. Edouard Herriot, dont nous avons apprécié l’an dernier la remarquable étude de Dante, fera, cette fois, l’historique du roman de la jeunesse de l’Aristote.</p>
+          <p style="txt_Normal">Enfin, une des gloires du barreau parisien, M<hi style="typo_Exposant" rend="sup">e </hi>Henri Robert, que le public des Annales est toujours si heureux d’entendre, fera, à son intention, cette plaidoirie inattendue et pour le moins originale, qui consistera à présenter la défense de… Lady Macbeth.</p>
+          <p style="txt_Normal">Toutes ces conférences sur des sujets aussi intéressants que la littérature et le théâtre au temps de la Renaissance, faites par les éminents conférenciers que j’ai cités, produiront sûrement une impression profonde dans le monde littéraire et parmi les nombreux auditeurs qui les suivront. Elles seront d’ailleurs toutes publiées, à l’intention de ceux qui n’auront pu les entendre, dans le <hi style="typo_Italique" rend="italic">Journal de l’Université des Annales</hi>, ce précieux recueil de toutes les conférences se donnant à l’Université</p>
+          <p style="txt_Normal">Romain de Jaive.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

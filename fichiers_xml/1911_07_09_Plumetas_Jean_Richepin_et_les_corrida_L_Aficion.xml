@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1911-07-09</term>
+        <term type="title">Jean Richepin et les corrida</term>
+        <term type="author">Plumetas</term>
+        <term type="publisher">L’Aficion</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Plumetas, « Jean Richepin et les corrida », <hi style="typo_Italique" rend="italic">L’Aficion, </hi>9 juillet 1911, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq</p>
+          <p style="txt_Normal">Un des arguments misérables des ennemis de la corrida consiste à présenter les aficionados sous un jour défavorable. Les naïfs et les ignorants se laissent prendre à ces basses insultes, à ces odieuses calomnies. Nous sommes, paraît-il, des brutes sanguinaires, des illettrés, des rétrogrades, des barbares, des sauvages assoiffés de sang. Nous sommes dénués de tous sens moral et il n’y a pas d’intellectuels parmi nous. </p>
+          <p style="txt_Normal">Malheureusement pour ces menteurs fieffés, nous sommes en bonne compagnie. Et je préfère être avec les Théophile Gauthier, les Edgard Quinet, les Alexandre Dumas, les Prospère Mérimée, les Louis Ulback, les Jules Simon, les Jean-Jacques Rousseau, les Edouard Drumont, les Jules Claretie et bien d’autres savants, écrivains, philosophes, moralistes de notre nation, admirateurs des courses de taureaux, qu’avec toutes les Séverine, tous les Max Nordau, tous les Navarrete, toutes les Louise Michel, tous les Rochefort, tous les Blowitz, tous les Réclus, Laurent, Drelon et autres individus <hi style="typo_Italique" rend="italic">ejusdem farinoe</hi>, nos ennemis mortels.</p>
+          <p style="txt_Normal">On peut ne pas aimer certaines parties des œuvres de l’un des plus grands poètes du siècle, de Jean Richepin. Mais nul ne peut contester sa vaste intelligence et son merveilleux talent d’écrivain. Est-ce un ennemi de la corrida ? Que non pas ! Un de ses livres m’est tombé sous les yeux ces jours-ci, et j’y ai lu avec plaisir et étonnement ces lignes :</p>
+          <p style="txt_Normal">« Car, il (l’auteur, J. Richepin) le clame à haute et forte voix, s’il a manqué à tous ses devoirs en ne faisant aucun conte sur les courses de taureaux, c’est parce qu’il a préféré garder un silence absolu sur une matière où il faut, quand on se risque à en parler, <hi style="typo_Italique" rend="italic">saber toda la escuela</hi>. </p>
+          <p style="txt_Normal">« Certes, il les adore à la folie, les nobles spectacles de la lidia, il a été aussi assidu et passionné qu’on peut y être ; il en a entendu raisonner par ceux-là qui ont qualité pour le faire magistralement, <hi style="typo_Italique" rend="italic">aficionados</hi>, voire <hi style="typo_Italique" rend="italic">diestros</hi>, et il saurait au besoin en raisonner lui-même sans tomber dans trop d’hérésies. Mais il n’ignore pas cependant que ce qu’il en connaît et rien, c’est tout un, au prix de ce qu’il en faut connaître, le fin du fin, puisque ceux qui connaîssent ce fin du fin, science et art, on eu besoin d’y être initiés dès l’enfance, et d’y consacrer ensuite leur existence entière.</p>
+          <p style="txt_Normal">« Même en Espagne, voici que des esprits sérieux considèrent les <hi style="typo_Italique" rend="italic">corridas de muerte </hi>comme un spectacle barbare, incompatible avec ce qu’on appelle les progrès de la civilisation. Cette suave civilisation qui procède méthodiquement au massacre de peuples entiers, vous a des haut-le-cœur de sensiblerie pour quelques chevaux étripés sur l’arène au lieu d’être assommés à l’abattoir. Et c’est nous qu’elle traite de brutes sanguinaires… »</p>
+          <p style="txt_Normal">Jean Richepin a écrit cela et d’autres <hi style="typo_Italique" rend="italic">cosas taurinas encore</hi>, dans l’épilogue de ses <hi style="typo_Italique" rend="italic">Contes Espagnols</hi>, (1) mais termine par une assertion pessimiste, comme le bon Théophile. Nous, aficionados, nous ne pouvons pas avoir la pensée de laisser disparaître la corrida. La corrida a triomphé de tous les pouvoirs religieux, monarchiques ou républicains qui ont parfois essayé de l’interdire. Elle triomphera encore du néo-philosophisme sous lequel se cache une tyrannie qui veut prendre le nom de « Progrès ». Les portes de toutes les protectrices ne prévaudront jamais contre elle. Un peuple entier jaloux de ses droits, de ses libertés provinciales, se lèverait, comme il l’a fait, pour se faire respecter. Il saurait encore sortir de la légalité pour rentrer dans le droit. Contre des lois iniques, il y a <hi style="typo_Italique" rend="italic">l’insurrection</hi>. Ce qu’on appelle « la déclaration des droits de l’homme et du citoyen », reconnaît ce droit sacré et imprescriptible. On verra bien !</p>
+          <p style="txt_Normal">Plumeta.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
