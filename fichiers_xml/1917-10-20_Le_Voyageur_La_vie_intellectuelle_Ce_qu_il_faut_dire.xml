@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1917_8</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">20/10/1917</term>
+          <term type="title">La vie intellectuelle</term>
+          <term type="author">Le Voyageur</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Ce qu’il faut dire</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Le Voyageur, « La vie intellectuelle », <hi style="typo_Italique" rend="italic">Ce qu’il faut dire</hi>, 20 octobre 1917, p. 4.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">— A la galerie Georges Petit, la ligue <hi style="typo_Italique" rend="italic">Souvenez-vous !</hi> a organisé une exhibition. On sait que cette ligue est présidée par l'histrion Jean Richepin de l’Académie française. Jadis, Richepin tonitruait des « Blasphèmes » et taillait des basanes à Ceccaldi, au grand scandale des jeunes pucelettes des Annales ; aujourd'hui, il bouffe du <hi style="typo_Italique" rend="italic">boche</hi>, tout comme Léon Daudet et avec une stupidité incomparablement supérieure à celle, déjà considérable pourtant, de l'engueuleur du Roy.</p>
+          <p style="txt_Normal">Cette <hi style="typo_Italique" rend="italic">ligue</hi> n’est qu’une caricature de la Haine, où le grotesque l’emporte sur l’odieux. Qu’une « Exposition » de cet acabit ait pu se produire sans qu’aucune protestation fût émise, c'est un signe des temps. Le public qui se presse dans ces salles est à la hauteur de l'esprit des organisations. Aucun de ces ovidés ne semble s’apercevoir que les soldats allemands, auteurs des méfaits plus ou moins amplifiés dont l’écœurante figuration couvre les murs, ne sont que ce que sont les soldats de toutes les nations lorsque les armées victorieuses se trouvent en pays conquis. Les criminels imbéciles qui prêchent la haine ne veulent plus voir qu'ils la recueilleront pour eux-mêmes. Le régime de contrainte que nous subissons les empêche de voir l'orientation exacte de l’esprit populaire, ils sèment le vent, ils récolteront la tempête.</p>
+          <p style="txt_Normal">Quant à la valeur artistique de cette lamentable exhibition, elle se chiffre par 0.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

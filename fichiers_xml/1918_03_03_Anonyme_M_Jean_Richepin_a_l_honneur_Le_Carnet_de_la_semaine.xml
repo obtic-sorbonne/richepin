@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1918</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1918-03-03</term>
+        <term type="title">M. Jean Richepin à l’honneur</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Carnet de la semaine</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « M. Jean Richepin à l’honneur », <hi style="typo_Italique" rend="italic">Le Carnet de la semaine</hi>, 3 mars 1918, p. 7.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">C'est donc M. Jean Richepin qui recevra le Maréchal Joffre à l’Académie Française. M. Maurice Barrès va être jaloux. M. Jean Richepin, lui, est fort content. La réception du Maréchal fera certainement le maximum, et, beaucoup plus que devant le public des « Annales », l’auteur du <hi style="typo_Italique" rend="italic">Chemineau</hi> trouvera une occasion de faire valoir ses qualités oratoires. S’exprimera-t-il sur le mode prosaïque, ou bien, en dépit des traditions académiques, sur le mode lyrique ? Si M. Jean Richepin parle en vers sous le prétexte qu’il est poète, il faudra donc que Joffre parle par la bouche des canons, sous cet autre prétexte qu’il est maréchal !</p>
+          <p style="txt_Normal">Les voix se rencontrèrent toutes sur le plus grand nom de la plus grande guerre.</p>
+          <p style="txt_Normal">— C’est que Galieni est mort, dit un des votants. On sait qu’un bulletin désigna Foch. La presse a parlé à ce propos de plaisanterie. Nous croyons savoir que ce vote avait valeur d’opinion, sinon stratégique du moins politique. Mais lequel parmi les immortels », a commis cette entrave à l’union sacrée de l’élection ?</p>
+          <p style="txt_Normal">L’amusant serait que ce fut M. Jean Richepin lui-même, que le seul hasard du roulement a voué à l’honneur de recevoir le Maréchal Joffre.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

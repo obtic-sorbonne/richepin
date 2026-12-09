@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1920</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1920-03-01</term>
+          <term type="title">La Vie littéraire</term>
+          <term type="author">Nicolas Ségur</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Revue mondiale</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Nicolas Ségur, « La Vie littéraire », <hi style="typo_Italique" rend="italic">La Revue mondiale</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mars 1920, p.67-68.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le premier volume du Théâtre de M. Jean Richepin contient <hi style="typo_Italique" rend="italic">l’Etoile</hi>, une petite pièce qui date de 1873, puis <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> et <hi style="typo_Italique" rend="italic">Le Flibustier</hi>.</p>
+          <p style="txt_Normal">Ces comédies en vers ne sont, certes, pas des chefs-d’œuvre. Mais le tempérament de M. Richepin s’y révèle tout entier, tempérament riche et inculte, primesautier et errant, dru, chaleureux, vibrant, vivant.</p>
+          <p style="txt_Normal">M. Jean Richepin offre, en effet, une physionomie singulière et, par certains côtés, unique dans notre littérature contemporaine.</p>
+          <p style="txt_Normal">Poète né, il a su enfermer dans ses œuvres quelque chose de l’âme populaire et maintes de ses chansons pourraient prendre place dans le folklore français, tant elles sont caractérisées par cet élan, par cette spontanéité, par cette absence d’artifice et cette richesse d’émotion qui fait l’essence de la muse anonyme des nations.</p>
+          <p style="txt_Normal">Dans son théâtre, il montre les mêmes qualités, c’est pourquoi ses pièces, sans satisfaire entièrement au point de vue du métier, sans même contenir de vraie originalité, ont pourtant de l’attrait, du brio, une verve particulière, une saveur unique.</p>
+          <p style="txt_Normal">L’auteur du <hi style="typo_Italique" rend="italic">Chemineau</hi> a eu donc une pensée heureuse en recueillant ses comédies, et, dans les volumes suivants, nous saisirons aisément son évolution, son relatif assagissement, {68} ses efforts vers une conception moins romanesque, plus mesurée, plus classique pour ainsi dire.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

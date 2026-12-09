@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1919</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1919-06-28</term>
+        <term type="title">Deux poètes salueront ce soir la paix</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Excelsior</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Deux poètes salueront ce soir la paix », <hi style="typo_Italique" rend="italic">Excelsior</hi>, 28 juin 1919, p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">L’un est M. Jean Richepin, qui, au Théâtre-Français, au cours de la représentation de <hi style="typo_Italique" rend="italic">l’Indiscret</hi>, dira lui-même en scène, un poème sur <hi style="typo_Italique" rend="italic">la Paix</hi>. M. Jean Richepin n’est pas un débutant !... C’est un admirable diseur de vers, de qui les débuts au théâtre remontent à 1883. On jouait à ce moment-là, à la Porte-Saint-Martin, un drame en vers, <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>. A la troisième représentation, Marais, qui interprétait Nana-Sahib, dut, étant malade, abandonner son rôle. Et ce fut l’auteur lui-même qui le reprit et le joua tous les soirs, aux côtés de Mme Sarah Bernhardt, avec un très grand succès. Jeune, ardent, farouche, Jean Richepin incarnait à ravir le chef de la révolte hindoue. Les années ont passé. Le poète est académicien. Mais, ce soir, les spectateurs du Théâtre-Français verront que l’illustre écrivain n’a pas cessé d’être jeune…</p>
+          <p style="txt_Normal">L’autre poète est M. Auguste Villeroy, qui, sur la scène du théâtre Sarah Bernhardt, ce soir, viendra lui-même dire un poème qu’il a écrit : <hi style="typo_Italique" rend="italic">Salut à la paix victorieuse.</hi></p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

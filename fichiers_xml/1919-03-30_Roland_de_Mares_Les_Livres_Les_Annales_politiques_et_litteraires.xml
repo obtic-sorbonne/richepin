@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1919_5</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">30/03/1919</term>
+          <term type="title">Les Livres</term>
+          <term type="author">Roland de Marès</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Les Annales politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Roland de Marès, « Les Livres », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 30 mars 1919, p. 5.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">JEAN RICHEPIN a réuni en un volume, sous le titre : <hi style="typo_Italique" rend="italic">Poèmes durant la Guerre</hi>, les pièces qu'il écrivit de 1914 à 1918, et qui, toutes, se rapportent au grand drame que nous avons vécu. L'auteur s'excuse de publier sous la forme durable du livre ces poèmes qui, dit-il, ne sont que des pièces de circonstance demandées à un poète faisant sa partie dans une cérémonie publique. « En les écrivant, et en les disant lui-même presque toujours, il n'avait d'autre but que de remplir, le mieux possible, ses devoirs professionnels. » Seul un maître des lettres françaises tel que, l'est M. Jean Richepin peut se permettre tant de modestie, car il n'est pas juste de méconnaître à ce point la « pièce de circonstance ». Si on la dédaigne généralement, c'est que, trop souvent, la médiocrité s'exerce en un genre que les poètes négligent volontiers. Le sujet imposé est une gêne pour l'imagination ; l'inspiration ne souffre aucune contrainte ; mais cela ne signifie point que la pièce de circonstance doive être forcément grise. Tout dépend, en somme, des circonstances que le poète se donne mission de chanter ; tout dépend de l'heure que la strophe veut fixer. Ce genre, pour échapper à la banalité, exige une réelle maîtrise du métier, une sincère noblesse de la pensée et une pure élégance du style. M. Jean Richepin possède toutes ses qualités, et, par-là, ce qu'il appelle ses « pièces de circonstance » prennent une valeur très particulière.</p>
+          <p style="txt_Normal">En ces Poèmes durant la Guerre, c'est toute la guerre elle-même qui s'évoque puissamment ; ce sont les angoisses et les espoirs dont nous avons vécu pendant quatre années. Toutes ces cérémonies où s'élève la voix du poète marquèrent une étape de la roule tragique parcourue, une phase ou un moment de la prodigieuse épopée: voici le premier « Noël » des soldats dans les tranchées; voici la première journée des petits drapeaux belges ; l'appel à tous les peuples latins, ayant l'entrée en campagne de l'Italie et de la Roumanie; voici l'hommage à la Serbie, en 1916, lors de la seconde invasion de ce pays ; et puis le chant à la gloire de l'Italie belligérante, et les strophes claires saluant la Roumanie prête aux combats. Ce que notre cœur éprouva pour la vaillance anglaise, pour la loyauté américaine, tout ce qu'exalta en nous la puissance de rayonnement de l'âme romaine, M. Jean Richepin l'a traduit avec des élans superbes. Et il est profondément émouvant quand il chante nos soldats, les poilus de la grande épopée,</p>
+          <quote rend="quotation" style="txt_Citation">Depuis ceux au poil gris jusqu'aux poilus imberbes.</quote>
+          <p style="txt_Normal">Le poète, ici, trouve des accents qui dépassent de beaucoup le ton de la simple pièce de circonstance :</p>
+          <quote rend="quotation" style="txt_Citation">O soldats, créateurs de l'aube qui va naître, Le chant que l'on vous doit, où prendra-t-il son être ?</quote>
+          <quote rend="quotation" style="txt_Citation">Quel miracle sera le vôtre, en vérité ? Pour l'hosanna de tant de gloire mérité </quote>
+          <quote rend="quotation" style="txt_Citation">Et qui dans tous les cœurs enfle vers vous son onde, </quote>
+          <quote rend="quotation" style="txt_Citation">Quelle voix est assez éclatante et profonde ?</quote>
+          <p style="txt_Normal">Depuis Hugo, il est périlleux pour un poète d'évoquer le spectacle de soldats vainqueurs passant sous « l'arche pleine d'ombre ». M. Jean Richepin n'a pas hésité, dès la victoire acquise, à écrire ce chant d'un souffle puissant :</p>
+          <quote rend="quotation" style="txt_Citation">Oh ! va, va, chante-la, cette aubade nouvelle</quote>
+          <quote rend="quotation" style="txt_Citation">Où tout un nouveau monde à nos yeux se révèle, </quote>
+          <quote rend="quotation" style="txt_Citation">Chante-la, Marseillaise, à plein souffle, à plein cœur ! </quote>
+          <quote rend="quotation" style="txt_Citation">Et toi, sois ébloui de ce dernier vainqueur, </quote>
+          <quote rend="quotation" style="txt_Citation">Arc de Triomphe, dont l'envergure si grande </quote>
+          <quote rend="quotation" style="txt_Citation">Est trop petite encor pour l'immortelle offrande </quote>
+          <quote rend="quotation" style="txt_Citation">Qu'il t'apporte, en passant sous ton front immortel ! </quote>
+          <quote rend="quotation" style="txt_Citation">Entre tes quatre pieds, il va dresser l'autel </quote>
+          <quote rend="quotation" style="txt_Citation">Où l'on adorera l'enfant de son miracle, </quote>
+          <quote rend="quotation" style="txt_Citation">La Paix du Monde, et tu seras le tabernacle </quote>
+          <quote rend="quotation" style="txt_Citation">Devant qui l'Homme heureux viendra prier le soir, </quote>
+          <quote rend="quotation" style="txt_Citation">Quand tout l'or du couchant y met son ostensoir.</quote>
+          <p style="txt_Normal">Tout ceci est du bon Richepin, et l'on comprend par ces poèmes que le poète des Gueux a profondément senti la guerre, et que, dans les cérémonies où, selon sa parole, il n'avait d'autre but que de remplir, le mieux possible, « ses devoirs professionnels », il a beaucoup apporté de son âme et de son cœur.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

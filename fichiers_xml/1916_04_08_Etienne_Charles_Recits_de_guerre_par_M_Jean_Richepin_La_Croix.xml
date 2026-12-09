@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1916</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1916-04-08</term>
+        <term type="title">Récits de guerre par M. Jean Richepin</term>
+        <term type="author">Etienne Charles</term>
+        <term type="publisher">La Croix</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Etienne Charles, « Récits de guerre par M. Jean Richepin », <hi style="typo_Italique" rend="italic">La Croix</hi>, 8 avril 1916, p. 5.</head>
+          <p style="txt_Normal">La série de conférences sur « l'effort français », organisée par la Société des conférences, a pris fin aujourd’hui avec une brillante causerie de M. Jean Richepin, qui avait pris comme sujet : « Récits de guerre ». </p>
+          <p style="txt_Normal">De tous les conférenciers qui se disputent actuellement la faveur du public, M. Jean Richepin est celui dont la vogue est la plus grande. Où qu’il parle et quel que soit le sujet qu'il traite, il fait toujours salle comble, parce qu’il a sur tous ses confrères un précieux avantage : alors qu’ils lisent, il dit, et tout autre est l'effet produit. Servi par sa forte culture et emporté par sa fougue naturelle, il sait, dans ses improvisations, intéresser, charmer, captiver son auditoire que tantôt il amuse et tantôt il émeut, il anime son discours des digressions que lui suggère le déroulement de sa pensée. Enfin, il est doué d’un organe sonore, et sa voix est ample et chaude ; il gesticule, s'il le faut même il crie. En un mot, ce causeur est un orateur. </p>
+          <p style="txt_Normal">Tout d’abord, il a entretenu l'assistance de quelques-uns des plus célèbres récits de guerre, de ceux qui sont devenus classiques et cités comme les modèles du genre- : la saisissante <hi style="typo_Italique" rend="italic">Prise de la redoute</hi>, l’une des plus célèbres nouvelles de Prosper Mérimée, qui donne si forte ment la sensation de la chose vue et vécue ; l'admirable description de la bataille de Waterloo, au début de la <hi style="typo_Italique" rend="italic">Chartreuse de Parme</hi>, un morceau qui est peut-être le chef-d’œuvre de Stendhal et &amp; propos duquel Balzac écrivait à l’auteur : « J'ai déjà lu dans le <hi style="typo_Italique" rend="italic">Constitutionnel</hi> un article de la <hi style="typo_Italique" rend="italic">Chartreuse</hi> qui me fait commettre le péché d'envie. Oui, j’ai été saisi d'un accès de jalousie à cette superbe et vraie description de bataille que je rêvais pour les Scènes de la vie militaire, la plus difficile portion de mon œuvre, et ce morceau m’a ravi, chagriné, enchanté, désespéré. Je vous le dis naïvement » ; les pages de Guerre et paix, où Tolstoï a fait une peinture si vraie des batailles des troupes russes contre les armées de Nazsolin ; les prodigieux poèmes où, en quelques centaines de vers, Victor Hugo a su renfermer de formidables épopées, comme le Cimetière d’Eylau, la Légende des siècles et le Waterloo, les Châtiments, et le récit, en prose, non moins épique, de la bataille de Waterloo. M. Jean Richepin a lu, joué plutôt, quelques extraits de ces récits, avec cet enthousiasme, cette ardeur et cette exaltation lyrique qu’il sait si bien communiquer à' son auditoire. (Puis il a parlé des récits de guerre d’au jourd’hui, dont il a lu, avec la même force expressive, de nombreux passages. Il les a pris de préférence dans les lettres de soldats, dans les relations de témoins ou d’auteurs du terrible et glorieux drame publiées par les journaux, mais le plus possible en faisant porter son choix sur des lettres et sur des relations anonymes ou tout au moins n'émanant pas d’écrivains professionnels, car ceux-ci, quoi qu'ils fassent, se laissent involontairement aller à envelopper la chose vue d’une adventice parure de littérature qui la gâte en croyant l’embellir. C’est, dans de tels récits, la vérité toute simple que nous recherchons et que nous aimons. Le conférencier a, d’ailleurs, constaté combien il y a d’authentique beauté, de puissance tragique dans ces notes sans prétention, écrites par des soldats qui ne font pas de phrases et qui disent tout uniment, tout bonnement, ce qu’ils ont vu. Et, en effet, ce qu’ils ont vu — qui est souvent ce qu’ils ont fait eux-mêmes — est d’une si extraordinaire grandeur que la littérature n’y saurait rien ajouter, mais, au contraire, y apporterait quelque chose de factice, d'artificiel, de théâtral, tout à fait déplacé en l’occasion. Certains récits de guerre du" à des soldats Illettrés, mais que leur sujet a suffi à inspirer et à sont des pages superbes qui pourront quelque jour figurer avec honneur aux anthologies. </p>
+          <p style="txt_Normal">Etienne Charles</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

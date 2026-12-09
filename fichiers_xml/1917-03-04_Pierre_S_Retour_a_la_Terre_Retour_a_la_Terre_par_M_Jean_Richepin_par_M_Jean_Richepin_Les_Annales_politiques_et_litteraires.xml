@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1917_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1917-03-04</term>
+          <term type="title">Retour à la Terre, par M. Jean Richepin</term>
+          <term type="author">Pierre S. « Retour à la Terre</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">par M. Jean Richepin » Les Annales politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pierre S. « Retour à la Terre, par M. Jean Richepin » <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 4 mars 1917, p. 5.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin s'est improvisé économiste, mais non sans retomber à tout moment dans son péché de poète — c'est là sa propre expression — il a chanté en des strophes vivifiantes et pleines, la terre, la vieille terre, la nourrice, la maman, Elle, la Terre !</p>
+          <p style="txt_Normal">Sa parole a trouvé des accents lyriques pour évoquer ce sentiment fort et sacré de l'amour du sol, plus fort que tout, qui dépasse la vie, et qui habite même le cœur de l'enfant assisté, et du chemineau qui chemine.</p>
+          <p style="txt_Normal">Puis faisant taire sa lyre une minute, Jean Richepin expliqua la valeur de la terre, représentant une richesse stable, la valeur de production qu'elle atteint quand elle est travaillée ; il défendit la cause. des cultivateurs durement frappés par le fisc ; il confia son espoir d'un retour à cette terre, blessée jusque dans sa moelle et dont il faudra refaire le sang, à qui il faudra attacher le plus de serviteurs possible.</p>
+          <p style="txt_Normal">Il termina en contant l'histoire du grain de blé toujours changeant, d'or ou d'argent, mais toujours vivant, ce grain de blé qui chante :</p>
+          <quote rend="quotation" style="txt_Citation">Mon amour de la vie luit comme une étoile,</quote>
+          <p style="txt_Normal">le grain de blé qui est comme le symbole de la Terre douloureuse, mais éternellement renaissante.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1917_3</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">12/04/1917</term>
+          <term type="title">La reconnaissance nationale</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le sémaphore de Marseille</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « La reconnaissance nationale », <hi style="typo_Italique" rend="italic">Le Sémaphore de Marseille</hi>, 12 avril1917, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. le Président de la République Française vient d’accorder son haut patronage à l’Association patriotique « La Reconnaissance Nationale » que préside M. Jean Richepin, de l’Académie Française.</p>
+          <p style="txt_Normal">Cette association, qui compte déjà plus de deux mille adhérents, a pour unique but la glorification des morts pour la Patrie au moyen des stèles commémoratives artistiques en marbre et en bronze, formant tableau d’honneur, sur lesquelles leurs noms sont gravés.</p>
+          <p style="txt_Normal">Ces stèles commémoratives sont <hi style="typo_Italique" rend="italic">offertes</hi> par la « Reconnaissance Nationale » aux communes de France, des Colonies et des pays de protectorat français qui les demandent à l’Association, en fournissant les noms des originaires de ces communes « Morts au Champ d’honneur ». (Cotisation annuelle, 3 francs, à adresser à M. Marcel Triaire, trésorier, au siège de l’Association, 129, rue de l’Université, 7<hi style="typo_Exposant" rend="sup">e</hi> arrondissement de Paris).</p>
+          <p style="txt_Normal">Pour recevoir les statuts, et tous autres renseignements, écrire à M. J.-B Belloc, secrétaire général de « La Reconnaissance Nationale » (même adresse)</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

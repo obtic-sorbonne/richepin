@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1917</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1917-06-05</term>
+        <term type="title">Les Livres</term>
+        <term type="author">Jean-Jacques Brousson</term>
+        <term type="publisher">Excelsior</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean-Jacques Brousson, « Les Livres »<hi style="typo_Italique" rend="italic">, Excelsior</hi>, 5 juin 1917, p. 5.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Il ne faut pas mêler les torchons avec les serviettes ; il ne faut pas confondre la <hi style="typo_Italique" rend="italic">clique</hi>, terme péjoratif, qui sert à flétrir une bande de gens douteux, avec la <hi style="typo_Italique" rend="italic">clique</hi>, qui désigne, en argot militaire le peloton compose de clairons et de tambours.</p>
+          <p style="txt_Normal">Cette glorieuse clique-là, nous explique l'ancien enfant de troupe, élève tambour du 82<hi style="typo_Exposant" rend="sup">e</hi> de ligne, Jean Richepin, tient noblement du verbe cliquer, d'où sont issus aussi <hi style="typo_Italique" rend="italic">cliqueter</hi>, <hi style="typo_Italique" rend="italic">cliquetis</hi>...</p>
+          <p style="txt_Normal">Et, de fait, il règne, dans cet étincelant recueil d'articles, un furieux <hi style="typo_Italique" rend="italic">taratantara</hi> ! Ce qui m'ébahit, c'est qu'on puisse tant étinceler sans se consumer. Feu M. Jourdain faisait de la prose sans le savoir. Notre conférencier national, Jean Richepin, est lyrique de la tête aux pieds. Je n'ai point l'heur, d'être de ses familiers : j'en ai regret. Je ne sais, en effet, sur quel rythme et de quel ton il réclame à sa Nicole ahurie sa robe de chambre de pourpre surteinte et ses pantoufles de velours cramoisi... Mais je suis bien assuré que la phrase est cadensée et imagée. Ah ! que de fleurs, de fleurs artificielles, dans cette illustre pantoufle !</p>
+          <p style="txt_Normal">L'ennuyeux de cette sublimité continue, c'est qu'on finit par n'y plus prendre garde. Rien ne ressemble plus à un gueux que l'éternel endimanché.</p>
+          <p style="txt_Normal">Jean Richepin incante tout ce qu'il touche, tout, et jusqu'à la vulgaire table des matières de sa Clique. Ponctuée avec un peu d'adresse, la litanie des titres formerait un poème assez cliquant. Ainsi, que dites-vous de cette strophe : </p>
+          <quote rend="quotation" style="txt_Citation">Les profiteurs</quote>
+          <quote rend="quotation" style="txt_Citation">Bêtes de proie</quote>
+          <quote rend="quotation" style="txt_Citation">Les mercants</quote>
+          <quote rend="quotation" style="txt_Citation">Bromhydroses !</quote>
+          <p style="txt_Normal">Est-ce pas lapidaire ? Et cette autre :</p>
+          <quote rend="quotation" style="txt_Citation">Pour toi quand même !</quote>
+          <quote rend="quotation" style="txt_Citation">Groecull</quote>
+          <quote rend="quotation" style="txt_Citation">Leur ventre</quote>
+          <quote rend="quotation" style="txt_Citation">Tous au front !</quote>
+          <p style="txt_Normal">Et cette dernière, qui contient dans sa concision imprévue un si joli poème d'amour :</p>
+          <quote rend="quotation" style="txt_Citation">Celui que j'aime.</quote>
+          <quote rend="quotation" style="txt_Citation">N'en parlons pas,</quote>
+          <quote rend="quotation" style="txt_Citation">Fier-à-bras…</quote>
+          <quote rend="quotation" style="txt_Citation">Au gui l'an neuf !</quote>
+          <p style="txt_Normal">Avec de la musique de Raynaldo Hahn, cela tirerait, certainement, de délicieuses larmes des yeux les plus langoureux.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

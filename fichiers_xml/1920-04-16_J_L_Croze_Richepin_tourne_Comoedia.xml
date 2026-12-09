@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1920_2</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">16/04/1920</term>
+        <term type="title">Richepin tourne</term>
+        <term type="author">J-L Croze</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Comœdia</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">J-L Croze, « Richepin tourne », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 16 avril 1920, p. 3.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">On a beau être académicien des plus brillants et des plus dignes d'immortalité, actuelle et posthume, on ne rappelle pas moins que l'on parut, jadis, sur les planches, et à l'occasion, la meilleure, on se remet en scène sur l’écran. C'est le cas de M. Jean Richepin.</p>
+  <p style="txt_Normal">Il y a longtemps, dans son drame Nana-Sahib, dont Sarah Bernhardt et Marais étaient les protagonistes, l'auteur, durant plusieurs soirs, remplaça son interprète et se fit applaudir par le public de la Porte-Saint-Martin. Depuis lors, Jean Richepin n'avait pas joué, fort bien, ma foi ! d'autres rôles que ceux d'académicien et de conférencier. Le maître dramaturge parle bien. Il manquait à son art de pratiquer l'art muet.</p>
+  <p style="txt_Normal">Demain, ce sera chose faite. En Avignon, où se réunit la troupe qui doit tourner <hi style="typo_Italique" rend="italic">Miarka</hi>, la fille à l'ourse, avec Réjane dans la Vougne. Desdemona Mazza dans Miarka, Ivor Novello dans l'amoureux de Miarka, M. Jean Richepin arrivé ce matin, non seulement comme auteur du scénario, mais aussi comme artiste.</p>
+  <p style="txt_Normal">On se souvient peut-être que, dans le roman de Miarka, qui se passait aux frontières de Belgique, le maire du village, refuge des bohémiens, s'intéressait aux faits et gestes, aux mœurs, aux légendes de ses administrés provisoires. Dans le scénario tiré de l'œuvre originale, l'action est transportée en Provence ; le maire, bienveillant et curieux, sera naturellement Jean Richepin.</p>
+  <p style="txt_Normal">Le personnage, encore qu'épisodique, a son importance. M. Louis Mercanton en compagnie duquel j'allais, en 1915, demander à l'éminent académicien un scénario de propagande, celui de <hi style="typo_Italique" rend="italic">Mères françaises</hi>, n'a pas eu de peine à faire accepter le rôle à son nouveau pensionnaire.</p>
+  <p style="txt_Normal">Ce film, Miarka, la fille à l'ourse, dont le metteur en scène de <hi style="typo_Italique" rend="italic">l'Appel du Sang</hi> fera, il n'en faut douter, un chef-d'œuvre, excitera donc toutes les curiosités. Son interprétation est de premier ordre. Un de ses épisodes reproduira aussi, pour la première fois, croyons-nous, à l'écran, cette réunion, ce rendez-vous auquel accourent de toute la terre les romanichels errants dans le monde. Annuellement, le 25 mai, en un tohu-bohu et un grouillement prodigieux de couleurs, de types, de mouvement, de langage et de vie, sous le soleil provençal, se fient, près des saintes Maries de la Mer, cette « foire » extraordinaire, spectacle unique au monde. Miarka, son ourse et son auteur seront, cette année, présents à la fête qui n'en aura que plus de lustre. Bravo, Mercanton !</p>
+  <p style="txt_Normal">J.-L. CROZE.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

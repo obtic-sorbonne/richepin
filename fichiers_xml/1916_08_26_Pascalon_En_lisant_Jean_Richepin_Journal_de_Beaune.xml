@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1916</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1916-08-26</term>
+        <term type="title">En lisant Jean Richepin</term>
+        <term type="author">Pascalon</term>
+        <term type="publisher">Journal de Beaune</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pascalon, « En lisant Jean Richepin », <hi style="typo_Italique" rend="italic">Journal de Beaune</hi>, 26 août 1916, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Je ne vous parlerai pas du poète, vigoureux et magnifique, qu’est l’auteur de la « Mer » et de tant d’autres beaux volumes de vers, mais de Jean Richepin journaliste. Avec son lyrisme habituel, voici qu’il nous présente, dans un rutilant article, la « Ligue Nationale Agricole » fondée récemment par des poilus du front, patriotes intelligents dont la guerre a changé heureusement la mentalité au profit de la terre natale.</p>
+          <p style="txt_Normal">C’est Elle surtout qu’ils défendent en ce moment après l’avoir fécondée de leur sang. — Les monuments : églises, usines, maisons peuvent s’écrouler, sous les marmites et les bombes, mais, bien que déchirée et meurtrie, elle demeurera la bonne terre de France, enfin débarrassée de la vermine Boche. Ses enfants « car c’est dans la race des paysans que sont recrutés, pour les trois quarts, les combattants des tranchées » ses fils directs, dis-je, qui l’ont si bien défendue, songent avec angoisse, dès là-bas, à ce que va devenir la vieille mère nourricière après les hostilités ? La guerre aura fait bien des vides dans les fermes et les chaumières.</p>
+          <p style="txt_Normal">De cette inquiétude légitime, vient la création de la « Ligue Nationale Agricole » dont le siège, est établi 52, Rue S‘-Georges à Paris. Elle mérite infiniment la sollicitude des particuliers et des pouvoirs publics et il faut féliciter chaleureusement et sincèrement Jean Richepin d’avoir mis son beau talent d’écrivain — le voilà devenu économiste éclairé — au service de cette œuvre éminente utile — Ah ! ces poètes, quand ils s’y mettent ! Ce ne sont pas seulement des rêveurs, croyez-moi ! ils ont l’intuition naturelle des choses vraies et, par la magie du verbe, le pouvoir enviable de se faire écouter. Puisse l’appel éloquent de Jean Richepin être entendu !</p>
+          <p style="txt_Normal">Ce n’est pas la première fois d’ailleurs que sa voix mâle (qui nous console des rameurs falots et impuissants) se manifeste en faveur de ceux de la Terre ; mais je regrette un peu que son picaresque « Chemineau » — si bon ouvrier agricole à l’occasion — soit presque toujours en goût de vagabondage... Il est vrai que si Toinette réussissait à fixer définitivement son amoureux de passage, celui-ci ne serait plus un chemineau et nous aurions une autre pièce qui ne vaudrait peut-être pas la première. Bravo pour Jean Richepin.</p>
+          <p style="txt_Normal">PASCALON. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

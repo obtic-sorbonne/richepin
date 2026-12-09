@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1919_6</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">04/04/1919</term>
+          <term type="title">A la société des conférences</term>
+          <term type="author">P.Q.</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Journal des débats politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">P.Q., « A la société des conférences », <hi style="typo_Italique" rend="italic">Journal des débats politiques et littéraires,</hi> 4 avril 1919, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">
+            <hi style="typo_gras" rend="bold">« Guynemer », par M. Jean Richepin </hi>
+          </p>
+          <p style="txt_Normal">La Société des Conférences clôturait hier splendidement ses réunions de cette année et la série des « Hommes de la guerre » par le portrait d'un enfant héroïque et légendaire, par un « Guynemer » de M. Jean Richepin. Le lyrisme d'un Guynemer, aviateur unique, est intérieur. M. Jean Richepin est aussi un lyrique. Il s'est excusé de ne pas apporter l'hommage d'un grand et magnifique poème. Recevant à l'Académie le vainqueur de la Marne, il avait annoncé « la Chanson de Joffre ». Il pourrait écrire « la Chanson de Guynemer ». M. Henry Bordeaux aurait certainement donné ce titre au volume qu'il a consacré à Guynemer, que M. Richepin a beaucoup loué, suivi et cité, s'il n'avait intitulé déjà la « Chanson de Vaux-Douaumont » deux volumes précédents. Ces volumes sont sans doute, avec celui sur Guynemer, les meilleurs ouvrages du commandant Henry Bordeaux, qui était associé hier, par le conférencier éclatant, à la gloire de l’ « as des as », et qui le sera vraisemblablement de main à la gloire académique de M. Jean Richepin. Aussi bien documenté que possible, M. Jean Richepin a traité son sujet devant un public ravi comme pouvait le faire un poète tel que lui, un Français vibrant d'ardeur et de foi patriotique, un Français de Thiérache, pays que Guynemer, mi-Wallon et mi-Breton d'origine, dont la Emilie était fixée à Compiègne, a survolé constamment, qui a été le théâtre de ses prodigieux exploits. Il l'a traité enfin, en ancien enfant de troupe du 82° de ligne. Et ce souvenir, évoqué à propos de la part prise par son vieux régiment à l'émouvante cérémonie de la remise de la rosette d'officier de la Légion-d'Honneur à ce héros de vingt-deux ans, n'a pas été l'un des traits les moins pittoresques et les moins goûtés de la conférence de M. Richepin. « Héros légendaire, tombé en plein ciel de gloire, il restera le plus pur symbole des qualités de la race », dit sa vingt-sixième et suprême citation à l'ordre du jour. M. Jean Richepin l'a lue hier et l'a illustrée par toute sa conférence ; il l'a illustrée aussi avec l'hommage rendu par César à ces Celtes gaulois dont Guynemer est l'authentique descendant : <hi style="typo_Italique" rend="italic">Pugnere fortiter et argute loqui</hi>. </p>
+          <p style="txt_Normal">P. Q.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

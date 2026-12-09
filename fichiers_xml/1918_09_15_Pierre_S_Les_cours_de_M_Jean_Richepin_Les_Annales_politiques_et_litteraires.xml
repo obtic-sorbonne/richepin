@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1918</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1918-09-15</term>
+        <term type="title">Les cours de M. Jean Richepin</term>
+        <term type="author">Pierre S.</term>
+        <term type="publisher">Les Annales politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pierre S., « Les cours de M. Jean Richepin », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 15 septembre 1918, p. 6.</head>
+          <p style="txt_Normal" rend="ad_local_centre_gras">L’Âme Américaine </p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">A travers quelques-uns de ses poètes, penseurs et écrivains.</p>
+          <p style="txt_Normal">La série de M. Jean Richepin excite une vive curiosité : Elle est tout entière consacrée à nos amis d'Amérique. L'éminent poète à travers l'histoire et la littérature américaines veut montrer la formation lente de cette race qui a commencé par les Peaux-Rouges et s'épanouit magnifiquement dans le héros d'aujourd'hui.</p>
+          <p style="txt_Normal">Nous n'avons plus le choix d'ignorer les événements qui ont forme leur caractère et leur génie particulier. Tout de l'Amérique nous devient cher, et dans la promenade merveilleuse que M. Jean Richepin nous fera faire à travers leurs philosophes, leurs poètes, leurs écrivains, leurs grands hommes, nous reconnaîtrons les signes précurseurs de l'Américain d'aujourd'hui que nous avions pressenti, en mêlant jadis noire fortune à la sienne et qui, aujourd'hui, dans un élan inouï, vient au champ d'honneur mêler son sang au nôtre.</p>
+          <p style="txt_Normal">Voici l'ordre de ces conférences qui auront lieu le mercredi à partir du 20 novembre.</p>
+          <p style="txt_Normal">I. La vieille terre des Peaux-Rouges, le Dernier des Mohicans, de Fenimore Cooper à Longfellow.</p>
+          <p style="txt_Normal">II. La mêlée des races depuis le XVIIIe jusqu'au XXe siècle.</p>
+          <p style="txt_Normal">III. La guerre de l'Indépendance et la nation constituée.</p>
+          <p style="txt_Normal">IV. Le premier Américain type : Benjamin Franklin. </p>
+          <p style="txt_Normal">V. La case de l'oncle Tom, les Poètes antiesclavagistes. </p>
+          <p style="txt_Normal">VI. Le grand romancier Nathaniel Hawthorne. </p>
+          <p style="txt_Normal">VII. Le philosophe-poète Emerson. </p>
+          <p style="txt_Normal">VIII. Les humoristes : d'Irving à Marc Twain. </p>
+          <p style="txt_Normal">IX. La Californie : Bret Harte et le Klondike Jack London. </p>
+          <p style="txt_Normal">X. Edgar Poe. L'exilé de l'art pour l'art.</p>
+          <p style="txt_Normal">XI. Le prophète de la Démocratie : Whitmann.</p>
+          <p style="txt_Normal">XII. Le dernier métaphysicien de l'Amérique : William James.</p>
+          <p style="txt_Normal">XIII. La Femme américaine.</p>
+          <p style="txt_Normal">XIV. Poètes d'hier, d'aujourd'hui, de demain. </p>
+          <p style="txt_Normal">XV. Les trois grands Présidents : Washington, Lincoln et Wilson. La nouvelle Atlantide.</p>
+          <p style="txt_Normal">M. Jean Richepin qui parle parfaitement l'anglais, est plongé tout le jour dans des bouquins anglais — ou plutôt américains. — Il découvre des chefs-d'œuvre et y prend un plaisir infini... Un plaisir moindre évidemment que celui qu'il donnera à son auditoire par sa parole évocatrice.</p>
+          <p style="txt_Normal">Ces conférences paraîtront toutes dans le Journal de l'Université. Toutes les poésies, toutes les pages d'auteurs célèbres lues par M. Jean Richepin, seront données dans le texte original, c'est-à-dire en anglais avec la traduction en regard... Cela sera une excellente leçon d'anglais — dans un temps où tout le monde doit apprendre et savoir cette langue désormais mondiale et cela donnera au journal un intérêt original et classique.</p>
+          <p style="txt_Normal">PIERRE S.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

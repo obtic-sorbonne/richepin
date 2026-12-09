@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1917</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1917-07-21</term>
+        <term type="title">Les mères françaises en Italie</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Ciné-Journal</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Les mères françaises en Italie », <hi style="typo_Italique" rend="italic">Ciné-</hi>Journal, 21 juillet 1917, p. 10.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le film bien connu de Jean Richepin ayant été recommandé par le bureau de propagande française, la maison <hi style="typo_Italique" rend="italic">Cinès</hi> s'est fait un plaisir et un devoir de prendre à sa charge ce film en Italie pour faire œuvre agréable à la France. Elle a fait, d'accord avec la maison Eclipse, modifier une ou deux scènes pour les rendre plus claires au public italien. Elle a fait voir de nouveaux tableaux de guerre française qui sont intercalés dans la deuxième partie et qui forment ainsi une propagande excellente, et elle a lancé le film à grands renforts de publicité dans toute l’ltalie.</p>
+          <p style="txt_Normal">A Rome, au <hi style="typo_Italique" rend="italic">Théâtre Cinès</hi>, le succès a été énorme. Plusieurs ministres, des Ambassadeurs, toute la haute Société ont beaucoup applaudi : Sarah Bernhardt, Signoret et les héroïques Mères Françaises.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1917</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1917-01-20</term>
+        <term type="title">Un Académicien en Cour d’Assises</term>
+        <term type="author">André Reusse</term>
+        <term type="publisher">Hebdo-film</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">André Reusse, « Un Académicien en Cour d’Assises », <hi style="typo_Italique" rend="italic">Hebdo-film</hi>, 20 janvier 1917, p. 1-2.</head>
+          <p style="txt_Normal">Le monde est bien pourri !</p>
+          <p style="txt_Normal">Cette fois l’exemple vient de haut et les derniers défenseurs de l’infâme cinéma n’ont plus qu’à la fermer. L’Académie <hi style="typo_Italique" rend="italic">elle-même</hi>, la sacro-sainte A-CA-DE-MI-E FRANCOISE. Temple de toutes les vertus ancestrales et de l’Immortalité, devient celui de l’Immoralité et du Vice moderne. L’Académie paye tribut à l’Ecole du Crime qui va, jusque dans son sein, recruter maintenant ses élèves. Attendons-nous donc, dès lors, à voir figurer au rôle de la prochaine session d’assises, le procès Anatole France ou l’affaire Maurice Barrès, par exemple. Je m’efforce, dès maintenant, à me figurer, au banc des inculpés, Mgr Duchesne ou le marquis de Vogüé, membres de la redoutable bande du « Masque-qui-étreint ». Ça ne manquerait certes pas d’allure. Et quelle belle occasion pour Téry-l’intègre d’aller s’asseoir sur leur fauteuil vacant et de prononcer en leur place, le discours annuel sur les Prix de vertu. N’est-ce pas ?</p>
+          <p style="txt_Normal">Quoiqu’il advienne, la gangrène a gagné la docte Assemblée et l’un de ses plus fermes soutiens vient de tourner mal (ce qui ne veut nullement dire que ce qu’il a « tourné » soit raté !) Oui, le grand, l’illustre, le génial Chantre des gueux, de la Mer et de tant d’hymnes plus sûrement immortels que leur auteur, notre cher et admiré Richepin, voue désormais son talent, ses facultés et ses énergies à servir, lui Prêtre magnifique du verbe, l’Art muet du Geste ! Richepin, Jean Richepin, de l’Académie française, s’est fait naturaliser cinématographiste. Je répète pour ceux qui ont l’oreille dure : Richepin fait maintenant du cinéma !... Pierre Decourcelle est bien coupable !!</p>
+          <p style="txt_Normal">Car – je puis bien vous l’avouer maintenant ! – Pierre Decourcelle (et c’est son secret désespoir)) n’a rien écrit des « Mystères d’Elaine » ni des « Exploits de New-York », rien écrit que sa signature, au bas de chaque feuilleton. Le reste ? Ah ! le reste, il y a longtemps que devant le style châtié et le tumultueux envol de pensées qui assurèrent le succès colossal de ces œuvres, j’avais reconnu, moi, la « patte » spéciale du Maître, l’imagination ardente et fertile du poète, la sûreté de langue de l’orateur. Dès le premier sous-titre, je m’étais écrié : « Pas d’erreur ! ça, c’est de Jean (je tutoie Richepin dans mon for intérieur. Entre grands hommes, n’est-ce pas…) Sale coup pour la fanfare ! ça lui jouera un mauvais tour, tu verras. » Et je vois !</p>
+          <p style="txt_Normal">Et puis, celui-là, il n’y va pas par quatre chemins : comme c’est un Maître, son coup d’essai est un coup de dito. Et v’lan ! Et v’lan ! En deux scénarios, en deux seulement, il trouve moyen de prêcher le meurtre et l’immoralité, c’est-à-dire d’assumer la responsabilité des deux crimes pour lesquels on demande notre tête : <hi style="typo_gras" rend="bold">Mères Françaises</hi> nous fait assister à des scènes de tuerie qui enseigneront certainement aux loupiots Turmel l’art de faire bobo à leurs petits camarades. Quant au <hi style="typo_gras" rend="bold">Chemineau</hi>, c’est du propre ! Tout le monde saint, en effet, et nu n’en ignore, que ce glob-trotter purotain n’est qu’un ignoble anarchiste, couchant où il peut et avec la celle qu’il trouve. En sorte qu’il fait des p’tiots à de braves jeunesses qu’il détériore ainsi sans pudeur et qui sont obligées de se faire ensuite épouser par de vieux messieurs pas trop clairvoyants, mais galeteux. Et dire que c’est pour montrer ça à nos enfants (je n’en avais pas encore à cette époque, mais ça n’affaiblit en rien mon raisonnement !) qu’on subventionnait l’Odéon ! Et dire que nous allons retrouver ces turpitudes à l’écran ! Ah ! je vous en supplie {2} Seigneur, mon Dieu, faites que nos sages gouvernants nous favorisent au plus tôt d’une nouvelle taxe : nous l’aurons bien gagnée !</p>
+          <p style="txt_Normal">Tout de même, dites-moi donc, Messieurs de la Chambre, vous qui demeurez sourds comme des pots du même nom à nos plus instantes prières, à nos plus justes revendications, auriez-vous, par hasard, l’incongrue prétention de détenir entre vous tous le quart du patriotisme et de l’intelligence que possède dans son seul doigt un simple Richepin ? Non, n’est-ce pas ? Eh bien, austère Turmel, pudibond Jobert, et autres copains de l’assiette au beurre, ne croyez-vous pas que le dénommé Richepin vient de flanquer un joli soufflet, bien français, celui-là, à vos théories sur le cinéma démoralisateur ? Que vous soyez, chacun, l’élu de quelques imbéciles (il y a tant de gens en France, qui ne lisent pas l’<hi style="typo_gras" rend="bold">Hebdo</hi>, vu son tirage limité !) c’est parfaitement votre droit. Mais lui, notre Richepin, le glorieux enfant de France, son talent en a fait l’Elu du pays tout entier ; et de le voir se ranger à nos côtés pour magnifier notre Art, ceci nous console de vous, car c’est l’apothéose de notre propreté et le sûr garant de notre valeur morale. Envoyez-nous, maintenant, en Cour d’assises : nous y seront, le front joyeux, en bonne compagnie !</p>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">seul</hi> cinéma « école du Crime » ? Ecoutez donc cette très authentique anecdote : L’autre jour, après un bon déjeuner (j’avoue mon crime, impardonnable en temps de guerre : j’étais un peu… gai. Sacré Couchemann, va !) j’eux l’idée passant devant, d’entrer un moment au Palais de Justice. Une salle bondée, surchauffée, incommode me tend les bras. J’y tombe. Je reconnais au hasard du lorgnon quelques hautes personnalités de la partie : le Procureur Lescouvé, le Président Monier, Mes Henri Robert, Chenu, Labori, etc., etc. Nombreuse assistance : des dames, beaucoup de dames. (On jugeait un crime passionnel). Je trouve une modeste place entre deux matrones rebondies qui m’écrasent de leurs charmes ; et le drame commence. Il s’agissait d’un pauvre bougre de soldat (qui me dira pourquoi ceci ne se passait pas au Conseil de guerre ?) brave paysan de son métier et que sa bonne conduite au corps avait fait élever au rang de sous-officier. Le malheureux, au cours d’une perme, avait eu le malheur de céder aux avances d’une pierreuse avec laquelle il s’était tellement affiché, qu’un officier le rencontrant, l’avait vertement semoncé, ce à quoi l’autre avait riposté en levant la main sur son supérieur. Puis, effrayé de son acte, il n’avait osé rejoindre et s’était laissé porter déserteur. La sirène de trottoir, affiliée à une bande d’apaches, n’avait pas eu de peine à y embaucher son amant affolé. Une existence infernale, rixes, cambriolages, etc., commença pour le pôvre. Puis, la drôlesse un beau jour le plaqua pour suivre un boxeur ou un gars d’abattoir, je ne sais. Fou de honte et de désespoir, l’abandonné se mit à la recherche de sa maîtresse. Il la rencontre un soir. Explication orageuse. La femme refuse de retourner avec lui. Il la tue. On l’arrête. </p>
+          <p style="txt_Normal">Sous l’influence d’un récent pomard (Sacré Couchemann, va !) et dans la tiédeur des volumineux nichons qui m’encadraient en m’oppressant, je m’étais un peu assoupi et rêvais en m’imaginant ouïr des musiques célestes. Un brusque coup de coude me réveilla. Je regardai.</p>
+          <p style="txt_Normal">Tonnerre de Dieu ! Je m’étais trompé de bâtiment : j’étais à l’Opéra-Comique et l’on jouait « Carmen ». Dans les loges, des jeunes filles du monde se pâmaient sous l’œil énamouré de leurs fiancés (Sacré Couchemann, va !)</p>
+          <p style="txt_Normal">Or, quelle jeune fille du monde – dites-moi, Jobert Turmel, vous qui avez des demoiselles – l’audition de « Carmen » a-t-elle incitée à faire la bombe ? Et lequel de nos braves poilus a pris modèle sur Don José ? A ça, vous vous foutez du monde, mes braves. Et nous sommes assez poires pour vous coller quinze mille balles, libres de toute taxe, pour cette singulière besogne ?</p>
+          <p style="txt_Normal">Le crime ? L’Immoralité ? Ils sont plus vieux que vous et moi. Je n’en suis pas même l’inventeur. Ils datent, le premier de Caïn, le second d’Eve, qui, seule « beau sexe » de l’époque, dut forcément s’adresser à ses fils pour… causer de notre monde moderne dont elle fut, si j’ose dire, la première mise de fonds. Or, je puis à peu près jurer que, de ce temps-là, le cinéma et les films policiers ne faisaient pas encore recette, Pierre Decourcelle n’étant pas inventé. De même du temps de Néron l’Incendiaire d’Œdipe l’Incestueux, d’Horace le Fratricide, si ardemment célébrés à la Comédie-Française (subventionné) pour l’édification de nos collégiens, qui n’en deviennent pas des crapules pour ça !</p>
+          <p style="txt_Normal">Allez-y, Messieurs ! Collez-nous, et parcimonieusement encore, le gaz à l’eau – le gaz à sale eau même ! – Accablez-nous, nous <hi style="typo_Italique" rend="italic">seuls</hi>, de taxes écrasantes. Nous paierons, confiants dans la proche revanche que nous promettent de futures élections. En attendant, dame, je regarde, triste et pensif, s’enfuir nos pauvres argents et je me surprends à murmrer, comme le brave <hi style="typo_gras" rend="bold">Chemineau</hi> de Richepin</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Je pense aux blés coupés qui ne sont plus les nôtres,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Et dont les épis mûrs font du pain pour les autres !</hi>
+          </p>
+          <p style="txt_Normal">Hélas !</p>
+          <p style="txt_Normal">André de Reusse. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

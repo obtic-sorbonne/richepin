@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1916</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1916-09-16</term>
+        <term type="title">M. Jean Richepin devant la Guerre</term>
+        <term type="author">Georges Pioch</term>
+        <term type="publisher">Les Hommes du jour, Annales politiques, Sociales, Littéraires et Artistiques</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Pioch, « M. Jean Richepin devant la Guerre », <hi style="typo_Italique" rend="italic">Les Hommes du jour</hi>, <hi style="typo_Italique" rend="italic">Annales politiques, Sociales, Littéraires et Artistiques</hi>, 16 septembre 1916, n.p. </head>
+          <p style="txt_Normal">Un jour, à la Comédie-Française, au cours d'une répétition de <hi style="typo_Italique" rend="italic">Macbeth</hi>, M. Jean Richepin voulut bien me faire l'honneur de s'emporter publiquement contre moi. J'en pus déduire, contre toute modestie et, même, contre tout espoir, que ma critique ne lui est point indifférente.</p>
+          <p style="txt_Normal">Il ne m'eût pas déplu qu'il fût invulnérable : une longévité aussi étonnante que la sienne n'étant pas incompatible à l'insensibilité. Pourtant, je l'avoue, j'appris sans déplaisir que la grandiloquence, même lorsqu'elle a rempli une vie aussi longue déjà que celle de M. Jean Richepin, ne bétonne pas toujours ses élus.</p>
+          <p style="txt_Normal">À dire vrai, M. Jean Richepin ne parlait pas alors à ma personne ; et si je fus informé de cet incident anodin, c'est qu'un rapport obligeant m'en fut fait par mon cher confrère M. Marcel Habert, qui est un homme très brave et très courtois. Je crus comprendre que, se trompant jusqu'à comparer mon mérite balbutiant à son mérite formidable, M. Jean Richepin avait pu penser que je niais ce dernier. Je le rassurai de mon mieux ; et, l'occasion m'en étant offerte dans <hi style="typo_Italique" rend="italic">Gil Blas</hi>, je lui fis publiquement savoir que, non seulement je ne nie point son talent, mais que celui-ci m'apparaît mirifique, énorme, colossal, éléphantin, mastodontoïdal et pyramidal.</p>
+          <p style="txt_Normal">Me risquant même à parler je sacrifiai à la vérité jusqu'à dire que ce rhéteur prodigieux rutile, déborde, ruisselle, écume, retentit, éclate et pète de tout le talent que je serais humilié d'avoir.</p>
+          <p style="txt_Normal">Considérons-le. Intempérant, incontinent, monstrueux, — au sens latin du mot, — il s'étale dans la facilité littéraire ; il s'y vautre. Un cynisme le remplit, qui lui vient de savoir tous les mots. Mais il apparaît qu'il les connaît surtout par leur prestige, et qu'il les aime mieux pour le bruit qu'ils peuvent faire que pour ce qu'ils avouent d'humanité sincère, vieille et douloureuse.</p>
+          <p style="txt_Normal">Ils ne vivent pas pour lui comme des êtres, confidentiels, qui se souviennent d'être, depuis longtemps, de ce monde, et qui témoignent, par leur émotion délicate, de toute la misère comme de toute la gloire humaine.</p>
+          <p style="txt_Normal">Ils séduisent M. Jean Richepin s'ils sont d'or ou de pourpre, et, partant, aptes à se réunir dans une pompe théâtrale. Ils ne le convainquent point si la simplicité d'une condition laborieuse est en eux. Ils lui ont livré leur éclat. Mais ils lui refusent leur secret, et ce mystère attendri qui est celui des âmes. Voilà pourquoi sans doute, nous trouvons difficilement parmi tant de vers toujours sonores, souvent redondants et parfois remarquables, parmi tant de vers, de vers et de vers issus de M. Jean Richepin, celui qui-serait signé d'un naturel et vrai poète, celui qui, survivant à l'émoi qu'il suscite, est créé pour la conquête unanime des cœurs et pour l'éternité. Voilà pourquoi il n'est poète un peu digne de ce nom qui, malgré quelques bonnes pièces truculentes de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et quelques fragments vigoureux de <hi style="typo_Italique" rend="italic">La Mer</hi>, - ne soit prêt à donner toute l'œuvre de M. Jean Richepin pour un seul vers de Verlaine, où la nuit, l'amour et la foi ont chanté. Voilà, enfin, pourquoi, s'il est fort difficile et, d'ailleurs, peu souhaitable d'atteindre à la tumeur de talent que l'auteur des <hi style="typo_Italique" rend="italic">Truands </hi>réalise dans la production littéraire ; il n'est personne qui, s'il fut, un jour, simplement ému et docile au rythme de son cœur, ne puisse prétendre à être plus authentiquement un poète que M. Jean Richepin. L'œuvre de ce romantique forcené, de ce Murger aggravé de muscles, c'est une montagne de mots brillants vernis, et comme métalliques, – une montagne de mots sur une montagne de tropes ; et, couronnant le tout, une pensée incertaine, délirante, chavirante, toujours en décor et toujours séduite, toujours scandaleuse et, pourtant, toujours bourgeoise : un éclat d’allumette, fusant et sans durée. </p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">***</p>
+          <p style="txt_Normal">Si M. Jean Richepin marquait parmi les caractères, on pourrait, je crois, le définir ainsi : l’homme trompé par ses dons. Aucun ne lui fut refusé. Il leur doit son prestige, mais, aussi, sa disgrâce. </p>
+          <p style="txt_Normal">S’il est aujourd’hui un vieillard trop jeune, c’est qu’il fut un adolescent trop précoce. Grand, beau, sain, athlétique, sonore de parole, ample de geste, verveux, spontané, pléthorique, il ne pouvait qu’émerveiller. Il y manqua si peu qu’il s’émerveille encore de lui-même. Il aura suffi ainsi à tout son horizon.</p>
+          <p style="txt_Normal">Qu’a-t-il manqué pour un tel homme fût hautement exemplaire, et pour qu’une telle œuvre survécût aux étonnements souvent admiratifs qu’elle provoqua ? Les détracteurs de M. Jean Richepin répondent : « Le génie d’un Hugo. » N’étant point de ceux-là, je n’opposerai pas la Butte Richepin à l’Himalaya Hugo.</p>
+          <p style="txt_Normal">Ce qui a manqué à M. Richepin, c’est moins le génie, sans doute, que ce goût précis, cette faculté de choisir, cette volonté du sacrifice qui réunissent dans l’Ordre les dons les plus épars et qui, d’un écrivain peu abondant, – tel mon inoubliable ami Jean Moréas – font parfois un grand poète.</p>
+          <p style="txt_Normal">Non seulement M. Jean Richepin n'a jamais entrepris contre sa veine pléthorique, mais il s'est complu à l'exagérer. Enclin au tréteau, il y a fait monter, en même temps que lui, tout ce qu'il peut avoir de commun avec la vie. Il a théâtralisé, si je puis ainsi dire, ses origines elles-mêmes. Le recevant à l'Académie-Française, M. Maurice Barrès lui disait avec une ironie supérieure : « A vous en croire, vous descendriez d'un couple de Touraniens qui s'arrêtèrent, voilà deux siècles, en Thiérache. » Mais la réalité veut que M. Jean Richepin soit Picard, comme bien d'autres. Ce désir de se tromper soi-même pour « épater le bourgeois » nous fait suffisamment comprendre qu'il ait toujours nourri dans ses Gueux des ambitions académiques, et qu'il ait donné un cœur de gendarme au <hi style="typo_Italique" rend="italic">Chemineau</hi>. Il nous fait comprendre, aussi, pourquoi tout ce qui pourrait ennoblir, dans notre jugement, M. Jean Richepin — : l'affection qu'il montra aux réprouvés, ses révoltes contre Dieu, son adhésion aux réfractaires, le temps qu'il fit, comme débardeur, dans le Travail nécessaire et sans gloire, etc., — contribue, aujourd'hui, à nous irriter contre lui. Son œuvre étant maintenant dans le repos qu'il lui donne en brûlant tout ce qu'il a adoré et en adorant tout ce qu'il a brûlé, nous devons convenir qu'il fut la proie de sincérités successives et toujours contradictoires, ou qu'il n'a jamais été sérieux. Non seulement il a grossi, mais</p>
+          <p style="txt_Normal">il a faussé tout ce qu'il a chanté : la Révolte, l'Athéisme, la Misère, l'Amour charnel et, s'ils ne sont pas avilis par la vanité qu'il en a faite en vers ou en prose, c'est qu'ils ne, peuvent pas l'être. Au résumé, un lauréat de l'Ecole Normale qui a fait longtemps l'école buissonnière, un bourgeois qui n'a cessé de jeter sa gourme qu'en prenant un peu de ventre et des cheveux blancs. Et c'est tout naturellement que</p>
+          <p style="txt_Normal">le « costaud » qui, le bras ceint d'un anneau d'or, tombait des lutteurs forains, a fini chez Mme Yvonne Brisson, née Sarcey, et que la veine grossière d’où jaillirent <hi style="typo_Italique" rend="italic">les Blasphèmes</hi> s’est assouplie aux convenances des jeunes filles qui touchent à tout dans l’<hi style="typo_Italique" rend="italic">Université des Annales</hi>. Il n’a eu, pour réussir dans ces Invalides lucratifs, qu’à résigner quelques-unes de ses nombreuses sincérités. Quant aux dons, ils n'ont pas, hélas ! périclité ; et la même voix de bonimenteur qui invectivait contre Dieu, le même geste athlétique qui « réclamait un gant », suffisent à l'édification des pucelles qui recherchent studieusement pourquoi l'homme est dit « le roi de la Création ». Ce dont leurs mères et nous-mêmes ne saurions douter quand nous constatons que M. Jean Richepin est si bien conservé…</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">***</p>
+          <p style="txt_Normal">Si la place ne m'était pas strictement mesurée, je vous dirais comment s'y prit M. Jean Richepin pour ne laisser à personne le soin de créer le symbole de sa production littéraire. Reconnaissons qu'il y suffit d'un seul geste, et remercions les électeurs d'Hirson, et, particulièrement, dans cette ville, les partisans de M. Ceccaldi, qui l'incitèrent, par leurs cris, à nous fournir, quant à notre jugement sur son œuvre, une conclusion que nous n'eussions certainement pas trouvée.</p>
+          <p style="txt_Normal">Spectateur de cette révélation, je m'en suis fait l'insuffisant historien dans un livre paru en juin 1914. J'y renvoie le lecteur qui voudrait savoir comment elle s'accomplit (1).</p>
+          <p style="txt_Normal">Voilà deux ans, j'eusse craint de mériter le titre de « Saligaud » que les Hirsonnais, devenus soudain moralement hirsutes, décernèrent alors à M. Jean Richepin, en ne m'en remettant pas au latin du soin de faire valoir la chose. Mais, aujourd'hui que le militarisme est à son comble, nous avons fait assez de progrès intellectuels pour que les plus prudes de nos compagnes trouvent tout naturel de parler le langage des camps, et, particulièrement, celui de l'artillerie-montée. Je puis donc dire, sûr d'être compris et de ne blesser personne, que, dans la faveur d'un dimanche d'avril, M. Jean Richepin « tailla la plus belle basane » qui, sous le ciel de Thiérache, ait jamais requis la sympathie de l'électeur et procréateur français.</p>
+          <p style="txt_Normal">Quelle ampleur ! quelle sincérité ! quelle maîtrise ! Toute une virilité s'y confiait. Tout un génie s'y avoua.</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">** *</p>
+          <p style="txt_Normal">Que vouliez-vous que fît devant la guerre un homme si bien doué ? On pouvait craindre, certes, que l'inquiétude où il est de sa propre chair — : son fils cadet a été blessé ; son fils aîné risque sa vie tous les jours —, que l'excès des maux qui nous assiègent, que la Passion où toute la jeunesse d'Europe est contrainte, que la plus grande Pitié qui fût jamais sous le ciel, n'eussent assez de pouvoir, ne fussent éclatants d'assez de sang, d'assez de larmes, pour réduire au sérieux, à la sobriété de l'émotion et de l'expression, cet académicien quasi-torrentiel. </p>
+          <p style="txt_Normal">Mais M. Jean Richepin n'eût plus alors été M. Jean Richepin. Il est resté lui-même. Et comment ! D'autres, en France, en Italie, en Suisse, m'ont précédé dans l'appréciation des articles où, depuis deux ans, il s'assouvit, dans un style invraisemblablement éjaculatoire. Le sentiment qu'il a inspiré ainsi au public et aux critiques est unanime ; j'y insisterais avec autant de vanité que de cruauté.</p>
+          <p style="txt_Normal">On pouvait espérer plus. Et M. Jean Richepin peut toujours le plus. Celui-ci s’est, naturellement, traduit, si je peux ainsi dire, sous les espère0s d’une nouvelle « taille de basane ». Le geste, en l’occurrence, a été remplacé par un sonnet, si théâtralement, ni naïvement épanoui dans la truculence, que son auteur ne le pouvait terminer que par… la seule rime compréhensible que, jusqu’à présent, on ait trouvée à <hi style="typo_Italique" rend="italic">perde</hi>. Elle a jailli de M. Jean Richepin avec un tel naturel qu’il a bien fallu que, dans ce beau pays de France où Bacchus, couché sur les coteaux, a trop d’esprit pour ne pas répugner à la nudité de Noé, tout le monde se bouchât le nez. Seuls, les plus résistants ont ri.</p>
+          <p style="txt_Normal">Un journal allemand nous a laissé entendre que c’est là ce que fit Guillaume II, à qui le sonnet, ou la « taille de basane », était dédié.</p>
+          <p style="txt_Normal">Amusé par un autre acteur, si anodin ! cet acteur impérial, dont nous ne pouvons plus sourire comme de M. Jean Richepin, cet acteur monstrueusement tragique, terriblement stupide, le plus odieux et le plus néfaste de tous, a pu, une seconde, se distraire de l’épouvante qui le suit, de la réprobation qui le cerne du remords qui, peut-être, le traque. Ce monarque condamné à la blancheur des sépulcres a pu retrouver, un instant, quelque couleur, et penser à autre chose que la mort, sa complice et son juge dernier. Il a pu rire, il a ri !... Et c’est un académicien français qui a remporté cette victoire !!! C’est un représentant officiel de l’esprit français qui a pu procurer ce soulagement au plus haïssable comme au plus méprisable des hommes. C’est un Français qui a pu, dans l’ivresse ordinaire de ses dons, de sa grandiloquence, de son sens théâtral, infliger cette façon de démenti à toute la France, si belle, si noble, si vénérable par le fertile silence où elle recueille la douleur qui accable les plus laborieux, les plus utiles comme les plus meurtris de ses enfants, par sa répugnance à toute forfanterie, par la gravité, par la pudeur de son cri douloureux, si vivant, si profond…</p>
+          <p style="txt_Normal">M. Jean Richepin a pu faire rire Guillaume II !!! Si l’irresponsabilité n’était pas à l’origine de notre être, quel homme, je vous le demande, serait, aujourd’hui, aussi définitivement châtié que le « tailleur de basanes » du Palais-Mazarin ?</p>
+          <p style="txt_Normal">GEORGES PIOCH</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

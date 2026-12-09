@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1920</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1920-09-04</term>
+        <term type="title">L’Âme américaine par Jean Richepin</term>
+        <term type="author">André Billy</term>
+        <term type="publisher">L’Œuvre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">André Billy, « L’Âme américaine par Jean Richepin », <hi style="typo_Italique" rend="italic">L’Œuvre</hi>, 4 septembre 1920, p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Ce n'est plus un paradoxe, c'est devenu un lieu commun que de dire « La meilleure histoire du bolchevisme se trouve encore dans Dostoïevski » ; histoire sinistre, d'ailleurs, et peu propre à nous induire en optimisme. Un article du philosophe russe Chestoff, dans le <hi style="typo_Italique" rend="italic">Mercure</hi> du 1<hi style="typo_Exposant" rend="sup">er</hi> septembre, résume bien, du point de vue actuel, la leçon contenue dans l'œuvre du grand romancier. Tous ces fous, tous ces « possédés », tous ces hallucinés qui vont gesticulant à travers les pages de ses livres, ne sont-ils pas les mêmes hommes dont nous parle M. Chestoff et qui considèrent comme leur devoir « de ne pas admettre la réalisation du royaume des cieux sur la terre et de lutter avant tout contre l'idéologie de l'esprit petit-bourgeois de l'Europe occidentale ? Faire sauter l'Europe et la Russie plutôt que de laisser les hommes perdre de vue le seul bonheur digne d'être désiré, le bonheur des cieux, voilà en dernière analyse, d'après M. Chestoff, le profond dessein des mystiques de Moscou. Ceux d'entre nous qui avaient relu Dostoïevski à la lueur des événements d'aujourd'hui n'en éprouveront pas de surprise.</p>
+          <p style="txt_Normal">La grande importance de Dostoïevski pour la compréhension du phénomène bolcheviste pose d'une façon générale la question du rôle que la littérature devrait jouer dans les rapports de peuple à peuple. Les diplomates négligent trop les indications qu'elle leur propose. Avant de reconnaître Wrangel, M. Paléologue... Mais c'est assez parler de l'âme russe. Passons à l'âme américaine. Voici sur elle un gros livre de M. Jean Richepin, un gros livre dont le modèle pourrait servir en vue d'une compilation analogue sur l'âme slave : <hi style="typo_Italique" rend="italic">L'âme slave à travers quelques-uns de ses interprètes</hi>. J'offre l'idée gratis à qui voudra la réaliser. Je ne sais si elle serait d'un gros profit matériel pour l'éditeur ; mais d'un profit intellectuel pour le lecteur, c'est certain, et notamment pour M. Paléologue...</p>
+          <p style="txt_Normal">Le livre de M. Jean Richepin est formé de douze conférences dont le texte nous est restitué dans sa forme orale improvisée. On dit que les orateurs du Palais-Bourbon mettent leur coquetterie à redresser sur la sténographie de leurs discours les écarts et trivialités de langage où le mouvement de l'inspiration les entraîne parfois. M. Jean Richepin se soucie moins, semble-t-il, d'altérer après coup son éloquence naturelle. Il est juste d'observer qu'il parle bien du premier jet et que chez lui l'observance de la syntaxe est en quelque sorte innée. Il peut se fier à ses réflexes ; il s'y fie en effet et cet abandon où il se laisse aller charme à la Lecture, comme il charme à l'audition. La cordialité, la chaleur, la vigueur de son accent se perçoivent entre les lignes et communiquant une impression d'aise d'autant plus agréable que le plus souvent les conférences qu'on publie en volume sont gâtées et rendues presque illisibles par un ton professoral fort assommant. Nul n'est moins professeur, moins pédant que M. Jean Richepin. L'animation, le don de vie qui lui est propre, lui permet de faire disparaître l'ingrat appareil de l'érudition dans le flot à la fois facile et mouvementé de son incomparable verve.</p>
+          <p style="txt_Normal">Douze conférences, donc, et la, première traite des Peaux-Rouges, et l'interprète de l'âme peau-rouge, si je puis dire, fut Longfellow, auteur de <hi style="typo_Italique" rend="italic">The Song of Hiawatha</hi>, poème en vingt-deux chants, dont la conclusion développe cette idée essentiellement américaine : « Le flux de la civilisation, certes, a toujours marché de l'est à l’ouest. C'est une des lois auxquelles le monde moral, comme le monde physique, obéit sans qu'on en connaisse les causes ; mais l'humanité, qui les suit, peut en constater les effets anciens et en prévoir des effets nouveaux. Ecoutez Hiawatha. ! La civilisation revient désormais de l'ouest à l'est. C'est le vent d'ouest qui nous la rapporte. Elle n'a plus rien à faire là-bas. Pourquoi rentrerait-elle en Asie pour recommencer l'éternel retour ? La civilisation a été de l'est vers l'ouest ; elle va maintenant de l'ouest vers l'est. C'est le vent d'ouest qui nous la rapporte... » Il fut un temps où la parole du président Wilson pouvait, faire croire à la réalité transcendante de cette idée essentiellement américaine.</p>
+          <p style="txt_Normal">M. Jean Richepin nous conte ensuite le drame de la mêlée des races sur le sol libre des Etats-Unis et, pour l'illustrer, il emprunte cette fois des citations à des auteurs contemporains : à un Danois, M. Sicob A. Rüs, à un Allemand, M. Otto Kahn, qui, à vrai dire, ne fait pas de littérature, mais ne s'en porte pas plus mal. (M. Otto Kahn, de Mannheim, est financier) ; à M. John Finley, qui veut voir dans les premiers colons français le ferment générateur de l'âme américaine ; à un ingénieur, enfin, du nom de Thomas Benton, tout aussi affirmatif que M, Finley, en ce qui concerne l'influence des qualités françaises dans la formation du caractère national de ses compatriotes. Nous aurions mauvaise grâce à nous montrer moins assurés que MM. Finley et Benton des vertus vivifiantes de notre vieille race.</p>
+          <p style="txt_Normal">Les années s'écoulent et l'éloquence de M. Richepin fait de même, toujours brillante et entraînante. L'âme américaine, au XVIII<hi style="typo_Exposant" rend="sup">e</hi> siècle, c'est Washington, c'est Franklin. ; au XIX<hi style="typo_Exposant" rend="sup">e</hi>, c'est Abraham Lincoln et c'est Emerson. C'est aussi Edgar Poë, Walt Whitman et Mark Twain. M. Jean Richepin n'ose pas avouer qu'il goûte peu Mark Twain. Par contre, il analyse très justement l'essence de l'humour américain et il la définit d'un mot : la férocité : « La chose, au reste, s'explique tout de suite. C'est un peuple enfant, jeune, à peine sorti de la jeunesse. Puisqu'il a toutes les belles qualités, tout l'élan de la jeunesse, il est tout naturel qu'il en ait aussi les défauts. »</p>
+          <p style="txt_Normal">De la littérature moderne américaine, M. Jean Richepin n'a voulu retenir qu'un nom : Alan Seeger, poète de talent, mort pour la France. Mais les Etats-Unis comptent présentement d'autres écrivains de mérite que le conférencier eut à bon droit loués, s'il en avait eu le loisir. Nous ne connaissons pas assez la littérature américaine d'à présent. Pour si médiocre qu'elle soit dans son ensemble — au fait, l'est-elle beaucoup plus que la nôtre ? — elle présente quatre ou cinq individualités remarquables. Et qu'attend-on pour nous traduire les poètes de l'école whitmanienne, dont l'inspiration pourrait exercer parmi les nôtres, si anémiés, une action si, tonifiante ?</p>
+          <p style="txt_Normal">André Billy</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

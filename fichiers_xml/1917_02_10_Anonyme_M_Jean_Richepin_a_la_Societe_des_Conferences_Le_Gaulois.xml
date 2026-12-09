@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1917</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1917-02-10</term>
+        <term type="title">M. Jean Richepin à la Société des Conférences</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Gaulois</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « M. Jean Richepin à la Société des Conférences », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 10 février 1917, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Les réunions du vendredi, consacrées par la Société des conférences à la « Moisson prochaine », viennent de se poursuivre par une conférence de M. Jean Richepin sur le « Paysan ». Cette moisson prochaine, l'homme de la campagne la prépare depuis le premier jour de la guerre, y apportant, auprès de ses frères d'armes, les qualités propres qu'il tient de sa via passée près de la terre. Il faudra le recul du temps pour apercevoir dans ses détails la tâche qu'il a remplie mais elle se dessine déjà pour le spectateur d'aujourd'hui, et l'on peut dès maintenant discerner dans quelle large mesure il a contribué à former l'âme nouvelle de la France armée. La conférence de M. Jean Richepin paraîtra le 24 février dans la <hi style="typo_Italique" rend="italic">Revue hebdomadaire</hi>. Mercredi 14, à deux heures et demie « Verdun », par Mgr Ginisty, évêque de Verdun.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1916</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1916-02-26</term>
+        <term type="title">Le Livre rouge</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">L’Intransigeant</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Le Livre rouge », <hi style="typo_Italique" rend="italic">L’Intransigeant</hi>, 26 février 1916, p. 2.</head>
+          <p style="txt_Normal" rend="ad_local_normal_gras">Les atrocités allemandes résumées. Quarante estampes de J.-G, Doumergue. </p>
+          <p style="txt_Normal">Ce sont quarante estampés de J.-G Doumergue commentées par Jean Richepin et Paul Escudier et précédées d’un dessin de Léandre. Les légendes des dessins ont été prises dans les rapports officiels des gouvernements alliés, et l’artiste, d’un crayon puissant, a évoqué les scènes de sauvagerie, la cruauté imbécile, les tortures effroyables imaginées par nos ennemis. Napoléon affirmait que le croquis le plus simple lui en disait plus long qu’un long rapport. Cette opinion se vérifie une fois de plus. Ces quarante pages offrent en un puissant raccourci toute la terrible gamme des actes abominables des Allemands qu’ont appris au monde les rapports indiscutablement authentiques établis d'après des témoignages oculaires. </p>
+          <p style="txt_Normal">Tout serait à citer de l’épilogue du maître Jean Richepin, chaleureux évocateur entraînant. Voici en quels termes il s’adresse aux neutres :</p>
+          <p style="txt_Normal">« ...Témoins qui êtes désormais en possession de la vérité, de quel droit vous soustraire au devoir impérieux de la formuler telle qu’elle vous apparaît. Témoins ! impartiaux qui avez vu des faits réels, n’avez-vous point qualité pour lui être les plus sûrs arbitres ? Si vous êtes des hommes libres et même tout bonnement des hommes, rien de plus, mais des hommes ayant le respect et l’amour de leur humanité, comment ne vous sentiriez-vous pas mourir de honte, et de rage impuissante, et d’humiliation rentrée, et de mépris total pour vous-mêmes, en ayant seulement balbutié que vous vous refusez à cet arbitrage.</p>
+          <p style="txt_Normal">« ...Non, si lourd et si solidement noué sur votre bouche que soit le bâillon de la terreur vous condamnant au silence, vous ne resterez plus muets, à présent que vous avez vu ! Vous l’arracherez ce bâillon, bon pour des esclaves ! Vous ne le laisserez point étouffer dans votre gorge le cri de votre conscience libre qui veut crier au monde, son grand cri de justice, de civilisation, d’humanité, dé révolte contre l'atroce et immonde barbarie. </p>
+          <p style="txt_Normal">« Debout, donc, les peuples ! Debout, tous les peuples de la Terre ! Debout pour le verdict ! » Dans le prologue, M. Paul Escudier, député de Paris, vice-président de la commission des affaires étrangères de la Chambre, retrace les efforts faits pour endiguer pour réglementer la guerre, efforts auxquels hypocritement l’Allemagne disait apporter son concours. Puis, après avoir énuméré les forfaits commis dès le premier jour-des hostilités par nos ennemis, M. Paul Escudier continue ainsi, parlant aux membres jusqu’ici spectateurs impassibles de l’atroce mêlée j « Voilà que surgissent devant vous les martyrisés ! Resterez-vous impassibles I « Il faut que votre conscience s’élève ! II faut que vous le compreniez : le même sort <hi style="typo_Italique" rend="italic">menace</hi> les vôtres, et déjà les attentats, les incendies, les complots ténébreusement organisés sont l’indice précurseur de l’égorgement des nations.... « Heureux ceux qui, après avoir courbé leur iront devant les tombes désolées ? sa relèveront brûlants d’une sainte colère pour maudire les assassins, dont les sous-marins pirates—dignes du drapeau noir — transforment les mers en un sépulcre d’innocents. « Heureux les peuples qui oseront ériger leur glaive contre les maudits et se rangeront aux côtés des armées libératrice ? pour hâter la bonne victoire. « Ainsi magistralement présenté, ainsi luxueusement édité, « le Livre rouge », qui a déjà recueilli d’innombrables souscriptions, sera demain dans toutes les mains. Avec de pareilles publications les Français de l’avenir se souviendront</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

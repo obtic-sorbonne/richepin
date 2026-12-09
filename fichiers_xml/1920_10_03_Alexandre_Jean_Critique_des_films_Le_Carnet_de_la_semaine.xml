@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1920</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1920-10-03</term>
+        <term type="title">Critique des films</term>
+        <term type="author">Alexandre-Jean</term>
+        <term type="publisher">Le Carnet de la semaine</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Alexandre-Jean, « Critique des films », <hi style="typo_Italique" rend="italic">Le Carnet de la semaine</hi>, 3 octobre 1920, p. 18.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Je vais aujourd'hui vous parler de « Miarka, la fille à l’ours », de Jean Richepin, dont le rôle principal, celui de « la Vougne » est interprété par Réjane — il est impossible de prononcer sans émotion le nom de la grande comédienne qui, pendant quarante ans, interpréta si parfaitement nos misères de chaque jour et toutes les passions. — Ici, Réjane joue une vieille sorcière qui n'a plus foi que dans ses cartes et qui n’a d'amour que pour Miarka ; elle s'y montre surhumaine.</p>
+          <p style="txt_Normal">Le mysticisme de son attitude, ses poses, tous les détails sont autant de vérités émouvantes — quelle grande intelligence, quelle fidèle amie nous est morte là... elle était si près de nous... et lorsque l’on sait l’héroïsme qu'il a fallu à l’interprète pour jouer. — les souffrances qu’elle endurait et les fatigues quelle devait vaincre ! car elle avait l'orgueil de sa carrière et le courage héroïque...</p>
+          <p style="txt_Normal">Jean Richepin a interprété un rôle à ses côtés. La mort de Réjane l’a frappé plus que tout autre — voici d’ailleurs les lignes qu'il lui consacre — elles sont simples et vraies...</p>
+          <p style="txt_Normal">« C'est aussi, c’est surtout notre Réjane qui soudain y a donné sa foi, sa vaillance, sa passion du vrai, de l’intense, de la vie, qui a fait là ses adieux à cette vie et à l’art, en grande vivante, en grande artiste qu’elle était, sachant monter jusqu’au rêve rien que par des réalités, notre chère et bonne et si simple Réjane, en qui s’incarnait l'âme de Paris, qui est le sourire du monde.</p>
+          <p style="txt_Normal">17 août 1920.</p>
+          <p style="txt_Normal">« Jean Richepin de l’Académie française. » </p>
+          <p style="txt_Normal">... Il ne reste plus qu’un vœu à formuler. Je souhaite de tout mon cœur que le public, lorsqu'il verra cette œuvre sur l’écran, se recueille pour comprendre que celle qui de tout son génie défaillant va l’émouvoir est morte — morte pour lui — pour l’aider à gravir le chemin de la pensée qui doit l’élever peu à peu. Je souhaite que le public se recueille et voit en notre Réjane — comme une amie qui se serait dévouée et donnée à lui — pour que, une fois encore l’étreinte de l’art le saisisse et l'imprègne de sa beauté grande et souveraine.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

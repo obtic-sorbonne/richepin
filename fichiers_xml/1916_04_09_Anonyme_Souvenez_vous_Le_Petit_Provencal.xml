@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1916</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1916-04-09</term>
+        <term type="title">Souvenez-vous</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Petit Provençal</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Souvenez-vous », <hi style="typo_Italique" rend="italic">Le Petit Provençal</hi>, 9 avril 1916 p. 3.</head>
+          <p style="txt_Normal">C'est une belle ovation qui accueillit Jean Richepin à la matinée de la Sorbonne, où il fit connaître la création, sous sa présidence, de la Ligue « Souvenez-vous ! ». C’est, en effet, une Œuvre indispensable que celle qui a pour but de ne laisser jamais oublier les crimes abominables commis par les Allemands au cours de cette guerre et d’en tirer les enseignements qu’ils comportent.</p>
+          <p style="txt_Normal">La nouvelle Ligue est patronnée par les noms les plus Illustres, à la tête desquels nous remarquons les ambassadeurs, les présidents des chambres et de nombreuses notabilités de l'Institut, du Parlement, des Lettres des Arts, etc. Dans le Comité de direction nous voyons figurer MM. Jean Richepin, Paul Escudier, Herriot, Beauquier, Ch. Guernier. Romain Coolus, Ed. Benoît-Lévy, F. Laudet, l'abbé Wetterté, etc.</p>
+          <p style="txt_Normal">La tâche de la nouvelle Ligue est aussi vaste qu'importante, puisqu'il s’agit d’établir les archives écrites et photographiées des crimes allemands, et de répandre ces documents dans le monde entier. Par des livres, des conférences, des images, des commémorations, il faudra entretenir cette haine du Boche que la culture aura mise au cœur de tous les civilisés, il faudra lutter contre une nouvelle invasion des Boches et de leurs produits.</p>
+          <p style="txt_Normal">Demandez les notices au siège provisoire. 167, rue Montmartre. Les adhésions y sont reçues toute la journée et par poste. Des conférences seront organisées, des sections seront créées partout (Adhérent, 2 fr.: membre actif. 5 fr. : honoraire. 20 fr. ; fondateur, 100 francs ; donateur, 200 fr., et au-dessus).</p>
+          <p style="txt_Normal">L’adhésion à cette œuvre s'impose à tous les patriotes, à tous les braves gens de tous les pays.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
