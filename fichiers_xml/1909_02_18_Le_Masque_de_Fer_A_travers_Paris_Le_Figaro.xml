@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1909</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1909-02-18</term>
+        <term type="title">» A travers Paris »</term>
+        <term type="author">Le Masque de Fer</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Le Masque de Fer, » A travers Paris », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 18 février 1909,
+                            p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin a choisi comme parrains MM. Paul
+                            Hervieu et Frédéric Masson. A l'occasion de la séance d'aujourd'hui, M.
+                            Régnier, chef du secrétariat de l'Institut, a subi un véritable assaut,
+                            et les solliciteurs de cartes de « cintre », voire même
+                            d'« amphithéâtre » et de « tribunes », ont envahi pendant plusieurs
+                            jours ses bureaux, les équipages armoriés et les automobiles mettant un
+                            mouvement inaccoutumé dans la vaste cour d'honneur du palais Mazarin.,</p>
+          <p style="txt_Normal">C'est une belle séance qui se prépare, pour cet
+                            après-midi, à l'Institut. On y entendra de beau langage, et à l'appel
+                            d'un poète, de nobles images se lèveront sous la sévère coupole... M.
+                            Jean Richepin, vêtu de l'habit à palmes vertes, y viendra prononcer
+                            l'éloge de M. André Theuriet, son prédécesseur, et M. Maurice Barrès qui
+                            lui souhaitera la bienvenue. Si le poète des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> était de ceux qui se laissent
+                            intimider, quelque chose pourrait ajouter à son émoi, quand il pénétrera
+                            dans la salle brillante où le guetteront tant de curiosités : c'est que
+                            cette solennité académique est en réalité la première à laquelle il
+                            assiste. Oui, c'est aujourd'hui la première fois que M. Jean Richepin se
+                            trouvera sous la Coupole ; et nul, du reste, n'en pourra douter lorsque
+                            lui-même, dès le début de son discours, prendra soin de révéler ce fait
+                            piquant. Et lorsqu'ils lui feront visiter la vieille maison, qui est
+                            sienne désormais, les nouveaux confrères du récipiendaire pourront jouir
+                            à l'aise d'étonnements qui ne seront pas feints. Par une délicate
+                            pensée, les auditrices enthousiastes de Jean Richepin aux Annales ont
+                            offert au maître l'épée qu'il portera. C'est une belle orfèvrerie qu'a
+                            modelée et ciselée Falize, et qui synthétise de large façon l'œuvre
+                            tantôt tendre et passionnée tantôt mâle et robuste de Jean Richepin.
+                            L'artiste a su marier dans l'or et dans l'émail les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, les <hi style="typo_Italique" rend="italic">Caresses </hi>et la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, <hi style="typo_Italique" rend="italic">La Mer</hi>, <hi style="typo_Italique" rend="italic">la Glu</hi>, <hi style="typo_Italique" rend="italic">le Chemineau</hi>, <hi style="typo_Italique" rend="italic">Par le glaive </hi>trouvent
+                            aussi leur place dans ce délicat joyau, ainsi que les donatrices qui
+                            sont discrètement représentées sous les traits de la « Liseuse » de
+                            Jules Lefebvre, selon un noble usage ancien. Que cette coutume est jolie
+                            d'offrir à l'Immortel qui franchit le seuil de l'Institut de France une
+                            épée faite à son image et selon son esprit !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

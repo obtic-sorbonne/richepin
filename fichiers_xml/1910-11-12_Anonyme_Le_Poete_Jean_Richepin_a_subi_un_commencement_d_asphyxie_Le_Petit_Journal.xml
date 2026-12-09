@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1910_11</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">12/11/1910</term>
+          <term type="title">Le Poète Jean Richepin a subi un commencement d’asphyxie</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Petit Journal</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Le Poète Jean Richepin a subi un commencement d’asphyxie », <hi style="typo_Italique" rend="italic">Le Petit Journal</hi>, 12 novembre 1910, p. 1.</head>
+          <p style="txt_Normal">M. Jean Richepin, l’éminent poète, membre de l’Académie Française, a été victime, dans son cocquet hôtel, 8, villa Guibert, XVIe arrondissement, d’un grave accident dont les suites auraient pu lui être funestes.</p>
+          <p style="txt_Normal">L’auteur du <hi style="typo_Italique" rend="italic">Chemineau</hi> était revenu avec sa famille dans la matinée de lundi de son château des Trois-Fontaines, à Dammartin-en-Serve (Seine-et-Oise), où il avait passé tout le mois d’octobre. Les domestiques allumèrent alors le calorifère afin d’assainir l’habitation.</p>
+          <p style="txt_Normal">Tout l’après-midi, M. Jean Richepin resta enfermé dans son cabinet de travail ; le soir il dîna de fort bon appétit et alla se coucher. Au milieu de la nuit, M. Richepin se réveilla, en proie à de violentes douleurs à la tête et à des vomissements. </p>
+          <p style="txt_Normal">Le docteur Leroux, appelé aussitôt, vint donner ses soins au malade qui avait subi un commencement d’asphyxie dû à des émanations d’oxyde de carbone.</p>
+          <p style="txt_Normal">M. Richepin demeura assez souffrant pendant quelques jours, et, hier matin, complètement rétabli, il put partir pour Bordeaux.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

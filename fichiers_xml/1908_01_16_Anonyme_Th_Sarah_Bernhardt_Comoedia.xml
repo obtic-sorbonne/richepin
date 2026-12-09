@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1908-01-16</term>
+        <term type="title">Th. Sarah-Bernhardt</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Th. Sarah-Bernhardt », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 16 janvier 1908, p.4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews</p>
+          <p style="txt_Normal">C’est à une des dernières répétitions de <hi style="typo_Italique" rend="italic">La Belle au bois dormant</hi>. Francis Thomé, l’auteur de la musique de scène de la belle œuvre de Jean Richepin, ; était au pupitre et dirigeait l’orchestre. La grande artiste était en scène et disait les vers du poète, accompagnée de la musique. Pas un bruit dans la salle où, entouré de quelques amis, Jean Richepin écoutait religieusement… Le compositeur, tout à sa musique, n’arrivait pas à suivre la grande artiste… Il en était navré… et nerveux, ne cachait pas son mécontentement quand, n’y tenant plus….</p>
+          <p style="txt_Normal">– Madame, dit-il, voudriez-vous reprendre la scène…</p>
+          <p style="txt_Normal">– Ah ! non, s’écria Jean Richepin… Madame est fatiguée… Je vous en prie, mon cher Thomé, n’insistez pas.</p>
+          <p style="txt_Normal">Mais le compositeur insista si bien que Jean Richepin quitta la salle.</p>
+          <p style="txt_Normal">Malgré l’insistance, toujours, de Francis Thomé, Sarah Bernhardt ne reprit pas la scène, et tout rentra dans l’ordre.</p>
+          <p style="txt_Normal">Mais le lendemain le même incident… mais à rebours… se produisit. Ce fut Sarah Bernhardt qui demanda au compositeur de reprendre la musique, qu’à son tour elle n’avait pas bien suivie.</p>
+          <p style="txt_Normal">– Madame, répondit Francis Thomé, ce que vous demandez est tout à fait impossible ; mes musiciens sont trop fatigués et je ne puis me permettre de leur donner un surcroît de travail.</p>
+          <p style="txt_Normal">– Alors, ne put s’empêcher de dire Mme Sarah Bernhardt, vous prenez soin de la fatigue de vos musiciens et quand je vous parle de ma fatigue à moi, vous semblez indifférent !</p>
+          <p style="txt_Normal">La réponse s’imposait.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

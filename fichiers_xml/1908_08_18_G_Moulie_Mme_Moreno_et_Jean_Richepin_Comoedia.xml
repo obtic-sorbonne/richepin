@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1908-08-18</term>
+        <term type="title">Mme Moreno et Jean Richepin</term>
+        <term type="author">G. Moulié</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">G. Moulié, « Mme Moreno et Jean Richepin », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 18 août 1908, p. 3.</head>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Une conférence de Mme E. Moreno sur Jean Richepin. — En 1906, lors de la tournée en Amérique de Mmes Suzanne Desprées, Cora Laparcerie, M. Jacques Richepin dans une des conférences, données à l'Odéon sur « La Chanson moderne », s'écartant quelque peu de son sujet, avait eu l'occasion de parler de son père et avait lu quelques extraits de son œuvre « Mon petit Toutou », et la chanson qui termine « La Glu ». Malgré cela Jean Richepin n'était encore que très superficiellement connu du public argentin, on ne peut plus en dire autant aujourd'hui après l'intéressante conférence de Mme Moreno. Continuant la série de ses conférences sur les grands poètes français, elle avait pris pour thème de celle du 18 juillet le merveilleux poète de « La Chanson des Gueux » et du « Chemineau », nul mieux qu'elle n'était apte à le faire connaître et à le faire aimer. « A la cour des poètes français dont Victor Hugo est le roi, il est des princes nombreux, au premier rang desquels il convient de placer Jean Richepin ». Se limitant dans l'œuvre poétique de Jean Richepin, elle ne pouvait donner une meilleure idée de la mission du poète telle qu'il la comprit qu'en citant textuellement « Arbre de Noël, du théâtre chimérique, ce qu'elle fit avec le charme tout particulier qui la caractérise. Etalant ensuite devant son auditoire émerveillé les trésors poétiques de « ce grand distributeur de bonté et de joie », elle dit « Un vieux lapin », puis très dramatiquement la chanson de jadis que le vieux mathurin chanta à Gillioury « Y avait un' fois un pauv' gas. » Elle parla de « ces légendes qui grâce à lui vivront pour émouvoir des milliers d'êtres, et dont les charmes se seraient perdus. Pour faciliter ensuite la comparaison des deux œuvres, elle dit coup Sur coup de longs extraits du « Flibustier » et du « Chemineau », et grâce à elle, dans les applaudissements nombreux qui acclamèrent l'interprète et la conférencière, beaucoup s'adressèrent aussi au poète Qu'elle venait de faire mieux connaître et davantage aimer. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

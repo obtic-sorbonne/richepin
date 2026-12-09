@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1908-03-08</term>
+        <term type="title">Histoires d’Académiciens</term>
+        <term type="author">Saint-Georges de Bouhélier</term>
+        <term type="publisher">L’Aurore</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Saint-Georges de Bouhélier, « Histoires d’Académiciens », <hi style="typo_Italique" rend="italic">L’Aurore</hi>, 8 mars 1908, p. 1.</head>
+          <p style="txt_Normal">Ces temps derniers, l’Académie a fait beaucoup parler d’elle. En bien ou en mal, et un peu partout. D’abord, au Théâtre-Français.</p>
+          <p style="txt_Normal">Sur cette scène, on allait nous donner le <hi style="typo_Italique" rend="italic">Foyer</hi>. C’eût été, par hasard, une œuvre ardente et grande. Acceptée l’an passé, non sans difficultés, puis rendue à MM. Mirbeau et Natanson, confiée aussitôt par eux à Guitry, corrigée, refondue, adoucie d’une touche sûre, cette pièce avait été reportée au Français. M. Jules Claretie l’y avait reprise. Mise en répétition, elle allait donc passer. Dès lors, tout de suite, nous était né un grand espoir.</p>
+          <p style="txt_Normal">Car songez à quelle platitude nous avons chu ! En art, nous stagnons dans du croupissement. La routine envahit tout. Nos théâtres où jadis, triomphaient les audaces, se vouent à d’ignobles imitations. Personne n’entreprend rien, nul n’affronte le troupeau et voilà l’Europe, naguère pleine de noms et acharnée à des copies de nos Ecoles littéraires qui, de plus en plus, maintenant, s’en éloigne et refuse d’échanger son propre génie pour nos lâches recommencements.</p>
+          <p style="txt_Normal">Aussi est-ce toujours une chose remarquable qu’une représentation, sur une scène nationale, d’une nouvelle production d’un talent âpre et fort comme M. Octave Mirbeau.</p>
+          <p style="txt_Normal">Sur ce point, n’est-ce pas, nous sommes tous d’accord. Avec M. Octave Mirbeau, on aime jusqu’aux convulsions. Et puis d’ailleurs, on sait ce qu’il arrive souvent des plus scandaleuses violences littéraires. C’est avant surtout que l’on s’en inquiète. Et le lendemain de la première on n’en parle plus. </p>
+          <p style="txt_Normal">Mais M. Jules Claretie n’est pas de cet avis. Il s’est montré soudain extrêmement effaré devant quelques truculences. Il a demandé des changements. Les auteurs se sont mis d’accord pour les refuser. Et là-dessus les répétitions sont suspendues. </p>
+          <p style="txt_Normal">Eh bien, c’est là un procédé qui, pour ma part, me paraît sans excuse. Vis-à-vis d’un homme comme M. Octave Mirbeau il y a des convenances morales à observer. M. Octave Mirbeau honore grandement notre art Le Théâtre-Français s’ouvre à des auteurs dont la plupart sont loin d’avoir fait des chefs-d’œuvre et les <hi style="typo_Italique" rend="italic">Affaires sont les Affaires</hi> constituent la seule grande comédie satirique écrite depuis ces dernières années. Un directeur quelconque peut fermer son théâtre à M. Octave Mirbeau. Mais pas M. Jules Claretie. J’ai pour M. Jules Claretie une extrême déférence, pourtant qu’il me permette de le lui déclarer, en cette circonstance il me semble avoir grand tort. Car enfin pourquoi tracasse-t-on M. Mirbeau ? Parce qu’il a mis en scène un académicien et que cet académicien est une fripouille. Mais le fait de porter l’habit à palmes vertes implique-t-il toutes les vertus ? Et sans déshonorer tout un corps estimable, ne peut-on bafouer un seul de ses membres ? Il y a là une prétention assez naïve.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">N’allez pas croire que je méprise l’Académie.</p>
+          <p style="txt_Normal">Les écrivains qui la composent ne sont pas tous incolores. Quelques-uns y ont été reçus pour leur talent et l’on n’y trouve pas que des non valeurs ?</p>
+          <p style="txt_Normal">Toutefois, c’est un malheur pour la docte assemblée que M. France se soit dégouté d’y paraître. Car des hommes aussi singuliers n’y abondent pas. Et quand elle s’adjoint M. Francis Charmes, elle ne s’ajoute vraiment, pour ainsi dire, personne. Mais enfin, parmi les quarante, il est des têtes remarquables. Ainsi l’éminent M. Poincaré. Ainsi, M. Jean Richepin.</p>
+          <p style="txt_Normal">L’élection du poète des <hi style="typo_Italique" rend="italic">Gueux</hi> m’a fait plaisir. J’avoue que j’y comptais peu. Mais l’Académie a fait preuve de goût. Et tout le monde à cette occasion est de grand cœur avec elle. Nul poète, peut-être, en dépit d’une vie étrange e d’abord quelque peu débraillée et nomade n’a su mériter si bien l’estime générale.</p>
+          <p style="txt_Normal">En marge, d’apparence, et d’âme indocile, d’allure libre, avec de beaux gestes rédempteurs vers les plèbes, épris principalement de bohèmes vagabonds et de hargneries beuglant aux carrefours, il aura été le poète des réfractaires, indomptablement sincère. Notez que bien avant tout le monde, il a d’une profonde ferveur frénétique, célébré les haillonneux fous, et les farouches migrateurs. Lui-même d’ailleurs, troquant pour le hasard des routes la sécurité sédentaire de son état, il avait, tour à tour comédien, portefaix, athlète dans les foires, matelot dans les ports, expérimenté les misères, plus tard chantées. Et pour nous qui, cherchons dans l’art une expression de la nature et de la vraie vie ardemment tragique, M. Jean Richepin devait être un précurseur.</p>
+          <p style="txt_Normal">Ce que j'aime le moins de son œuvre, c'est, çà et là, certaines parties de son théâtre. Mais ses poèmes, forgés d'argot et de lyrisme, empreints de mille nuances, bouillonnants de l'azur, ses odes rudes, coruscantes de parfums et de sels, ses sonnets, tous ses chants enfin sont admirables. Et puis <hi style="typo_Italique" rend="italic">Miarka, la fille à l'Ourse </hi>a probablement devancé nos vers libristes. De sorte que ce parfait lettré, cet Inspiré âpre, éloquent, retentissant, aura pu troubler deux régénérations. Mais sur ces<lb/>points là il faudrait nous expliquer. Et je ne dispose que de quelques lignes.<lb/>Je ne puis que rappeler, en quelques traits sommaires, cette très émouvante<lb/>figure de poète.</p>
+          <p style="txt_Normal">A l'Académie, Jean Richepin est à sa place ! Son fils, le poète de <hi style="typo_Italique" rend="italic">Cadet Roussel</hi>, après un noble chant en l'honneur de son père écrivait hier, pour conclure. très justement : « Et puis il pourra<lb/><hi style="typo_Italique" rend="italic">travailler au dictionnaire</hi> <hi style="typo_Italique" rend="italic">!</hi> » J'ajoute qu'il est apte à mettre un peu d'air, de flamme, dans cette compagnie. Je suis sûr que M. Claretie ne trouverait pas auprès de M. Jean Richepin un appui contre un écrivain comme M. Octave Mirbeau. Ce n'est pas le poète du <hi style="typo_Italique" rend="italic">Chemineau</hi> et des <hi style="typo_Italique" rend="italic">Gueux</hi> qui s'effraiera d'aucune audace intellectuelle !</p>
+          <p style="txt_Normal">Il n'en est pas de même de M. Maurice Barrès.</p>
+          <p style="txt_Normal">***<lb/>M. Maurice Barrès répugne à tout écart et sa théorie des « pas dans les pas » tend à envaser l'homme dans la cendre des morts, D'ailleurs ce n'est là qu'un mot. Car, bien entendu, tous les morts ne font pas à M. Barrès de beaux modèles. Et parmi ceux qui sont couchés aux grandes ténèbres souterraines, quelques-uns continuent de lui paraître ennemis. Tel Zola qu'il vient<lb/>d'attaquer encore une fois, ces jours-ci.</p>
+          <p style="txt_Normal">A l'égard du maître épique du roman, M. Maurice Barrès professe, celte opinion qu'il était un étranger, qu'il écrivait en un style lourd et sur des matières triviales</p>
+          <p style="txt_Normal">Je regrette pour M. Barrés cette conception bien mesquine. Je ne pense pas froisser un esprit si spécial, et si orgueilleux de son étroitesse en lui montrant combien il se montre étriqué en jugeant ainsi un grand prosateur qui dépasse trop ses limites. M. Maurice Barrès ne comprend pas Zola et c'est moins par ruse politique que par impuissance, en présence des choses<lb/>énormes. On peut être un grand écrivain et manquer à certains égards de clairvoyance. M. Maurice Barrès aspire trop à s'étendre, à devenir représentatif et collectif pour ne pas sentir à quel point il est au fond de soi, fermé. Il possède une nature délicate et mystique, J'explique ainsi son aversion<lb/>pour l'art géant de Zola.</p>
+          <p style="txt_Normal">Je préfère la légitimer de cette façon à la justifier par un bas désir de<lb/>flatter sa clientèle. M. Maurice Barrès est un très rare esprit et d'ailleurs, c'est toujours ma profonde conviction que nos petites vilenies ne sont guère qu'apparentes, qu'elles servent des intérêts involontairement purs et quelles en sont des expressions superficielles.</p>
+          <p style="txt_Normal">Quoi qu'il en soit, M. Barrès aurait mieux fait de se taire. Il n'a rien à gagner à se montrer ainsi. Mais son sentiment sur ce point diffère du mien. Ne se dispose-t-il, pas à parler à la Chambre et, à propos de la translation de Zola, n'a-t-il pas le dessein de soulever un débat, d'où il sortira forcément vaincu M. Maurice Barrès est étrangement têtu. Je le comparerai à M.<lb/>Claretie....</p>
+          <p style="txt_Normal">Saint-Georges de Bouhélier.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

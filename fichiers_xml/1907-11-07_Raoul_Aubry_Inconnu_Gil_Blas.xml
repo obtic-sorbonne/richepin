@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1907_16</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">07/11/1907</term>
+          <term type="title"></term>
+          <term type="author">Raoul Aubry</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Raoul Aubry, « » Le Chemineau » à l’Opéra-Comique », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 7 novembre 1907, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Une phrase du Chemineau est entrée dans l'Histoire : « Va, chemineau, chemine ! » Un chemineau qui ne cheminerait pas ne serait pas un vrai chemineau. Le chemineau de l'Opéra-Comique a des formes splendides : il cheminera longtemps. « De chemin, mon ami, suis ton petit bonhomme », dit encore un vers légendaire. On vous signalera bientôt ce glorieux errant dans les principales villes d'Europe. Que de bâtons — de bâtons de chef d'orchestre — sa course va nécessiter !</p>
+          <p style="txt_Normal">Il fallait la réapparition de ce personnage sympathique pour réhabiliter le chemineau, discrédité par de récentes peccadilles, telles que viols, incendies, rapts, meurtres et autres brigandages anodins. La leçon qui se dégage du <hi style="typo_Italique" rend="italic">Chemineau</hi> de M. Jean Richepin est claire : voilà un gaillard qui passe, prend une jeune fille, la rend mère, disparaît, laisse à un autre le soin d’épouser la femme et de reconnaître l'enfant, puis revient s'installer au foyer de ces braves gens, y vit paisible et s'y retape, choyé de tous, puis redisparait une belle nuit. Vous trouvez cela raide ? Mais M. Jean Richepin vous démontrera qu'au contraire il n'est pas de type plus charmant, plus sympathique, et vous conviendrez avec lui que ces histoires de chemineau n'ont aucune espèce d'importance.</p>
+          <p style="txt_Normal">L'Opéra-Comique présente ce conte si joliment optimiste en des décors délicieux. Au premier acte, au bord du champ de M. Vieulle, qui est un maître Pierre au cœur dur comme son nom mais un bel artiste, les moissonneurs accomplissent leur tâche : les meules, dressées sur le sol roux, s'espacent dans le lointain, et la lumière éclatante de Juillet baigne l'horizon. L'air circule à travers les arbres, et les personnages vivent une vie véritable. C'est un tableau magistral. A l'acte deuxième, dans la maison de M. Jean Parier : un décor assez humble, pas trop, avec de la jolie lumière qui s’accroche aux fleurs de la fenêtre pour égayer les choses grises de cet intérieur rustique. C’est l’acte capital où M. Jean Périer surprend même ses plus fervents admirateurs par sa puissance de tragédien lyrique et soulève des acclamations enthousiastes.</p>
+          <p style="txt_Normal">Puis, à l'acte troisième, c'est le clair carrefour doré par l'automne, et le cabaret campagnard où quelques personnages tiennent à nous venir montrer qu'on joue la comédie, à l'Opéra-Comique, avec un art prodigieux : Mlle Thévenet, Mlle Mathieu-Lutz, M. Delvoye, M. Cazeneuve, qui donneraient des leçons à quelques sociétaires du Théâtre-Français. Et voici M. Dufranne, dont la voix incomparable et le jeu pittoresque sont captivants, et M. Salignac qui hausse jusqu'à lui, jusqu'à son talent si rare, un personnage difficile, et Mme Claire Friché, remarquable dans un autre rôle non moins ingrat. Vit-on jamais interprétation pareille ? M Jean Richepin sourit ; il pense à l'ancien Odéon.</p>
+          <p style="txt_Normal">Le dernier acte nous ramène dans la maison de Jean Périer, une nuit de Noël. La neige semble bleue sous la lune ; les flocons blancs s'amassent aux carreaux de la fenêtre, et les moindres détails de la mise en scène révèlent l'incomparable maîtrise de M. Albert Carré. On ne saurait reconstituer l'atmosphère d'un ouvrage avec un art plus sûr et plus délicat. M. Xavier Leroux, dont on acclame la superbe partition, est ravi. M. Jean Richepin, dont on applaudit le livret, est ravi. Les interprètes pleurent de joie, le public pleure d'émotion. M. Fallières, les larmes aux yeux, déclare : « Avais-je assez raison d'être indulgent aux escarpes et malandrins ? Ah ! les braves gens ! »</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

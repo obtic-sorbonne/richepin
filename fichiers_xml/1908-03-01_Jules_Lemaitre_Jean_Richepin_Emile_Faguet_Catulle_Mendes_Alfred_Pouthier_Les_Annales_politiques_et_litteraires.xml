@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1908-03-01</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Jules Lemaître</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Emile Faguet, Catulle Mendès, Alfred Pouthier, Les Annales politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jules Lemaître, Emile Faguet, Catulle Mendès, Alfred Pouthier, « Jean Richepin » <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mars 1908, p. 197.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Dans quelques jours, auront lieu les élections académiques. Plusieurs écrivains, lus et admirés du public des Annales, se disputent les fauteuils d'André Theuriet et de Sully Prudhomme, — celui de Berthelot étant réservé à M. Francis Charmes. Nous avons déjà publié des études sur Edmond Haraucourt, Jean Aicard, Jean Lahor, Henri de Régnier, Emile Bergerat, à propos de leur candidature académique. Complétons cette série en donnant, aujourd'hui, quelques notes sur les titres littéraires de notre cher et brillant collaborateur Jean Richepin. M. Auguste Dorchain, dont on avait prononcé le nom, se réserve pour une occasion prochaine.</p>
+          <p style="txt_Normal">C'est un rhétoricien révolté contre les lois et la morale et contre la modestie du goût classique, mais classique lui-même, et jusqu'aux moelles, dans son insurrection. Ce Touranien possède tous les bons auteurs aryas. C'est le sein de l'Alma Mater qu'il a tété, ce prince des « merligodgiers », et il est tout gonflé de son lait. Il n'y a guère d'écrivain, dans ce siècle, chez qui abondent à ce point les réminiscences ou même les imitations de la littérature classique, grecque, latine et française. Vous trouverez, dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, parmi les tableaux crapuleux, au milieu des couplets d'infâme argot où les rimes sonnent comme des hoquets d'ivrognes, de petites pièces qui fleurent l'anthologie grecque, Un mot du divin Platon, cité en grec, revient dans le refrain d'une chanson philosophique qui explique que « nous sommes des animaux » et que la suprême sagesse est de vivre comme un porc. Sept épigraphes grecques précèdent les alexandrins où le poète célèbre la Vieillesse honorée d'un Nestor Casqué de soie. Dans les Blasphèmes, vous rencontrerez des souvenirs directs de Lucrèce, de Pline l'Ancien et de Juvénal (je ne parle pas des réminiscences de Musset et de Hugo), et, dans la Mer, des morceaux de poésie didactique et descriptive qui vous feront songer, selon votre humeur, soit au Virgile des <hi style="typo_Italique" rend="italic">Géorgiques</hi>, soit à l'abbé Delille. Décidément, il reste sensible que Hohaul, fils de Braguli et petitfils de Rivno, a passé par l'Ecole normale. Surtout, M. Jean Richepin reste tout imprégné de Villon, de Marot, de Rabelais, de Régnier. Il reprend beaucoup de leurs vocables oubliés. Il y ajoute des mots populaires ou des mots spéciaux empruntés à la langue des divers métiers. Il se compose ainsi un immense vocabulaire.</p>
+          <p style="txt_Normal">Il a (surtout dans ses vers, fort supérieurs à sa prose) la sonorité, la plénitude, la couleur franche, le dessin précis, une langue excellente, vraiment classique par la qualité ; et il est le dernier de nos poètes qui ait, quand il le veut, le souffle, l'ampleur, le grand flot lyrique. Il est le seul qui, depuis Lamartine et Hugo, ait composé des odes dignes de ce nom et qui n'ait pas perdu haleine avant la fin ; et, en même temps, ce rhétoricien a su écrire de merveilleuses chansons assonancées et qui ressemblent, à force d'art, à des chansons populaires. Grand poète, en somme : dans ses meilleurs moments, un Villon de moins d'entrailles et de plus de puissance, qui aurait passé par le romantisme ; ailleurs, un superbe insurgé en vers latins.</p>
+          <p style="txt_Normal">JULES LEMAITRE,</p>
+          <p style="txt_Normal">de l'Académie française.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">M. Jean Richepin est une des figures les plus curieuses de la littérature poétique contemporaine. Il est franchement, hardiment et insolemment romantique. Son tempérament poétique étant tel, il n'a cherché ni à l'amender ni à le dissimuler ; il l'a plutôt accusé et exagéré avec complaisance. Il a écrit des poèmes qui ressemblent à des toiles soit de Callot, soit de Goya, dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux </hi>; il a écrit des poèmes franchement sensuels, et souvent d'une belle ardeur païenne, dans les Caresses ; il a écrit des drames en vers qui n'avaient rien de la tragédie et qui semblaient bien avoir été conçus et composés en 1830 : Par le Glaive, Vers la Joie, le Flibustier, Nana-Sahib ; il a naturellement le vers sonore, la période poétique vaste et nombreuse et une riche et forte couleur. Il compose du reste très bien, comme la plupart des romantiques, quoi qu'on en ait dit.</p>
+          <p style="txt_Normal">EMILE FAGUET,</p>
+          <p style="txt_Normal">de l'Académie française.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Brutal d'abord, — avec une parfaite modération technique, — ardent, emporté, amoureux du rare et de l'énorme, il a été bientôt, sans aucun renoncement à son lyrisme initial, un des plus nets, un des plus sûrs, un des plus parfaits parmi les ouvriers augustes du vers. Oui, il est l'un des meilleurs parmi les romantiques classiques. Victor Hugo, qui n'a pu lire toutes les œuvres de Jean Richepin, saluait déjà en lui le pur poète, capable de réagir contre tous les vains systèmes des débraillements rythmiques.</p>
+          <p style="txt_Normal">CATULLE MENDÈS.</p>
+          <p style="txt_Normal">Il fut un temps béni où, suivant une expression chère à Théodore de Banville, les poètes lyriques « vivaient de leur état ». A présent, c'est fini de rire ! Apollon doit très souvent garder les troupeaux chez Admète, et ainsi seulement s'explique, avec quelque vraisemblance, que M. Jean Richepin, poète né, ait tant écrit en prose. Mais poète il est et poète il demeure ; « il est déguisé quand il est autrement ». Mal déguisé, même, puisque, derrière son masque de prosateur par nécessité, apparaît sa figure de poète. Oui, certes, la vraie personnalité de M. Richepin est sa personnalité de poète, et c'estau poète que, d'instinct, nous allons d'abord. Aussi bien, entre tant de facettes d'un talent protéiforme, n'est-ce pas la plus miroitante qui nous séduit le plus : victorieusement et tout de suite ?</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> date de 1876. Ce livre fut, du jour au lendemain, célèbre, et il se trouva qu'ainsi le poète avait franchi sa première étape sur ce chemin pierreux de la Gloire, où à s'engageait en indépendant à l'écart des Ecoles à la mode. Dans une langue sûre et souple, avec une sympathie profonde pour « les plantes, les choses et les bêtes », il chante, tour à tour, les gueux des champs et les gueux des villes, les mendiants qui tendent leur main en sébile sous les porches, les bohèmes, ivres de leurs rêves, noctambulant par les rues de Paris, — toute une plèbe pittoresque qui a retrouvé son Villon.</p>
+          <p style="txt_Normal">Suivent, à un an d'intervalle, <hi style="typo_Italique" rend="italic">les Caresses</hi>, livre d'amour où la beauté sculpturale du vers sauve, partout où il serait besoin, ce qu'une ardeur juvénile sans frein pourrait paraître avoir, ici et là, de trop violemment passionné.</p>
+          <p style="txt_Normal">Sept ans plus tard paraissent <hi style="typo_Italique" rend="italic">les Blasphèmes</hi>. Œuvre forte, longtemps méditée et mûrie, poèmes philosophiques dont, de l'aveu même de Richepin, il est douteux que « beaucoup de gens aient le courage de suivre, anneau par anneau, la chaîne logique, pour arriver aux implacables conclusions qui en sont la fin nécessaire ». Ensuite, c'est <hi style="typo_Italique" rend="italic">la Mer</hi> (1886). La mer ! quel sujet à tenter un poète, même après Michelet, même après Hugo, — que l'on rencontre toujours devant soi dans tous les domaines de la poésie, — même après Tristan Corbière ! Ce sujet, Richepin ne l'a pas traité, — non plus que cet énigmatique Corbière, — en simple « terrien de la terre », en « marin d'eau douce », mais comme il est seulement donné de le faire à un puissant artiste, qui</p>
+          <quote rend="quotation" style="txt_Citation">A connu naviguer, son doux et son amer,</quote>
+          <quote rend="quotation" style="txt_Citation">La caresse et les coups des brises dans les toiles</quote>
+          <quote rend="quotation" style="txt_Citation">Et les grands quarts de nuit tout seul sous les étoiles.</quote>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Mes Paradis</hi>, publiés en 1894, sortent de la même veine philosophique que les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. S'il y a, entre les deux œuvres, contradiction, elle n'est qu'apparente et tient à ceci que « les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> furent {198} écrits de vingt à trente ans et <hi style="typo_Italique" rend="italic">Mes Paradis</hi> de trente à quarante ». Ce que la verve du poète y a d'âpreté atténuée, elle le regagne en sérénité, en plénitude ; l'essentiel, c'est que la sincérité de l'inspiration reste entière.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Bombarde</hi> (1899) est dédiée au meilleur ami du poète : c'est dire en quelle dilection Richepin tient l'œuvre. On n'analyse pas un recueil de « contes à chanter » ; mais nous pouvons marquer que l'accent de ce livre est poignant ; il y a, ici, plus que l'expression d'une imagination capricante qui se traduit en rythmes savants : amère, farouche, riant aux larmes, en ces poèmes s'épanouit, en effet, l'âme même de la chanson populaire. Cette âme-là n'est jamais tout à fait absente des livres de Jean Richepin et, se survivant d'âge en âge, elle défend aussi de périr l'œuvre en qui elle a passé.</p>
+          <p style="txt_Normal">Richepin a écrit de nombreuses pièces en vers : l'<hi style="typo_Italique" rend="italic">Etoile</hi> (1873), en collaboration avec André Gill ; <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> (1883), <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> (1886), <hi style="typo_Italique" rend="italic">le Flibustier</hi> (1888), <hi style="typo_Italique" rend="italic">Par le Glaive</hi> (1892), <hi style="typo_Italique" rend="italic">Vers la Joie </hi>(1894), <hi style="typo_Italique" rend="italic">le Chemineau</hi> (1897), <hi style="typo_Italique" rend="italic">la Martyre</hi> (1898), <hi style="typo_Italique" rend="italic">les Truands</hi> (1899), <hi style="typo_Italique" rend="italic">Don Quichotte</hi> (1905) ; enfin, en collaboration avec M. Henri Cain, <hi style="typo_Italique" rend="italic">la Belle au Bois Dormant</hi> (1906).</p>
+          <p style="txt_Normal">Un musicien russe, César Cui, a mis en musique <hi style="typo_Italique" rend="italic">le Flibustier</hi> ; M. Massenet a écrit la musique du <hi style="typo_Italique" rend="italic">Mage</hi>, et MM. Alexandre Georges et Xavier Leroux n'ont pas été moins bien inspirés par <hi style="typo_Italique" rend="italic">Miarka, la Fille à l'Ourse</hi> et par <hi style="typo_Italique" rend="italic">le Chemineau</hi>, dont M. Richepin a également écrit les livrets.</p>
+          <p style="txt_Normal">Dramaturge, M. Richepin reste un poète éclatant et sonore, aux belles images évocatrices. Les préoccupations du lettré l'ont gardé de ces concessions auxquelles, seuls, ne condescendent pas les purs artistes, même quand ils affrontent le public mêlé du théâtre. Cette probité intransigeante obtint sa récompense, plus notamment dans le gros et légitime succès du Flibustier et de <hi style="typo_Italique" rend="italic">Par le Glaive</hi>, au Théâtre-Français, du Chemineau, à l'Odéon, et, récemment, de cette <hi style="typo_Italique" rend="italic">Belle au Bois Dormant</hi>, qui nous a ravis, au Théâtre-Sarah-Bernhardt.</p>
+          <p style="txt_Normal">Nous avons dit par quelle fatalité bien moderne M. Jean Richepin a derrière lui une œuvre en prose considérable. Ici encore, il faut nous borner à des titres, Car les romans, les contes, les études, les « portraits à l'encre » d'hommes du jour, les chroniques d'actualité, les articles de critique bibliographique ou dramatique, se succèdent presque sans interruption depuis bien des années. Comme Théophile Gautier, Richepin aura été un « martyr de la copie » (1).</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Le Pavé</hi> (1886) est la chronique du Paris inconnu, découvert et raconté par un témoin qui aime la rue, à qui rien de Ce qui s'y passe d'imprévu ne reste étranger. Dans les <hi style="typo_Italique" rend="italic">Grandes Amoureuses</hi> (1896), nous est narrée la vie de courtisanes célèbres, d'héroïnes historiques ou légendaires, Laïs, Phryné, Baudvilde, Sophie Monnier, d'autres encore.</p>
+          <p style="txt_Normal">Nous ne devons pas oublier le théâtre en prose : <hi style="typo_Italique" rend="italic">Macbeth</hi>, traduit de Shakespeare ; <hi style="typo_Italique" rend="italic">le Chien de Garde</hi>, où Taillade Créa un inoubliable « grognard » ; la <hi style="typo_Italique" rend="italic">Glu</hi>, pièce tirée du roman ; <hi style="typo_Italique" rend="italic">la Gitane</hi>, et, enfin, ce <hi style="typo_Italique" rend="italic">Théâtre Chimérique</hi>, vingt-sept actes en prose et en vers, — qui détient le record du « spectacle coupé » !</p>
+          <p style="txt_Normal">Mais revenons au romancier. M. Charles Le Goffic range M. Jean Richepin au nombre des « romanciers romantiques », à côté de Villiers de l'Isle-Adam, Barbey d'Aurevilly, M. Elémir Bourges et Mme Judith Gautier. Le critique a si bien caractérisé l'œuvre de Richepin qu'à défaut d'une analyse, que le peu de place dont nous disposons nous interdit, nous ne résistons pas au plaisir de le citer, tout au moins partiellement.</p>
+          <p style="txt_Normal">« Dans le roman, écrit M. Le Goffic, M. Richepin a des pages de description minutieuse et pointilleuse qui rappellent Dickens ; telles de ses tirades à panache sont d'un Alexandre Dumas supérieur ; la sobriété et l'horreur muette de certains dialogues font penser à Mérimée ; par le heurté et le vif de quelques analyses, il dépasse Vallès... Il peut tout, il est capable de tout. Il n'est pas jusqu'à la simplicité qu'il n'ait atteinte quand il a voulu... Rhéteur donc, si vous voulez, mais, assurément, un maître rhéteur... »</p>
+          <p style="txt_Normal">Prose ou vers, journalisme ou théâtre, l'œuvre de M. Jean Richepin, qui, au jugement d'un critique sagace, rappelle ou même surpasse la qualité maîtresse d'écrivains réputés, — cette œuvre est infiniment diverse. Avec Richepin, nous n'avons point à déplorer ces redites indignes d'un véritable artiste. Dès les années où d'autres font leur apprentissage et cherchent leur voie en tâtonnant, en pleine conscience de sa force, il a pu se développer librement, selon sa norme, empruntant aux milieux qu'il traversait, sans y laisser de son originalité propre, seulement de quoi nourrir ses ouvrages et en rehausser l'intérêt.</p>
+          <p style="txt_Normal">On peut les relire l'un après l'autre : pas un qui n'ouvre à la rêverie des Horizons nouveaux, et leur bloc laisse l'impression d'une des œuvres les plus variées de ce temps. La hardiesse du fond, la vigueur et la certitude de la forme en sont les caractéristiques. On y rencontre aussi de ces exubérances communes aux écrivains franchement de notre race. Donc, M. Richepin n'écrit pas toujours </p>
+          <quote rend="quotation" style="txt_Citation">pour les petites filles </quote>
+          <quote rend="quotation" style="txt_Citation">Dont l'on coupe le pain en tartines...</quote>
+          <p style="txt_Normal">Et, cependant, à ne recueillir, dans son œuvre de poète et de prosateur, que les pages de la plus pure inspiration, on composerait encore un précieux bouquet, capable de durer aussi longtemps que la langue française. C'est que M. Richepin est, actuellement, l'un des très rares qui l'aiment, des plus rares encore qui, pour n'en rien ignorer, l'ont étudiée à ses sources et en gardent sévèrement le culte.</p>
+          <p style="txt_Normal">Jean Richepin, poète lyrique ou conteur imagé, est dans la tradition et de la lignée de nos écrivains classiques, quelque chose de plus haut encore qu'un parfait homme de lettres vivant, — en attendant qu'il ait sa place au milieu des Immortels.</p>
+          <p style="txt_Normal">ALFRED POUTHIER.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

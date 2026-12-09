@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908_1</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1908</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Raoul Davray et Henry Rigal</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Anthologie des poètes du midi, Paul Ollendorf</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Raoul Davray et Henry Rigal, « Jean Richepin », <hi style="typo_Italique" rend="italic">Anthologie des poètes du midi, </hi>Paul Ollendorf, 1908.</head>
+          <p style="txt_Normal">Né à Médéa, le 4 février 1849, petit-fils de paysans, fils d'un médecin militaire, Jean Richepin fit de brillantes études au lycée Napoléon, au lycée de Douai et au lycée Charlemagne (1859-1868), entra en 1868 à l'École normale supérieure, prit le grade de licencié ès lettres (1870), et s'engagea bientôt après dans un corps de francs-tireurs attaché à l'armée de Bourbaki. De 1871 à 1875, il mena une vie errante. Il fut tour à tour professeur libre, matelot, portefaix et débardeur à Naples et à Bordeaux. Il fit, en compagnie d'une tribu de Romanitchels, le tour de France. Lorsqu'il vint s'installer à Paris, dans le quartier des Écoles, il y conserva des allures singulières auxquelles il dut une prompte célébrité. Sur lui coururent mille légendes. de temps à autre, il était pris d'une frénésie de vagabondage. Il a fait de fréquents séjours à Londres, deux voyages en Italie, quatre aux îles Baléares, et il a visité tour à tour la Belgique, la Hollande, le Danemark, la Suède, l'Allemagne, la Suisse, l'Espagne, l'Algérie et le Maroc où il a vécu quinze jours sous la tente. Après avoir écrit, en 1871, dans la Vérité et le Corsaire, il débutait en 1873 au théâtre de la Tour-d'Auvergne, à la fois comme acteur et comme auteur dramatique, avec l'Étoile, pièce écrite en collaboration avec André Gill. II reparut sur les planches en 1883 : en remplacement de l'acteur Marais, il interpréta son drame <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, aux côtés de Mme Sarah-Bernhardt. </p>
+          <p style="txt_Normal">En 1876, il conquit du premier coup le grand public par {376} sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, où, donnant libre carrière à sa verve truculente et populaire, il exalta « la poésie brutale de ces aventureux, de ces hardis, de ces enfants en révolte à qui la société presque toujours fut marâtre, et qui, ne trouvant pas de lait à la mamelle de la mauvaise nourrice, mordent à même la chair pour calmer leur faim... » Il apportait dans ses tableaux une audace de pensée et d'expression qui lui valut l'ardente sympathie de la jeunesse. Il éprouva la sévérité des lois : sur la dénonciation du Charivari, le poème fut saisi et son auteur, condamné à un mois de prison pour outrage à la morale publique et aux bonnes mœurs, purgea sa peine à Sainte-Pélagie. Cet incident, analogue à celui qui marqua l'apparition des Fleurs du Mal, valut une vogue énorme à la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, où, donnant libre carrière à sa verve truculente et populaire, il exalta « la poésie brutale de ces aventureux, de ces hardis, de ces enfants en révolte à qui la société presque toujours fut marâtre, et qui, ne trouvant pas de lait à la mamelle de la mauvaise nourrice, mordent à même la chair pour calmer leur faim... » Il apportait dans ses tableaux une audace de pensée et d'expression qui lui valut l'ardente sympathie de la jeunesse. Il éprouva la sévérité des lois : sur la dénonciation du Charivari, le poème fut saisi et son auteur, condamné à un mois de prison pour outrage à la morale publique et aux bonnes mœurs, purgea sa peine à Sainte-Pélagie. Cet incident, analogue à celui qui marqua l'apparition des Fleurs du Mal, valut une vogue énorme à la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>.</p>
+          <p style="txt_Normal">Puis, Richepin a écrit les <hi style="typo_Italique" rend="italic">Caresses</hi>, poèmes de sensualité toute nue, sans hypocrisie, mais aussi sans perversité, puis les Blasphèmes, livre dans lequel M. Jules Lemaître voit avec raison, bien plutôt que la manifestation d'une pensée, l'éruption d'un tempérament et l'explosion d'une rhétorique. « Ce n'est pas, ajoute le critique des <hi style="typo_Italique" rend="italic">Contemporains</hi>, la méditation d'un philosophe, oh ! non, mais l'ivresse de Salmonée qui, pour défier Jupiter, pousse ses chevaux et son char sur un pont d'airain retentissant et s'enchante de son propre tintamarre. »</p>
+          <p style="txt_Normal">Dans la <hi style="typo_Italique" rend="italic">Mer</hi>, Richepin s'avérait puissant virtuose du vers et remarquable coloriste. Au théâtre, Richepin s'est mis d'emblée au premier rang des écrivains de drames en vers : son chef-d’œuvre, en ce genre, est le <hi style="typo_Italique" rend="italic">Chemineau</hi>, magnifique exaltation de la vie errante, mais il serait injuste d'oublier <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, qui incarne la lutte du patriotisme contre l'usurpation de la conquête ; la <hi style="typo_Italique" rend="italic">Glu</hi>, revanche de l'instinct contre la corruption raffinée ; le <hi style="typo_Italique" rend="italic">Flibustier</hi>, idylle touchante et pittoresque; les <hi style="typo_Italique" rend="italic">Truands</hi>, écrits en vers libres et dans une forme opulente; enfin Don Quichotte, qui développe avec des ressources nouvelles de lyrisme l'idée-mère, le leit-motiv de l'œuvre dramatique du poète : l'exaltation de la vie libre, en marge des lois sociales, l'apologie du rêve généreux et de la noble chimère, la louange de l'Illusion folle qui sera un jour la sagesse.</p>
+          <p style="txt_Normal">M. Jules Lemaître apprécie ainsi l'œuvre de M. Richepin : « Plus il avance dans son œuvre, plus M. Jean Richepin nous apparaît comme une nature merveilleusement simple, {377} robuste et saine, et en même temps comme un exemplaire accompli de culture latine, comme un poète essentiellement « classique » et comme un traditionnaliste irréprochable : ce qui le rend presque unique dans la littérature de nos jours. » M. Jean Richepin a été élu, le 5 mars 1908, membre de l'Académie française, en remplacement d'André Theuriet.</p>
+          <p style="txt_Normal">R. D.</p>
+          <p style="txt_Normal">BIBLIOGRAPHIE</p>
+          <p style="txt_Normal">LES ŒUVRES. — Poésie : <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> (1876) ; — Les Caresses (1877) ; — Les Blasphèmes (1884) ; — La Mer (1886) ; — Mes Paradis (1894) ; — La Bombarde (1899). — Théâtre : La Glu, drame en 5 actes, représenté sur la scène du théâtre de l'Ambigu (1883) ; — Nana-Sahib, drame en 5 actes, en vers, représenté sur la scène du théâtre de la Porte-Saint-Martin (1883); — Macbeth, drame de Shakespeare en 9 tableaux et en prose (1884) ; — Monsieur Scapin, drame en 3 actes, en vers, représenté sur la scène du Théâtre-Français (1886); — Le Flibustier, drame en 3 actes, en vers, représenté sur la scène du Théâtre-Français (1888) ; — Le Chien de garde, drame en 5 actes, représenté sur la scène du théâtre de l'Odéon (1889); — Le Mage, opéra en 5 actes et 6 tableaux, musique de Massenet (1891) ; — Par le Glaive, drame en vers, en 5 actes et 8 tableaux, représenté sur la scène du Théâtre-Français (1892) ; — Vers la joie, conte en 3 actes, en vers, représenté sur la scène du Théâtre-Français (1894) ;— Théâtre chimérique, 27 actes en prose el en vers (1896) ; — Le Chemineau, drame en vers, en 5 actes représenté sur la scène du théâtre de l'Odéon (1897) ; — <hi style="typo_Italique" rend="italic">La Martyre</hi>, drame en 5 actes, en vers, représenté sur la scène du Théâtre-Français (1898) ; — Les Truands, drame en 5 actes, en vers, représenté sur la scène du théâtre de l'Odéon (1899); — Miarka, opéra en 5 actes, représenté sur la scène de l'Opéra-Comique (1905) ; — Don Quichotte, pièce représentée sur la scène du Théâtre-Français (1905). — La Belle au bois dormant, féerie lyrique en 14 tableaux, en collaboration avec MM. Henri Cain et Francis Thomé, théâtre Sarah-Bernhardt (1907). — </p>
+          <p style="txt_Normal">Prose : Les Étapes d’un réfractaire (1872) ; — Madame André, roman (1877); — <hi style="typo_Italique" rend="italic">Les Morts bizarres</hi> (1877); — La Glu, roman (1881); — Quatre Petits Romans (1882); — Le Pave (1883); — Miarka, la fille à l'Ourse (1883); — Sophie Monnier (1884); — Braves Gens (1886) ; — Césarine (1888) ; — Le Cadet, roman (1890) ; — Truandailles (1890) ; — Cauchemars (1892) ; — La Miseloque, choses et gens de théâtre (1893) ; — L'Aimé, roman (1893) ; — Flamboche, roman (1895 ) ; — Les Grandes Amoureuses (1896) ; — Contes de la décadence romaine (1898) ; — Lagibasse, roman magique (1900) ; - Contes espagnols (1901).</p>
+          <p style="txt_Normal">Les œuvres de M. Jean Richepin se trouvent chez Fasquelle.</p>
+          <p style="txt_Normal">EN PRÉPARATION. — La Route d'Emeraude, pièce en vers tirée du roman de M. Eugène Demolder.— Laïs, drame.— Les Glas, poèmes. </p>
+          <p style="txt_Normal">A CONSULTER. — Jules Lemaître : Les Contemporains (3° série), Paris, Lecène el Oudin, 1889.— Ernest La Jeunesse : Les Nuits, les Ennuis et les âmes de nos plus notoires contemporains, Paris, Perrin. — Catulle Mendès : Rapport sur le mouvement poétique français de 1867 à 1900, Paris, Fasquelle, 1903. — Nozière : Au campement de Miarka, Le Temps, 7 mars 1903. — Saint-Georges de Bouhélier : L'Aurore, 8 mars 1908.— Maurice Guillemot : Le Siècle, 6 mars 1908.— Gustave Kahn : Gil Blas, 6 mars 1908. — Georges Grappe : L'Opinion, 8 mars 1908.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

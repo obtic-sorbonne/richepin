@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1908-07-13</term>
+        <term type="title">Les Félibres à Sceaux</term>
+        <term type="author">F. H. « Les Félibres à Sceaux »</term>
+        <term type="publisher">Le Journal</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">F. H. « Les Félibres à Sceaux », <hi style="typo_Italique" rend="italic">Le Journal</hi>, 13 juillet 1908, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">MM. Jean Richepin et Paul Mariéton célèbrent le Midi dans leurs discours.</p>
+          <p style="txt_Normal">Selon une aimable tradition, les Félibres de Paris se sont rendus hier dans la jolie ville de Sceaux, où ils ont couronné, comme de coutume, les bustes de Florian, de Théodore Aubanel, de Paul Arène et de Félix Gras. </p>
+          <p style="txt_Normal">A ces quatre bustes, ils en ont joint un nouveau, celui de Sextius Michel, leur ancien président, ancien maire du quinzième arrondissement de Paris.</p>
+          <p style="txt_Normal">L'an prochain, ils en joindront un cinquième, celui de Clovis Hugues, transformant ainsi le jardin de l'église de Sceaux en une sorte de Panthéon du Félibrige.</p>
+          <p style="txt_Normal">Les Félibres ont été reçus à Sceaux par le commandant Pilate, maire de la ville, et le cortège s'est aussitôt formé, traversant les rues pavoisées ; en tête, marchaient MM. Jean Richepin, Maurice Faure, Eugène Lintilhac, Guérin, Georges Leygues, Albert Tournier, le contrôleur général Enjalbert, les statuaires Injalbert, Granié, J.-B. Gras, MM. Paul Mounet, Marc Varenne, Paul Mariéton et les trois reines du Félibrige, Mlles Duc, Joussein et Serre.</p>
+          <p style="txt_Normal">M. Paul Mariéton a prononcé un discours applaudi, où il a rappelé les débuts et le développement du félibrige ; il a affirmé « que si la grande France est la mère, la Provence reste la jeune aïeule ; qu'il est d'un plus profond patriotisme de posséder deux langues françaises qu'une seule, et qu'enfin l'idiome natif est l'intime miroir de la race, la réserve des souvenirs ».</p>
+          <p style="txt_Normal">En terminant, M. Paul Mariéton a remercié le maire de Sceaux de sa cordiale hospitalité et a rendu un éloquent hommage au président d'honneur Jean Richepin, le plus qualifié « pour tresser au front de sainte Estelle les roses de l'Ile-de-France avec les cytises mistraliens ».</p>
+          <p style="txt_Normal">M. Jean Richepin a pris ensuite la parole, et dans une improvisation émue, a dit son amour de la poésie et évoqué le souvenir de Paul Arène et d'Alphonse Daudet.</p>
+          <p style="txt_Normal">Après cela, on Inaugura le buste de Sextius Michel, œuvre du sculpteur J.-B. Gras ; on inaugura un petit musée félibréen, composé de peintures et de sculptures relatives au Midi et aux Méridionaux.</p>
+          <p style="txt_Normal">La Cour d'Amour fut ensuite organisée dans le parc et les poètes y déclamèrent des poèmes en langue d'oc et en langue française.</p>
+          <p style="txt_Normal">La fête fut clôturée par un banquet et par un bal suivi de farandole.</p>
+          <p style="txt_Normal">F. H.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

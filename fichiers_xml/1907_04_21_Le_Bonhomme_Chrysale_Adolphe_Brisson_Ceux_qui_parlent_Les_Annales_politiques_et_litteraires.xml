@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1907</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1907-04-21</term>
+        <term type="title">Ceux qui parlent</term>
+        <term type="author">Le Bonhomme Chrysale [Adolphe Brisson]</term>
+        <term type="publisher">Les Annales politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Le Bonhomme Chrysale [Adolphe Brisson], « Ceux qui parlent », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 21 avril 1907, p. 244.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">[Sarcey] s'efforçait d'inculquer sa méthode aux apprentis-conférenciers. Jean Richepin me contait, hier, que, devant, un soir, faire une leçon à la salle des Capucines, il l'avait écrite et se préparait à la lire. Sarcey la lui prit des mains, la mit dans sa poche tranquillement, et dit au poète stupéfait :</p>
+          <p style="txt_Normal">— Vous êtes de Normale, n'est-ce pas ? Donc, vous savez parler... Allez, mon ami !</p>
+          <p style="txt_Normal">Richepin obéit au vétéran. Il n'eut pas lieu de s'en repentir. Et, si j'en juge par le résultat, le conseil était bon. Richepin est un conférencier éblouissant. Les trois causeries qu'il nous a données sur Victor Hugo sont des merveilles...</p>
+          <p style="txt_Normal">Ah ! l'admirable chose que la parole !</p>
+          <p style="txt_Normal">LE BONHOMME CHRYSALE</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

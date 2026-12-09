@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1907_8</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">09/03/1907</term>
+          <term type="title">La course au fauteuil académique</term>
+          <term type="author">Max Heller</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Patrie</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Max Heller, « La course au fauteuil académique », <hi style="typo_Italique" rend="italic">La Patrie</hi>, 9 mars 1907, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal" rend="TEI_local_centre_gras">Pour succéder à Ferdinand Brunetière – La candidature de M. Jean Richepin, - Une visite à l’auteur du « Chemineau »</p>
+          <p style="txt_Normal">M. Jean Richepin est un vrai poète. Il est de ceux pour qui le langage des vers n’a pas de secrets. Le cynisme des gueux et leurs fiertés, les mœurs des gens de mer et celles des terriens, les sentiments d’aujourd’hui et ceux des âmes d’autrefois, l’athéisme et le mysticisme, la révolte et la résignation, il a tout mis en vers, indifféremment et passionnément. Il a joué avec le rythme et jonglé avec la rime. Il est un maître.</p>
+          <p style="txt_Normal">La nouvelle de sa candidature au fauteuil laissé vacant, sous la coupole, par la mort de Ferdinand Brunetière, ayant été confirmée, j’ai eu grande hâte de le joindre.</p>
+          <p style="txt_Normal">L’auteur de la « Glu » habite au deuxième étage d’une maison bourgeoise de Notre-Dame-des-Champs. Dans cette voie peu fréquentée, les gens qui « font des affaires » s’aventurent rarement. On y rencontre principalement des travailleurs de la pensée, des artistes. En soulevant les rideaux de son salon, Richepin pouvait, naguère encore, apercevoir les fenêtres du regretté Bouguereau et de M. Jean-Paul Laurens. Avant d’être nommé directeur de la Villa Médicis, M. Carolus Duran fut aussi son voisin…</p>
+          <p style="txt_Normal">Le cabinet de travail du poète est une pièce plutôt petite, carrée. Un goût discret et sûr l’a aménagée. Une aquarelle de Ponchon, illustrant un des murs, témoigne de la tendresse unique, idéale et délicate de l’écrivain pour toutes les petites choses élégantes. Glorieusement groupés, je discernai les portraits de Flaubert, de Tolstoï, d’Edgar Poe, de Baudelaire.</p>
+          <p style="txt_Normal">Et partout des livres, sur les fauteuils, sur les chaises, les rayons des bibliothèques, partout. Le chantre des gueux est un grand bibliophile. Il a l’ivresse de posséder plusieurs éditions rares d’ouvrages égyptiens, chinois, persans, le « Ramayana », l’» Avesta », le « Coran », le « Maha Bharata », les « Prairies d’Or ». Il vit, il respire parmi ces amis très chers et, pour le charmer en son Labeur, il a devant lui, pressant le faîte d’une haute cheminée bretonne, le sourire de bronze de son buste, Bennstamm « sclupsit » ...</p>
+          <p style="txt_Normal">Sur ses larges épaules, malgré ses cinquante-cinq ans, Richepin porte toujours noblement sa belle tête de reître. Sa chevelure annelée descend jusqu’au milieu du front, dans un savant désordre. Les pointes de la moustache se dressent menaçantes. Une courte barbe grisâtre semble mousser au-dessous du menton puissant. Et sa figure est éclairée par des yeux limpides, gris et perçants, d’une vivacité extraordinaire. Eux surtout semblent vivre en lui. Ils regardent, fouillent, jettent partout leur éclair aigu, rapide et mobile et on sent qu’une ardente intelligence anime ce regard curieux... </p>
+          <p style="txt_Normal">J'avais préparé, à l’intention du maître, deux ou trois phrases par lesquelles je comptais l’engager subtilement dans la voie des confidences. Précaution inutile ! Je n’eus pas besoin d’y recourir. Avec la meilleure grâce du monde, il me retraça sa jeunesse, me parla du passé, du présent :</p>
+          <p style="txt_Normal">— Je suis né à Médéah, au hasard des changements incessants de garnison de mon père, un médecin militaire. Comme Verlaine, Rimbaud, Ponchon, les frères Margueritte même, Je puis dire que j’ai été semé dans un endroit, récolté dans un autre.</p>
+          <p style="txt_Normal">Très jeune j’ai visité Lyon, Lille, Toulouse, Marseille, Besançon. C’est, que l’armée de Napoléon III possédait les qualités, mais aussi les défauts des armées professionnelles. Elle constituait, malgré la multitude d’éléments divers dont elle était composée, une petite famille. Seulement cette famille vagabondait.</p>
+          <p style="txt_Normal">Mon père voulait faire de moi un médecin. Un professeur du lycée de Douai lui conseilla d’orienter plutôt mes vues vers l’ÉcoIe Normale : « Ainsi, expliquait le <hi style="typo_Italique" rend="italic">magister</hi>, votre fils ne se trouvera pas tout de suite sur le pavé de Paris ». A parler franc, l’enseignement ne me souriait guère. Cependant je pris goût pour les hautes études dès mon entrée à l’Ecole, dans un bon rang. Deux années durant, levé à cinq heures, couché à dix, je lus tous les livres qui me tombèrent sous la main. Naturellement, la bibliothèque de Normale ne renfermait que des bouquins de littérature ancienne, d’histoire, de philosophie. Ce sont ces derniers que je dévorai avec le plus de plaisir et aussi, sans doute, avec le plus de fruit.</p>
+          <p style="txt_Normal">Quand éclata la guerre, je donnai ma démission. C’est peu après la fin des hostilités que se place ma venue dans le monde littéraire.</p>
+          <p style="txt_Normal">Tout de suite, je tins à manifester mes goûts de farouche indépendance. A cette époque on ne jurait que par les Parnassiens. Je refusai de me « faire » parnassien. Plus tard, lorsque les naturalistes, puis les symbolisâtes rayonnèrent, je demeurai indifférent aux cajoleries des uns et des autres. Je puis me van ter de n’avoir jamais appartenu à aucune école.</p>
+          <p style="txt_Normal">Voici ce que m’a appris Jean Richepin de ses relations avec les célébrités du morde littéraire de son temps : </p>
+          <p style="txt_Normal">— J’ai beaucoup connu Barbey d’Aurevilly... Regardez la dédicace qui orne sa photographie, au faîte de cette étagère. Elle est fort curieuse.</p>
+          <p style="txt_Normal">Je m’approche et je lis : </p>
+          <p style="txt_Normal">« Ma « féminité » vous remercie et mes deux sexes vous sont très reconnaissants ». Mon interlocuteur m’explique, qu’un jour il avait demandé à Barbey, en manière d’éloge, s’il ne possédait pas deux âmes, une âme d’homme et l’autre féminine. Le romancier répondit par l’envoi de sa photographie ainsi dédicacée.</p>
+          <p style="txt_Normal">Jean Richepin s’enorgueillit encore d’avoir été le confident de Théodore de Banville. Il me désigne sur son bureau une admirable effigie du poète des « Odes funambulesques ». Rochegrosse « pinxit ». </p>
+          <p style="txt_Normal">Il n’a entretenu avec José Maria de Hérédia, « l’admirable ciseleur du sonnet d’Antoine et Cléopâtre », que des relations « de lettres et de dîners ». Il n’est jamais allé chez lui.</p>
+          <p style="txt_Normal">Parmi ses amis politiques, l’auteur de « Par le glaive » compte plusieurs sénateurs très influents. Ce n’est pas à dire pour cela qu’il suive les séances du Luxembourg…</p>
+          <p style="txt_Normal">Il fait un peu de peinture, de sculpture, « comme tous ceux qui recherchent la fréquentation des artistes », de musique aussi. Même il se mue en compositeur à ses heures, et c’est lui qui interprète ses œuvres…</p>
+          <p style="txt_Normal">J’ai rappelé, au début de cet article l’infiniment haute estime où les lettres et la foule tiennent le talent de Jean Richepin. Est-il certain, cependant, que l’auteur des « Caresses » devienne académicien ? </p>
+          <p style="txt_Normal">Qu’a-t-il pour lui ?</p>
+          <p style="txt_Normal">La réponse est aisée : il a son œuvre, la nouveauté de son art à laquelle s’unit le respect de la tradition. « Parce qu’il est « érudit » et « créateur », dirait dernièrement un critique averti, il répond très complètement au type théorique de l’immortel ».</p>
+          <p style="txt_Normal">Qu’a-t-il contre lui ?</p>
+          <p style="txt_Normal">L’acte du parquet qui poursuivit la « <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> », le souvenir de la condamnation dont il fut l’objet, dont il reste la victime, puisqu’elle lui coûte encore le ruban rouge et ses droits civiques, et qui le rapproche de Flaubert, de Baudelaire, de Cladel.</p>
+          <p style="txt_Normal">D’aucuns pensent que le poète ne rapportera pas seulement de ses visites académiques des souvenirs pittoresques mais décevants.</p>
+          <p style="txt_Normal">Max Heller</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1908-06-29</term>
+        <term type="title">L’épée d’honneur de Richepin</term>
+        <term type="author">Le Diable Boiteux</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Le Diable Boiteux, « L’épée d’honneur de Richepin », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 29 juin 1908, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jean Richepin, en tant qu'académicien, a droit à une épée, avec une rigole au milieu pour l'écoulement du sang. Et cette élégante épée remplacera avantageusement au poing du bon poète, le sauvageon noueux du chemineau.</p>
+          <p style="txt_Normal">Ses amis, ses admirateurs, et les nombreuses jouvencelles de l'Université des Annales, où l'auteur des Gueux a prononcé les plus verveuses et savantes conférences, ont décidé de lui offrir une épée d'honneur. Le ciseleur Falize y travaille. L'épée symbolisera et commémorera l'œuvre entière de Richepin. Des algues finement ouvragées figureront la Mer ; un masque, à la figure convulsée évoquera les Blasphèmes.</p>
+          <p style="txt_Normal">Cette épée d'honneur, soyons sûrs que Jean Richepin ne la brandira que contre les ennemis de la « gaie science ». </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

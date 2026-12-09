@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908_24</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">18/12/1908</term>
+          <term type="title">Le théâtre à l’Académie</term>
+          <term type="author">Albert Gorey</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Comœdia</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Albert Gorey, « Le théâtre à l’Académie », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 18 décembre 1908, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Enfin, nous voici fixés sur une date qui sera mémorable : c'est le jeudi 18 février que M. Jean Richepin prendra séance sous la Coupole, où il sera académiquement reçu par M. Maurice Barrès.</p>
+          <p style="txt_Normal">Notez qu'élu le second du trio d'académiciens non encore reçus, M. Jean Richepin aurait dû prononcer son discours de réception en seconde ligne, c'est-à-dire aussitôt après M. Francis Charmes, qui sera reçu, lui, le jeudi 7 janvier. Mais l'auteur du <hi style="typo_Italique" rend="italic">Chemineau</hi> a peine à se faire aux contraintes de l'éloquence académique, <hi style="typo_Italique" rend="italic">fIai ubi vult</hi>…; son discours n'est point encore parachevé ; aussi, pour lui laisser plus de temps, l'Académie française a-t-elle décidé de ne le recevoir qu'en dernier lieu, après la réception de M. Henri Poincaré, qui aura lieu le jeudi 28 janvier. Trois réceptions coup sur coup ! Que M. Robert Régnier, l'aimable successeur de Pingard, va avoir à subir d'assauts…</p>
+          <p style="txt_Normal">A peine déclaré vacant, le fauteuil de Victorien Sardou est déjà brigué par six compétiteurs : dans la seule séance d'hier, l'Académie a, en effet, enregistré les candidatures de MM. G. Lenôtre, Emile Boutroux, Léon Séché, Edouard Drumont, Paul Vibert et Auguste Chirac – qu'il ne faut point confondre avec le ci-devant directeur du Théâtre réaliste, mort en scène au cours d'une représentation dans une ville du Centre.</p>
+          <p style="txt_Normal">Enfin, mais ceci sort du domaine théâtral – oh ! combien ! – Mgr de Cabrières, évêque de Montpellier, brigue les palmes vertes laissées vacantes, si j'ose dire, par le cardinal Mathieu, immortel défunt.</p>
+          <p style="txt_Normal">ABERT GOREY.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

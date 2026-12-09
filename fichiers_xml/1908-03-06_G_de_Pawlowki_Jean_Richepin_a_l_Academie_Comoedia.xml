@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908_7</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">06/03/1908</term>
+          <term type="title">Jean Richepin à l’Académie</term>
+          <term type="author">G. de Pawlowki</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Comœdia</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">G. de Pawlowki, « Jean Richepin à l’Académie », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 6 mars 1908, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras_italique">Notre éminent collaborateur Jean Richepin est élu par 18 Voix sur 33 Votants, membre de l'Académie française. La carrière d'un grand poète.</p>
+          <p style="txt_Normal">Il n'est point besoin de dire longuement aux lecteurs de <hi style="typo_Italique" rend="italic">Comœdia</hi> toute la joie que nous donne l'élection à l'Académie Française de notre collaborateur le plus cher, du très grand poète qu'est Jean Richepin. C'est là, pour tous les lettrés, un succès collectif, une juste réparation que l'on attendait impatiemment depuis de longues années déjà, et qui honore l'Académie tout entière.</p>
+          <p style="txt_Normal">Ce n'est point que j'entende prétendre, comme on le fait souvent, Que l'Académie Française ne doit comprendre dans son sein que des littérateurs célèbres, que des hommes de lettres aimés et connus du public.</p>
+          <p style="txt_Normal">L'Académie Française n'a point été créée pour cela, et c'est méconnaître son véritable but que de lui reprocher les préférences qu'elle a parfois pour de grands Français qui ne furent point, à proprement parler, de grands littérateurs, mais plus simplement des hommes utiles à la pensée française, de quelque façon que ce soit.</p>
+          <p style="txt_Normal">Et même, à vrai dire, c'est tout en même temps pour cela que l'élection de Jean Richepin s'imposait d'une façon toute particulière.</p>
+          <p style="txt_Normal">Jean Richepin représente, en effet, un très grand nom de la littérature française, c'est entendu, mais il personnifie aussi, comme l'Académie elle-même, quelque chose de mieux et de plus complet, c'est-à-dire l'esprit d'ensemble de notre pays tout entier.</p>
+          <p style="txt_Normal">Il se montre en toute circonstance un homme complet qui, de toute façon, a su honorer son pays par son inlassable activité dans toutes les branches de la pensée humaine, un homme à qui rien de ce qui est humain n'est étranger.</p>
+          <p style="txt_Normal">Jean Richepin, en littérature, a toujours été un peu ce que Sarah Bernhardt fut dans l'art dramatique, c'est-à-dire une force vive, agissante, populaire, répandant la bonne parole et l'idée artistique dans tous les milieux, aussi bien en France qu'à l'étranger.</p>
+          <p style="txt_Normal">Jean Richepin n'a jamais perdu de vue les intérêts de l'humanité qui l'entoure et si, comme le Prométhée de la Fable, il s'est avisé de ravir le feu du Ciel, cela n'a pas été pour le garder jalousement par devers lui, mais bien pour le distribuer largement à tous les déshérités de l'esprit.</p>
+          <p style="txt_Normal">Poète, dramaturge, conférencier, critique, Jean Richepin a su atteindre et séduire la foule de mille manières, et des générations de jeunes lui doivent, sans aucun doute, l'éclosion de leur talent.</p>
+          <p style="txt_Normal">On a dit de lui qu'il avait fait tous les métiers, qu'il avait été marin, portefaix, chemineau, tout comme il avait été normalien et soldat. Il aura eu le rare bonheur, dans sa vie, d'atteindre tous les extrêmes, de se voir offrir une statue dans sa province natale, et d'être condamné par les tribunaux de son pays. Il aura celui d'avoir fait dire de lui, dans les notices que lui consacrent les dictionnaires, que c'est par son mépris des conventions sociales qu'il attira l'attention sur lui et d'être tout en même temps, en couronnement de carrière, reçu à l’Académie Française.</p>
+          <p style="txt_Normal">Et c'est une joie et une consolation très douce pour tous les Chemineaux de l'esprit que de savoir désormais, en dépit des fatigues et des déceptions quotidiennes, qu'ils ont dans leur sac une épée d'Académicien.</p>
+          <p style="txt_Normal">G. DE PAWLOWSKI.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

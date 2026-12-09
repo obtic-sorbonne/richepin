@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1910_14</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">15/12/1910</term>
+          <term type="title">M. Jean Richepin</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Petit Marseillais</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « M. Jean Richepin », <hi style="typo_Italique" rend="italic">Le Petit Marseillais</hi>, 15 décembre 1910, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">
+            <hi style="typo_gras" rend="bold">M. Jean Richepin de l’Académie Française, qui fera, samedi prochain, à 4h15, au théâtre des variétés-casino, à Marseille, une conférence sur </hi>
+            <hi style="typo_" rend=" italic bold">La Mer</hi>
+            <hi style="typo_gras" rend="bold">.</hi>
+          </p>
+          <p style="txt_Normal">Ceux qui ne connaissent pas Jean Richepin ont entendu parler du talent de conférencier et de diseur de cet exquis poète. Il faut entendre et voir Richepin dire de sa voix claire et chaude les beaux vers qu’il a faits sur « La Grande Bleue » et tout ce qui touche à cette mer qu’il appelle la grande patrie, son affection pour les marins et les pêcheurs, ces pauvres gens dont le métier, dit-il, est d’être un héros tous les Jours : La conférence de Jean Richepin sera suivie de l’interprétation du Flibustier, pièce en 3 actes, en vers, de Jean Richepin. Tous les admirateurs du grand poète seront réunis, samedi, pour l’applaudir. La location est ouverte au théâtre des Variétés.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

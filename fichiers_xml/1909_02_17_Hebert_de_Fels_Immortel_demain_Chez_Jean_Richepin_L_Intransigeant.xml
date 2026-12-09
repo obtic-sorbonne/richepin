@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1909</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1909-02-17</term>
+        <term type="title">Immortel demain – Chez Jean Richepin</term>
+        <term type="author">Hébert de Fels</term>
+        <term type="publisher">L’Intransigeant</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Hébert de Fels, « Immortel demain – Chez
+                            Jean Richepin », <hi style="typo_Italique" rend="italic">L’Intransigeant</hi>,
+                            17 Février 1909, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">Le poète des Gueux sera
+                            reçu jeudi parmi les Quarante. — Impressions d ’un élu. </p>
+          <p style="txt_Normal">Le poète, qui chanta en de si rudes accents les
+                            misères, les souffrances et les joies des gueux habite aujourd’hui un
+                            paisible et lointain hôtel, où n’arrivent que très atténués, les bruits
+                            de Paris. Au moment, où je suis reçu, Jean Richepin est entouré d’un
+                            cénacle de jeunes écrivains, poètes, littérateurs, dramaturges, qui font
+                            autour du maître une sorte de petite cour assidue et admirative. Tout le
+                            monde connaît la belle et mâle stature, le visage énergique de l'auteur
+                            des Caresses, qui forment un violent contraste avec sa voix douce,
+                            chaude et nuancée. Mais ce contraste n’existe-t-il pas aussi de même
+                            sorte dans ses œuvres, où l’on trouve un mélange curieux d’élégance et
+                            de finesse latines et de rudesse populaire ? — Certes, me dit l’immortel
+                            de demain, je n’aurais jamais songé à me présenter à l’Académie sans
+                            l’amicale insistance de M. Frédéric Masson. L'éminent historien, que je
+                            rencontrais souvent à des dîners mensuels où venait aussi autrefois
+                            Sardou, me donna l’assurance que mon élection ne soulèverait pas de trop
+                            fortes difficultés. Et je me suis présenté. </p>
+          <p style="txt_Normal">On sait comment l’Académie décida de ne point tenir
+                            rigueur à l’auteur des <hi style="typo_Italique" rend="italic">
+                            Blasphèmes</hi> de la force quelquefois brutale de son vocabulaire
+                            opulent, ni de son mépris des conventions sociales.</p>
+          <p style="txt_Normal">— N'avez-vous pas, demandai-je à ce propos, en
+                            écrivant la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>
+                            ou les <hi style="typo_Italique" rend="italic">Truands</hi>, n'avez-vous
+                            pas eu le dessein de rénover la poésie en lui donnant une forme en
+                            rapport avec les aspirations sociales de notre temps ? </p>
+          <p style="txt_Normal">— Non pas, me dit M. Richepin ; ces sortes
+                            d’intentions on ne les trouve, bien souvent, que l’œuvre une fois faite
+                            ! Mais j’ai été frappé de tout ce qu’il y avait de lyrisme méconnu dans
+                            l’esprit du peuple, des êtres simples et des malheureux. Le bourgeois
+                            seul n’est pas lyrique, ni dans ses idées, ni dans sa façon de les
+                            exprimer. Mais remarquez la manière de parler des voyous ; par exemple ;
+                            dans leurs paroles vulgaires, parfois malpropres, que d’images, que de
+                            trouvailles d’expressions qui ont une force lyrique que l’on ne remarque
+                            pas ailleurs. J’y ai été sensible et j’ai voulu le faire comprendre. </p>
+          <p style="txt_Normal">— Mais ce lyrisme populaire, dans votre œuvre, ne
+                            doit-il pas toute sa valeur à une métrique, à une tournure et à un
+                            talent qui semblent devoir beaucoup à notre classicisme ? </p>
+          <p style="txt_Normal">— Non pas. Dans <hi style="typo_Italique" rend="italic">le Chemineau</hi>, par exemple, j’ai eu l’intention,
+                            et aucun critique ne l’a constaté, de mettre en scène des paysans
+                            parlant leur véritable langue en leur style familier. Nulle figure dans
+                            les vers de cette pièce qui soit empruntée à la rhétorique ordinaire des
+                            poètes, nulle image qui ne puisse se trouver dans l’imagination des
+                            travailleurs des champs. J’ai voulu en un mot exalter le lyrisme latent
+                            des paysans, dans une forme qu'ils puissent comprendre.</p>
+          <p style="txt_Normal">J’interroge alors M. Richepin sur la <hi style="typo_Italique" rend="italic">Route d’Emeraude</hi> qui va
+                            être représentée dans quelques jours au Vaudeville. </p>
+          <p style="txt_Normal">— Vous avez lu sans doute, me répond Le poète, le beau
+                            roman de M. Demolder qui a paru il y a quelques années. C’est un très
+                            beau livre dont l’action se passe au XVII<hi style="typo_Exposant" rend="sup">e</hi> siècle, dans le monde des artistes. Il y avait
+                            matière à plusieurs pièces et M. Demolder avait déjà commencé à en tirer
+                            une dans son roman. Mais l’action de cette œuvre, constamment violente
+                            et passionnée s'accordait mal pour le théâtre avec la prose, qui ne peut
+                            se soutenir violente et passionnée que par le seul emploi d’épithètes
+                            grossières et crues. Les vers à cause de leur lyrisme, de leur harmonie
+                            et de leur élégance forcée, peuvent plus longtemps, et avec plus de
+                            verve, garder l’accent qui convenait. Alors Guitry m’a proposé d'adapter
+                            en vers <hi style="typo_Italique" rend="italic">la Route d'Emeraude</hi> ;
+                            cela m’a plu et je l’ai fait. Mais les choses ont leur destin, c’est
+                            Porel qui jouera cette pièce.</p>
+          <p style="txt_Normal">Jean Richepin, je l'ai dit, s'exprime d’une belle voix
+                            grave et nuancée. Les années ont mis sur ses cheveux qu'il porte
+                            bouclés, à peine une fine poussière grise. Tout son être donne
+                            l'impression d'une force saine. Et on a bien le sentiment, en le voyant,
+                            que l’Académie, appelant à elle cet indépendant, a cherché, par un geste
+                            audacieux à se rajeunir au contact de cette robuste jeunesse du poète. </p>
+          <p style="txt_Normal">Hébert de Fels. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

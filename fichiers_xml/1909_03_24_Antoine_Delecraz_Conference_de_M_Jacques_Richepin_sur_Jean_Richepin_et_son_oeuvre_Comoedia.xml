@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1909</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1909-03-24</term>
+        <term type="title">Conférence de M. Jacques Richepin sur Jean Richepin et son œuvre</term>
+        <term type="author">Antoine Delécraz</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Antoine Delécraz, « Conférence de M.
+                            Jacques Richepin sur Jean Richepin et son œuvre », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 24 mars 1909,
+                            p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">Lorsque Jean Richepin parcourait la terre,
+                            bras-dessus, bras-dessous avec sa muse étincelante, qu'aurait-il pensé
+                            si une vieille sorcière romanichel, de la tribu qui l'avait adopté,
+                            était venue lui prédire qu'un jour il serait un chef de famille dont les
+                            deux fils proclameraient publiquement les vertus, et ceci au lendemain
+                            de son entrée à l'Académie Française ?</p>
+          <p style="txt_Normal">Quel éclat de rire eut ébouriffé sa barbe crépue ! Et
+                            qui sait s'il n'eût pas tourné le dos à la sybille, en se laissant aller
+                            au geste sonore et familier qu'affectionnaient les Gueux du poète,
+                            qu'ils soient de la ville ou des champs et qui traduisait par un bruit
+                            leurs habitudes d'indépendance et leur énorme irrespect de la chose
+                            établie et des conventions.</p>
+          <p style="txt_Normal">C'est cependant ce spectacle que connut hier
+                            après-midi, dans la salle de l'Athénée, une foule élégante, empressée et
+                            émue, que M. Jacques Richepin avait conviée, avec une foi touchante, à
+                            proclamer le beau et irrésistible talent de sort père, qui,
+                            invinciblement, devait forcer l'entrée des portes de l'Académie, malgré
+                            le débraillé fréquent de sa morale et de sa philosophie.</p>
+          <p style="txt_Normal">C'est cette allure toute spéciale au poète, et qui l'a
+                            rendu si largement populaire, que le fils respectueusement, essayait
+                            d'atténuer ou plutôt d'expliquer, au risque d'éteindre ce qu'il appelle
+                            une légende et qui sied si bien à la figure de l'auteur de tant de
+                            chefs-d'œuvre. Faut-il dire que, dès l'abord, le public lui en ait su
+                            gré ? Je ne crois pas, il en coûtait à cette foule d'admirateurs de voir
+                            s'atténuer les contours vigoureux de cette merveilleuse figure.</p>
+          <p style="txt_Normal">Fort heureusement, cette inquiétude se dissipa
+                            bientôt. Une si curieuse légende ne pouvait pas ne pas être. Et en
+                            voulant l'estomper, M. Jacques Richepin l'a fortifiée en l'appuyant sur
+                            des anecdotes nombreuses qui la rendent plus vraie et toujours plus
+                            vivante.</p>
+          <p style="txt_Normal">La place nous manque pour citer toutes les histoires
+                            cocasses ou tendres, mais toujours profondément humaines, dont Jean
+                            Richepin et ses compagnons habituels, Raoul Ponchon et Sapeck, ont été
+                            les héros toujours renouvelés.</p>
+          <p style="txt_Normal">Qu'il suffise de dire qu'elles ont été accueillies
+                            avec une évidente satisfaction par le public, à qui l'on rendait son
+                            poète tel qu'il l'a toujours connu et tel qu'il l'aime.</p>
+          <p style="txt_Normal">Cette très intéressante conférence, touchante par le
+                            souci qui l'inspirait, gauloise par l'esprit qui l'éclairait, s'est
+                            achevée dans l'audition de fragments de l'œuvre de Jean Richepin dits,
+                            tour à tour, avec le talent, à chacun d'eux personnel, par les artistes
+                            admirablement choisis qui ont nom : Cora Laparcerie, Marthe Régnier, de
+                            Max, Gémier, Devriès, de l'Opéra-Comique, accompagné par Tiarko
+                            Richepin. </p>
+          <p style="txt_Normal">Mounet-Sully devait clore cette audition, il tarda un
+                            peu, le public s'impatienta, malgré Mme Laparcerie qui revint dire avec
+                            infiniment de charme : Du mouron pour les petits oiseaux, et s’écoula
+                            rapidement au dehors au, moment où d'une auto, arrivant à 60 à l'heure,
+                            s'élançait le grand tragédien, qui se lamenta. </p>
+          <p style="txt_Normal">ANTOINE DELECRAZ</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

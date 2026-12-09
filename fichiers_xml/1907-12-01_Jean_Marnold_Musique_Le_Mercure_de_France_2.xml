@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1907</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1907-12-01</term>
+          <term type="title">Musique</term>
+          <term type="author">Jean Marnold</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Mercure de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Marnold, « Musique », <hi style="typo_Italique" rend="italic">Le Mercure de France,</hi> 1<hi style="typo_Exposant" rend="sup">er</hi> décembre 1907, p. 545-546.</head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">{545} </p>
+          <p style="txt_Normal">L’actualité m’oblige à remettre à un autre jour le <hi style="typo_Italique" rend="italic">Beethoven</hi> de M. J. Chantavoine et le <hi style="typo_Italique" rend="italic">Smetana</hi> de M. W. Ritter. On est à peine revenu de vacances que l’infatigable direction de l’Opéra-Comique augmente d’un nouveau spectacle le répertoire le plus riche et le plus varié de notre capitale. <hi style="typo_gras" rend="bold">Le Chemineau</hi>, drame odéonesque jadis, s’y transforma en un livret qu’on ne vendait point dans les couloirs à la répétition, de quoi risquait de pâtir quelque peu la clarté de l’adaptation pour ceux, dont confus je m’avoue, qui ne connaissaient pas l’original. Par bonheur, à la salle Favart, règne l’excellente habitude de prononcer les mots le plus distinctement possible en les chantant, et on les entendit suffisamment, sinon même trop bien quelquefois. Il y a dans cette pièce, en effet, une action fort apte à émouvoir par son humanité, en somme, très réelle, son conflit de passions et d'âpreté paysannes corsé d’un relent de nature, d’un souffle de poésie rustique où s’élève la psychologie du chemineau. Mais il y a aussi les vers de collégien en rhétorique, dont M. Richepin affubla la touchante aventure ; il y a les couplets parnassiens que sa muse dicta à ces esprits incultes, les accès de sentimentalité fade, grandiloquente ou mélodramateuse infligés à ces âmes simplistes ou sauvageonnes. En dépit de l’habileté, voire de l’éventuelle vérité de certaines scènes violentes ou de tels épisodes, un manteau de chiqué s’en étend sur le drame, en fausse les situations les plus pathétiques, et souligne l’invraisemblance de celle où se dénoue précisément l’intrigue. N’était la frénésie de ses transports et son trouble de séducteur d’Ambigu à la révélation de sa paternité lointaine, on eût moins remarqué sans doute à quel degré il semble improbable que le bel et vagabond moissonneur n’ait point laissé aux filles un peu partout, en vingt années, plus d’un souvenir analogue. On en est brutalement repoussé dans la pire convention théâtrale, au milieu de la collection des pantins à ficelle offerts communément par la fleur de nos librettistes à la fleur de nos compositeurs d’opéras. M. Xavier Leroux se range évidemment parmi cette cohorte choisie, sinon par le génie peut-être, à tout le moins pour la fréquence de son nom sur nos affiches subventionnées, à vrai dire, n’y accompagnant jamais longtemps le {546} même ouvrage. Et, en en contemplant les résultats divers, on est assurément moins surpris de sa fécondité persévérante que des facilités qu’il trouve à replacer sans cesse ses ours réitérés. Il y a des choses qu’on peut analyser, critiquer, discuter, combattre : l’art de M. Leroux échappe à la simple constatation. Cela n’est ni beau ni laid, ni bon ni mauvais, ce n’est même pas médiocre ; c’est zéro. Tel un écho perdu dans notre vingtième siècle de la trinullité Lenepveu, Dubois, Paladilhe, la musique du Chemineau se déroule insipide, sans inspiration ni métier, sans intérêt, ni charme, comme un bruit monotone ou criard, toujours quelconque, indifférent jusque dans le plus mauvais goût de ses cosméticomassenettes langueurs. On n’y découvre même pas cette sincérité rédemptrice qui permit à MM. Alexandre Georges et Doret de retarder, l’un avec grâce, l’autre avec quelque gravité émue ; et pas même non plus cette industrieuse routine dans le maniement de l’orchestre, dont le truc berliozien court aujourd’hui presque les music-halls. Et cependant, malgré les rimes du poète et les notes du musicien, il semble bien que les auteurs du <hi style="typo_Italique" rend="italic">Chemineau</hi> tiennent un gros succès. Ils n’en sont certes pas la cause, mais notre Opéra-Comique est un lieu où on a de plus en plus de mal à ne pas applaudir ce qu’on regarde, quoi qu’on entende par surcroît. Il devient à peu près oiseux d’accumuler les épithètes à la louange d’un art du décor et de la mise en scène qui n’arrête jamais de se renouveler pour l’émerveillement du spectateur et tend sans se lasser à la perfection humainement réalisable. Le factice et le pompier du mélodrame ne sont pas moins dissimulés par la vivante beauté de ce cadre, que par une interprétation admirable d’élan, d’intelligence et de naturel. Il faudrait citer tout le monde dans cet ensemble cohérent, peut-être unique à l’heure qu’il est parmi nos scènes parisiennes, où on éprouve qu’il n’existe ni « pannes », ni rôles subalternes, ni vedettes, mais rien que des artistes qu’on rappela quatre ou cinq fois par acte. Et c’étaient eux qu’on acclamait.MM. Cazeneuve et surtout Vieuille s’y distinguèrent en tant que comédiens accomplis ; M. Dufranne et Mlle Friche, pour la robustesse de la voix et du jeu. Mais, entre les protagonistes, M. Jean Périer fit passer son personnage au premier plan et la formidable ovation qu’il sut dé chaîner par son art a du même coup décidé l’incontestable succès du <hi style="typo_Italique" rend="italic">Chemineau</hi>. </p>
+          <p style="txt_Normal">JEAN MARNOLD. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

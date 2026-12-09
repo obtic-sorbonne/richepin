@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1908-03-06</term>
+        <term type="title">La Carrière de Jean Richepin</term>
+        <term type="author">R.O « La Carrière de Jean Richepin »</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">R.O « La Carrière de Jean Richepin », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 6 mars 1908, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jean Richepin est né le 4 février 1849 à Médéa (Algérie), où son père, médecin militaire, se trouvait alors en garnison. Les hasards de la vie militaire le firent commencer ses études à Douai et les terminer à Paris. Les lettres l'attiraient ; il se présenta à l'examen de l'Ecole normale supérieure et fut reçu, en 1868, avec Victor Brochard, Maxime Collignon, Gustave Bloch, etc.</p>
+          <p style="txt_Normal">Il fit alors la guerre. Jean Richepin s'engagea dans un bataillon de francs-tireurs et fit plus que son devoir dans l'armée de l'Est que commandait Bourbaki.</p>
+          <p style="txt_Normal">Il revint à Paris après la guerre et mena une vie toute de liberté. Puis il voyagea et, ainsi que l'écrivit un de ses biographes, « il fut tour à tour professeur libre, matelot, portefaix, débardeur à Naples et à Bordeaux ». Il collabora ensuite au <hi style="typo_Italique" rend="italic">Corsaire</hi> et à <hi style="typo_Italique" rend="italic">La Vérité</hi>, et fit paraître <hi style="typo_Italique" rend="italic">Les Etapes d'un réfractaire</hi>. C'est en 1873 qu'il écrivit, avec André Gill, <hi style="typo_Italique" rend="italic">L'Etoile</hi>, dont il incarna un personnage au théâtre de La Tour-d'Auvergne. Ce fut son premier succès dans la carrière d'auteur dramatique. Combien en a-t-il connu depuis ?</p>
+          <p style="txt_Normal">En 1877, il donna <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>, qui attira sur lui, de façon formelle, l'attention des lettrés. Il fut alors poursuivi pour « attentat aux bonnes mœurs et condamné pour un passage de son livre. Dans l'édition expurgée (!!) de <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>, le poète écrivit sous des lignes de pointa, à la place des vers incriminés :</p>
+          <quote rend="quotation" style="txt_Citation">Ici deux gueux s'aimaient jusqu’à la pamoison</quote>
+          <quote rend="quotation" style="txt_Citation">- Et cela m'a valu trente jours de prison.</quote>
+          <p style="txt_Normal">L'élection d'hier venge suffisamment Richepin de ce verdict pour qu'il soit nécessaire de récriminer davantage contre l'injuste condamnation.</p>
+          <p style="txt_Normal">Il entra ensuite à La Revue des Deux Mondes, où, en. 1877, il publia l'histoire d'une religieuse<hi style="typo_Italique" rend="italic">, La Sœur Doctrouvé.</hi></p>
+          <p style="txt_Normal">Il donna ensuite <hi style="typo_Italique" rend="italic">: Les Caresses</hi>, <hi style="typo_Italique" rend="italic">La Glu</hi> (1881), <hi style="typo_Italique" rend="italic">Ma vie de garçon</hi> (1882), <hi style="typo_Italique" rend="italic">Les Morts bizarres</hi>, <hi style="typo_Italique" rend="italic">Le Pavé</hi>, <hi style="typo_Italique" rend="italic">Miarka, La Fille à l'ourse</hi> (1883), et <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, qu'il joua en compagnie le Sarah Bernhardt, au théâtre de la Porte-Saint-Martin. Mais, en 1886, ce furent : <hi style="typo_Italique" rend="italic">Les Braves gens</hi>, <hi style="typo_Italique" rend="italic">Miseloque </hi>en 1892, et <hi style="typo_Italique" rend="italic">Flamboche</hi> en 1895.</p>
+          <p style="txt_Normal">Le théâtre de Jean Richepin, véritable chef de l'école néo-romantique, restera, car il écrivit les choses vraies et ses héros s'expriment normalement. Il nous donne successivement : <hi style="typo_Italique" rend="italic">Mac beth</hi> (1884), <hi style="typo_Italique" rend="italic">Sapho </hi>et <hi style="typo_Italique" rend="italic">Sophie Monnier</hi> (1884), <hi style="typo_Italique" rend="italic">Le Flibustier</hi> (1888), <hi style="typo_Italique" rend="italic">Par le Glaive</hi> (1892), <hi style="typo_Italique" rend="italic">Vers la Joie</hi> (1893), <hi style="typo_Italique" rend="italic">Le Chemineau</hi> (1899) et <hi style="typo_Italique" rend="italic">La Belle au bois dormant</hi>, avec Henri Cain (1907).</p>
+          <p style="txt_Normal">Rappelons aussi que Jean Richepin fat, dès le premier numéro de notre journal, un de nos plus fidèles collaborateurs. Comme critique dramatique, le nouvel académicien a su prouver qu'une longue expérience personnelle de la vie et du théâtre pouvait seule donner l'autorité nécessaire pour juger sainement les œuvres et les hommes.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

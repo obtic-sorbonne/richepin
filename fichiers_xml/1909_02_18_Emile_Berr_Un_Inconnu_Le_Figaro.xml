@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1909</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1909-02-18</term>
+        <term type="title">Un Inconnu</term>
+        <term type="author">Emile Berr</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Emile Berr, « Un Inconnu », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 18 février 1909,
+                            p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">Il n'y a pas, depuis trente ans, dans le monde des
+                            lettres, d'homme plus connu que cet inconnu-là. Même il serait bien
+                            surprenant que son nom ne fût pas prononcé tout à l'heure à l'Académie
+                            française, et qu'à propos de Jean Richepin il ne fût point parlé un peu
+                            de Raoul Ponchon. </p>
+          <p style="txt_Normal">Et l'assistance applaudira — discrètement, et se saura
+                            gré d'avoir fait à ce « bohème » l'honneur (auquel sans doute il ne
+                            prétendait point) d'un petit succès académique. </p>
+          <p style="txt_Normal">En vérité, ce Ponchon, est-ce quelqu'un qu'on puisse
+                            prendre très au sérieux ? Les personnes graves sont unanimes à en
+                            douter. Tout le monde l'a vu, ce chemineau de lettres coiffé du melon à
+                            bords plats, promener sa face rubiconde aux terrasses de maints cafés
+                            des « deux rives », et ce n'est un secret pour personne qu'il a toujours
+                            préféré, pour y composer ses petits vers tranquillement, l'estaminet à
+                            la bibliothèque.</p>
+          <p style="txt_Normal">A vingt ans, il était ainsi ; le voilà sexagénaire ;
+                            il n'a pas changé. Sa barbe a grisonné ; mais c'est toujours le même
+                            goût de la vie vagabonde, le même dédain d'être bien vêtu, et de
+                            plaire... On interroge les hommes qui l'ont connu jadis ; ils
+                            s'esclaffent ! ils évoquent le souvenir des beuveries fameuses, des
+                            ripailles où triomphait Ponchon, soutenu par Bouchor d'un côté, par
+                            Richepin de l'autre. Homme admirable ! et dont il semble que la soif,
+                            après trente ans, ne soit pas étanchée encore ! Et Ponchon, vraiment,
+                            nous apparaît comme une sorte de Silène impénitent, et un peu
+                            comique : il est l'homme dont l'unique ambition fut de boire... en
+                            regardant « monter » ses amis. </p>
+          <p style="txt_Normal">Mais si on les interroge, ces amis-là, on est tout
+                            surpris d'apprendre que derrière le Ponchon connu de tous, dont Bouchor
+                            et Richepin se plaisaient jadis à célébrer la « trogne fleurie », il y a
+                            un autre Ponchon que personne ne connaît ; un Ponchon qui supplie qu'on
+                            le laisse vivre en paix, dans l'obscurité ou il a une peur folle que
+                            viennent le relancer nos curiosités parisiennes... Cette horreur de la
+                            publicité, ce mépris du succès ne sont point, chez Ponchon, comme ils
+                            seraient chez certains autres, une attitude, une forme d'orgueil
+                            supérieur. Maintes fois, son ami Jean Richepin l'a supplié de publier
+                            quelque chose, — Voilà trente ans, lui disait-il, que tu composes, sans
+                            t'en apercevoir, des vers délicieux. Laisse-moi faire un choix dans tout
+                            cela. Je corrigerai tes épreuves. Tu n'auras à t'occuper de rien. Le
+                            volume paraîtra sans que tu le saches... Ponchon haussait les épaules. —
+                            Laisse-moi tranquille. On ne publie pas des élucubrations d'estaminet...
+                            Cela n'intéresse personne. Et ç'est pourquoi nous ne relirons jamais, en
+                            volume ni ses contes délicieux du <hi style="typo_Italique" rend="italic">Courrier Français</hi>, ni ses « gazettes rimées » du <hi style="typo_Italique" rend="italic">Journal</hi> dont quelques-unes
+                            fourniront des modèles aux anthologies de demain. C'est cette
+                            modestie-là qui fait que nous ignorons Ponchon. Ce qu'on sait de lui,
+                            c'est qu’il fut un formidable buveur de bocks : ce qu'on ne sait pas,
+                            c’est que ce buveur de bocks est un homme qui a tout lu ; qui a la
+                            connaissance et la passion de tous les arts ; c'est que cet ancien
+                            employé d'assurances, simple bachelier ès lettres, est un latiniste
+                            consommé, qui a traduit en vers — en vers charmants, et qui demeureront
+                            inédits toutes les Eglogues de Virgile. Ce qu'on sait, ou qu'on croit
+                            savoir, c'est que, s'il est un poète, il n'est que cela. Ce qu'on ne
+                            sait pas, c'est que Ponchon est peintre-aussi. ; — peintre de fleurs, et
+                            qu'il cache derrière ses meubles de petites toiles qui font la joie de
+                            ses amis. On raconte que cet incorrigible bohème a conservé, depuis près
+                            de quarante années, sa même petite chambre d'étudiant, place de la
+                            Sorbonne, à l'hôtel du Périgord, et n'en veut à aucun prix sortir. Mais
+                            ce qu'on ne raconte pas, parce qu'on l'ignore, c'est que dès le jour où
+                            ses vers lui rapportèrent un peu d'argent, ce bohème loua dans son hôtel
+                            une seconde chambre, plus vaste et mieux située que celle où il logeait,
+                            et que, cette belle chambre, où n'ont jamais pénétré que ses plus
+                            intimes amis, il en a fait le logement de ses chers livres... Et ce
+                            qu'on ne sait pas non plus, c'est que ces livres, amoureusement reliés
+                            et catalogués, composent, une petite bibliothèque d'un inestimable prix.
+                            Ponchon a la passion des chansons et des poésies populaires de tous
+                            pays ; c'est un folkloriste ; et sa collection de folklore est une des
+                            plus intéressantes qu'il y ait à Paris. Il a, dans sa bibliothèque, les
+                            premières éditions de tous les grands romantiques ; et il a mieux que
+                            cela encore, ce bohème : il possède toutes les éditions de Malherbe, —
+                            du classique Malherbe, qui est son poète favori ! Tel est le plus
+                            compromettant des amis de Richepin ; et le plus ancien de tous aussi,
+                            puisqu'ils avaient dix-sept ans tous deux quand, pour la première fois,
+                            ils furent, aux abords de l'institution Massin, présentés l'un à
+                            l'autre. Je sais qu'en racontant ces choses, je vais irriter Ponchon. Il
+                            m'écrivait naguère : « Vous me feriez plaisir en ne parlant pas de moi
+                            du tout ». Je prie Raoul Ponchon de vouloir bien considérer que je le
+                            connais à peine, et que je n'ai aucune raison, par conséquent, de
+                            chercher à lui faire plaisir... </p>
+          <p style="txt_Normal">Emile Berr.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

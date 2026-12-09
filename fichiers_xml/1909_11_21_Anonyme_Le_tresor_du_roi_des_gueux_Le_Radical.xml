@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1909</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1909-11-21</term>
+        <term type="title">Le trésor du roi des gueux</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Radical</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Le trésor du roi des gueux », <hi style="typo_Italique" rend="italic">Le Radical</hi>, 21 novembre
+                            1909, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">Le bruit a couru, ces jours-ci, que M. Jean Richepin
+                            faisait exécuter des fouilles dans les caves d'un château qu'il vient
+                            d'acheter en Seine et-Oise. Un ingénieur aurait appris à l'éminent poète
+                            qu'à l'époque des guerres de religion, les ligueurs — où bien les
+                            huguenots — avaient caché un trésor dans les souterrains de la demeure
+                            dont l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des
+                            Gueux</hi> a pris possession cet automne.</p>
+          <p style="txt_Normal">Un trésor de doublons, de ducats, de pistoles
+                            découvert par le plus chevelu des académiciens ! Jean Richepin,
+                            propriétaire des cavernes enchantées des <hi style="typo_Italique" rend="italic">Mille et une Nuits</hi> ! On le voit assez bien dans
+                            ce rôle et faisant les honneurs de ses souterrains remplis de gemmes
+                            rares, en traînant sa longue robe de mage sur les diamants amoncelés.</p>
+          <p style="txt_Normal">Malheureusement…</p>
+          <p style="txt_Normal">— Dites bien qu'il n'y a rien d'exact, monsieur, dans
+                            ce bruit de fouilles et de trésor ! s'écrie un familier, qui nous reçoit
+                            en l'absence du poète académicien. Le seul trésor dont l'existence soit
+                            acquise au château des Trois Fontaines, ce sont les ouvrages — poésie et
+                            drames — auxquels M. Jean Richepin travaille en ce moment, dans sa
+                            villégiature, aux confins de la campagne normande.</p>
+          <p style="txt_Normal">« Il se peut bien bien qu'un monsieur ait tu des
+                            histoires de trésor dans de vieux bouquins, mais je peux vous assurer
+                            que tout s'arrête là : la vérité ne va pas plus loin.</p>
+          <p style="txt_Normal">Si M. Richepin apprenait qu'il y a, dans les caves de
+                            son château, un débris de poterie ancienne, une vieille médaille, un
+                            fragment de sculpture présentant un intérêt historique, il est probable,
+                            en effet, qu'il ferait tout bouleverser dans l'espoir d'une découverte.
+                            Mais un trésor ! Ah ! bien, si on se met à raconter des choses
+                            pareilles, la vie deviendra impossible au château des
+                            Trois-Fontaines : les touristes envahiront les souterrains ; il faudra
+                            établir un service d'ordre de Dammartin jusqu'à Mantes, pour contenir la
+                            foule des explorateurs armés de pioches et de bêches, et, à la station
+                            de Bréval, il sera nécessaire de doubler les trains bondés de curieux
+                            parisiens ou des clients de l'agence Cook !</p>
+          <p style="txt_Normal">Mais, je vous le répète, ajoute notre interlocuteur
+                            avec une énergie- pittoresque, il n'y a aux Trois-Fontaines d'autre
+                            trésor que l'imagination dorée de son propriétaire. Ce trésor-là n'est
+                            pas dans une cave, ah ! non alors ! Et probable qu'on ne s'en doutait
+                            guère, du temps de la Ligue ! »</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

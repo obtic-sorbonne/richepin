@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1907</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1907-05-25</term>
+        <term type="title">Académie Française</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Signal</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Académie Française », <hi style="typo_Italique" rend="italic">Le Signal</hi>, 25 mai 1907, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">L’Académie française a procédé, hier, à l’élection au fauteuil laissé vacant par le très regretté M. Ferdinand Brunetière. Six candidats briguaient cette succession : MM. Jules Delafosse, journaliste et ancien député ; Henri Barboux, avocat et ancien bâtonnier ; l’historien et conservateur du palais de Versailles, Pierre de Nolhac ; le poète Jean Richepin ; le romancier Jean Lahor, pseudonyme du docteur Cazalis, et l'histographe Léon Séché.</p>
+          <p style="txt_Normal">Malgré la certitude de l’élection de M<hi style="typo_Exposant" rend="sup">e</hi> Barboux, et l’accord qui semblait s'être fait sur le nom du bâtonnier qui, précédemment, pour le fauteuil de M® Edmond) Rousse, avait retiré sa candidature devant celle du marquis de Ségur ; les trente et un académiciens votant, hier, se sont donné le plaisir de sept tours de scrutin.</p>
+          <p style="txt_Normal">Il y avait, en effet, quatre absents : le cardinal Mathieu, M. Henri Lavedan, M. Edmond Rostand et M. Anatole France, qui persiste dans sa résolution de ne plus paraitre parmi ses collègues. Deux académiciens élus dernièrement, mais qui attendent encore leur tour de réception : MM. Maurice Donnay et le marquis de Ségur n’ont’ pu prendre part au vote. Enfin, l’Académie, avant le vote d’hier, souffrait de trois vacances.</p>
+          <p style="txt_Normal">M<hi style="typo_Exposant" rend="sup">e</hi> Barboux a été élu. C’est par 16 voix de majorité, contre 11 suffrages à M. Jules Delafosse, et 3 voix fidèles au poète Jean Richepin, que le nouvel académicien a été désigné pour recueillir la succession de M. Ferdinand Brunetière.</p>
+          <p style="txt_Normal">Voici les résultats des sept tours de scrutin :</p>
+          <p style="txt_Normal">Premier tour : Jean Richepin, 10 voix, Jules Delafosse 9, M<hi style="typo_Exposant" rend="sup">e</hi> Barboux 7, et M. Pierre de Nolhac 5.</p>
+          <p style="txt_Normal">Deuxième tour : M<hi style="typo_Exposant" rend="sup">e</hi> Barboux 11 voix, Jules Delafosse 10, Jean Richepin 9, et Pierre de Nolhac 1.</p>
+          <p style="txt_Normal">Troisième tour : M<hi style="typo_Exposant" rend="sup">e</hi> Barboux et Jules Delafosse chacun 12 voix, Jean Richepin 6, et Pierre de Nolhac 1.</p>
+          <p style="txt_Normal">Quatrième tour : Jules Delafosse 14, M<hi style="typo_Exposant" rend="sup">e</hi> Barboux 13, Jean Richepin 6, et Pierre de Nolhac 1.</p>
+          <p style="txt_Normal">Cinquième tour : Jules Delafosse 14, Me Barboux 13, Jean Richepin et Pierre de Nolhac 2 voix chacun.</p>
+          <p style="txt_Normal">Sixième tour : M<hi style="typo_Exposant" rend="sup">e</hi> Barboux 15 voix, Jules Delafosse 12, et Jean Richepin 2.</p>
+          <p style="txt_Normal">Septième tour : M<hi style="typo_Exposant" rend="sup">e</hi> Barboux 16 voix de majorité : Elu ; Jules Delafosse 11 suffrages, et Jean Richepin 3 voix.</p>
+          <p style="txt_Normal">L’élection de M<hi style="typo_Exposant" rend="sup">e</hi> Barboux porte à trois le nombre des nouveaux académiciens qui attendent leur tour de réception.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

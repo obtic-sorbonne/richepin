@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1907</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1907-04-13</term>
+        <term type="title">Interview de M. Jean Richepin</term>
+        <term type="author">P. M. « Interview de M. Jean Richepin »</term>
+        <term type="publisher">La Presse</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">P. M. « Interview de M. Jean Richepin », <hi style="typo_Italique" rend="italic">La Presse</hi>, 13 avril 1907, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le bruit ayant couru que le théâtre Sarah-Bernhardt devait ouvrir sa saison d’hiver avec une féerie de MM. Jean Richepin et Henri Cain, nous nous sommes rendu chez le poète de la « <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> ».</p>
+          <p style="txt_Normal">-Il est exact, nous a dit M. Jean Richepin, qu’en collaboration avec Henri Cain, j’ai fait une pièce que sera jouée au théâtre Sarah Bernhardt ; Thomé a été notre collaborateur musical. Mais la pièce n’a pas encore été lue aux artistes, l’interprétation n’est pas désignée, et je ne peux, à mon grand regret, vous donner les renseignements que vous me demandez sur la pièce elle-même.</p>
+          <p style="txt_Normal">Cependant, je puis vous dire que le rôle du « Prince Charmant », dont on parler pour Mme Sarah Bernhardt, n’existe pas ; ou plutôt, le Prince Charmant portera un autre nom.</p>
+          <p style="txt_Normal">Quant à Mlle Greuze, il se pourrait, en effet, qu’elle fasse partie de l’interprétation, mais rien n’est encore décidé.</p>
+          <p style="txt_Normal">Pour l’hiver prochain, je donne donc une féerie au théâtre Sarah Bernhardt ; mais ce qui va peut-être causer quelque surprise, je ferai représenter également le « Chemineau » à l’Opéra-Comique…</p>
+          <p style="txt_Normal">L’entretien était terminé ; l’auteur des « Blasphèmes » nous reconduisit en s’excusant de ne pouvoir nous en dire plus long.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

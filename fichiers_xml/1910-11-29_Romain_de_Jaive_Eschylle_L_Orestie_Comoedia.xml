@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1910_12</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">29/11/1910</term>
+          <term type="title">Eschylle, “L’Orestie”</term>
+          <term type="author">Romain de Jaive</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Comœdia</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Romain de Jaive, « Eschylle, “L’Orestie” », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 29 novembre 1910, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jean Richepin vient, une fois de plus, de remporter un triomphal succès aux Annales. Sa conférence sur l’<hi style="typo_Italique" rend="italic">Orestie</hi> fut faite avec un tel lyrisme que le public l'acclama triomphalement. Je dois à la vérité de dire que Jean Richepin se surpassa lui-même et qu'il présenta son sujet avec une puissante maîtrise.</p>
+          <p style="txt_Normal">Voici, en quelques mots, ce qu'il dit d'Eschyle : « Ce poète n'a été connu que très tard. Ses contemporains eux-mêmes eurent du mal à s'assimiler son art ; Sophocle ne disait-il pas qu'Eschyle faisait admirablement des choses dont il ne se rendait pas compte ? On le représentait comme un lyrique éperdu.</p>
+          <p style="txt_Normal">« On ne commença à le comprendre qu'au siècle dernier, à l'épanouissement du romantisme. On l'appela Shakespeare l'Ancien, quoique les horreurs de Macbeth paraissent cales à côté de celles de l’Orestie.</p>
+          <p style="txt_Normal">« Eschyle est obscur. Dans sa langue les idées se heurtent ; elles sont amalgamées en quelques mots. Aussi est-il fort difficile de le traduire ; les meilleures traductions, telles que celle de Leconte de Lisle, ne peuvent rendre l'élan, le vol lyrique de cet extraordinaire dramaturge.</p>
+          <p style="txt_Normal">L'œuvre d'Eschyle se composait d'au moins quatre-vingt-dix pièces ; l’Orestie est-elle son chef-d'œuvre ? Il est bien difficile de l'affirmer, car de toutes les pièces écrites par Eschyle, sept seulement sont arrivées jusqu'à nous. »</p>
+          <p style="txt_Normal">Jean Richepin lut plusieurs passages de l'Orestie : le meurtre d'Agamemnon par Clytemnestre, la mort de Cassandre, le retour d'Oreste, le meurtre de Clytemnestre par Oreste, etc.</p>
+          <p style="txt_Normal">J'ai déjà dit maintes fois que Jean Richepin est un remarquable, tragédien. Hier, encore, il joua plutôt qu'il ne lût l'œuvre d'Eschyle ; et il la joua avec un extraordinaire talent, qui souleva l'enthousiasme de la salle, littéralement transportée par les beautés du poème et l'art de celui qui se donna tout entier pour mieux le lui faire comprendre </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

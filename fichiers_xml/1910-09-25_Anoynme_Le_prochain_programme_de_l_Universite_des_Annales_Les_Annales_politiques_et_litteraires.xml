@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1910_10</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">25/09/1910</term>
+          <term type="title">Le prochain programme de l’Université des Annales</term>
+          <term type="author">Anoynme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Les Annales politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anoynme, « Le prochain programme de l’Université des Annales », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 25 septembre 1910, p. 314.</head>
+          <p style="txt_Normal">Toutes les Universitaires sont dans l'attente du prochain programme de l'Université, et nous recevons quantité de lettres impatientes nous demandant à quel moment elles seront fixées sur leur sort. Dans quelques jours, nous leur livrerons l'admirable liste des quatre-vingt-dix conférences qu'elles auront la joie d'entendre, et, devant les noms célèbres et aimés des conférenciers qui la composent, elles ne pourront manquer d'être éblouies.</p>
+          <p style="txt_Normal">Il y a là certains « cinq à six » du jeudi : les <hi style="typo_Italique" rend="italic">Contemporains</hi>, qui leur permettront d'écouter les auteurs les plus illustres des temps modernes commenter ou lire les œuvres qu'ils ont écrites. Je ne veux rien dévoiler encore de cette série, mais je crois qu'elle fera quelque bruit dans le monde de la jeunesse et plus encore dans le monde des lettres.</p>
+          <p style="txt_Normal">Cependant, je m'en voudrais d'attendre plus longtemps le plaisir de leur annoncer une nouvelle à laquelle, je le sais, elles ne seront pas insensibles : Jean Richepin, leur grand ami, a consenti à traiter en dix conférences, en dix leçons admirablement évocatrices, les chefs-d'œuvre du Théâtre grec.</p>
+          <p style="txt_Normal">Qui pouvait, mieux que ce magnifique poète, ce chantre de l'Hellade, cet amoureux de l'art grec, ressusciter le génie des Eschyle, Sophocle, Euripide, Aristophane ? Tout notre théâtre est imprégné des beautés qui ont marqué ces œuvres antiques. Le doux Racine a puisé à cette source ses meilleurs, ses plus touchants sujets de théâtre — et ce serait mal connaître notre littérature française que de ne point rechercher les racines profondes d'où elle est née et qui l'ont faite si belle. Jean Richepin — que nos Universitaires, dans leur enthousiasme, ont surnommé le « roi des conférenciers » — a reçu du ciel ce don de la parole et cette éloquence émouvante qui illuminent la moindre de ses improvisations et les rendent inoubliables. Il a pris la peine, cet été, — en manière de passe-temps de vacances, — de traduire lui-même les scènes ; principales qu'il veut faire connaître à ses auditrices, et, comme il lit comme un dieu, et qu'il joue, et qu'il mime, et qu'il fait vivre, frissonner les textes les plus ardus, je laisse à penser ce que seront, commentés par sa voix, les immortels chefs-d'œuvre du Théâtre grec.</p>
+          <p style="txt_Normal">A ces dix leçons, nous avons joint cinq conférences qui les complètent en quelque sorte, en ce sens qu'elles montrent, transportés sur notre théâtre, les héros antiques, que les auteurs grecs nous ont rendus familiers. Ces</p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">Quinze Conférences sur les Chefs-d'Œuvre du Théâtre Grec</p>
+          <p style="txt_Normal">dédiées, comme toujours, aux jeunes filles, sont expurgées de tout ce qui pourrait blesser leurs chastes oreilles ou leur foi religieuse ; mais elles sont aussi bien de nature à passionner les femmes et tous les amoureux de l'art grec, quelque âge qu'ils aient. D'ailleurs, ces séances s'annoncent comme un si gros succès, — les Universitaires de l'an dernier ayant, en partie, déjà retenu leur fauteuil pour l'année scolaire 1910-1911 (1), — que nous sommes dans l'obligation de répéter chaque conférence deux fois. La séance du Lundi, à cinq heures, sera répétée, avec le même programme, le Mercredi, à deux heures.</p>
+          <p style="txt_Normal">Voici, d'ailleurs, l'ordre dans lequel ces conférences se dérouleront.</p>
+          <p style="txt_Normal">Dix Leçons par M. Jean RICHEPIN,</p>
+          <p style="txt_Normal">de l'Académie française.</p>
+          <p style="txt_Normal">21 nov. — LE THÉÂTRE EN GRÈCE.</p>
+          <p style="txt_Normal">Histoire. — Architecture. — Organisation. — Mœurs. — Anecdotes.</p>
+          <p style="txt_Normal">28 nov. — ESCHYLE : L'Orestie.</p>
+          <p style="txt_Normal">Le Shakespeare hellène et l'horreur poussée à son comble. M. Jean Richepin lira les scènes suivantes :</p>
+          <p style="txt_Normal">L'ombre de Klytaimnestra crie justice. — De bouleversement du monde. — L'Aréopage.</p>
+          <p style="txt_Normal">12 déc. — ESCHYLE : Les Perses ; Prométhée.</p>
+          <p style="txt_Normal">Le patriotisme hellène sauveur de la civilisation méditerranéenne. — Eschyle l'Initié. M. Jean Richepin lira les scènes suivantes :</p>
+          <p style="txt_Normal">Les Perses : Le dénombrement de l'armée de Xerxès. — L'ombre de Darios parle.</p>
+          <p style="txt_Normal">Prométhée : Prométhée bienfaiteur des hommes. — Zeus déchu.</p>
+          <p style="txt_Normal">9 janv. — SOPHOCLE : Les Trachiniennes ; Philoctète.</p>
+          <p style="txt_Normal">Les légendes d'Héraklès. — Les maladies sacrées. M. Jean Richepin lira les scènes suivantes</p>
+          <p style="txt_Normal">Les Trachiniennes : Héraklès et Omptiale,</p>
+          <p style="txt_Normal">— La tunique de Nessos. — La démence d'Héraklès.</p>
+          <p style="txt_Normal">Philoctète : Les sourrrances de Philoctète.</p>
+          <p style="txt_Normal">— Héraklès messager de Zeus.</p>
+          <p style="txt_Normal">16 janv. — SOPHOCLE : Les Œdipes.</p>
+          <p style="txt_Normal">La fatalité. — La mélodrame. — L'éloge d'Athènes. M. Jean Richepin lira les scènes suivantes :</p>
+          <p style="txt_Normal">Œdipe-Roi : Œdipe et sa mère, devenue sa femme. — L'interrogatoire.</p>
+          <p style="txt_Normal">Œdipe à Colone : Œdipe et Antigone, — La douleur de vivre. — La mort d'Œdipe.</p>
+          <p style="txt_Normal">30 janv. — EURIPIDE : Les Iphigénies.</p>
+          <p style="txt_Normal">Le Racine hellène. — La pitié. — Le public athénien. M. Jean Richepin lira les scènes suivantes :</p>
+          <p style="txt_Normal">Iphigénie en Aulide : L'orgueil d'Agamemnon. — Les supplications d'Iphigénie.</p>
+          <p style="txt_Normal">Iphigénie en Tauride : Oreste et Pylade. Le récit du berger</p>
+          <p style="txt_Normal">6 fév. — EURIPIDE : Alceste, Phèdre,</p>
+          <p style="txt_Normal">L'amour conjugal. - La passion. La misogynie. M. Jean Richepin lira les scènes suivantes :</p>
+          <p style="txt_Normal">Alceste : La mort et Apollon. — La résignation d'Alceste. — Les leçons d'Héraklès.</p>
+          <p style="txt_Normal">Hippolyte : Phèdre et sa nourrice. - Hippolyte f misogyne.</p>
+          <p style="txt_Normal">8 mars. — LE DRAME SATYRIQUE. La parodie hellène. — Eschyle en belle humeur</p>
+          <p style="txt_Normal">M. Jean Richepin lira lès scènes suivantes :</p>
+          <p style="txt_Normal">Le Cyclope : Les ruses d'Odysseus. - La Cyclopa et Silène. — Odysseus. chez le Cyclope.</p>
+          <p style="txt_Normal">20 mars. — LA COMÉDIE ATHÉNIENNE.</p>
+          <p style="txt_Normal">Prédécesseurs, contemporains et successeurs d'Aristophane. — La comédie ancienne, la moyenne, la nouvelle. — Lecture de fragments. — Les scholiastes.</p>
+          <p style="txt_Normal">27 mars. — ARISTOPHAHE.</p>
+          <p style="txt_Normal">Un réactionnaire. — La politique par le théâtre. — Le bouffon lyrique. M. Jean Richepin lira les scènes suivantes :</p>
+          <p style="txt_Normal">Les Nuées : La parodie de Socrate.</p>
+          <p style="txt_Normal">Les Grenouilles : Héraklès bafoué.</p>
+          <p style="txt_Normal">Les Guêpes : Le juge ridicule.</p>
+          <p style="txt_Normal">Les Oiseaux : La Parabase.</p>
+          <p style="txt_Normal">Les autres Œuvres : Fragments. </p>
+          <p style="txt_Normal">A ces dix leçons, sur l'intérêt desquelles il n'est pas utile d'insister, viendront s'intercaler les cinq conférences suivantes, qui nous reportent chez nous, au cœur de notre littérature et de nos classiques français :</p>
+          <p style="txt_Normal">5 décembre. — Les Erinnyes, le drame de Leconte de Lisle. Conférence de M. Edmond Haraucourt.</p>
+          <p style="txt_Normal">23 janvier. — La jeune fille grecque dans la tragédie française. Antigone, Iphigénie, etc.</p>
+          <p style="txt_Normal">Conférence de M. feston Deschamps.</p>
+          <p style="txt_Normal">13 février. — Les grandes héroïnes grecques dans le théâtre de Racine: Hermione, Phèdre,</p>
+          <p style="txt_Normal">Andromaque.</p>
+          <p style="txt_Normal">Conférence de M. Auguste Dorchain.</p>
+          <p style="txt_Normal">20 février. — Les héroïnes grecques dans? Gluck. Alceste, Iphigénie, etc.</p>
+          <p style="txt_Normal">Conférence de M. Augé de Lassus.</p>
+          <p style="txt_Normal">13 mars. — Les géants, les titans dans la tragédie française. Le Cyclope de Poizat. Polyphème de Samain, etc.</p>
+          <p style="txt_Normal">Conférence de M. Gaston Rageot.</p>
+          <p style="txt_Normal">Ces cinq conférences seront accompagnées 'd'auditions magnifiques, où des artistes tels que la divine Bartet, Albert Lambert, Roch, Suzanne Desprès, etc., feront vivre sur la scène les héros antiques. Pour ressusciter l'Alceste de Gluck, nous aurons une interprète géniale. Je ne veux pas imprimer encore son nom aujourd'hui ; mais, par ce seul « qualificatif », nos Universitaires l'ont déjà reconnue,</p>
+          <p style="txt_Normal">La place, hélas ! me manque pour donner le détail des quinze conférences de Littérature Française qui seront une manière de revue animée de L'Histoire de la Poésie française de la Chanson de Roland à nos Jours</p>
+          <p style="txt_Normal">Les conférenciers, c'est-à-dire tous nos poètes, notre cher et grand Jean Richepin en tête, Auguste Dorchain, Edmond Haraucourt, Fernand Gregh, Jules Truffier, Gabriel Nigond, Adolphe Brisson, Jules Bois, Pierre Wolff, Georges Gain, Gaston Rageot, etc. raconteront à nos Universitaires l'histoire charmante ou triomphante des Rondels et Rondeaux — de la Ballade — de l'Epopée — de l'Elégie — de l'Idylle — de l'Epître — de l'Ode — du Sonnet — de la Fable — des Hymnes, etc., et ils feront entendre, par les premiers artistes du monde, les poésie qui sont restées les modèles du genre Ce sera donc, en même temps qu'un « Art Poétique » vivant et intéressant, une Anthologie unique, que nos Universitaires emmagasineront dans leur mémoire, et qu'elles retrouveront, ensuite, dans leur Journal de l'Université. Cette série poétique sera donnée le Mercredi, à cinq heures, et sera répétée (cala première salle est déjà à moitié prise avant que le programme n'ait para) le Vendredi, à deux heures.</p>
+          <p style="txt_Normal">Dirons-nous encore le sujet des autres séries ?</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1909-01-09</term>
+        <term type="title">Une conférence de M. Richepin</term>
+        <term type="author">H. C.</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">H. C., « Une conférence de M. Richepin », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 9 janvier 1909, p. 5.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce documen est extrait du site RetroNews.</p>
+          <p style="txt_Normal">(Par télégramme de notre correspondant). Une conférence de Jean Richepin ! L'Alcazar regorgeait de monde, cet après-midi, pour entendre le grand poète. De sa voix chaude et colorée, tantôt fougueusement énergique et tantôt exquisement douce, toujours profondément prenante, il a parlé de La Légende de la Mer, et ce fut un régal de poésie et d'art. Jean Richepin aime la mer avec passion ; l'un de ses meilleurs livres de vers lui est entièrement consacré, et il a dit, il a chanté plutôt — car sa voix a le charme d'un chant — tout son enthousiasme pour elle. Il a évoqué et fait revivre toutes ses sensations, et beaucoup aimeront davantage la mer après avoir entendu Jean Richepin.</p>
+          <p style="txt_Normal">Après sa conférence, le poète a récité lui-même plusieurs de ses poèmes. La fête littéraire fut ainsi complète. Une ovation superbe en a souligné tout l'éclat et a pris le caractère d'un, hommage d'admiration et de sympathie.</p>
+          <p style="txt_Normal">Quatre mélodies ont été chantées ensuite avec un sentiment élevé par M. Fournets, la basse chantante de l'Opéra. Le comte Stiénon du Pré a accompagné une de ses œuvres intitulée : C'est en Zélande et les principaux artistes de l'Alcazar ont dit enfin, à leur tour, des verseur la mer et ses mystérieuses attirances.</p>
+          <p style="txt_Normal">La matinée s'est terminée par le troisième acte du <hi style="typo_Italique" rend="italic">Flibustier</hi>, qui a été chaleureusement applaudi. — </p>
+          <p style="txt_Normal">H. C.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

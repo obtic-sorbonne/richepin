@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1908-03-06</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">Gustave Kahn</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Gustave Kahn, « Jean Richepin », <hi style="typo_Italique" rend="italic">Gil Blas, </hi>6 mars 1908, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Gil Blas</hi> se souvient avec joie d'avoir le premier soutenu la candidature académique de Jean Richepin. Le bruit commençait à peine à s'en répandre. Jean Richepin n'était même peut-être pas encore tout à fait décidé à monter les étages des immortels vivants.</p>
+          <p style="txt_Normal">L'article est du 2 février 1907 et je suis tout à fait heureux qu'il soit de moi.</p>
+          <p style="txt_Normal">Encore que parmi ses compétiteurs se soient trouvés de vrais poètes, on ne saurait trop applaudir à une élection qui revernit la gloire poétique de l'Académie.</p>
+          <p style="txt_Normal">Nous disions de lui, que l'Académie pourrait dire le jour de son élection : Rien ne manque à sa gloire, il manquait à la nôtre.</p>
+          <p style="txt_Normal">Nous ajoutions :</p>
+          <p style="txt_Normal">« Il a la gloire, il a aussi une légende !</p>
+          <p style="txt_Normal">Comment n'aurait-il pas conquis le vert laurier, et ce demi tutoiement familier et doux, jovial et ému des liseurs de vers, vis-à-vis des poètes aimés, pour avoir été tendre, fort, et aussi singulier, pour avoir fait voltiger toutes les capes, sifflé dans tous les fifres, embouché tous les clairons d'épopées. »</p>
+          <p style="txt_Normal">Richepin n'est pas seulement un poète de premier ordre ; il est, intellectuellement, très particulier.</p>
+          <p style="txt_Normal">Il offre ce singulier contraste d'être le plus indépendant des esprits, le plus irrégulier des intuitifs et d'être armé pour réaliser ses visions de toutes les habiletés utiles de la rhétorique. Il est inspiré et savant, Il est érudit et il est aussi un poète de plein air. Il a traduit les rafales de la mer, les âmes orageuses des chemineaux, les idylles violentes ou souriantes du pavé avec un égal latent. Il est au courant des mauvais carrefours de Paris, mais personne ne connaît comme lui les coins obscurs et tes aspects triomphants de la Rome antique. Cet évocateur de paganisme a publié, alors qu'on n'y pensait guère, une synthèse profonde de l'amour de la terre, dans son Cadet. Son <hi style="typo_Italique" rend="italic">Héliogabale</hi> fera face dans ses œuvres à sa <hi style="typo_Italique" rend="italic">Miarka</hi>. C'est dire que Richepin a la qualité la moins fréquente à l'Académie : la diversité. C'est à cause même de cette diversité ardente qu'il est populaire, et parce qu'il est populaire, tout le monde dira que l'Académie a bien fait.</p>
+          <p style="txt_Normal">Puisque nous avons eu raison en un pronostic, risquons-en un autre. L'Académie se rehausserait en allant chercher Léon Dierx, et en faisant violence à son outrageuse modestie.</p>
+          <p style="txt_Normal">Gustave Kahn</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

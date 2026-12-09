@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1907_12</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">20/08/1907</term>
+          <term type="title">Nos Immortels</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Nos Immortels », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 20 août 1907, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">L'Académie après avoir recherché les dramaturges Lavedan, Paul Hervieu, Maurice Donnay, a nommé deux orateurs. Elle souhaite maintenant un poète.</p>
+          <p style="txt_Normal">L'élection n'aura lieu que dans six mois.</p>
+          <p style="txt_Normal">On sait que Jean Richepin se présente, et aussi Haraucourt et Henri de Régnier,</p>
+          <p style="txt_Normal">A ce propos, sait-on que depuis sa fondation l'Académie a fait 500 Immortels, dont la plupart, d'ailleurs, sont maintenant aussi inconnus que les plus anciens chefs Peaux-Rouges.</p>
+          <p style="txt_Normal">Le plus jeune que l'Académie accueillit n'avait que seize ans et demi. Il s'appelait le Marquis de Coislin.</p>
+          <p style="txt_Normal">Le plus vieux avait quatre-vingt-deux ans à sa réception ; il se nommait Biot.</p>
+          <p style="txt_Normal">Celui dont les fonctions académiques furent les plus courtes, fut Colardeau, l'auteur d’<hi style="typo_Italique" rend="italic">Héroïdes</hi> complètement inconnues du public du vingtième siècle. Durée des fonctions : 36 jours.</p>
+          <p style="txt_Normal">Celui dont les fonctions furent les plus longues, fut le maréchal de Richelieu. Durée : 68 ans, Ses titres ? Il avait de l'esprit et il prit Port-Mahon.</p>
+          <p style="txt_Normal">De l'esprit ! comme tout change, grands dieux !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1908</term>
+          <term type="title">Les hommes du jour n°30</term>
+          <term type="author">Victor Méric</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Les hommes du jour n°30, Jean Richepin</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Victor Méric, <hi style="typo_Italique" rend="italic">Les hommes du jour</hi> n°30, Jean Richepin, 1908</head>
+          <p style="txt_Normal">En cette période d'abusive chaleur, de fusillades, d'arrestations et de lumières qui s'éteignent brusquement, il est vraiment rafraîchissant de parler un peu de poésie et de littérature. C'est comme si, après la traversée d'un désert, à dos de chameaux (je ne parle pas de nos hommes politiques), nous abordions dans une oasis de verdure et de calme. depuis Ah 1 ne plus songer à Clemenceau, à ses noirs desseins, à ses piètres calembours ne plus parler de Briand, de Viviani et d'autres renégats de moindre importance : ne plus s’occuper du gendarme Mauajan, ne plus patauger dans toutes ces hontes et toutes ces ignominies et se plonger délicieusement dans la lecture des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, de la <hi style="typo_Italique" rend="italic">Mer</hi>, de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, relire et réapprendre ces poèmes fougueux, aux vers sonores, aux alexandrins échevelés où vibre et chante éperdument l’âme de ce gueux, de ce révolté impénitent que fut Jean Richepin avant, bien avant l’Académie… Ah ! piquer une tête dans cet océan de lyrisme, fendre d’un bras vigoureux ces flots de poésie tumultueuse… Quelle joie et quel réconfort !... Et peu à peu se sentir devenir poète, voir des ailes vous pousser, s’élancer vers les nuages, à travers les ouragans,</p>
+          <p style="txt_Normal">Plonger dans les éclairs sa tête révoltée</p>
+          <p style="txt_Normal">Pour y voler le feu.</p>
+          <p style="txt_Normal">Et chercher dispute à Dieu, créer de nouveaux paradis, imaginer des mondes fantastiques et impossibles et ne redescendre sur la fange de notre globe que pour essuyer, sur le visage d’un gueux, la sueur qui dégouline et la crasse qui s’émiette… Hein ! Cela ne vaut-il pas infiniment mieux que de s’occuper des petites querelles et des absurdes conflits qui sévissent entre les hommes ?</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Ce qui fait la supériorité de Jean Richepin, c’est que presque seul de tous les écrivains contemporains, il s’est garé de la politique comme de la peste. Alors que les neuf-dixièmes des hommes de lettres d’aujourd’hui croient devoir dire leur mot sur les problèmes de notre temps et se mêler aux luttes du Forum (style noble), lui a su demeurer opiniâtrement à l’écart. Il ne s’est jamais embarqué dans la galère. Il avait d’autres soucis et d’autres désirs. Il voyait plus haut et plus loin. Que lui importait, à ce poète grandiloquent qui sait, à l’occasion, devenir sublime, nos mesquines batailles ! S’il consent à déserter les hauteurs et à redescendre sur la terre, c’est pour se mêler aux gueux, aux misérables, aux parias, à tous ceux dont l’amour de l’indépendance fait batte le cœur, à tous ceux dont il s’est proclamé le Roi.</p>
+          <quote rend="quotation" style="txt_Citation">Venez à moi, claquepatins,<lb/>Loqueteux, joueurs de musettes,<lb/>Clampins, loupeurs, voyous, catins,<lb/>Et marmousets, et marmousettes,<lb/>Tas de traîne-cul-les-housettes,<lb/>Race d’indépendants fougueux !<lb/>Je suis du pays dont vous êtes :<lb/>Le poète est le Roi des Gueux.</quote>
+          <p style="txt_Normal">Et ce roi nous a présenté sa cour, une véritable cour des miracles où les voyous les plus noirs, les arsouilles les plus ténébreux, les filles de joie, les dos, les marmites, les chemineaux des villes et des champs prennent des allures de gentilhommes et de princes.</p>
+          <p style="txt_Normal">Ah ! Ce ne fut pas sans quelques difficultés. On n’était pas habitué à voir apparaître de tes personnages ; leur langue choquait ; leurs manières faisaient peur. Bien loin de vouloir atténuer l’effet singulier qu'ils produisaient, le poète, au contraire, pour les rendre plus saisissants, outrait leurs attitudes. Comme il l'a expliqué, lui-même, il présentait ses héros « à la bonne franquette d'un style en manches de chemise ». Et tous ses gueux, tous ses voyous, toute cette basse crapule qui provoquait autrefois des nausées est entrée à l'Académie Française. Elle a conquis droit de. Elle est reçue dans le monde. Le Roi des Gueux a su mener loin ses sujets. S'ils ne sont pas sensibles à l'honneur qui leur est fait, c'est qu'ils sont difficiles.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">La <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> a valu un mois de prison au poète et lui a apporté la gloire. Quelques critiques poussèrent, lors de son apparition, des cris d’effroi. Qu’était-ce donc que cette littérature ? Richepin s’est chargé de nous l’expliquer, dans sa préface à la <hi style="typo_Italique" rend="italic">chanson des gueux</hi> :</p>
+          <p style="txt_Normal">« C’est une brave […] maternités futures. »</p>
+          <p style="txt_Normal">Il n’y avait, en effet, dans le premier volume du poète, ni obscénité, ni outrages aux bonnes mœurs, pour parler le langage de nos moralistes. Il y avait la vie débordante, avec ses joies, ses douleurs, ses saletés ; il y avait l’immense peuple des miséreux et des souffrteux, des révoltés et des résignés, les « hurlubiers », les gouges au front plein de frisettes », les « momignards nus sans chemisettes », les « vieux à l’œil cave, au nez rugueux, au menton en casse-noisettes ». Et tout ce troupeau, tout ce monde auquel Richepin disait :</p>
+          <quote rend="quotation" style="txt_Citation">« Tu vivras, monde qui végètes »,</quote>
+          <p style="txt_Normal">Il le faisait vivre et parler et se plaindre ; il lui faisait dire ses soucis, crier ses rages, clamer ses espoirs, avec une telle intensité, une telle crudité, une telle violence et, aussi, de loin en loin, avec une amertume décevante ; c’était, en un mot, une telle œuvre de vérité, un tel poème vécu et souffert qu’unanimement on salua le grand poète qui venait de naître.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Ces gueux qu’il nous a présentés comme des demi-dieux, Richepin les a aimés réellement. Il a vécu parmi eux. Ce bohème traînant ses souliers éculés dans les brasseries du quartier, ou sur les routes poussiéreuses, à travers les campagnes ; ce vagabond sans asile, aujourd’hui professeur, demain marin et débardeur, qui n’aimait rien tant que dormir tête nue sous les étoiles ; ce nomade qui songeait, en fumant sa pipe, à ses ancêtres touraniens et écoutait chanter le sang de ses artères ; ce bohémien athée qui crachait à la face du ciel ; cet athlète qui pratiquait la poésie comme un sport et taquinait la muse à coups de trique<note xml:id="ftn1" n="1" place="foot" style="txt_Note" type="standard"><p/></note>, nous a donné, avec la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, son âme entière. Il nous a dépeint les sans-le-sou, les sans-gîte, tels qu’il les a vus, lui, sans se soucier de savoir comment les autres les voyaient. Et avec quelle pitié, il s’est penché sur eux ; avec quelle tendresse, il sait leur causer et les faire causer ; avec quelle angoisse, il les suit dans leur vie misérable, à travers les déboires, excusant leurs vices, leur soufflant la révolte, les donnant en exemple aux autres hommes, les exaltant. Rappelez-vous le « Oiseaux de passage ». Le poète n’a pas assez de haine pour le philistin qu’il invective et voyez comme il parle de ces oiseaux que sont les gueux, oiseaux assoiffés d’air pur, d’idéal et de clarté :</p>
+          <quote rend="quotation" style="txt_Citation">Regardez les passer ! Eux ce sont les sauvages.</quote>
+          <quote rend="quotation" style="txt_Citation">Ils vont où leur désir le veut, par-dessus monts,</quote>
+          <quote rend="quotation" style="txt_Citation">Et bois, et mers, et vents, et loin des esclavages,</quote>
+          <quote rend="quotation" style="txt_Citation">L’air qu’ils boivent ferait éclater vos poumons.</quote>
+          <p style="txt_Normal">Ah ! oui, il les aimait, les gueux, autrefois… Avant le succès de l’Académie… Il y a quelques années, un chemineau lui déroba quelques poules. On a raconté que le chantre des truands et des mendigots porta plainte. Sa sollicitude pour les miséreux lui fit découvrir le véritable moyen de fournir gratis pro déo un abri au chemineau, un abri pour reposer sa tête, une gamelle pour apaiser sa faim.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Et les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Les hommes de ma génération sont nombreux qui les ont lus et relus ; pour moi, ce petit volume de vers était comme une sorte de bréviaire.</p>
+          <p style="txt_Normal">Les « Sonnets amers », « le Juif errant », la « Prière de l’Athée », l’» Apologie du Diable », la « Mort des Dieux » et la « Chanson du sang », où passe un souffle de furieuse indépendance et où s’affirme le nihilisme du poète, nous y avons appris la haine des Dieux, le mépris des lois et des préjugés. Le volume était dédié à Maurice Bouchor, et Richepin qui disait lui-même :</p>
+          <p style="txt_Normal">J’ai les os gins, la peau jaune, les yeux de cuivre,</p>
+          <p style="txt_Normal">Un torse d’écuyer et le mépris des lois</p>
+          <p style="txt_Normal">Y montrait tout son dédain des philosophes et des philosophies, rejetant le positivisme, cette science des ramasseurs de bouts de cigares et le matérialisme des chercheurs de lois pour aboutir franchement et carrément :</p>
+          <quote rend="quotation" style="txt_Citation">« A la négation sereine et radicale. »</quote>
+          <p style="txt_Normal">A la vérité, on sent un peu trop dans cette série de poèmes à prétention philosophique, l’influence de Lucrèce. Exceptions faites pour les « Sonnets amers » et pour la « Chanson du sang », nulle originalité. Mais qu’est-ce que le bon Dieu prend pour son rhume ; quelles ruées à travers l’idéal ; quelle hécatombe de dieux, d’entités, de symboles. Le ciel s’effondrait ; le paradis s’évanouissait ; même la déesse Raison, la déesse Nature, le dieu Progrès, le Soleil, la Lune, les Etoiles, la Nuit, le Jour, la Vie, la Mort, rien ne résistait aux coups de poète féroce qui se répandait en invectives et en injures et engueulait ses personnages comme un charretier :</p>
+          <quote rend="quotation" style="txt_Citation">« J’ai rêvé que la Nuit n’était que la putain</quote>
+          <quote rend="quotation" style="txt_Citation">« D’un vieux soudard, paillard, qui la paie en butin.</quote>
+          <quote rend="quotation" style="txt_Citation">………………………………………………….</quote>
+          <quote rend="quotation" style="txt_Citation">« O flots de l’éternelle houle,</quote>
+          <quote rend="quotation" style="txt_Citation">« La Vie est une putain saôule.</quote>
+          <quote rend="quotation" style="txt_Citation">« Qui dans l’infini hurle et roule</quote>
+          <quote rend="quotation" style="txt_Citation">« Sans savoir ni comment ni pourquoi…</quote>
+          <quote rend="quotation" style="txt_Citation">…………………………………………….</quote>
+          <p style="txt_Normal">Tout serait à citer. Après ça, Richepin nous promettait le <hi style="typo_Italique" rend="italic">Paradis de l’Athée</hi>, qui devint plus modestement : <hi style="typo_Italique" rend="italic">Mes Paradis</hi>. Et il disait à Maurice Bouchor, doux poète, versé dans l’humanisme : « C’est ton sang bleu d’Arya qui t’a remonté au cerveau. » Et il s’esclaffait, il ricanait, il jetait de larges crachats sur la face sempiternelle de Dieu :</p>
+          <quote rend="quotation" style="txt_Citation">Pour l’éternité perdue</quote>
+          <quote rend="quotation" style="txt_Citation">Dussé-je être torturé,</quote>
+          <quote rend="quotation" style="txt_Citation">Qu’il réponde et qu’il me tue,</quote>
+          <quote rend="quotation" style="txt_Citation">Ou c’est moi qui le tuerai.</quote>
+          <p style="txt_Normal">Hélas ! le blasphémateur, l’impie, le mécréant s’est amadoué. Il n’a pas tué Dieu. Dieu ne l’a pas tué, non plus, mais il l’a rendu bien malade, puisque Jean Richepin, avant d’entrer à l’Académie, était déjà entré, dévotement, à l’église.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Jean-Auguste-Ernest-Jules Richepin, nous vient d’Algérie. Il est né, le 4 février 1849, à Médéah. En réalité, ce n’est pas un homme du Midi ; il est originaire de l’Aisne, petit-fils de paysans de la Thiérache, fils d’un médecin militaire qui tint garnison en Algérie. Quant à sa mère, c’était une beauceronne.</p>
+          <p style="txt_Normal">On le plaça, tour à tour, au lycée Napoléon, au lycée de Douai, au lycée Charlemagne, à l’Ecole normale supérieure. Chose étonnante. Le futur poète, le Touranien, le Nomade qui devait épater sa génération et triompher dans les brasseries littéraires, par sa violence, ses emportements, sa soif de liberté, fut un écolier modèle, un fort en thèmes. Il récoltait les premières places et les premiers prix. Au lycée de Douai, où il préparait sa philosophie, son nom s’étalait au palmarès. Il avait, comme professeur, Ollé-Laprune, qui lui faisait obtenir cinq premiers prix, dont celui d’instruction religieuse. Richepin était aussi classé au cahier d’honneur om l’on trouve onze de ses devoirs, chiffre sans précédents, dont huit dissertations philosophiques, un discours latin, une version traduite en vers, une composition d’histoire sur l’œuvre de Pierre-le-Grand et Catherine II.</p>
+          <p style="txt_Normal">Venu à Paris, vers la fin de l’Empire, il s’imposa rapidement dans les cénacles. Dès le début, en guise de protestation contre les parnassiens, il avait fondé avec Bouchor, Paul Bourget, Ponchon et Goudeau, le groupe des <hi style="typo_Italique" rend="italic">Vivants</hi>. Il venait quelquefois au Procope, une succursale du Chat-Noir où ont défilé tous les poètes contemporains. A cette époque, Richepin était sans le sou ; il buvait ferme ; se saoûlait de temps en temps. Emile Goudeau nous a raconté nombre d’anecdotes amusantes, datant de cette période.</p>
+          <p style="txt_Normal">On le rencontrait surtout sur le Boul’Mich’ en compagnie de Ponchon, grand buveur d’absinthe.</p>
+          <quote rend="quotation" style="txt_Citation">Salut ! Ponchon ! Salut trogne, crinière, ventre !</quote>
+          <p style="txt_Normal">Qui depuis, le malheureux, s’est mis au picon ! et de Bouchor, l’homme riche de la bande. C’étaient les trois inséparables.</p>
+          <p style="txt_Normal">Vint la guerre de 1870. Richepin se battit à l’armée de l’Est et fut de retour pendant la Commune. Il commença à collaborer à de jeunes revues et à donner ses premiers vers. Il écrivit avec André Gill une pièce en vers : <hi style="typo_Italique" rend="italic">le Fou</hi>.</p>
+          <p style="txt_Normal">Après ça, il lui arrive mille aventures ; il part le bâton à la main, sur la grand’ route ; il suit les bohémiens ; il se fait matelot. Le voilà de retour à Paris, et sur le pavé de la capitale, il demeure le nomade qu’il a toujours été et qu’il a magnifiquement chanté.</p>
+          <p style="txt_Normal">Tout à coup, c’est la gloire. Il publie la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>. Le tapage fut effroyable. Les critiques partirent en guerre contre lui/ L’un d’eux même alla jusqu’à écrire que ce livre était une mauvaise action. Résultat : poursuites, un mois de prison, 500 francs d’amende et quelques pièces de vers plus particulièrement hardies, supprimées.</p>
+          <p style="txt_Normal">Et Richepin continue. Il publie des romans dont <hi style="typo_Italique" rend="italic">Madame André.</hi>, des nouvelles<hi style="typo_Italique" rend="italic">, </hi>les <hi style="typo_Italique" rend="italic">Morts bizarres</hi>, un autre roman, la <hi style="typo_Italique" rend="italic">Glu</hi>, son chef d’œuvre. Mais voici la liste à peu près complète de ses œuvres.</p>
+          <p style="txt_Normal">En vers : la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> (1876), les <hi style="typo_Italique" rend="italic">Caresses</hi> (1877), les <hi style="typo_Italique" rend="italic">Blasphèmes </hi>1884), la <hi style="typo_Italique" rend="italic">Mer</hi> (1886), <hi style="typo_Italique" rend="italic">Mes Paradis</hi> (1894), la <hi style="typo_Italique" rend="italic">Bombarde </hi>(1899).</p>
+          <p style="txt_Normal">En prose : les <hi style="typo_Italique" rend="italic">Étapes d’un réfractaire</hi> (1872), les<hi style="typo_Italique" rend="italic"> Morts bizarres</hi> (1876), <hi style="typo_Italique" rend="italic">Madame André</hi> (1878), la <hi style="typo_Italique" rend="italic">Glu</hi> (1881), le <hi style="typo_Italique" rend="italic">Pavé </hi>(1883), le <hi style="typo_Italique" rend="italic">Pavé </hi>(1883), <hi style="typo_Italique" rend="italic">Miarka la fille à l’Ourse</hi> (1883),<hi style="typo_Italique" rend="italic"> Sophie Meunier</hi> (1884), les <hi style="typo_Italique" rend="italic">Braves Gens</hi> (1884), <hi style="typo_Italique" rend="italic">Césarine</hi> (1888), le <hi style="typo_Italique" rend="italic">Cadet</hi> (1890), <hi style="typo_Italique" rend="italic">Truandailles</hi> (1890), <hi style="typo_Italique" rend="italic">Cauchemar</hi> (1891) <hi style="typo_Italique" rend="italic">Miseloque</hi> (1892), l’<hi style="typo_Italique" rend="italic">Aîné</hi> (1893), <hi style="typo_Italique" rend="italic">Flamboche</hi> (1895), les <hi style="typo_Italique" rend="italic">Grandes amoureuses</hi> (1896), <hi style="typo_Italique" rend="italic">Contes de la décadence latine </hi>(1898), <hi style="typo_Italique" rend="italic">Lagibasse</hi> (1899), <hi style="typo_Italique" rend="italic">Paysages et coins de rue</hi> (1900), <hi style="typo_Italique" rend="italic">Contes espagnols</hi> (1901).</p>
+          <p style="txt_Normal">Au théâtre : l’<hi style="typo_Italique" rend="italic">Etoile</hi> (avec A. Gill, 1873), la <hi style="typo_Italique" rend="italic">Glu</hi> (1883), <hi style="typo_Italique" rend="italic">Nana Sahib</hi> (1883), <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> (1886), le <hi style="typo_Italique" rend="italic">Flibustier</hi> (1888), le <hi style="typo_Italique" rend="italic">Chien de garde</hi> (1889), le <hi style="typo_Italique" rend="italic">Mage</hi>, opéra (1891), <hi style="typo_Italique" rend="italic">Par le Glaive</hi> (1894) <hi style="typo_Italique" rend="italic">Vers la joie</hi> (1894), le <hi style="typo_Italique" rend="italic">Chemineau</hi> (1897), la <hi style="typo_Italique" rend="italic">Martyre</hi> (1899) les <hi style="typo_Italique" rend="italic">Truands </hi>(1899), la <hi style="typo_Italique" rend="italic">Gitane</hi> (1900), l’<hi style="typo_Italique" rend="italic">Impératrice</hi> (1901), <hi style="typo_Italique" rend="italic">Don Quichotte</hi> (1905), <hi style="typo_Italique" rend="italic">Miarka</hi>, joué à l’Opéra-Comique.</p>
+          <p style="txt_Normal">On le voit. Jean Richepin est un travailleur. En une seule année, il trouve le moyen de donner un roman et deux pièces de théâtre. Ajoutons qu’il a toujours collaboré à un ou plusieurs quotidiens et qu’actuellement encore, il est chargé de la chronique théâtrale à Comœdia </p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Il est indispensable, puisque nous parlons ici d’un maître écrivain, de donner les appréciations de quelques critiques. On sait, d’ailleurs, que les critiques sont experts dans l’art de découvrir dans une œuvre tout ce qui ne s’y trouve pas. C’est ainsi que Jules Lemaître a découvert dans les poèmes de Richepin l’influence de Pline l’Ancien, de Juvénal, de Musset, de Hugo, de Virgile, de l’abbé Delille, de Villon, de Marot, de Régnier, de Lamartine, de Lucrèce, etc., etc. Est-il possible que tant d’auteurs aient contribué à la formation intellectuelle de Richepin et quelle est la part de Richepin lui-même dans son œuvre ?</p>
+          <p style="txt_Normal">Sûrement, avec un peu plus d’attention, notre délicieux critique n’eut pas manqué d’y trouver aussi la trace d’Esope, d’Ibsen, de Voltaire, de l’auteur de Ramanaya et quelques autres.</p>
+          <p style="txt_Normal">Verlaine n’aimait pas Richepin. Le poète de <hi style="typo_Italique" rend="italic">Sagesse</hi> ne lui pardonnait pas ses <hi style="typo_Italique" rend="italic">Blasphèmes</hi> dont il dit que la « grosse trivialité ne le cède qu’au banal de la forme ».</p>
+          <p style="txt_Normal">Emile Faguet est d’un autre avis. Il voit dans Richepin une des figures les plus curieuses de la littérature poétique contemporaine. « Il a écrit, dit-il, des poèmes qui ressemblent à des toiles soit de Callot, soit de Goya, dans la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> ; il a écrit des poèmes franchement sensuels et souvent d’une belle ardeur païenne dans les <hi style="typo_Italique" rend="italic">Caresses</hi> ; il a naturellement le vers sonore, la période poétique vaste et nombreuse et une riche et forte couleur. »</p>
+          <p style="txt_Normal">Catulle Mendès déclare qu’il a été « un des plus purs, un des plus parfaits parmi les ouvriers augustes du vers ».</p>
+          <p style="txt_Normal">Rappelons que Hugo a salué dans Richepin le poète de l’avenir et que Zola, difficile pourtant, l’a désigné comme le poète se rapprochant le mieux de la formule naturaliste.</p>
+          <p style="txt_Normal">Laissons messieurs les critiques et, pour terminer, donnons simplement notre opinion sur le poète des gueux.</p>
+          <p style="txt_Normal">Pour nous, Jean Richepin, avec tous ses défauts et toutes ses imperfections est incontestablement un des plus grands poètes du siècle. Sa fougue, son imagination débordante, la sonorité et la brutalité de son vers le classent parmi les meilleurs d’entre les romantiques ; c’est un romantique venu après Baudelaire, un romantique qui s’exprime à rebours et demande son inspiration aux plus basses réalités, affectionnant la trivialité des expressions, la crudité des mots. On a mis souvent en doute sa sincérité. Certes, elle n’est pas égale partout, au cours de son œuvre. Le rhéteur montre souvent le bout de l’oreille. </p>
+          <p style="txt_Normal">Mais il y a aussi, chez Richepin, des moments d’absolue sincérité, où il exprime bien simplement et avec une émotion qu’il sait communiquer au lecteur, les choses vues et vécues. Son amour des gueux, des petits, des misérables, il l’a répandu tout au long de son œuvre ; sa pitié fraternelle, il l’a étendue jusqu’aux choses elles-mêmes :</p>
+          <quote rend="quotation" style="txt_Citation">Je suis de ces rêveurs qui dans leur amitié</quote>
+          <quote rend="quotation" style="txt_Citation">Donnent aussi leur part à l’inerte matière</quote>
+          <quote rend="quotation" style="txt_Citation">Et partagent leur cœur à la nature entière.</quote>
+          <p style="txt_Normal">Ce qui restera surtout de lui, ce sont ses petits poèmes courts, argotiques, brutaux, où l’on entend parler librement les mendigots, les truands, les marins, sans souci des convenances et des préjugés ; ce sont ses petits tableaux, ses coins de rue, ses paysages vigoureusement brossés ; ce sont aussi ses chansons populaires, grossières, cyniques, ordurières souvent, mais où Richepin sait être lui-même, et ne doit rien à personne.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Pour le reste, il a complètement échoué. Mauvais auteur dramatique, et romancier de second ordre, il a constamment cherché sa voie parmi les aryas maudits et ce touranien égaré, ce nomade qui ne sait se reposer et trouver le port demeure au milieu de nous comme un étranger. Il lui manque quelque chose. Il lui manque justement ce sang bleu de l’Arya dont il parle avec mépris. Il lui était réservé de pousser de beaux cris de colère, de proférer d’inoubliables blasphèmes, de magnifiques injures, mais non de créer l’œuvre définitive, harmonieuse, complète. Chacun de ses livres représente un effort, un essai ; ce n’est jamais le chef-d’œuvre total.</p>
+          <p style="txt_Normal">Maintenant le poète a vieilli, le vagabond fatigué s’endort dans le lit de dame Académie et endosse l’habit vert. Les succès mondains et la fortune l’ont assagi. Bah ! ne lui cherchons point sottement querelle. Songeons que Jean Richepin est demeuré, malgré tout, un artiste honnête et conscient qu’il a été bien près, bien près du génie.</p>
+          <p style="txt_Normal">Et saluons le plus magnifique poète de la Révolte et de la Misère qu’il nous a été donné d’entendre ; saluons le chantre brutal des truands, des vagabonds et des bohêmes ; celui qui à force de talent et de travail a su consolider sur son front la couronne qu’il avait choisie et demeura pour toujours le Roi des Gueux.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

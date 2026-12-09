@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1909</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1909-03</term>
+          <term type="title">Notes d’un pessimiste</term>
+          <term type="author">XXX (Edmond Thiaudière) « Notes d’un pessimiste »</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Revue</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">XXX (Edmond Thiaudière) « Notes d’un
+                            pessimiste », <hi style="typo_Italique" rend="italic">La Revue</hi>,
+                            mars 1909, p. 225-226.</head>
+          <p style="txt_Normal">II </p>
+          <p style="txt_Normal">26 février 1881. — Le poète Jean Richepin vient de
+                            m’envoyer un exemplaire de sa <hi style="typo_Italique" rend="italic">Chanson
+                            des gueux</hi>. Ce poète est un poète. Il tient de Villon et laissera un
+                            nom dans la littérature française, un nom supérieur à celui de
+                            trente-cinq des quarante membres actuels de l’Académie française. Il y a
+                            du bizarre et de l’enfantin chez lui. Le poète est un enfant. Il y a
+                            aussi des choses que je n’entends pas, mais qui existent, car celles d’à
+                            côté l’indiquent. Il est bon et c’est pourquoi il est un poète. Celui
+                            qui n’est pas bon n’est rien. Il est pessimiste : sa <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> est une
+                            pitié. Il a d’ailleurs du mépris. Selon lui, le bourgeois est dans
+                            l’humanité ce que la volaille est dans la famille des oiseaux. C’est un
+                            point de vue original et vrai. Comme il dit aussi, il n’y a que de
+                            l’argent dans la société d’aujourd’hui, la plus vile qu’on ait vue de
+                            longtemps. Il y a pourtant de l’excès dans sa manière et du convenu. On
+                            se pétrifie vite dans la formule qu’on a choisie. On l’a condamné comme
+                            ayant outragé les mœurs. Il est cru, il n’est pas immoral. Le sentiment
+                            religieux existe chez lui à l’état latent. La pitié est d’essence
+                            religieuse. Elle est même le fond du christianisme ; pitié est la
+                            traduction littérale de <hi style="typo_Italique" rend="italic">pietas</hi>.
+                            Richepin est donc un homme pieux, ce qui le ferait sourire si on le lui
+                            disait. S’il est poète, il a le souffle court sans manquer d’élévation
+                            ni de puissance. Il y a de l’élévation dans les deux pièces adressées à
+                            Juvigny, ailleurs encore. La première strophe de son grand voyou de
+                            chien est un pur chef-d’œuvre et les vignes qui poussent à l’endroit où
+                            il a pissé du petit bleu font une belle image.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

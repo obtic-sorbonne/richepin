@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1910_13</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">13/12/1910</term>
+          <term type="title">Les Perses, Prométhée enchaîné, par Jean Richepin</term>
+          <term type="author">Romain de Jaive</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Comœdia</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Romain de Jaive, « Les Perses, Prométhée enchaîné, par Jean Richepin », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 13 décembre 1910, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jean Richepin continue sa brillante série de conférences sur le théâtre grec. Après avoir analysé l’Orestie, nous avons dit avec quelle merveilleuse connaissance de l'art théâtral grec Jean Richepin a traité ce sujet, il vient d'analyser deux autres tragédies d'Eschyle, Les Perses et Prométhée.</p>
+          <p style="txt_Normal">Représentée huit ans après la bataille de Salamine, c'est-à-dire en l'an 472 avant J.-C., la première de ces tragédies dépeignait la détresse des Perses après leur défaite, que le poète attribue à la volonté qu'avaient les dieux de punir Xerxès de son orgueil. L'ombre de Darius joue un grand rôle dans la tragédie, qui se termine par un long concert de lamentations ; mais dans leur peine les Perses ne peuvent S'empêcher d'admirer les Athéniens leurs vainqueurs. Le jour de la première représentation des Perses, les Athéniens se répandirent dans leur cité, animés d'un grand sentiment de patriotisme que les scènes d'Eschyle avaient fait naître en eux.</p>
+          <p style="txt_Normal">Ils tapaient leurs boucliers à grands coups de glaive, aux cris de Patrie ! Patrie !</p>
+          <p style="txt_Normal">Jean Richepin s'anime à ce récit, il y met tant de chaleur communicative, que ses auditeurs l'acclament longuement.</p>
+          <p style="txt_Normal">Cinq ans après Les Perses, Eschyle fit représenter son <hi style="typo_Italique" rend="italic">Prométhée enchaîné</hi>. Poursuivi par la colère de Zeus pour avoir dérobé le feu sacré et en avoir livré le secret aux hommes, Prométhée est enchaînée à un rocher du Caucase par Héphaïstos, aidé de la Force et de la Violence.</p>
+          <p style="txt_Normal">Abandonné sur son rocher Prométhée se lamente sur l'injustice de Zeus. Il reçoit les consolations des Océainides, d'Okeanos et de Io, changée en vache et harcelée par un taon. Mais le géant refuse leurs consolations qui tendent à le faire s'incliner devant la volonté de Zeus ; il prophétise que ce dieu sera un jour détrôné par un autre dieu et que celui-ci le sera enfin par le vrai dieu : l'Homme. Hermès cherche à lui faire dévoiler son secret, mais le titan résiste et pour le punir davantage Zeus fait éclater un terrible orage qui s'abat sur le rocher où Prométhée est enchaîné. Rien n'y fera ; Prométhée le divin représentant de l'Humanité, résistera à toutes les violences, à toutes les souffrances.</p>
+          <p style="txt_Normal">Cette légende merveilleuse de l'Humanité, représentée par Prométhée, que l'on appellerait aujourd'hui Sur-homme, résistant à la colère divine est d'une grandeur sublime.</p>
+          <p style="txt_Normal">Jean Richepin, qui excelle à traduire et à commenter les œuvres des poètes grecs, a su faire ressortir toute la beauté du poème d'Eschyle. Il l'amplifia même par le superbe élan lyrique dans lequel il fit sa conférence.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

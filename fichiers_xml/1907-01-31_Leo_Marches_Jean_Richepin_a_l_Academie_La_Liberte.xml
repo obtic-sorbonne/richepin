@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1907_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">31/01/1907</term>
+          <term type="title">Jean Richepin à l’Académie</term>
+          <term type="author">Léo Marchès</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Liberté</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Léo Marchès, « Jean Richepin à l’Académie », <hi style="typo_Italique" rend="italic">La Liberté</hi>, 31 janvier 1907, p. 1. </head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">Le poète des « Blasphèmes » sera-t-il candidat au fauteuil de Brunetière ? — Ce que dit M. Jean Richepin. La nuit porte conseil. — La poésie sous la Coupole. </p>
+          <p style="txt_Normal">Une nouvelle inattendue a couru, ces jours-ci, les milieux littéraires. Jean Richepin est, dit-on, sur le point de poser sa candidature à l’Académie. Le poète des Blasphèmes et de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, le romancier de la Glu, briguant l'honneur de s’asseoir sous la Coupole aux côtés de M. le comte d’Haussonville et de. M. Thureau-Dangin ! L'information avait de quoi surprendre. Elle a surpris. Puis, on a réfléchi que, somme toute, la muse vagabonde et tourmentée de M. Richepin s'est fort assagie depuis quelque quinze ans et que le poète, revenu des truculences parfois exagérées d'une jeunesse impétueuse, avait écrit des œuvres de tenue presque académique, où persiste cependant le souffle romantique, comme le Chemineau, la Martyre et Don Quichotte. Et, somme toute, on s'est dit que puisque l'Académie française accueillait aussi quelquefois des écrivains. M. Richepin était, à ce titre, assez qualifié pour y entrer.</p>
+          <p style="txt_Normal">Mais, avant de commenter longuement une nouvelle, il importe de savoir si elle est exacte. Je suis donc allé demander à M. Jean Richepin s’il avait réellement l'intention de se porter candidat au fauteuil de Brunetière. Et, tout de suite, dès l'entrée, j’ai compris qu'il y avait anguille sous roche. L’accueil, toujours affable et cordial du poète, se nuançait, cette fois, de réserve diplomatique et de prudence académique.</p>
+          <p style="txt_Normal">- « Excusez-moi, me dit-il, mais réellement je ne puis pas vous dire grand-chose. Non, non, c'est trop dangereux, le terrain académique est essentiellement glissant et bien nouveau pour moi. Je craindrais d'y faire un faux-pas. En pareille matière, il faut surtout exiler les paroles inconsidérées. Un mot prononcé mal à propos peut avoir les plus graves conséquences.</p>
+          <p style="txt_Normal">Je m'efforçai de calmer les appréhensions de M. Richepin, en l’assurant que je n'avais nullement l'intention de lui tirer des paroles compromettantes, mais que je désirais savoir si oui ou non, il poserait sa candidature à l'Académie.</p>
+          <p style="txt_Normal">« Sur ce point encore me répondit-il - il m'est difficile de vous faire une réponse catégorique, et pour une excellente raison : je n'en sais encore rien moi-même. Parole d’honneur ! Je ne nie point qu’il en soit fortement question. Depuis quelques jours déjà, pressé par mes amis, j'agite ce projet, pesant le pour et le contre. Certes, il ne me déplairait pas de m'asseoir parmi l 'Illustre compagnie. Mais je ne voudrais pas aller à un échec certain et j'attends les tuyaux de la dernière heure pour me dérider. Ces « tuyaux », je les aurai ce soir. C’est demain que doivent être lues en séance les lettres des candidats. Demain matin, après la nuit qui porte conseil, j’adresserai ou je n’adresserai pas ma lettre de candidature. Voilà tous les enseignements que je puis vous donner actuellement sur mon état d’âme et la position de la question comme on dit au Parlement. »</p>
+          <p style="txt_Normal">Et quels sont, au cas où vous vous décideriez, vos concurrents probables ?</p>
+          <p style="txt_Normal">« On a parlé de M. Delafosse, de M. Poincaré, de M. Denys Cochin, de M. Léon Séché. Je ne sais… »</p>
+          <p style="txt_Normal">Puis M. Richepin s’anime un peu.</p>
+          <p style="txt_Normal">« Voyez, ce que je voudrais que l’on dise, c’est que ma candidature, si elle se produit, sera purement littéraire. Les poètes sont peu nombreux à l’Académie. Comptez : Sully Prudhomme, François Coppée, André Theuriet, Edmond Rostand. Cela fait quatre, en tout, sur lesquels deux n’assistent jamais aux séances. Or, ne serait-ce que pour le travail matériel, la lecture des pièces de concours, le dictionnaire, c’est tout à fait insuffisant. Ce pauvre Coppée doit être accablé… »</p>
+          <p style="txt_Normal">Et M. Jean Richepin, poète secourable et charitable, souhaite pouvoir aider son confrère. C’est d’un bon sentiment.</p>
+          <p style="txt_Normal">Léo Marchès.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

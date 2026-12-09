@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1909</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1909-02-06</term>
+        <term type="title">Chronique des sociétés ­– Société protectrice des animaux</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Vie douaisienne</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Chronique des sociétés ­–
+                            Société protectrice des animaux », <hi style="typo_Italique" rend="italic">La Vie douaisienne</hi>, 6 février 1909, p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq</p>
+          <p style="txt_Normal">L’assemblée générale des membres du groupe du Nord et
+                            du Pas-de-Calais a eu lieu dimanche dernier, 31 janvier, dans la salle
+                            des Fêtes du Conservatoire de Lille, sous la présidence de M ? Coutaud,
+                            président, de la S.P.A de Paris assisté de MM. A. Poullier, président du
+                            groupe du Nord – et J. Richepin, de l’Académie française, ancien élève
+                            du Lycée de Douai.</p>
+          <p style="txt_Normal">Parmi les récompenses qui ont été décernées, nous
+                            relevons les noms suivants :</p>
+          <p style="txt_Normal">Médaille d’argent : M. Léon Thouvenot, au service de
+                            M. Caron, loueur de voiture.</p>
+          <p style="txt_Normal">Médaille de bronze : M. Sylvain Indelaere, loueur de
+                            voiture.</p>
+          <p style="txt_Normal">Mention honorable : M. David Petit, co-chef à Douai.</p>
+          <p style="txt_Normal">Aux agents de police </p>
+          <p style="txt_Normal">Médaille de Bronze : M. Haccart.</p>
+          <p style="txt_Normal">Mentions honorables : MM. Renouf, Legrand, Ponsin et
+                            Bailleul.</p>
+          <p style="txt_Normal">Nous saisissons cette occasion pour rappeler que les
+                            cotisations à la S.P.A sont de 3 ou 10 francs et que l’on peut se faire
+                            inscrire chez le délégué à Douai, M. Pierre Delangre, 34, rue des
+                            Foulons.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

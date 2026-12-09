@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908_14</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">25/05/1908</term>
+          <term type="title">Chez Jean Richepin</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Patrie</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Chez Jean Richepin », <hi style="typo_Italique" rend="italic">La Patrie</hi>, 25 Mai 1908, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La douleur de Jean Richepin est grande. Sa figure énergique est bouleversée par la triste nouvelle et lorsqu'il parle de Coppée, on sent que des sanglots étreignent sa gorge, et qu’il lui faut une véritable force de caractère pour ne pas se livrer devant nous à tout son chagrin.</p>
+          <p style="txt_Normal">— Ah ! voyez-vous, nous dit-il, avec lui, c’est toute ma jeunesse qui s’en va ! Certes, je devais m’attendre tous les jours à apprendre la fatale nouvelle ; je savais que les médecins l’avaient irrémédiablement condamné et que la mort de sa bien-aimée sœur Annette avait dû lui porter le coup suprême. Mais, malgré tout, je ne croyais pas à un dénouement si brusque ! Pauvre, pauvre ami !</p>
+          <p style="txt_Normal">J’avais continué, jusqu’à ces derniers temps, à lui rendre visite, presque quotidiennement, mais je ne pouvais le voir que rarement, car, pour soulager ses horribles souffrances, Coppée était toujours sous l’influence de la morphine.</p>
+          <p style="txt_Normal">Ah ! que cette fin est cruelle ! Si vous saviez, continue le maître, d’une voix qui s’étrangle au furet et à mesure qu’il parle, quel noble cœur c’était. Oh ! le bon, le brave homme ! Et, avec cela, cachant sous une brusquerie affectée de vrai gamin de Paris, les élans et les générosités de son âme.</p>
+          <p style="txt_Normal">Si vous saviez surtout tout ce que le lui dois ! N’est-ce pas, enfin, pour moi, qu’il fit, il y a quelques mois à peine, sa dernière sortie, tenant à assurer par une démanche décisive, réfection, à l’Académie Française, d’un ami à qui üi était attaché par les liens d’une fidélité touchante.</p>
+          <p style="txt_Normal">A ce souvenir, M. Jean Richepin ne peut plus maîtriser sa douleur ; et sur sa joue roule lentement une larme, hommage suprême du poète des gueux au poète des humbles.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

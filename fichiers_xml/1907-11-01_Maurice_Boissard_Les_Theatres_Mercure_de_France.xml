@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1907_14</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1907-11-01</term>
+          <term type="title">Les Théâtres</term>
+          <term type="author">Maurice Boissard</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Mercure de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Boissard, « Les Théâtres » <hi style="typo_Italique" rend="italic">Mercure de France</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> novembre 1907 p. 152.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews. </p>
+          <p style="txt_Normal">La critique dramatique dans les journaux. M. Jean Richepin critique théâtral. M. de Rodays et la Vie Parisienne. — Comédie-Française : L’Amour veille, comédie en 4 actes de MM. G. A. de Caillavet et Robert de Fiers (1<hi style="typo_Exposant" rend="sup">er</hi> octobre). — Nouveautés : Cabotine, pièce en 3 actes et 4 tableaux, de MM. Tristan Bernard et Alfred Athis (a octobre). — Le Théâtre de l'Action française. — Encore Comœdia. — Une bonne nouvelle. — Memento. </p>
+          <p style="txt_Normal">Les journaux ne sont pas de si mauvaises choses qu'on veut bien le dire. Ce qui ne m’arrive jamais depuis que j’écris ces chroniques, j’en avais lu quelques-uns avant d’aller à la Comédie écouter <hi style="typo_Italique" rend="italic">l'Amour veille</hi>. Quel concert d’éloges ! Une pièce admirable, un esprit sans pareil, des interprètes hors ligne. M. Jean Richepin lui-même mêlait sa voix au chœur, osant à peine quelques réserves, simple histoire de garder un peu le ton du critique. Tout le monde connaît M. Jean Richepin. C’est un poète, un écrivain de grand art. Les moindres complaisances lui sont étrangères. Il n’y a pas à douter de ce qu’il dit. Non, les journaux ne sont pas de si mauvaises choses. On y pratique l’intelligence de la vie, l’ironie aimable. On y a le sens des affaires, en même temps que de la délicatesse. Prenez, par exemple, les articles de critique littéraire, voire même les simples échos sur les livres que quelques-uns se plaisent à insérer. Pas un auteur qui n’ait du talent, qui ne soit un grand écrivain. On y pousse même quelquefois l’amour de la littérature jusqu’à faire écrire l’article par l’intéressé lui-même. Cela fait gagner du temps, et le temps c’est de l’argent, comme on dit. De cette façon, tout le monde est content. Le public, dont l’orgueil national est flatté de cette production ininter rompue d’œuvres de génie, et l’auteur, qui connaît la gloire. Quant au journal lui-même, ai-je besoin de dire qu’il n’y perd pas non plus ? </p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">MAURICE BOISSARD</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

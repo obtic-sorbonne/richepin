@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1909</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1909-11-16</term>
+        <term type="title">L’Olympe, par M. Jean Richepin</term>
+        <term type="author">Romain de Jaive</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Romain de Jaive, « L’Olympe, par M. Jean
+                            Richepin », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 16
+                            novembre 1909, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site Retronews</p>
+          <p style="txt_Normal">C'est à Jean Richepin qu'était dévolu l'honneur
+                            d'inaugurer l'année 1909-1910 de l'Université des Annales. Le poète, qui
+                            compte parmi les conférenciers les plus aimés et les plus choyés du
+                            public des Annales, a été ovationné longuement et, en quelques mots,
+                            très élégamment dits, a tenu à faire ressortir que les applaudissements
+                            qui venaient d'éclater s'adressaient surtout à l'admirable organisatrice
+                            de ces conférences, à l'éminente directrice des Annales, à Mme Brisson.</p>
+          <p style="txt_Normal">Les conférences sont divisées en plusieurs catégories,
+                            autant de catégories que de jours dans la semaine. Celles du lundi
+                            auront trait, cette année, à la Littérature antique, à l'antiquité
+                            grecque. Pour ouvrir cette série, Jean Richepin parla des dieux et des
+                            déesses de l'Olympe. Pour intéressante que soit l'étude de ces choses,
+                            elle est peut-être trop ardue pour cadrer avec le programme des Annales,
+                            aussi le conférencier désira-t-il rassurer ses auditrices en leur
+                            promettant de se cantonner dans ce qui pourra leur donner une teinture
+                            générale de la mythologie grecque.</p>
+          <p style="txt_Normal">Il compara les aventures des dieux à un recueil de
+                            contes de fées, auprès desquels les Mille et une Nuits paraissent fades.
+                            Il fit un court tableau de l'histoire des douze dieux, et démontra que
+                            la mythologie, qui fait voir tout d'abord les dieux sous une forme
+                            indécise et grossière, les montre enfin parvenus à la Beauté et à la
+                            Bonté. C'est là toute l'histoire de l'humanité qui marche toujours vers
+                            le progrès idéal, et c'est ce qu'avaient compris les Grecs, dont nous
+                            sommes, nous Français, les descendants directs et les héritiers.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

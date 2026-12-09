@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1908-07-12</term>
+        <term type="title">Ses débuts</term>
+        <term type="author">Le masque de verre</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Le masque de verre, « Ses débuts », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 12 juillet 1908, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Avant-hier, pour la première fois, notre éminent collaborateur Jean Richepin siégea dans le jury de comédie.</p>
+          <p style="txt_Normal">Toute la journée, il écouta attentif et muet.</p>
+          <p style="txt_Normal">Durant la délibération qui suivit le concours, il demeura très circonspect, approuvant l'avis général.</p>
+          <p style="txt_Normal">Mais il ne disait rien.</p>
+          <p style="txt_Normal">Quand les décisions furent prises et le palmarès arrêté, Jean Richepin, timidement et un peu au hasard, mit un nom en avant.</p>
+          <p style="txt_Normal">Aussitôt on s'empressa pour fêter les débuts, comme membre du jury, du poète de <hi style="typo_Italique" rend="italic">La Mer</hi>, de décerner à l'élève indiqué par lui une récompense de tragédie.</p>
+          <p style="txt_Normal">Et voilà comment Mlle Roselle obtint, hier, un second accessit.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

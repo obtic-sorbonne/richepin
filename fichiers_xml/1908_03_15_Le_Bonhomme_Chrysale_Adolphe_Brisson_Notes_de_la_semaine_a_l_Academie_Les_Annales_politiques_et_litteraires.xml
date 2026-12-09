@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1908-03-15</term>
+        <term type="title">Notes de la semaine – à l’Académie</term>
+        <term type="author">Le Bonhomme Chrysale [Adolphe Brisson]</term>
+        <term type="publisher">Les Annales politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Le Bonhomme Chrysale [Adolphe Brisson], « Notes de la semaine – à l’Académie », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 15 mars 1908, p. 241-242.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Nous sommes très Heureux, et très fiers aussi, de l'élévation de Jean Richepin. Notre maison est la sienne... C'est une fête quand il conférencie à l'Université des <hi style="typo_Italique" rend="italic">Annales.</hi> Sa parole chaleureuse, enthousiaste, ardente à exalter toutes les formes de la beauté et de l'art, y est passionnément applaudie. Lundi dernier, nos jeunes élèves avaient apporté des fleurs ; n'osant pas les lui jeter, car c'eût été le traiter comme un ténor et lui manquer de respect, elles les ont discrètement déposées sur sa table. Et je suis sûr que cet hommage lui est allé au cœur.</p>
+          <p style="txt_Normal">Il y a quelque enseignement à tirer d'un événement si considérable. C'est toujours un gros événement qu'une élection académique. Jean Richepin à l'Académie ! Chimène, qui l'eût dit ! Rodrigue, qui l'eût cru ! Jamais poète ne fut moins académisable, surtout pendant la première moitié de sa vie. Longtemps, Richepin passa pour une sorte de bohème, pour un insurgé. La publication de l'admirable <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> lui valut une condamnation en police correctionnelle et, par suite, le priva du ruban rouge. Richepin n'est pas décoré. Et puis, il mena une existence un peu hasardeuse, rebelle à toute discipline. Que n'a-t-on pas raconté sur lui ? Qu'il luttait, dans les foires, avec les hercules de profession... Qu'il vagabondait en roulotte, à travers champs, en compagnie des romanitchels... On le jugeait d'après son roman de <hi style="typo_Italique" rend="italic">Miarka, la Fille à l'Ourse</hi>.</p>
+          <p style="txt_Normal">Eh ! mon Dieu, ces légendes exagérées, enflées par la badauderie et la médisance, contenaient une part de vérité... Richepin aimait le pittoresque, l'imprévu; il se sentait le frère des miséreux, des pauvres diables qu'il avait si bien chantés, du chemineau, du saltimbanque, de la petite ouvrière des faubourgs, du pêcheur, du pilote, des travailleurs de la mer ; il exécrait les côtés terre à terre de l'existence bourgeoise ; son imagination l'entraînait vers les pays extravagants, les pays de rêve, vers l'Orient, vers l'Inde héroïquement sacrée de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, ou bien, dans le passé, vers la Rome impériale et Byzance. Lui-même, avec sa mâle et noble prestance, n'appartenait pas à notre humanité rabougrie ; il semblait fait pour porter l'armure et manier la lance des chevaliers. Tout cela lui constituait une physionomie fort originale, mais, avouons-le, un peu bien tumultueuse.</p>
+          <quote rend="quotation" style="txt_Citation">Cependant, par une étrange anomalie, cet homme impétueux, ce néo-romantique avait l'instinct de l'ordre, de la clarté ; son allure échevelée dissimulait un remarquable équilibre d'esprit. C'était un excellent écolier. Vous lirez plus loin ses notes de classe, qui ont été retrouvées. Son fils Jacques nous expliquait hier, dans un article gentiment enthousiaste, quels liens le rattachent au vieux sol de France :</quote>
+          <quote rend="quotation" style="txt_Citation">Mon arrière-grand-père, mes grands-oncles, étaient des paysans, de vrais paysans : l'un d'eux ensemençait tous ses champs lui-même, disant que lui seul savait ce que chaque sillon pouvait rendre; un autre était fermier des terres de l'abbaye de Reims et comptait, dans ses étables, deux cents bœufs et six cents moutons; enfin, ma grand'mère, la mère du Touranien que fut en rêve Jean Richepin, portait un nom essentiellement rustique, noblement plébéien : ma grand'mère était une demoiselle Bêchepois.</quote>
+          <p style="txt_Normal">C'est à cette hérédité tenant si directement à notre sol, c'est à ce sang campagnard si fidèlement resté dans ses veines, c'est à toutes ces racines secrètes qui l'attachent à la terre picarde, que Jean Richepin doit d'être le poète populaire, le poète français, le poète classique qu'il est.</p>
+          <p style="txt_Normal">Et, de ces aïeux paysans, Jean Richepin tenait aussi une vertu qui est la véritable source de sa fortune et de sa gloire : un amour persévérant et tenace du travail. Parmi les orages de la jeunesse, dans l'apaisement de l'âge mûr, toujours, comme eux, il a creusé son sillon, semé son grain. L'estime, et le respect vont au labeur opiniâtre. Ceux de ses futurs confrères qu'eussent effrayés certaines pages des <hi style="typo_Italique" rend="italic">Truandailles</hi> et des <hi style="typo_Italique" rend="italic">Blasphèmes </hi>ont élu le bon travailleur qu'est Jean Richepin. Bien mieux : ils lui ont su gré d'avoir suivi sa libre inspiration, sans concessions ni ménagements hypocrites. L'Académie s'est donnée à lui parce qu'il ne l'avait pas courtisée. Il a donc le droit d'être orgueilleux d'un choix où n'entre aucune faveur. Et voilà, ce me semble, la double leçon qui se dégage du succès de notre ami.</p>
+          <p style="txt_Normal">Je la livre aux réflexions de ses cadets. Je leur dirai :</p>
+          <p style="txt_Normal">— Méditez cet exemple... Soyez vous-mêmes ; obéissez à votre tempérament d'artistes ; tâchez d'avoir du talent, et, par-dessus tout, travaillez avec énergie, avec allégresse ; cultivez votre jardin. {242}</p>
+          <p style="txt_Normal">Tôt ou tard, votre effort trouvera sa récompense.</p>
+          <p style="txt_Normal">Le titre d'Immortel en est une, la plus considérable qui puisse couronner la carrière d'un homme de lettres. C'est une assurance contre la solitude, cette suprême amertume de la vieillesse. Jean Richepin va s'asseoir, sous la Coupole, à côté de son camarade François Coppée. Celui-ci lui a donné une poignante marque de sympathie fraternelle, quittant le lit où une grave maladie le retenait, pour assurer sa victoire. Un tel dévouement a dû l'émouvoir jusqu'au fond de l'âme. Il s'en montrera digne en devenant un parfait académicien.</p>
+          <p style="txt_Normal">L'Académie exerce une action puissante sur les écrivains, qu'elle groupe, selon la classique métaphore, « dans son sein ». Elle les façonne, les transforme, éveille en eux des scrupules d'un ordre particulier. Ils sont jaloux du prestige de l'illustre institution et ne souffrent pas qu'il lui soit porté atteinte. Le bruit soulevé actuellement autour du Foyer est, à cet égard, significatif.</p>
+          <p style="txt_Normal">Vous connaissez l'incident, dont tout Paris s'entretient. MM. Octave Mirbeau et Natanson font recevoir une pièce à la Comédie-Française. Elle met en scène un membre de la Compagnie et le montre souillé de tous les vices, voleur, débauché, mari complaisant, dénué de sens moral. Dès les premières répétitions (la scène imprime aux choses un relief terrible), M. Jules Claretie recula, épouvanté. L'idée que l'habit vert serait déshonoré dans la maison qu'il gouverne lui fut odieuse. Il imposa aux auteurs des modifications radicales, et, sur leur refus, il leur rendit l'ouvrage. Mieux eût valu qu'il ne le reçût pas d'abord. Mais on ne saurait le blâmer de prévenir un scandale qui n'eût réjoui que les ratés de lettres et les méchants.</p>
+          <p style="txt_Normal">Ce pays eut des rois qui sont morts et ne paraissent pas prêts à revivre. Il lui reste une reine : l'Académie.</p>
+          <p style="txt_Normal">Ne touchez pas à la reine !...</p>
+          <p style="txt_Normal">LE BONHOMME CHRYSALE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

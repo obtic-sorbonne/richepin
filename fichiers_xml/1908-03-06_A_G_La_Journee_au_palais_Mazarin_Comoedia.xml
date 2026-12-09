@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908_8</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">06/03/1908</term>
+          <term type="title">La Journée au palais Mazarin</term>
+          <term type="author">A.G</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Comœdia</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">A.G, « La Journée au palais Mazarin », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 6 mars 1908, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews</p>
+          <p style="txt_Normal">Peu d'élections académiques suscitèrent si vive curiosité que celle d'hier : il est vrai qu'elle était triple : les Quarante, qui n'étaient plus que trente-sept depuis quelques mois, avaient décidé de pourvoir d'un seul coup à la vacance des trois fauteuils vides.</p>
+          <p style="txt_Normal">Aussi, les candidats étaient-ils nombreux qui briguaient les successions de Marcellin Berthelot, André Theuriet et Sully-Prudhomme et les intrigues se multiplièrent ferme en ces dernières semaines.</p>
+          <p style="txt_Normal">Hier, dès midi et demi, la grande cour de l'Institut présentait une animation exceptionnelle : M. Gabriel Hanotaux arrive le première une heure avant l'ouverture de la séance ; il est bientôt suivi de MM. Emile Gebhart et Pauli Hervieu. </p>
+          <p style="txt_Normal">M. Henri Lavedan monte l'escalier de l’Institut</p>
+          <p style="txt_Normal">— En vérité, nous ne savons pas ce qui va se passer, dit le spirituel académicien à M<hi style="typo_Exposant" rend="sup">e</hi> René Bazin, qu'il rejoint sur un palier. Un taximètre automobile s'arrête devant la porte de l'Institut : M. François Coppée en descend : à peine rétabli de la maladie qui le tint alité depuis des mois, le poète a tenu à venir voter pour un candidat qui lui est particulièrement cher — Jean Richepin, qu'on va acclamer tout à l'heure — et il arrive à l'Académie en compagnie de son médecin qui le soutient, l'installe dans l'ascenseur et le conduit jusqu’à la salle des séances.</p>
+          <p style="txt_Normal">Après M. Pierre Loti, qui descend d'une modeste urbaine, les académiciens se succèdent de minute en minute : M. Maurice Donnay arrive en compagnie de M. Frédéric Masson ; puis — car les académiciens aiment allée deux par deux — voici venir MM. Maurice Barrès et Paul Bourget, puis M. Barboux, le cardinal Mathieu, bras dessus bras dessous.</p>
+          <p style="txt_Normal">Pour un peu, tout le monde serait là : il ne manque, en effet, que quatre immortels : MM. Emile Ollivier, Edmond Rostand, Ludovic Halévy et Anatole France.</p>
+          <p style="txt_Normal">Au total, il y a trente-trois votants qui s'appliquent, aussitôt réunis, à remplacer Marcellin Berthelot, chose facile parce qu'il n'y a qu'un seul candidat, M. Francis Charmes, qui est élu au premier tour, par 27 voix contre 6 bulletins blancs. </p>
+          <p style="txt_Normal">Il faudra deux tours pour remplacer Sully Prudhomme, et M. Henri Poincaré sera élu Du' 17 voix contre 10 à M. de Pomairol, 4 à M Jean Aicard, et 2 à Emile Bergerat. M. Auguste Dorchain avait retiré sa candidature.</p>
+          <p style="txt_Normal">Entre-temps, on avait procédé à la plus sensationnelle des trois élections : il s'agissait de remplacer M. André Theuriet.</p>
+          <p style="txt_Normal">Dès le premier tour ; Jean Richepin arrive en tête avec 12 voix ; derrière lui, Henri de Régnier et Edmond Haraucourt se tiennent côte à côte avec chacun 8 voix : il y a un bulletin blanc.</p>
+          <p style="txt_Normal">A partir du second tour, Richepin va gagner deux voix chaque fois, jusqu'au triomphe final</p>
+          <p style="txt_Normal">Au deuxième tour donc, les voix se répartie sent ainsi : Jean Richepin, 14 Henri de Régnier,<hi style="typo_Italique" rend="italic"> Il</hi>; Edmond Haraucourt, 7 ; bulletin blanc, 1.</p>
+          <p style="txt_Normal">Le troisième tour n'apporte pas encore de résultat définitif : une des voix d'Henri de Régnier se détache et va à Richepin, pour lequel vote également l'immortel à bulletin blanc des deux premiers tours. Ce troisième tour donne donc Jean Richepin, 16 ; Henri de Régnier 10 ; Edmond Haraucourt, 7.</p>
+          <p style="txt_Normal">Au quatrième tour, Henri de Régnier perd encore deux voix, qui vont assurer le triomphe définitif de Richepin, dont voici le bulletin de victoire.</p>
+          <p style="txt_Normal">Quatrième tour</p>
+          <p style="txt_Normal">Jean 18 voix. ELU </p>
+          <p style="txt_Normal">Henri de Régnier :<hi style="typo_Italique" rend="italic"> </hi>11</p>
+          <p style="txt_Normal">Edmond Haraucourt : 7 </p>
+          <p style="txt_Normal">Bulletin blanc : 1</p>
+          <p style="txt_Normal">Le jeune fils du poète, le compositeur Tiarko Richepin, qui est dans la galerie des bustes avec les amis des candidats, ne fait qu'un bond : il descend l’escalier, traverse les deux cours de l'Institut, et pénètre chez M. Armand d'Artois, le bibliothécaire de la Mazarine : l'élu est là avec Mme Richepin et son fils aîné, Jacques Richepin.</p>
+          <p style="txt_Normal">- Élu ! crie triomphalement Tiarko Richepin</p>
+          <p style="txt_Normal">C'est ainsi que le nouvel immortel apprend l'heureuse nouvelle. En compagnie des siens, il quitte bientôt l’Académie – pour y revenir lors de la réception qui, selon toute vraisemblance, n’aura guère lieu avant l’automne prochain. Encore une solennité académique qui sera courrue…</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

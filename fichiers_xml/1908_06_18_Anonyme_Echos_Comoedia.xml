@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1908-06-18</term>
+        <term type="title">Echos</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Echos », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 18 juin 1908, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Rien ne manque à sa gloire…</p>
+          <p style="txt_Normal">Si les débuts de notre éminent collaborateur Jean Richepin furent un peu troublés, de flatteuses compensations lui vinrent avec la maturité.</p>
+          <p style="txt_Normal">L'onguent académique suffirait à panser, si Jean Richepin en avait conservé des cicatrices un peu vivaces, les cicatrices que lui causèrent jadis les ruades de la morale bourgeoise cabrée devant ses premiers ouvrages.</p>
+          <p style="txt_Normal">Mais de tous les honneurs qui lui furent décernés au cours d'une glorieuse carrière, un surtout lui est cher et de celui-là seulement il aime à tirer vanité.</p>
+          <p style="txt_Normal">Il s'agit de son brevet officiel de maître-nageur.</p>
+          <p style="txt_Normal">Car il obtint ce brevet de la plus brillante façon, aux bains Deligny, devant une assistance enthousiaste.</p>
+          <p style="txt_Normal">Après avoir affirmé, en divers exercices classiques, sa parfaite maîtrise, il accomplit un exploit digne de demeurer dans la mémoire des hommes.</p>
+          <p style="txt_Normal">Du haut de la « girafe » — une manière d'escabeau haut de plus de deux mètres – il s'élança d'un bond agile et exécuta dans le vide un double saut périlleux avant de plonger dans l'onde humide, aux acclamations de l'assistance.</p>
+          <p style="txt_Normal">Mais cela se passait dans des temps très lointains. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

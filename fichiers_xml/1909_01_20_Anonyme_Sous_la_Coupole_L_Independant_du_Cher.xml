@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1909</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1909-01-20</term>
+        <term type="title">Sous la Coupole</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">L’Indépendant du Cher</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Sous la Coupole », <hi style="typo_Italique" rend="italic">L’Indépendant du Cher</hi>, 20
+                            janvier 1909, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin à l’Académie Jeudi après-midi a eu
+                            lieu, à l’Académie française, la réception de M. Jean Richepin, élu en
+                            remplacement de M. André Theuriet. L’affluence était aussi nombreuse que
+                            choisie, M. Jean Richepin a fait son entrée au milieu d’une curieuse
+                            sympathie, encadré par ses deux parrains MM. Paul Hervieu et Frédéric
+                            Masson. M. Jean Richepin a prononcé un discours qui a été vivement
+                            applaudi. Il remercie l’Académie de l’avoir accueilli sans « trop
+                            prendre garde à la rudesse souvent débraillée de sa m use ». M. Jean
+                            Richepin fait ensuite l’éloge de son prédécesseur André Theuriet, dont
+                            il analyse l’œuvre considérable. M. Maurice Barrès a répondu au
+                            récipiendaire.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

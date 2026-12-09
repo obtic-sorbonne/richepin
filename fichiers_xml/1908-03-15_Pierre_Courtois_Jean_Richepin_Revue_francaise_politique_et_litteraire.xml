@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908_13</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">15/03/1908</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Pierre Courtois</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Revue française politique et littéraire</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pierre Courtois, « Jean Richepin », <hi style="typo_Italique" rend="italic">Revue française politique et littéraire</hi>, 15 mars 1908, p. 274.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">En élisant Jean Richepin, l’Académie Française a fait honneur à son goût et accordé aux poètes une satisfaction qu'ils réclamaient depuis longtemps. Il n’est pas de meilleur ouvrier en vers, de plus accompli virtuose, le poète, d’railleur, double le virtuose et si la poésie consiste à dégager des choses, des êtres, de la nature toute entière, l’aspect pittoresque &lt; t l’émotion champêtre, Jean Richepin a réalisé avec éclat dans son o ouvre, spis est considérable, cette conception. Celle-ci est soutenue par un artiste qui a à sa disposition un très riche vocabulaire et une facilité d’invention verbale vraiment extraordinaire. Jean Richepin s'adapte à tous les sujets avec une souplesse toute naturelle. Il a laissé, dans le genre réaliste, des esquisses définitives d'un art franc, d’un relief de lignes très accusé. Il peint les gueux et les humbles avec une vérité d’observation hardie et nette. Il n’a jamais abandonné son goût de la poésie idéale, mouvement de cœur, ascension de l’âme vers les étoiles. On se rappelle cette pièce admirable, descriptive et émue, un chef-d'œuvre de rêverie passionnée et inquiète : <hi style="typo_Italique" rend="italic">La Requête le aux étoiles :</hi>
+						</p>
+          <quote rend="quotation" style="txt_Citation">Etoiles, qui clignez si doucement les yeux... </quote>
+          <p style="txt_Normal">Je n'ai pas la place ici d’énumérer les œuvres poétiques de Jean Richepin. Je rappelle seulement : <hi style="typo_Italique" rend="italic">Les Caresses</hi>, <hi style="typo_Italique" rend="italic">La Mer</hi>, <hi style="typo_Italique" rend="italic">La Bombarde</hi>...</p>
+          <p style="txt_Normal">La vie ardente, celle que le désir de l’amour ravage de ses flammes, la vie en rêves tumultueux, en gaieté chantante, la vie avec ses aspects divers et ses paysages, au milieu desquels s’agite une humanité qui pleure, qui rit et qui chante, la vie romanesque, féerique et héroïque, apparais, en un éclat d'images et de rythmes éblouissant. dans l'œuvre lyrique et dramatique de Jean Richepin.</p>
+          <p style="txt_Normal">Nul ne l'égale dans la chanson. Il est, avec François Coppée, qui a tenu à faire l’effort héroïque de venir, malgré son état de santé, voter pour Richepin, le poète qui, à la scène, après les drames romantiques a connu les plus grands succès. <hi style="typo_Italique" rend="italic">Par le Glaive</hi> triompha au Théâtre-Français pendant plus de cent représentations ; <hi style="typo_Italique" rend="italic">Le Flibustier</hi>, inspiré au poète par la mer, a été acclamé et reste au répertoire de la Comédie, et l’on sait le succès qu’a remporté <hi style="typo_Italique" rend="italic">La Belle au Bois dormant</hi>, où l’imagination du poète a animé de pittoresque, de grâce, d’émotion un délicieux conte de fées. On se rappelle aussi Le <hi style="typo_Italique" rend="italic">Chemineau</hi>, qui a parcouru, à l’Odéon, une si longue carrière.</p>
+          <p style="txt_Normal">Ces notes hâtives ne me permettent pas d’étudier, comme il conviendrait, le poète et l’écrivain. Attaché à la technique traditionnelle, rieur impeccable, dompteur de mots, imagier au coloris abondant, vigoureux et charmant, réaliste, comme Villon et Saint-Arnaud, fantaisiste comme Banville, mais toujours « personnel», sincère et d’une originalité bien vivante, Jean Richepin, que soutiennent une éducation classique très étendue et l’universalité du savoir, laisse, avec l'exemple d’un labeur qui ne se ralentit pas, le monument d'une œuvre diverse comme la vie, riche, toute en couleurs et en élans.</p>
+          <p style="txt_Normal">Jules Lemaître l'a jugé avec une juste précision quand il a écrit « Il a dans ses vers la sonorité, la plénitude, la couleur franche, le dessin précis, une langue excellente, vraiment classique par la qualité ; et il est le dernier de nos poètes qui ait, quand il le veut, le souffle, l’ampleur, le grand flot lyrique ». Depuis longtemps, Richepin avait sa place marquée à l’Académie française. Celle-ci ratifie le jugement que porta M. Jules Lemaître sur ce grand poète. Les poètes s’en réjouissent.</p>
+          <p style="txt_Normal">Pierre COURTOIS.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

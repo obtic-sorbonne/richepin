@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1907_1</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1907</term>
+          <term type="title">Les Chansons de Richepin</term>
+          <term type="author">Léon Maillard</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La musique pour tous</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Léon Maillard, « Les Chansons de Richepin », <hi style="typo_Italique" rend="italic">La Musique pour tous</hi>, n°24, Paris, Éd. universelle, 1907, non paginé.</head>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">Les Chansons de Jean Richepin par Léon Maillard</p>
+          <p style="txt_Normal">La chanson est une douce fleur vivante. Elle monte du fond des âges, et s'épanouit sur toutes les lèvres en jaillissant, troublante et colorée de l'oublier immémorial.</p>
+          <p style="txt_Normal">Aux époques de souffrance, aux durs instants pesant sur les êtres, comme aux moments de joie où ils se consolent, un rythme s'éveille, monte, glisse à l'infini et se répercute dans les cœurs surpris : c'est la chanson qui reparait et qui éclot.</p>
+          <p style="txt_Normal">On l'entend bruire dans les luttes où les hommes se pressent vers ce qu'ils croient l'émancipation ; stridente, elle retentit alors qu'ils s'égorgent sans fraternité ; elle se lamente après leurs défaites ; sa sonorité amplifie les triomphes, et elle endort les enfants aux genoux de leur mère.</p>
+          <p style="txt_Normal">Mais plus que la haine et plus que la force, tout proche de la maternité, l'amour, qui est une vibration continue, est la flamme vivifiante de la chanson : Ses allégresses, comme ses tortures se sont résumées en quelques accords mélodiques traduisant l'exaltation de toute joie, et les amères désolations.</p>
+          <p style="txt_Normal">Parfois elle adoucit l'éclat de son timbre, mais jamais elle ne l'éteint. Elle vibre plus secrète et plus cachée. Bien près alors de la peine et de la volupté, ces muettes passionnées.</p>
+          <p style="txt_Normal">Cette harmonie universelle, seuls, de très grands poètes ont peu s'en approcher d'assez près pour l'entendre, d'assez haut pour qu'elle les prît et les conquît ; et l'union fut si douce et si complète qu'elle put transcrire pour tous, les sons et les mots harmonieux, et les rendre à chacun accessibles et familiers, indispensables comme des compagnes d'affection et de soutien.</p>
+          <p style="txt_Normal">Seulement comme l'ingratitude est, par l'obligation de la redoutable poussée en avant, la loi fondamentale de l'humanité, insoucieuse des bonheurs passés, les noms des charmeurs qui l'ont bercée, qui l'ont entraînée hors de sa couche vers les superbes routes futures, qui lui ont, de leur verbe ailé, distribué le viatique idéal, ces noms, elle les a effacés. Ils sont perdus à jamais dans la poussière des générations, alors que leur chant et leur musique résonnent toujours et planent, en ondes adoucies, au-dessus des chemins où nous passons à notre tour.</p>
+          <p style="txt_Normal">Or, le Hasard, maître des âges révolus, domine la mémoire des heures très anciennes - Par les trahisons successives des convoitises des sectes et des pouvoirs abusifs, il se perpétue jusqu'à l'aurore des temps modernes. - Il voulut que les mortels prédestinés qui avaient en eux le cœur immense prêt à saisir la Nature entière, ne prissent pas toujours soin, en clamant leurs strophes impérieuses, des fois si tendres, d'y joindre leur nom en exergue.</p>
+          <p style="txt_Normal">Eperdus, ils réservaient leur force abondante pour affirmer en sa plénitude hautaine, la Mère Eternelle qu'ils évoquaient dans ses manifestations constantes et merveilleuses, pour ses autres enfants qui ne se doutaient pas de tant de prodiges !</p>
+          <p style="txt_Normal">Hasard ! le dieu Hasard ne pèse plus sur notre siècle : l'ingratitude ne peut plus être notre loi fondamentale. Il nous appartient d'inscrire pieusement les noms des bienfaiteurs qui, par l'envol de la Chanson, ont rattaché d'un fil léger nos sensations, nos émotions, aux émotions, aux sensations éprouvées par nos pères : -celles qu'ils fredonnaient à nos oreilles d'enfants !</p>
+          <p style="txt_Normal"> </p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Si sept villes de la Grèce antique se disputèrent longtemps -bien longtemps- après la mort d'Homère l'honneur d'avoir entendu son premier cri, aucune cité de France, ni vaillante, ni minime, ne réclame pareille suprématie à l'endroit de qui fit <hi style="typo_Italique" rend="italic">La Chanson d'Anne de Bretagne !</hi> Est-ce là seulement un bruit de multitude ? de multitude qui s'écoute et qui se répète ?</p>
+          <p style="txt_Normal">Mais Paris s'illustre de la naissance de Béranger, cette flûte sifflant au milieu des tonnerres de l'Empire ; et nous honorons la mémoire de cent autres Donateurs, tous plus admirables dans leurs donc. Les notations, les airs qu'ils prirent, avec une bonhomie à la Jean de La Fontaine, aux trésors de la Tradition orale, leur sont attribuées en pleine et personnelle propriété : - comme s'ils les avaient créés eux-mêmes. Qui oserait séparer les chansons de Désaugiers de leur accompagnement habituel ! Ces chansons, tant d'autres encore, sont liées pour toujours, de par notre souvenir.</p>
+          <p style="txt_Normal">Nous savons aussi maintenant, et nous le disons, qui a évoqué tel charme musical et rythmique pour nos sens attentifs : l'auteur et son œuvre apparaissent ensemble dans notre reconnaissance ; et cela est bien de maintenant que chacun affirme que <hi style="typo_Italique" rend="italic">les Sapins </hi>et <hi style="typo_Italique" rend="italic">les Bœufs</hi> sont de Pierre Dupont, <hi style="typo_Italique" rend="italic">les Cerises</hi> de J-B Clément et que <hi style="typo_Italique" rend="italic">la Terre</hi> est de Jean Richepin</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">De Jean Richepin, illustre poète qui n'a pas cru que son renom subirait un déclin en accordant les cordes de la lyre passagère, chantant pour les bonnes gens qui passent et pour ceux qui écoutent aux carrefours ; de Jean Richepin, maître en l'art du vers, ayant scruté les murmures des livres et la grande voix des désirs perpétuels des humbles ; de Jean Richepin, l'âme héroïque s'est épanchée dans des refrains et dans des couplets qui ont touché directement la mémoire du peuple, car ils portent son empreinte, ils ont son allure, ils marchent de son mouvement : Ils sont pétris avec les innombrables ferments de sa propre Vie.</p>
+          <p style="txt_Normal">Ils sont connus, presque, ces rythmes, les mots qui sont placés là, ils sont connus aussi : Ce sont de bons enfants de mots qui ont escorté autrefois les images que l'on évoque ensemble. D'où viennent-ils ! Qui s'en occupe vraiment ! Qui ! L'Académie ne les reconnaît pas, et souvent M. Littré {4} les ignore, mais le cœur populaire les choisit, car ils lui ont échappé aux soirs de liesse, aux grands jours de moquerie ; et, s'ils sont turbulents, un peu fous, c'est que leur père l'a bien voulu !</p>
+          <p style="txt_Normal">Pour les entendre dans leur intensité, ces mots, il fallait être du Peuple, autrement on n'en sait que l'harmonie imitative et la musique curieuse. Richepin est venu, aux milieux obscurs et profonds, où la langue parlée et chantée a des caractères de lutte et de souvenirs, où elle traduit les efforts des métiers, les heurts des travaux, les abréviations des labeurs, et les déformations des syntaxes usagères et rapides. Et il comprit et il put traduire, par la chanson, cette existence saccadée, attendrie, ardente, aimante qui s'exprimait dans un langage si près des hommes, de la foule, qu'il est la répercussion de leur mouvement et de leur bruissement.</p>
+          <p style="txt_Normal">Oh ! l'admirable roman que la pénétration de Richepin dans l'arcane populaire :</p>
+          <p style="txt_Normal">Il est né sur la terre d'Afrique, à Médéah, ville militaire juchée sur un plateau : là passe la route que suivirent nos colonnes pour la domination du Désert et pour la conquête des centres rebelles. Cela dora ses premiers éveils. Puis ce sont des études strictes, laborieuses et pénétrantes dans la France du Nord, l'Ecole Normale, la Guerre de 1870, son rôle de soldat et de franc-tireur. Après la paix, Paris, sa fièvre et ses angoisses, les dures leçons de la lutte fratricide. L'homme qui a abandonné le calme scolastique, brusquement éclairé par tant de leçons qu'il n'avait pas apprises, se sent enserré par l'étroitesse des conventions sociales qui ont craqué, alors, de toutes parts et auxquelles ne peuvent plus se plier, soudainement agrandis, sa fougue virile, son esprit affranchi, et son génie naissant, et la liberté conquise, aux caresses frigides de la guerre partisane, sans foyer et sans merci. Nulle puissance ne pourra plus le plier au joug ancien, ancien d'une année à peine et déjà caduc !</p>
+          <p style="txt_Normal">C'est la poésie qui le prend et qui le pousse vers les strophes les plus hardies qui soient, et qui l'apparentent aux plus fières indépendances du vieux langage français. La large et hautaine franchise de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> lui fait octroyer un mois de prison par les juges de l'ordre moral. De ce jour, l'écrivain des <hi style="typo_Italique" rend="italic">Etapes d'un réfractaire</hi>, sent l'hypocrite civilisation urbaine lui peser et son esprit, que son corps accompagne, vogue par les routes, au long des talus, sous l'ombre des futaies. Puis c'est l'Océan qui l'accapare, et les ports où ses muscles tressaillent au contact des lourds fardeaux. Et la pluie le bronze, et le soleille le dore, et sa barbe frise comme ses cheveux au souffle du grand air, et il est semblable à un Dieu de la fable, qui travaillait de ses mains, parmi les étincelles et les clartés de fournaise.</p>
+          <p style="txt_Normal">Dans cette existence si près du flot, si près des mœurs traditionnelles des matelots et des gens de la mer, il a retrempé son armure littéraire aux sources les plus vives. Il entend les voix gronder pour aider aux gréements et aux manœuvres ; aux heures de repos, ce sont les légendes et les mélopées que récitent et lancent à pleine voix ces êtres simples. Il écoute et retient, et il écrit sans cesse, puisque lui-même à cette époque écrit en parlant de ses vers :</p>
+          <quote rend="quotation" style="txt_Citation">Lesquels furent rythmés au claquement des voiles,</quote>
+          <quote rend="quotation" style="txt_Citation">Cependant que j'étais de quart sous mon suroît,</quote>
+          <quote rend="quotation" style="txt_Citation">Le dos contre la barre et l'œil dans les étoiles.</quote>
+          <p style="txt_Normal">et les chansons de la mer lui venaient aux lèvres, et plus tard, dans une émotion admirable, il en notera l'allure tragique et l'irrésistible fatalisme, en faisant passer son frisson de poète dans le souvenir perpétué, pour que tous aient une part dans l'émoi qui l'a étreint naguère, aux veillées marines.</p>
+          <p style="txt_Normal">Si cette abondance d'émotion a été obtenue par Richepin dans ses chansons de Bretagne, comme dans celles qui touchent aux moments épiques qu'il a vécus en plein sol, et qu'il a si lumineusement exprimés, il faut la rapporter à l'adorable langage, concis, formel et gazouillant qu'il emploie avec une sûreté digne des œuvres qui ont été polies par le Temps, chaque génération de chanteurs amenant la patine aux tons les plus caressants sur l'œuvre préférée, et qui a subsisté par ce culte continu.</p>
+          <p style="txt_Normal">Ce sont ces tons que Richepin notera lui-même avec une conscience sans égale et que d'autres musiciens reprendront après lui.</p>
+          <p style="txt_Normal">Des mots bizarres, dont le sens précis est perdu, mais qui nous sont accoutumés, fourmillent dans les chansons de Richepin. Ils lui sont particuliers, il est avec eux en pleine intimité, en si complète aisance d'allure qu'il les pousse, les place, les présente comme il lui plaît, à la plus complète satisfaction de notre entendement. Ces mots ont déjà, par eux-mêmes, des allures de musique.</p>
+          <p style="txt_Normal">Il les entendit certainement, en cette Thiérache, qui est un coin de Picardie où l'on ne chante plus guère, mais où il se fit grand bruit ; - pays ensorcelé des truands, des tanniers mystérieux et des<hi style="typo_Italique" rend="italic"> fers lampiers</hi>, où son imagination se complaît sans cesse. La Thiérache, pays de follets et de joncs, où chante la bise sur un accompagnement monotone et discord.</p>
+          <p style="txt_Normal">Terre où se réfugièrent les débris de tant d'armées meurtries au temps des grandes guerres. Pays dont les villes fortes furent Guise, Marle, la Fère, où prirent gîte tant de batteurs d'estrade, et ces êtres fabuleux venus des Orients lointains avec leurs femmes brunes, leurs miroirs magiques et les incantations souveraines. Là, tout près est l'Ardenne farouche pleine de légendes aussi, redites sur des rythmes barbares, datant des druides et des romains fugitifs. Et l'Oise circule dans les tourbières, les marais, portant au cours de son eau légère, le souvenir millénaire de toutes les hordes qui la suivirent en chantant, allant vers les richesses nouvelles du blé et de la vigne, nourricière des strophes capricieuses.</p>
+          <p style="txt_Normal">Et quand Richepin, au moment des truandailles, fatigué de la route, les pieds las, se laissait aller sur cette terre hospitalière, près des buissons qui fleurent et qui pleurent, son sommeil était visité par les innombrables suites des armées en marche, au pas cadencé, aux chants allègres, aux appels des musiques que coupaient en lamentations les plaintes, les baisers des viols, les cris des paysans frustrés et le crépitement dru des incendies. Chansons, que cela ! Aux plaintes bruyantes des hommes en délire ou en douleur, la Nature répondait par le chant continue de la germination, par le pépiement des oiseaux, le choc des insectes et le souffle du vent. Chansons aussi. Au réveil, le poète, l'esprit plein de tant de souvenirs admirables, les redisait tout haut et les modulait au gré de sa fantaisie, et d'après la forte leçon donnée par la nuit en rumeur.</p>
+          <p style="txt_Normal">Richepin a embaumé son œuvre entière du parfum de la Chansons. Aux œuvres de sa jeunesse sont venues s'ajouter de nombreux poèmes. Il a donné à l'art dramatique des œuvres fortes et diverses. Et, exemple à rapprocher du vieil Hugo, il n'a pas cru que la musique unique du vers ne dut pa s'orner de la grâce de quelque chant. Dans les dix chansons que publie <hi style="typo_Italique" rend="italic">La Musique pour tous </hi>beaucoup portent des titres célèbres et sont apparentées à des drames puissants, elles ajoutent à la trame de l'action leur caresse mélodique, et spécifient son enchaînement rythmique : elles sont une halte sonore et réfléchie !</p>
+          <p style="txt_Normal">Du <hi style="typo_Italique" rend="italic">Chemineau</hi> et de <hi style="typo_Italique" rend="italic">Miarka</hi>, il viendra peut-être à chanter <hi style="typo_Italique" rend="italic">le Pavé</hi>, qu'il décrivit et qu'il connaît si bien pour l'avoir scruté dans les rues et sur les chemins qui furent du Roi. Il en a entendu les frémissements, les souvenirs et les confidences.</p>
+          <p style="txt_Normal">Ainsi était-il toujours en communion avec l'âme populaire. Il entendit à merveille la chanson des compagnons. Toutes les routes suivies lui montraient ceux qui œuvrent, ceux qui aiment, ceux qui pleurent. Il a retenu les accents qui font de la joie, et ceux qui sont aux larmes pareils. Mais il a gardé le respect profond de la science acquise autrefois, et l'amour des dons heureux qui lui furent dévolus et qu'il enrichit sans cesse. Sa technique sans rivale il l'a pliée à fréquenter avec le langage séculaire, et à accepter le formulaire si doux des ritournelles où le mot s'abrège et se plie aux exigences d'une modulation qui ne peut détoner. Phrases très douces, charmeuses, si pénétrantes que nous ne pouvons nous en séparer, bien que leur sens s'éloigne de nous, chaque jour davantage, et que seules leurs harmonies soient les attaches qui nous retiennent absolument : Mais les sentiments exprimés par les chansons de Richepin sont du langage éternel, et il ne s'est pas écarté de ses principes, et de sa probité stricte de grand écrivain, en parlant et en chantant librement la langue libre et vibrante que tous peuvent entendre. Et que tous doivent comprendre et retenir.</p>
+          <p style="txt_Normal">Léon Maillard</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

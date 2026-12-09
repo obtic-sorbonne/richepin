@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1908-05-01</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Louis Lumet</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Culture physique</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Louis Lumet, « Jean Richepin », <hi style="typo_Italique" rend="italic">La Culture physique</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> mai 1908, p. 1042-1043.</head>
+          <quote rend="quotation" style="txt_Citation">Et là haut dans le libre espace,</quote>
+          <quote rend="quotation" style="txt_Citation">Sur ton corps glorieux et beau,</quote>
+          <quote rend="quotation" style="txt_Citation">Si tu vois qu'il reste une trace</quote>
+          <quote rend="quotation" style="txt_Citation">De la bataille ou du tréteau,</quote>
+          <quote rend="quotation" style="txt_Citation"><lb/>Sur ton front si tu vois encore</quote>
+          <quote rend="quotation" style="txt_Citation">De la boue et du sang vermeil,</quote>
+          <quote rend="quotation" style="txt_Citation">Débarbouille-toi dans l'aurore</quote>
+          <quote rend="quotation" style="txt_Citation">Et sèche-toi dans le soleil.</quote>
+          <p style="txt_Normal"><lb/>Rien que d'écrire ce nom de poète, on entend chanter et gronder les strophes qui célèbrent l'homme libre et fort, on a la vision d'une vie tumultueuse, ardente et libre. Dans la grise monotonie des faiseurs de livres, Jean Richepin marque, avec sa haute stature, ses larges épaules, son verbe éclatant, et quand il prendra possession de son fauteuil à l'Académie, il sera là comme un imperator parmi de pâles sénateurs. Nous devons en parler ici, parce que son mérite littéraire se lie, pour une part, à son culte de la force, à son indépendance morale. N'a-t-il pas dit, dans la <hi style="typo_Italique" rend="italic">Chanson du Sang</hi> :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic"><lb/>J'ai les os fins, la peau jaune, des yeux de cuivre,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Un torse d'écuyer et le mépris des lois.</hi>
+          </p>
+          <p style="txt_Normal"><lb/>Jean Richepin nous vint de l'Afrique, né en 1849, à Médéa, d'un père médecin et d'une mère d'origine beauceronne. Dès son arrivée à Paris, vers les dernières années de l'Empire, il s'imposa dans les cénacles de jeunes littérateurs, autant par la hardiesse de sa pensée, la nouveauté de son esthétique, que par la résistance de ses muscles, son allure de conquérant. Pour protester contre de vagues théories, il fonda le groupe des <hi style="typo_Italique" rend="italic">Vivants</hi>, en compagnie de Maurice Bouchor, de Paul Bourget, de Ponchon, de Goudeau. Ce n'était plus dans le passé que l'écrivain devait chercher son inspiration, mais dans le présent, et Richepin voulait exprimer toute la vie qui l'entourait, la vie des êtres qui, par leur individualité, sortaient de la norme, qui se dressaient au-dessus de la société, ou qui marchaient en marge de ses règles, hautains et dédaigneux.</p>
+          <p style="txt_Normal">A cette époque de sa jeunesse, Jean Richepin surprenait ses camarades par son goût passionné des exercices physiques, son amour des sports qu'il pratiquait excellemment. Au lieu de s'éterniser dans de vaines discussions, il maniait la fonte, il s'assouplissait aux agrès, il luttait, il boxait, il se perfectionnait dans la science des armes. C'était un bel athlète, semblable à celui qu'il devait chanter :<lb/><hi style="typo_Italique" rend="italic">Le Grec au corps parfait, fils d'Orphée et d'Homère</hi></p>
+          <p style="txt_Normal">ivre de fougue, d'énergie et de vaillance. La guerre de 1870 dispersa les cénacles. Richepin se battit à l'armée de l'Est, et après la défaite, il fut de retour à Paris, pendant la Commune.</p>
+          <p style="txt_Normal">Le pays avait été bouleversé par l'invasion étrangère, par la lutte des partis, mais la vie reprenait lentement, l'activité nationale reconstruisait une nouvelle France, et les littérateurs qui avaient accompli leur devoir comme tous les citoyens, la paix revenue, recommençaient leurs travaux. Jean Richepin collaborait alors à des revues de jeunes, à des journaux qui lui payaient sa copie — le rêve pour un écrivain débutant. Emile Goudeau, qui était son ami, nous raconte sur cette période de bien jolies anecdotes.</p>
+          <p style="txt_Normal">Le journaliste Jean Richepin fréquentait sans plaisir les salles de rédaction. Il n'aimait pas qu'on le tint à l'attache, et sa copie donnée et payée, il disparaissait pendant des semaines entières, juste le temps de dépenser l'argent qu'il avait gagné. Le plus souvent, il allait en Angleterre, à Londres, où l'on admirait, bien avant nous, les exercices physiques, les sports violents. Il se plaisait dans la société des boxeurs, des athlètes et des marins ; il recherchait les bons bougres à la peau dure, qui n'ont pas peur d'un coup de poing.</p>
+          <p style="txt_Normal">Quand il avait en poche quelque monnaie, il louait les services de solides Irlandais, sur la mâchoire desquels il vérifiait la vigueur de ses muscles — à six pences la détente ! Il ne revenait à Paris qu'à la dernière {1043} extrémité, sans le moindre centime, et il en repartait aussitôt que, grâce à sa copie succulente, qu'on commençait à goûter, il avait de nouveau le moyen de s'enfuir, au gré de sa fantaisie.</p>
+          <p style="txt_Normal">Jean Richepin eut une existence aventureuse. Il aimait la mer, les vastes horizons, les ports où l'on aborde parmi des peuples violents et puissamment colorés.</p>
+          <quote rend="quotation" style="txt_Citation">Sur la rade où s'éteignent les feux</quote>
+          <quote rend="quotation" style="txt_Citation">Balance-loi, vaisseau de.mes voeux!</quote>
+          <quote rend="quotation" style="txt_Citation">Demain soufflera dans mes cheveux</quote>
+          <quote rend="quotation" style="txt_Citation">Le vent mystérieux des voyages.</quote>
+          <quote rend="quotation" style="txt_Citation">Vienne le dernier quart de la nuit,</quote>
+          <quote rend="quotation" style="txt_Citation">La flotte aventureuse s'enfuit;</quote>
+          <quote rend="quotation" style="txt_Citation">Et la boussole nous conduit,</quote>
+          <quote rend="quotation" style="txt_Citation">C'est l'espoir des vierges mouillages.</quote>
+          <p style="txt_Normal"><lb/>Mais comme il ne possédait pas toujours l'argent du passage, il se faisait matelot, débardeur, pour contenter sa passion de la mer, de la mer caressante ou cruelle que rien ne peut asservir. Il y trouvait son image. Richepin fut le nomade, l'errant, et si le mot n'avait pas quelque pudeur, je di- rais qu'il inventa le tourisme. Oh ! non pas ce tourisme bourgeois qui réclame en voyage toutes ses aises, mais le tourisme qui veut des jambes musclées pour la marche, une poitrine large pour l'ascension, de l'endurance, de l'énergie, de bons yeux, et un estomac à toute épreuve. Jean Richepin pratiqua ce tourisme-là, sans se lasser jamais, avec une incomparable vigueur. Il suivait les bohémiens sur les routes, les bateleurs, les humbles gymnastes de places publiques, lés manieurs de poids, tous ceux qu'ine craignent ni le froid, ni le chaud, ni le vent, ni la pluie, qui s'en vont à l'aventure pour leur plaisir ou leur gagne-pain.</p>
+          <p style="txt_Normal">Le nomade ! Oui ce nom, tout mon sang le répète. </p>
+          <p style="txt_Normal">Ses globules, dans un tumulte plus ardent,</p>
+          <p style="txt_Normal">Ainsi qu'à des appels furieux de trompette</p>
+          <p style="txt_Normal">Redoublent à ce nom leur flot cavalcadant.</p>
+          <p style="txt_Normal"><lb/>Le nomade ! C'est lui dont les fauves passages</p>
+          <p style="txt_Normal">Ont laissé dans mon moidepuis ces jours anciens</p>
+          <p style="txt_Normal">Leur marque indélébile à travers tous les âges,</p>
+          <p style="txt_Normal">Mes rêves d'aujourd'hui, ce sont toujours les siens.</p>
+          <p style="txt_Normal"><lb/>Puis ce fut la gloire. On admirait la fougue de Jean Richepin, sa phrase véhémente et sonore, ses héros vaillants, qu'il créait à sa ressemblance. Mais il ne se laissait pas enliser dans, le succès, il ne consentait pas à se revêtir de l'uniforme livrée mondaine, il restait l'homme libre, amoureux avant tout de sa<lb/>liberté.<lb/>Hugues Leroux nous a donné, le récit d'une visite qu'il lui fit, lorsqu'il était déjà dans sa pleine renommée. Il nous montre Jean Richepin retiré dans sa maison de la rue Laugier, tout en haut, dans son atelier aux rimes. Il est là, vêtu d'écarlate, avec une prestance d'empereur romain, la tête forte, les cheveux en broussaille, avec des yeux qui ont les flammes des brasiers qu'allument les nomades, la nuit au coin des bois.</p>
+          <p style="txt_Normal">Est-il enfin las des longues randonnées, des exercices physiques ? Non pas, car sur une question de Hugues Leroux, il indique du doigt sa valise bouclée, prête pour le voyage immédiat. Elle contient ses derniers manuscrits, du papier blanc, et demain, ce soir, à l'instant, il peut partir, s'il est soudain appelé par le grand vent du large, le vertige de la montagne, ou la séduction de la route. Comme aux temps de sa jeunesse, il est le nomade que rien ne retient, ni un foyer, ni ses intérêts, ni les plaisirs compliqués de la ville.</p>
+          <p style="txt_Normal">Jean Richepin fut, ainsi que Maupassant, un fervent ami des sports, un infatigable voyageur, mais avec plus de tumulte encore, plus d'enthousiasme et plus d'énergie. Il aime les beaux corps aux saillies harmonieuses, les bras qui savent lever des fardeaux, les reins qui ne craignent pas la lutte, il aime tout ce qui est fort et tout ce qui est libre. Aucun sport ne lui est inconnu, et ne dirait-on pas qu'il a prévu le dernier en date, celui qui sera peut-être le plus merveilleux : l'aviation.</p>
+          <p style="txt_Normal">
+            <lb/>
+            <hi style="typo_Italique" rend="italic">Encore un peu de temps et vous aurez des ailes,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Et l'on verra voguer vos flotilles dans l'air,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Traînant pour pavillon derrière leurs nacelles,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Le serpent d'un éclair.</hi>
+          </p>
+          <p style="txt_Normal"><lb/>Lui, le poète aux rythmes fougueux, aux images neuves et audacieuses, s'est opposé aux écrivains qui ne conçoivent pas l'intelligence et l'art, sans uni dos courbé, des membres grêles, comme si l'on devait retrancher la tête du corps, et c'est encore le souhait d'athlète que celui qu'il forme pour le dernier :<lb/><lb/><hi style="typo_Italique" rend="italic">Hâleur de l'infini, je hâle jusqu'au bout,</hi></p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Et quand viendra mon tour de tomber sur la berge,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Je veux mourir dans Un dernier effort, debout.</hi>
+          </p>
+          <p style="txt_Normal"><lb/>Louis LUMET.</p>
+          <p style="txt_Normal">
+            <lb/>
+          </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

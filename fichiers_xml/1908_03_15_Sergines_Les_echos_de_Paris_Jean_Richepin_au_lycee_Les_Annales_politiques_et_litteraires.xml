@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1908-03-15</term>
+        <term type="title">Les échos de Paris – Jean Richepin au lycée</term>
+        <term type="author">Sergines</term>
+        <term type="publisher">Les Annales politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Sergines, « Les échos de Paris – Jean Richepin au lycée », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 15 mars 1908, p. 245-246.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Voici quelques renseignements assez peu connus sur la jeunesse scolaire de Jean Richepin. Nous les empruntons à notre confrère, M. Camille Vergniol, qui les a contés jadis et les a vérifiés lui-même au lycée de Douai.</p>
+          <p style="txt_Normal">Jean Richepin vécut dans cette ville les deux années 1866 et 1867. Il y fit, en qualité d'interne, son année de philosophie, et se préparant à l'Ecole normale, redoubla, l'année suivante, sa rhétorique, cette fois comme externe. Il avait alors, paraît-il, le travail facile, mais capricieux. Aux jours de composition, il errait de banc en banc (ses professeurs lui laissant à ce sujet quelque liberté), rêvassant par-ci par-là, puis, un quart d'heure avant la fin de la séance, regagnait sa place, bâclait sa copie... et était classé régulièrement le premier !</p>
+          <p style="txt_Normal">Aussi son nom s'étale-t-il alors au palmarès comme au « cahier d'honneur ». En philosophie, où il avait comme professeur Ollé-Laprune, il obtient te premier prix de dissertation française au concours académique, le prix de l'Association des anciens élèves et cinq premiers prix, dont celui d'instruction religieuse.</p>
+          <p style="txt_Normal">La deuxième année, en rhétorique, il a six premiers prix, est huit fois couronné et une fois nommé.</p>
+          <p style="txt_Normal">Quant au cahier d'honneur du lycée de Douai, notre confrère l'a feuilleté et il y a trouvé onze devoirs de Richepin (chiffre énorme, presque unique dans les annales {246} universitaires) ; il a huit dissertations philosophiques, un discours latin, une version traduite en vers et une composition d'histoire, le tout formant quarante-cinq pages in-folio. Le futur auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> y montre, paraît-il, un goût tout particulier pour la philosophie, sans doute sous l'influence de Ollé-Laprune, qui aimait le faire venir chez lui et discuter avec lui.</p>
+          <p style="txt_Normal">Ces devoirs ne révèlent, assurément, qu'une faible originalité d'esprit et de style. Ce sont des œuvres d'excellent écolier, de fort en thèmes, mais sans couleurs, sans panache. Une composition — celle d'histoire — ne manque pas de piquant. Le sujet proposé était le suivant :</p>
+          <p style="txt_Normal">« L'œuvre de civilisation tentée en Russie par Pierre le Grand et Catherine II a-t-elle été accomplie ? Est-elle possible ? »</p>
+          <p style="txt_Normal">Jean Richepin noircit cinq pages de papier grand format pour le démontrer négativement.</p>
+          <p style="txt_Normal">« Œuvre impossible, s'écrie-t-il ; la civilisation européenne a donc été tentée vainement, et vainement elle le sera toujours. Napoléon disait qu'avant cinquante ans l'Europe serait républicaine ou cosaque. Elle n'est ni l'une ni l'autre, et, à coup sûr, elle ne sera jamais cosaque. Entre les deux sociétés, il y a trop de différence pour que l'une puisse absorber l'autre et se l'immiscer... »</p>
+          <p style="txt_Normal">Tout cela écrit d'une grande écriture nette, anguleuse et ferme, — et signé d'un paraphe compliqué au milieu duquel s'inscrit le nom de Richepin, Auguste-Jean-Ernest-Jules.</p>
+          <p style="txt_Normal">C'était la petite gloire, déjà, l'aube de la grande, qui n'allait pas tarder à se lever pour l'ancien potache du lycée de Douai...</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Sergines</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

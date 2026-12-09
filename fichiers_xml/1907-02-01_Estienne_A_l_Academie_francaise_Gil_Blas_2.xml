@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1907</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1907-02-01</term>
+          <term type="title">A l’Académie française</term>
+          <term type="author">Estienne</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Estienne, « A l’Académie française », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> février 1907, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal" rend="ad_local_normal_gras">Le cardinal Mathieu, après lecture de son discours, est introduit en séance ordinaire. Jean Richepin, candidat au fauteuil Brunetiere. </p>
+          <p style="txt_Normal">Selon le petit protocole académique, hier, eurent lieu, la lecture en commission des deux discours de la prochaine réception et l'introduction en séance ordinaire du récipiendaire ; le cardinal Mathieu. Celui-ci accompagné du comte d'Haussonville, a lu son discours d'éloges à son prédécesseur, comme lui prince de l'Eglise.</p>
+          <p style="txt_Normal">Après le cardinal Mathieu, le comte d'Haussonville lut à son tour sa réponse qui, à propos de compliments au nouvel élu, est un hommage aussi solennel que publie et un acte de haute déférence de l'Académie à l'égard de l'Eglise, comme elle, immortelle.</p>
+          <p style="txt_Normal">M. Henry Houssaye au fauteuil présidentiel loua fort l'excellence des homélies que la commission venait d'entendre, et ordonna qu'on introduisît le cardinal. Ses parrains, MM. Mézières et Emile Gebhard s'empressèrent aussitôt vers lui et l'assistèrent pendant tout le cours des représentations.</p>
+          <p style="txt_Normal">Puis lecture fut donnée des nouvelles lettres de candidatures au fauteuil du regretté M. Brunetière.</p>
+          <p style="txt_Normal">C'est d'abord la lettre de candidature du poète Jean Richepin, puis celle du romancier Jean Lahor, et finalement la lettre par laquelle Me Barboux, avise la noble Compagnie de sa résolution de ne plus briguer la succession de Me Edmond Rousse, et de n'aspirer désormais qu'à celle de M. Brunetière.</p>
+          <p style="txt_Normal">Nous avons déjà vu, il y a huit jours, le marquis de Ségur abandonner sa candidature au fauteuil Albert Sorel et reporter toutes ses espérances sur celui de M* Edmond Rousse.</p>
+          <p style="txt_Normal">Quant au fauteuil Sorel, les candidats en présence sont MM. Maurice Donnay, Marcel Prévost, René Doumic, G. Lenôtre et le comte Fleury.</p>
+          <p style="txt_Normal">Estienne.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

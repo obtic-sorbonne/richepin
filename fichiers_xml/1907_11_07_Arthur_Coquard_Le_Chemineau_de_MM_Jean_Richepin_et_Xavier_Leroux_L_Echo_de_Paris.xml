@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1907</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1907-11-07</term>
+        <term type="title">« Le Chemineau</term>
+        <term type="author">Arthur Coquard</term>
+        <term type="publisher">de MM. Jean Richepin et Xavier Leroux », L’Écho de Paris</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Arthur Coquard, « « Le Chemineau » de MM. Jean Richepin et Xavier Leroux », <hi style="typo_Italique" rend="italic">L’Écho de Paris</hi>, 7 novembre 1907, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Voilà, assurément, un beau poème, tout parfumé de senteurs agrestes, tout pénétré d'humanité. Je gémis de le condamner aux sécheresses d'un compte rendu. </p>
+          <p style="txt_Normal">Un chemineau s'est arrêté dans quelque village du pays de France. Gai compagnon, il sème partout la joie ; beau chanteur, il a charmé Toinette, une jeune orpheline, qui s'est donnée, sans souci du lendemain... Et bientôt, le chemineau repart, suivant sa destinée, vagabonde. </p>
+          <p style="txt_Normal">Ce premier acte est un véritable prologue, et vingt-deux ans se sont écoulés quand le rideau se relève sur le second acte. Que s'est-il passé, durant ce long temps ? Peu après le départ du chemineau, Toinette s'est résignée à épouser un brave homme, beaucoup plus âgé qu'elle, François, qui l'aime, qui connaît et oublie la faute. Aux yeux de tous, il sera le père de l'enfant que Toinette attend. </p>
+          <p style="txt_Normal">Au début du deuxième acte, le jeune Toinet a vingt-deux ans. Il aime Aline, la fille de Pierre, riche paysan qui fut jadis le maître du chemineau et qui connaît le secret de Toinette. On devine la fureur de Pierre, le jour où il apprend que sa fille s'est amourachée de Toinet. Qu'importe qu'il soit beau, travailleur, honnête ! Il est marqué d'une tache ineffaçable. Repousser brutalement le jeune homme, c'est trop peu. L'orgueilleux paysan lui jette à la face certains mots obscurs dont Toinet vient demander l'explication à sa mère, en présence du pauvre François, vieillard impotent, que la paralysie a, depuis longtemps, rivé à son fauteuil. Que va répondre la pauvre femme ? C'est Pierre qui se charge de tout éclaircir. Il entre brusquement et injurie les pauvres gens au point que, dans un suprême effort, François se dresse, marche sur lui et le saisit à la gorge. Mais il a trop présumé de ses forces et le voilà qui s'écroule comme une masse. Tel est le second acte, que MM. Jean Périer et Vieulle, ont joué en comédiens de premier ordre. </p>
+          <p style="txt_Normal">Au troisième acte, le chemineau revient, au hasard de sa vie errante. Il ne se souvient plus. Il faut que deux paysans le reconnaissent, lui rappellent le passé lointain. C'est au nom de Toinette qu'il se réveille. On lui dit tous les malheurs de la pauvre femme et le sauvage désespoir de Toinet qui, pour s'étourdir, s'est jeté dans l'ivresse. Toinet... le fils de Toinette...Vingt-deux ans !... Un doute lui vient, que l'apparition soudaine de la mère change en certitude. Toinet est son enfant ! Dès lors, il comprend qu'il a des devoirs à remplir. Il restera, pour ramener dans ce foyer douloureux la paix et le bonheur. Il arrachera l'enfant au vice, au désespoir. Il verra Pierre et saura bien le persuader. Au quatrième acte, le mariage est accompli. Tout serait à la joie si le pauvre François, terrassé depuis de longs jours, n'était pour tous le chagrin de chaque instant, le deuil de demain. Dans cette paix familiale qu'il goûte pour la première fois, le chemineau s'oublie... Les jours passent. Il va rester. Mais, tout à coup, il apprend ce qu'on dit de lui, tout bas, qu'il attend la mort de François pour épouser Toinette... Ainsi l'on- peut croire qu'il a travaillé pour lui-même ! Cette pensée le révolte. Il partira. C'est en vain que François mourant lui met au doigt l'anneau de mariage. Rien ne l'ébranle Par une nuit, de Noël sous la neige qui tombe à gros flocons, parmi les chants lointains, et les carillons de fête, pendant que tout le monde est à la messe de minuit il part... Et, dans une scène d'une incomparable beauté, il dit au moribond l'adieu suprême : </p>
+          <quote rend="quotation" style="txt_Citation">Adieu, vieux ! </quote>
+          <quote rend="quotation" style="txt_Citation">Tes chers aimés vont te fermer les yeux. </quote>
+          <quote rend="quotation" style="txt_Citation">Ah ! je les aime aussi… Toinette ! mon gas </quote>
+          <quote rend="quotation" style="txt_Citation">Mais, si je-les revois, je, ne pars pas... ; </quote>
+          <quote rend="quotation" style="txt_Citation">Et c'est de partir que ma vie est faite. ; </quote>
+          <quote rend="quotation" style="txt_Citation">Ah ! qu'à leur souvenir lointain t </quote>
+          <quote rend="quotation" style="txt_Citation">Tout mon cœur s'illumine ! </quote>
+          <quote rend="quotation" style="txt_Citation">Et toi, suis ton destin :</quote>
+          <quote rend="quotation" style="txt_Citation">Le chemineau chemine. </quote>
+          <p style="txt_Normal">Et lentement il s'éloigne, tandis que, par la porte entr'ouverte, on aperçoit les habitants du village qui rentrent chez eux, à travers les champs de neige.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">On ne reprochera pas au musicien du <hi style="typo_Italique" rend="italic">Chemineau</hi> d'avoir versé dans l'excès de la recherche. Il est toujours clair, et partout, dans cet ouvrage, comme dans les précédents, on sent une spontanéité, une facilité que le public m'a paru grandement apprécier. M. Xavier Leroux a, en outre, au plus haut point, le sens du théâtre, et sa musique est remarquablement scénique. Certains morceaux sont, à cet égard, des pages tout à fait hors ligne, notamment la {2} scène, si impressionnante du quatrième acte, entre maître Pierre et François, qui fut triomphe pour les deux interprètes ; J'ajoute que M. Leroux possède le don précieux du pittoresque ; Il excelle à en dégager des impressions heureuses, parfois très fortes, notamment au troisième acte, à l'heure où le chemineau, mis en présence de son fils, grisé d'une folie de joie, entraîne dans le tourbillon de son délire et l'enfant qu'il arrache à l'ivresse et la mère dont il secoue le désespoir. Si cette scène, d'une singulière originalité, a produit une vive impression, ce n'est pas seulement parce qu'elle a été supérieurement rendue par M. Dufranne, — incomparable chemineau, — ni par le seul mérite du poète Richepin ; c'est aussi — je me fais un devoir et un plaisir de le constater— parce que le compositeur en a fortement rehaussé le mérite, parce qu'il l'a traitée d'une façon vraiment originale, que je vais m'efforcer de mettre en évidence. Comment rendre l'émotion intense, mais si particulière du chemineau à l'instant même où il se trouve en présence de son fils ? Assurément, le musicien eût pu tirer du cœur même de son héros les accents pathétiques, les cris passionnés... Ainsi comprise, la scène pouvait être sublime. Il a pensé, il a senti, si l'on aime mieux, avec un personnage aussi spécial et d’une allure essentiellement pittoresque, il était à propos de faire appel à l'élément extérieur, à la nature même, à la grande voix qui résonne aux profondeurs des bois et par les vastes solitudes... Et voilà pourquoi retentissent ces véhémentes fanfares des cors et la chanson rustique sur laquelle toute la scène est échafaudée. Si ce morceau ne peut plus prétendre au sublime du sentiment, du moins peut-il atteindre au pittoresque le plus éclatant, et j'estime que M. Leroux y est parvenu. Et j'en viens à me demander, après une seconde audition, si ce mode d'expression n'a pas plus de nouveauté, s'il ne s’y dégage pas une impression plus forte, du moins plus théâtrale ? C'est, du reste, une tendance particulière du compositeur de ne pas aborder de front les scènes de grande passion et les fortes émotions. Ou il les traite par le pittoresque, ou tien, laissant au poète la part du lion, se borne-t-il à entourer la parole d'une gaze musicale extrêmement légère, sorte de mélodrame où domine l'instrument solo, violon, violoncelle, cor anglais, à moins qu'il ne déchaîne, en répliques courtes et saccadées, toutes les sonorités de l'orchestre. J'arrive, comme on voit, à la critique, et, après les éloges qui précèdent, je puis me permettre d'y insister. Le principal reproche que je ferai à. M. Leroux, c'est sa trop grande facilité. On a, le plus souvent, l'impression d'une agréable et brillante improvisation, et si jamais la musique ne s'abaisse jusqu'à l'imitation, il ne me semble pas qu'elle monte jusqu'à l'absolue originalité. Les pages les mieux venues — et, avec les scènes déjà citées, je recommanderai le dernier acte qui est, musicalement, celui que je préfère — ne nous donnent pas l'impression d'un idéal atteint. Je dois aussi reprocher à M. Leroux la négligence trop fréquente de sa déclamation. Les exemples abondent de prosodies telles que celles-ci : </p>
+          <p style="txt_Normal">Par celui <hi style="typo_Italique" rend="italic">qui réunit</hi></p>
+          <quote rend="quotation" style="txt_Citation"><hi style="typo_Italique" rend="italic">Deux</hi> oiseaux dans un seul nid... </quote>
+          <p style="txt_Normal">mettant des longues sur <hi style="typo_Italique" rend="italic">qui, ré, u... deu</hi>x. Et, ailleurs (page 212), ayant à prosodier ces mots :</p>
+          <p style="txt_Normal">Le temps qui ne reviendra plus... </p>
+          <p style="txt_Normal">Devinez où il met l'accent pathétique ? ... Juste sur le mot le plus insignifiant : <hi style="typo_Italique" rend="italic">qui</hi>... Inutile de multiplier les exemples. En résumé, œuvre très intéressante, malgré ses lacunes. M. Xavier Leroux me permettra-t-il un conseil d'ami ? A sa place, après tant d’heureuses expériences, de batailles livrées et gagnées, je m'imposerais un certain temps de recueillement. A ce prix seulement, l'auteur du <hi style="typo_Italique" rend="italic">Chemineau</hi> pourra nous donner l'œuvre achevée, définitive, — celle qui demeure. Puisse-t-il m'entendre ! </p>
+          <p style="txt_Normal">On a pu voir déjà que l'interprétation du Chemineau est de premier ordre. A côte de MM. Dufranne, J. Périer et Vieulle, qui, je le répète, sont parfaits, comment ne pas rendre justice à M. Salignac, un Toinet si pathétique,' à MM. Cazeneuve et Delvoye, si. hautement comiques en deux rôles de paysans/à Mme Friché, l'émouvante Toinette ; à Mlle Lutz, soprano à la voix si fraîche, à Mme Thévenet, enfin ? L'ouvrage a été supérieurement conduit par M. Ruhlmann. Il m'a paru qu'en certains endroits l'orchestre jouait un peu plus fort. que de raison. Vanter la mise en scène et les décors est devenu pour le moins inutile dans le théâtre que dirige M. Albert Carré. Et pourtant peut-on passer sous silence la touchante scène des « <hi style="typo_Italique" rend="italic">lugnots</hi> », ces. petits quêteurs qui, par la nuit glacée, viennent réclamer « la part à Dieu » ? C'est réglé par un peintre, doublé d'un poète.</p>
+          <p style="txt_Normal">ARTHUR COQUARD</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

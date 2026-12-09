@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1908-03-07</term>
+        <term type="title">INCONNU</term>
+        <term type="author">INCONNU</term>
+        <term type="publisher">INCONNU</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Nozière. « Au campement de Miarka ». <hi style="typo_Italique" rend="italic">Le Temps</hi>, 7 mars 1908.</head>
+          <p style="txt_Normal">Depuis l'aube la tribu marchait. Elle avait suivi la route poussiéreuse et passé devant un grand nombre de petites bornes que les pluies ont usées. Elle était indifférente aux maigres peupliers comme aux poteaux qui supportent les fils du télégraphe. Elle avait traversé des villages et les habitants s'enfermaient avec leurs enfants dans les maisons. Le soleil déclinait ; déjà le fin croissant de la lune apparaissait dans le ciel pâle. Et Miarka dit :</p>
+          <p style="txt_Normal">– Allons jusqu'au bourg que nous apercevons là-bas, au pied du coteau dont les arbres<lb/>sont verts.</p>
+          <p style="txt_Normal">Aussitôt les hommes eurent des forces nouvelles les chevaux et les ânes tirèrent plus<lb/>joyeusement les charrettes. Car la voix de Miarka était douce comme la brise et parfumée comme les premières fleurs du printemps. Quand il vit le ruisseau et l'étroit pont de vieille pierre, l'Ancien s'arrêta :</p>
+          <p style="txt_Normal">– Faisons halte. Nous passerons agréablement la nuit dans ces prairies.</p>
+          <p style="txt_Normal">Déjà les jeunes gens dételaient les bêtes qui soufflaient. Mais Miarka, dont les cheveux roux flottaient au vent, ne s'était pas arrêtée, et comme les vieilles femmes criaient :</p>
+          <p style="txt_Normal">– Où vas-tu, Miarka, ou vas-tu ?</p>
+          <p style="txt_Normal">elle ne daigna pas répondre mais dans une langue étrange, aux consonnes rauques, aux voyelles âpres, elle improvisa une complainte qu'elle chantait tout en poursuivant sa route. </p>
+          <p style="txt_Normal">» Où va Miarka, la fille de la bête sauvage ? Nul ne le sait. Ses frères, aux sourcils inquiets, pensent qu'elle court vers un amoureux qui n'est pas de sa race, et ils serrent dans leurs rudes mains les poignards affilés pour la vengeance. Mais ce n'est point vers les baisers que va Miarka, plus légère que la biche.</p>
+          <p style="txt_Normal">» Où va Miarka ? Les épouses peureuses, qui sont attentives à la Santé des petits, espèrent qu'elle se dirige vers la demeure du maire et des gendarmes pour qu'ils laissent en paix les pauvres bohémiens. Mais les autorités ne recevront pas la visite de Miarka, plus libre que l'hirondelle.<lb/>» Où va Miarka ? Les gars qui ont soif et qui ont faim se demandent si elle ne s'emparera pas de grasses volailles et d'antiques bouteilles. Mais les chapons et le vin devenu rose ne tentent pas Miarka, plus sobre que la gazelle.</p>
+          <p style="txt_Normal">» Où va Miarka ? Les réprouvés qui n'oublient pas tous les maux dont ils furent accablés pensent que tout à l'heure de hautes flammes monteront vers le ciel étoilé et que les cris des enfants égorgés charmeront leurs oreilles. Mais l'incendie et le meurtre ne charment pas, ce soir, Miarka, plus douce qu'une alouette.</p>
+          <p style="txt_Normal">» Où va Miarka ? »</p>
+          <p style="txt_Normal">Elle cessa de chanter, parce qu'elle croisa une fillette et elle lui demanda :</p>
+          <p style="txt_Normal">– Où est le téléphone ?</p>
+          <p style="txt_Normal">Longtemps, longtemps, Miarka resta devant la porte de la cabine, et tous ceux qui entraient dans le bureau de poste l'observaient en tremblant. Enfin elle entendit la sonnerie attendue et elle fut enfermée devant l'appareil qui transporte au loin la voix. Quelques minutes plus tard, elle reparut, et son visage était joyeux. Elle s'élança dans la rue et elle revint en courant vers le campement. Le feu était allumé et on préparait une maigre soupe :</p>
+          <p style="txt_Normal">– Que nous rapportes-tu, Miarka ?</p>
+          <p style="txt_Normal">– Une bonne nouvelle !</p>
+          <p style="txt_Normal">– Parle ! parle !</p>
+          <p style="txt_Normal">– Si l'eau qui court pouvait parler, elle dirait de belles histoires. Mais j'en sais une qui est plus merveilleuse encore : notre grand frère Jean est élu membre de l'Académie française. Personne ne songea plus à souper. La prophétesse au visage redoutable, à la chevelure grise déclarait :<lb/>– J'avais lu dans sa main qu'il siégerait parmi les Immortels mais je m'étais bien gardé de le lui annoncer pour ne pas attrister son adolescence.</p>
+          <p style="txt_Normal">Le grand chef poussait des cris de joie. Les femmes murmuraient</p>
+          <p style="txt_Normal">– Il était si beau Il était si fort !</p>
+          <p style="txt_Normal">Et celles qui allaitaient des bébés souriaient en pensant qu'un jour, peut-être, ils chanteraient comme Jean Richepin et recevraient ces honneurs qui sont réservés aux poètes, et aussi aux journalistes et aux savants, sans parler des auteurs dramatiques, des historiens, des avocats, des ingénieurs, des cardinaux et des gentilshommes. Une d'elles imagina cette naïve berceuse :</p>
+          <p style="txt_Normal">« Dors, mon enfant, et fais des rêves d'or. Tu n'as pour te défendre que le poignard de ton père, mais tu auras plus tard une épée à poignée de nacre. Tu n'as pour vêtement que des haillons ; mais tu auras un frac solennel ; les herbes, sur lesquelles tu sommeilles souvent, en broderont le col et les basques. » Mais un homme sanglotait. C'était le Grand Frisé. Le chef lui dit :</p>
+          <p style="txt_Normal">– La saison de tes larmes n'est point venue pourtant ; c'est quand le blé est en meule que tu te rappelles la funèbre soirée et que tu es déchiré par les remords.</p>
+          <p style="txt_Normal">Le Frisé soupira :</p>
+          <p style="txt_Normal">– Je pleure de joie parce que mon ami Jean sera présenté officiellement à M. Fallières et qu'il pourra l'encourager à prendre toujours en pitié les assassins. Quand j'ai tué l'infidèle Margot, il a deviné ma douleur. Il a compris que ce n'est ni par plaisir ni par vice que nous donnons la mort. Les crimes et les délits que les pauvres gens commettent méritent toujours quelque indulgence. Notre Richepin éleva la voix en faveur des gueux, et si nous excitons parfois la sympathie, si nous ne sommes plus jugés avec une sévérité cruelle, c'est peut-être parce qu'il a chanté. D'autres ont imité ses vers. Un barde au cache-nez rouge tira de son poème des complaintes qui furent vite populaires ; un homme maigre imagina que le Christ traînait dans Paris sa misère. De jeunes romanciers se sont attendris sur le sort de Bubu, qui est l'orgueil du quartier Montparnasse ; ils ont célébré les âmes délicates des femmes qui se promènent sur le trottoir du boulevard de Sébastopol. Mais c'est Jean qui les initia aux mystères de nos sentiments contradictoires.</p>
+          <p style="txt_Normal">Cependant un vieillard à la barbe vénérable était venu en clopinant :</p>
+          <p style="txt_Normal">En vérité, dit-il, – et sa voix était très faible, tu parles bien, et je ne pensais pas qu'un agriculteur s'intéressât si vivement aux questions littéraires. Mais ta très légitime admiration pour Jean ne doit pas nous faire oublier Victor. Tu sais que les bandits pittoresques furent toujours chers à Hugo. Il y a, parmi nous, les compagnons d'Hernani. N'aperçois-tu pas Saltabadil à la longue épée qui boit avec sa<lb/>sœur, et don César de Bazan au pourpoint de soie qui médite un sonnet ? Ne me reconnais-tu<lb/>pas ? Ne suis-je plus celui qui règne sur la cour des Miracles, le roi des Truands ? Parmi mes sujets voici l'écolier Jehan Frollo, le poète Gringoire et la Esmeralda qui est la sœur, de Miarka. Ce forçat mélancolique et vertueux qui' s'efforce en vain de racheter une faute légère ; par une existence héroïque, c'est Jean Valjean. Autour de lui ne distingues-tu pas le brutal Thénardier, le petit Gavroche, le beau Mont-parnasse qui respire une rose, et la maigreur voluptueuse d'Eponine ? <lb/>– Et nous ? s'écrièrent d'autres bohémiens. Ignorez-vous les noms que nous portons ? Vous avez devant vous Robert Vallée, Jacques Cardon, René de Montigny, Jehan Raguyer, Colin Laurens, Girard Gossoyn, Jehan Marceau. Mais la liste en est trop longue. Parmi nos amies, vous pouvez remarquer la grosse Margot et la belle Heaulmière. Et voici notre maître, qui est François Villon. </p>
+          <p style="txt_Normal">Des hommes aux yeux clairs disaient : </p>
+          <p style="txt_Normal">– Notre Jean n'a pas seulement chanté les gueux qui vont sur les routes poudreuses, mais ceux qui cheminent sur la mer. Il a aimé plus, que le sol les vagues qui caressent et qui tuent. Il est venu dans nos bateaux, il a fait avec nous la pêche, il a dormi parmi les odeurs du poisson et il nous a appris de belles complaintes ; Jamais nous ne pourrons oublier ses Matelotes il les lançait d'une voix si joyeuse et si chaude ! Nous sommes exilés sur la terre parce qu'un soir, dans un cabaret, nous avons bu et que nous avons saisi nos couteaux. Mais quand nous nous sentons trop tristes, nous répétons les couplets qu'il nous enseigna, et jusqu'à nos narines vient la bonne senteur de sel et de goudron.<lb/>Et Miarka leur répondait :</p>
+          <p style="txt_Normal">– Il adora tout ce qui vit dans les flots : les coquillages aux nuances délicates, les crustacés monstrueux, les algues qui semblent les chevelures des sirènes et la divinité de l'amour.<lb/>Aphrodite ! Aphrodite ! il te vit sortir des abîmes de turquoise et il se prosterna devant ta puissance. Tu reçus l'offrande audacieuse de ses caresses. </p>
+          <p style="txt_Normal">Graves, les femmes songeaient à ce poète de l'amour :</p>
+          <p style="txt_Normal">– Il n'était pas tremblant et subtil comme Gringoire auprès de la Esmeralda. Il était capable, comme le capitaine Phébus, d'emporter sur son cheval la femme désirée. Il était hardi et joyeux. Il se réjouissait de sa jeunesse et de sa santé.</p>
+          <p style="txt_Normal"><lb/>– Et il était bon pour les faibles, murmuraient les braves gens qui n'ont pas connu le succès. Il a raconté pieusement les souffrances de l'acteur que la maladie frappe au moment précis où il doit triompher. Il s'est penché sur les efforts obscurs, sur les talents ignorés. Il sut adoucir des amertumes.<lb/><lb/>Il a aimé nos visages farouches, déclaraient les révoltés. Il a glorifié les martyrs chrétiens et Nana Sahib. Il a hautement préféré à la race d'Abel la race de Caïn. </p>
+          <p style="txt_Normal">– Il a chéri les petits princes des innocentes féeries et la Belle au Bois dormant, murmuraient les enfants. Son fils Jacques a chanté Cadet-Roussel et la Marjolaine.</p>
+          <p style="txt_Normal"><lb/>– Il est sensible comme son ami Maurice Bouchor, à qui nous devons de si jolis mystères et truculent comme son ami Raoul Ponchon, déclara un critique littéraire. En entrant à l'Académie française, M. Maurice Donnay a rendu hommage à Alphonse Allais. L'auteur de Monsieur Scapin ne manquera pas de s'incliner devant Raoul Ponchon. </p>
+          <p style="txt_Normal">Et brusquement, les femmes dansèrent. Accompagnées par une musique violente et rythmée, qu'avait sans doute écrite M. Tiarko Richepin, elles balançaient leurs voiles, tournaient, tourbillonnaient. Les violons frémissaient et les notes des flûtes semblaient des cris d'oiseaux. Ainsi fut célébrée, au campement de Miarka, dans la nuit du 5 mars 1908, l'élection de Jean Richepin à l'Académie française.<lb/>NOZIÈRE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

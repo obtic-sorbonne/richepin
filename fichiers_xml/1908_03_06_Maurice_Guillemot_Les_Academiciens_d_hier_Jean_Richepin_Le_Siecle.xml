@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1908</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1908-03-06</term>
+        <term type="title">Les Académiciens d’hier – Jean Richepin</term>
+        <term type="author">Maurice Guillemot</term>
+        <term type="publisher">Le Siècle</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Guillemot, « Les Académiciens d’hier – Jean Richepin », <hi style="typo_Italique" rend="italic">Le Siècle</hi>, 6 mars 1908, p. 1.</head>
+          <p style="txt_Normal">Il sera bien difficile de dire du al de l’Académie, qui maintenant cherche à s’infuser un sang nouveau ; après le chatnoiriste Maurice Donnay, le touranien Jean Richepin ; le tailleur des habits verts est obligé à des mesures inhabituelles ; il vêt des hommes jeunes, aux muscles solides, aux biceps saillants, et les étapes de la vie de l’élu d’hier (il fut pion, matelot, portefaix, débardeur) ne semblaient pas devoir le conduire sous la coupole, au bout du pont des Arts, s’il n’y avait eu de longue date dans ses yeux la flamme, sous son crâne la fièvre de la véritable poésie, à cause de certaine pièce de la <hi style="typo_Italique" rend="italic">Chanson des Gueux :</hi></p>
+          <quote rend="quotation" style="txt_Citation">… jusqu’à la pâmoison ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et cela me valut trente jours de prison</quote>
+          <p style="txt_Normal">à cause aussi d’un très beau livre, les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, on avait craint que sa candidature demeurât impossible ; le Verbe a triomphé de tous les obstacles, et au costume de Nana-Sahib en succède un autre, moins décoratif, moins rutilant, moins oriental, mais plus solennel ; comment le tricorne à plumes noires tiendra-t-il sur la crinière du lion romantique ?</p>
+          <p style="txt_Normal">L’œuvre est très nombreuse qu’il a continuée parmi toutes les aventures diverses de son existence fantaisiste, et entre <hi style="typo_Italique" rend="italic">Madame André</hi>, ce roman remarquable et intense, et <hi style="typo_Italique" rend="italic">La Belle au bois dormant</hi>, que Sarah jouait encore la semaine dernière, il y a des volumes et des volumes, poésies, nouvelles, chroniques, contes, drames, livrets, dont il est inutile de citer les titres qui sont dans la mémoire des hommes.</p>
+          <p style="txt_Normal">Pourquoi l’Académie n’aurait-elle pas été séduite par ce séducteur qui, en notre temps de réalisme et de psychologies noires, s’amuse encore à jongler avec des rimes ensoleillées, croit aux contes de fées et les raconte, chante les chansons de Miarka, et trouve moyen, même dans la besogne aride et absorbante de la critique dramatique, de faire flamboyer des mots, rugir des enthousiasmes, grimper sa prose presque quotidienne jusqu’aux étoiles, selon la formule banvillesque.</p>
+          <p style="txt_Normal">Qu’il continue Privat d’Anglemont en visitant Paris pour ses <hi style="typo_Italique" rend="italic">Chroniques du Pavé</hi>, du reportage délicieusement pittoresque promu aux dessins de Raffaëlli, qu’il soit réfractaire après Vallès, qu’il tenaille le public avec la <hi style="typo_Italique" rend="italic">Glu</hi>, dont la chanson du cœur, dite par Thérésa, était un joyau d’émotion et d’angoisse, qu’il soit passionnément amoureux dans les <hi style="typo_Italique" rend="italic">Caresses</hi>,</p>
+          <quote rend="quotation" style="txt_Citation">Tout fleuri de rubans, tout rubanné de fleurs,</quote>
+          <p style="txt_Normal">qu’il soit l’aède indulgent et renseigné des bohèmes et des truands, qu’il aborde la tragédie moderne avec <hi style="typo_Italique" rend="italic">Le Flibustier</hi>, antique avec <hi style="typo_Italique" rend="italic">Les Martyrs</hi>, qu’il redise la biographie de <hi style="typo_Italique" rend="italic">Sapho</hi> et de <hi style="typo_Italique" rend="italic">Sophie Monnier</hi>, il est toujours le parfait et puissant écrivain, qui apporte dans notre grise atmosphère la rutilance hugolienne. C’est pourquoi à tous il fut et il est sympathique, ce beau gars étrange qui, normalien, franc-tireur, licencié ès-lettres, n’a rien oublié de sa bonne culture universitaire et va d’une ballade à Ponchon à une ode latine à la façon d’Horace.</p>
+          <p style="txt_Normal">Au jour de sa réception, le discours sera aisé à faire pour celui chargé de l’accueillir ; la matière est énorme, les documents multiples, on devra même laisser de côté quelques citations :</p>
+          <quote rend="quotation" style="txt_Citation">Et les Batignollais verrons pousser des vignes…</quote>
+          <p style="txt_Normal">A propos de lui, on pourra évoquer de grandes figures disparues ; n’a-t-il pas en certaines piécettes de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> égalé les petits poèmes en prose de Baudelaire ; n’a-t-il pas, en telles tirades de ses drames, approché le Dieu d’<hi style="typo_Italique" rend="italic">Hernani</hi> et <hi style="typo_Italique" rend="italic">Ruy Blas</hi> ?</p>
+          <p style="txt_Normal">Mais pour faire l’éloge de son prédécesseur, Richepin sera obligé à contenir un peu sa fougue, pour résurrectionner le doux André Theuriet, qui cueillait dans les combes plutôt les mignonnes fleurs bleues que les rouges coquelicots ; le maire de Bourg-la-Reine, pays célèbre par ses satyres pourtant, était un tendre, un délicat, suivant les chemins des bois et non les grandes routes de la Thiérache ; néanmoins c’était un confrère en poésie, et, dans la boutique du passage Choiseul, il est de lui de légers recueils tout à fait charmants. </p>
+          <p style="txt_Normal">Et du mort évoqué, du vivant acclamé, il résultera une belle séance pour laquelle il sera prudent de donner des places numérotées, comme nous l’avons demandé récemment ici même, car si tous les admirateurs de Jean Richepin veulent venir le fêter, si tous ses amis d’hier et d’aujourd’hui se donnent rendez-vous, la salle apparaîtra bien petite ; il y a vingt ans, dans une rue avoisinant l’avenue de Villiers, un garçonnet à longues boucles traînait un chariot d’enfant plein jusqu’au bord de volumes à couverture jaune, c’était Tiarko, actuellement compositeur de talent, qui portait chez un confrère de son papa les œuvres alors parues ; l’encre des dédicaces a jauni, mais les livres sont là sur le rayon préféré de la bibliothèque, souvent lus et relus, ces livres où maintenant au-dessous du nom de l’auteur on peut écrire : de l’Académie française.</p>
+          <p style="txt_Normal">Maurice Guillemot</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

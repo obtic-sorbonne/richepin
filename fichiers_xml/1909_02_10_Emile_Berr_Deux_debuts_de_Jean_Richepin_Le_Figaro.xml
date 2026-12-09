@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1909</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1909-02-10</term>
+        <term type="title">Deux débuts de Jean Richepin</term>
+        <term type="author">Emile Berr</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Emile Berr, « Deux débuts de Jean
+                            Richepin », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 10
+                            février 1909, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du
+                            site RetroNews.</p>
+          <p style="txt_Normal">C'est demain qu'à l'Académie française la commission
+                            de lecture entendra les deux discours que Tout-Paris se réjouit de venir
+                            applaudir, le 18 février, sous la Coupole. Il y a donc l’Académie des
+                            « générales », aussi ; mais c'est dans l'intimité qu'elles se donnent.
+                            L'Académie ne répète pas devant le monde. Envions donc les privilégiés à
+                            qui ce noble régal sera servi... On ne doute pas que sur l'œuvre
+                            délicate et sur l'âme exquise de Theuriet M. Jean Richepin ne trouve,
+                            sans effort, beaucoup de choses délicieuses à dire ; et ce pendant, il
+                            semble que pour M. Maurice Barrès la tâche soit plus aisée encore, et
+                            combien plus divertissante ! M. Barrès saura tirer parti de ces
+                            avantages. Mais voudra-t-il tout dire ? A-t-il feuilleté son Richepin
+                            tout entier ? Et, dans son discours, pensera-t-il à signaler, par
+                            exemple, à l'Académie, tels titres du récipiendaire qui semblent
+                            singulièrement propres à rassurer ses adversaires d'hier, et à leur
+                            démontrer quel personnage déjà très, académisable — à certains égards —
+                            fut, dès le début de sa carrière, le passionné poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et des <hi style="typo_Italique" rend="italic">Caresses</hi> ? Il est amusant
+                            de rappeler cela ; d'avertir les lexicographes qui l'ignorent, que
+                            trente-deux ans avant d'être admis à l'honneur de collaborer au
+                            dictionnaire de l'Académie, Jean Richepin avait enrichi d'un substantif
+                            charmant le dictionnaire de Littré. Cela se passait en 1877. L'éditeur
+                            de Jean Richepin, Maurice Dreyfous, lui demande un jour : </p>
+          <p style="txt_Normal">— Voulez-vous écrire à la Revue des Deux Mondes ? </p>
+          <p style="txt_Normal">— Je n'y vois pas d'inconvénient. </p>
+          <p style="txt_Normal">— Eh ! bien, donnez-moi une nouvelle. Il y a des
+                            chances pour qu'elle passe, et tout de suite. </p>
+          <p style="txt_Normal">Richepin venait d'achever précisément une histoire de
+                            quelques pages, <hi style="typo_Italique" rend="italic">Sœur Doctrouvé</hi>.
+                            Le manuscrit est envoyé à Buloz qui l'accepte... On avertit en même
+                            temps le jeune écrivain qu'il ne doit attendre aucun gain de ce début,
+                            l'usage étant, à la <hi style="typo_Italique" rend="italic">Revue</hi>,
+                            d'insérer pour, rien le premier article. Il était pauvre et fier, le
+                            débutant. Il se rebiffe. </p>
+          <p style="txt_Normal">— Donnant donnant, dit-il. Pas d'argent, pas de
+                            nouvelle. Je reprends mon manuscrit. Cette ruade amusa Buloz, qui
+                            consentit à payer. L'article passa. Littré le lut. Et il y rencontra un
+                            mot qu'aucun lexicographe, avant lui, n'avait adopté, mais qu'il trouva
+                            joli, et digne d'être déclaré « français ». C'était le
+                            mot : chantonnement. Et voici ce qu'on lit dans le Supplément du
+                            Dictionnaire : </p>
+          <p style="txt_Normal">« Chantonnement, s. m. Action de chantonner... qui
+                            engourdissaient ses derniers souvenirs comme un chantonnement de vieille
+                            nourrice. — J. Richepin, <hi style="typo_Italique" rend="italic">Revue
+                            des Deux Mondes</hi>, 15 mars 1877. » </p>
+          <p style="txt_Normal">La plus académique des Revues avait porté bonheur à
+                            Richepin... </p>
+          <p style="txt_Normal">Mais, Richepin n'a pas que ce titre à la sympathie des
+                            universitaires de l’Académie... Ancien normalien, et brillamment reçu à
+                            la licence, il fut professeur, avant d'être poète, auteur dramatique et
+                            romancier. Et ce furent encore d'extraordinaires débuts ! Engagé comme
+                            franc-tireur dans l'armée de Bourbaki, Richepin avait décidé de ne plus
+                            rentrer à l'Ecole de la rue d'Ulm (il avait encore une année à y passer,
+                            la guerre finie). Il démissionne donc ; et, en attendant que la
+                            littérature lui fournît de quoi vivre, il cherche des leçons. On lui
+                            indique un célèbre « four à bachot », rue des Postes, où venait de
+                            s'ouvrir une section préparatoire à Saint-Cyr : l'institution
+                            Roger-Momenheim. Il court.</p>
+          <p style="txt_Normal">Jean Richepin avait alors vingt-deux ans. Le chef de
+                            l'institution lui avoue que la besogne sera dure. </p>
+          <p style="txt_Normal">— Mes saint-cyriens, dit-il, ne sont guère attentifs
+                            qu'aux cours de sciences, et la littérature leur semble une futilité si
+                            méprisable que pas un professeur de lettres n'a pu encore se faire
+                            écouter d'eux. C'est le « chahut » sans trêve... Votre prédécesseur a
+                            quitté la maison à cause de cela. </p>
+          <p style="txt_Normal">— C'est parfait, monsieur le directeur. Je me charge
+                            des saint-cyriens. </p>
+          <p style="txt_Normal">Le lendemain, classe d'ouverture. Le jeune maître
+                            s'installe derrière son pupitre. Il est accueilli par des grognements et
+                            des rires. Mais tout de suite une voix sonore s'élève dans le bruit. Les
+                            saint-cyriens se sont tus, et, un peu surpris, écoutent : </p>
+          <p style="txt_Normal">— Messieurs, déclare le maître, je vous prie de croire
+                            que ce n'est pas pour mon plaisir que je suis ici. Je suis ici pour
+                            gagner ma vie. Avez-vous la prétention de m'en empêcher ? </p>
+          <p style="txt_Normal">» Alors, je vous prie de venir me le dire en face, sur
+                            la place du Panthéon ou je vous attendrai tout à l'heure. Mais il est
+                            bien entendu que, comme nous sommes des gens à peu près du même âge,
+                            c'est à coups de poing qu'on s'expliquera. » </p>
+          <p style="txt_Normal">En même temps qu'il achevait sa phrase, le professeur
+                            abattait sa main large ouverte sur les papiers qui étaient devant lui,
+                            et avec une vigueur telle que le pupitre s'effondrait. C'en était fini
+                            du chahut. Pendant toute l'année, les saint-cyriens furent une classe de
+                            petits moutons. </p>
+          <p style="txt_Normal">L'Académie française aime la discipline. Il était
+                            peut-être utile qu'au moment où le poète Jean Richepin vient à elle,
+                            escorté de terribles légendes, cette anecdote rassurante lui fût contée. </p>
+          <p style="txt_Normal">Emile Berr.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

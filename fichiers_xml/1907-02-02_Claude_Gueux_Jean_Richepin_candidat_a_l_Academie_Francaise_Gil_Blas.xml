@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1907_4</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">02/02/1907</term>
+          <term type="title">Jean Richepin candidat à l’Académie Française</term>
+          <term type="author">Claude Gueux</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Claude Gueux, « Jean Richepin candidat à l’Académie Française », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 2 février 1907, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Il y a un vers là-dessus, un vers académique :</p>
+          <quote rend="quotation" style="txt_Citation">Rien ne manque à sa gloire, il manquait à la nôtre.</quote>
+          <p style="txt_Normal">Espérons que les Quarante se le fredonneront en majorité le jour du vote, et ce sera justice, car Richepin est un grand poète.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Il a la gloire ; il a aussi une légende ! Comment n'aurait-il pas conquis et le vert laurier, et ce demi tutoiement familier et doux, jovial et ému des liseurs de vers vis-à-vis des poètes aimés, pour avoir été tendre, fort et aussi singulier, pour avoir fait voltiger toutes les capes, sifflé dans tous les fifres, embouché tous les clairons d'épopée.</p>
+          <p style="txt_Normal">Quand j'étais gamin, sur les bancs de la boîte Massin, les bancs couleur d'ébène à force d'avoir été frottés des culottes des candidats à l’Ecole Normale, Richepin apparaissait comme un des Dieux Lares de la maison.</p>
+          <p style="txt_Normal">Il avait été un vigoureux Charlemagne, fort en thème et aussi en version, plus fort en discours, fantaisiste surtout. Il avait empoigné les crins de la Déesse comme dit Baudelaire, mais pour y mettre des fleurs rouges, des pampilles, tout, excepté un hennin ou le pâle croissant de la chaste Artémis. Il avait tout lu ; il était le Benjamin de l'école, puisqu'il l'avait quittée ; la vieille dame le regardait filer dans les hasards et les succès, d'un œil attendri, comme une poule joyeuse des ébats d'un jeune cygne fou, tout de même inquiète. Aux raisonneurs qui citaient les vers audacieux.</p>
+          <quote rend="quotation" style="txt_Citation">C'était un vieux roublard, un antique marlou</quote>
+          <p style="txt_Normal">L’Ecole répondait, en récitant à mi-voix la Tristesse des Bêtes ou le Bouc aux enfants, « du Théocrite, mon cher ! du Théocrite moderne ! » et l'Ecole avait raison pour une fois… On ne peut pas toujours penser à Taine.</p>
+          <p style="txt_Normal">Ce sentiment de vive admiration pour cet humaniste ardent, agile, fin, on le rencontre encore très vivant parmi, l'université. On trouve la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> dans les bibliothèques des sages qui font de la paléographie grecque et donnent à la phonétique le meilleur de leur cœur ; ils gardent un coin de sentiment pour la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, et tous les Latinistes admirent <hi style="typo_Italique" rend="italic">Latineries</hi>, où Richepin a fait vivre de la vraie Rome césarienne.</p>
+          <p style="txt_Normal">Aussi, n'attribuons qu'à la jalousie l'acte du parquet qui poursuivit la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Appelles prétendait que les droits du savetier en matière d'esthétique ne devaient pas s'élever au-dessus de la savate.</p>
+          <p style="txt_Normal">L'avis du parquet, selon cette méthode critique, ne doit pas s'élever tout à fait si haut, Tout de même, si les variations de Richepin avaient eu pour thème les vers du doux Horace ! Une toute petite paraphrase du maître aimé, du patron des magistrats traducteurs et Richepin eût épargné cette puérilité à la magistrature de son pays de se fâcher pour quelques airs du pays de Bohême un peu vivement sonnés.</p>
+          <p style="txt_Normal">Ces pages légères sont toujours supprimées des éditions de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Elles coûtent encore à Richepin le ruban rouge et ses droits civiques.</p>
+          <p style="txt_Normal">C'est un peu cher.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Et la légende ?</p>
+          <p style="txt_Normal">On ne prête qu'aux riches, on a traité Richepin en Crésus. Est-il certain que, professeur libre, il faisait inscrire au tableau noir le vers initial du récit virgilien d'Enée à Didon, puis causait d'autres choses avec les chers élèves ?</p>
+          <p style="txt_Normal">Quand passait par là le marchand de soupe, désireux de constater la valeur de l'enseignement distribué par ses maîtres et employés, Richepin, grave, parlait : « Reprenons donc ici nos exercices de prosodie latine ». Il le fit tant et si bien que le marchand de soupe finit par reconnaître le vers. On en a conté cent, on en conte mille, qui sont de l'ancien Richepin, du temps où il truculait. Ne trucule pas qui veut !</p>
+          <p style="txt_Normal">Ça n’empêchait pas les livres de s'accumuler. <hi style="typo_Italique" rend="italic">Les Morts bizarres</hi>, <hi style="typo_Italique" rend="italic">Quatre petits Romans</hi>, <hi style="typo_Italique" rend="italic">Madame André</hi>, un beau roman ; les <hi style="typo_Italique" rend="italic">Caresses</hi>, an rayons doux ; les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, en cris violents ; la <hi style="typo_Italique" rend="italic">Mer</hi>, vécu, écrit, en barque, parmi les pêcheurs. C'était un torrent d'air pur, d'air du large dans la poésie. Il y avait de la rhétorique aussi, mais de la rhétorique nourrie, à fond de vie profonde, à grand souffle, parfumée d'air marin, robuste de hardiesse philosophique. Richepin abondait aussi au théâtre, persévérait dans le roman. Le Cadet est un très beau livre, neuf, où passait l'intense amour de la terre, poignant et douloureux.</p>
+          <p style="txt_Normal">« Ah ! depuis lors, que de bucoliques ! Que d'effusions vis-à-vis de la bonne terre nourricière, belle et bonne, plastique et musicienne par ses coteaux et ses arbres où chantent le vent et les oiseaux !</p>
+          <p style="txt_Normal">Mais les esprits robustes ne sont pas bucoliques ! Le héros de Richepin aimait la terre à en manger, à tenter d'embrasser le sol en une ivresse sacrée, mais ivresse de propriétaire, désir cupide de posséder la terre allant jusqu'au crime. Retrouver dans le raté de lettres le paysan avide, brutal, affolé d'avarice, c’était mieux que de bucoliser, et le <hi style="typo_Italique" rend="italic">Cadet </hi>est un beau livre.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Le <hi style="typo_Italique" rend="italic">Martyre</hi>, le <hi style="typo_Italique" rend="italic">Flibustier</hi>, le <hi style="typo_Italique" rend="italic">Chemineau</hi> ont marqué les étapes d'une route d'auteur dramatique commencée avec ce jeune et pourpre Nana Sahib. C'est du théâtre violent et large, à grands plans, du théâtre de force. Presque toujours, sur les planches, Richepin a gagné la partie, à cause de ses dons de mouvement et de franche verve.</p>
+          <p style="txt_Normal">D'autres peuvent avoir plus de finesse subtile ; d'autres apportent aux méditations de la soirée, des thèses sociales et tentent de peupler l'entr'acte de réflexions salubres. Lui, non ; il reste pittoresque toujours et à la recherche d'un effet d'émotion. Il est ainsi et ne cherche pas à se changer. De là, la carrure franche de son œuvre.</p>
+          <p style="txt_Normal">* **</p>
+          <p style="txt_Normal">Il entr'ouvre son paletot, qui est à peu près comme celui de tout le monde, mastic, gris, neutre ; la doublure est de satin feu. Ainsi, dans ses livres, sous la contexture raisonnable, apparait sans cesse le feu des métaphores.</p>
+          <p style="txt_Normal">Son style est ardent, de forme véhémente. Donnera-t-il son Héliogabale, dont un fragment parut au Courrier français, une page très belle, poinçonnée d'un rare dessin de Willette.</p>
+          <p style="txt_Normal">Il est le poète qui peut dire ce grouillement extraordinaire de philosophies, de sagesses, de vices, de couleurs de la vieille Rome ; c'est un des sujets où se peindrait le mieux cet esprit nourri et violent. Il est très érudit et, chose rare, plus qu'on ne le croit, il sait très bien le moderne ! En 1878, il écrivait des articles de critique sérieuse, enjouée, intuitive ; il y défendait Villiers, y louait Mallarmé, et comprenait admirablement ces esprits si différents du sien. Il y a longtemps qu'il ne fait plus de critique, mais il n'en pense pas moins et se tient au courant, camarade sûr et bienveillant de ceux qui escaladent à leur tour ce qu'on appela, un temps, le Parnasse. Il a la préface rare, mais cordiale et souvent curieuse et bien inspirée.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Richepin mariait son fils, à l'église.</p>
+          <p style="txt_Normal">Un abbé lui faisait un discours : c'était une admirable occasion de lui dire : « Courbe-toi, fier Sicambre. » et la suite du couplet. On la lui faisait un peu longue. Canossa s'éternisait. Le Grand Tout, le hasard, vint à son aide, encore que calme sous la douche, les bras croisés, il gardât son grand air tranquille.</p>
+          <p style="txt_Normal">Le suisse lui apporta des télégrammes, et Richepin se mit, doucement, à décacheter son courrier.</p>
+          <p style="txt_Normal">Ainsi a-t-il toujours été très calme, parmi ses violences, et très maître de son énergie littéraire. Il florissait lorsque naissait le paroxysme ; il contribue à sa naissance, mais il laisse Rollinat s'embarquer dans le lugubre et le terrifiant. Sa note, à lui, est logique. Il est le père de tout une fâcheuse littérature, qui saupoudre d'argot des romances plates,</p>
+          <p style="txt_Normal"/>
+          <p style="txt_Normal">Les <hi style="typo_Italique" rend="italic">Sonnets bigornes</hi>, de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, ont flué en une innombrable et saumâtre postérité. La note d'art curieuse, à la Villon, est tombée au ton du café-concert. Ce n'est- point sa faute, mais une des marques de son influence. Il en est d'autres, et de meilleures ; et les poètes doivent lui être reconnaissants d'avoir défendu contre modes et engouements le drame en vers. Et, s'il l'a maintenu contre le mélo ambitieux, il l'a aussi défendu contre la tragédie, toujours prête à faire restaurer ses cothurnes. Sa jeunesse reste l'incarnation d'un moment charmant de la poésie, du temps ; du Coffret de Santal, de Cros, des Emaux Bressans, joliment populaires, de Gabriel Vicaire, des Chansons joyeuses, de Boucher, des premiers Ponchons, des Ponchons de Kermesses, d'un moment de réveil fantaisiste et réaliste qu'il a décrit mieux que personne, à l'ancien <hi style="typo_Italique" rend="italic">Gil Blas</hi> dans un article sur Bouchor, car c'est un articiler de premier ordre.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Est-il certain, néanmoins, qu'il devienne un académicien.</p>
+          <p style="txt_Normal">Qu'a-t-il contre lui ?</p>
+          <p style="txt_Normal">Le souvenir de l'injustice dont il fut l'objet, dont il est la victime, ce fait qu'il est un ancien condamné de la littérature, comme Flaubert, comme Baudelaire, comme Cladel, qui furent tout, dans les lettres, sauf académiciens.</p>
+          <p style="txt_Normal">Qu'a-t-il pour lui ?</p>
+          <p style="txt_Normal">Il a son œuvre, la nouveauté de son art et son respect de la tradition. Il est indépendant, vigoureux et fécond. Parce qu'il-est à la fois érudit et créateur, il répond très complètement au type théorique de l'Académicien.</p>
+          <p style="txt_Normal">Et pourtant ! La maison où il veut entrer étant quelque peu routinière et collet monté, il risque de ne rapporter de ses visites et de sa campagne électorale, que quelques-uns de ces souvenirs pittoresques, mais amers, tels ceux que collectionna Baudelaire, en pareille occurrence.</p>
+          <p style="txt_Normal">Claude Gueux.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
