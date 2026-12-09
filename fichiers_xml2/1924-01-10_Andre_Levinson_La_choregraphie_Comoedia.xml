@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1924_5</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">10/01/1924</term>
+        <term type="title">La chorégraphie</term>
+        <term type="author">André Levinson</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Comœdia</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">André Levinson, « La chorégraphie », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 10 janvier 1924, p. 2. </head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Ce n'est pas sans appréhensions que je voyais approcher le moment du ballet. Selon une tradition mystérieuse de la maison, le plateau se trouve rétréci et encombré sur tous les plans pendant l'acte même où l'on danse. Mais Mlle Chasles, qui a réglé le ballet, a su trouver, malgré tout, à placer discrètement son mot.</p>
+  <p style="txt_Normal">Il est vrai qu'elle n'a traité la bourrée d'Auvergne ni comme une reconstitution directe de cette vieille danse de terroir, rude et énergique, telle une jota d'Aragon, m encore, comme un véritable divertissement de théâtre. Ce qu'elle nous fit voir est une aimable transposition de salon établie sur des thèmes authentiques mais peu variés. En confiant la pesante sauterie, le trépignement rageur des gars à des danseuses travesties, elle traduit la grosse joie des hommes de la glèbe et de la forêt par une paysannerie un peu mièvre.</p>
+  <p style="txt_Normal">L'exécution des pas employés ne nécessitant aucune vertu professionnelle ni préparation particulière en aurait pu, croyons-nous, associer certains éléments des chœurs à cette bacchanale auvergnate. Le mouvement d'ensemble, tantôt couru sur trois temps inégalement accentués, tantôt « tapé » sur un temps à grand renfort de sabots, aurait ainsi gagné en ampleur et en couleur.</p>
+  <p style="txt_Normal">Cependant le solo de la bonne vieille dansé par un sujet (était-ce Mlle André ?) a obtenu un notable succès et a dû être bissé. Effectivement ce pas, quasi glissé en sabots comme sur des patins et accompagné du dodelinement de la tête, est d'un humour sentimental et malicieux à la manière des grand'mères de Béranger. Si Mlle Chasles a jusqu'à présent peu utilisé les quelques danseuses de carrière (ou la seule ?) dont dispose l'Opéra-Comique, elle sait obtenir d'un corps de ballet, numériquement assez faible et manquant de travail des résultats toujours agréables. Comment l'amateur-chorégraphe ne se réjouirait-il pas, de plus, à contempler cette danse campagnarde à laquelle la technique classique doit cet infatigable pas de bourrée, couru ou marché sur les pointes ou à plat, voyageur diligent, inappréciable agent de liaison entre les grands temps sautés et battus et dont l'humble rythme ternaire se retrouve à la base de tout mouvement chorégraphique ?</p>
+  <p style="txt_Normal">André Levinson.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

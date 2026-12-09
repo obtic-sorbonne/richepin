@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1924_18</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">03/09/1924</term>
+        <term type="title">L’envers des grands hommes</term>
+        <term type="author">Sirius</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Paris-Soir</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Sirius, « L’envers des grands hommes », <hi style="typo_Italique" rend="italic">Paris-Soir, </hi>3 septembre 1924, p. 2.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">L'intéressante revue littéraire <hi style="typo_Italique" rend="italic">Demain</hi>, que notre excellent confrère Raymond Escholier publie chez Ferenczi, nous offre les souvenirs de M. Jean Richepin. Cet académicien, qui fut un des rois de la bohême de son époque, et se répandit en blasphèmes sonores, nous parle abondamment du grand réfractaire qu'était Jules Vallès.</p>
+  <p style="txt_Normal">Il n'est pas très tendre, l'académicien, pour l'auteur du <hi style="typo_Italique" rend="italic">Bachelier</hi>. Certes, il admire sans réserves l’écrivain dont Philarète Chasles proclamait qu'il était un des « maîtres de la langue française ». Mais, comme homme, le pauvre Jacques Vingtras lui semble moins digne de sympathie.</p>
+  <p style="txt_Normal">Vallès, paraît-il, aurait consacré à André Gill, le dessinateur-poète devenu fou, un article assez rosse. Et Gill était l'ami, le compagnon d'armes de Vallès. Là-dessus, Jean Richepin s'indigne et déclare que l'écrivain s'est révélé sous un vilain aspect.</p>
+  <p style="txt_Normal">Il faudrait, d'abord, avoir l'article sous les yeux, connaître les raisons qui l'ont dicté.</p>
+  <p style="txt_Normal">J'imagine que Séverine aura son mot à dire à ce propos.</p>
+  <p style="txt_Normal">Mais le hasard fait justement que j'ouvre un volume de Léon Bloy. J’y trouve un chapitre féroce consacré à Jean Richepin que le pamphlétaire baptise élégamment : l'Homme aux tripes. Le futur académicien prend quelque chose pour son rhume. Il est traité de saltimbanque, de cabotin, de farceur. Et Léon Bloy raconte comment le poète des Gueux étant allé communier, à la suite d'un pari, il l'attendit à la sortie de l'église pour lui casser les reins, au cas où le mécréant aurait raillé et blasphémé.</p>
+  <p style="txt_Normal">Ainsi, Richepin qui juge sévèrement Vallès, est sévèrement jugé par Léon Bloy.</p>
+  <p style="txt_Normal">Pour changer mes idées, je prends un bouquin de Laurent Tailhade. Ah ! mes amis, qu'est-ce que l’auteur du Désespéré s'entend raconter. C'est à donner le vertige.</p>
+  <p style="txt_Normal">Et nous avons Léon Bloy qui eng... Richepin, lequel eng… Vallès, terriblement assaisonné à son tour, par Tailhade.</p>
+  <p style="txt_Normal">Il serait facile de poursuivre l'expérience. Et ceci, en somme, ne prouverait pas grand'chose, sinon qu'il ne faut pas regarder nos grands hommes de trop près.</p>
+  <p style="txt_Normal">Nos grands hommes font aussi de pauvres hommes, comme les autres. Ils ont leurs travers, leurs grands et petits défauts, leur égoïsme, leur vanité. Ils sont, quelquefois, très laids et très sales, au physique et au moral.</p>
+  <p style="txt_Normal">Mais de quoi va-t-on s'occuper ?</p>
+  <p style="txt_Normal">Les ramasseurs de ragots, les collectionneurs de cancans, les chercheurs de tares, n'ont-ils donc pas d'occupations plus sérieuses que celle qui consuls à écorcher les gloires les plus authentiques. Verrons-nous toujours Zoïle à côté d'Homère, et Fréron à côté de Voltaire ?</p>
+  <p style="txt_Normal">Qu'on nous laisse nos grands hommes, nos écrivains, nos poètes, nos artistes, tels qu'ils nous apparaissent à travers leurs œuvres. Aucun d'entre eux n'est capable de résister à un examen approfondi. Et quand on aura établi que le père Hugo, lui-même, avait, dans sa verte vieillesse, de bien singulières manies, en quoi cela diminuera-t-il la beauté de la <hi style="typo_Italique" rend="italic">Légende des Siècles</hi> ou la savoureuse vigueur des <hi style="typo_Italique" rend="italic">Châtiments</hi> ?</p>
+  <p style="txt_Normal">Si l’on persiste dans ces exercices périlleux, personne ne demeurer à intact. Si l'on continue à éplucher littérateurs, hommes politiques, militaires, poètes et artistes, tous ne tarderont point à être promus à la dignité de ganaches.</p>
+  <p style="txt_Normal">Non, mais voyez-vous qu'on s'amuse à orchestrer les ronflements harmonieux du vainqueur de la Marne !</p>
+  <p style="txt_Normal">Que nos grands hommes dorment en paix.</p>
+  <p style="txt_Normal">Ne touchons pas aux choses sacrées.</p>
+  <p style="txt_Normal">Tirons le voile et laissons pisser la médisance.</p>
+  <p style="txt_Normal">SIRIUS.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

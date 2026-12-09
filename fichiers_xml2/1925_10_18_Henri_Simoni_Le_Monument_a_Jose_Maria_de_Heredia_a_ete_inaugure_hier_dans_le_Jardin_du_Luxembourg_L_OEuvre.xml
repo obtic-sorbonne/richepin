@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1925</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1925-10-18</term>
+        <term type="title">Le Monument à José-Maria de Heredia a été inauguré hier dans le Jardin du Luxembourg</term>
+        <term type="author">Henri Simoni</term>
+        <term type="publisher">L’Œuvre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henri Simoni, « Le Monument à José-Maria de Heredia a été inauguré hier dans le Jardin du Luxembourg », <hi style="typo_Italique" rend="italic">L’Œuvre</hi>, 18 octobre 1925, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La leçon de poésie dans un parc !...</p>
+          <p style="txt_Normal">Elle nous a été donnée hier, à l'occasion de l'inauguration du monument de José de Heredia, dans le jardin du Luxembourg tendu de moires vertes et casqué d'or, comme un personnage des Trophées.,</p>
+          <p style="txt_Normal">Sur une estrade drapée de bleu et dressée parmi les grands arbres, face au portique de marbre rose où s'encadre le buste de bronze du poète, Jean Richepin, président du comité, M. Joseph Bédier et M. de Molbac, tous trois en costume lauré d'académiciens, représentaient l'Académie Française. Autour d'eux, autour de Mme de Heredia et de sa famille, se pressait une foule de diplomates, d'hommes de lettres, de poètes et d'artistes : S. E. M. Gabriel de la Campa, ministre de Cuba à Paris ; le général Lasson, représentant le président de la République ; M. et Mme René Doumic ; Mme la duchesse de Rohan ; MM. Henri de Régnier, Sébastien-Charles Leconte, Georges Lecomte, Paul Valéry, Deschamps, Robert de Flers, Haraucourt, G. de Porto-Riche, les représentants des ambassades espagnole et sud-américaines, et la masse des amis inconnus qu'animait une ferveur égale.</p>
+          <p style="txt_Normal">Et la leçon commença. Ce fut d'abord Jean Richepin, qui, scandant de la main le rythme de ses phrases sonores, célébra en poète la gloire du poète. Il fut tendre, spirituel, ému et lyrique. A propos de Heredia, qui « est dans le bataillon sacré des auteurs classiques », il loua la poésie et les poètes, « si nécessaires dans la République » et, vibrant, disant et non lisant son discours, il clama et déclama un hymne à la Beauté et à celui-là qui en fit sa religion, à l'auteur des Trophées, cette Légende des Siècles, à la manière d'un Benvenuto Cellini qui sculptait « le combat des titans au pommeau d'une dague ».</p>
+          <p style="txt_Normal">Et Jean Richepin, qui parlait à des poètes, leur annonça triomphalement que la souscription en France et dans les pays de l'Amérique latine fut si généreuse qu'elle a couvert les frais de deux monuments celui-ci et sa réplique à Cuba — et qu'elle permet en outre d'instituer deux prix qui leur seront exclusivement réserves. Au nom de la poésie, en une péroraison d'une magnifique envolée, Jean Richepin salua « ce conquistador de la beauté par le verbe, José-Maria de Heredia » !</p>
+          <p style="txt_Normal">Puis M. Georges Lecomte, au nom de la Société des gens de lettres, et M. Sébastien-Charles Leconte, au nom des Poètes français, louèrent en langage harmonieux, le « Bois sacré », Heredia et son œuvre.</p>
+          <p style="txt_Normal">S. E. le ministre de Cuba, au fin profil de diplomate, sous la neige d'une chevelure ondulée, tint à apporter officiellement, au nom de la terre lointaine qui est fière d'avoir donné le jour à José-Maria de Heredia, l'e témoignage de son admiration pour le poète qui s'est donné à la France.</p>
+          <p style="txt_Normal">Le ministre de l'instruction publique &lt;t des beaux-arts, étant empêché d'assister à cette noble cérémonie, avait prié M. Coville, son représentant, de lire le discours qu'il avait écrit. Et ce fut encore un délicat hommage à la poésie et à l'art.</p>
+          <p style="txt_Normal">Puis, de sa voix émouvante. Mme Segond-Weber lut quatre sonnets du poète cubain Armand Godoy, à la gloire du poète magnifique.</p>
+          <p style="txt_Normal">— HENRI SIMONI.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

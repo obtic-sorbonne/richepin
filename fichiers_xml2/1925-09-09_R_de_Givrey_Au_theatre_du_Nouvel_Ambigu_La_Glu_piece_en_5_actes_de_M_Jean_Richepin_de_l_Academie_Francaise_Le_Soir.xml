@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1925_11</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">09/09/1925</term>
+        <term type="title">Au théâtre du Nouvel-Ambigu. – La Glu, pièce en 5 actes, de M. Jean Richepin, de l’Académie Française</term>
+        <term type="author">R. de Givrey</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Soir</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">R. de Givrey, « Au théâtre du Nouvel-Ambigu. – <hi style="typo_Italique" rend="italic">La Glu, </hi>pièce en 5 actes, de M. Jean Richepin, de l’Académie Française », <hi style="typo_Italique" rend="italic">Le Soir</hi>, 9 septembre 1925, p. 3.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">M. Paston nous a donné hier, à l’Ambigu, <hi style="typo_Italique" rend="italic">La Glu</hi>, pièce que Jean Richepin tira de son roman et qui fut jouée il y a dix-sept ans sur cette même scène, où on vient de la reprendre. C’est l’avantage des bonnes pièces de rendre ces exhumations possibles. Il faut qu’une œuvre ait une valeur incontestable, que le style soit resté jeune pour pouvoir paraître devant le public sans porter une date au coin de ses phrases ou de ses situations. La Glu après dix-sept ans de sommeil dans les cartons a paru aussi vivante qu’au premier jour et c’est le plus grand éloge qu’on en puisse faire.</p>
+  <p style="txt_Normal">***</p>
+  <p style="txt_Normal">Qui ne connaît le roman de M. Jean Richepin. Les éditions populaires l’ont diffusé. Il a été dans toutes les mains, il est resté dans toutes les têtes. La Glu, c’est le modèle de la femme fatale, cruelle, sans cœur, sadique, méchante pour le plaisir d’être méchante, faisant le mal, pour la joie de faire le mal. Effrayé par sa mentalité, le docteur Cézambre l’a quittée après l’avoir épousée. Après une vie aventureuse, la Glu, qui gagna son surnom dans le monde de la noce, vient se reposer au Croisic. </p>
+  <p style="txt_Normal">Là, elle commencera, comme partout ailleurs, son œuvre de destruction. Elle attire chez elle, Marie-Pierre, le petit pêcheur de homards. Elle le gardera, malgré ses amis, malgré les pleurs de sa maman, malgré la douleur de sa fiancée, non par amour, mais pour affirmer son pouvoir dominateur, parce qu’elle est heureuse de voir souffrir. Et couronnant l’œuvre fatale qu’elle poursuit, Marie-Pierre, subjugué, lèvera la main sur sa mère... Toujours par distraction, La Glu séduira le comte de Kernan, son neveu, voire quelques paysans. Et un jour Marie-Pierre rencontrera le comte chez sa maîtresse. Fou de rage, en proie à une crise violente, l’explication menace de finir tragiquement, lorsque l’arrivée du docteur, reconnaissant sa femme dans La Glu, coupe court à cette scène.</p>
+  <p style="txt_Normal">IL ordonne à sa femme de partir, mais celle-ci, vient le braver jusque dans la maison où Marie-Pierre, blessé, repose. La mère de celui-ci, Marie-des-Anges, plutôt que de voir son « petit » retomber dans ses erreurs précédentes, dans ses souffrances, s’empare d’une hache et fracasse la tête de la femme fatale... et ô romantisme, aux gens assemblés, le docteur Cézambre explique comment il a dû supprimer sa femme, sa trop dangereuse femme. </p>
+  <p style="txt_Normal">Mlle Séphora Mossé a donné tout son charme et toute sa puissance dramatique au personnage de La Glu, qu’elle fatalise et auquel elle a donné plastiquement une physionomie inoubliable. Son talent fantasque, sa voix, son jeu, l’ont bien servie dans l’interprétation île ce rôle difficile et surtout antipathique.</p>
+  <p style="txt_Normal">Mlle Séphora Mossé, en jouant la pièce, songe tout le temps au roman et le vit pendant ces cinq actes assez habilement pour conserver au type qu’elle représente le geste brusque, la parole acide, le regard méchant et quelquefois — quand il le faut — faussement attendri. Remercions bien haut Mlle Séphora Mossé, nous lui devons une réelle émotion artistique. </p>
+  <p style="txt_Normal">A ses côtés Mlle Jeanine Zorelli est fort belle dans son rôle de mère. Par un miracle de talent et d’art, elle sait trouver des larmes et nous en fait verser. Elle a trouvé les accents justes qui partent du fond du cœur et qui montrent — avec quelle force 2 — l’âme d’une maman en détresse.</p>
+  <p style="txt_Normal">M. Hubert Preslier a composé supérieurement son personnage de Marie-Pierre, tour à tour câlin, farouche, passionné ou abattu. Il nous a montré une douleur poignante dans certains tableaux et a joué en excellent comédien.</p>
+  <p style="txt_Normal">Mlle Jacqueline Fernay prêtait sa douceur angélique au rôle de Naïk, Mlle Coquelet est une sémillante femme de chambre. Pourtant il y eut au cours de ses répliques quelques accrochages dangereux, qui doivent disparaître après quelques représentations.</p>
+  <p style="txt_Normal">M. Blondeau a campé une silhouette très digne du docteur Cézambre. M. Walter est cocasse dans le rôle de Gillioury, le vieux pêcheur. Signalons encore MM. Chanot, Gridoux et Béchet.</p>
+  <p style="txt_Normal">R. de Givrey.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

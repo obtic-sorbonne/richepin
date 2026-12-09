@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1924</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1924-11-08</term>
+        <term type="title">Les débuts de M. Raoul Ponchon</term>
+        <term type="author">A. de Bersaucourt</term>
+        <term type="publisher">Le Figaro, supplément littéraire du dimanche</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">A. de Bersaucourt, « Les débuts de M. Raoul Ponchon », <hi style="typo_Italique" rend="italic">Le Figaro, supplément littéraire du dimanche</hi>, 8 novembre 1924, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">S’il vous plaît d'ouvrir le charmant volume d'Emile Goudeau. <hi style="typo_Italique" rend="italic">Dix ans de bohème</hi>, vous saurez qu'en ce temps-là, au lendemain de la guerre de 1870, il y avait, boulevard Saint-Michel, une petite brasserie, le <hi style="typo_Italique" rend="italic">Sherry-Cobbler</hi>, parmi beaucoup d'autres brasseries. Le <hi style="typo_Italique" rend="italic">Sherry-Cobbler</hi> était situé entre le lycée Saint-Louis et la librairie Derenne, où s'éditait alors la République des Lettres. Une fort jolie femme blonde, Joséphine, présidait aux destinées de l'établissement. Pourquoi <hi style="typo_Italique" rend="italic">Sherry Cobbler ?</hi> Nul des habitués ne pouvait se vanter d'avoir, à l'aide d'un chalumeau, humecté son gosier du nectar qui servait pourtant d'enseigne ambitieuse à la modeste brasserie. Etrange contradiction, le breuvage américain y était aussi inconnu que l'homérique ambroisie. A vrai dire, les clients du lieu ne s'en souciaient guère : propos, reparties, discussions, dissertations leur dispensaient une suffisante ivresse, et je gage que les affaires de Joséphine n'étaient pas bonnes, On voyait, au <hi style="typo_Italique" rend="italic">Sherry Cobbler</hi>, Coppée, Mendès, Mérat, Paul Arène, Stéphane Mallarmé, Villiers de l'Isle-Adam, Valade, et ces illustres aînés se rencontraient là avec leurs cadets encore inconnus M Jean Richepin, M. Paul Bourget, M. Bouchor, Rollinat, Guillaume Livet, le peintre Tanzi, l'avocat Adrien Lefort, Edmond Deschaumes ; frais émoulu du collège, Alexandre Hepp, qui publiait ses premiers vers, Germain Nouveau, enfin M. Raoul Ponchon. Leurs polémiques littéraires n'empêchaient pas ces messieurs d'être gais, voire jusqu'à l'outrance. Tandis que le champagne, commandé par l'illustre Sapeck, rapin excentrique et farceur d'irrésistible mémoire, coulait dans les verres, nos poètes chantaient à pleine voix des refrains joyeusement stupides, comme il sied, ou bien, debout sur les tables, disaient leurs vers avec une mimique échevelée. Car ils écrivaient des vers, et, malgré cette vie de cabaret, ils travaillaient ferme. Où ? Quand ? Mystère. Les poèmes s'accumulaient, néanmoins, et, le soir, très tard, en se retirant, leurs auteurs se montraient l'Odéon, terre promise. Une nuit même, sous les arcades, trois d'entre eux se jurèrent éternelle fidélité et aide réciproque, afin de conquérir la gloire. Ils s'intitulèrent, par haine du passé qui, semblait-il, allait disparaître devant leur radieuse aurore, les <hi style="typo_Italique" rend="italic">Vivants</hi>. Bien vivants, ils étaient, en effet, M. Bouchor, M. Paul Bourget et surtout M. Jean Richepin. S'étant sacré Roi des Truands, il s'agrafait, marque distinctive de sa dignité, un bracelet porte-bonheur au poignet gauche. Un chapeau de forme spéciale figurait sa couronne, et ce fut, entre le caricaturiste André Gill et M. Jean Richepin, une lutte pacifique à qui découvrirait, chez les divers chapeliers de Paris, le plus bizarre couvre-chef. Tantôt Gill avait l'avantage ; M. Richepin l'emportait parfois. L'illustre Sapeck jugeait en dernier ressort et offrait la palme au vainqueur. M. Raoul Ponchon, lui, avait déjà adopté le feutre noir que nous lui connaissons, qu'on lui a toujours connu, et croyait inutile d'en changer la forme. Cependant, accueilli par les éloges de la critique, M. Maurice Bouchor publiait, presque coup sur coup, les <hi style="typo_Italique" rend="italic">Chansons</hi> <hi style="typo_Italique" rend="italic">joyeuses</hi> et les <hi style="typo_Italique" rend="italic">Chansons de l’Amour et de la Mer</hi>. Pour se reposer, sans doute, ou pour accomplir un pieux pèlerinage. M. Maurice Bouchor alla s'installer à Guernesey, en compagnie de M. Jean Richepin et de M. Raoul Ponchon. On datait, de cette île célèbre, des poèmes, et on les envoyait à la <hi style="typo_Italique" rend="italic">République des Lettres</hi> qui, respectueuse du timbre de la poste, s'empressait de les insérer. Songez donc, Guernesey Oui, mais le rocher d'exil de Victor Hugo n'était point lieu de parfaites délices, et certains agréments de la vie parisienne y manquaient trop, en vérité. Les exilés volontaires s'attendrissaient au souvenir du <hi style="typo_Italique" rend="italic">Sherry-Cobbler</hi> ou du restaurant turco-grec de la rue Monsieur-le-Prince. Ils n'y tinrent plus, ils revinrent. Dès le retour, M. Jean Richepin donna sa <hi style="typo_Italique" rend="italic">Chanson des-Gueux</hi> à l'éditeur Maurice Dreyfous, et, bientôt, Lemerre éditait <hi style="typo_Italique" rend="italic">Eden</hi>, de M. Paul Bourget. M. Raoul Ponchon n'était point si pressé. Il lui suffisait de partager, avec' l'illustre Sapeck, une popularité de bon aloi dans le Quartier Latin, et, certes, ils y jouissaient tous deux d'une indiscutable célébrité. Le blême Sapeck, grand, maigre, visage simiesque, affectant une élégance de sportsman anglais, se taillait un rôle inédit de fumiste, après Romieu et le cor Vivier, et prodiguait les fleurs aux jeunes personnes peu farouches, quand il ne dessinait pas ou ne combinait point l'une de ses farces mémorables. M. Raoul Ponchon regardait, souriait, écoutait, indulgent, mais se contentait., d'obéir à sa Muse qui, à en juger par l'aimable indolence du poète, ne le tyrannisait pas. Pourtant, rappelle Goudeau, on peut lire de lui quelques vers la <hi style="typo_Italique" rend="italic">République des Lettres</hi> en publiait, le 3 décembre 1876 :</p>
+          <quote rend="quotation" style="txt_Citation">Hurrah! Voici l’automne</quote>
+          <quote rend="quotation" style="txt_Citation">La vie fume et bouillonne ;</quote>
+          <quote rend="quotation" style="txt_Citation">Déjà je déraisonne,</quote>
+          <quote rend="quotation" style="txt_Citation">Nous allons, mes amis,</quote>
+          <quote rend="quotation" style="txt_Citation">Boire, hélas ! j'en frémis,</quote>
+          <quote rend="quotation" style="txt_Citation">Comme il n'est pas permis.</quote>
+          <p style="txt_Normal">L'année suivante, <hi style="typo_Italique" rend="italic">la Cravache</hi> imprimait une satire où M. Ponchon déclarait que, <hi style="typo_Italique" rend="italic">après tout, rien n’étonne, puisque Adolphe Froger et quelqu’un, et Nodaret quelque chose.</hi></p>
+          <p style="txt_Normal">Il convient de se souvenir qu'Adolphe Froger était rédacteur en chef de la <hi style="typo_Italique" rend="italic">République des Lettres</hi>, et que Nodaret avait signé dans cette revue des articles où M. Maurice Bouchor et M. Jean Richepin étaient assez malmenés. Raoul Ponchon défendait ses amis. La paix faite, M. Raoul Ponchon collabora de nouveau à la <hi style="typo_Italique" rend="italic">République des Lettres</hi>. Le numéro du 18 février 1877 contient, sous le titre <hi style="typo_Italique" rend="italic">Renouveau</hi>, ces vers exquis :</p>
+          <quote rend="quotation" style="txt_Citation">O vous dont les lèvres sont closes !</quote>
+          <quote rend="quotation" style="txt_Citation">Voici le mois que vous aimez.</quote>
+          <quote rend="quotation" style="txt_Citation">Mois magiques où les pommiers</quote>
+          <quote rend="quotation" style="txt_Citation">Font pleuvoir des étoiles roses.</quote>
+          <quote rend="quotation" style="txt_Citation">Goûtez encore ces dernières strophes :</quote>
+          <quote rend="quotation" style="txt_Citation">Si je suis plein d'un doux émoi,</quote>
+          <quote rend="quotation" style="txt_Citation">C'est bien vous, ô ma châtelaine,</quote>
+          <quote rend="quotation" style="txt_Citation">Et c'est bien votre douce haleine</quote>
+          <quote rend="quotation" style="txt_Citation">Je sens un parfum près de moi.</quote>
+          <quote rend="quotation" style="txt_Citation">C'est vous, vous qui me faites vivre,</quote>
+          <quote rend="quotation" style="txt_Citation">Et le bonheur gonfle ma chair</quote>
+          <quote rend="quotation" style="txt_Citation">C'est votre âme éparse dans l'air</quote>
+          <quote rend="quotation" style="txt_Citation">Que je respire et qui m'enivre.</quote>
+          <p style="txt_Normal">M. Raoul Ponchon, n'en doutons pas, se rappellera, en souriant, ce que je vais raconter. Aussi bien, j'emprunte cette dernière et savoureuse anecdote au volume d'Emile Goudeau, déjà cité. En ce temps-là, le poète Raoul Ponchon n'eut pas de domicile. Un féroce maître d'hôtel, oubliant les saintes, traditions des Hospitaliers, le congédia. Que fit M. Ponchon ? Il erra par les rues, mélancolique et monologuant. Mais, un soir, ayant pris au café quelques morceaux de sucre, il ameuta un nombre invraisemblable de chiens faméliques et les mena vers l'hôtel garni d'où il avait été expulsé. Il sonna avec violence, puis fit entrer, un à un les toutous féroces, les toutous <hi style="typo_Italique" rend="italic">Radeau-de-la-Méduse</hi>, dans le corridor, vers l'escalier. Deux heures du matin sonnaient. M. Raoul Ponchon referma la porte il entendit de vagues aboiements à tous les étages. Il s'enfuit, rapide. Qu'advint-il ? Il ne l'a jamais su. </p>
+          <p style="txt_Normal">A. de Bersaucourt.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

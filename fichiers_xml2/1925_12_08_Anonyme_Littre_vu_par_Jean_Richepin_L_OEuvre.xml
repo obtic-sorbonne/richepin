@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1925</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1925-12-08</term>
+        <term type="title">Littré vu par Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">L’Œuvre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Littré vu par Jean Richepin », <hi style="typo_Italique" rend="italic">L’Œuvre</hi>, 8 décembre 1925, p. 4.</head>
+          <p style="txt_Normal">André Billy signalait dernièrement l'admirable page de Jean Richepin, dans la <hi style="typo_Italique" rend="italic">Revue de France</hi>, sur Littré, membre de l'Assemblée Nationale, en 1871. Nous la reproduisons ci-dessous. Elle appartient vraisemblablement à la série de souvenirs : <hi style="typo_Italique" rend="italic">Toutes mes vies</hi>, dont le maître a déjà publié, au commencement de cette année, d'importants fragments. Il évoque, cette fois, ses débuts dans le journalisme, alors qu'en sa qualité de rédacteur parlementaire, à la <hi style="typo_Italique" rend="italic">Vérité</hi> de Portalis, il suivait les travaux de la chambre.</p>
+          <p style="txt_Normal">...Il m'était arrivé souvent d'arrêter mes yeux sur le grand savant qui siégeait là et qui, violemment pris à partie par les feuilles adverses, m'intéressait doublement, et beaucoup plus que bien d'autres de ses collègues.</p>
+          <p style="txt_Normal">Je ne tardai pas à remarquer qu'il ne perdait pas une minute, prenant constamment des notes, relevant seulement, de temps à autre, la tête pour écouter l'orateur à la tribune et, quand il était au fait de la question traitée — les plus complexes se débrouillaient vite à la lumière de cette intelligence — recommandant à griffonner sans relâche ses petits carrés de papier.</p>
+          <p style="txt_Normal">C'est grâce à cette méthode, qui a pour base fondamentale l'effort fragmentaire répété, — il y faut autrement d'énergie que pour donner un coup de collier par-ci par-là, — que, sans compter maints autres patients travaux de haute valeur, c'est grâce à cette application tenace de tous les instants qu'il a été permis à Littré d'élever, pierre sur pierre, à notre langue et à lui-même, ce monument unique qu'est le Dictionnaire qui porte son nom.</p>
+          <p style="txt_Normal">Ce portrait de Littré par Richepin est comme le commentaire saisissant de la phrase sur laquelle s'ouvre le tome troisième du célèbre <hi style="typo_Italique" rend="italic">Dictionnaire</hi> :</p>
+          <p style="txt_Normal">Celui qui veut faire un emploi sérieux de la vie doit toujours agir comme s'il avait à vivre longuement et se régler comme s'il lui fallait mourir prochainement.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

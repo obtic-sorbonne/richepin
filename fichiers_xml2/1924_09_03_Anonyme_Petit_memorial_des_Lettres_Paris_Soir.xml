@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1924</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1924-09-03</term>
+        <term type="title">Petit mémorial des Lettres</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Paris-Soir</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Petit mémorial des Lettres », <hi style="typo_Italique" rend="italic">Paris-Soir, </hi>3 septembre 1924, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews. </p>
+          <p style="txt_Normal">Voici la fin des souvenirs d'Emile Goudeau sur M. Jean Richepin, promis hier.</p>
+          <p style="txt_Normal">« Ce n’était point un funèbre poète que Jean Richepin, La philosophie de ses gueux brutalistes n'apparaît pas toujours aussi féroce que celle des petiots armés du briquet.</p>
+          <p style="txt_Normal">Non. Ils sont plutôt railleurs, donnant l'exemple de la belle humeur : ainsi celui qui chante, en regardant travailler les paysans qui s'échinent.</p>
+          <p style="txt_Normal">…</p>
+          <p style="txt_Normal">« Seulement, la société, représentée par les juges de la police correctionnelle, se vengea cruellement du poète : un mois de prison pour attentat aux mœurs, privation des droits civils et politiques, etc. Ah ! tu es roi des gueux, attends ! tu ne seras jamais, là, jamais de la vie conseiller municipal.</p>
+          <p style="txt_Normal">« Le poète des gueux fit son mois de prison à Sainte-Pélagie. Le soir de la sortie, des étudiants, enthousiastes, le portèrent en triomphe au bal Bullier ; André Gill, qui, lui, n'avait jamais été porté en triomphe, se contenta de déclamer, avec cet accent inimitable, où l'on ne savait démêler si le dessinateur se moquait de ses auditeurs on s'il parlait sérieusement : « Moi ! si j'entrais dans Paris sur un cheval blanc, on me nommerait empereur. »</p>
+          <p style="txt_Normal">« Il (Jean Richepin) s'insurge avec raison contre le procédé peu confraternel du journal qui l'avait dénoncé au Parquet. Ce journal, c'était — le croirait-on — le Charivari. Au nom de quelle esthétique, de quelles lois morales, de quelle religion particulière, de quelle divinité ou de quelle pagode, ce prédicateur inattendu fulminait-il l'anathème contre un poète ! »</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1850</term>
+          <term type="title">Après les “Impassibles</term>
+          <term type="author">Paul Fort</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">les “Vivants” », in Histoire de la poésie française depuis</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Paul Fort, « Après les “Impassibles”, les “Vivants” », <hi style="typo_Italique" rend="italic">in</hi> <hi style="typo_Italique" rend="italic">Histoire de la poésie française depuis 1850</hi>, Flammarion, 1926, p. 50-58.</head>
+          <p style="txt_Normal">Les bouleversements de 1870-71, la chute du pouvoir personnel, l’avènement du régime républicain, en portant au premier plan de l’actualité les affaires publiques, la puissance du peuple et les agitations de la foule, furent comme un signal auquel répondit bientôt l’éclosion d’une littérature plus populaire, pleine des bruits de la rue, et qui, parfois (car de nos jours, on aime l’outrance), se plut à s’ébattre jusque dans le ruisseau. En prose, c’est le roman naturaliste qui, greffé sur le réalisme de Balzac et de Flaubert, s’affirme avec Zola dans la préface-programme du premier volume des <hi style="typo_Italique" rend="italic">Rougon-Macquart</hi> (1871). En poésie, ce sont les joyeux compagnons, Richepin, Ponchon, Bouchor, qui s’apprêtent à opposer les « Vivants » aux « Impassibles » du Parnasse. Nous avons noté plus haut que l’école parnassienne elle-même, lasse de la raideur olympienne où la figeait Leconte de Lisle, s’imprégnait de tendresse humaine avec Sully Prudhomme et Léon Dierx, et se {51} rapprochait du réalisme populaire avec François Coppée et ses <hi style="typo_Italique" rend="italic">Humbles</hi>, sa <hi style="typo_Italique" rend="italic">Grève des Forgerons</hi>, etc. Et l’année des <hi style="typo_Italique" rend="italic">Humbles</hi> (1872), Paul Déroulède avait envahi les masses avec ses <hi style="typo_Italique" rend="italic">Chants du Soldat</hi> qui, par leurs qualités et leurs défauts, ont bien le caractère du poème populaire, fait pour la foule élémentaire.</p>
+          <p style="txt_Normal">Enfin, à l’autre extrémité de la littérature, il n’est pas jusqu’à l’un des premiers initiateurs du Symbolisme, c’est-à-dire de la poésie à la forme la plus spiritualisée ; il n’est pas, disons-nous, jusqu’au jeune Arthur Rimbaud qui, dans son génie hardi, violent, transfigurateur, n’ait tout un côté, non populaire assurément, mais très réaliste. Déjà, en étudiant Baudelaire, nous avons constaté la même chose chez le poète des <hi style="typo_Italique" rend="italic">Fleurs du Mal</hi> qui est à la fois la racine du Réalisme et du Symbolisme en poésie.</p>
+          <p style="txt_Normal">Nous retrouverons Rimbaud. Quant aux « vivants » que nous allons voir dans ce chapitre, ce n’étaient pas, malgré certaines apparences, des révolutionnaires en art. S’ils se permirent de bousculer un peu le Parnasse et la tradition, ce fut en écolier turbulents, mais respectueux au fond, non en transformateurs apportant une esthétique nouvelle.</p>
+          <p style="txt_Normal"/>
+          <p style="txt_Normal">Jean Richepin et le Romantisme naturaliste.</p>
+          <p style="txt_Normal">Quand M. Jean Richepin entra dans la vie littéraire, les théories sur l’atavisme commençaient à être fort à la mode avec Zola et le roman naturaliste. Elles {52} contribuèrent sans doute à suggérer à notre poèe la vocation bohémienne dont il s’est revêtu comme d’un titre de noblesse. Il paraît qu’une tribu de nomades en voyage aurait autrefois, il y a très longtemps, renoncé aux aventures errantes de la roulotte en passant près du village d’Hirson, dans le pays de Thiérache (aujourd’hui département de l’Aisne). Un ancêtre de Jean Richepin était du nombre : de romanichel, il devint cultivateur et prit racine au sol. Grâce à lui, son descendant se vantera d’être Touranien. Ni Celte ni Latin, un sang neuf, libre, aventureux, vierge de tous les dépôts de la civilisation, un corps vigoureux, un esprit solide, réfractaire aux mièvreries, aux mélancolies, une philosophie et une morale farouchement matérialistes : tel Jean Richepin s’est proclamé dans ses œuvres.</p>
+          <p style="txt_Normal">Il naquit en Algérie le 4 février 1849. Il était fils d’un médecin militaire, et il a écrit :</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Fils de Soldat, ayant des tentes pour maisons,</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Du temps qu’on guerroyait encore en Algérie,</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Mon enfance nomade et libre fut fleurie</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">D’aventures sans nombre au gré des garnisons, </p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Et la grand’route est ma véritable patrie.</p>
+          <p style="txt_Normal">Bon étudiant, il fut admis à l’École normale supérieure, mais il abandonna bientôt. En 1870, il s’engage dans un corps de francs-tireurs. Après la guerre, outre plusieurs métiers singuliers, il fait du journalisme, collabore au <hi style="typo_Italique" rend="italic">Mot d’Ordre</hi>, au <hi style="typo_Italique" rend="italic">Corsaire</hi>, publie dans <hi style="typo_Italique" rend="italic">La Vérité</hi> un ouvrage en prose, <hi style="typo_Italique" rend="italic">Les Étapes d’un </hi>{53} <hi style="typo_Italique" rend="italic">Réfractaire</hi>, et commence à faire connaître ses poèmes en les déclamant dans les cafés du quartier latin. En 1873, il joue en personne une petite pièce, <hi style="typo_Italique" rend="italic">L’Étoile</hi>, faite en collaboration avec André Gill, et trois ans plus tard il publie en librairie son premier recueil, <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>.</p>
+          <p style="txt_Normal">Poursuite judiciaire : condamnation de l’auteur à un mois de prison, condamnation du livre à perdre deux poèmes et plusieurs passages estimés offensants pour la pudeur publique. Mais la censure ne tue plus en France, et le jugement qui émondait <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> eut pour principal résultat de désigner à la notoriété cet ouvrage d’un débutant.</p>
+          <p style="txt_Normal">L’auteur, ainsi mis en lumière, donna la même année un recueil de contes étranges, <hi style="typo_Italique" rend="italic">Les Morts bizarres</hi>, et, en 1877, un nouveau recueil de vers : <hi style="typo_Italique" rend="italic">Les Caresses</hi>.</p>
+          <p style="txt_Normal">Et puis, lui qui a déjà fait le romanichel, l’hercule forain, etc., il a la fantaisie de s’engager comme matelot à bord d’un navire marchand, et le voilà marin, débardeur. De retour à Paris, il écrit au journal le<hi style="typo_Italique" rend="italic"> Gil Blas</hi>, lance des romans, <hi style="typo_Italique" rend="italic">La Glu</hi> (1881), <hi style="typo_Italique" rend="italic">Miarka, la fille à l’Ourse</hi> (1883), fait représenter son drame <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> 1883, dont il interprète pendant un mois le premier rôle, publie son recueil <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi> (1884), puis encore des romans, le recueil <hi style="typo_Italique" rend="italic">La Mer</hi> (1886), inégal, mais où revient, avec une rauque, cynique et magnifique rudesse de tempête et d’argot salés, les souvenirs du matelot qu’il fut. Et il continue à prodiguer les romans, parmi lesquels nous citerons : <hi style="typo_Italique" rend="italic">Truandailles</hi> (1890), <hi style="typo_Italique" rend="italic">Flamboche</hi> (1895) ; et au théâtre, c’est notamment <hi style="typo_Italique" rend="italic">Le Flibustier</hi>, comédie {54} (1888), <hi style="typo_Italique" rend="italic">Par le Glaive</hi>, grand drame en vers (1894), <hi style="typo_Italique" rend="italic">Le Chemineau</hi> (1897), qui reste son chef-d’œuvre dramatique. En poésie, ses derniers recueils son <hi style="typo_Italique" rend="italic">Mes Paradis</hi> (1894) <hi style="typo_Italique" rend="italic">La Bombarde</hi>, contes à chanter (1899) <hi style="typo_Italique" rend="italic">Poèmes durant la Guerre</hi> (1919).</p>
+          <p style="txt_Normal">Jean Richepin est par nature un romantique de l’école d’Hugo. Autant que Banville lui-même, il a la griserie des rimes richement cliquetantes, des solides cadences, des vocables sonores et rares, des rutilantes métaphores ; et il court avec une verve fringuante parmi les joyeuses trouvailles argotiques. Son romantisme est essentiellement pittoresque, tout en dehors, comme un drapeau qui brille et claque au vent. Il n’est pas jusqu’à son ironie qui ne se fasse truculente et lyrique, car il y a, plus même qu’on ne croit, beaucoup d’irone dans Richepin, une ironie à la Villon, à la Rabelais, l’ironie d’un bon vivant qui nargue la misère, l’injustice, et ne s’épargne pas lui-même.</p>
+          <p style="txt_Normal">Richepin ne s’embarasse pas beaucoup de psychologie. Venu au moment où le naturalisme était dans l’air, il a pris les gueux, les mendiants, les chemineaux, les révoltés, comme des sujets d’exaltation poétique et de fantaisie lyrique, plutôt que comme des objets d’étude ; car, comme tous les vrais romantiques, ce poète est un <hi style="typo_Italique" rend="italic">subjectif</hi>, pour qui ses personnages ne sont guère que des acteurs, qui, sous divers costumes aux couleurs provocantes, ne mettent à la scène qu’un héros, lui-même, c’est-à-dire son tempérament, ses passions, ses aspirations, ses élans, ses caprices, ses attitudes volontiers théâtrales.</p>
+          <p style="txt_Normal">{55} Par la suite, son naturalisme est fortement bariolé d’imagination, de littérature. Mais son amour de la liberté ambulante et sans frein, lâchée en bohémienne à travers les vastes espaces, est sincère et fait sa plus sûre originalité. Richepin est un chemineau amateur qui, dans ses pires révoltes, n’oublie jamais qu’il fut normalien, mais qui a mis souvent du cœur, un vrai cœur, dans sa rhétorique. Quant à ses drames en vers, avec quelle maestria ils savent secouer, comme des traînées de feu, les grandes tirades d’éloquence lyrique à la Ruy Blas !</p>
+          <p style="txt_Normal">Le recueil le plus caractéristique de Richepin est probablement <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>. C’est là que sa verve, sa truculence, son lyrisme, matériel et gros, mais si vibrant, se déploie avec le plus de naturel et d’originalité. Le cynisme a une grâce de jeunesse et parfois s’ouvre à une touchante sensibilité. <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi> contiennent des poèmes d’une beauté puissante, sauvage, mais aussi une déclamation, une grandiloquence sans mesure, une affectation de brutalité qui tonitrue pour scandaliser le lecteur modéré. Ces injures à la nature, à l’homme, au ciel, à tout, ces fanfaronnades de nihilisme triomphant, ces imprécations et ces mugissements cadencés ressemblent à une ivresse (il eût dit, lui, une ribote) de virtuosité verbale, plutôt qu’à l’expression d’une pensée bien profondément convaincue. Aussi, on n’est pas trop surpris de voir ce chantre de l’athéisme arborer, en tête de son recueil sur la mer, un long poème en l’honneur de la Vierge. Du reste, on ne doute pas de sa sincérité. Mais si l’âme d’Hugo était, comme lui-même {56} l’a dit, un « écho sonore », celle de Richepin mérite encore mieux ce nom. Elle réfléchit les sons en les grossissant, les couleurs en les exaltant. Que cela sonne, rutile, éclate, elle s’enchante à ce jeu.</p>
+          <p style="txt_Normal">Avant que le réfractaire touranien ne s’affirmât patriote français ; avant que, se souvenant du franc-tireur de 1870, il n’écrivît, durant la Grande Guerre, d’ardents articles patriotiques, l’Académie avait compris que ce prestigieux versificateur, si discipliné à la rime riche et aux honnêtes rythmes classiques, n’était pas au fond un anarchiste dangereux, et elle lui avait ouvert ses portes sans se faire prier (1908).</p>
+          <p style="txt_Normal">Il convient de reconnaître qu’en dépit des plus violentes outrances, l’œuvre de Richepin n’est pas malsaine. En effet, grâce même à ces outrances qui sentent le joyeux tréteau bohémien, on ne s’arrête guère à discuter la philosophie et la morale de l’auteur ; on les considère comme un habit de parade, et l’on ne retient que l’impression mâle et tonifiante qui se dégage de cette poésie flambante, de ces strophes qui exaltent la force, la vigueur, la claire et franche santé, les vastes ailes de l’aventure.</p>
+          <p style="txt_Normal">Ecoutez l’auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> célébrer la <hi style="typo_Italique" rend="italic">chanson</hi> de son sang :</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Ô gouttes de mon sang, voilà donc votre histoire</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Et les chansons que vous chantez !</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Va, sang de mes aïeux, vieux sang blasphématoire.</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Sang des gueux, sang des révoltés,</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Tes leçons dans mon cœur ne resteront pas vaines,</p>
+          <figure xml:id="figure1">{57<formula notation="mml" rend="inline"><mml:math display="block"><mml:semantics><mml:mo stretchy="false">}</mml:mo><mml:annotation encoding="StarMath 5.0">\}</mml:annotation></mml:semantics></mml:math></formula></figure>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Dont le flot vagabond aime à jaillir des veines</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Pour montrer sa pourpre au soleil !</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Je veux aussi, je veux comme vous, mes ancêtres,</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Vivre debout sur l’étrier,</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Pousser ma charge, et dans la bataille des êtres</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Ouvrir mon sillon meurtrier.</p>
+          <p style="txt_Normal">Mais, après cette charge échevelée, quand il aura pourfendu Dieu et le diable, que fera-t-il ?</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Alors, à ciseler des bijoux de vitrine</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">J’emploierai mon clair yatagan</p>
+          <p style="txt_Normal">On sent bien que cette arme si artiste est moins méchante qu’ele n’en a l’air. Et il n’est pas rare qe Richepin, lorsqu’il parle des gueux, des chemineaux, se fasse tendre, comme dans ce poème : <hi style="typo_Italique" rend="italic">Le Chemin creux </hi>:</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Le long d'un chemin creux que nul arbre n'égaie,</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Un grand champ de blé mûr, plein de soleil, s'endort,</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Et le haut du talus, couronné d'une haie,</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Est comme un ruban vert qui tient des cheveux d'or.</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Ce chemin est très loin du bourg et des grand'routes.</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Comme il est mal commode, on ne s'y risque pas.</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Et du matin au soir les heures passent toutes</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Sans qu'on voie un visage ou qu'on entende un pas.</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">C'est là que vient le gueux, en bête poursuivie,</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Parmi l'âcre senteur des herbes et des blés,</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Baigner son corps poudreux et rajeunir sa vie</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Dans le repos brûlant de ses sens accablés.</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Et quand il dort, le noir vagabond, le maroufle</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Aux souliers éculés, aux haillons dégoûtants,</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">Comme une mère émue et qui retient son souffle</p>
+          <p style="txt_Normal" rend="ad_local_normal_italique">La nature se tait pour qu'il dorme longtemps.</p>
+          <p style="txt_Normal">{58}</p>
+          <p style="txt_Normal">Richepin peut tour à tour être réaliste et idéaliste, ou les deux à la fois, mais il sera toujours l’adversaire des sentiments compliqués, de l’hésitation, du doute où se paralysent les Hamlets qui pèsent trop subtilement le pour et le contre.</p>
+          <p style="txt_Normal">A-t-on remarqué qu’il y a beaucoup de rapport entre la mentalité de ce poète et celle des écrivains (Marinetti, etc.) qui lancèrent en Italie et en France, quelques années avant la guerre, le mouvement appelé Futurisme ? Cette école où se combinaient un esprit révolutionnaire iconoclaste, un autoritarisme intransigeant, un patriotisme fougueux, un matérialisme violemment primitif, tout cela animé par le culte de l’énergie et de la volonté, cette école où l’on peut voir l’ébauche du fascisme italien, a plus d’une ressemblance avec l’œuvre du poète des <hi style="typo_Italique" rend="italic">Blasphèmes </hi>et de <hi style="typo_Italique" rend="italic">Par le Glaive</hi>.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

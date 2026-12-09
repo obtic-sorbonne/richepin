@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1924_8</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">20/01/1924</term>
+        <term type="title">Opéra-Comique : La plus forte, drame lyrique en quatre actes de Jean Richepin et Paul de Choudens, musique de Xavier Leroux</term>
+        <term type="author">Albert Dayrolles</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Les Annales politiques et littéraires</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Albert Dayrolles, « Opéra-Comique : <hi style="typo_Italique" rend="italic">La plus forte, </hi>drame lyrique en quatre actes de Jean Richepin et Paul de Choudens, musique de Xavier Leroux. », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 20 janvier 1924, p. 81-82.</head>
+  <p style="txt_Normal">Il eut été bien regrettable que la belle partition écrite par Xavier Leroux sur le savoureux poème de Jean Richepin fût demeurée ignorée. Il était, en effet, à craindre que la mort du compositeur ensevelît pour toujours son œuvre dans l'oubli. Or, aussi bien le sujet, pris en lui-même, que la façon dont il est traité sont des plus attachants et méritent une attention particulière.</p>
+  <p style="txt_Normal">Jean Richepin, après nous avoir exposé, dans <hi style="typo_Italique" rend="italic">Le Flibustier</hi>, l'invincible et si captivant attrait de la mer pour le pêcheur, pour le marin, démontre victorieusement, et avec un admirable relief, dans <hi style="typo_Italique" rend="italic">La plus forte</hi>, qu'il en est de même de la terre pour le laboureur. Et, désireux de mettre en pleine valeur ce sentiment puissant, irrésistible et si profond du laboureur pour la terre, il l'oppose aux passions les plus violentes et les moins faciles à refréner de l'âme humaine. Un bref résumé de l'action permettra de s'en rendre compte.</p>
+  <p style="txt_Normal">Julie, la femme de Pierre, lui en veut de l'attachement qu'il témoigne pour la terre, devenue l'objet principal et presque exclusif de ses préoccupations. Elle se sent délaissée et en arrive à être jalouse de cette terre qui lui vole l'affection de son mari. L'irritation qu'elle en conçoit l'amène même, en un jour d'exaspération, à quitter le domicile conjugal. Elle erre à l'aventure et, rencontrant un jeune garçon de belle mine, de fière allure, s'en éprend. Or, cet individu, ce Jean, si bien doué pour lui plaire, est le fils de Pierre, son mari. Julie l'ignore, car Jean avait quitté la maison paternelle avant qu'elle n'y entre. Jean était parti sur le conseil même de son père, qui s'était remarié. Pierre désirait dégager son fils de toute entrave et lui permettre de développer librement sa personnalité.</p>
+  <p style="txt_Normal">Lorsque la vérité est dévoilée à Julie, elle se précipite, désespérée, dans le gouffre d'un torrent. Pierre exhorte Jean à reprendre le travail de la terre, où il trouvera à la fois un apaisement et un réconfort.</p>
+  <p style="txt_Normal">On se rappelle les vers de Lamartine dans ses Premières Méditations Poétiques :</p>
+  <p style="txt_Normal" rend="TEI_local_centre_italique">Mais la nature est là qui t'invite et qui t'aime. </p>
+  <p style="txt_Normal" rend="TEI_local_centre_italique">Plonge-toi dans son sein, qu'elle t'ouvre toujours.</p>
+  <p style="txt_Normal">Jean Richepin, avec la belle foi des poètes dans la bienfaisance de la nature, fait dire à Pierre pour consoler son fils :</p>
+  <p style="txt_Normal" rend="TEI_local_centre_italique">Fils, remontons au plus tôt </p>
+  <p style="txt_Normal" rend="TEI_local_centre_italique">Vers ma ferme qui nous rappelle.</p>
+  <p style="txt_Normal" rend="TEI_local_centre_italique">Vers notre terre, là-haut ! </p>
+  <p style="txt_Normal" rend="TEI_local_centre_italique">Deux hommes ne sont pas de trop </p>
+  <p style="txt_Normal" rend="TEI_local_centre_italique">Pour donner tout l'amour qu'il faut </p>
+  <p style="txt_Normal" rend="TEI_local_centre_italique">A la vieille maîtresse, éternellement belle.</p>
+  <p style="txt_Normal">C'est sur ces paroles, affirmant la puissance régénératrice de la terre, que se termine cette œuvre, toute imprégnée de son souffle vivifiant.</p>
+  <p style="txt_Normal">Ce poème convenait au talent d'exaltation grandiloquente de Xavier Leroux. On retrouve, dans ces pages frémissantes, les envolées lyriques dont son œuvre tout entière est si largement pourvue.</p>
+  <p style="txt_Normal">Je citerai tout le premier acte, qui a {82} soulevé les acclamations unanimes de l'auditoire ; puis, dans le second acte, le grand duo entre Julie et Jean, où le compositeur a visiblement cherché, par la poésie de son langage musical, à surélever l'élan des sentiments éprouvés par les infortunées victimes de cette tragique situation. Le troisième acte s'égaye de la « Fête des Bûcherons », où sont dansées de pittoresques bourrées d'Auvergne. L'une d'elles, très spirituellement exécutée, a valu un chaleureux bis à son interprète. Des choeurs bien sonnants et solidement établis agrémentent également cet acte. Enfin, le dernier tableau : le « Val d'Enfer », nous est présenté dans un décor superbe, en son aspect sinistre, d'où se détache une magnifique cascade donnant une étonnante illusion de réalité par des jeux variés de lumière. C'est dans ce site émouvant que se déroulent les dernières scènes entre les trois personnages principaux, remarquablement incarnés par M<hi style="typo_Exposant" rend="sup">me</hi> Lise Charny, MM. Charles Friant et Henri Albers.</p>
+  <p style="txt_Normal">M. Henri Albers a supérieurement composé la figure de ce père tenacement attaché à la glèbe, et il a magistralement déclamé les phrases mélodiques de son rôle. Sa prononciation est impeccable, et sa voix, admirablement posée, se prête, sans effort, à toutes les nuances.</p>
+  <p style="txt_Normal">M. Friant fait sonner triomphalement sa belle voix dans le rôle de Jean, et Mme Lise Charny personnifie de façon très vivante la fougueuse Julie. L'action est comme entraînée dans un mouvement très vibrant qui a été bien observé par le metteur en scène et le chef d'orchestre.</p>
+  <p style="txt_Normal">ALBERT DAYROLLES.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

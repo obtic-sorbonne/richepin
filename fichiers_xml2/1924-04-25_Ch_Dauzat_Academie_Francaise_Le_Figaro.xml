@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1924_15</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">25/04/1924</term>
+        <term type="title">Académie Française</term>
+        <term type="author">Ch. Dauzat</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Figaro</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Ch. Dauzat, « Académie Française », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 25 avril 1924, p. 2.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Le monument de Victorien Sardou, œuvre du sculpteur Bartholomé, devant être inauguré sur la place de la Madeleine le 24- mai prochain, l'Académie a chargé, hier, M. Jean Richepin de prendre la parole en son nom à cette cérémonie. </p>
+  <p style="txt_Normal">Victorien Sardou et M. Jean Richepin était, on le sait, liés d'une vive et profonde amitié. </p>
+  <p style="txt_Normal">L'Académie sera officiellement représentée par son bureau, composé de M. Joseph. Bédier, directeur ; Henri Bergson, chancelier, et René Doumic, secrétaire perpétuel, à l'inauguration, à laquelle assisteront les membres de la Compagnie et un grand nombre de leurs confrères de l'Institut. </p>
+  <p style="txt_Normal">Étaient présents à la séance d'hier : M. d'Haussonville, M. Jean Richepin, M. René Doumic, M. Henri de Régnier, M. Pierre de La Gorce, M. Henri Bergson, M. Louis Barthou, Mgr Baudrillart, M. Jules Cambon, le maréchal Foch, M. Robert de Fiers, M. Joseph Bédier et M. Georges Goyau.</p>
+  <p style="txt_Normal">On a continué la revision du dictionnaire sur les termes de sport et certains termes techniques. — Mais, nous a dit M. René Doumic, ce n'est là encore qu'une première révision sujette à des retouches, et l'on ne saurait par conséquent dire dès maintenant quels mots seront définitivement adoptés. - Après la réception de M. l'abbé Henri Brémond par M. Henry Bordeaux, qui demeure fixée au 22 mai, c'est M<hi style="typo_Exposant" rend="sup">e </hi>Henri-Robert, très probablement, qui passera sous la Coupole, où doit l'accueillir M. Louis Barthou. </p>
+  <p style="txt_Normal">Ch. Dauzat</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

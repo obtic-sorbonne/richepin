@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1925</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1925-08-27</term>
+        <term type="title">En Hommage à Jean Richepin</term>
+        <term type="author">Nozière</term>
+        <term type="publisher">L’Avenir</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Nozière, « En Hommage à Jean Richepin », <hi style="typo_Italique" rend="italic">L’Avenir</hi>, 27 août 1925, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">L’autre jour, nous avons fêté Jean Richepin. Il passe ses vacances en Bretagne, au Val-André. Tout près est la station nouvelle que M. Brouard fait miraculeusement sortir des dunes : Sables-D’or-les-Pins. Comme l’indique ce nom, il y a près de la mer, un bois. Et, dans ce bois, savez-vous ce qu’il y a ? comme dit la vieille chanson : il y a un théâtre de verdure. Déjà ! Sur cette scène champêtre voisine des flots, on joua donc le <hi style="typo_Italique" rend="italic">Flibustier</hi>. M. Jean Worms interpréta le rôle créé par son père. Le poète en fut ému profondément. Il rendit hommage au talent et au caractère de l’illustre sociétaire, qu’il retrouvait en son fils. Il rappela que sa pièce avait eu aussi pour interprète Mme Barretta Worms. Malgré les efforts d’Antoine, on refuse le ruban rouge à celle actrice, qui est l’honneur du théâtre. La raison en est comique. Il parait que jamais on n’a décoré un artiste de la Comédie-Française qui n’était plus en activité d’emploi. Il n’est pourtant pas infamant, d'avoir demandé sa retraite. Mme Barretta Worms s’y décida trop tôt. Elle a donné ainsi l'exemple à ceux et celles qui, malgré l’âge, demeurent sur les planches. Cette obstination devrait leur interdire l’accès à la Légion d'honneur.</p>
+          <p style="txt_Normal">Donc, Jean Richepin — était venu et il écouta avec bienveillance ces vers de circonstance : </p>
+          <quote rend="quotation" style="txt_Citation">Dans ce décor vivant où frissonne le pin </quote>
+          <quote rend="quotation" style="txt_Citation">Près des vagues chaulant leur hymne magnifique, </quote>
+          <quote rend="quotation" style="txt_Citation">Le Flibustier revient de son voyage épique. </quote>
+          <quote rend="quotation" style="txt_Citation">Son père est parmi nous ; saluons Richepin ! </quote>
+          <quote rend="quotation" style="txt_Citation">Saluons Richepin ! Saluons le grand maître, </quote>
+          <quote rend="quotation" style="txt_Citation">L'arbre miraculeux qui n'a jamais jauni. </quote>
+          <quote rend="quotation" style="txt_Citation">Le chêne aux bras puissants que chaque an rajeunit ; </quote>
+          <quote rend="quotation" style="txt_Citation">Saluons la verdeur divine de l'ancêtre. </quote>
+          <quote rend="quotation" style="txt_Citation">Saluons Richepin très bas parce qu'il aime </quote>
+          <quote rend="quotation" style="txt_Citation">La Mer et ses héros obscurs, les méconnus, </quote>
+          <quote rend="quotation" style="txt_Citation">Et les Gueux qui s'en vont sur les routes, pieds nus : </quote>
+          <quote rend="quotation" style="txt_Citation">La pitié fraternelle inspira son blasphème. </quote>
+          <quote rend="quotation" style="txt_Citation">Saluons Richepin qui, dans un vers sublime, </quote>
+          <quote rend="quotation" style="txt_Citation">Fut plus religieux qu'un poète qui croit </quote>
+          <quote rend="quotation" style="txt_Citation">Quand il sut indiquer aux hommes cette cime :</quote>
+          <quote rend="quotation" style="txt_Citation">Il faut monter toujours, monter jusqu'à la croix. » </quote>
+          <quote rend="quotation" style="txt_Citation">Saluons Richepin dont la chanson si tendre </quote>
+          <quote rend="quotation" style="txt_Citation">Nous a montré ce cœur de mère sanglotant. </quote>
+          <quote rend="quotation" style="txt_Citation">L'humanité toujours pleurera de l'entendre :</quote>
+          <quote rend="quotation" style="txt_Citation">« T’es-tu fait mat, mon enfant ? » </quote>
+          <quote rend="quotation" style="txt_Citation">Le Chemineau revient vers le pays quitté... </quote>
+          <quote rend="quotation" style="txt_Citation">« Je songe aux blés coupés qui ne sont pas les nôtres </quote>
+          <quote rend="quotation" style="txt_Citation">Et dont les épis mûrs font du pain pour les autres... » </quote>
+          <quote rend="quotation" style="txt_Citation">Saluons Richepin, prêtre de l'équité ! </quote>
+          <quote rend="quotation" style="txt_Citation">Saluons Richepin ! Il est beau comme un roi </quote>
+          <quote rend="quotation" style="txt_Citation">Qui mène à son destin la Bohème farouche ; </quote>
+          <quote rend="quotation" style="txt_Citation">Les chansons de Miarka fleurissent sur sa bouche : </quote>
+          <quote rend="quotation" style="txt_Citation">Son aile abrite ceux qui n'ont jamais de toit. </quote>
+          <quote rend="quotation" style="txt_Citation">Saluons Richepin ! Il semble la statue </quote>
+          <quote rend="quotation" style="txt_Citation">D'un dieu marin, tallée en un granit, breton : </quote>
+          <quote rend="quotation" style="txt_Citation">Son front est couronné de l’algue et de l'ajonc : </quote>
+          <quote rend="quotation" style="txt_Citation">Contre ce roc en vain la vague s’évertue. </quote>
+          <quote rend="quotation" style="txt_Citation">Saluons Richepin que la morbide indigne !</quote>
+          <quote rend="quotation" style="txt_Citation">Sa santé sert d’exemple aux hommes affaiblis </quote>
+          <quote rend="quotation" style="txt_Citation">Qui puisent, aux poisons l'ivresse des oublis ; </quote>
+          <quote rend="quotation" style="txt_Citation">Il ne s'est exalté que du sang de la vigne. </quote>
+          <quote rend="quotation" style="txt_Citation">Saluons Richepin, force de la nature ! </quote>
+          <quote rend="quotation" style="txt_Citation">Tels le vent ou la pluie au langage perlé. </quote>
+          <quote rend="quotation" style="txt_Citation">Pour le chanter, c'est peu que la littérature : </quote>
+          <quote rend="quotation" style="txt_Citation">Il faudrait l'eau qui court, si l’eau pouvait parler. </quote>
+          <quote rend="quotation" style="txt_Citation">La Muse de Villon, terrible et familière. </quote>
+          <quote rend="quotation" style="txt_Citation">Lui sourit : truculent, il lit Monsieur Scapin : </quote>
+          <quote rend="quotation" style="txt_Citation">Il précéda Rostand, continuant Molière ! </quote>
+          <quote rend="quotation" style="txt_Citation">Nous l’avons parmi nous ; saluons Richepin !</quote>
+          <p style="txt_Normal">El la représentation du Flibustier fut très belle. Les interprètes, parmi lesquels était M. Albert Reyval, de la Comédie-Française, éprouvaient une heureuse fierté à jouer devant le maître ; le décor créé par M. Juvenet était riche en vieux meubles et fort harmonieux : l’assemblée était étrangement recueillie. C’est que la présence du poète opérait. Et puis, la brise de mer, les vagues si proches créaient l'atmosphère de l'œuvre. Spectateurs et spectatrices pleuraient doucement. A la fin de la pièce les acclamations arrachèrent des pleurs à Jean Richepin, qui remercia, en déclarant :</p>
+          <p style="txt_Normal">— Vous m'avez rajeuni de plus de quarante ans.</p>
+          <p style="txt_Normal">Il éprouvait les sentiments qui l'avaient secoué quand fut créée la pièce. Le cinématographe tournait. A-t-il fixé ces larmes précieuses ?</p>
+          <p style="txt_Normal">Ces dernières semaines, j’ai vu souvent Jean Richepin. Il regardait avec une sincère admiration la jeunesse. Il suivait d'un regard indulgent ses joies chorégraphiques :</p>
+          <p style="txt_Normal">— Jadis, murmurait-il, nous dansions le quadrille : je triomphais dans la fantaisie du cavalier seul.</p>
+          <p style="txt_Normal">Il me semble revoir le bal de la Grenouillère, les canotiers, les belles filles qui tenaient le gouvernail, les danses folles de ces gaillards et de leurs solides compagnes. Nous sommes loin des pas américains, à l'apparente correction aux frôlements sournois. Nous sommes loin des silhouettes modernes. L’évocation du cancan laisse voir la mousse des dessous féminins, qui n'existent plus et qui déferlaient sur la jambe, comme l’écume des vagues sur le roc : </p>
+          <p style="txt_Normal">— J’attends mon vieux Ponchon, dit Richepin. Il sera au Val-André dans quelques jours. Il a dû se soigner, mais il est de nouveau solide. Il est prêt à prendre avec nous, avant chaque repas, <hi style="typo_Italique" rend="italic">la tomate</hi>.</p>
+          <p style="txt_Normal">C'est un mélange savoureux et puissant, qui donne un ton de rubis à une liqueur d’anis : il faut bien remplacer l’absinthe, qui fut chère à nos aînés. Richepin ! Ponchon ! Et comment ne point parler du troisième compagnon. Maurice Bouchor ? Comment ne pas appeler la beauté de ses <hi style="typo_Italique" rend="italic">Mystères</hi>, qui attirèrent Paris vers le petit théâtre de la galerie Vivienne ? Des pages exquises de Jules Lemaître conservent le souvenir de ces représentations. Les interprètes étaient de naïves marionnettes, à qui les trois poètes, — et quelques camarades. — prêtaient leurs voix. Et c’était d’une beauté primitive et religieuse !</p>
+          <p style="txt_Normal">— Il y a longtemps, longtemps, dit Richepin. Je dois fêter bientôt mon quatre-vingtième anniversaire. J'ai choisi cette date pour subir, en Sorbonne, les épreuves du doctorat. Je n’ai jamais eu le temps d'obtenir ce grade. Je le désire : c’est ma suprême ambition.</p>
+          <p style="txt_Normal">— Et le sujet de votre thèse ? — La chanson populaire de France. Il faudra ouvrir le grand amphithéâtre pour accueillir la foule, curieuse d’assister à cette soutenance :</p>
+          <p style="txt_Normal">— La sagesse, conclut Richepin, est de rester pendant toute sa vie un étudiant.</p>
+          <p style="txt_Normal">Il nous donne ainsi un beau précepte de modestie et nous livre un secret d’éternelle jeunesse.</p>
+          <p style="txt_Normal">Nozière</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

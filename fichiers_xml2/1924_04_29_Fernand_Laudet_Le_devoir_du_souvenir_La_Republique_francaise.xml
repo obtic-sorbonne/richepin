@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1924</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1924-04-29</term>
+        <term type="title">Le devoir du souvenir</term>
+        <term type="author">Fernand Laudet</term>
+        <term type="publisher">La République française</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Fernand Laudet, « Le devoir du souvenir », <hi style="typo_Italique" rend="italic">La République française</hi>, 29 avril 1924, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La ligue <hi style="typo_Italique" rend="italic">Souvenez-vous</hi>, que préside M. Louis Marin, ministre des Régions libérées, vient de publier, avec son bulletin trimestriel, son premier album dont les illustrations empruntées à des documents officiels rappellent les crimes et les dévastations commis par les Allemands. </p>
+          <p style="txt_Normal">Cette ligue, fondée il y a huit ans, a pour but d'entretenir la religion du souvenir aussi bien chez nous que chez ceux qui ont été au dehors les spectateurs du terrible drame. Jamais son action ne fut plus utile qu'à cette heure où l’Allemagne continue de se poser en victime et cherche à rallier l'opinion mondiale à sa cause, à une heure où il faut la contraindre à réparer tant de destructions commises au mépris du droit ces gens. </p>
+          <p style="txt_Normal">Les candidats qui luttent contre le Bloc des Gauches aussi bien que ceux qui patient et écrivent pour les soutenir auraient tout profit à prendre connaissance du lugubre album de la ligue <hi style="typo_Italique" rend="italic">Souvenez-vous</hi>, et à remettre dans la mémoire des électeurs toutes les souffrances endurées pendant et après cette affreuse guerre par nos départements envahis. </p>
+          <p style="txt_Normal">Ils reverraient les arbres fruitiers sciés à la base, les instruments agricoles recueillis et groupés pour être exécutés, les machines des usines mises hors d’usage par la dynamite, les dépôts de meubles volés, les objets rares dérobés par les princes, les cimetières cyniquement détruits et les églises inutilement renversées, et enfin, ce qui est hélas irréparable, ils verraient les photographies émouvantes de tous ces in fortunés civils étendus dans les champs, fusillés sans raison et à seule, fin de jeter l’épouvante parmi les populations. </p>
+          <p style="txt_Normal">« C'est la guerre » disent nos ennemis ; non, c'est pire que cela. C’est la guerre selon Guillaume II : « Ne donnez pas de quartiers, soyez aussi terribles que les Huns d’Attila » : c’est la guerre selon le général Stenger, commandant la 58<hi style="typo_Exposant" rend="sup">e</hi> brigade : « Tous les prisonniers, tous les blessés, avec ou sans armes, seront mis à mort, aucun homme vivant ne doit rester derrière nous » : c’est la guerre selon les instructions du Grand Etat-Major allemand : « On peut fusiller les prisonniers, on peut contraindre les otages à exposer leur vie. » </p>
+          <p style="txt_Normal">De ces théories sont nés les crimes allemands, et Jean Richepin a pu justement dire : « Notre haine de ces crimes est pure et noble. Elle apparaît comme un devoir d'amour pour l’humanité. » En effet, cette haine sacrée réclame la paix et veut rendre impossible le retour de tels forfaits. </p>
+          <p style="txt_Normal">Et cependant ces forfaits se préparent. Tous ceux qui sont bien renseignés savent que, tandis que l’Allemagne, dans son inlassable propagande, nous représente toujours comme une nation imbue de militarisme et d’impérialisme, elle prépare activement et même ouvertement la guerre. Par là encore elle viole le Traité de Versailles que, sans l'avoir lu, tant de gens critiquent en France au lieu de songer à le faire appliquer. Comme l'a très bien exposé le lieutenant-colonel Reboul, le Reich s’est constitué une armée, la <hi style="typo_Italique" rend="italic">Reichswehr</hi> qui est uniquement orientée vers la guerre, et il l'a doublée d’une deuxième armée aussi solidement organisée la <hi style="typo_Italique" rend="italic">Shupo</hi>, « véritable gendarmerie mobile qui ne s'occupe pas du voleur ou de l'assassin mais qui s'entraîne au service en campagne et au tir à la mitrailleuse ». </p>
+          <p style="txt_Normal">Nous ne saurions donc trop nous soutenir et nous mettre en garde contre l’ennemi héréditaire qui nous a toujours surpris si cruellement et ce n’est pas quand tant d’usines allemandes fabriquant du matériel de guerre échappent à notre contrôle qu'il conviendrait de nous départir de notre surveillance sur celles de la Ruhr. </p>
+          <p style="txt_Normal">La ligue <hi style="typo_Italique" rend="italic">Souvenez-vous</hi>, dans ses bulletins, ne cesse de jeter le cri d’alarme, et de faire appel à la prévoyance. Elle n’est malheureusement pas assez connue et entendue du pays, et cependant elle proteste au nom des victimes passées, et pour qu’il n’y en ait pas de nouvelles dans l’avenir. Elle publiait dernièrement le chant de la haine composé en 1914 par Heinrich Vierordt : « O Allemagne, hais ! Egorge tes millions d’adversaires et édifie un monument de cadavres fumants qui monte jusqu'aux nuages... Que ton poing exécute le jugement de Dieu. » </p>
+          <p style="txt_Normal">La France ne saurait atteindre un pareil étiage de brutalité. Chrétienne et humaine elle a un autre idéal, mais elle se souvient, et aux vaincus qui l'ont saignée si cruellement et voudraient recommencer, elle oppose ces trois mots inexorables : Réparation, sécurité, justice. </p>
+          <p style="txt_Normal">Fernand LAUDET de l’Institut</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1925_6</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">19/02/1925</term>
+        <term type="title">Echos</term>
+        <term type="author">Le Flâneur et le Glaneur</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">La Presse</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Le Flâneur et le Glaneur, « Echos », <hi style="typo_Italique" rend="italic">La Presse</hi>, 19 février 1925, p. 2.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews</p>
+  <p style="txt_Normal">[…]</p>
+  <p style="txt_Normal">Les anciens élèves des écoles militaires préparatoires viennent de se réunir en assemblée générale. Et ils n'ont pas manqué d'acclamer le nom de leur président d'honneur, l'ancien enfant de troupe Jean Richepin.</p>
+  <p style="txt_Normal">A douze ans, comme Bara, comme Viala, comme Strauh, Jean Richepin était tambour, et ses « ra », ses « fla », ses « roulements » impeccables entraînaient le régiment d'infanterie dont son père était le médecin-major.</p>
+  <p style="txt_Normal">Lorsque le poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, candidat à l'Académie française, rendit visite au marquis Melchior de Vogué, celui-ci lui montra avec orgueil une magnifique panoplie ornée d'un superbe tambour.</p>
+  <p style="txt_Normal">Jean Richepin décrocha le tambour, ceignit le baudrier et régala son hôte ébahi de la marche authentique du « Royal Vogué », le régiment des ancêtres du marquis.</p>
+  <p style="txt_Normal">– Ce discours vibrant vaut bien une voix, dit Melchior de Vogué, plus étonné et plus ému qu'il n'eût voulu le paraître.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

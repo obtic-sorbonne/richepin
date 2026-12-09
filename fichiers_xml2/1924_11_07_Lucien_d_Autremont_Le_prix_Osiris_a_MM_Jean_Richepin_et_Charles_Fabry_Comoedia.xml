@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1924</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1924-11-07</term>
+        <term type="title">Le prix Osiris à MM. Jean Richepin et Charles Fabry</term>
+        <term type="author">Lucien d’Autremont</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Lucien d’Autremont, « Le prix Osiris à MM. Jean Richepin et Charles Fabry », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 7 novembre 1924, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La commission du Prix Osiris chargée de faire sa proposition à la prochaine séance trimestrielle de l'Institut, s'est réunie, hier après-midi, pour procéder à la désignation de son candidat.</p>
+          <p style="txt_Normal">Cette commission se composait des secrétaires perpétuels qui en font partie de droit MM. Doumic, Cagnat, Picart, Lacroix, Widor et Lyon-Caen, ainsi que des dix membres de l'Institut, désignés par voie d'élection : MM. Paul Bourget et Henri Lavedan, de l'Académie Française ; MM. Haussoulier et Sénart, de l'Académie des Inscriptions et Belles-Lettres ; MM. le général Ferrié et Deslandres, de l'Académie des Sciences ; MM. Girault et de Selves, de l'Académie des Beaux-Arts ; MM. Millerand et Lépine, de l'Académie des Sciences morales et politiques.</p>
+          <p style="txt_Normal">Bien que l'assemblée eût fixé son choix depuis plusieurs jours, la délibération fut longue et rigoureusement secrète.</p>
+          <p style="txt_Normal">La commission devait, en effet, résoudre un problème qui se posait pour la première fois devant elle.</p>
+          <p style="txt_Normal">Lorsque le célèbre financier Osiris signa, en 1899, en l'étude de Me Philippot, un acte aux termes duquel il léguait à l'Institut 32.000 francs de rentes annuelles en vue de la fondation d'un prix triennal de 100.000 francs, il eût soin de stipuler que cette importante donation resterait placée en pesetas.</p>
+          <p style="txt_Normal">Osiris n'avait, certes, pas prévu la guerre ni le bouleversement économique qu'elle provoqua en Europe. Il réalisa, néanmoins, au profit de son illustre héritière, le plus beau placement que pouvait rêver un financier.</p>
+          <p style="txt_Normal">C'est ainsi qu'aujourd'hui, par suite de la hausse de la peseta, le prix Osiris de 100.000 francs, vaut, en réalité, 275.000 francs.</p>
+          <p style="txt_Normal">Après avoir délibéré pendant plus d'une heure, l'assemblée décida d'accorder 100.000 francs au poète Jean Richepin et 100.000 francs au physicien Charles Fabry, l'inventeur de l'interféromètre.</p>
+          <p style="txt_Normal">Ajoutons que c'est la première fois que l'Institut est appelé à partager ce prix entre un poète et un savant. Jusqu'à ce jour, elle le réservait à une ou plusieurs personnes ayant collaboré à la même œuvre, que ce soit dans le domaine des lettres, des sciences, des arts ou de l'industrie. En 1903, quelques années avant la mort du généreux donateur, survenue en 1907, ce prix vint pour la première fois en échéance. Il fut décerné à l'unanimité au professeur Roux, l'illustre continuateur des travaux de Pasteur ; en 1906, il récompensa l'historien Albert Sorel. En 1909, il fut accordé aux deux célèbres pionniers de l'aviation : Gabriel Voisin et Blériot ; puis il fut successivement voté, en 1915, aux inventeurs du vaccin antityphoïdique, les professeurs Chantemesse, Widal et Vincent, et, en 1921, pour la dernière fois, au général Ferrié, membre de l'Académie des Sciences, commandant supérieur des groupes et services de transmissions.</p>
+          <p style="txt_Normal">Lucien d'Autremont.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

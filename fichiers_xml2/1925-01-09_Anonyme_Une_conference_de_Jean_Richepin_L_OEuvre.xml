@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1925_3</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">09/01/1925</term>
+        <term type="title">Une conférence de Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">L’Œuvre</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Anonyme, « Une conférence de Jean Richepin », <hi style="typo_Italique" rend="italic">L’Œuvre, </hi>9 janvier 1925, p. 2.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">La municipalité du 6<hi style="typo_Exposant" rend="sup">e</hi> arrondissement avait organisé hier une soirée artistique qui, présidée par M. Jean Richepin, de l'Académie Française, a obtenu auprès d'un nombreux public un succès enthousiaste.</p>
+  <p style="txt_Normal">Le général Peletier fit d'abord une causerie sur le soldat de France, au cours de laquelle il évoqua les longues campagnes des troupes françaises, depuis la fondation de l'empire des Francs jusqu'à la III<hi style="typo_Exposant" rend="sup">e</hi> République, qui vainquit deux fois sur la Marne.</p>
+  <p style="txt_Normal">Puis le maître Jean Richepin, en une série de petites conférences spirituelles, ordonna et conduisit la plus charmante excursion à travers les chansons militaires anciennes et actuelles. Exécutées par la musique du 31<hi style="typo_Exposant" rend="sup">e</hi> régiment d'infanterie, sous la direction du capitaine Flot, interprétées par M. Winkopp ou Mme Delna, de l'Opéra les chansons ont résonné, gaies ou martiales ou mélancoliques, depuis <hi style="typo_Italique" rend="italic">Auprès de ma Blonde</hi> jusqu'à la <hi style="typo_Italique" rend="italic">Marseillaise</hi>.</p>
+  <p style="txt_Normal">Les spectateurs, volontiers, reprenaient en chœur ces refrains qui les ont bercés dès leur enfance.</p>
+  <p style="txt_Normal">Puis l'on termina sur la Madelon, présentée en termes de flamme par le poète des Gueux et interprétée par son créateur, le tourlourou Mouret, qui fit, en culotte rouge, avec force gestes et l’accent méridional, gentil troupier d’avant-guerre, la chanson des poilus de la guerre.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

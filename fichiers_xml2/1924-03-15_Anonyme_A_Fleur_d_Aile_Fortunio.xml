@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1924_13</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">15/03/1924</term>
+        <term type="title">A Fleur d’Aile</term>
+        <term type="author">Anonyme</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Fortunio</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Anonyme, « A Fleur d’Aile », <hi style="typo_Italique" rend="italic">Fortunio</hi>, 15 mars 1924, p. 316.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">A Fleur d’aile (!!) Tel est le titre d’un volume de vers dont je ne nommerai pas l’auteur pour ne pas lui faire de tort. Son nom, d’ailleurs n’apprendrait rien à personne malgré un « Prière d’insérer » qui le qualifie « Poète bien connu. » </p>
+  <p style="txt_Normal">Je ne parlerais pas non plus du livre si une préface de Jean Richepin et les noms de quelques sociétaires de la Comédie-Française, placés sur la couverture, ne risquaient de séduire un imprudent. </p>
+  <p style="txt_Normal">L’auteur a dû être mobilisé pendant la guerre et solliciter, vêtu d’un uniforme plein de prestige, le pauvre cher vieux poète et les artistes dont je suis heureux d’admirer, une fois de plus, le bon cœur. Ce « Recueil de 90 poèmes à mettre en musique ou à dire » est composé de deux parties : « <hi style="typo_Italique" rend="italic">A fleur d'Azur, poésies sentimentales »</hi> et « <hi style="typo_Italique" rend="italic">A fleur de sang, poésies de guerre</hi> » parmi les plus mauvaises que j’aie lues en ces deux genres.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

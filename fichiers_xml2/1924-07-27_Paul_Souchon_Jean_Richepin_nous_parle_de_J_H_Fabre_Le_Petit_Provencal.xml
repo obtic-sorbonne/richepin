@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1924_17</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">27/07/1924</term>
+        <term type="title">Jean Richepin nous parle de J.-H. Fabre</term>
+        <term type="author">Paul Souchon</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Petit Provençal</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Paul Souchon, « Jean Richepin nous parle de J.-H. Fabre », <hi style="typo_Italique" rend="italic">Le Petit Provençal</hi>, 27 juillet 1924, p. 1.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews</p>
+  <p style="txt_Normal">Paris, 26 Juillet. </p>
+  <p style="txt_Normal">A l’occasion des fêtes qui doivent avoir lieu demain à Sérignan en l’honneur de l’entomologiste J.-H. Fabre, on avait annoncé que M. Jean Richepin devait se rendre dans la petite localité vauclusienne pour y prononcer un discours au nom de l'Académie Française. Il n’en sera malheureusement rien, et c'est le poète lui-même qui a bien voulu ce matin m’en aviser, dans son logis vert et recueilli de la villa Guibert à Passy.</p>
+  <p style="txt_Normal">— Je n’irai pas à Sérignan, m’a déclaré Jean Richepin de sa voix toujours jeune et chaude, car je n'ai pas su me rendre libre, et je suis surchargé de besogne, en ce moment surtout. Je me prépare, en effet, à prendre à la campagne un repos, je crois bien gagné, et il me faut satisfaire, avant de partir, à d’innombrables obligations.</p>
+  <p style="txt_Normal">« Mais, je regrette infiniment de ne pouvoir rendre hommage à J.-H. Fabre, que j’aime et que j’admire beaucoup. Sans avoir connu l’homme personnellement, j’ai entretenu avec lui les relations les plus cordiales. Je me suis employé pour lui à diverses reprises à l’Académie Française, et c’est grâce à mes efforts, en particulier, que J.-H. Fabre a pu obtenir de cette compagnie le grand prix de littérature. Il m’écrivit à ce sujet une bien belle lettre infiniment touchante, que je publierai un jour, et qui figure en tous cas dans mes <hi style="typo_Italique" rend="italic">Mémoires</hi> auxquels je travaille en ce moment.</p>
+  <p style="txt_Normal">J’estime que J.-H. Fabre n’est pas seulement un grand savant, que l’on a raison de fêter, mais aussi un grand écrivain. Il y a, dans ses Souvenirs entomologiques d’admirables pages pleines d'éloquence, d'esprit et de clarté, qui feront l’ornement des anthologies.</p>
+  <p style="txt_Normal">— Quel dommage, mon cher Maître, que vous ne puissiez vous-même dire cela et d’autres choses plus belles encore, dans le logis de l’ermite de Sérignan, devant ses compatriotes et ses admirateurs ! Mais puisque vous n’allez pas à Sérignan, qui donc prononcera votre discours ?</p>
+  <p style="txt_Normal">— Personne, hélas ! Il y a un protocole qui exige que, seul, un académicien puisse, remplacer un académicien. D’autre part même si j'avais pu me rendre à Sérignan, il m’eut été impossible de vous dire aujourd’hui le sens de mon discours de demain. Je n’ai pas l’habitude d’écrire mes discours. Pour qu’ils soient tels que je les souhaite, il faut qu’il y ait communion, entre le public et moi, il faut que je sente naître la sympathie de la foule vivante. »</p>
+  <p style="txt_Normal">Je fais de nouveau part au maître des regrets des Provençaux qui ne l’entendront pas à Sérignan, puis la conversation tourne, et nous parlons des sports et de la littérature sportive.</p>
+  <p style="txt_Normal">— Vous me voyez tout heureux, me dit Jean Richepin, de l'avènement des sports et de la naissance de la littérature sportive, que je me glorifie d’avoir prévus et souhaités depuis longtemps. Les gens qui coupent les cheveux en quatre m’ont toujours horripilé, comme ceux qui ne voient dans la vie que souffrances et que tristesses. Il est temps que leur règne finisse et que la beauté, l’harmonie, la force, la joie, l’éternelle jeunesse que symbolisent les sports, entrent enfin dans la littérature comme elles sont entrées dans nos mœurs. »</p>
+  <p style="txt_Normal">L’entretien prend ensuite un ton trop personnel pour que je le rapporte. Je l’arrête donc sur cette brillante déclaration de foi littéraire et sportive que Jean Richepin me fait, malgré ses soixante-quinze ans sonnés, avec toute la fougue d’un jeune homme.</p>
+  <p style="txt_Normal">PAUL SOUCHON.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

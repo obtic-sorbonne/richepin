@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1925</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1925-04-22</term>
+        <term type="title">Les poètes du Music-Hall</term>
+        <term type="author">P. B.</term>
+        <term type="publisher">La Petite Gironde</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">P. B., « Les poètes du Music-Hall », <hi style="typo_Italique" rend="italic">La Petite Gironde</hi>, 22 avril 1925, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le diable devenu vieux se fit ermite. Le music-hall compte assez d'années pour avoir enfin souci de sa réhabilitation. On l’a tant convaincu d’ineptie chronique qu’il adore aujourd’hui ce qu'il a brûlé. Il avait galvaudé la poésie « dans les sentiers remplis d’ivresse », confondu son vol avec celui de l'oiseau qui vient de France ». Il fait amende honorable et donne « un tour » au lyrisme le plus noble, entre un numéro d’acrobates et une chanson des fortifs. Jean Richepin, Paul Fort, Maurice Rostand, montent sur les tréteaux et sont acclamés. </p>
+          <p style="txt_Normal">C’était bien « leur tour ». Puisque le grand public est composé aujourd'hui, comme les lecteurs de Rabelais, des plus honnêtes gens et de la canaille, pourquoi ne pas donner à ceux-là un peu d’air pur, dans l’atmosphère enfumée, avec des sonorités harmonieuses et des élans vers les étoiles, les autres... ? La rage de tout avilir, de dégrader le théâtre sous prétexte de répondre « aux besoins » des spectateurs », aurait-elle enfin disparu chez les étranges entrepreneurs de joies publiques que nous avons connus ?... </p>
+          <p style="txt_Normal">Le clairon de Jean Richepin a sonné l’assaut. Paul Fort a illuminé les esprits avec ses fresques, ses légendes d’hier et d’aujourd’hui. Maurice Rostand, dans une forme classique en dépit de ses foucades de rythme, affirme la plus généreuse et la plus torrentielle inspiration lyrique de sa génération. Et ils sont applaudis. C'est simplement prodigieux. Et cependant c’est logique. Il y a vingt ans, le malheureux journaliste qui tentait d’écrire un français surveillé, ou de toucher à des sujets littéraires, était dédaigné des « purs » et tenu à l’œil par la direction. Aujourd’hui, il y a dans tous les journaux dits populaires deux ou trois rubriques littéraires, sans compter les chroniques des maîtres écrivains. C’est trop beau pour durer. Ce siècle est jeune, ça ne sait pas. On le croyait le plus pratique de tous, et il entre en religion littéraire ! P. B.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

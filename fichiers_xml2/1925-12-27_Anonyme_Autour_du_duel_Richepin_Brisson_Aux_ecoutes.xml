@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1925_14</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">27/12/1925</term>
+        <term type="title">Autour du duel Richepin-Brisson</term>
+        <term type="author">Anonyme</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Aux écoutes</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Anonyme, « Autour du duel Richepin-Brisson », <hi style="typo_Italique" rend="italic">Aux écoutes</hi>, 27 décembre 1925, p. 6.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">On s’est demandé comment un incident violent avait éclaté à propos d’une critique qui n’était que très désagréable. En réalité, cet incident ne fut qu’un épisode de l’inimitié, plus ou moins apparente, qui existe depuis très longtemps entre les Brisson-Montaigu et les Richepin-Capulet et qui remonte aux deux grand-pères des adversaires de l’autre matin : Jean Richepin et Francisque Sarcey qui eurent des démêlés retentissants. M. Jean Richepin empêcha M. Adolphe Brisson de faire partie de l’Académie Française...</p>
+  <p style="txt_Normal">La rencontre, dont les conditions étaient bénignes, se passa fort galamment sur la pelouse couverte de neige du vélodrome du Parc des Princes, où MM. J. Joseph-renaud et Gérard Bauer ne manquèrent pas de se citer le fameux duel dans la neige, si tragiquement raconté au chapitre trente-huit de Renée Maupurin. Les deux adversaires montrèrent une parfaite indifférence au danger, qui était réel, les armes ayant été bien chargées et la distance mesurée au double diamètre.</p>
+  <p style="txt_Normal">M. François Richepin s’abstint de tirer, mais sans la moindre forfanterie et sans que son attitude eût rien de blessant pour son adversaire.</p>
+  <p style="txt_Normal">Le directeur du combat déchargea le pistolet qui n’avait pas servi dans un panneau réclame placé à une soixantaine de mètres et où Ion entendit la balle claquer sec. Or, juste sous ce panneau se trouvaient, cachés derrière la palissade, deux ouvriers qui venaient d’assister, à la rencontre. Ils crurent qu’on lirait pour les punir de leur indiscrétion et prirent la fuite</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1925</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1925-04-05</term>
+        <term type="title">M. Jean Richepin fait un tour de poésie</term>
+        <term type="author">Paul Gordeaux</term>
+        <term type="publisher">Le Soir</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Paul Gordeaux, « M. Jean Richepin fait un tour de poésie », <hi style="typo_Italique" rend="italic">Le Soir</hi>, 5 avril 1925, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Jean Richepin avait accepté d’inaugurer les « tours de poésie » du Music-Hall des Champs-Elysées.</p>
+          <p style="txt_Normal">Il rappela que les poètes du Moyen-Âge étaient des trouvères qui déclamaient ou chantaient leurs propres œuvres et qui se sentaient proches parents des acrobates puisqu'ils se laissaient volontiers appeler « jongleurs. »</p>
+          <p style="txt_Normal">Puis, il récita quelques-uns de ses poèmes : les <hi style="typo_Italique" rend="italic">Ménétriers</hi> — que Damia a rendus populaires — <hi style="typo_Italique" rend="italic">la Glu</hi> — un des plus grands succès d’Yvette Guilbert. — les Pêcheurs à la ligne, la <hi style="typo_Italique" rend="italic">Ballade aux Mauvaises étoiles</hi>, et celle des <hi style="typo_Italique" rend="italic">Bonnes étoiles</hi>, et celle du malheureux qui regrette la vie, dont pourtant il n'eut jamais rien.</p>
+          <p style="txt_Normal">L’éminent académicien, qui parle avec bonhomie, avec esprit, avec verve, et qui dit avec talent, obtint un gros succès.</p>
+          <p style="txt_Normal">Mlle Nina Kochitz, la grande cantatrice de l’Opéra, a la plus belle, la plus étendue, la plus pure et fraîche des voix de soprano. On l’acclama dans la <hi style="typo_Italique" rend="italic">Femme du Soldat</hi>, fie Rachmaninoff, dans la Romance orientale, de Rimskv Korsakoff, dans Rêverie et Danse, de Moussorgsky.</p>
+          <p style="txt_Normal">M. Roltert Goldsand n’a que treize ans et déjà, paraît-il, on le compare à Paderewski. Soyons franc : il ne rappelle en aucune façon le grand virtuose qui fut le premier président du Conseil de la Pologne ressuscitée. Mais Paderewski serait le premier à applaudir son mécanisme sûr. sa jeune maîtrise, son assurance et son brio.</p>
+          <p style="txt_Normal">Voici, enfin, de vrais numéros de musichall :</p>
+          <p style="txt_Normal">Hermanova et Paderewski, dont les danses bottine grâce indicible, Archie Godal1, dont le numéro est athlétique et audacieux, The Marimba Band, oui sont passés maîtres au xylophone, les Girls de Mme Walker, qui présentent avec un humour allègre les autres numéros du programme et, enfin, l'extraordinaire Jazz des Billy Arnold, célèbre à Deauville et à Cannes, et qui joue avec l’art le plus original, le plus imprévu, le plus amusant, les blues et les fox-trot, les plus uf&gt;-to date, et accompagne à ravir les danses excentriques, précises et savoureusement drôles de Johnson et Ted Lewis, qui font avec leurs jambes désarticulées et leurs J lieds agiles, de l’humour — et du meilleur.</p>
+          <p style="txt_Normal">Enfin. M. Dorvil le, prince des « farceurs » de café-concert, joue avec la belle, la spirituelle Marcelle Praincc, un sketch,cun peu gros, mais hilarant de M. Al in Monjardin.</p>
+          <p style="txt_Normal">Magnifique programme, en vérité. Mais, déjà, MM. Rolf de Ma ré et André L. Daven y ont effectué d’importants changements.</p>
+          <p style="txt_Normal">C’est ainsi que M. Paul Fort, prince des poètes, va y remplacer M. Jean Richepin.</p>
+          <p style="txt_Normal">La gaieté. l'esprit, la grâce, la force, l’adresse. 1 originalité se sont installés en maîtres au Théâtre des Champs-Elysées.</p>
+          <p style="txt_Normal">Il ne reste plus qu’à y créer « l'atmosphère » du music-hall.</p>
+          <p style="txt_Normal">Mais elle s’y créera toute seule, peu à peu.</p>
+          <p style="txt_Normal">Paul Gordeaux.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

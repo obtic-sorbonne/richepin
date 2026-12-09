@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1924</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1924-03-02</term>
+        <term type="title">Les Commandeurs – M. Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Les Commandeurs – M. Jean Richepin », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 2 mars 1924, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Celui que l'on a pu justement dénommer le dernier représentant de la grande rhétorique lyrique ; le poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, des <hi style="typo_Italique" rend="italic">Caresses</hi>, des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, l’écrivain de <hi style="typo_Italique" rend="italic">Mes</hi> <hi style="typo_Italique" rend="italic">Haines</hi>. Celui qui jadis se voulait prince des Truands et reniait l'Ecole Normale dont il avait été l’élève. Ce grand indépendant siégeant aujourd'hui sous la Coupole reçoit la cravate de commandeur de la Légion d'honneur. Il y a quelques années à peine que ses amis obtenaient difficilement pour lui le ruban de chevalier.</p>
+          <p style="txt_Normal">Rappelons qu'en 1907-1908, Jean Richepin rédigea la critique dramatique de <hi style="typo_Italique" rend="italic">Comœdia.</hi></p>
+          <p style="txt_Normal">Il y a quarante ans, il se jouait lui-même dans <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, avec Sarah Bernhardt.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Le Flibustier</hi>, <hi style="typo_Italique" rend="italic">Par le Glaive</hi>, <hi style="typo_Italique" rend="italic">Le Chemineau</hi>, <hi style="typo_Italique" rend="italic">La Martyre</hi>, <hi style="typo_Italique" rend="italic">Les Truands</hi> ont depuis longtemps consacré la gloire dramatique et lyrique de Jean Richepin.</p>
+          <p style="txt_Normal">Il serait d'ailleurs difficile d'énumérer les nombreuses œuvres du grand poète. Faut-il rappeler encore <hi style="typo_Italique" rend="italic">Les Contes espagnols</hi>, le ballet de <hi style="typo_Italique" rend="italic">L'Impératrice</hi>, avec une musique de Vidal, <hi style="typo_Italique" rend="italic">Mademoiselle Napoléon,</hi> <hi style="typo_Italique" rend="italic">La Dubarry</hi>, <hi style="typo_Italique" rend="italic">Don Quichotte</hi> à la Comédie-Française ; <hi style="typo_Italique" rend="italic">Miarka</hi>, avec musique d'Alexandre Georges, à l'Opéra-Comique ; deux volumes de vers récemment parus. L'homme d'action est d'ailleurs l'égal de l'artiste ; ces dernières années M. Jean Richepin a fait toute une tournée de conférences à travers l'Europe. Il y a quelques mois à peine, au banquet offert en l'honneur de Georges de Porto-Riche, son discours si plein d'esprit, de charme et de verve, nous a prouvé que son cœur et son esprit avaient gardé une égale et belle jeunesse.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
