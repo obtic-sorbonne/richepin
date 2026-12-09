@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1924</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1924-01-10</term>
+        <term type="title">La Plus forte</term>
+        <term type="author">Raoul Brunel</term>
+        <term type="publisher">L’Œuvre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Raoul Brunel, « La Plus forte », <hi style="typo_Italique" rend="italic">L’Œuvre, </hi>10 janvier 1924, p. 7.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le poète du <hi style="typo_Italique" rend="italic">Flibustier</hi> et du <hi style="typo_Italique" rend="italic">Chemineau</hi>, qui sut traduire en termes magnifiques le lyrisme de l'âme des humbles, tel qu'il naît de leur contact avec cette chose toujours grande qui est l'élément quasi natal et jamais quitté : la terre ou la mer, a voulu, très vraisemblablement, donner une sorte de pendant à ce <hi style="typo_Italique" rend="italic">Chemineau</hi>, que chanta le regretté Xavier Leroux avec tant de sincérité et de force ; et tout naturellement il confia son nouveau poème au même musicien. Les deux partitions sont jumelles : mais peut-être celle-ci est-elle plus significative encore. Réduite à l'essentiel quant aux sources du lyrisme, allégée de toute complication théâtrale superflue ; elle représente une suite de tableaux, reliés par un fil très simple, et dans lesquels la poésie et la musique véritablement ne font qu'un. « La plus forte », c'est la terre, la véritable mère de notre race de paysans, rivés à la glèbe, à laquelle ils sont prêts à sacrifier toute autre affection et même jusqu'à leur foyer. </p>
+          <p style="txt_Normal">Au premier tableau, nous sommes dans une ferme d'Auvergne. Pierre, le vieux fermier, ne songe qu'à ses bœufs et à ses champs. Irma, sa jeune femme, qu'il néglige, se lamente, crie son droit à l'amour, et aspire à reprendre sa liberté. Vainement il lui explique que, lorsqu'il l'épousa, une fois veuf, il la fit reine de la ferme et lui sacrifia même son propre fils Jean, qu'il a placé au loin dans une autre ferme depuis de longues années. Insensible à l'appel de la terre, qui est pour Pierre sa seule raison de vivre, n'écoutant que son instinct de femme, elle s'enfuit...</p>
+          <p style="txt_Normal">Au second acte, nous la retrouvons dans la montagne où elle chante sa liberté reconquise. Deux jeunes bûcherons, Louis et Jean — celui-ci, c'est le fils de Pierre, qui n'a jamais vu sa belle-mère — se battent pour obtenir ses faveurs, et c'est Jean qui l’emporte...</p>
+          <p style="txt_Normal">Plus tard, à la fête du village, au milieu des danses, Jean est revenu, rappelé par son père, qui ne veut pas rester seul à la ferme. Mais Julie revient aussi, retrouve Jean, le reconquiert vite et lui donne rendez-vous pour la nuit prochaine au Val d'Enfer. Pierre a surpris leur entretien. Il arrive le premier au rendez-vous, rencontre Julie et lui révèle qu'il est le père de Jean. Et quand celui-ci se montre à son tour, affolée devant ce demi-inceste commis sans le savoir, elle se précipite dans le torrent. Les deux hommes réconciliés reviendront à la ferme, à la terre sacrée, purgée de l’élément féminin qui les avait désunis et qui reste… la plus forte. </p>
+          <p style="txt_Normal">Cette trop rapide esquisse ne peut qu'évoquer le cadre dans lequel viennent prendre place d'admirables morceaux lyriques, où notre grand poète Jean Richepin, comme il l'avait accepté pour le livret du Chemineau, a volontairement réduit la puissance de son verbe au rôle d'évocateur d'images propres à être magnifiées par l'expression musicale ; et il a trouvé, dans Xavier Leroux le collaborateur le plus capable de comprendre le rôle qui lui était ainsi dévolu. Avec sa grande sincérité, sa nature chaleureuse, toujours prête à se passionner profondément pour tous les sujets qu'il abordait, musicien merveilleusement doué, en possession d'une technique puissante, d'une verve mélodique peu commune et jamais banale ayant à un degré extrême le sens du théâtre, des nécessités Scéniques du drame lyrique, il nous fait encore plus cruellement regretter aujourd'hui, au lendemain de la représentation triomphale de cette œuvre Posthume, la perte irréparable que l'art lyrique français a faite avec lui. Sa langue musicale est toujours claire et vigoureuse sa pâte instrumentale est d'une rate puissance et d'un coloris vigoureux. Ses danses villageoises, au troisième acte, fleurent le bon terroir de France et sont traitées avec un art charmant. Il faut noter, entre tant de pages d'une belle envolée le prélude du deuxième tableau, d'une riche émotion descriptive, le duo chaleureux du troisième tableau, la fête, du troisième acte tout entier, la sobriété tragique du dénouement. M. Henri Büsser a orchestré les trois derniers tableaux d'une plume amie et respectueuse, avec un tact qu'on ne saurait trop louer.</p>
+          <p style="txt_Normal">L'ouvrage est admirablement présenté. Les quatre décors sont d'une grande beauté le dernier, celui du torrent, a arraché des applaudissements à toute la salle dès le lever du rideau. Les danses, réglées par Mlle Chasles, ont remporté un gros et légitime succès : il a fallu les bisser.</p>
+          <p style="txt_Normal">L'interprétation est excellente tout entière. Mlle Lise Charny, admirable tragédienne lyrique, à la voix profondément émouvante, a remporté ici un des plus beaux triomphes de sa carrière. M. Albers, dans le rôle de Pierre, par l'art de sa composition, la netteté de sa diction, la pureté de son chant, a droit aux mêmes éloges. M. Friant fut chaleureux dans le rôle de Jean, et M. Beaugé lui fit dignement pendant dans celui de Louis, trop court pour son beau talent de chanteur et de comédien. Mlle Coiffier fut charmante dans le petit rôle d'Irma et M. Azéma parfait, comme à son habitude, dans celui du curé. — RAOUL BRUNEL.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1924_11</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">03/03/1924</term>
+        <term type="title">M. Jean Richepin commandeur de la Légion d’honneur</term>
+        <term type="author">Le Chat</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Journal</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Le Chat, « M. Jean Richepin commandeur de la Légion d’honneur », <hi style="typo_Italique" rend="italic">Le Journal</hi>, 3 mars 1924, p. 4.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">M. Jean Richepin, qui vient d'être fait commandeur de la Légion d'honneur, est certainement l'une des figures les plus pittoresques de nos lettres. Il fut élève de l'Ecole normale supérieure, franc-tireur de l’armée de Bourbaki, vagabond, professeur libre, matelot, débardeur à Naples et à Bordeaux, puis collaborateur à la Vérité et au Corsaire, dans le même temps qu'il publiait les <hi style="typo_Italique" rend="italic">Etapes d'un réfractaire</hi> (Jules Vallès), et jouait au théâtre de La Tour d'Auvergne dans une pièce, <hi style="typo_Italique" rend="italic">l'Etoile</hi>, qu'il avait écrite en collaboration avec André Gill ; il fut le compère et compagnon au quartier Latin de Ponchon, Sapeck, Rollinat, Bourget, tandis qu’il composait les poèmes de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, qui le menèrent à la célébrité et à Sainte-Pélagie, car on se scandalisait encore de peu en 1876. Cependant, bien que M. Jean Richepin soit resté depuis pour tout le monde d'abord l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, voilà qui ne l'eût pas aidé à entrer en 1903 à l'Académie française et à lui valoir aujourd'hui la cravate de commandeur, s'il n'avait publié encore en vers, en prose et pour le théâtre une œuvre considérable. Notamment, en vers : <hi style="typo_Italique" rend="italic">les Caresses</hi>, <hi style="typo_Italique" rend="italic">les Blasphèmes</hi>, <hi style="typo_Italique" rend="italic">la Mer</hi>, <hi style="typo_Italique" rend="italic">Mes Paradis</hi>, etc. ; en prose : <hi style="typo_Italique" rend="italic">les Morts bizarres</hi>, <hi style="typo_Italique" rend="italic">Miarka, la Fille à l'ourse</hi>, <hi style="typo_Italique" rend="italic">les Braves gens</hi>, <hi style="typo_Italique" rend="italic">la Glu</hi>, etc. ; pour le théâtre : <hi style="typo_Italique" rend="italic">Vers la joie</hi>, le <hi style="typo_Italique" rend="italic">Chemineau</hi>, <hi style="typo_Italique" rend="italic">les Truands</hi>, <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, <hi style="typo_Italique" rend="italic">Par le Glaive</hi>, etc..</p>
+  <p style="txt_Normal">C'est un laborieux et rude ouvrier des lettres et, de plus, l'un de nos plus remarquables conférenciers.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

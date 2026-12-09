@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1924_2</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">10/01/1924</term>
+        <term type="title">Opéra-Comique : La Plus Forte, drame lyrique en quatre actes, de MM. Jean Richepin et Paul de Choudens, musique de Xavier Leroux</term>
+        <term type="author">Louis Schneider</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Gaulois</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Louis Schneider, « Opéra-Comique : <hi style="typo_Italique" rend="italic">La Plus Forte</hi>, drame lyrique en quatre actes, de MM. Jean Richepin et Paul de Choudens, musique de Xavier Leroux », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 10 janvier 1924, p. 2.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Il y a dans la nouvelle œuvre que vient de représenter l'Opéra-Comique uni personnage invisible qui domine le livret et la partition : c'est la Terre ; c'est elle qui est « la plus forte », plus forte que la femme, plus forte que l'amour. Le poète Jean Richepin, aidé de M. Paul de Choudens, s'est plu à élargir cette pensée, à la développer, à profiter d'un fait-divers pour exalter la nature, pour magnifier des sentiments humains. C'était ce qui faisait le mérite du <hi style="typo_Italique" rend="italic">Chemineau</hi> : parti d'uni réalisme qui avait le grand avantage de n'être pas trpp la réalité, le poète s'était élevé à une conception romantique d'une couleur, d'une éloquence très marquées. Les mêmes qualités se reconnaissent dans La Plus Forte, qui chante la noblesse bienfaisante du travail de la Terre : c'est là toute l'atmosphère du drame et de la partition. Ne cherchons pas de symbolisme dans cette évocation poétique ; n'y voyons que du rêve très net, très clair, et du lyrisme de bon aloi. Dès le lever du rideau, voici le paysan Pierre qui travaille aux champs et répète obstinément une mélopée à la gloire de la Terre. Jalouse de cette rivale au profit de laquelle son mari la néglige, la paysanne Julie, qui a épousé Pierre en secondes noces, se plaint d'être délaissée. Le dissentiment qui gronde entre les deux époux est à son paroxysme. Julie s'enfuit à l'aventure. La voici, au deuxième acte, dans la forêt où elle est toute grisée de l'aube printanière. Elle est poursuivie par un bûcheron, Loirs, qui l'obsède de ses assiduités ; un autre bûcheron, Jean, la délivre et met en fuite le malotru, qui jure de se venger. Or Jean est le fils de Pierre ; il avait été éloigné du toit paternel au moment où Pierre s'est remarié ; Julie, qui ne le connaît pas, se donne à lui. Des mois se sont passés ; Jean est venu au pays épouser une jeune paysanne ; il songe toujours à l'lnconnue de la forêt. Et la voici qui reparaît sur la place publique le jour de la fête patronale du village. Elle a vu Jean, elle se précipite dans les bras de celui qu'elle aime, elle lui assigne un rendez-vous la nuit même au Val d'Enfer. Pierre, qui a tout en tendu, arrivera le premier. Et là, une querelle éclate de nouveau entre Pierre et Julie ; celle-ci brave son mari ; Jean apercevant Pierre lui crie : « Père ! » Sur cette révélation qu'elle se refusait jusqu'alors à admettre, Julie s'élance dans le torrent qui l'engloutit ; les deux hommes n'auront qu'une maîtresse, la Terre. </p>
+  <p style="txt_Normal">Ce sujet de belle et solide poésie convenait bien à la musique en général et au tempérament de Xavier Leroux en particulier ; nul compositeur ne possé dait un goût plus sûr que cet excellent élève de Massenet, nul n'avait une connaissance plus complète de son mé tier et ne possédait mieux les ressources de l'instrumentation. La mort est venue en 1919 mettre fin à cette carrière qui s'était annoncée brillante ; Henri Busser a pieusement mis la main à orchestrer les trois derniers actes de <hi style="typo_Italique" rend="italic">La Plus Forte</hi>. Dans cette partition puînée de Xavier Leroux on n'ira chercher nulle tendance novatrice. Mais les amateurs de théâtre lyrique que rebutent les obscurités, les complexités, la pseudo-profondeur et les excentricités de certains outranciers modernes seront heureux d'entendre de la musique qui chante, des thèmes bien choisis, des idées sincères et compréhensibles, des préludes qui à chaque acte campent bien l'atmosphère, des danses populaires, bourrées, danses de la cognée, chansons paysannes, traitées avec un pittoresque très varié l'une des danses, le pas de la Vieille, a valu un bis mérité à Mlle Collin. Le premier acte est d'une vigueur très louable, avec'son chant de la Terre et ses répons à l'unisson ; avec sa Fileuse, puis l'air de Pierre traité avec ampleur, le thème syncopé de la Ré volte, le motif de la fuite et la reprise du chant de la Terre. Le deuxième acte ade la tendance à la prolixité ; je ne vois à en louer que la symphonie du lever du jour, remarquablement traitée ; et je crois qu'il faudra pratiquer de sérieuses amputations dans le duo passionné qui termine l'acte, duo qui s'inspire visiblement des procédés de Tristan. J'ai dit l'intéressante polychromie du troisième acte. Quant au dernier, il est tout d'action, tout de drame, et Xavier Leroux a pu y développer à l'aise son sens théâtral le plus aigu.</p>
+  <p style="txt_Normal">On ne saurait trop féliciter MM. Carré et Isola du soin avec lequel ils ont monté <hi style="typo_Italique" rend="italic">La Plus Forte</hi>, les décors sont de vrais tableaux panoramiques avec des effets de lumière qui leur donnent de la vie. L'interprétation est des meilleures qui se pouvaient souhaiter. On a chaleureusement applaudi Mme Lyse Charny, qui a composé son personnage de Julie avec ampleur et sobriété ; elle conduit avec un art très sûr sa belle voix de mezzo qui se promène sans cesse dans les notes aiguës et tendues. Le baryton Albers lui aussi a un rôle dur vocalement ; il a fort bien compris son personnage, il lui prête de la vérité, il dit avec netteté. Il convient de citer encore en des rôles accessoires le ténor Friant (Jean), le baryton Baugé (Louis), Mlle Coiffier. Les danses auvergnates du troisième acte ont été fort bien ré glées par Mlle Chasles. Les chœurs dans la coulisse, sont excellemment stylés. L'orchestre a été dirigé par M. Catherine avec une louable précision, quelquefois aussi avec une vigueur qui devra être atténuée par la suite. Louis Schneider</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

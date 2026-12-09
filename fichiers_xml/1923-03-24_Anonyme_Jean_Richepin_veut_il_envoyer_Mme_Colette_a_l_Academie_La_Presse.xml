@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1923_4</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">24/03/1923</term>
+        <term type="title">Jean Richepin veut-il envoyer Mme Colette à l’Académie ?</term>
+        <term type="author">Anonyme</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">La Presse</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Anonyme, « Jean Richepin veut-il envoyer Mme Colette à l’Académie ? » <hi style="typo_Italique" rend="italic">La Presse</hi>, 24 mars 1923, p. 1.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Villa Guibert, dans le huitième, un hôtel tranquille. C'est là que demeure M. Jean Richepin, de l'Académie Française. Le maître est rebelle à l'interview et nous devons user d'un stratagème pour obtenir un « entretien ». Nous lui faisons annoncer qu'une dépêche de Marseille, parue du matin dans "les journaux lui prête certains propos. Ce qui est exact d'ailleurs.</p>
+  <p style="txt_Normal">- Quels propos ? nous dit l'auteur du <hi style="typo_Italique" rend="italic">Chemineau</hi>, soudain méfiant.</p>
+  <p style="txt_Normal">-Le bruit court, sur la Cannebière, que vous auriez décidé Mme Colette de Jouvenel à poser sa candidature à l’Académie française ?</p>
+  <p style="txt_Normal">-La nouvelle vient du Midi. C’est son excuse. Elle est tout à fait fantaisiste… pour le moment.</p>
+  <p style="txt_Normal">-Mme Colette semble partager votre impression, car elle a répondu à notre confrère marseillais : « Personne ne m’a encore parlé de ma candidature, et je n’en ai rien dit à personne. Mais je ne veux faire à mon maître Richepin nulle peine, même légère. »</p>
+  <p style="txt_Normal">- J’approuve la réponse et n’ai rien à y ajouter.</p>
+  <p style="txt_Normal">Mais il n’y a jamais de fumée sans feu, assure-t-on, et l’information mérite que nous insistions en prenant une voie détournée.</p>
+  <p style="txt_Normal">-Cher maître, êtes-vous partisan de la candidature des femmes à l’Académie française ?</p>
+  <p style="txt_Normal">La réponse vient, mais ambiguë</p>
+  <p style="txt_Normal">-Je n’ai pas encore étudié cette question. Lorsqu’elle se posera et que mes collègues de l’Institut seront amenés à la discuter, je prendrai mes responsabilités. Pour l’instant, la plus élémentaire convenance m’oblige à ne pas avoir d’opinion. C’est tout ce que je puis vous dire.</p>
+  <p style="txt_Normal">Mais nous emportons l’intime conviction que si Mme Colette se présente un jour aux suffrages des Quarante, M. Jean Richepin ne sera pas le dernier à lui donner sa voix.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

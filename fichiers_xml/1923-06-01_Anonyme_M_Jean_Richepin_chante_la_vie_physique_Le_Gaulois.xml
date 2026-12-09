@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1923</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1923-06-01</term>
+          <term type="title">M. Jean Richepin chante la vie physique</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Gaulois</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « M. Jean Richepin chante la vie physique », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> juin 1923, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal" rend="ad_local_normal_gras">Le trente-cinquième anniversaire de notre renaissance athlétique a été célébré hier.</p>
+          <p style="txt_Normal">Pour commémorer le 35<hi style="typo_Exposant" rend="sup">e</hi> anniversaire de la fondation du Comité pour la propagation des exercices physiques dans l'éducation, le Comité national des sports avait organisé hier, à la salle de Géographie, une soirée à laquelle assistaient de nombreuses personnalités des lettres, des arts et des sports, heureusement réunies pour rendre un éclatant hommage à ceux qui, en 1888, déclenchèrent le mouvement en faveur de la renaissance physique de notre race, dont nous voyons présentement les effets. Le comte Clary, en prononçant l'allocution d'ouverture, rappela l'œuvre du baron Pierre de Coubertin, président du comité. M. Louis Dedet, directeur du collège de Normandie, parla de la pédagogie sportive, et M. Frantz-Reichel traça l'historique de l'éducation physique et sportive de 1888 à nos jours. Il remit ensuite à M. Pierre de Coubertin, promoteur de la renaissance physique en France », une plaquette au nom du Comité national des sports, continuateur de sa pensée et de son œuvre. M. Pierre de Coubertin décrivit alors le rôle social du sport, et M. Jean Richepin, de l'Académie française, de sa voix chaude et colorée, dit une ode consacrée à la renaissance de l'athlétisme, dont nous publions d'autre part quelques strophes. Enfin, la partie musicale (harpe, contralto et flûte) fut assurée avec un rare talent par Mlle Micheline Kahn, MM. G. Blanquart et Le Guillard.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

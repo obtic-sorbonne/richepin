@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1923_6</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">17/04/1923</term>
+        <term type="title">Les Mémoires de Richepin</term>
+        <term type="author">Émile Henriot</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Temps</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Henriot, Émile, Les Mémoires de Richepin, Le Temps, 17 avril 1923, p. 2.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">M. Jean Richepin écrit ses mémoires. Après avoir annoncé cette alléchante nouvelle, on est fâché d’ajouter qu’ils ne paraîtront probablement pas du vivant de ce très robuste écrivain, bien vivant. Il y a longtemps que le poète des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> a entrepris le récit de ses aventures : il en a déjà écrit vingt mille lignes, la valeur d’au moins trois volumes. Il lui en reste autant à faire, entre deux poèmes, en se jouant. Le titre de l’ensemble est motivé : <hi style="typo_Italique" rend="italic">Toutes mes vies</hi>. En vous l’apprenant, péremptoire, le poète au crin grisonnant vous jette un regard clair comme une dague, bombe le torse, ouvre largement les bras en signe d’évidence : « Toutes mes vies ! » Et, tandis qu’il parle, évoquant au hasard de la causerie une existence plus remplie que celles, mises bout à bout, de vingt personnes ordinaires, il semble à son interlocuteur amusé qu’au-dessus du véritable Richepin viennent fourmiller, ainsi suscités, les innombrables fantômes de tant de Richepin aux physionomies diverses — comme dans la loge d’une actrice toutes ses photographies dans ses divers rôles se déploient en éventail autour de <hi style="typo_souligne" rend="underline">son portrait réel : </hi>Richepin aux bras nus, chargés de pierreries, du temps qu’il jouait <hi style="typo_Italique" rend="italic">Nana Sahib</hi> avec Sarah, Richepin chemineau, sous la besace, Richepin jonglant au nez de ses geôliers ébaubis, avec les strophes fanfaronnes de ses Gueux, ou méditant, comme Villon, sur la paille humide des cachots, Richepin matelot, bédouin, portefaix, commensal des rois, charmeur de reines de théâtre, suiveur de cirques ambulants, professeur, soldat, débardeur ; ici, jetant le coup de feu du franc-tireur aux avant-postes de l’armée de, Bourbaki ; ailleurs, déchargeant les navires: sué les quais, de Gênes ou de Naples ; là, penché sous l’abat-jour de l’étudiant, préparant une licence à l’École Normale ; entrant vainqueur à Bullier, aux acclamations d’une jeunesse délirante ; buvant un verre à des terrasses de cafés, entre Verlaine et Ponchon ; le Richepin « bon bougre et gentil copain » des années 80, chanté par le pauvre Lélian ; le Richepin disert des conférences, versant à des oreilles -virginales le trop-plein épuré de sa science universelle; le truculent candidat des élections législatives de 1914, au geste éloquent comme la parole ; l’académicien enfin, s’ingéniant, sous l’habit vert, à ouvrir l’accès du Dictionnaire aux nerveuses beautés de la langue verte... Ce sont toutes ces vies que ce jeune septuagénaire touranien a entrepris d’écrire, comme elles lui reviennent, au gré d’une mémoire fabuleuse, naguère capable de lui faire réciter par cœur le Rouge et le noir tout entier, et qui ne commençait, à faiblir, assurait feu Adolphe Paupe, qu’environ la page 200. Cette prodigieuse faculté à retenir rythmes, rimes, couleurs, images fit même un jour l’étonnement du vieil Hugo, qui, ayant récité quelques vers nouveaux devant Richepin, se les entendit incontinent répéter par lui, mot pour mot, sans la moindre faute (tour de force accompli déjà par Gautier, dans une circonstance analogue). Nous rappelant cette historiette, M. Richepin se mit à rêver. « Une autre fois, nous avions dîné chez Hugo. II y avait Flaubert. Après le dîner, le maître lut des vers inédits. Flaubert était dans un coin, béant, hébété d’admiration, se tapant les Cuisses à tour de bras, incapable de manifester son émotion autrement que par ces seuls mots, à voix basse : « Ah ! le cochon!,.. Ahl le cochon !... ». Sur la pente des, souvenirs littéraires, on voudrait pousser, le poète, afin qu’il y roule. Mais à peine un nom est-il prononcé, un autre survient, qui détourne l’attention et l’entraîne ailleurs. Nous en étions ainsi avec M. Richepin chez Hugo, qu’il nous citait déjà des vers de Louis Veuillot, selon lui dignes de Baudelaire :</p>
+  <p style="txt_Normal">Deux amants internés dans cette solitude</p>
+  <p style="txt_Normal">Achevaient un bésigue et se crevaient d’ennui !</p>
+  <p style="txt_Normal">De là, il nous rappelait la curieuse prédiction du critique catholique, assurant le jeune poète des <hi style="typo_Italique" rend="italic">Gueux</hi> à ses débuts qu’infidèle à la poésie, à cause de son verbe éloquent, il finirait dans la peau d’un tribun, « triste destinée d’un fils de roi volé par des saltimbanques ». et puis, de Veuillot, revenant à Barbey d’Aurevilly, à Banville, à Coppée, nous montrait ce précieux tableau d’histoire littérature : lui, à moins de vingt ans, introduit par Troubat dans la bibliothèque de Sainte-Beuve, et, de loin, couvrant d’un regard d’amour ces grands hommes autour du maître du logis : Flaubert, Gautier et… Vinet. De là encore, passant à Rimbaud, connu très jeune chez Banville à Germain Nouveau, à Verlaine, dont il possède une abondante correspondance fort intéressante, encore inédite, et que l’on retrouvera sans doute un jour dans <hi style="typo_Italique" rend="italic">Toutes mes vies</hi>. Signalons à ce propos, au futur historien de la littérature de ce temps, cette mine féconde en autographes : les archives de Jean Richepin qui depuis cinquante ans a conservé toutes les lettres, tous les livres à lui adressés, et ne s’est jamais désintéressé de quoi que ce soit, de qui que ce fût, professant que tout le monde est intéressant dès qu’on a pu trouver le contact, ayant au surplus tout ce qu’il faut pour l’établir, nomade et voyageur par goût, de caractère très liant, l’estomac facile ; au total, un très bon garçon. C’est à quoi les relations de ce poète ont dû d’être si étendues et si diverses, ayant connu toutes sortes de particuliers, gens de théâtre, gens du peuple, rois, princes, comédiens, chemineaux, gitanes, anarchistes, et jusqu’à de vulgaires malandrins, tels que Lebiez et Barré, assassins d’une marchande du passage des Balivaux, et possédant en ses cartons d’admirables vers inédits d’un caporal qui eût peut-être été Verlaine avant Verlaine, s’il n’avait été guillotiné entre temps. </p>
+  <p style="txt_Normal">Le plus curieux est que tous « les apparus dans ses chemins », les gens de lettre sont, à l’exception de quelques amis de sa jeunesse folle, les moins nombreux. Cela tient, explique M. Richepin, à ceci qu’il fut avant tout et reste encore un indépendant et ne put jamais s’inféoder à aucun groupe, fût-il parnassien, symboliste ou naturaliste, ni aliéner sa précieuse liberté pour faire partie d’une école, excepté l’Ecole normale, en laquelle il passa deux ans, retenu par les 60,000 volumes de sa bibliothèque, et l’école de natation des bains Deligny, où il obtint le brevet de maître-nageur, pour la conquête duquel il fallait savoir plonger du haut d’une girafe, à peu près de la hauteur du quai. M. Jean Richepin nous parle encore du fameux dîner des Sphénopogones (autrement dit des barbes pointues), dont faisaient partie, autour de notre vénéré et regretté Adrien Hébrard, les docteurs Pozzi et Robin, Clairin, Detaille, M. Bérardi et Sardou, qui, lorsqu’il buvait, mettait la main sur la bouche de son voisin le plus bavard, afin qu’il ne profitât pas de cette interruption pour lui enlever la parole… Ces mystérieux Sphénopogones intriguèrent longtemps ceux qui ne connaissaient pas la langue grecque, mère des étymologies. Et l’on pourrait même retrouver, assure M. Richepin, dans la collection de ce journal, une note insidieusement glissée parmi les nouvelles de la Dernière heure, à une époque où les Balkans étaient troublés, annonçant que de violentes émeutes avaient été réprimées à temps chez les Sphénopogones (Macédoine). O jours heureux ! ô fantaisie, douceur de vivre…</p>
+  <p style="txt_Normal">En attendant l’achèvement de ses souvenirs, Jean Richepin va publier dans quelques jours – soixante et n<hi style="typo_Exposant" rend="sup">me</hi> de ses œuvres complètes – un nouveau volume de vers, <hi style="typo_Italique" rend="italic">Interludes</hi>, où l’on retrouvera quelques dernières chansons de son premier livre, dignes et vivaces « épaves » de cette <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> qui lui valut, avec « trente jours de prison », la gloire, il y a quarante-sept ans, et fut le thème initial de sa romanesque légende. L’important est d’en avoir une. C’est ce que M. Maurice Barrès, le recevant à l’Académie, faisait malicieusement entendre à Jean Richepin, quand il lui disait : « Vous ne seriez pas le premier à avoir senti l’utilité d’une biographie imaginaire. » N’est ce pas une jolie épigraphe, et toute trouvée pour <hi style="typo_Italique" rend="italic">Toutes mes vies</hi> ?</p>
+  <p style="txt_Normal">Emile Henriot</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

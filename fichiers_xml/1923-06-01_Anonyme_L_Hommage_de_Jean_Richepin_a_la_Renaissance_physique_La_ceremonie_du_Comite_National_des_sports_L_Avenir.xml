@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1923</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1923-06-01</term>
+          <term type="title">L’Hommage de Jean Richepin à la Renaissance physique – La cérémonie du Comité National des sports</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Avenir</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « L’Hommage de Jean Richepin à la Renaissance physique – La cérémonie du Comité National des sports », <hi style="typo_Italique" rend="italic">L’Avenir, </hi>1<hi style="typo_Exposant" rend="sup">er</hi> juin 1923, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Il y aura aujourd’hui exactement trente-cinq ans que Pierre de Coubertin fondait le Comité pour la propagation des exercices physiques dans l’éducation. Jules Simon en était le président. </p>
+          <p style="txt_Normal">Un grand souffle d’espérance et de libération éveilla toute la jeunesse des lycées de Paris. Trois associations sportives scolaires se fondirent alors, une à l’Ecole Monge, l’autre à l’Ecole alsacienne, la troisième au lycée Lakanal.</p>
+          <p style="txt_Normal">Passant de l’idée aux actes, le Comité provoqua tout de suite des manifestations et appela à participer à des rallye-papier, à traverser champs et bois, les lycéens et collégiens turbulents que le régime universitaire condamnait à une morne et dépérissante inaction physique.</p>
+          <p style="txt_Normal">En 1889, un Congrès des exercices physiques s’accompagnait de concours multiples à l’aviron, en gymnastique, en couses à pied, en boxe, escrime, natation, équitation, cependant que Paschal-Grousset qui, sous les pseudonymes de Philippe Daryl et d’André Lauris, s’était associé à la campagne de Pierre de Coubertin, organisait ses Lendits.</p>
+          <p style="txt_Normal">L’élan était donné : les plus hautes personnalités de l’enseignement des lettres, du corps médical appuyaient l’initiative de Pierre de Coubertin. </p>
+          <p style="txt_Normal">Bien vite, ces associations scolaires se multiplièrent ; au fur et à mesure qu’ils avaient terminé leurs études, les jeunes gens, acquis aux exercices physiques de plein air, rallièrent les trois clubs qui agonisaient, alors, dans l’indifférence de tous pour la culture physique et sportive, le Racing Club de France, le Stade Français et les Francs-Coureurs.</p>
+          <p style="txt_Normal">En 1880, il existait donc trois clubs et trois associations scolaires.</p>
+          <p style="txt_Normal">En 1890, l’effectif était porté à dix-huit. Il est, en 1923, de 18.000 sociétés : elles représentent, au bas mot, deux millions de jeunes hommes qui, de 17 à 30 ans, courent, sautent, boxent, s’escriment, luttent, nagent, rament, pratiquent le rugby et le football.</p>
+          <p style="txt_Normal">C’est cette œuvre de 35 années que le Comité National des Sports a honoré dans une cérémonie donnée à la société de géographie, la fondation du Comité Jules Simon-Coubertin, cause de cette magnifique révolution.</p>
+          <p style="txt_Normal">A cette occasion, Jean Richepin, qui fut de tout temps adepte des exercices physiques et des sports, a récité l’ode que voici, écrite pour la circonstance :</p>
+          <p style="txt_Normal">Ode à l’athlétisme</p>
+          <quote rend="quotation" style="txt_Citation">Je les plains, les purs cerveaux</quote>
+          <quote rend="quotation" style="txt_Citation">À leur seul culte dévots,</quote>
+          <quote rend="quotation" style="txt_Citation">Ignorant ce que tu vaux</quote>
+          <quote rend="quotation" style="txt_Citation">Et ta noble gymnastique,</quote>
+          <quote rend="quotation" style="txt_Citation">Ô corps qu’ils ont en mépris</quote>
+          <quote rend="quotation" style="txt_Citation">Et dont je dirai le prix,</quote>
+          <quote rend="quotation" style="txt_Citation">Corps sain, vigoureux, bien pris,</quote>
+          <quote rend="quotation" style="txt_Citation">Dur, souple, agile, élastique !</quote>
+          <quote rend="quotation" style="txt_Citation">C’est bon et c’est beau pourtant,</quote>
+          <quote rend="quotation" style="txt_Citation">Gonfler ses muscles qu’on tend</quote>
+          <quote rend="quotation" style="txt_Citation">Et portant, luttant, sautant,</quote>
+          <quote rend="quotation" style="txt_Citation">Sans craindre que rien altère</quote>
+          <quote rend="quotation" style="txt_Citation">Cette force qu’on accroît,</quote>
+          <quote rend="quotation" style="txt_Citation">Sentir l’homme dans son droit</quote>
+          <quote rend="quotation" style="txt_Citation">Quand, orgueilleux, il se croit</quote>
+          <quote rend="quotation" style="txt_Citation">L’animal-roi de la terre ;</quote>
+          <quote rend="quotation" style="txt_Citation">Avoir le sang toujours frais,</quote>
+          <quote rend="quotation" style="txt_Citation">Tous les membres prompts et prêts,</quote>
+          <quote rend="quotation" style="txt_Citation">Poignets, épaules, jarrets,</quote>
+          <quote rend="quotation" style="txt_Citation">Taille étroite, poitrail large ;</quote>
+          <quote rend="quotation" style="txt_Citation">En ces membres prêts et prompts</quote>
+          <quote rend="quotation" style="txt_Citation">Entendre aux moindres affronts</quote>
+          <quote rend="quotation" style="txt_Citation">Les tambours et les clairons</quote>
+          <quote rend="quotation" style="txt_Citation">De ce sang sonnant la charge ;</quote>
+          <quote rend="quotation" style="txt_Citation">Être si gaîment viril</quote>
+          <quote rend="quotation" style="txt_Citation">Que l’approche du péril</quote>
+          <quote rend="quotation" style="txt_Citation">Vous est une aube d’avril,</quote>
+          <quote rend="quotation" style="txt_Citation">Vous est une rose éclose,</quote>
+          <quote rend="quotation" style="txt_Citation">Vers quoi l’on va de l’avant</quote>
+          <quote rend="quotation" style="txt_Citation">Sans autre dessein souvent</quote>
+          <quote rend="quotation" style="txt_Citation">Que d’être brave et bravant</quote>
+          <quote rend="quotation" style="txt_Citation">Et sans s’étonner qu’on l’ose ;</quote>
+          <quote rend="quotation" style="txt_Citation"><lb/>Simplement, pour voir un peu</quote>
+          <quote rend="quotation" style="txt_Citation">Si l’huile d’un beau sang bleu</quote>
+          <quote rend="quotation" style="txt_Citation">Donne toujours libre jeu</quote>
+          <quote rend="quotation" style="txt_Citation">Aux ressorts de sa machine</quote>
+          <quote rend="quotation" style="txt_Citation">Entreprendre des travaux</quote>
+          <quote rend="quotation" style="txt_Citation">Où bien de jeunes rivaux</quote>
+          <quote rend="quotation" style="txt_Citation">Malgré leurs nerfs tout nouveaux</quote>
+          <quote rend="quotation" style="txt_Citation">Se sentent rompre l’échine ;</quote>
+          <quote rend="quotation" style="txt_Citation">Être, au long d’un jour entier,</quote>
+          <quote rend="quotation" style="txt_Citation">Chasseur, rameur, chalutier ;</quote>
+          <quote rend="quotation" style="txt_Citation">Faire, ainsi qu’un du métier,</quote>
+          <quote rend="quotation" style="txt_Citation">Des haltères, du trapèze ;</quote>
+          <quote rend="quotation" style="txt_Citation">Sans peur d’y casser ses os,</quote>
+          <quote rend="quotation" style="txt_Citation">Voler comme les oiseaux,</quote>
+          <quote rend="quotation" style="txt_Citation">Prendre les airs pour des eaux</quote>
+          <quote rend="quotation" style="txt_Citation">Où l’on flotte et plus ne pèse ;</quote>
+          <quote rend="quotation" style="txt_Citation">Saisir l’étalon aux crins,</quote>
+          <quote rend="quotation" style="txt_Citation">Enfourcher d’un bond ses reins,</quote>
+          <quote rend="quotation" style="txt_Citation">Et, droit sur ses flancs étreints,</quote>
+          <quote rend="quotation" style="txt_Citation">Humer le vent qui restaure,</quote>
+          <quote rend="quotation" style="txt_Citation">S’en soûler éperdument</quote>
+          <quote rend="quotation" style="txt_Citation">Et, fou, croire en le humant</quote>
+          <quote rend="quotation" style="txt_Citation">Qu’on y flaire une jument</quote>
+          <quote rend="quotation" style="txt_Citation">Dont on est l’amant centaure ;</quote>
+          <quote rend="quotation" style="txt_Citation">Pour rafraîchir ces chaleurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Plonger dans les flots hurleurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Et, ses bras mêlés aux leurs</quote>
+          <quote rend="quotation" style="txt_Citation">Sa poitrine à leurs poitrines,</quote>
+          <quote rend="quotation" style="txt_Citation">Les vaincre, ces demi-dieux,</quote>
+          <quote rend="quotation" style="txt_Citation">Et de leurs gouffres pleins d’yeux</quote>
+          <quote rend="quotation" style="txt_Citation">Sortir, le col radieux</quote>
+          <quote rend="quotation" style="txt_Citation">D’un collier d’aigues-marines ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et tout cela qui vous plaît</quote>
+          <quote rend="quotation" style="txt_Citation">Le faire sans effort laid,</quote>
+          <quote rend="quotation" style="txt_Citation">Avec l’abandon complet,</quote>
+          <quote rend="quotation" style="txt_Citation">Avec la grâce charmante</quote>
+          <quote rend="quotation" style="txt_Citation">Des nonchalants goélands</quote>
+          <quote rend="quotation" style="txt_Citation">Dont les plus fougueux élans</quote>
+          <quote rend="quotation" style="txt_Citation">Semblent, distraits, doux et lents,</quote>
+          <quote rend="quotation" style="txt_Citation">Se jouer dans la tourmente ;</quote>
+          <quote rend="quotation" style="txt_Citation">Le faire sans laisser voir</quote>
+          <quote rend="quotation" style="txt_Citation">Qu’on remplit un saint devoir</quote>
+          <quote rend="quotation" style="txt_Citation">Et que l’homme a ce pouvoir</quote>
+          <quote rend="quotation" style="txt_Citation">Dont rien ne le destitue :</quote>
+          <quote rend="quotation" style="txt_Citation">Par les mouvements accorts</quote>
+          <quote rend="quotation" style="txt_Citation">Aux harmonieux accords</quote>
+          <quote rend="quotation" style="txt_Citation">Sculpter lui-même son corps</quote>
+          <quote rend="quotation" style="txt_Citation">Et l’ériger en statue !</quote>
+          <quote rend="quotation" style="txt_Citation">Jean Richepin</quote>
+          <quote rend="quotation" style="txt_Citation">Le comte Clary avait prononcé l’allocution d’ouverture et rappelé l’œuvre du baron Pierre de Coubertin, président du Comité ; M. Louis Dedet, directeur du collège de Normandie, avait parlé de la pédagogie sportive, et M. Frantz-Reichel traça l’historique de l’éducation physique de 1888 à nos jours. </quote>
+          <quote rend="quotation" style="txt_Citation">Après quoi, il remit à M. Pierre de Coubertin « Promoteur de la Renaissance physique en France », une plaquette, au nom du Comité National des Sports, continuateur de sa pensée et de son œuvre. </quote>
+          <quote rend="quotation" style="txt_Citation">M. Pierre de Coubertin décrivit alors le rôle social du Sport.</quote>
+          <quote rend="quotation" style="txt_Citation">Une remarquable partie musicale (harpe, contralto et flûte) était assurée par Mlle Micheline Kahn, MM. G. Blanquart et A. Le Guillard.</quote>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

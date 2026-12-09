@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1924_9</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">27/01/1924</term>
+        <term type="title">La Plus forte</term>
+        <term type="author">Marcel Azaïs</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Revue française politique et littéraire</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Marcel Azaïs, « La Plus forte », <hi style="typo_Italique" rend="italic">Revue française politique et littéraire</hi>, 27 janvier 1924, p. 100.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">M Jean Richepin aime la convention : il nous a régalé de gueux littéraires, de blasphèmes nourris d’encre, de chemineaux humanitaires, de paysans amoureux de la nature. Ces sujets-là se prêtent à merveille à la musique de théâtre qui ne vit que de conventions tout en affectant d’épouser le réel. Le romantico-réalisme est la matière idéale d’un opéra comme de la chanson populaire. Les bonnes gens se gargarisent à grand fracas de la <hi style="typo_Italique" rend="italic">Chanson des blés d’or</hi> et du <hi style="typo_Italique" rend="italic">Credo du paysan</hi>, ça leur paraît moins fade que la romance d’amour, beaucoup plus héroïque. Celui qui chante : <hi style="typo_Italique" rend="italic">L’Angelus de la Mer</hi> méprise le soupirant de : <hi style="typo_Italique" rend="italic">Ferme tes jolis yeux</hi>.</p>
+  <p style="txt_Normal">Aussi ne faut-il pas s’étonner que M. Richepin ait connu certaines réussites dans le genre de celles de Béranger auprès du cœur de la foule. Il est tout naturel que Xavier Leroux y ait été associé, Le succès du <hi style="typo_Italique" rend="italic">Chemineau</hi> est le fruit naturel de talents que tout disposait à la collaboration. Il ne faudrait pas s’étonner que <hi style="typo_Italique" rend="italic">La plus forte</hi> connût une vogue comparable.</p>
+  <p style="txt_Normal">Nous trouvons ici ce vieux paysan qui aime sa terre et se fignole de son mieux pour le dire. En réalité, un paysan ne parle jamais de ces choses. Il aime la terre sans le savoir, souvent en croyant la haïr. IL peste contre le temps, les saisons, les cailloux. IL jure que son métier est le dernier de tous, que les gens des villes sont bien plus heureux et que son fils ne connaîtra pas un pareil esclavage. Le Pierre que nous dépeint M. Richepin ignore cet état d’esprit ; ce paysan est né du papier imprimé et des rêveries quarante-huitardes. Il appelle la terre : la vieille, mère-grand, mes amours ; il s’ébahit que d’un grain qu’on jette il en vienne cent. Mais à ce jeu, il oublie sa jeune femme. C’est une citadine que Pierre a épousée, veuf à barbe grise. Cette Julie est aussi très littéraire, elle chante au rouet, et ça la dégoûte de filer son linceul. Aussi se sauve-t-elle dans la forêt pour fuir un foyer odieux.</p>
+  <p style="txt_Normal">Le vieux Pierre a eu un fils de sa première femme. Pour éviter une marâtre à l’adolescent, il l’a éloigné en le mettant en place « chez un maître étranger ». Julie errant dans les bois attire deux bûcherons par son fumet de femme infidèle. Voilà mes garçons dans l’état des deux coqs qui vivaient en paix. Comme ils sont nourris de littérature, eux aussi, ils se battent pour conquérir la femme, suivant la recette des poètes, de Virgile à Mistral. Jean est vainqueur et cueille son prix. Que voudriez-vous que fût Jean sinon le fils de Pierre ? Les voici presque semblable à Œdipe et à Jocaste. Comme ils n’en savent rien, ils peuvent chanter tout à leur aise. Pourtant Julie continue à vivre dans les bois, tandis que Jean déchiré d’amour fait une triste figure. Ces petits imprudents se rencontrant sur la place publique ne trouvent rien de mieux que de se livrer à leurs transports et de se donner des rendez-vous à très haute voix. Naturellement, Pierre caché derrière un pilier voit et entends tout. Les amoureux doivent se retrouver au Val d’Enfer pour s’y tuer gentiment. Le Val d’Enfer ! se dit le vieux, cela doit faire un beau décor pour un dernier acte d’opéra. Dire que si ce lieu s’était appelé le chemin du Paradis, le dénouement eût pu être changé ! Pierre y court pour voir comment les machinistes sont capables de représenter un torrent. Tandis qu’il dit son fait à une lune entourée de nuages impassibles, Julie arrive ; Bonsoir ma fille, sais-tu que ton amant est mon fils. — Ton fils ! pas possible ! — Si. Et la preuve c’est que le voici et qu’il m’appelle son père. Hop ! voilà notre presque Jocaste qui ne peut en supporter davantage et se jette à l’eau. Pierre entraîne alors Jean vers la maison. Ils ne seront pas trop de deux pour servir la vieille, décidément la plus forte.</p>
+  <p style="txt_Normal">Ce résumé suffit à faire comprendre ce qu’il y a dans ce drame d’artificiel et d'empoignant. Le plus bel éloge de la musique c’est qu’elle s’y adapte à merveille. Le talent de Leroux comme celui de M. Richepin a toutes les apparences du lyrisme et de l’épopée. De très brillantes qualités extérieures reposent sur un mince fond, assez solide pour les supporter. Cette œuvre jouit d'un éclat continuel, d’une rhétorique soutenue, assez loin de l’emphase pourtant, pour ne pas déplaire trop fort. Leroux était très habile. Des dons comme les siens paraissent condamnés à rebuter pour jamais les gens de goût. Et pourtant, quoique sa musique soit naturellement destinée au gros public, on peut l’écouter sans déplaisir. Elle se sauve par l’allégresse, la couleur violente, le dessin large, un sens très visible de la mélodie qui permettent de suivre la marche de l’œuvre tout en pensant à autre chose. C’est un bruit extérieur pas désagréable et, par endroits, flatteur. Les morceaux y abondent. Dès le début, la chanson du paysan au labour résonne fort bien, d’une façon archaïque et champêtre ; tout de suite après, la chanson du Rouet s’installe dans la mémoire par son allure populaire. Puis il y a la cornemuse du pâtre, le duo des bûcherons, le grand duo d’amour (un peu trop vieux, tout de même, ce grand duo), le chœur de la cognée, les bourrées d’Auvergne, la grande déclaration de Pierre à la terre... A travers tout cela, l’auditeur avance sans fatigue comme sans déplaisir. Pourtant l’orchestre est monotone, plus exactement : monochrome. C’est toujours la même pâte ardente, largement écrasée, répandue avec la main. Leroux n’a pas eu le temps de finir son œuvre. La mort l’a arrêté après l’orchestration du premier acte ; M. Busser l’a achevée d’après la partition chant et piano, mais le travail du continuateur est remarquable de fidélité. C’est bien du Leroux, ces cuivres enthousiastes et crédules qui reçoivent toutes les paroles avidement, les soutiennent et les acclament, les amplifient. Les instruments en familles modèles agissent avec loyauté et vigueur : c’est de la belle ouvrage.</p>
+  <p style="txt_Normal">Pour faciliter encore notre familiarité, le musicien a usé de thèmes conducteurs. On sait avec quelle fureur les compositeurs se sont jetés sur cette théorie wagnérienne (qui, d’ailleurs, est de Liszt). Elle est séduisante, en effet, et d’apparence commode. Désigner un personnage ou un sentiment par un thème, faire sonner ce thème à chaque apparition du héros ou à chaque allusion au sentiment, comme c’est simple ! L’auteur se faufilera là-dedans comme un navire- entre des balises. L’intelligence du texte musical sera ouverte à tous. Les fabricants de drames lyriques ne se sont pas doutés des difficultés du jeu. Il est indispensable de trouver des thèmes souverains sous peine de tomber dans la rengaine et de donner la nausée. Tant qu’il s’agit de Wagner, ou du thème de la destinée dans <hi style="typo_Italique" rend="italic">Carmen</hi>, c’est parfait. Mais glissons à Puccini ou simplement à Massenet, et ce sont les ondes tièdes de <hi style="typo_Italique" rend="italic">Madame Butterfly</hi> ou d’<hi style="typo_Italique" rend="italic">Hérodiade</hi> qui infligent à chaque auditeur le supplice de l’eau. Les thèmes de <hi style="typo_Italique" rend="italic">La plus forte</hi> ne sont pas si cruels. Ils sont, en revanche, par trop débonnaires. On les a entendus un peu partout, on leur fait de petits signes amicaux. Comme Leroux a su disposer son atmosphère d’indulgence, c’est une raison de plus pour prendre du plaisir sans effort.</p>
+  <p style="txt_Normal">La traduction de l’Opéra-Comique s’est soumise assez fidèlement à l’esprit de l’œuvre. L’artificiel et la réalité y ont été dosés suivant les indications des auteurs. Nous avons vu des bourrées légères comme des menuets, une procession où l’on encensait un saint (évidemment, on ne sait pas rue Favart que l’encensoir n’est dû qu’au Saint Sacrement), et un combat de bûcherons qui n’aurait pas endommagé un fil de la Vierge. M<hi style="typo_Exposant" rend="sup">lle </hi>Charny, MM. Albers, Friant et Baugé ont fait de leur mieux pour lutter contre les ravages de l’orchestre. Rendons hommage à leur hardiesse sinon à leur succès.</p>
+  <p style="txt_Normal">Marcel Azaïs.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

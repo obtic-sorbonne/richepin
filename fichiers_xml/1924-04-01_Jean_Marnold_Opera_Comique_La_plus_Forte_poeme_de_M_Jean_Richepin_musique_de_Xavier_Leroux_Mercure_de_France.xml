@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1924</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1924-04-01</term>
+          <term type="title">Opéra-Comique : La plus Forte, poème de M. Jean Richepin, musique de Xavier Leroux</term>
+          <term type="author">Jean Marnold</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Mercure de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Marnold, « Opéra-Comique : La plus Forte, poème de M. Jean Richepin, musique de Xavier Leroux », <hi style="typo_Italique" rend="italic">Mercure de France</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> avril 1924, p. 216. </head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Ce n’est pas sans quelque tristesse qu’on assiste à la représentation de <hi style="typo_Italique" rend="italic">la Plus Forte</hi>. Il y a vingt ans, la musique de Xavier Leroux retardait déjà de plus d’un quart de siècle, en admettant qu’on la puisse situer quelque part dans le temps, et pas plus ici que jadis il ne sut s’évader de l’ornière de banalités grandiloquentes ou fades qui font penser à des discours de comice agricole ou à des réclames de parfumerie. Cette partition semble pourtant la plus sincère qu’ait produite l’ancien professeur au Conservatoire et on ne peut douter du plaisir sans mélange qu’il prit à y vider toute la tirelire de procédés d’école usés jusqu’à la dernière ficelle. Une unique oasis émergeait agréablement de la platitude agressive de ce désert sonore : un ballet sur des chansons populaires d’Auvergne. Il est dommage que le compositeur n’ait point abusé de tels emprunts. On sait que M. Jean Richepin a perdu depuis bien longtemps le sens du ridicule et sa sincérité ne s’atteste ostensiblement pas moindre que celle de son collaborateur défunt. Les directeurs de l’Opéra-Comique n’auront point à redouter avec <hi style="typo_Italique" rend="italic">la Plus Forte</hi> les incidents qui ont troublé les auditions de <hi style="typo_Italique" rend="italic">la Brebis égarée</hi>. En entendant ces rudes laboureurs auvergnats déclamer pompeusement des palabres plus ampoulés que leurs mains sales, parler de « blé sacré » et du « sein de la terre » et employer l’adjectif « implacable », le public habitué se retrouvait Salle Favart et chez soi, et béait d’aise ainsi qu’à Cancale ou Marennes. Notre Opéra-Comique est cependant depuis peu en coquetterie visible avec un art musical plus relevé que celui qui fait le fond de son répertoire. On éprouve qu’il a ressenti vivement la leçon de l’Heure espagnole. Il accueil lit depuis le Festin de l’araignée, et la Brebis égarée témoigna de l’ardeur de sa contrition. En s’adressant à M. Florent Schmitt, peut-être se figura-t-il faire appel à un compositeur d’avant-garde, en quoi il se tromperait évidemment. M. Florent Schmitt, qui professe et proclame une haine féroce à l’endroit de Richard Wagner, en est précisément le dernier descendant parmi nos meilleurs musiciens ; non pas qu’il en ait subi jamais servilement l’influence, mais il en incarna la filiation persistante à travers même Pelléas. Chaque époque a son harmonie, et on ne saurait se soustraire aux conséquences de son âge.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

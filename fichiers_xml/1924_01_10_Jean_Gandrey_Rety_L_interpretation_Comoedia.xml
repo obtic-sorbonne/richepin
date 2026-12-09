@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1924</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1924-01-10</term>
+        <term type="title">L’interprétation</term>
+        <term type="author">Jean Gandrey-Rety</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Gandrey-Rety, « L’interprétation », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 10 janvier 1924, p. 1-2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Il y a trois personnages d'importance dans <hi style="typo_Italique" rend="italic">La plus forte</hi>. Nous ne chercherons pas à établir s'ils sont de premier plan. On doit qualifier de « premier plan » les rôles qui par une ferme unité de dessin et aussi par quelque vérité intime, permettent et commandent même aux artistes de sa dépenser « à fond », toutes qualités propres – et tous défauts – dehors, en vue d'une réalisation vivante. Au nombre de ces rôles marquants figure, par exempte, celui du <hi style="typo_Italique" rend="italic">Chemineau</hi>, popularisé, par M. Jean Richepin et Xavier Leroux. Un baryton qui sait faire ressortir avec puissance et sans outrance la poésie spéciale mais sincère des scènes capitales des premier et troisième actes de cette œuvre célèbre, se classe aussitôt à un rang estimable. On a conscience au moins qu'il a porté sur ses épaules le poids total d'une pièce en quatre actes sans s'être trouvé continuellement en scène. Pendant un bon quart du <hi style="typo_Italique" rend="italic">Chemineau</hi>, l'étrange vagabond reste loin des yeux, non du cœur. Invisible, il n'en est pas moins âprement présent ; il domine tout le drame et aussi les autres personnages, même ceux d'émouvante envergure, tels François et Toinette. Le gueux chantonnant synthétise à lui seul ce délire déambulatoire où les auteurs ont voulu mettre une opposition poignante avec la saine quiétude des tâcherons du sillon. Le postulat étant ainsi posé, on peut y être pris ou s'en désintéresser ; mais le conflit est patent et il n'est pas niable que son incarnation barytonnante ne nous donne à plusieurs moments l'illusion de toucher à un certain côté d'humanité douloureuse.</p>
+          <p style="txt_Normal">Nous avons appris que les auteurs de <hi style="typo_Italique" rend="italic">La plus forte</hi> avaient voulu, cette fois, présenter un nouvel aspect de la tragédie champêtre, c'est-à-dire où l'emprise traditionnelle du sol tutélaire nous est montrée triomphant des passions individuelles déchaînées au souffle brûlant de l'été, sorte d'union sacrée réalisée au bénéfice et par le seul prestige de « l'alma mater » des paysans. La Terre, au sens divinisé — nous serions tenté d'écrire « chéronesque » — du mot, le voilà bien ici le personnage central ! On chercherait vainement toutefois la tessiture du registre auquel il se confis : ni soprano, ni contralto.</p>
+          <p style="txt_Normal">Ce protagoniste est muet et autant dire, inaperçu. On ne le trouve guère davantage évoqué dans le décor, sauf au premier acte qui se passe dans la Cour d'une ferme avec des labours d'Auvergne en toile de fond.</p>
+          <p style="txt_Normal">Au second acte, la montagne n'offre qu'un site inculte. Au troisième, on voit la place d'un village et l'on n'ignore pas que le monde qui s'y promène appartient à celui des travailleurs des champs : encore sont-ils endimanchés et ne portent-ils pas même à leurs semelles des traces de la boue sacrée. An quatrième, enfin, le « Val d'Enfer » revêt seulement l'aspect d'un sombre ravin plus sauvage que rustique.</p>
+          <p style="txt_Normal">Invisible donc, la « Terre » est-elle réellement présente au cours de ces quatre actes ? On ne discerne pas nettement quelle influence directe elle exerce sur les personnages dont la conduite est arbitraire et dont aucun n'est silhouetté de traits originaux ou pittoresques. De là naît sans doute on ne sait quel sentiment d'irritation qu'ils inspirent tous indistinctement. Il serait injuste d'en rendre entièrement responsable les interprètes, ceux-ci ne pouvant guère être moins « neutres » que les rôles dont ils sont chargés.</p>
+          <p style="txt_Normal">Du trio dont nous parlions plus haut se détache un type de vieux paysan des plus conventionnels mais auquel M. Henri Albers imprime une mâle allure. Il en exprime scéniquement et aussi physiquement la confuse psychologie avec un rare bonheur.</p>
+          <p style="txt_Normal">Vocalement, le rôle est des plus durs, demandant constamment dans le haut registre un effort que l'organe de M. Albers consent avec quelque mérite. Il mène notamment à bonne fin l'incantation à la terre qui termine « en bravoure » le premier acte. M. Albers ne parait pas au deuxième et n'a, au troisième, qu'une scène familière avec son fils. Il la traduit avec bonhomie et une tendresse naturelle qui est des mieux venues. C'est au dernier acte le même sentiment que l'on retrouve, assez délicatement indiqué et dont le contraste n'est que plus dramatique avec le conflit violent qui dresse le père à l'âme inquiète contre la femme dangereusement passionnée. M. Albers a joué toute cette dernière partie avec une incontestable puissance lyrique et a trouvé dans sa péroraison des accents qui ne manquaient pas de noblesse. Signalons une fois de plus la remarquable articulation de ce chanteur.</p>
+          <p style="txt_Normal">La femme révoltée, la « paysanne mal gré elle », la « mauvaise bête » (nous demandons pardon à l'intéressée de ce terme qui n'est que dans le texte), c'est Mme Lise Charny.</p>
+          <p style="txt_Normal">Il est des artistes dont on ne saurait parler qu'avec respect et sympathie, et, par conséquent, dans certains cas avec un regret embarrassé. Mais n'est-ce pas à ceux-ci que l'on doit d'abord la franchise ? En la circonstance, la première question qui se pose est celle-ci : Mme Charny était-elle vraiment désignée, par la nature même de son talent, pour une pareille tâche ? Sous prétexte qu'elle est une admirable sorcière bretonne dans <hi style="typo_Italique" rend="italic">La Lépreuse</hi>, est-il légitime de l'employer à extérioriser la sensualité d'ailleurs équivoque de cette femelle auvergnate vouée à une perpétuelle désespérance jusqu'au saut périlleux final ? Celui-ci n'est d'ailleurs pas le seul auquel soit redoutablement exposée la chanteuse. La voix au chaud médium de Mme Charny semble aussi peu faite que possible pour le graphique saccadé que constitue l'écriture du rôle. Il faut peut-être ajouter à cela une fatigue passagère qui fait que l'on dirait Mme Charny gênée aux entournures, même dans des passages qui pourraient lui convenir, comme la « Fileuse » du premier acte dont elle ne tire pas tout le parti désirable, malgré la belle tenue des notes graves. Cette raison expliquerait également la tendance persistante de l'artiste à chanter en dessous du ton, qui serait le grief le plus sérieux à lui faire. Il ne faut cependant pas méconnaître que Mme Charny a retrouva au dernier acte le lyrisme qui est en elle et a su donner une large valeur à certains cris : « Je sauterais chez les maudits. »</p>
+          <p style="txt_Normal">M. Charles Friant incarne le jeune paysan qui faillit enlever sa belle-mère. Son robuste tempérament le sert dans cette situation, et il tient vocalement sa partie avec la grande correction qui lui est habituelle.</p>
+          <p style="txt_Normal">Encore l'observation visant l'ingrate écriture des autres rôles vaudrait-elle également pour le sien. Cela explique la dureté qu'on a pu remarquer dans l'attaque de certaines notes aiguës.</p>
+          <p style="txt_Normal">M. Baugé n'a qu'une action épisodique : et quelle ! Une lutte à mains plates, pour régler une rivalité d'amour, véritable duel « à la loyale, qui, dans la montagne, fait songer à ces combats de dix-cors chers à M. de Curel, M. Baugé se tire de cette scène périlleuse à merveille. Il a, par ailleurs, suffisamment à chanter pour faire apprécier sa large émission et son timbre généreux aux sonorités à la fois solides et veloutées.</p>
+          <p style="txt_Normal">M. Azéma prête la majesté de sa prestance à un prêtre de village qui se borne à sortir processionnellement de son église : personnage le plus scabreux qui soit sur la scène ; M. Azéma le préserve aisément du ridicule.</p>
+          <p style="txt_Normal">Mlle Coiffier ne fait que passer sous les traits d'une jeune épouse un peu bien sacrifiée dans toute cette histoire. </p>
+          <p style="txt_Normal">Nous avons déjà énuméré les décors de MM. Deshays-Arnaud. Ajoutons que l'ensemble en est, dans son réalisme, d'une heureuse inspiration. Parmi maints détails de mise en scène, l'effet du quatrième acte, imitant par un habile jeu de lumière une cascade dans la montagne, a été, dirons-nous, longuement et justement applaudi.</p>
+          <p style="txt_Normal">Il y a aussi, au troisième acte, un aimable divertissement dont on va maintenant vous parler.</p>
+          <p style="txt_Normal">Jean Gandrey-Rety.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

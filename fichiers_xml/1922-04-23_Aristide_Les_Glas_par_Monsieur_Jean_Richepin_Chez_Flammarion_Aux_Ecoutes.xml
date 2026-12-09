@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1922_7</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">23/04/1922</term>
+        <term type="title">Les Glas, par Monsieur Jean Richepin. Chez Flammarion</term>
+        <term type="author">Aristide</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Aux Ecoutes</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Aristide, « Les Glas, par Monsieur Jean Richepin. Chez Flammarion », <hi style="typo_Italique" rend="italic">Aux Ecoutes</hi>, 23 avril 1922, p. 17.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Ces 200 pages, ces 56 poèmes, c’est l’œuvre poétique de Jean Richepin depuis vingt ans. Cela ne veut pas dire vraisemblablement qu’il a passé vingt ans à en limer les vers. L’âme de Jean Richepin a une peau (c’est lui qui te dit) sur laquelle il bat héroïquement le tambour. Il ne faillit pas dans sa tâche et ce n'est pas sa faute si la peau du tambour parait un peu détendue. Jean Richepin, par son œuvre, s’est acquis assez d’estime et de respect pour que la critiquent s'appesantisse pas trop sur ce volume plein 4e courage et d'honnêteté poétique.</p>
+  <p style="txt_Normal">Voici quelques vers des Glas. Le lecteur complétera lui-même :</p>
+  <quote rend="quotation" style="txt_Citation">… mais je vous ouvrais tout grand</quote>
+  <quote rend="quotation" style="txt_Citation">Pour contempler le ciel, la lumière, l’espace,</quote>
+  <quote rend="quotation" style="txt_Citation">La vierge en blanc, l’enfant qui va, l’oiseau</quote>
+  <quote rend="quotation" style="txt_Citation">Les tapis onduleux et diaprés des champs,</quote>
+  <quote rend="quotation" style="txt_Citation">Les Babels de couleur qui croulent aux…</quote>
+  <quote rend="quotation" style="txt_Citation">Les temples d’ombre ayant les chênes pour pilastres,</quote>
+  <quote rend="quotation" style="txt_Citation">Le grand feu d’artifice éblouissant…</quote>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

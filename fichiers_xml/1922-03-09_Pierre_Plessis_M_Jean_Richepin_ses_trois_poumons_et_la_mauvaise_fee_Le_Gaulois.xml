@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1922_2</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">09/03/1922</term>
+        <term type="title">M. Jean Richepin, ses trois poumons, et la mauvaise fée…</term>
+        <term type="author">Pierre-Plessis</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Gaulois</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Pierre-Plessis, « M. Jean Richepin, ses trois poumons, et la mauvaise fée… », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 9 mars 1922, p. 1.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Si M. Jean Richepin ne fait plus de conférences, c'est pour la sévère raison qu'il n'en devra plus faire jamais. Cette puissante et chatoyante voix est condamnée au repos illimité. Voilà, me direz-vous, toute une histoire En effet. Et M. Jean Richepin se mit à rire en commençant de nous la conter</p>
+  <p style="txt_Normal">– Vous voyez que je me porte à ravir, je n'ai jamais été si jeune. Mon nouveau livre paraît aujourd'hui, j'y travaille depuis vingt ans et s'il s'intitule <hi style="typo_Italique" rend="italic">Les Glas</hi>, ce n'est pas du tout pour faire grogner cette vieille sorcière qui faillit m'emporter l'autre soir. Car la mort est venue chez moi en grand équipage... parfaitement… je me suis pris le doigt dans une porte et, crac, la vilaine fée était derrière, qui guettait ! Quand on se prend le doigt dans une porte, généralement cela fait mal et cela m'a fait mal et j'ai crié. Crié, est-ce exact ? Bref, j'ai parlé très fort, si fort qu'il s'est produit dans le poumon gauche une rude déchirure et que les médecins ont dit « Ce pauvre Richepin... il est fichu » Mais je ne suis pas mort du tout et la gueuse s'en est allée. Je suis resté deux mois couché sur le côté sans bouger, sans lire, sans rire, sans dormir beaucoup, et remuant des idées bizarres dans ma cervelle endurcie, en attendant que le bon poumon sauve l'autre. Il s'en est tiré, le diable, à son honneur, et je respire si bien à présent qu'il a dû en naître un petit entre les deux. Me voye-zvous avec trois poumons à mon âge </p>
+  <p style="txt_Normal">– Mais la mort, quelle tête fait-elle ? </p>
+  <p style="txt_Normal">– Elle attend son jour. Elle trotte ailleurs. Elle reviendra quand elle voudra, cette hargneuse. Pour se venger, elle s'entend avec les médecins et m'interdit les conférences. C'est malin. Elle a les méninges fatiguées. Je ne lui en veux pas, ça l'amuse ! Qu'elle me laisse-vivre encore, que diable j'aime la vie et je suis jeune ! Je travaille et je me promène. Ah que cette journée de Paris était douce aujourd'hui !</p>
+  <p style="txt_Normal">Nous admirions combien de beaux cheveux blancs embellissent un sourire. Jean Richepin à ce moment souriait certainement à ses souvenirs !</p>
+  <p style="txt_Normal">– Figurez-vous, nous dit-il, que je suis monté l'autre jour à pied jusqu'à Belleville. Oui, c'est une idée qui m'est venue, il faisait beau, j'ai voulu revoir ma maison natale. C'est bête, direz-vous, mais non, ce n'est pas si bête que ça ! Vous le reprendrez vous aussi, un jour, le chemin que vous avez descendu, enfant, avec tant de facilité et du soleil sur vos épaules pour tout fardeau Vous le reprendrez vous aussi, comme moi, tout doucement, et vous peinerez un peu peut-être si la côte est dure mais le même soleil de jadis illuminera votre cœur. C'est le miracle de la vie, de faire pénétrer sa lumière jusqu'à nos os, et nos rides même sont un hommage à ses rayons.</p>
+  <p style="txt_Normal">» Eh oui, je m'en suis allé par les rues et j'ai dédaigné le funiculaire. J'ai cherché en vain ma maison, on l'a démolie, paraît-il ? C'est bien, cela donne plus d'air aux petits.</p>
+  <p style="txt_Normal">J'y retournerai certainement, mais, je vous en prie, ne racontez pas mon histoire, car les gamins qui me connaissent me reconnaîtraient, et diraient, en me montrant du doigt « Tiens, regardes-le donc, là, ce monsieur qui passe, c'est celui qui a trois poumons !... » </p>
+  <p style="txt_Normal">Pierre-Plessis</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

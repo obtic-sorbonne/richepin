@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1924_1</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">1924</term>
+        <term type="title">M. Jean Richepin de l’Académie Française</term>
+        <term type="author">Jean-Émile Bayard</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Quartier Latin hier et aujourd’hui</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_1" subtype="level1">Jean-Émile Bayard, « M. Jean Richepin de l’Académie Française », <hi style="typo_Italique" rend="italic">Le Quartier Latin hier et aujourd’hui</hi>, 1924, p. 349-352.</head>
+  <p style="txt_Normal">Le vers de M. Jean Richepin vibre sur l’enclume comme celui de Victor Hugo. Aussi puissant, aussi coloré, sa sonorité cependant, est plus rude, pus sincère, partant plus humaine. {350} La générosité domine dans cet œuvre solide, libre et fier. C’est la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> où pleurent toutes les détresses ; c’est la <hi style="typo_Italique" rend="italic">Glu </hi>où tremblent tous les frissons ; c’est la <hi style="typo_Italique" rend="italic">mer</hi> où soufflent toutes les tempêtes ; c’est le <hi style="typo_Italique" rend="italic">Chemineau</hi> où s’enclôt l’ivresse de la nature et du grand air. Autant d’émotions et d’attendrissements vrais où la langue truculente et plantureuse du poète fait merveille dans l’invention originale et tumultueuse. Les <hi style="typo_Italique" rend="italic">Caresses</hi> ; les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> ; <hi style="typo_Italique" rend="italic">Braves Gens</hi>, etc., des pièces de théâtre : <hi style="typo_Italique" rend="italic">Par le Glaive</hi> ; <hi style="typo_Italique" rend="italic">Le Flibustier</hi> ; <hi style="typo_Italique" rend="italic">Les Truands</hi>, etc., concourent à un ensemble de richesse et de beauté que les <hi style="typo_Italique" rend="italic">Proses de guerre</hi>, que les <hi style="typo_Italique" rend="italic">Poèmes durant la guerre</hi>, n’ont point démenti. </p>
+  <p style="txt_Normal">***</p>
+  <p style="txt_Normal">« … Je n’ai jamais appartenu à aucune école, en dehors de l’Ecole Normale Supérieure et celle… de Natation. Je dis bien, natation. J’entends les bains Deligny où j’obtins le brevet de… maître nageur ! Je préparais alors le baccalauréat et, l’on fit miroiter à ma jeunesse impécunieuse tout le bénéfice que je pourrais tirer de mes propres aptitudes physiques, à la nage, au plongeon, et autres exercices natatoires. Songez donc ! un franc par séance ! Dix francs par jour ! C’était beaucoup à l’époque !</p>
+  <p style="txt_Normal">Je n’ai fréquenté aucun groupe, ni parnassien, ni symboliste, ni naturaliste, j’ai précédé d’ailleurs au Quartier Latin ces mouvements littéraires, y compris les <hi style="typo_Italique" rend="italic">Hydropathes.</hi> Les Hydropathes dont Emile Goudeau fut l’animateur. Emile Goudeau, un grand méconnu, auteur de ces <hi style="typo_Italique" rend="italic">Fleurs de Bitume</hi> que je tiens pour un chef-d’œuvre.</p>
+  <p style="txt_Normal">{351}</p>
+  <p style="txt_Normal">J’ai seulement formé avec Raoul Ponchon un groupe solitaire, et c’est cet ami précieux depuis dix-huit ans, ce poète remarquable, que je viens retrouver ici (au café de C.) chaque jeudi, en sortant de l’institut.</p>
+  <p style="txt_Normal">… Raoul Ponchon à propos de qui j’ai dit, dans l’envoi d’une ballade de ma <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> :</p>
+  <quote rend="quotation" style="txt_Citation">Prince, homme ou femme androgyne</quote>
+  <quote rend="quotation" style="txt_Citation">Vous ne serez qu’un cornichon</quote>
+  <quote rend="quotation" style="txt_Citation">Cornichon comme à l’origine</quote>
+  <quote rend="quotation" style="txt_Citation">Si vous n’avez pas vu Ponchon</quote>
+  <p style="txt_Normal">J’ai autrefois comme les autres traversé les brasseries de femmes. Je fus l’hôte souvent du <hi style="typo_Italique" rend="italic">Cherry Cobler</hi>, notamment. J’ai traversé le monde universitaire, le monde parlementaire : j’ai traversé tellement de mondes ! je dirai d’ailleurs tout cela dans un livre de souvenirs que je prépare : <hi style="typo_Italique" rend="italic">Toutes mes vies.</hi></p>
+  <p style="txt_Normal">Tenez, à propos des brasseries. Je vous confie cette anecdote. Lorsque les femmes y servirent, ce fut un beau tollé ! On cria au scandale et je crus devoir prendre leur défense dans le <hi style="typo_Italique" rend="italic">Gil Blas</hi>. Après tout, ces belles filles gagnaient honnêtement leur vie et j’estimais qu’elles avaient autant le droit à l’amour que les autres. Et voyez combien je fus récompensé de mon geste. Quelques jours après son article, « le maître Jean Richepin » recevait une adresse de remerciements en même temps qu’une longue liste de femmes de brasseries, avec ces seuls mots éloquents : <hi style="typo_Italique" rend="italic">elles sont à vous !</hi></p>
+  <p style="txt_Normal">Inutile de vous dire que je n’ai ni abusé, ni usé de l’offre généreuse.</p>
+  <p style="txt_Normal">Oui, j’ai connu Paul Verlaine, c’est moi d’ailleurs qui ai fait passer sa première copie au {352} <hi style="typo_Italique" rend="italic">Gil Blas.</hi> C’était à l’époque de ses hôpitaux… Arthur Rimbaud fut aussi parmi les familiers. Je l’accueillis dès son arrivée à Paris, avant de Banville, et garde de lui une fort intéressante correspondance datée d’Angleterre et de Belgique ; sans compter que Barthou, Ponchon et moi-même sommes les seuls à posséder un exemplaire du rare chef-d’œuvre de Rimbaud : <hi style="typo_Italique" rend="italic">Une saison en enfer</hi>.</p>
+  <p style="txt_Normal">J’approchai souvent aussi Leconte de Lisle Leconte de Lisle, hautain et superbe, que j’entends encore renseigner notre hôtesse, Mme Juliette Adam, sur l’identité du marin qui précedait, un soir, Pierre Loti : son frère Yves. Assurant son monocle, l’auteur des <hi style="typo_Italique" rend="italic">Poèmes barbares</hi> laissa tomber : « C’est son gaillard d’arrière !... »</p>
+  <p style="txt_Normal">Vous vouliez une perle…</p>
+  <p style="txt_Normal">Non, je n’ai point connu Maurice Barrès au Quartier Latin, en revanche ce fut lui qui me reçut à l’Académie.</p>
+  <p style="txt_Normal">Mon opinion sur le Quartier Latin d’aujourd’hui ? A ce propos, je vous dirai comme le personnage d’une comédie de Robert de Flers : « Le grand roi Louis-Philippe a bien changé, c’est sous lui que j’avais vingt ans… »</p>
+  <p style="txt_Normal">En prenant congé de nous, M. Jean Richepin nous donne ce piquant détail que c’est chez Mario Proth, rue Visconti, dans l’ancien hôtel de la Champmeslé, maîtresse de Racine, qu’il donna la primeur de sa célèbre <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, avant sa parution en librairie. L’extrait chosi par le maître était, il est vrai, la <hi style="typo_Italique" rend="italic">Mort des Dieux</hi>.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

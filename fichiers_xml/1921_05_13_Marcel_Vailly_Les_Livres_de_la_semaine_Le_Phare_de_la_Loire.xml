@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1921</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1921-05-13</term>
+        <term type="title">Les Livres de la semaine</term>
+        <term type="author">Marcel Vailly</term>
+        <term type="publisher">Le Phare de la Loire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Marcel Vailly, « Les Livres de la semaine », <hi style="typo_Italique" rend="italic">Le Phare de la Loire</hi>, 13 mai 1921, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Les amateurs de fortes sensations pourront se délecter à la lecture du nouveau volume du maître Jean Richepin, de l’Académie française, que vient de publier Flammarion sous le titre : <hi style="typo_Italique" rend="italic">Le Coin des Fous</hi> (prix, 7 fr.50)</p>
+          <p style="txt_Normal">Les deux mots : <hi style="typo_Italique" rend="italic">Contes horribles</hi>, ajoutés par Jean Richepin au titre de son livre, indiquent suffisamment le genre d’émotions qu’il réserve au lecteur. Et je vous garantis que l’illustre académicien fait bonne mesure. Bien des écrivains ont abordé, souvent avec succès, ce genre si spécial du conte de terreur. Nul n’a jamais dépassé la maîtrise de Jean Richepin. Son triple talent de poète, de romancier et de dramaturge est mis, là, au service d’une imagination absolument déchaînée, en même temps que d’une psychologie pénétrante qui vous remue jusqu’aux entrailles. L’horreur de ces contes — tels que l’on pourrait en vivre si cette terre était, un habitacle d'aliénés — réside moins dans les sujets, que dans l’art diabolique avec lequel l’auteur fait participer le lecteur, bon gré mal gré, à l’action de ces petits drames, et parvient à le faire douter si, oui ou non, il a bien sa tête à lui.</p>
+          <p style="txt_Normal">...Et c’est là que commence l’horreur.</p>
+          <p style="txt_Normal">Lisez <hi style="typo_Italique" rend="italic">Le Coin des Fous</hi>, délectez-vous cruellement à vous faire hérisser d’horreur le système pileux !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

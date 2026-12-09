@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1924</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1924-01-10</term>
+        <term type="title">La Plus forte</term>
+        <term type="author">Raymond Charpentier</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Raymond Charpentier, « La Plus forte », <hi style="typo_Italique" rend="italic">Comœdia, </hi>10 janvier 1924, p. 1-2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Cette manifestation de l'âme ardente de Xavier Leroux transporte nos mémoires aux confins d'une autre ère, celle d'avant-guerre. Le maître regretté, qui forma tant de bons musiciens parmi ceux d'aujourd'hui, s'était alors avidement jeté sur le nouveau poème que MM. Jean Richepin et Paul de Choudens avaient livré à sa toujours frémissante imagination. Il semait, comme dans une improvisation hallucinée, les thèmes générateurs de cette partition, hélas ! posthume. Puis, lissant vers l'arrière, de ce geste large et dominateur qui lui était propre, sa somptueuse crinière d'ébène et léonine, il cherchait dans nos yeux la joyeuse approbation qui ferait rebondir cet exubérant discours : « Un averti » aurait certainement pensé M. Maurice Maeterlinck en le voyant secouer fébrilement la poussière de son pas à la fois hâtif et déréglé la poussière de tous terrains.</p>
+          <p style="txt_Normal">Une semblable exaltation enfante parfois des chefs-d'œuvre, surtout au théâtre lyrique ; elle libère souvent en tous cas des ouvrages qui commandent l'émotion directe. Cet enthousiasme dans le travail s'expliquait d'ailleurs aisément : le triomphe quasi immédiat du<hi style="typo_Italique" rend="italic"> Chemineau</hi> ne pouvait qu'inciter les heureux auteurs à une sorte de récidive, au renouvellement d'un si fructueux exploit.</p>
+          <p style="txt_Normal">En fait, les premières esquisses de <hi style="typo_Italique" rend="italic">La plus forte</hi>, soudainement serties, nous avaient, à l'époque, paru d'une superbe et généreuse inspiration. Ces ébauches étaient bien, semblait-il, du même jet vigoureux et limpide, de la même verve passionnée que tel et tel lumineux développement du <hi style="typo_Italique" rend="italic">Chemineau</hi>. Et nous nous demandons maintenant, dans la douleur d'un souvenir éteint, pourquoi nous ne retrouvons plus exactement toutes les voluptueuses impressions de jadis.</p>
+          <p style="txt_Normal">Avons-nous donc vieilli jusque dans les profondeurs de notre sensibilité ?</p>
+          <p style="txt_Normal">Ou bien l'évolution musicale qui s'est précipitée depuis lors relègue-t-elle déjà dans un lointain passé les œuvres, qui l'ont trop négligée ? Peut-être aussi l'orbe si extraordinairement scintillant de ce compositeur, dont la personnalité rayonnait tout à l'entour, s'est-il évaporé avec l'âme incandescente qui en constituait le foyer. Mais ce qui a sans doute manqué surtout à <hi style="typo_Italique" rend="italic">La plus forte</hi>, c'est le temps nécessaire à son parachèvement. Si précieuse, si judicieuse, et si pieuse, si intelligente aussi que se soit avérée la collaboration de M. Henri Busser, il était, je crois, tout à fait impossible à quelque musicien que ce fût de se substituer à Leroux pour la mise au point d’une œuvre de Leroux. J'ignore en quel état notre cher disparu l'a laissée, cette œuvre. Nous avons ouï dire que la tâche, à peine ébauchée du côté de l'instrumentation, était en somme à peu près terminée pour le piano et pour les voix. Mais, tant que la partition d'orchestre n'aligne pas son point d'orgue final à côté de la signature — et encore ! — on ne saurait affirmer qu'un drame lyrique de cette envergure a revêtu son aspect définitif. Louons sincèrement M. Busser de l'effort charitable, et de toutes façons méritoire, qu'il eut l'honneur d'être appelé à accomplir grâce à la sagace vigilance des héritiers moraux du maître prématurément enlevé à notre affection.</p>
+          <p style="txt_Normal">Nous savions nous-même en quelle singulière estime celui-ci tenait le talent souple et l'adresse, d'ailleurs notoire, du chef d'orchestre de l'Opéra. Il serait en effet, certainement injuste d'incriminer le travail de M. Busser. De même, M. A. Catherine s'est dévoué de tout son cœur aux études musicales de <hi style="typo_Italique" rend="italic">La plus forte</hi> et, suivi de près par tous les exécutants, il a présenté l’ouvrage avec une autorité, une robustesse et un éclat que Leroux aurait pleinement, appréciés.</p>
+          <p style="txt_Normal">Après avoir déploré la brusque disparition de Leroux, sans doute peut-on supposer aussi que son texte ne l'avait pas, cette fois-ci, aussi largement favorisé que celui du <hi style="typo_Italique" rend="italic">Chemineau</hi>, par exemple, avec lequel il offre au demeurant de saisissantes analogies.</p>
+          <p style="txt_Normal">Aussitôt le rideau levé sur cet intérieur rustique, peuplé de gerbes, et ouvrant de larges horizons sur une campagne lourde de meules dorées, la ressemblance éclate ; mais les personnages n'ont pas une physionomie aussi nettement accusée et le dialogue ne contient pas, sauf à l'approche du dénouement, une égale quantité de véritable lyrisme.</p>
+          <p style="txt_Normal">Or, Leroux était au premier chef l'homme de la couleur violente et du dessin à larges traits appuyés. La preuve s'en rencontre une fois de plus ici. Le début poétique du second acte que M. Albert Carré a peint avec tant de bonheur et d'ingéniosité, cette aurore naissante dans la montagne d'Arverne ne dégage pas toute l'impression que le décor lui-même nous permettait à cet instant d'attendre. La musique reprend sa verve au moment de la lutte des deux hommes convoitant la jeune femme endormie. Puis, dès qu'arrive la scène suivante, toute de tendresse, l'intérêt se diffuse derechef.</p>
+          <p style="txt_Normal">Maints passages, pourtant, sont pleins de cette générosité, pas toujours absolument dépourvue de grandiloquence, mais qui n'en valut pas moins à Xavier Leroux l'admiration passionnée d'un nombreux public, en France comme au dehors…</p>
+          <p style="txt_Normal">Il est un peu tard maintenant pour raconter le sujet par le menu. Sachez toutefois que Julie, très jeune, épouse en deuxièmes noces d'un assez vieux paysan auvergnat, Pierre, s'enfuit de la maison pour échapper à la rivalité de la Terre ; car Pierre, délaissant sa compagne, n'a d'yeux et de virilité que pour la glèbe. Le second acte nous fera assister à une rencontre, dans la forêt, de Julie avec le bûcheron Jean, fils de Pierre, que ce dernier avait naguère chassé du toit paternel pour préparer la couche de Julie. Les jeunes gens ne se connaissent pas ; ils deviennent éperdument amoureux l'un de l'autre. Le troisième tableau constitue un hors-d'œuvre ; il est presque uniquement rempli par une fête auvergnate sur une place de village et bâti sur des thèmes locaux très caractéristiques. Danses et processions à la suite de quoi Julie donne, pour le dénouement, rendez-vous à son amant au Val d'Enfer, lieu tragique que ravine une formidable cascade.</p>
+          <p style="txt_Normal">Pierre attend Julie ; il lui révélera brutalement la personnalité de l'amant. Le désespoir la précipitera dans l'affreux torrent. Et, lorsqu'arrive enfin Jean, au moment du suicide, les auteurs concluent sur une idée opposée à celle qui fait l'objet du Chemineau, puisque Jean sera à son tour courbé sous l'asservissement de la Terre.</p>
+          <p style="txt_Normal">M. Albert Carré eut de nouvelles et remarquables trouvailles pour habiller ce drame. Les décors de la forêt et du Val d'Enfer, notamment, ont arraché les applaudissements de toute une assistance particulièrement difficile à éblouir sur la matière. </p>
+          <p style="txt_Normal">Raymond Charpentier.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

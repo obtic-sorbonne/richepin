@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1923_10</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">18/06/1923</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">Marius Arty-Leblond</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">L’Action</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Marius Arty-Leblond, « Jean Richepin », <hi style="typo_Italique" rend="italic">L’Action</hi>, 18 juin 1923, p. 1-2.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Dans cette galerie de portraits où le public aime voir se silhouetter les plus vibrantes figures de l’époque, la parution toute récente du nouveau volume de vers de Jean Richepin, <hi style="typo_Italique" rend="italic">Interludes</hi>, n'est pas la seule occasion de lui consacrer un article : sa magnifique activité, ses présidences, notamment celle du groupe France-Etranger, le mettent encore cette semaine au premier plan de l’actualité ; dernièrement, enfin, Emile Henriot dans une très jolie étude du <hi style="typo_Italique" rend="italic">Temps</hi> nous révélait ses Mémoires. La personnalité de Jean Richepin est une des plus saisissantes de notre temps amoureux de puissance.</p>
+  <p style="txt_Normal">On oublie généralement qu’il est un colonial. II est né en Algérie aux heures de conquête, et tout le faste du soleil et de la gloire militaire illumine son œuvre ardente, brutale et épique. <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi>, Les <hi style="typo_Italique" rend="italic">Gueux</hi>, <hi style="typo_Italique" rend="italic">Ie Chemineau</hi>, tous ces mots mêmes dont s’illustrent les couvertures de ses livres prennent un sens singulièrement plus fort et une couleur plus justement poétique quand ils s’éclairent de la nomaderie artiste de cet Orient qui lui inspira dès ses débuts <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>. Parce qu’il a écrit <hi style="typo_Italique" rend="italic">les Truands</hi> et célébré Villon, on a fait de lui une sorte de revenant lyrique du Moyen Âge alors qu’il est un des écrivains les plus représentatifs de notre siècle : de la Grande France impériale colonisatrice. Et c’est une des raisons pour lesquelles il se voit particulièrement aimé de tant de coloniaux : je me souviens d’avoir vu en mon enfance tous ses livres rangés dans une bibliothèque au-dessous de ceux de Victor Hugo et ce n’était pas à cause des vers ou il analysait les larmes, fût-ce les plus fécondes ; Robert Randau pourrait dire quelle influence il a exercée sur les virils Algériens.</p>
+  <p style="txt_Normal">Dans ses Mémoires, il se propose d’éployer « toutes ses vies ». Il a été bédouin, matelot, portefaix, « commensal des rois, {2} charmeur de reines de théâtre, suiveur des ambulants », professeur et débardeur avant de devenir académicien. Entre les jours où il déchargeait les navires sur les quais de Gènes ou de Naples et ceux ou « il entrât en vainqueur à Bullier aux acclamations d'une jeunesse délirante », il a fait le coup de feu de franc-tireur aux avant-postes de l’armée de Bourbaki. Ce trait lumineux de l’armée de Deuil éclaire, dès le seuil de sa carrière, le caractère national de sa vie diversement agitée, mais toujours généreuse. Je n’ai cessé de regretter qu'il n’ait pas été élu aux élections de 1914 où nous avions tant, besoin que le courage, l’intelligence lucide et le talent rythmé de cœur vinssent renforcer la politique ; je l'avais vu si souvent lancer parmi la foule conquise son éclatante parole au profit des opprimés de l’Europe, notamment des Polonais. Richepin est un des plus étincelants orateurs que j’ai jamais entendus ; il manque vraiment dans le Parlement où depuis la mort de Lamartine et de Hugo le peuple français n'a plus su envoyer de grands poètes. IL nous faut à la Chambre des poètes et du soleil La voix d’or de jeun Richepin y eût fait merveille toutes les fois qu’il se fût agi d’y évoquer les croisades des Français allant déchaîner les peuples et les races sur les grand’routes d’Europe, d’Asie et d'Afrique.</p>
+  <p style="txt_Normal">Marius-Ary Leblond.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

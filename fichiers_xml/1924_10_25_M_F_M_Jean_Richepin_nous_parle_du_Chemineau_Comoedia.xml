@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1924</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1924-10-25</term>
+        <term type="title">M. Jean Richepin nous parle du Chemineau</term>
+        <term type="author">M.F.</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">M.F., « M. Jean Richepin nous parle du <hi style="typo_Italique" rend="italic">Chemineau</hi> », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 25 octobre 1924, p. 2. </head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Le Chemineau</hi> retourne à l'Odéon. Il fut créé sur la scène du second Théâtre national en 1897. Quand M. Gavault quitta l'Odéon, il emmena Le Chemineau à la Porte-Saint-Martin et au Nouvel-Ambigu.</p>
+          <p style="txt_Normal">M. Lehmann l'a laissé revenir à l'Odéon.</p>
+          <p style="txt_Normal">M. Jean Richepin dirige lui-même les répétitions avec ce brio et cette flamme qui lui ont gardé tout l'entrain de sa jeunesse.</p>
+          <p style="txt_Normal">Nous demandons à l'auteur de <hi style="typo_Italique" rend="italic">La Glu</hi> quelques souvenirs sur la création du <hi style="typo_Italique" rend="italic">Chemineau</hi>.</p>
+          <p style="txt_Normal">— J'avais présenté <hi style="typo_Italique" rend="italic">Le Chemineau</hi>, nous dit l'éminent académicien, à la Comédie-Française. Mais l'on me répondit que l'on n'avait que faire d'une pièce paysanne. Je l'offris à Coquelin. Il était alors prêt à partir pour une tournée en Amérique. Coquelin me répondit : « Ça ne passera pas la rampe ! » Sur ces entrefaites, Decori me demanda si je pouvais le faire engager à l'Odéon. Je pensai à Decori pour le rôle du Chemineau, et je fis accepter l'un et l'autre par Antoine et Porel. Decori m'avait bien fait une objection : « C'est une pièce en vers, mais je ne sais pas dire les vers ! En quelques jours, je le lui appris, et comme il avait une voix admirable, il sut les dire merveilleusement. Tout cela est loin, mais aujourd'hui il y a quelque chose de tout nouveau qui accompagne <hi style="typo_Italique" rend="italic">Le Chemineau</hi>, une musique de scène de mon fils Tiarko.</p>
+          <p style="txt_Normal">M. Tiarko Richepin intervient :</p>
+          <p style="txt_Normal">– Mon père oublie de vous dire que la plupart des mélodies dont je me suis inspiré sont de lui, aussi ma musique lui doit-elle encore beaucoup. J'ai composé une ouverture, des préludes pour chaque acte et une musique de scène qui s'unit souvent à faction du drame.</p>
+          <p style="txt_Normal">Une note sonne faux à la timbale. M. Tiarko Richepin se précipite à l'orchestre, la voix de M. de Rigoult qui y reprend le rôle du Chemineau s'élève émouvante : « Va, chemineau, chemine ! »</p>
+          <p style="txt_Normal">M. de Rigoult a pour partenaires MM. Dervigny. Lucien Hector, Georges Adel, Valtier, Lehmann, Georges Cusin, Maurice Cavenne : Mmes Duret. Valentine France, Delbo, Mlles Simonot, Dazy, Meynier, Mireille. - M. F.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

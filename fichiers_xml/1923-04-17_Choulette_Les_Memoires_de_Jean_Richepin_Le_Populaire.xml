@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1923_5</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">17/04/1923</term>
+        <term type="title">Les Mémoires de Jean Richepin</term>
+        <term type="author">Choulette</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Populaire</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Choulette, « Les Mémoires de Jean Richepin », <hi style="typo_Italique" rend="italic">Le Populaire</hi>, 17 avril 1923, p. 2.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Jean Richepin, académicien septuagénaire, va publier ses mémoires de <hi style="typo_Italique" rend="italic">gueux</hi>. M. Emile Henriot, dans le Temps d'hier, raconte qu'il en a déjà écrit vingt mille lignes. Elles seront savoureuses, si elles, sont sincères. Peut-être le seront-elles. Leur titre en tout cas est alléchant ! <hi style="typo_Italique" rend="italic">Toutes mes vies</hi>.</p>
+  <p style="txt_Normal">Toutes ? Tant mieux. Et que d'aventures que l'on a crues légendaires ! Richepin chemineau, sous la besace, Richepin jonglant, au nez de ses geôliers ébaubis, avec les strophes fanfaronnes de ses <hi style="typo_Italique" rend="italic">Gueux</hi>, ou méditant, comme Villon, sur la paille humide des cachots, Richepin matelot, bédouin, portefaix, commensal des rois, charmeur de reines de théâtre, suiveur de cirques ambulants, professeur, soldat, débardeur ; ici, jetant le coup de feu du franc-tireur aux avant-postes de l'armée de Bourbaki ; ailleurs, déchargeant les navires sur les quais de Gênes ou de Naples ; là, penché sous l'abat-jour de l'étudiant, préparant une licence à l'Ecole normale ; entrant en vainqueur à Bullier, aux acclamations d'une jeunesse délirante ; buvant un verre à des terrasses de cafés, entre Verlaine et Ponchon ; le Richepin « bon bougre et gentil copain » des années 80, chanté par le pauvre Lélian ; le Richepin disert des conférences, versant à des oreilles virginales le trop plein épuré de sa science universelle ; le truculent candidat des élections législatives de 1914, au geste éloquent comme la parole ; l'académicien enfin, s'ingéniant, sous l'habit vert, à ouvrir l'accès du Dictionnaire aux nerveuses beautés de la langue verte... »</p>
+  <p style="txt_Normal">Voilà qui est bien évoqué par M. Emile Henriot. Ce qui suit est-il si nouveau qu'il y paraît ? Richepin a raconté au rédacteur du Temps :</p>
+  <p style="txt_Normal">Nous avions dîné chez Hugo. Il y avait Flaubert. Après le dîner, le maître lut des vers inédits. Flaubert était dans un coin, béant, hébété d'admiration, se tapant les cuisses à tour de bras, incapable de manifester son émotion autrement que par ces seuls mots, à voix basse : « Ah ! le cochon !... Ah ! le cochon !... »</p>
+  <p style="txt_Normal">J'ai lu cette anecdote ailleurs et jadis, il y a quelque quinze ans, dans un article de Maurice Talmeyr, publié par la Revue hebdomadaire. Et je crois bien me souvenir que le poème qui provoqua, chez le bon grand Flaubert l'expression aussi pittoresque d'une admiration si profonde, était le septième des <hi style="typo_Italique" rend="italic">Sept merveilles du monde</hi>, <hi style="typo_Italique" rend="italic">les Pyramides</hi>.</p>
+  <quote rend="quotation" style="txt_Citation">Ainsi parlent, le soir, dans la molle clarté. </quote>
+  <quote rend="quotation" style="txt_Citation">Ces monuments, les sept étonnements de l'homme,</quote>
+  <p style="txt_Normal">Jean Richepin survit à Sarah Bernhardt, sa contemporaine à quelques années près en plus et qui lui assura sou premier grand succès, sérieux, qui le lança, peut-on dire, quand elle joua son drame en vers, <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>. Richepin, qui fut toujours un admirable déclamateur, donnait la réplique à la grande tragédienne et, plus hindou que nature, jouait dans sa propre pièce.</p>
+  <p style="txt_Normal">Et, dans le même temps, il rendit à Sarah un service. </p>
+  <p style="txt_Normal">Une ancienne amie de celle-ci, Marie Colombier, venait de publier – de publier sous son nom, mais c'est Paul Bonnetain qui les avait écrits - les <hi style="typo_Italique" rend="italic">Mémoires de Sarah Barnum</hi>, un livre épouvantable de méchanceté et auprès duquel, de surplus, la Garçonne est un monument de chasteté. Sarah Bernhardt répliqua en publiant les <hi style="typo_Italique" rend="italic">Mémoires de Marie Pigeonnier</hi>, mais c'est Jean Richepin qui les écrivit. Et ils étaient de bonne encre, eux aussi. En retrouvera-t-on, dans Toutes mes vies, le souvenir ? </p>
+  <p style="txt_Normal">Choulette.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

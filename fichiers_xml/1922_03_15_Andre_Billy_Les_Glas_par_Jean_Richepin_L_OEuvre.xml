@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1922</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1922-03-15</term>
+        <term type="title">“Les Glas” par Jean Richepin</term>
+        <term type="author">André Billy</term>
+        <term type="publisher">L’Œuvre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">André Billy, « “Les Glas” par Jean Richepin », <hi style="typo_Italique" rend="italic">L’Œuvre,</hi> 15 mars 1922, p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Quand j'étais adolescent et que j'aimais flâner dans un Paris qui n'était pas encore celui des voitures à pétrole, je poussais volontiers ma promenade jusqu'au passage des Princes où j'étais attiré par la vitrine d'un marchand de photographies, et, là, je m'abîmais dans la contemplation des portraits signés Reutlinger ou Dornac, mais il en était deux sur lesquels mes yeux de quinze ans se reposaient avec une particulière complaisance. Ce n'étaient pas, comme vous pourriez le croire, ceux de Mlle Liane de Pougy ou de Mlle Caroline Otéro ; c'étaient les portraits de Jules Lemaitre et de Jean Richepin. Je les revois très bien. Jules Lemaître se montrait de trois quarts et seulement jusqu'à la moitié du buste. Il portait une vareuse d'artiste. Jean Richepin, représenté de face et visible jusqu'aux genoux, portait aussi une vareuse mais d'une, élégance plus raffinée et boutonnée par beaucoup de petits boutons. L'un de ses bras tombait tout droit tandis que l'autre main, fort belle, s'accrochait à la hanche, dans une pose fière et un peu apprêtée. La tète était, cela va sans dire, léonine. A quoi bon la décrire ? Tout le monde se la rappelle d'autant mieux qu'elle n'a presque pas changé. Mes regards allaient donc de Jules Lemaitre à Jean Richepin, de Jean Richepin à Jules Lemaître, et je rêvais... Serais-je un nouveau Jean Richepin ? Serais-je un nouveau Jules Lemaître ? J'avais déjà pour l'auteur des <hi style="typo_Italique" rend="italic">Contemporains</hi> une admiration nuancée de je ne sais quelle confuse tendresse ; pourtant cette modeste vie de professeur devenu académicien par la critique m'éblouissait beaucoup moins, je l'avoue, que l'existence légendaire du poète des Gueux. Aussi me décidais-je à être Jean Richepin, malis avec le sentiment vague, avec le remords de commettre à l'égard de Jules Lemaître une espèce de trahison... Dans la suite, ces folles ambitions m'ont naturellement quitté. Toutefois l'image du poète et celle du critique sont demeurées voisines au fond de ma mémoire et je ne puis évoquer le visage de Jean Richepin sans que m'apparaissent aussitôt les deux photographies du passage des Princes.</p>
+          <p style="txt_Normal">Jules Lemaître, qui était « épaté » par Jean Richepin quoiqu'il s'en défendît, lui reprochait de l'outrance et de l'affectation ; il s'offusquait que cet ancien élève de l'Ecole Normale Supérieure affichât des allures bohèmes et tînt des propos blasphématoires, et il mettait cela sur le compte d'un certain goût un peu puéril pour la mise en scène. Eh bien, je crois que si Lemaître avait vécu assez pour lire <hi style="typo_Italique" rend="italic">Les Glas</hi>, il aurait changé d'opinion sur ce point. Il aurait reconnu, car sa bonne foi est irrésistible, qu'il n'y avait dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, dans <hi style="typo_Italique" rend="italic">Les Caresses</hi>, <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi>, aucun parti-pris artificiel et qu'une attitude d'esprit, qui se maintient si ferme et si cohérente de vingt-cinq à soixante et treize ans, ne peut pas être une attitude empruntée ni contrefaite Le poète qui s'écriait, il y a près d’un demi-siècle, avec une intonation que résonne depuis n'a su reproduire : </p>
+          <quote rend="quotation" style="txt_Citation">J’ai les os fins, la peau jaune, des yeux de cuivre, </quote>
+          <quote rend="quotation" style="txt_Citation">Un torse d'écuyer et le mépris des lois,</quote>
+          <p style="txt_Normal">est bien le même qui déclare aujourd'hui :</p>
+          <quote rend="quotation" style="txt_Citation">... Ce monde et moi nous fûmes beaux, </quote>
+          <quote rend="quotation" style="txt_Citation">Vaillants, gais, nous saurons l'être encore, je pense. </quote>
+          <quote rend="quotation" style="txt_Citation">La mort, pour m'effrayer, peut se mettre en dépense, </quote>
+          <quote rend="quotation" style="txt_Citation">Elle n'en sera pas, certes, le bon marchand. </quote>
+          <quote rend="quotation" style="txt_Citation">Voilà déjà deux fois que sa faux, m'ébréchant, </quote>
+          <quote rend="quotation" style="txt_Citation">A sifflé sous mes pieds sans me jeter par terre. </quote>
+          <quote rend="quotation" style="txt_Citation">Tintez, les glas ! Ces mots de tragique mystère </quote>
+          <quote rend="quotation" style="txt_Citation">Qu'elle bégaie au bout de vos langues d'airain,</quote>
+          <quote rend="quotation" style="txt_Citation">J’en ai compris le sens et l'ai trouvé serein.</quote>
+          <quote rend="quotation" style="txt_Citation">O gueule de la mort, bâille donc toute grande, </quote>
+          <quote rend="quotation" style="txt_Citation">Bâille ! tu n'auras plus ma terreur en offrande.</quote>
+          <p style="txt_Normal">De l'âge où ils furent écrits ces vers tirent une autre beauté que formelle. J'y distingue mieux qu'une bravade, qu'un effet de mots. Le poing brandi et la phrase en apostrophe ne me cachent pas la parfaite sérénité de l'âme dont ils sont le signe indirect mais véridique. J'y reconnais le stoïcisme d'un Moréas, de ce Moréas qui disait sur son lit de mort : « Romantisme, classicisme, tout ça, c'est des blagues » et qui n’eût donc pas reproché à Richepin son romantisme, mais qui l'eût embrassé comme un frère barbare, adepte du même culte de la Beauté aux mille visages : </p>
+          <quote rend="quotation" style="txt_Citation">Beauté, masque divin, le seul que mon blasphème</quote>
+          <quote rend="quotation" style="txt_Citation">N'osa pas souffleter de verbes insultants, </quote>
+          <quote rend="quotation" style="txt_Citation">Puisque c'est vers ta bouche à l'éternel printemps </quote>
+          <quote rend="quotation" style="txt_Citation">Que l'éternel essaim de mes rêves essaime, </quote>
+          <quote rend="quotation" style="txt_Citation">Beauté, fleur qui n'éclos jamais, fleurant quand même, </quote>
+          <quote rend="quotation" style="txt_Citation">Eau toujours près de sourdre et dont toujours t'attends </quote>
+          <quote rend="quotation" style="txt_Citation">Le frais baiser promis à mes vœux haletants, </quote>
+          <quote rend="quotation" style="txt_Citation">Beauté, spectre menteur, apprends combien je t’aime !</quote>
+          <p style="txt_Normal">« Spectre menteur » ! Le blasphème y est bien, mais corrigé, mais annulé par une formule d'adoration qui, sous la plume du vieux poète irréductible, prend un sens singulièrement émouvant et pathétique.</p>
+          <p style="txt_Normal">Négateur exaspéré des lois morales et des convenances sociales, Jean Richepin mourra dans. l'impénitence finale. Il veut qu'on e sache, il le crie, et, craignant qu'au dernier instant son cerveau épuisé ne lui joue quelque mauvais tour, il l'avertit :</p>
+          <quote rend="quotation" style="txt_Citation">Que si, toi-même enfin m'e lâchant sans défense. </quote>
+          <quote rend="quotation" style="txt_Citation">Je dois près de ma mort retomber en enfance, </quote>
+          <quote rend="quotation" style="txt_Citation">A tous mes patata d'alors et patati </quote>
+          <quote rend="quotation" style="txt_Citation">J'oppose, ici d'avance un formel démenti.</quote>
+          <p style="txt_Normal">Voilà donc une affaire réglée. Jean Richepin ne se convertira ni à Dieu ni au monde. Et l'on pourra lui passer pour l'ensevelir son bel habit brodé d'académicien, rien n'y fera, il sera réfractaire jusqu'à la fin de la dernière étape. Pour moi, je trouve cela, très bien, très crâne., très sympathique. Oh ! ce n'est pas dans le goût du jour, mais justement c'est d'autant mieux. Et je ne laisserai pas passer cette occasion de protester une fois de plus contre la littérature d'enfants sages qu'on nous fait depuis une quinzaine d'années sous prétexte de classicisme, de retour à l'ordre, à l'équilibre, etc., et qui nous a valu la maladie « dadaïste ».</p>
+          <p style="txt_Normal">Une des raisons pour lesquelles la littérature a perdu presque tout son crédit auprès de la bourgeoisie, c'est qu'elle-même est devenue bourgeoise et conservatrice en diable, qu'elle est devenue une littérature de classe. Que le dernier représentant d'une génération qui vécut les derniers beaux jours du prestige et de l'indépendance romantiques, qu'un Richepin éprouve tout à coup le besoin de lancer son bicorne par-dessus, la Coupole et de publier un testament d’anarchie philosophique, il faut donc s’en réjouir comme d’un bon exemple donné aux jeunes qui vont venir et qui auront à restaurer les lettres dans leur ancienne souveraineté.</p>
+          <p style="txt_Normal">Il est des lois pourtant que le poète des <hi style="typo_Italique" rend="italic">Glas</hi> n'a de sa vie songé à enfreindre : ce sont celles de la prosodie hugolienne. Pardon, je me trompe : vous trouverez aux pages 105 et suivantes quelques curieux essais de libération rythmique, mais humoristiques :</p>
+          <p style="txt_Normal">C'est absurde, cauchemaresque, </p>
+          <quote rend="quotation" style="txt_Citation">Grotesque, </quote>
+          <quote rend="quotation" style="txt_Citation">Presque.</quote>
+          <quote rend="quotation" style="txt_Citation">En vérité, est-ce que </quote>
+          <quote rend="quotation" style="txt_Citation">On ira me prendre au sérieux ?</quote>
+          <quote rend="quotation" style="txt_Citation">Non ! Eh bien, tant mieux !</quote>
+          <p style="txt_Normal">Accès passager. La vieille discipline reprend vite ses droits. Aussi bien ne suis-je pas sûr du tout que ce mot puisse s'appliquer à des règles permettant un si riche déploiement de fantaisie verbale ; je ne suis pas sûr du tout que la discipline poétique d'un Richepin ne soit pas la plus souple et la plus complaisante des disciplines. Héritée du père Hugo, elle a pourtant l'air d'avoir été taillée tout exprès pour lui. Il y est extraordinairement à l'aise, il y fait merveille. Ses tours d'acrobatie et de jonglerie nous le montrent au mieux de sa forme, comme disent les sportifs. Nulle part on n'aperçoit trace d'essoufflement, ou d'ankylose.</p>
+          <p style="txt_Normal">Du beau travail, en vérité. Applaudissons. Agitons nos chapeaux en l'honneur du prodigieux virtuose. Et saluons aussi très bas le vieux connétable à la haute prestance.</p>
+          <p style="txt_Normal">André Billy</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

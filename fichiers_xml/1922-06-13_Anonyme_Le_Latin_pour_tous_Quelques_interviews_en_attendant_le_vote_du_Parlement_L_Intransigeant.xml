@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1922_8</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">13/06/1922</term>
+        <term type="title">Le Latin pour tous ? – Quelques interviews, en attendant le vote du Parlement</term>
+        <term type="author">Anonyme</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">L’Intransigeant</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Anonyme, « Le Latin pour tous ? – Quelques interviews, en attendant le vote du Parlement », <hi style="typo_Italique" rend="italic">L’Intransigeant</hi>, 13 juin 1922, p. 1-2.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">La Chambre reprend demain cette discussion de la réforme de l'enseignement secondaire, qui valut, à la dernière discussion, un beau succès littéraire, à M. Bracke, député socialiste, et défenseur du latin. </p>
+  <p style="txt_Normal">Il semble d’ailleurs qu’à la Chambre et à la ville la question soit jugée et que les latinistes aient gagné leur cause. </p>
+  <p style="txt_Normal">Voici au demeurant, à titre documentaire, quelques opinions extra-parlementaires, premiers documents d’une enquête. Sommaire rapidement menée dans tous les milieux</p>
+  <p style="txt_Normal" rend="TEI_local_centre_gras">M. JEAN RICHEPIN </p>
+  <p style="txt_Normal">De M. Jean Richepin, un de nos meilleurs latinistes et peut-être le plus fervent, l’opinion n’était pas douteuse. « Tout ce qu’on pourra faire pour développer l’enseignement de cette langue, il faut le faire », nous dit-il, en nous rappelant ce que nous n’avions pas oublié, qu’avant la {2} guerre il était à la tête d'un mouvement « pur latin », si l’on peut dire, qui, par conférences, tracts et brochures, s'efforçait de faire pénétrer partout cette idée que l’enseignement de la langue latine est à la base de toute culture vraiment digne de son nom. </p>
+  <p style="txt_Normal">« Loin de la limiter, il faut l’étendre, et donner à tous les cerveaux à quelque milieu qu’ils appartiennent ; je suis partisan, moi, de l’égalisation des intelligences par en haut. »</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1924</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1924-10-31</term>
+        <term type="title">“Le Chemineau” de M. Jean Richepin</term>
+        <term type="author">Raoul Brunel</term>
+        <term type="publisher">L’Œuvre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Raoul Brunel, « “Le Chemineau” de M. Jean Richepin », <hi style="typo_Italique" rend="italic">L’Œuvre, </hi>31 octobre 1924, p. 6.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La partition que M. Tiarko Richepin a écrite pour la reprise de la pièce de son père à l’Odéon, et dont mon ami Sec, l’autre jour, m'a laissé le soin de vous parler, mérite d'être étudiée à part, comme une œuvre musicale véritable.</p>
+          <p style="txt_Normal">Elle comporte une douzaine de morceaux, un prélude pour chacun des cinq actes, et diverses interventions de musique de scène. Toute cette partition, bien entendu, est totalement différente de celle que Xavier Leroux écrivit lorsque Jean Richepin transforma sa pièce en drame lyrique pour l’Opéra-Comique. Elle utilise, et fort habilement, des chants populaires que le poète avait imaginés lui-même lors de la première présentation du <hi style="typo_Italique" rend="italic">Chemineau</hi> à l'Odéon. C'est le cas pour le prélude, d'un caractère large et qui fleure bon l'atmosphère rurale. Un délicieux commentaire du quatuor souligne l'entretien du chemineau et de Toinette. Le prélude du deuxième acte est d'un caractère charmant : le solo de violon, accompagné par la harpe, avec une courte intervention de la flûte, a ravi le public, qui réclamait qu'il fût bissé. Au troisième acte, un duo des deux ivrognes représente la farce lyrique la plus drôle qu'on puisse imaginer, et révèle en M. Tiarko Richepin un musicien comique qui s'ignore peut-être ; il n'y a pas ici que la forme, curieusement appropriée, de la déclamation ; le choix des timbres de l'orchestre, où la petite flûte dialogue avec le trombone, révèle une habileté de facture peu commune. Il en est de même du prélude du quatrième acte, qui évoque les tours de sorcellerie, et de la courte musique de scène qu'on rencontre plus loin, à ce même propos. Le prélude du dernier acte, construit sur un thème populaire, est établi avec une rare habileté, et le retour de l'intermezzo du deuxième acte, à l'occasion de la mort du vieillard, a produit un effet aussi puissant que certaines pages de l’Arlésienne. Il faut ajouter que M. André Cadou, dans la direction de son orchestre, a apporté le sens musical le plus délicat, et, tout comme le jeune compositeur, la plus remarquable intelligence de ce que doit être l'intervention de la musique de scène au théâtre. — RAOUL BRUNEL.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1922</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1922-12-26</term>
+        <term type="title">Vieux bouquins et bouquinistes</term>
+        <term type="author">Jean Bernard</term>
+        <term type="publisher">Journal d’Orient</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Bernard, « Vieux bouquins et bouquinistes », <hi style="typo_Italique" rend="italic">Journal d’Orient</hi>, 26 décembre 1922, n.p.</head>
+          <p style="txt_Normal">Il y a longtemps qu’on ne trouve plus de livres rares dans les boîtes des bouquinistes des quais, ou dans les magasins de librairies de provinces, quand un fureteur découvre quelque édition de valeur, c’est un événement ? Cela est d’autant plus regrettable pour les bibliophiles que ces volumes atteignent parfois des prix très élevés. Vous vous en apercevrez si vous feuilletez « Le Miroir des livres antiques et nouveaux » d’Escofier, qui est une sorte de catalogue périodique des plus curieux. Nous y voyons notamment une plaquette de Victor Bouton : « L’Espagnolette de Saint Leu, sur le suicide à ce qu’on a essayé de faire croire du prince de Condé Victor Bouton donne des détails sur la maîtresse du prince, la baronne de Feuchères et il recopie une partie du rapport de la police secrète, il fournit de nombreux détails qui rendent le crime à peu près certain. Ce qui n’empêche pas la justice d’alors de conclure au suicide et Louis-Philippe de recevoir à la cour Mme de Feuchères qui était une aventurière et une femme de mauvaise vie. En revanche ce fut le jeune duc d’Aumale qui hérite.</p>
+          <p style="txt_Normal">Cette plaquette, écrite à la main et dont il n’existe qu’un unique exemplaire est coté 1.400 francs. Ce n’est pas pour rien. La vie est chère, les beaux livres ne sont pas bon marché non plus. Voici les « heures parisiennes » d’Alfred Delvau, qu’on achetait, il y a quelques années pour un louis et qu’on nous offre maintenant 1.200 francs. Il est vrai qu’il y a la taxe de luxe et que l’exemplaire est sur papier de Hollande avec 25 eaux-fortes sur chine. Vous savez, sans doute, que Delvau eut des démélés avec la censure impériale, qui exigea de nombreuses impressions, l’exemplaire dont je parle contient des passages défendus en 1866. Les millionnaires peuvent s’offrir, pour 2.150 francs, les trois volumes de Scarron de l’édition Janet 1796. Si le collectionneur ne recule pas devant 6.000 francs, il pourra posséder les « Essais » de Montaigne de 1595, édition publiée par Mlle de Gournay, la fille adoptive du célèbre philosophe. </p>
+          <p style="txt_Normal">Il est évident que l’on trouvat ce volume sur les quais ou chez les bouquinistes de province et qu’on le payât 20 francs, on ferait une vraie trouvaille. Cela s’est vu mais il y a longtemps ; aujourd’hui les bouquinistes sont trop avertis. </p>
+          <p style="txt_Normal">Mais Montaigne, c’est un ancêtre. Voici un contemporain que beaucoup d’entre nous ont connu Emile Goudeau, qui fut le compagnon attardé d’une romancière connue, femme charmante, écrivain délicat, mais qui n’avait pas la notion des différences d’état civil. Emile Goudeau avait bien la moitié de son âge, et les deux fiancés, qui ne s’épousèrent jamais, furent unis par une amie fantasque qui bénit leur sofa morganotique et qui leur laissa par héritage une rente d’une douzaine de mille francs, tant que durerait cette liaison, qui se – malgré quelques journées d’orage accompagnés de coups d’ombrelle – se prolongea jusqu’à la fin de la romancière amoureuse. Emile Goudeau conduisit le deuil de cette excellente femme morte en odeur de la régularité et qui était sympathique, le cœur sur la main. Je la vois encore à soixante-dix ans passés ; vêtue de blanc et coiffée d’un chapeau délicieux formé de deux tourterelles qui se becquettaient. </p>
+          <p style="txt_Normal">Pour en revenir à Emile Goudeau, un exemplaire des « Chansons de Paris et d’ailleurs » édité en 1896 par Charpentier, sur Japon, est coté 2000 francs. Il est illustré de 57 aquarelles originales de Vanteyne, ce qui fait de ce recueil de poésie un objet d’art. </p>
+          <p style="txt_Normal">Goudeau, cela nous reporte en 1874 à la publication de son premier volume, « Fleurs de bitume », qui parut presque en même temps que « La Chanson des Gueux » de Richepin et « Les Chansons joyeuses » de Maurice Bouchor. Ces trois poètes étaient jeunes, ils avaient à peine vingt ans. Emile Goudeau penchait déjà du côté de la bohème ; c’était le temps où le nez de Raoul Ponchon commençait à rougir devant les vieilles bouteilles ; Jean Richepin se donnait pour fils de Touraniens et raillait l’académie ; Maurice Bouchor, possédant une grosse fortune, se procurait le plaisir de vivre au quartier Latin. Je cous ai dit l’autre jour sa détresse.</p>
+          <p style="txt_Normal">Jean-Bernard. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1922</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1922-03-10</term>
+        <term type="title">Les poèmes</term>
+        <term type="author">Marius André</term>
+        <term type="publisher">La Muse française</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Marius André, « Les poèmes », <hi style="typo_Italique" rend="italic">La Muse française</hi>, 10 mars 1922, p. 131-132.</head>
+          <p style="txt_Normal">Jean RICHEPIN : <hi style="typo_Italique" rend="italic">Les Glas</hi> (E. Flammarion). — O. W. de L. MILOSZ :</p>
+          <p style="txt_Normal">La confession de Lemuel (La Connaissance). — Pierre JALABERT :</p>
+          <p style="txt_Normal">La Vie enthousiaste (Garnier frères).</p>
+          <p style="txt_Normal">On aimerait, par pitié, à ne plus rien dire de cette vieille lyre désaccordée si l'auteur, qui fut le plus nuisible des Tyrtées en pantoufle et des bourreurs de crâne de l'arrière, ne continuait de parader et si une partie de la presse ne s'obstinait à le traiter de grand poète. Il n'a pas encore cessé d'être dangereux puisqu'il s'impose et qu'on l'impose à l'attention du public moutonnier.</p>
+          <p style="txt_Normal">M. Jean Richepin nous apprend qu'il a soixante-treize ans et qu'il vient d'échapper deux fois à la mort, ce dont on ne peut que le féliciter. Il a connu les minuits qui plombent l'âme,</p>
+          <quote rend="quotation" style="txt_Citation">Ces minuits glacés, où la mort réclame</quote>
+          <quote rend="quotation" style="txt_Citation">Ce qu'on lui vola.</quote>
+          <p style="txt_Normal">C'est de la hantise « de ces minuits-là » que sont nés ces poèmes :</p>
+          <quote rend="quotation" style="txt_Citation">Si tes glas, ô Mort, tintent dans ce livre</quote>
+          <quote rend="quotation" style="txt_Citation">Qu'un crêpe voila,</quote>
+          <quote rend="quotation" style="txt_Citation">C'est qu'il fut écrit aux mornes journées</quote>
+          <quote rend="quotation" style="txt_Citation">Qui n'ont plus pour fleurs que les solanées</quote>
+          <quote rend="quotation" style="txt_Citation">De ces minuits-là !</quote>
+          <p style="txt_Normal">Il aurait mieux fait de ne rien écrire ou de jeter son manuscrit au feu ; non, certes, que la maladie et la mort doivent être exclues de la poésie. Mais il est pénible de lire, en pareilles matières, certaines outrances et fautes de goût, plus pénible encore d'avoir à les relever publiquement.</p>
+          <p style="txt_Normal">M. Richepin ne mourra pas comme les autres hommes. Il veut et aura une mort frénétiquement romantique ; ce sera la catastrophe cosmogonique la plus épouvantable qu'on puisse imaginer : le monde {132} mourra avec lui. Tout simplement. Il demande aux glas de tinter en lui et autour de lui, et, ajoute-t-il aussitôt,</p>
+          <quote rend="quotation" style="txt_Citation">Tintez aussi pour ce vieux monde fou d'orgueil,</quote>
+          <quote rend="quotation" style="txt_Citation">Avec qui je me suis saoulé d'apothéoses,</quote>
+          <quote rend="quotation" style="txt_Citation">Et dont bientôt, malgré le phénol et les roses,</quote>
+          <quote rend="quotation" style="txt_Citation">Va puer le cadavre affreux, grouillant de vers.</quote>
+          <p style="txt_Normal">Mais il n'a pas peur de la mort. Est-il pareil au sage dont lien ne trouble la fin et qui s'endort du dernier sommeil « comme au soir d'un beau jour ? »</p>
+          <p style="txt_Normal">Non, c'est le vieux clown qui grimace et ricanne en essayant de sourire. La mort est une vieille à la face camuse. Peu importe !</p>
+          <quote rend="quotation" style="txt_Citation">Tintez les glas : je suis don Juan. C'est une femme</quote>
+          <p style="txt_Normal">C'est une femme. Alors ce sera une amante. Il bombe le torse, la provoque, l'empoigne et lui adresse un discours délirant qui se termine par ces vers d'une syntaxe douteuse :</p>
+          <quote rend="quotation" style="txt_Citation">Viens ! A ton raide corps enlaçant mon corps souple,</quote>
+          <quote rend="quotation" style="txt_Citation">Cependant que, lascifs, la valse nous accouple,</quote>
+          <quote rend="quotation" style="txt_Citation">Tu verras mes regards aux luisants coutelas</quote>
+          <quote rend="quotation" style="txt_Citation">Flamber encor de rut (Tintez, joyeux, les glas ! )</quote>
+          <quote rend="quotation" style="txt_Citation">Et que j'ai pour bouquet à la danse macabre</quote>
+          <quote rend="quotation" style="txt_Citation">Vers ton sexe aboli mon désir qui se cabre,</quote>
+          <quote rend="quotation" style="txt_Citation">Rouge, et, dans son espoir d'aurore jamais las,</quote>
+          <quote rend="quotation" style="txt_Citation">Changeant en angélus les glas. Tintez, les glas !</quote>
+          <p style="txt_Normal">Il appelle cela « mourir en beauté ». Et c'est sinistre. Bien affligeante, et sinistre aussi, cette Prière que M. Richepin, à peu près convaincu</p>
+          <quote rend="quotation" style="txt_Citation">De n'avoir plus à vivre autant qu'il a vécu,</quote>
+          <p style="txt_Normal">adresse à ses cinq sens et qu'il termine par cette Prière à son cerveau :</p>
+          <quote rend="quotation" style="txt_Citation">Et maintenant, toi, mon cerveau, leur majordome,</quote>
+          <quote rend="quotation" style="txt_Citation">Avec l'autorité qui fait notre orgueil d'homme,</quote>
+          <quote rend="quotation" style="txt_Citation">Du haut de mes soixante et treize ans, aujourd'hui,</quote>
+          <quote rend="quotation" style="txt_Citation">Crache au Monde ce que tu penses, Toi, de lui !</quote>
+          <p style="txt_Normal">Inutile d'aller plus loin ; ces deux citations suffisent. Devant de pareilles élucubrations un silence unanime s'imposait. Nous nous y serions volontiers associé par estime pour les qualités de poète que M. Richepin eut dans sa jeunesse.</p>
+          <p style="txt_Normal">***</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

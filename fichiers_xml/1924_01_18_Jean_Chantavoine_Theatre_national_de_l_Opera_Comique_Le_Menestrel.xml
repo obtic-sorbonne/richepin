@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1924</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1924-01-18</term>
+        <term type="title">Théâtre national de l’Opéra-Comique</term>
+        <term type="author">Jean Chantavoine</term>
+        <term type="publisher">Le Ménestrel</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Chantavoine, « Théâtre national de l’Opéra-Comique », <hi style="typo_Italique" rend="italic">Le Ménestrel</hi>, 18 janvier 1924, p. 23.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Lasse de se voir négligée par son vieux mari, Pierre, pour le sillon et la charrue, Julie quitte la ferme conjugale et va chercher à l'aventure la liberté et l'amour. Deux jeunes bûcherons, Louis et Jean, l'ayant surprise endormie dans la forêt, se la disputent. Leurs cris la réveillent. Elle assiste, ravie, à ce combat de coqs dont elle est l'enjeu et tombe dans les bras du vainqueur, Jean. A la fête du village, où l'on célèbre saint Cogniard, patron des bûcherons, Pierre est venu se distraire de son abandon : il y retrouve son fils, qu'il avait éloigné de chez lui, voilà dix ans, pour épouser Julie. Et ce fils n'est autre que Jean... L'errante elle-même reparaît, si harassée, si lamentable, que Pierre est sur le point de lui pardonner et de la ramener au logis, en lui promettant plus de soins et de tendresse. Mais il surprend un rendez-vous que se donnent pour le soir même, au Val d'Enfer, les deux amants... Il les y devance : « Mon père ! », s'écrie Jean, dès qu'il aperçoit Pierre. Julie, connaissant dans son amant le fils de son mari, ne fait qu'un cri et se précipite dans le gouffre d'un torrent. Les deux hommes, le père et le fils, regagnent ensemble la ferme pour servir la Terre, la « plus forte », débarrassée maintenant de sa rivale.</p>
+          <p style="txt_Normal">Ce drame offre, on le voit, les apparences d'une rigoureuse simplicité. Le premier acte expose, non sans force, la rivalité de la Terre et de la Femme. Mais, tout de suite, les auteurs dévient : dès le second acte, Julie, évadée d'un foyer trop rural, se grise, sous les arbres de la forêt, d'un panthéisme assez surprenant chez cette ennemie des champs et de l'agriculture. A la rivalité de la Terre et de la Femme succède ensuite la rivalité du père et du fils. Lorsque enfin, au quatrième acte, Julie attente à ses jours, ce n'est plus du tout sous la contrainte de « la plus forte », mais parce qu'elle apprend soudain que son adultère tourne presque à l'inceste. Nous voilà loin du sujet et du conflit posés par le premier acte et c'est un détour un peu compliqué que de finir comme Phèdre, quand on a commencé comme la Terre. Que le remords de Phèdre soit seulement vraisemblable chez la paysanne courroucée et sensuelle des deux premiers actes, il est d'ailleurs permis d'en douter : Henry Bataille en eût fait une gentillesse de plus dans la vengeance sentimentale...</p>
+          <p style="txt_Normal">Cette intrigue volontairement rapide, ces personnages délibérément sommaires, affichent un caractère sinon symbolique — le mot ni la chose ne sont plus de mode, Dieu merci —, du moins schématique, qui a le grand avantage de laisser le champ libre à l'expression musicale. Avantage qui, avec le regretté Xavier Leroux, comportait en revanche un danger sensible. Une telle largeur de touche, une telle simplicité de trait flattaient en effet chez lui un penchant naturel à l'expansion rapide et à l'exubérance hâtive, favorisée déjà par l'extrême facilité de plume qui distinguait cet adroit musicien.</p>
+          <p style="txt_Normal">On retrouve dans <hi style="typo_Italique" rend="italic">la Plus Forte</hi> ce don incontestable de l’accent et du mouvement scénique, cette abondance et cette clarté auxquels <hi style="typo_Italique" rend="italic">le Chemineau</hi> dut sa fortune. La robuste psalmodie du laboureur à la Terre, qui pose si bien le sujet au premier acte et conclut le quatrième avec plus d'unité que ne fait le livret lui-même, la vigoureuse chanson des bûcherons au second acte ; les alertes danses paysannes du troisième (où l'hymne à saints Cogniard évoque de trop près le souvenir redoutable des <hi style="typo_Italique" rend="italic">Maîtres Chanteurs</hi>) m'ont semblé être les pages les mieux venues d'une partition dont j'ai moins goûté le lyrisme à bon marché, soit dans la symphonie forestière, soit dans le duo complaisamment débordant du second acte.</p>
+          <p style="txt_Normal">D'excellents artistes assurent une belle interprétation à <hi style="typo_Italique" rend="italic">la Plus Forte</hi>, dont l'écriture est scabreuse pour les voix. M. Henri Albers prête au rôle de Pierre sa déclamation puissante et juste, et M<hi style="typo_Exposant" rend="sup">lle</hi> Lyse Charny à celui de Julie une voix magnifique, qui reste parfois un peu en deçà de la note. Les deux bûcherons rivaux, MM. Friant et Baugé, méritent de l'être parleur timbre également brillant et dru de ténor et de baryton. M<hi style="typo_Exposant" rend="sup">lle</hi> Coiffier est charmante et M. Azéma plein de dignité dans deux rôles épisodiques. L'orchestre, sous la direction de M. A. Catherine, a joué avec une chaleur peut-être un peu uniforme (i).</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Plus Forte</hi> étant représentée à l'Opéra-Comique, il va de soi que de pittoresques décors encadrent l'ouvrage : l'horizon rustique du premier et du troisième acte est surtout plaisant. Mais pourquoi, dans les danses de la fête villageoise, ces mièvres travestis et ces soieries trop délicates ? La bourrée, « fouchtra », veut moins de mignardise... </p>
+          <p style="txt_Normal">Jean CHANTAVOINE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
