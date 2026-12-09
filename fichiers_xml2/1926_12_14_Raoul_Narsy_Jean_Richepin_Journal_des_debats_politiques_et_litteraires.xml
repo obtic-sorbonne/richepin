@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-14</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">Raoul Narsy</term>
+        <term type="publisher">Journal des débats politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Raoul Narsy, « Jean Richepin », <hi style="typo_Italique" rend="italic">Journal des débats politiques et littéraires</hi>, 14 décembre 1926, p. 1.</head>
+          <p style="txt_Normal">Avec Jean Richepin disparaît, je crois bien, le dernier représentant de cette lignée de virtuoses du vers, issue du Parnasse, qui eut, en Edmond Rostand, son plus éblouissant champion. Romantiques formés par les disciplines humanistes, rompus à tous les secrets de la technique parnassienne, ces écrivains durent le plus clair de leur renommée à un indéniable talent d’illusionniste et aux subtiles industries d’un art de « rhétoriqueurs ».</p>
+          <p style="txt_Normal">Ce n'est d'ailleurs pas rien. Même restreinte à cela, une œuvre peut encore défendre de l’oubli le nom, de son auteur. Celle de Richepin est considérable et d'une variété qui atteste la diversité de ses dons ; On sait qu'aux premiers stades de sa vie littéraire, il mettait une sorte d'ostentation à se proclamer « touranien ». Jules Lemaître, qui cependant signalait déjà en lui le « très grand rhétoricien », s'accommoda volontiers de cette originalité racique qui expliquait, plus ou moins, certaines outrances barbares, le tour d'esprit réfractaire à toute règle sociale, morale ou religieuse ; l'évidente prédilection pour les contempteurs des lois, les « poètes maudits », les « non-conformistes cette revendication farouche d'une liberté sans frein qui caractérisent les premières productions de Richepin. Elles eurent un succès retentissant auquel l'effet de scandale ne fut, du reste, pas étranger. Aujourd'hui encore, on n'est pas éloigné de voir dans ces pages les meilleures, les plus significatives de son œuvre mais, sous leur paroxysme, on perçoit davantage</p>
+          <p style="txt_Normal">L'apprêt, et leur frénésie apparaît habilement calculée pour n'offenser le lecteur que dans la mesure, propre à lui imposer un nom. <hi style="typo_Italique" rend="italic">La Chanson des gueux</hi>, <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi>, ce sont ces coups de pistolet que tire un débutant pressé de se révéler.</p>
+          <p style="txt_Normal">Richepin y est déjà avec tous ses dons : sa vive intelligence, sa vaste culture, son opulence, sa truculence verbales, sa puissance de coloriste et d'inventeur d'images, sa science de métricien et de sonneur de rimes, sa sensibilité un peu « romance » sa verve drue, gouailleuse et un peu peuple, tout cet ensemble de qualités, en un mot, qui lui valaient à la fois les sympathies du grand nombre et la complaisance des lettrés. Quelques raffinés seuls entrevoyaient, dès ce moment, ce qu'il y avait d'artificiel mêlé aux spontanéités de ce tempérament tumultueux, Sans doute les mérites, longtemps, l'emportèrent sur les tendances moins heureuses. <hi style="typo_Italique" rend="italic">La Meri, Mes paradis, Le Flibustier, Par le glaive, Le Chemineau</hi>, sont encore de la bonne veine de Richepin mais, néanmoins, elles décèlent qu'il compose, de plus en plus, avec le rhéteur qui tend à dominer en lui. La célébrité conquise, la maîtrise ne faiblit point, certes, mais elle ne s'attesta désormais ni par un renouvellement ni par une ascension. La fécondité de l'écrivain du poète ne fléchira pas, mais sa riche et robuste personnalité s'abandonnera de plus en plus à cette redoutable ennemie qu'est la facilité. Le prestige de son passé, l'éclat d'un talent qui garda de son brio jusqu'au bout, auront vainement prolonge l'illusion sur les ouvrages de son déclin. Ils serviront peu sa mémoire, si ce n'est pour témoigner, par ses poèmes et ses harangues des années de guerre, de l'ardent patriotisme du touranien désabusé.</p>
+          <p style="txt_Normal">Richepin demeurera un des types de poète les plus représentatifs d’un temps où l’on a confondu la poésie avec l’éloquence, et la postérité retiendra quelques-uns des beaux vers que nous avons admirés dans une œuvre qui, cependant, n’a pas exercé une grande influence.</p>
+          <p style="txt_Normal">Raoul Narsy</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

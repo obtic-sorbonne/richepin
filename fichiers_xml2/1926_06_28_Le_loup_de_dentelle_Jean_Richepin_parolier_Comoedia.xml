@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-06-28</term>
+        <term type="title">Jean Richepin parolier</term>
+        <term type="author">Le loup de dentelle</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Le loup de dentelle, « Jean Richepin parolier », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 28 juin 1926, p. 5.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le maître Jean Richepin qui, dans sa jeunesse mouvementée, fut jongleur, puis lutteur et vécut longtemps parmi les romanichels, a conservé pour le music-hall un goût très vif.</p>
+          <p style="txt_Normal">Il assiste, tous les vendredis après-midi (dans la seconde avant-scène, à gauche), aux débuts à l'Olympia.</p>
+          <p style="txt_Normal">Le directeur de ce music-hall, M. Paul Franck, un véritable artiste, poète et ancien grand mime, l'y reçoit en ami. </p>
+          <p style="txt_Normal">L'autre vendredi, entendant l'actuelle vedette du programme chanter une puissante et nostalgique chanson de marin breton, retrouvée dans la collection de Victor Hugo, Jean Richepin rappela qu'il avait écrit pu recueilli dans <hi style="typo_Italique" rend="italic">La Mer</hi> un certain nombre de chansons semblables, Son fils, le compositeur Tiarko Richepin, est en train de les harmoniser et nous les entendrons, dit-on, la saison prochaine.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

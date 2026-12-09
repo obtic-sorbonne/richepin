@@ -1,0 +1,678 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1932 </title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1932-11-01</term>
+          <term type="title">Le Parnasse fantaisiste</term>
+          <term type="author">Pierre Dufay</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Mercure de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pierre Dufay, « Le Parnasse
+                            fantaisiste », <hi style="typo_Italique" rend="italic">Mercure de France</hi>,
+                            1<hi style="typo_Exposant" rend="sup">er</hi> novembre 1932, p. 91-109.</head>
+          <p style="txt_Normal">Laurent Tailhade a, dans ses <hi style="typo_Italique" rend="italic">Quelques Fantômes</hi> de jadis, tracé un tableau,
+                            dépourvu d'aménité, de ces sous-sols et de ces rez-de-chaussée nidoreux,
+                            où, sous le fallacieux prétexte d'y déclamer leurs vers, s'empilent des
+                            adolescents, à la sortie du bureau ou de l'atelier.</p>
+          <p style="txt_Normal">La scène se passait rue de Sèvres, en un chalet tenant
+                            du bistro et de l'académie, que ne tardèrent point à remplacer une
+                            maison de rapport et ses cinq étages. Ces jeunes gens, heureusement
+                            demeurés inédits, acclamaient Charles Gros, délicat auteur du <hi style="typo_Italique" rend="italic">Coffret de Santal</hi>,
+                            fantaisiste sans rival, et également savant hors pair : </p>
+          <p style="txt_Normal">Les Ephèbes se pâmaient et je conclus bientôt, les
+                            voyant si déchaînés, qu'ils ne tarderaient point à nous confier quelques
+                            élégies de leur façon. Ils étaient bien là une douzaine de bacheliers,
+                            hardis comme des pages et plus cuistres que des pions. Le linge absent
+                            et l'ongle en deuil, ils évacuaient des choses ninivites ou
+                            contemporaines, au grand contentement des donzelles préposées à leur
+                            bonheur.</p>
+          <p style="txt_Normal">Les muses ne manquaient point à la petite fête. Je ne
+                            pense pas avoir jamais rencontré plus lamentable congrès de laiderons.
+                            Et les atours de ces infantes m'expliquèrent d'abord l'incurable
+                            bassesse des rapsodes fainéants, accagnardés aux bonnes fortunes du
+                            ruisseau(<note xml:id="ftn1" n="1" place="foot" style="txt_Note" type="standard"><p><hi style="typo_Italique" rend="italic">Quelques Fantômes de
+                            jadis. – </hi>Paris, Société des Trente, Albert Messein, 1913,in-8.</p></note>
+                            ). </p>
+          <p style="txt_Normal">{92}</p>
+          <p style="txt_Normal">Les Zutistes, dont Charles Cros était le fondateur et
+                            le président, étaient alors dans leur nouveauté. Le mois précédent. Cros
+                            avait divulgué leur éclosion au Chat Noir par ce bref :</p>
+          <p style="txt_Normal">Mon cher Salis,</p>
+          <p style="txt_Normal">Salue les Zutistes qui t'embrassent et qui t'aiment.</p>
+          <p style="txt_Normal">Les Zutistes seront heureux d'aller échanger des coups
+                            de langue avec le <hi style="typo_Italique" rend="italic">Chat Noir</hi>
+                            qui règne sur la rive droite de la Seine verte comme l'absinthe.</p>
+          <p style="txt_Normal">Dans ce lointain pays de Montparnasse va donc
+                            s'établir un mouvement rythmé correspondant aux ronrons du Chat Noir</p>
+          <p style="txt_Normal">de Montmartre.</p>
+          <p style="txt_Normal">Tu sais depuis longtemps que Martre et Parnasse sont
+                            frères.</p>
+          <p style="txt_Normal">Ton seul, ton absolu CHARLES CROS (<note xml:id="ftn2" n="2" place="foot" style="txt_Note" type="standard"><p><hi style="typo_Italique" rend="italic">Chat Noir</hi>, 18 août
+                            1883.</p></note>).</p>
+          <p style="txt_Normal">Frères, peut-être mais il y a eu des frères ennemis.</p>
+          <p style="txt_Normal">La littérature ne nourrit pas plus un cafetier que son</p>
+          <p style="txt_Normal">homme; le chalet Lang ne tarda pas à disparaître,
+                            remplacé par les marmelades d'une maison d'alimentation.</p>
+          <p style="txt_Normal">Le tableau tracé par Laurent Tailhade n'en est pas
+                            moins resté vrai et le demeurera, tant que, friands de dire leurs vers,
+                            des musagètes, de quelque école qu'ils se réclament, convieront leurs
+                            petites amies à ces maigres agapes. Le cinéma est vraiment moins
+                            dangereux.</p>
+          <p style="txt_Normal">Mais, à l'époque où il nous faut raconter, en 1876, au
+                            commencement du septennat, il ne s'agissait pas de cinéma, point même de
+                            phonographe! Le 30 avril de l'année suivante seulement, Charles Gros
+                            déposa sur le bureau de l'Académie des Sciences le pli cacheté où il
+                            exposait sa merveilleuse découverte.</p>
+          <p style="txt_Normal">Or, en cette même année 1876, avait commencé dans le <hi style="typo_Italique" rend="italic">Bien public </hi>d'Yves Guyot la
+                            publication de l<hi style="typo_Italique" rend="italic">'Assommoir</hi>.
+                            Elle fut interrompue, le 6 juin, pour obéir aux injonctions d'abonnés
+                            qu'avaient effarouchés les aventures de Gervaise et de Coupeau. On ne
+                            saurait croire, quand {93} il ne s'agit pas de viol ou d'outrage aux
+                            mœurs, combien est pointilleuse la pudeur de certains lecteurs.</p>
+          <p style="txt_Normal">Les oies avaient une fois de plus sauvé le Capitole !
+                            La République des lettres le geste mérite de n'être point oublié reprit
+                            la publication et la termina (9 juillet 1876 -7 janvier 1877). Ainsi
+                            donc, alors que le succès du Naturalisme était, en quelque sorte, en
+                            gestation, le Parnasse tendait la main à la nouvelle école. C'est
+                            précisément du Parnasse qu'il nous faut parler.</p>
+          <p style="txt_Normal">Joris-Karl Huysmans, dans sa préface à la première
+                            édition des <hi style="typo_Italique" rend="italic">Rimes de joie</hi>
+                            de Théodore Hannon (Bruxelles, Gay et Doucé, 1881), a montré une
+                            sévérité exagérée à l’encontre de ces poètes « nouvellement éclos qui,
+                            s'étant épris de Leconte de Lisle, « firent, à leur tour, défiler devant
+                            nous toute une armée de bouleversants fantoches, de vieux pitres de
+                            l'Olympe, exhumés des rapsodies accablantes d'Homère ou des mythologies
+                            obscures de la Finlande et de l'Inde ».</p>
+          <p style="txt_Normal">Le Parnasse compta autre chose que ces théogonies en
+                            baudruche ou que ces « coins de sentimentalisme à outrance et
+                            d'affectation du simple que le grand Maître (c'est-à-dire Hugo) sauvait
+                            autrefois à force de génie Huysmans faisait déjà une exception en faveur
+                            des « curieuses poésies intimistes de François Coppée mais oubliait par
+                            trop qu'à côté des « bondieuseries du temps jadis » et de « poésies
+                            impassibles et pleurardes le Parnasse, non content de nous donner
+                            Verlaine et Stéphane Mallarmé, qui, fidèles à Baudelaire, allaient
+                            révolutionner la poésie française, y avait déjà apporté ce rare et
+                            précieux condiment la fantaisie. </p>
+          <p style="txt_Normal">Il ne faut pas juger le Parnasse d'après le <hi style="typo_Italique" rend="italic">Parnassiculet</hi>. La première
+                            revue de Mendès, fondée en 1861 et morte deux ans après, par autorité de
+                            justice, s'intitulait, qu'on ne' l'oublie pas, la <hi style="typo_Italique" rend="italic">Revue fantaisiste</hi>. Ce titre
+                            indiquait moins une école qu'une aimable tendance d'esprit.</p>
+          <p style="txt_Normal">Si, dans ses trois séries (1866, 1869, 1876), le {94}
+                            Parnasse contemporain se montra plus réservé, publiant, cependant, en
+                            1869, deux pièces de Nina de Villard, « la Jalousie du jeune dieu » et «
+                            Tristan et Iseult » auxquelles Anatole France pourrait bien ne pas être
+                            demeuré étranger ; cette tendance d'esprit se retrouve pleinement dans
+                            ces <hi style="typo_Italique" rend="italic">Etrennes du Parnasse</hi> <hi style="typo_Italique" rend="italic">pour l’année 1874</hi>, que,
+                            sous la firme de Michel Lévy, publièrent la <hi style="typo_Italique" rend="italic">Renaissance artistique et littéraire</hi> et <hi style="typo_Italique" rend="italic">Paris à l'eau forte</hi>.</p>
+          <p style="txt_Normal">En réalité, le nom de Michel Lévy était surtout
+                            destiné à faciliter la vente. C'était bien, comme le seront en 1876 les <hi style="typo_Italique" rend="italic">Sonnets réalistes</hi>, une
+                            publication de la Librairie de l'eau-forte, et l'imprimeur était le
+                            même. </p>
+          <p style="txt_Normal">Dans ce mince volume (96 pages, dont 6 d'annonces)
+                            fleurit toute la fantaisie que ne dédaignait pas le Parnasse en ses
+                            heures de gaieté. La plupart des collaborateurs sont des habitués du
+                            salon de Nina. Charles Cros y donne trois de ses « intérieurs » : «
+                            Joujou, pipi, caca, dodo… », « La cuisine est très propre et « Dans les
+                            douces tiédeurs des chambres d'accouchées », Jean Richepin un « Coucher
+                            de soleil », Germain Nouveau « Un peu de musique », Charles Frémine « A
+                            une fleuriste ». Il n'est jusqu'au musicien Cabaner qui ne soit
+                            représenté par deux pièces « le Poète mourant » et Lever du soleil dans
+                            une chambre ».</p>
+          <p style="txt_Normal">Cabaner n'ayant pas pris part à la rédaction des
+                            Dizains réalistes, ce sonnet que, suivant Richepin, il psalmodiait « sur
+                            un air de plain-chant » donnera une notion exacte de sa manière,
+                            insuffisamment connue par ce qui en a été dit (<note xml:id="ftn3" n="3" place="foot" style="txt_Note" type="standard"><p/></note>). Cela vaudra mieux, à coup
+                            sûr, que de répéter une fois de plus des anecdotes bientôt centenaires :</p>
+          <p style="txt_Normal">Dans notre chambre, un jour, les fenêtres bien closes,</p>
+          <p style="txt_Normal">Si tu veux, tous les deux, seuls, nous allumerons</p>
+          <p style="txt_Normal">Deux longs cierges de cire ; et nous reposerons</p>
+          <p style="txt_Normal">Sur un riche oreiller, mol et blanc, nos deux fronts. </p>
+          <p style="txt_Normal">Et, sans avoir recours au parfum lourd des roses,</p>
+          <p style="txt_Normal">Rien qu'avec les senteurs funèbres que ton corps</p>
+          <p style="txt_Normal">Répand, lorsque, la nuit, il livre ses trésors,</p>
+          <p style="txt_Normal">Nous nous endormirons ; et nous resterons morts.</p>
+          <p style="txt_Normal">Et nous resterons morts, ayant de chastes poses,</p>
+          <p style="txt_Normal">Afin qu'on puisse, dans les plus pudiques temps,</p>
+          <p style="txt_Normal">Raconter cette mort même aux petits enfants,</p>
+          <p style="txt_Normal">Et nous représenter, en des apothéoses,</p>
+          <p style="txt_Normal">Couchés l'un près de l'autre, et sans être enlacés,</p>
+          <p style="txt_Normal">Comme une épouse et son doux seigneur trépassés.</p>
+          <p style="txt_Normal">Evidemment, on peut préférer la Mort des Amants, mais
+                            la comparaison ne s'imposait pas.</p>
+          <p style="txt_Normal">Semblant étrangers à l'Académie des Batignolles pour
+                            reprendre le mot d'Arsène Houssaye, avaient également collaboré au
+                            recueil les deux Vernier, Valéry et Jules, l'un et l'autre chantres de
+                            l'absinthe, et Pierre EIzéar, que la publication de sa <hi style="typo_Italique" rend="italic">Femme de Roland</hi>, en 1882,
+                            chez Kistemaeckers, fit ranger parmi les « petits naturalistes ».</p>
+          <p style="txt_Normal">Malgré les apparences, la liaison demeurait étroite
+                            entre le groupe de Médan et le Parnasse. Il en sera de même, plus tard,
+                            avec le Symbolisme.</p>
+          <p style="txt_Normal">Les amis de Nina de Villard étaient tous plus ou moins
+                            des enfants prodigues du Parnasse. Comme la maîtresse de maison, qui
+                            s'ingéniait à les si bien recevoir, ils préféraient la fantaisie au
+                            Nirvâna, les drôleries d'un opéra-bouffe – quand on ne communiait pas
+                            dans l'admiration de Wagner – aux grands airs d'un opéra, les Muses un
+                            peu folâtres qu'avaient chantées le Parnasse et le Cabinet satyrique aux
+                            divinités aux yeux glauques que magnifiait et scandait durement Leconte
+                            de Lisle.</p>
+          <p style="txt_Normal">Jeune, François Coppée avait fréquenté le salon de la
+                            rue Chaptal et n'y comptait que des amis. Toutefois, Verlaine, dont la
+                            bienveillance était parfois relative, s'était plu, déjà, à diverses
+                            reprises, à pasticher les {96}dizains, fort goûtés du grand public, de
+                            son ancien compagnon.</p>
+          <p style="txt_Normal">Mêlant la politique à la poésie, ce furent d'abord, à
+                            notre connaissance, deux pasquils, dont Félix Régamey a reproduit les
+                            fac-similés. La signature même de Coppée est assez maladroitement
+                            imitée. Le pastiche ne vaut guère mieux en dépit de l'effort tenté,
+                            c'est bien du Verlaine, sinon du meilleur :</p>
+          <p style="txt_Normal">Dites, n'avez-vous pas, lecteur, l'âme attendrie,</p>
+          <p style="txt_Normal">Contemplé quelque fois son image chérie ?</p>
+          <p style="txt_Normal">Tête pale appuyée au revers de la main,</p>
+          <p style="txt_Normal">César rêve d'hier et pense au lendemain.</p>
+          <p style="txt_Normal">II évoque les jours de gloire et d'ordre, et songe</p>
+          <p style="txt_Normal">Aux jours où le crédit n'était pas un mensonge.</p>
+          <p style="txt_Normal">Au moins, il s'attendrit sur les chemins de fer</p>
+          <p style="txt_Normal">Très mous et sur l'emprunt inférieur au pair.</p>
+          <p style="txt_Normal">Puis, triste, il rêve, cœur qui se navre et s'effrite,</p>
+          <p style="txt_Normal">A sa si blanche, à sa si pâle Marguerite (<note xml:id="ftn4" n="4" place="foot" style="txt_Note" type="standard"><p/></note>) I</p>
+          <p style="txt_Normal">Verlaine n'en resta pas là. En 1874, de la prison de
+                            Mons, il adressa à Edmond Lepelletier, sous le titre de « Vieux
+                            Coppées », une série de dix dizains, divulgués par Adolphe Van Bever
+                            dans le premier des trois volumes qu'il a consacrés à la Correspondance
+                            de Paul Verlaine (<note xml:id="ftn5" n="5" place="foot" style="txt_Note" type="standard"><p/></note>).</p>
+          <p style="txt_Normal">D'abord recueillis dans le manuscrit de <hi style="typo_Italique" rend="italic">Cellulairement</hi>, ces
+                            dizains, à l'exception du premier et du dernier, ont pris place dans
+                            l'œuvre de Verlaine.</p>
+          <p style="txt_Normal">Le premier, qui a fourni un demi-vers et deux rimes à
+                            « Lunes » de <hi style="typo_Italique" rend="italic">Parallèlement</hi>,
+                            était ainsi conçu :</p>
+          <p style="txt_Normal">I</p>
+          <p style="txt_Normal">Pour charmer tes ennuis, ô temps qui nous dévastes,</p>
+          <p style="txt_Normal">Je veux, durant cent vers coupés en dizains chastes</p>
+          <p style="txt_Normal">Comme les ronds égaux d'un même saucisson, </p>
+          <p style="txt_Normal">{97}</p>
+          <p style="txt_Normal">Servir aux amateurs un plat de ma façon.</p>
+          <p style="txt_Normal">Tout désir un peu sot, toute idée un peu bête</p>
+          <p style="txt_Normal">Et tout ressouvenir stupide mais honnête</p>
+          <p style="txt_Normal">Composeront le fier menu qu'on va licher.</p>
+          <p style="txt_Normal">Muse, accours ; donne-moi ton ut le plus léger</p>
+          <p style="txt_Normal">Et chantons notre gamme en notes bien égales,</p>
+          <p style="txt_Normal">A l'instar de Monsieur Coppée et des cigales.</p>
+          <p style="txt_Normal">Le second, fort modifié, devenu sonnet et dédié à
+                            François Coppée, a pris place, en 1890, dans les <hi style="typo_Italique" rend="italic">Dédicaces</hi>.</p>
+          <p style="txt_Normal">Le premier vers est demeuré le même, mais le texte du
+                            dizain est tout autre que celui du sonnet. Malgré l'imitation
+                            poursuivie, c'est pleinement du Verlaine, le prisonnier ne cherchant à
+                            cacher ni son antipathie pour Leconte de Lisle (afin que nul n'en
+                            ignore, une note le nomme à une lettre près), ni son incarcération dans
+                            la prison de Mons, à la suite du « geste malheureux dont on a trop
+                            parlé :</p>
+          <p style="txt_Normal">I</p>
+          <p style="txt_Normal">Les passages Choiseul aux odeurs de jadis,</p>
+          <p style="txt_Normal">Où sont-ils ? En ce mil-huit-cent-soixante-dix,</p>
+          <p style="txt_Normal">(Vous souvient-il? C'était du temps du bon Badingue)</p>
+          <p style="txt_Normal">On avait ce tour un peu cuistre qui distingue</p>
+          <p style="txt_Normal">Le Maître, et l'on faisait chacun son acte en vers.</p>
+          <p style="txt_Normal">Jours enfuis ! Quels antrans (<note xml:id="ftn6" n="6" place="foot" style="txt_Note" type="standard"><p/></note>) soufflèrent à travers</p>
+          <p style="txt_Normal">La montagne? Le maître est décore comme une</p>
+          <p style="txt_Normal">Châsse, et n'a pas encor digéré la Commune;</p>
+          <p style="txt_Normal">Tous sont toqués, et moi qui chantais aux temps
+                            chauds,</p>
+          <p style="txt_Normal">Je gémis sur la paille humide des cachots.</p>
+          <p style="txt_Normal">A une variante près, les sept autres dizains furent
+                            reproduits tels, qu'ils avaient été communiqués à Edmond Lepelletier,
+                            soit dans Jadis et naguère (1884) « Paysage, Dizain mil huit cent
+                            trente » soit dans <hi style="typo_Italique" rend="italic">Parallèlement</hi>
+                            (1889) « Invraisemblable mais vrai, Tantalized, Le dernier dizain soit
+                            enfin dans <hi style="typo_Italique" rend="italic">Invectives</hi>
+                            (1896) « Opportunistes, Souvenirs de prisons ». </p>
+          <p style="txt_Normal">{98}</p>
+          <p style="txt_Normal">Le dernier dizain seul, qui n'avait plus sa raison
+                            d'être, du moment qu'il n'était pas précédé des deux autres, ne fut pas
+                            recueilli dans les œuvres du poète.</p>
+          <p style="txt_Normal">Mais ce précédent n'explique guère comment l'idée de
+                            consacrer tout un recueil au pastiche des dizains de Coppée put germer
+                            dans l'esprit des familiers de la rue des</p>
+          <p style="txt_Normal">Moines.</p>
+          <p style="txt_Normal">Il n'y a point à songer à l'influence de Verlaine.
+                            S'il a fréquenté le salon de la rue Chaptal, où ses fureurs d'alcoolique
+                            l'avaient rendu redoutable, ses apparitions furent rares au jardin des
+                            Batignolles, surtout en ces années 1875-1876 où, à Stickney, un peu
+                            maître Jacques dans la Grammar Scholl de master W. Andrews, il enseigna,
+                            au pair, français, grec, latin et dessin. L'année suivante, à Boston, il
+                            vécut péniblement de quelques leçons qu'il eut peine à trouver. Ces deux
+                            années-là, comme en 1877, d'ailleurs, il passa les vacances à Arras, 2,
+                            impasse d'Elbronne, auprès de sa mère. Il y sortait peu, allant tout
+                            juste au café Sans-Peur, « les après-midi des samedis, pour voir les
+                            images dans les journaux illustrés (<note xml:id="ftn7" n="7" place="foot" style="txt_Note" type="standard"><p/></note>) ».</p>
+          <p style="txt_Normal">II se souciait peu de Paris, où les <hi style="typo_Italique" rend="italic">Romances sans paroles</hi>,
+                            imprimées à Sens, en 1874, par les soins de Lepelletier, par la
+                            typographie Maurice L'Hermitte, avaient sombré au milieu de
+                            l'indifférence générale, quelque chose qui ressemblait à la conspiration
+                            du silence. Nul ne voulait se souvenir de lui. Des camarades rencontrés,
+                            au cours de brefs passages, lui avaient fait grise mine. Verlaine avait
+                            compris que mieux valait se faire oublier et, au pharisaïsme des
+                            terrasses du boulevard, avait préféré Arras et la belle ordonnance de sa
+                            place espagnole. C'était bien loin de la rue des Moines pour qu'il ait
+                            pu y semer l'idée de ces irrévérencieux pastiches. {99} Lepelletier
+                            était, d'autre part, un ami trop sûr pour avoir divulgué ces « farces
+                            qu'il avait eu pour mission de garder pour lui seul, « <hi style="typo_Italique" rend="italic">sans les communiquer à qui que
+                            ce soit</hi> (<note xml:id="ftn8" n="8" place="foot" style="txt_Note" type="standard"><p/></note>).</p>
+          <p style="txt_Normal">Suivant toute apparence, ignorant le jeu qu'avant lui
+                            avait tenté Verlaine, Charles Cros s'était, proprio motu, amusé à
+                            pasticher quelques dizains de Coppée. Il en avait donné lecture chez
+                            Nina. Ils avaient amusé. Chacun, pris d'émulation, voulut grossir la
+                            série. Peut-être même il y eut gageure. Ainsi parut, tardivement annoncé
+                            dans la <hi style="typo_Italique" rend="italic">Bibliographie de la
+                            France</hi> du 16 septembre 1876, le recueil dont, sous la signature de
+                            Jean Prouvaire (c'était, semble-t-il, Catulle Mendès plus qu'Auguste
+                            Fourès), rendit compte la République des lettres à la date du 9 juillet</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Les Dizains
+                            réalistes</hi> paraissent chez l'éditeur Richard Lesclide, en un joli
+                            cahier long, sur papier jaune. Cinquante dizains, huit ou dix poètes.
+                            Une rangée de petits flacons ingénieusement</p>
+          <p style="txt_Normal">ciselés, qui contiennent chacun une liqueur
+                            différente. Plusieurs de ces dizains sont fort jolis, mais je n'en
+                            connais pas de mieux réussi, comme parodie juste et aimable, que
+                            celui-ci :</p>
+          <p style="txt_Normal">Je la voyais souvent au bureau d'omnibus</p>
+          <p style="txt_Normal">à l'heure de l'absinthe, après tous les bocks bus,</p>
+          <p style="txt_Normal">quand je rentrais troublé, fiévreux de la journée.</p>
+          <p style="txt_Normal">Et c'était un repos pour mon âme fanée</p>
+          <p style="txt_Normal">de rencontrer parfois cet ange en waterproof.</p>
+          <p style="txt_Normal">Sa forme jeune et pure, ignorante du pouf,</p>
+          <p style="txt_Normal">ses tresses sans chignon, son front sans maquillage,</p>
+          <p style="txt_Normal">et les réalités chastes de son corsage</p>
+          <p style="txt_Normal">m'ont fait rêver, portant le bouquet nuptial,</p>
+          <p style="txt_Normal">à la vierge qui lit mon nom dans un journal.</p>
+          <p style="txt_Normal">Cette petite pièce, qui est de Mme Nina de Villard, ne
+                            manquera pas de plaire à tout le monde et François Coppée en sourira le
+                            premier. D'autres dizains encore sont amusants, {100} ceux, entre
+                            autres, de MM. Jean Richepin, Charles Cros, Germain Nouveau. On nous
+                            permettra de regretter pourtant que, parmi ces pastiches d'une forme
+                            inventée par l'auteur du <hi style="typo_Italique" rend="italic">Luthier
+                            de Crémone</hi>, se soient, là et là, glissées quelques amertumes
+                            inutiles. Il nous semble que M. Maurice Rollinat un poète de talent eût
+                            mieux fait de ne pas dépasser les limites de la parodie courtoise, et
+                            qu'il est certaines choses dont il ne faut pas rire, même pour rire.</p>
+          <p style="txt_Normal">A la date du surlendemain, sous le même pseudonyme, on
+                            ne prévoyait guère alors la <hi style="typo_Italique" rend="italic">Maison
+                            de la Vieille</hi> (1894) Catulle Mendès publiait le compte rendu, que
+                            nous avons eu occasion de reproduire (9), d'une fête chez Mmes Gaillard
+                            et Nina de Villard.</p>
+          <p style="txt_Normal">Presque aussi rares que les <hi style="typo_Italique" rend="italic">Feuillets parisiens</hi>, tirés d'ailleurs à plus
+                            grand nombre (10), les <hi style="typo_Italique" rend="italic">Dizains
+                            réalistes </hi>forment un mince volume in-8 oblong (130+210 mm.) de 54
+                            pages. La couverture et le titre portent</p>
+          <p style="txt_Normal">DIXAINS REALISTES</p>
+          <p style="txt_Normal">PAR DIVERS AUTEURS</p>
+          <p style="txt_Normal">LIBRAIRIE DE L'EAU-FORTE</p>
+          <p style="txt_Normal">A PARIS</p>
+          <p style="txt_Normal">Le titre mentionne, en outre, l'adresse de l'éditeur,
+                            omis sur la couverture Rue Lafayette, 61.</p>
+          <p style="txt_Normal">Au verso du titre, faisant face au titre, une
+                            eau-forte originale sur chine collé, le « noircisseur de verres pour
+                            éclipses sert de frontispice et illustre ce dizain de Charles Cros :</p>
+          <p style="txt_Normal">Il a tout fait, tous les métiers. Sa simple vie</p>
+          <p style="txt_Normal">se passe loin du bruit, loin des cris de l'envie</p>
+          <p style="txt_Normal">et des ambitions vaines du boulevard.</p>
+          <p style="txt_Normal">Pour ce jour attendu, qui s'annonce blafard,</p>
+          <p style="txt_Normal">les savants ont prédit, avant l'heure où se couche</p>
+          <p style="txt_Normal">le soleil, une éclipse. Et sa maîtresse accouche, </p>
+          <p style="txt_Normal">apportant un enfant parmi tant de soucis !</p>
+          <p style="txt_Normal">Il compte pour dîner sur ses verres noircis.</p>
+          <p style="txt_Normal">Carrières de Montmartre, en vos antres de gypse,</p>
+          <p style="txt_Normal">abritez le marchand de verres pour éclipse !</p>
+          <p style="txt_Normal">Octave Uzanne écrivait dans le <hi style="typo_Italique" rend="italic">Livre</hi> au sujet de cette
+                            eau-forte :</p>
+          <p style="txt_Normal">Le frontispice à l'eau-forte de ces <hi style="typo_Italique" rend="italic">Dizains réalistes</hi>, bien que
+                            non signé, est dû à l'ingénieuse patte d'artiste de l'auteur du
+                            Bilboquet. La composition représente, dans un intense clair-obscur, un
+                            « noircisseur de verres pour éclipses » profession <hi style="typo_Italique" rend="italic">In partibus</hi> des souterrains
+                            montmartrois. Cros a égratigné le cuivre de cette planche comme un
+                            maître, avec une sûreté de main, une vivacité de pointe extraordinaire.
+                            Je signale cette curieuse estampe aux iconomanes, elle est digne d'être
+                            recherchée (<note xml:id="ftn9" n="9" place="foot" style="txt_Note" type="standard"><p/></note>).</p>
+          <p style="txt_Normal">Au verso du titre, cette justification de tirage :</p>
+          <p style="txt_Normal">Cet ouvrage a été tiré à 150 exemplaires numérotés</p>
+          <p style="txt_Normal">25 sur papier de Chine.</p>
+          <p style="txt_Normal">125 sur papier teinté.</p>
+          <p style="txt_Normal">Tandis que couverture, faux-titre et titre
+                            orthographient Dixains, le titre de départ porte Dizains. Enfin, en plus
+                            de quelques coquilles qui n'ont pas été corrigées, on remarquera, dans
+                            le texte composé en italiques, que, nouveauté tolérée aujourd'hui et à
+                            laquelle Georges Fourest est demeuré fidèle dans ses rééditions de la <hi style="typo_Italique" rend="italic">Négresse blonde,</hi> le premier
+                            mot de chaque vers ne comporte que la majuscule ordonnée par la
+                            ponctuation.</p>
+          <p style="txt_Normal">Les dizains, un par page, sont signés, soit des noms
+                            entiers de leurs auteurs, soit le plus souvent d'initiales. Le papier
+                            est très légèrement teinté, nullement « jaune », les vergeures très
+                            apparentes. Au verso du dernier folio non chiffré, ce colophon</p>
+          <p style="txt_Normal">Imprimé</p>
+          <p style="txt_Normal">Par Cochet, de Meaux,</p>
+          <p style="txt_Normal">EN MARS, AVRIL ET MAI 1876. </p>
+          <p style="txt_Normal">{162}</p>
+          <p style="txt_Normal">Le verso de la couverture des <hi style="typo_Italique" rend="italic">Dizains parisiens</hi>, qui,
+                            comme les <hi style="typo_Italique" rend="italic">Etrennes du Parnasse</hi>,
+                            ne contiennent pas de table, porte l'indication, à leur prix de
+                            publication, de quelques ouvrages édités par la Librairie de
+                            l'eau-forte. Richard Lesclide, après avoir été, en 1869, l'organisateur
+                            de la première épreuve vélocipédique d'endurance sur route, la
+                            dirigeait, avant d'être attaché à Victor Hugo comme secrétaire. La
+                            traduction du <hi style="typo_Italique" rend="italic">Corbeau</hi>, par
+                            Stéphane Mallarmé, illustrée de six dessins de Manet, était cotée 25
+                            francs. Il en était de même du poème de Charles Cros, <hi style="typo_Italique" rend="italic">Le Fleuv</hi>e, enrichi de huit
+                            eaux-fortes, de Manet.</p>
+          <p style="txt_Normal">On sait les prix atteints aujourd'hui dans les ventes
+                            par ces deux ouvrages, quand on la chance de les y rencontrer. A moins
+                            de tomber dans les bois et le demi-luxe d'après-guerre, les livres n'ont
+                            jamais été un mauvais placement.</p>
+          <p style="txt_Normal">*</p>
+          <p style="txt_Normal">Les quinze dizains de Charles Cros sont, de beaucoup,
+                            les meilleurs du volume. Tous ont pris place, en 1879, chez Tresse, dans
+                            la seconde édition du Coffret de santal, sous les titres de «
+                            Gagne-Petit, Noceur, Croquis de dos, Songe d'été, Pituite,
+                            Résispiscence, Morale, Bénédiction,</p>
+          <p style="txt_Normal">Coeur simple, Tableau, Jours d'épreuve, Toute la
+                            semaine, Fiat lux, Paysage, Vue sur la cour ».</p>
+          <p style="txt_Normal">Alors que Verlaine se dissimulait si mal dans ses
+                            imitations, trop lui-même pour arriver à abdiquer, sous le couvert du
+                            pastiche, sa personnalité. Cros était si bien entré dans la peau de son
+                            modèle que, dans deux de ses dizains au moins, on ne sait au juste, à la
+                            longue, si le dernier vers qui résume la pièce et que l'on retient, est
+                            un original ou une réplique.</p>
+          <p style="txt_Normal">Tout cela vaut bien mieux que d'aller au café ;</p>
+          <p style="txt_Normal">Peut-être le bonheur n'est-il que dans les gares.</p>
+          <p style="txt_Normal">Communément, on entend attribuer ces deux {103}
+                            alexandrins à l'auteur des <hi style="typo_Italique" rend="italic">
+                            Humbles</hi>. S'il ne les a pas écrits, François Coppée eût pu les
+                            écrire, et n'eût point pour cela paru « si ridicule ».</p>
+          <p style="txt_Normal">Revus probablement par Charles Cros, les neuf dizains
+                            de Nina de Villard ne sont guère inférieurs à ceux de son ami. «
+                            Curieuse, passionnée. Nina avait des lettres, le goût de l'art, des
+                            aptitudes musicales et faisait mieux que noter c'était, de la part de M.
+                            Gustave Kahn, une allusion à son « Testaments » – « dans le style du
+                            temps en vagues rythmes de poèmes en prose, quelques impressions
+                            passables (12). Elle ne se contentait pas de ses « vagues rythmes ». Ses
+                            dizains sont supérieurs à bien d'autres, encore que, parfois, un
+                            adjectif malheureux, ou qui sent la cheville, trahisse un peu moins de
+                            métier. La « petite rose de mai » ne possédait pas la maîtrise de son
+                            amant, mais sa fantaisie convenait à ces fantaisies.</p>
+          <p style="txt_Normal">De ces dizains, huit ont été recueillis dans les <hi style="typo_Italique" rend="italic">Feuillets parisiens</hi> : «
+                            Regrets frileux, le Soir, le Petit marchand, le Fiacre, Octobre,
+                            l'Employé, Souhait, Intérieur ». Celui-ci seul n'y a pas pris place :</p>
+          <p style="txt_Normal">C'est la boutique des parfums à prix réduits.</p>
+          <p style="txt_Normal">La maigre commerçante, habitant un taudis,</p>
+          <p style="txt_Normal">mange, dans un bouillon, de noires matelotes</p>
+          <p style="txt_Normal">pour économiser de quoi payer ses notes</p>
+          <p style="txt_Normal">à la juive qui tient, habile, ce bazar.</p>
+          <p style="txt_Normal">Car, c'est le billet pris dans un jeu de hasard,</p>
+          <p style="txt_Normal">c'est l'espoir, c'est la porte ouverte à la fortune,</p>
+          <p style="txt_Normal">cette poudre de riz Rachel, fard de la brune!</p>
+          <p style="txt_Normal">Il faut-bien éblouir, à l'angle d'un trottoir,</p>
+          <p style="txt_Normal">le monsieur qui fera débuter quelque soir.</p>
+          <p style="txt_Normal">Des neuf poètes qui perpétrèrent cette série de
+                            pastiches de Coppée, tous, à une exception près, sont morts Auguste de
+                            Châtillon, en 1881; Nina de Villard, en 1884; Charles Cros, en 1888, et
+                            son frère Antoine, en 1903; Maurice Rollinat, en 1903; {104} Charles
+                            Frémine, en 1906; Germain Nouveau, en 1920 ; Jean Richepin, en 1926.
+                            Seul a survécu aux compagnons de sa jeunesse l'ancien questeur du Sénat
+                            Gustave Rivet, aimé et estimé de tous, trop lettré, trop étranger aux
+                            basses besognes de la politique pour que le suffrage, même restreint, ne
+                            l'ait point cassé aux gages. M. Gustave Rivet est connu des lecteurs du
+                            Mercure par les souvenirs curieux et émouvants que lui a inspirés la
+                            chanson d'« Ay Chiquita », rappelant le douloureux roman de Marie Garcia
+                            (13) et d'Arsène Houssaye. J'ai déjà eu occasion de dire que, sous son
+                            pseudonyme d'Hector de L'Estraz, M. Gustave Rivet avait collaboré au
+                            Chat Noir, qui le comptait parmi ses amis. Il avait également appartenu
+                            aux familiers du salon de Nina de Villard.</p>
+          <p style="txt_Normal">En cette qualité, il collabora par deux dizains, dont
+                            j'ai vainement recherché la reproduction dans Les <hi style="typo_Italique" rend="italic">Luttes et les Trêves</hi> (14),
+                            aux <hi style="typo_Italique" rend="italic">Dizains réalistes</hi>. En
+                            voici un :</p>
+          <p style="txt_Normal">Près d'une femme à toque, et qui fait de l'esbrouff,</p>
+          <p style="txt_Normal">une fillette à l'air honnête en waterproof,</p>
+          <p style="txt_Normal">ayant sur ses genoux un grand carton de mode,</p>
+          <p style="txt_Normal">et serrée en son coin de peur d'être incommode,</p>
+          <p style="txt_Normal">s'en va reporter son. ouvrage au boulevard.</p>
+          <p style="txt_Normal">Sa mine est humble et douce. Et dans son bleu regard</p>
+          <p style="txt_Normal">je lis que son travail fait vivre son vieux père</p>
+          <p style="txt_Normal">qui n'est point décoré, quoiqu'ancien militaire,</p>
+          <p style="txt_Normal">quoiqu'ayant rhumatisme, et goutte, et cheveux
+                            gris !...</p>
+          <p style="txt_Normal">Et de la fière enfant je sens mon cœur épris.</p>
+          <p style="txt_Normal">Autre habitué du petit hôtel de la rue des Moines,
+                            Jean Richepin commençait à jouir de la bruyante renommée que devait lui
+                            valoir la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>
+                            la Correctionnelle et l'Académie. Publié à la fin de mai par l'éditeur
+                            Georges Decaux et annoncé dans la <hi style="typo_Italique" rend="italic">Bibliographie</hi> du 17 juin, le recueil, déjà
+                            presque épuisé, avait été saisi le 24, taxé d'« outrages à la morale
+                            publique et {105} aux bonnes mœurs Le 12 juillet, on jouait chez Nina un
+                            drame en vers du poète; trois jours après, le 15 juillet, la 9<hi style="typo_Exposant" rend="sup">e </hi>Chambre le condamnait, par
+                            défaut, à un mois d'emprisonnement et à 500 francs d'amende.</p>
+          <p style="txt_Normal">Sur opposition, le tribunal maintint, le 27 août, son
+                            jugement. On ne pouvait rêver tremplin plus élastique ni plus ridicule.</p>
+          <p style="txt_Normal">Mais Richepin, lyrique échevelé, n'était pas l'homme
+                            des dizains. Sa <hi style="typo_Italique" rend="italic">Chanson des
+                            gueux</hi> n'en offre pas un exemple. Il s'exécuta cependant et rima ces
+                            dix vers qui trahissent surtout le manque d'habitude :</p>
+          <p style="txt_Normal">O souvenance, sou retrouvé dans ma bourse!</p>
+          <p style="txt_Normal">Ce bandagiste était à côte de la Source ;</p>
+          <p style="txt_Normal">sur le panneau de gauche était peint un Vulcain</p>
+          <p style="txt_Normal">avec ces quatre vers sortant d'un brodequin</p>
+          <p style="txt_Normal">« De mon père indigné, j'ai subi la colère,</p>
+          <p style="txt_Normal">« quand du haut de l'0ympe, me jeta sur terre;</p>
+          <p style="txt_Normal">« mais si l'orthopédie alors eût existé,</p>
+          <p style="txt_Normal">«  le reste de mes jours je n'aurais pas boité. »</p>
+          <p style="txt_Normal">Et je songe à l'amour où rien ne remédie</p>
+          <p style="txt_Normal">Pourquoi le cœur n'a-t-il pas son orthopédie ?</p>
+          <p style="txt_Normal">Deux pièces marquent la collaboration du docteur
+                            Antoine Cros que, bien plus tard, nous devions rencontrer plus d'une
+                            fois chez Mazel, à l'époque du premier Ermitage.</p>
+          <p style="txt_Normal">En voici une :</p>
+          <p style="txt_Normal">Bien que sa main soit rouge, elle n'est pas sans
+                            grâce ;</p>
+          <p style="txt_Normal">debout, dans son échoppe étroite, sombre et grasse,</p>
+          <p style="txt_Normal">pour symphonie, elle a le chant jusqu'à la nuit</p>
+          <p style="txt_Normal">de la pomme de terre en tranche qui burit</p>
+          <p style="txt_Normal">dans le liquide noir où son disque se dore.</p>
+          <p style="txt_Normal">Sans voir le savetier d'en face qui l'adore,</p>
+          <p style="txt_Normal">ni le coiffeur si beau, ni le garçon boucher,</p>
+          <p style="txt_Normal">servante du légume ingrat, et sans broncher,</p>
+          <p style="txt_Normal">elle en donne souvent avec un air biblique</p>
+          <p style="txt_Normal">un grand cornet tout plein au pauvre famélique.</p>
+          <p style="txt_Normal">Des dizains de Maurice Rollinat, au nombre de dix, un
+                            a été recueilli, avec quelques variantes <hi style="typo_Italique" rend="italic">Dans les Brandes</hi>, {106} « La gueule », deux
+                            autres dans les <hi style="typo_Italique" rend="italic">Névroses</hi>,
+                            la « Marchande</p>
+          <p style="txt_Normal">d'écrevisses » et le « Maniaque ». Pour le reste, il
+                            faut se reporter aux rares Dizains réalistes. On ne perd vraiment pas
+                            grand'chose. A lire ces dix vers, on comprend les réserves de la
+                            République des lettres. Musicien étrange et pianiste halluciné, Maurice
+                            Rollinat pouvait semer la terreur quand, aux Hydropathes ou au Chat
+                            Noir, il chantait et jouait les pièces de Baudelaire dont il avait
+                            composé la musique et l'accompagnement. Ce poète de l'étrange n'avait
+                            rien d'un humoriste :</p>
+          <p style="txt_Normal">C'est vrai que dans la rue elle impose à chacun</p>
+          <p style="txt_Normal">le charme singulier de son corps blond et brun.</p>
+          <p style="txt_Normal">Sa crinière flottante a longueur, envergure</p>
+          <p style="txt_Normal">et ténèbre; tout rit dans sa fraîche figure</p>
+          <p style="txt_Normal">où sous des sourcils noirs fleurissent des bluets.</p>
+          <p style="txt_Normal">Ses oreilles sont deux coquillages fluets.</p>
+          <p style="txt_Normal">Elle a des bras comme en ont les filles de fermes</p>
+          <p style="txt_Normal">avec des petits doigts fuselés; ses seins fermes</p>
+          <p style="txt_Normal">tentent le peintre ardent qui les a copiés.</p>
+          <p style="txt_Normal">Mais, hélas ! elle pue horriblement des pieds!</p>
+          <p style="txt_Normal">Le pastiche demande une habileté que Rollinat n'a
+                            jamais eue; ces dix vers médiocres aboutissent à une grossièreté
+                            inutile. Mais voici qui est pis. Cette fois on tombe dans une histoire
+                            de commis-voyageurs, bien connue de Bienstock et de Curnonsky ; mais
+                            elle détonne dans ce recueil et le dépare :</p>
+          <p style="txt_Normal">– O muse incorrigible, où faut-il que tu ailles</p>
+          <p style="txt_Normal">La dame au cabas vert bourré de victuailles</p>
+          <p style="txt_Normal">suçotait par instants le goulot d'un flacon.</p>
+          <p style="txt_Normal">Que diable y buvait-elle ? Or, soudain, le wagon</p>
+          <p style="txt_Normal">s'emplit d'ombre! un tunnel! J'agrippai la fiole, ·</p>
+          <p style="txt_Normal">et j'aspirai Goût nul! « C'est une babiole,</p>
+          <p style="txt_Normal">pensai-je, mais enfin, je Suis fort intrigué. a</p>
+          <p style="txt_Normal">Et m'adressant à la dame avec un air gai</p>
+          <p style="txt_Normal">Que buvez-vous ? lui dis-je, en frisant ma moustache.</p>
+          <p style="txt_Normal">Elle me répondit : « Je ne bois pas! Je crache !</p>
+          <p style="txt_Normal">Neuf dizains de Germain Nouveau n'ont pas été
+                            recueillis dans les <hi style="typo_Italique" rend="italic">Valentines </hi>et
+                            n'auraient su prendre place {107} dans les Poèmes d'Humilis. Ernest
+                            Delahaye ne fait point même allusion à cette collaboration oubliée. Le
+                            prestige de l'inédit est grand. Pour beaucoup, n'ayant pas oublié le
+                            bien qu'ici même (<note xml:id="ftn10" n="10" place="foot" style="txt_Note" type="standard"><p><hi style="typo_Italique" rend="italic">Germain Nouveau et les
+                            « Valentines »</hi>. Mercure de France, septembre 1891.</p></note>)
+                            Louis Denise, dont la bonne grâce et la bienveillance étaient extrêmes,
+                            avait dit du recueil projeté, la publication fut une déception. Les
+                            dizains de Germain Nouveau ne sont point faits pour la dissiper. Un
+                            exemple suffira. Jamais, peut-être, le sonnet d'Arvers n'avait subi
+                            pareille épreuve :</p>
+          <p style="txt_Normal">C'est à la femme à barbe, hélas ! qu'il est allé,</p>
+          <p style="txt_Normal">le cœur de ce garçon, coiffeur inconsolé.</p>
+          <p style="txt_Normal">Pour elle, il se ruine en savon de Thridace.</p>
+          <p style="txt_Normal">Ce lait d'Hébé (que veut-on donc que ça lui fasse ?)</p>
+          <p style="txt_Normal">ce vinaigre qu'un sieur Bully vend, l'eau (pardon!)</p>
+          <p style="txt_Normal">de Botot (exiger le véritable nom),</p>
+          <p style="txt_Normal">n'ont pu mordre sur cette idole de la foire.</p>
+          <p style="txt_Normal">Et s'il lui donne un jour la pâte épilatoire</p>
+          <p style="txt_Normal">que vous savez, l'Enfant murmurera tout bas</p>
+          <p style="txt_Normal">Qu'elle (sic) est donc cette pâte? et ne comprendra
+                            pas.</p>
+          <p style="txt_Normal">Pas plus que Villiers de l'Isle-Adam, le musicien
+                            Cabaner, autre habitué du salon de Nina de Villard, n'a pris part à cet
+                            amusement. Le pauvre Auguste de Châtillon, épave du Romantisme, en dépit
+                            de sa « Levrette en paletot » meilleur peintre que poète, n'a
+                            malheureusement pas gardé ce sage silence. Un dizain rappelle les
+                            minutes pénibles où, rue des Moines, accoudé au piano pour y réciter ses
+                            vers, le vieillard avait peine à en retrouver les rimes :</p>
+          <p style="txt_Normal">Je te rends cet hommage, orgueilleux marronnier ;</p>
+          <p style="txt_Normal">émule des lilas, tu leur fais concurrence.</p>
+          <p style="txt_Normal">C'est toi l'un des plus beaux de nos arbres de
+                            France ;</p>
+          <p style="txt_Normal">c'est toi leur précurseur, dans le temps printanier,</p>
+          <p style="txt_Normal">pour célébrer le vert de toute la nature,</p>
+          <p style="txt_Normal">et <hi style="typo_Italique" rend="italic">l'Hosanna
+                            Coeli</hi> de toute créature.</p>
+          <p style="txt_Normal">Tes fleurs semblent des ifs éclairés<hi style="typo_Italique" rend="italic"> a giorno !</hi>
+                        </p>
+          <p style="txt_Normal">Puis, tes fruits hérissés, enviés du jeune âge,</p>
+          <p style="txt_Normal">{108}</p>
+          <p style="txt_Normal">détachés tour à tour, tombent de ton feuillage,</p>
+          <p style="txt_Normal">et font de longs colliers d'un rouge de piano.</p>
+          <p style="txt_Normal">Un dizain, très supérieur comme qualité, fait oublier
+                            cette pauvreté. Il est de Charles Frémine, poète normand, comme Alfred
+                            Poussin et Ch.-Théophile Féret, que n'ont pas oublié les anciens
+                            habitués leur nombre va s'éclaircissant de la brasserie Gambrinus, où,
+                            rue de Médicis, on le rencontrait, en compagnie de Paul Arène et de
+                            Gabriel Vicaire, ou, rue Jacob, de cette brasserie alsacienne dont la
+                            patronne, Clarisse, était devenue un peu l'amie de tous ses clients</p>
+          <p style="txt_Normal">Nous buvions du Sauterne et nous mangions des huîtres.</p>
+          <p style="txt_Normal">Or, le matin entrant comme un casseur de vitres,</p>
+          <p style="txt_Normal">elle agrafa sa robe et noua ses cheveux;</p>
+          <p style="txt_Normal">puis, ouvrant la fenêtre, elle me dit « Je veux</p>
+          <p style="txt_Normal">des fraises! Nous irons les cueillir par les halles
+                            ! »</p>
+          <p style="txt_Normal">L'Orient arborait ses pourpres automnales,</p>
+          <p style="txt_Normal">et les grands quais brumeux étaient bordés de fleurs.</p>
+          <p style="txt_Normal">Nous marcliions. J'admirais ses récentes pâleurs</p>
+          <p style="txt_Normal">et ses regards fiévreux brillant sous la dentelle</p>
+          <p style="txt_Normal">« Entrons donc à la Morgue, en passant » me dit-elle.</p>
+          <p style="txt_Normal">Félix Decori devait utiliser plus tard cette finale :</p>
+          <p style="txt_Normal">Puis, elle entra candeur très exquise à la Morgue (<note xml:id="ftn11" n="11" place="foot" style="txt_Note" type="standard"><p><hi style="typo_Italique" rend="italic">Chat Noir</hi>, 15
+                            septembre 1883.</p></note>).</p>
+          <p style="txt_Normal">Ces pastiches, jeux assez innocents, marquent une
+                            époque et témoignent de la grande place que tenait alors François Coppée
+                            dans la littérature française. Sans doute, comme l'indiquait la
+                            République des lettres, il fut le premier à sourire de ces charges
+                            rimées. Toutefois, il ne faut pas oublier qu'elles ont quelque chose, je
+                            n'oserais dire d'« infâmes, mais d'attristant. Ce que le génie ou le
+                            talent pouvaient excuser de la part de Verlaine ou de Charles Cros
+                            prêtait à rire, mais pas de Coppée, sous la signature de Châtillon, de
+                            Germain Nouveau ou de Rolinat.</p>
+          <p style="txt_Normal">{109}</p>
+          <p style="txt_Normal">Après quatre-vingt-dix vers où il avait cherché, sans
+                            y parvenir, à imiter la manière de son ancien camarade du Parnasse,
+                            Verlaine concluait :</p>
+          <p style="txt_Normal">x</p>
+          <p style="txt_Normal">Endiguons les ruisseaux les prés burent assez.</p>
+          <p style="txt_Normal">Bonsoir, lecteur, et vous, lectrice qui pensez</p>
+          <p style="txt_Normal">D'ailleurs bien plus à Worth qu'aux sons de ma
+                            guimbarde,</p>
+          <p style="txt_Normal">Agréez le salut respectueux du barde</p>
+          <p style="txt_Normal">Indigne de vos yeux abaissés un instant</p>
+          <p style="txt_Normal">Sur ces cent vers que scande un rythme équidistant.</p>
+          <p style="txt_Normal">Et vous, protes, n'allez pas rendre encore pire</p>
+          <p style="txt_Normal">Qu'il ne l'est ce pastiche infâme d'une lyre</p>
+          <p style="txt_Normal">Dûment appréciée entre tous gens de goût,</p>
+          <p style="txt_Normal">Par des coquilles trop navrantes. Et c'est tout (<note xml:id="ftn12" n="12" place="foot" style="txt_Note" type="standard"><p>Correspondance, <hi style="typo_Italique" rend="italic">loc. cit. </hi></p></note>
+                            )!</p>
+          <p style="txt_Normal">Le prote de l'imprimerie Cochet, de Meaux, n'acquiesça
+                            malheureusement pas à cette prière.</p>
+          <p style="txt_Normal">PIERRE DUFAY.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

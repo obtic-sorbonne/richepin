@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-18</term>
+        <term type="title">Richepin anecdotique</term>
+        <term type="author">Gaston Picard</term>
+        <term type="publisher">Chantecler artistique et littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Gaston Picard, « Richepin anecdotique », <hi style="typo_Italique" rend="italic">Chantecler artistique et littéraire</hi>, 18 décembre 1926, p. 1.</head>
+          <p style="txt_Normal">C’est à l’issue d’une journée exclusivement réservée aux jeux du talent et du hasard – ces jeux dont naissent les grandes fortunes littéraires – que je prends un humble porte-plume pour saluer le disparu glorieux. Et la pensée toute agitée d’un tourbillon où des titres de libres, des noms d’auteurs et d’académiciens, – voire d’académiciennes – m’imposent leur souvenir périssable, mais neuf encore, je n’évoque pas, sans en ressentir le contraste, la toute autre époque intellectuelle où un Jean Richepin commençait d’être lu et admiré.</p>
+          <p style="txt_Normal">Nos âmes n’ont pas connu les joutes qui de la place Gaillon à la rue de Bellechasse sèment une émotion dont toute la gent littéraire et le public lui-même sont atteints. Quand le poète de <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi>, quelque cinq années après la guerre franco-allemande, débuta, quel prix, ou quelle espérance de prix a fait lever cette <hi style="typo_Italique" rend="italic">Etoile</hi> qu’avec André Gill il porta au ciel… relativement peu élevé, du théâtre de la Tour d’Auvergne ?</p>
+          <p style="txt_Normal">Et la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, donc ! Un mois de prison – sans sursis – c’était alors le singulier prix littéraire dont un écrivain était jugé digne. Les dames de chez <hi style="typo_Italique" rend="italic">Fémina</hi>, les Goncourt ou… les Renaudot, c’étaient els juges. On n’allait pas au Drouant, on se rendait au Palais de Justice. Sans doute, cette unique récompense d’une condamnation qui, sur une dénonciation étrangement confraternelle, plaçait le jeune Jean Richepin à la droite d’un immortel Charles Baudelaire, a-t-elle détourné le poète de jamais flirter avec cette muse à part qui a nom : la Vie littéraire. A celle-ci, il préféra l’Académie, et non point celle qui tient ses bureaux place Gaillon, mais la dame plus sévère du Pont des Arts. Aussi disait-il un jour à un enquêteur, à propos d’une série d’interviews dont les auteurs, les œuvres, les écoles étaient le thème ;</p>
+          <p style="txt_Normal">– Elle (cette série) m’a seulement évoqué le tableau d’un marécage pestilent, aux eaux de fiel, où se dressent quelques taureaux et où ruminent quelques bœufs, tandis qu’entre leurs pieds s’enflent des tas de grenouilles coassant à tue-tête : « Moi, moi, moi ! »</p>
+          <p style="txt_Normal">Jean Richepin ajoutait :</p>
+          <p style="txt_Normal">– C’est sans doute divertissant pour la galerie ; mais ce n’est pas gai pour ceux qui aiment les lettres. </p>
+          <p style="txt_Normal">On a remarqué l’allusion aux grenouilles : l’auteur de <hi style="typo_Italique" rend="italic">la Glu</hi> ne s’attarda jamais parmi les mares stagnantes. Les bords fleuris de l’Académie qu’arrose la Seine, par contre, le virent fort assidu. Et sa <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi> mérita à Jean Richepin trente jours de prison, l’ensemble de son œuvre, il n’y a pas très longtemps, lui valut le pris Osiris de quelque cent mille francs. </p>
+          <p style="txt_Normal">Décidément, les écrivains ont beau faire : ils n’échappent pas aux prix littéraires.</p>
+          <p style="txt_Normal">Echappent-ils davantage aux enquêtes ?</p>
+          <p style="txt_Normal">– J’ai reçu de vous maints questionnaires, me rasait M. Henri Deberly une heure après le prix Goncourt. Je ne vous ai jamais répondu : l’enquête étant une forme de la réclame.</p>
+          <p style="txt_Normal">– Si désormais…</p>
+          <p style="txt_Normal">– Je ne vous répondrai pas davantage maintenant, précisa l’auteur du <hi style="typo_Italique" rend="italic">Supplice de Phèdre</hi>.</p>
+          <p style="txt_Normal">Mais il ne put refuser de se prêter au supplice d’Œdipe. Le Sphinx, à défaut d’un autographe, s’est repu du verbe de M. Deberly.</p>
+          <p style="txt_Normal">Si j’ai ouvert cette parenthèse, c’est pour dire que si Jean Richepin ne fut à aucun moment notre interviewé, nous n’eûmes guère non plus de son écriture sur le compte d’un de ces problèmes qui vont des joies de l’épitaphe à la morale des enfants du siècle. Si pourtant, quant à la chose écrite, et dans une circonstance à l’honneur du poète des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Il voulut bien apporter son tribut à un numéro que feu la revue l’<hi style="typo_Italique" rend="italic">Heure qui sonne</hi> employait à célébrer le poète des <hi style="typo_Italique" rend="italic">Miroirs</hi>, Paul-Napoléon Roinard. En ce qui concerne le verbe – mais c’était pour la satisfaction d’un Œdipe d’il y a quinze ou vingt années – j’ai encore devant les yeux <hi style="typo_Italique" rend="italic">Je sais Tout</hi> ou ces <hi style="typo_Italique" rend="italic">Lectures pour Tous</hi> où le conférencier des <hi style="typo_Italique" rend="italic">Annales</hi>, l’Académicien membre des Quarante retraçait la courbe passionnée, et très sinueuse, d’une existence qu’il voua d’abord au déchargement des bateaux. Une image montrait le poète qui, dépouillé de l’habit vert, avec le torse nu et chargeait de lourds fardeaux. Mais revenons au témoignage écrit : nous avons la chance de feuilleter un album de confidences que <hi style="typo_Italique" rend="italic">les Annales </hi>éditèrent – avant 1914 – lors d’un fascicule de Noël. Deux colonnes : ici les questions, là les réponses. Et pour les enquêtés, un Paul Hervieu, un Henry Bataille, un Paul Adam, un Jules Lemaître. Il y avait l’opinion de M. Jules Bois, Courteline donnait la sienne, brèeve ainsi qu’une déclaration de guerre : aux questions posées, le père <hi style="typo_Italique" rend="italic">Boubouroche </hi>répondait :</p>
+          <p style="txt_Normal">– La paix !</p>
+          <p style="txt_Normal">Qualité qui lui paraissait, en notre siècle, assurer le bonheur.</p>
+          <p style="txt_Normal">Hélas… Jean Richepin n’était guère plus abondant. Cette qualité, disait-il, « dans tous les siècles, c’est la bravoure. » Travaillait-il dans la joie ? « Oui », s’écriait le poète.</p>
+          <p style="txt_Normal">A cette question : </p>
+          <p style="txt_Normal">– S’il vous fallait vous contenter de cinq livres en quelque exil, lesquels emporteriez-vous comme inséparables amis ?</p>
+          <p style="txt_Normal">Il opposait cette bonne raison :</p>
+          <p style="txt_Normal">– A quoi bon ? Je sais par cœur toutes les pages que j’aime. </p>
+          <p style="txt_Normal">Il était féministe. Il adhérait volontiers au suffrage des femmes. Les enfants du siècle d’avant 1914 lui semblaient former une génération supérieure à la précédente. </p>
+          <p style="txt_Normal">Disons enfin que s’il eût été mis en demeure d’élire le pays où vivre toute sa vie, Jean Richepin aurait désigné les horizons de Palma de Mallorca. </p>
+          <p style="txt_Normal">Et il était né à Médéa, ce curieux de paysages, qui ne fit pas moins de quatre séjours aux Baléares, qui promena son goût du pittoresque, de la beauté, des meurs, à travers l’Italie, l’Angleterre, la Suède, le Danemark, le Maroc où, quinze jours durant, il vécut de la vie des naturels, roi de Bohème retiré sous la tente. </p>
+          <p style="txt_Normal">Si nous l’appelons roi de Bohème, c’est après Jules Lemaître. Dans <hi style="typo_Italique" rend="italic">Les Contemporains</hi>, le critique faisait du poète ce portrait aux étincelantes couleurs :</p>
+          <p style="txt_Normal">M. Jean Richepin est un écuyer de cirque, ou plutôt un beau saltimbanque – non pas un de ces pauvres merlifiches, hâves, décharnés, etc. – (<hi style="typo_Italique" rend="italic">bref, non pas un gueux</hi>), mais un vrai roi de Bohème, le torse large, les lèvres rouges, la peau ambrée, les yeux de vieil or, les lourds cheveux noirs cerclés d’or, costume d’or et de velours, fier, cambré, les biceps roulant, jonglant d’un air inspiré avec des poignards et des boules de métal, poignards en fer blanc et boules creuses, mais qui luisent et qui sonnent.</p>
+          <p style="txt_Normal">Va donc pour roi de Bohème, mais poésie, lyrisme et génie sont du royaume de Jean Richepin. Quand nous disons : génie, ce n’est pas sans sous-entendre les réserves que commande ce maître-mot là. Si le talent est fils de la perfection, le génie n’a pas de frère plus ressemblant qu’une certaine exagération. On voit quelque excès aux <hi style="typo_Italique" rend="italic">Blasphèmes</hi> par exemple. Ni Dieu qu’un Pascal vénère, adore, ni le père, la mère que nous tous honorons, n’ont trouvé un poète raisonnable chez celui qui, indifférent à la juste mesure, s’était proclamé à la face de l’univers le Touranien tour plein, précisait-il, « <hi style="typo_Italique" rend="italic">du mépris des lois</hi> ». Les lois naturelles comme les autres. Peut-être bien que Dieu, pour l’auteur de <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi>, c’était le juge de la correctionnelle, empressé à le fourrer dedans… Récidiviste avec les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, là il forçait le ton d’un lyrisme déjà naturellement audacieux. </p>
+          <p style="txt_Normal">Mais seule l’histoire anecdotique des lettres retiendra et l’affaire de <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi>, et les outrances des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Un immense public n’en aura cure, qui dans les poésies de Jean Richepin a été si heureux – et son bonheur se conçoit très bien – de trouver comme la somme des aspirations de l’âme humaine pour tout ce qui respire le souffle, le rythme abondants déliés, infinis. Jean Richepin pouvait méconnaître l’éternel poète des temps d’hier et de demain, il pouvait nier le lyrisme intérieur qui a permis le miracle de Dieu fait homme, il n’a pas oublié l’âme, la frémissante âme collective qui fait d’une foule une chercheuse de poésie. Il a donné leur nourriture à tous les affamés de verbe, il a écrit pour ceux-ci ce <hi style="typo_Italique" rend="italic">Chemineau</hi> qui porte dans sa besace le secret des destinées désireuses d’être toujours plus libres. Des poètes charmants, aimables, ont entr’ouvert leur porte sur le jardin où Candide dit des vers à ses plates-bandes. Ce grand poète-là, Jean Richepin, ce bougre, d’un coup de reins, a ouvert toutes grandes les fenêtres sur la merveilleuse contrée au cœur de laquelle Jules Lemaître le saluait pour le roi de Bohème. </p>
+          <p style="txt_Normal">Son théâtre, de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> au <hi style="typo_Italique" rend="italic">Flibustier</hi>, a concrétisé cet afflux de la foule vers le pète fait à son image. Vive le drame en vers où nous avons pleuré !</p>
+          <p style="txt_Normal">Il faudrait rompre les cadres du journal pour seulement nommer les contes, les romans, les conférences du disparu. Ici où le nom de <hi style="typo_Italique" rend="italic">Chanteclerc</hi> évoque irrésistiblement le souvenir d’un autre grand poète, on ne peut manquer d’unir dans une égale ferveur les brillants animateurs qui, de l’<hi style="typo_Italique" rend="italic">Aiglon </hi>au <hi style="typo_Italique" rend="italic">Chemineau</hi>, ont si généreusement servi ce vieil idéal cher à l’humanité : la poésie qui parle, comme on dit, à l’oreille du cœur. </p>
+          <p style="txt_Normal">Gaston Picard.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-09-17</term>
+        <term type="title">Jean Richepin nous télégraphie lui-même qu’il va très bien</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">L’Œuvre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Jean Richepin nous télégraphie lui-même qu’il va très bien », <hi style="typo_Italique" rend="italic">L’Œuvre, </hi>17 septembre 1926, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Des nouvelles alarmantes ont couru, depuis deux jours, au sujet de la santé du maître Jean Richepin. Ce n'étaient heureusement que de faux bruits et nous pouvons rassurer complètement tous les admirateurs du grand poète, qui vient de nous adresser lui-même ce télégramme :</p>
+          <p style="txt_Normal">Val-André, 16 septembre.</p>
+          <p style="txt_Normal">Nouvelles absolument inexactes. Je suis en santé parfaite, dans notre délicieux Val-André, paradis d'où je vous envoie de cordiales poignées de mains — dont l'une pleine de figues..</p>
+          <p style="txt_Normal">JEAN RICHEPIN.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

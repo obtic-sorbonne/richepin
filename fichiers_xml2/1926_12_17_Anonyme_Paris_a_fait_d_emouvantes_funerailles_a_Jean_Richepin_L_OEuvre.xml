@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-17</term>
+        <term type="title">Paris a fait d’émouvantes funérailles à Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">L’Œuvre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Paris a fait d’émouvantes funérailles à Jean Richepin », <hi style="typo_Italique" rend="italic">L’Œuvre</hi>, 17 décembre 1926, p. 1-2.</head>
+          <p style="txt_Normal">Une foule d’amis et d’admirateurs s’était assemblée de bonne heure devant la villa Guibert, où reposait le corps du poète de <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi>. Le ciel d’hiver, si dur aux pauvres gens, avait quitté sa robe grise. Il était clair et franc, comme s’il avait voulu se donner un visage à l’image de celui que la mort emportait. </p>
+          <p style="txt_Normal">Il était dix heures quand le cortège quitta la villa ; il se déroula calme, dans les rues de Passy pour se rendre rue de l’Annonciation où devait avoir lieu la cérémonie. </p>
+          <p style="txt_Normal">Sur le char funèbre chargé de fleurs, se détachait une couronne de roses rouges où se lisaient ces simples mots : « A notre père et à notre grand-père ». Sur un autre char étaient placées les couronnes envoyées par la Société des Auteurs et Compositeurs, la Société des Gens de Lettres, la Comédie-Française, l’Odéon, L’œuvre des Poètes, l’Orphelinat des Arts, l’Union des arts, l’Université des Annales, l’Association générale des Etudiants, etc…</p>
+          <p style="txt_Normal">Devant le cercueil marchaient deux enfants de troupe portant une couronne. Ils n’avaient pas oublié que Jean Richepin avait appartenu à leur corps. Des pupilles de l’Orphelinat des Arts les précédaient. </p>
+          <p style="txt_Normal">M. Edouard Herriot, ministre de l’Instruction publique, représentant le gouvernement ; M. René Doumic, secrétaire perpétuel de l’Académie Française ; M. André Rivoire, président de la société des Auteurs dramatiques, et M. Charles Henri-Hirsch, de la Société des Gens de Lettres, tenaient les cordons du poêle.</p>
+          <p style="txt_Normal">Le deuil était conduit par la famille du poète : Mme Jean Richepin, sa veuve ; MM. Jacques, Tiarko, Jean-Loup et Jean-Pierre, ses fils ; Mme Cora-Laparcerie-Richepin, sa belle-fille ; M. François et Mlle Jacqueline Richepin, ses petits-enfants. Près d’eux se tenait Raoul Ponchon, le fidèle ami, le vieux compagnon de Jean Richepin.</p>
+          <p style="txt_Normal">De nombreuses personnalités du monde politique et littéraire accompagnaient l’auteur des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. On remarquait d’abord : M. et Mme Stempowski, le baron et la baronne Korff, ses beaux-frères et belles-sœurs. Venait ensuite l’Académie Française : MM. Maurice Donnay, Marcel Prévost, Henri de Régnier, Georges Lecomte, Pierre de Nolhac, Henry Bordeaux, Paul Valéry, Louis Bertrand. M. Edouard Estaunié, souffrant, était en voiture. Puis M. Jules Cambon, ambassadeur de France ; MM. De Chapowski, ministre de Pologne, et Diamanry, ministre de Roumanie. </p>
+          <p style="txt_Normal">Le président de la République était représenté par M. André Sauger ; M. Poincaré, par M. Grignon, chef de son cabinet ; M. Briand, par M. Suard, chef-adjoint de son cabinet ; M. Painlevé, par le capitaine Barutran. M. Albert Sarraut, ministre de l’intérieur, M. Louis Barthou, ministre de la justice, le général Gouraud, gouverneur militaire de Paris, étaient présents, ainsi que M. Paul Léon, directeur des Beaux-arts ; MM. Emile Fabre, Daniélou, Henry Paté, Paul Strauss, Louis Dausset, Bouju Maurain, Me Henri-Robert et Mme Paul Deschanel</p>
+          <p style="txt_Normal">C’est dans un silence impressionnant que le cortège arriva rue de l’Annonciation. Une foule respectueuse était venue saluer la dépouille mortelle du maître. On distinguait : MM. Maurice Maeterlinck, Tristan Bernard, Henry Bernstein, Charles le Goffic, Gaston Chérau, Lucien Descaves, Edmond Sée, Francis de Croisset, Edmond Haraucourt, Paul Fort, Paul-Napoléon Roinard, Saint-Georges de Bouhélier, Astruc, Le Cardonnel, Gustave Quinson, Yves Mirande, Fernand Gregh, Paul Ginisty, G. d’Esparbès, Zamacoïs, Max Maurey, Francis Carco, Maurice Rostand, Paul Franck, Nozière, Paul Sardou, Ivan Goll, Fisher ; Mmes Georges Courteline, Colette, Hélène Vascaresco, Ida Rubinstein, Cléo de Mérode, Bartet, Simone, Jeanne Léandre. </p>
+          <p style="txt_Normal" rend="ad_local_normal_gras">Le discours de M. Edouard Herriot</p>
+          <p style="txt_Normal">A l’issue de la cérémonie, sur la petite place de la rue de l’Annonciation, un socle était dressé. On y plaça le cercueil. La foule se rassembla, attentive {2}. M. Edouard Herriot, le premier, au nom du gouvernement, prit la parole. Il salua l’illustre écrivain dont la réputation avait atteint l’âme populaire. </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Dans votre dernier recueil vous imaginez votre dernière heure ; en quelque saison qu’elle dût survenir, vous la vouliez accueillir avec douceur et vous lui offriez de belles images. Ainsi s’affirma jusqu’à l’ultime instant, votre splendide courage. Oui, votre grand courage. Vous nous laissez, en un temps où s’impose un matérialisme cent fois plus hideux que celui des philosophes, l’exemple admirable d’un home qui s’est voué aux lettres, à la recherche de la beauté : tous ceux qui ont, si peu que ce soit, mordu à la grappe divine, vous doivent de la reconnaissance et du respect. Vous avez connu la malveillance et vous n’avez été que généreux ; vous avez sévèrement lutté et nulle parole d’amertume ne sortait de votre bouche ; on vous a cru peut être environné de ce luxe que votre imagination créait et vous n’avez été que laborieux. Dans une pièce de votre premier volume, de ce volume qu’on a tant discuté jadis, vous avez dit votre pitié pour ceux que la mauvaise saison achève parce qu’ils ne peuvent interrompre leur besogne :</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Voici venir l’hiver, tueur de pauvres gens, et c’est en vous rendant à votre labeur que le mal vous a saisi, terrassant votre forte nature qui faisait votre orgueil et paraissait narguer la mort. </hi>
+          </p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Dès la </hi>Chanson des Gueux<hi style="typo_Italique" rend="italic">, dès les </hi>Blasphèmes<hi style="typo_Italique" rend="italic">, jusqu’à certains douloureux poèmes de guerre, c’est l’âme de notre pays qui chante en vous. C'est cela qu’a d’instinct reconnu en vous ce peuple que vous aimiez, qui vous connaît et qui vous aime. C’est sur nos terres que vous avez rencontré votre Chemineau. C’est là que vous avez connu les souffrants et les humbles, vos héros, les petits enfants bercés dans les hottes ou grelottant sur les chemins, le vieux stropiat, mendiant sous la pluie, le laboureur appuyé sur les mancherons de la charrue. C’est là que vous avez entendu la romance de la fauvette à tête noire. Ce sont nos paysages que vous avez décrits et sans cesse repris, ces paysages de France si chargés eux-mêmes de vie qu’ils ont l’air de penser, le bois qui meurt, l’eau qui passe et les plus gueux aussi de ces paysages, les sacrifiés, ces humbles terrains de banlieue que vous compariez à des lacs rouillés. </hi></p>
+          <p style="txt_Normal">Et M. Edouard Herriot termina :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">– Et demain, vous aurez quitté ce Paris que vous avez adoré, qui vous a donné les joies du succès, que vous pouviez contempler du haut de votre studieux refuge. J’y suis monté l’autre jour, précédé du cher ami qui accompagna toute votre vie et dont la douleur est un hommage plus précieux, vous le savez, que tous les témoignages officiels. Sur votre table, bien en vue, quelques vers étaient suspendus ; le nom de François d’Assise s’y unissait à celui de Villon. C’est comme une manière de testament ou de credo qu’ainsi, semble-t-il, vous avez voulu nous laisser : un dernier souvenir aux humbles ou à ceux qui les ont chéris. </hi>
+          </p>
+          <p style="txt_Normal" rend="ad_local_normal_gras">Discours de MM. Edouard Estaunié, Charles-Henry Hirsch et André Rivoire</p>
+          <p style="txt_Normal">M. Edouard Estaunié, représentant l’Académie Française, succéda à M. Edouard Herriot. Il rappela la jeunesse de Jean Richepin :</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">– Une passion d’affranchissement s’en exhale, </hi>dit-il<hi style="typo_Italique" rend="italic">. Nous en goûtons la beauté musclée, dédaigneuse du sentier battu autant que fidèle aux lois savantes de l’art. Oserai-je ajouter qu’elle nous révèle, jusque dans sa fureur divine, la bonté profonde de l’inspiré qui la criait ? La lyre déposée, ce grand héritier de Villon en effet, avait des douceurs d’enfant, ou ne connaissait de colères que pour porter aide à de plus faibles venus à lui. </hi></p>
+          <p style="txt_Normal">Au nom de la Société des Gens de lettres, dont il est le vice-président, L. Charles-Henry Hirsch parla de Jean Richepin journaliste, conteur, romancier, orateur. Il exalta son indépendance, son esprit de liberté.</p>
+          <p style="txt_Normal">– <hi style="typo_Italique" rend="italic">De volume en recueil, </hi>ajouta-t-il, <hi style="typo_Italique" rend="italic">le poète s’élève. « Chanteur des grands ciels qui dorent les guenilles des mendiants et réjouissent le dos maigre des gueux, chanteur des mers vastes qui hâlent le visage et bercent la pauvreté des matelots », le qualifiera une chronique fameuse d’Octave Mirbeau.</hi></p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Si durables soient ces livres, vrais, humains, construits selon les règles souveraines du récit, narrés dans une langue sans défaillance, peut-être l’avenir placera-t-il au-dessus d’eux les </hi>Contes latins ?<hi style="typo_Italique" rend="italic"> Cette gageure, gagnée par Jean Richepin, n’était possible qu’à un latiniste de sa valeur, comme de rejoindre, par maint de ses poèmes originaux, la simplicité et la profondeur des chansons populaires. </hi></p>
+          <p style="txt_Normal">L’hommage de la société des auteurs dramatiques dont Jean Richepin fut le président a été ensuite apporté par M. André Rivoire. Il analysa rapidement l’œuvre dramatique du poète, dont il remémora les débuts. </p>
+          <p style="txt_Normal">– <hi style="typo_Italique" rend="italic">Il devait fatalement en venir au théâtre, s’y faire une grande place,</hi> expliqua-t-il. <hi style="typo_Italique" rend="italic">Ce fut assez tardivement, seulement dix ans après avoir glissé discrètement un petit acte au théâtre de la Tour-d’Auvergne. Son vrai début à la scène fut </hi>La Glu<hi style="typo_Italique" rend="italic">, cinq actes en prose joués à l’Ambigu et dont une chanson fut aussitôt célèbre et l’est encore, chanson populaire qui peut paraître extraite du folklore, et survivra peut-être à la pièce, comme le buste, a dit Théophile Gautier, survit à la cité. </hi></p>
+          <p style="txt_Normal">C’est sur ce discours que se termina cette émouvante cérémonie. Lentement, le public se retira, cependant qu’un fourgon conduisait à sa dernière demeure celui qui aima et chanta magnifiquement la vie des humbles.</p>
+          <p style="txt_Normal">L’inhumation du corps de Jean Richepin aura lieu aujourd’hui au cimetière du Val-André, dans les Côtes-du-Nord. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-17</term>
+        <term type="title">La Mort de Jean Richepin</term>
+        <term type="author">Les Annales</term>
+        <term type="publisher">Annales africaines</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Les Annales, « La Mort de Jean Richepin », <hi style="typo_Italique" rend="italic">Annales africaines</hi>, 17 décembre 1926, p. 816.</head>
+          <p style="txt_Normal">Jean Richepin vient de mourir. Le poète de <hi style="typo_Italique" rend="italic">la chanson des Gueux</hi> et de la <hi style="typo_Italique" rend="italic">Mer</hi>, taillé en athlète, semblait, malgré ses 77 ans, devoir vivre longtemps encore ; une mauvaise grippe l'a abattu et emporté en quelques jours.</p>
+          <p style="txt_Normal">La mort de l'éminent académicien est une grande perte pour la littérature française ; elle a causé en Algérie, une vive impression, et d'unanimes regrets. Il ne pouvait en être autrement, car il y a quelques années, Jean Richepin y fit une tournée triomphale et on sait qu'il est né à Médéa, où son père, médecin-major, tint quelque temps garnison. Dès qu'il apprit la mort du poète, le maire de la ville fit mettre en berne le drapeau de la mairie et adressa à sa veuve le télégramme suivant :</p>
+          <p style="txt_Normal">« Le maire de Médéa, douloureusement ému par la perte qui met en deuil les lettres et la nation française, vous prie d'agréer l'assurance de la grande part que prennent la municipalité et la population entière de Médéa, ville natale du grand poète, au deuil cruel qui frappe la famille de l'éminent disparu.</p>
+          <p style="txt_Normal">« Hommages respectueux.</p>
+          <p style="txt_Normal">« Daudet, maire de Médéa »</p>
+          <p style="txt_Normal">Nos regrets à nous aussi, sont vifs et sincères car Jean Richepin fut un de nos collaborateurs de la première heure, à l'époque lointaine, où notre publication s'appelait <hi style="typo_Italique" rend="italic">La Revue Algérienne</hi>. Il nous donna des sonnets de la plus belle envolée et fit partie, avec F. J. Touiet, le vicomte de Borelli, Rachel Schopin, René Viviani, P. J. Alaux, de cette brillante pléiade qui valut tant de lustre à notre vieille publication et assura son succès.</p>
+          <p style="txt_Normal">Aussi, est-ce un souvenir ; profondément reconnaissant que nous garderons du brillant poète et de l'ami généreux</p>
+          <p style="txt_Normal">Nous prions sa famille de vouloir bien agréer nos plus vives condoléances.</p>
+          <p style="txt_Normal">LES ANNALES.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

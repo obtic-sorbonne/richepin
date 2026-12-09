@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-13</term>
+        <term type="title">Jean Richepin est mort hier matin, il aurait eu 78 ans le 9 février prochain</term>
+        <term type="author">Roger Valbelle « Jean Richepin est mort hier matin</term>
+        <term type="publisher">Excelsior</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Roger Valbelle « Jean Richepin est mort hier matin, il aurait eu 78 ans le 9 février prochain », <hi style="typo_Italique" rend="italic">Excelsior</hi>, 13 décembre 1926, p. 1-3.</head>
+          <p style="txt_Normal">AVEC L'AUTEUR DE LA " CHANSON DES GUEUX " DISPARAIT L'UNE DES DERNIERES FIGURES PITTORESQUES DES LETTRES</p>
+          <p style="txt_Normal">Ce "révolté" finit académicien et commandeur de la Légion d'honneur.</p>
+          <p style="txt_Normal">QUELQUES-UNS DES ASPECTS LES PLUS CARACTERISTIQUES DE JEAN RICHEPIN</p>
+          <p style="txt_Normal">1. Jean Richepin, jeune, en tenue de chasseur. ; 2. vers la trentaine ; 3. sur le seuil de son hôtel, au temps du « Chemineau » en 1897 ; 4. au travail, dans son cabinet, en 1910 5. en avril 1914, pendant la campagne électorale, M. Jean Richepin, ayant son fils Jacques près de lui, brandit le mouchoir taché de sang d'un de ses partisans, blessé dans une bagarre ; 6. dans son cabinet de travail, en 1921, (Phot. Le Cadre, Nadar, Harlingue et Excelsior.)</p>
+          <p style="txt_Normal">M JEAN RICHEPIN est mort, hier matin, à 6 heures, dans son hôtel, particulier de la villa Guibert, à Passy. Il y a huit jours, il avait pris froid dans un théâtre, pendant que l'on prenait sa photographie pour la mettre en tête du film tiré du <hi style="typo_Italique" rend="italic">Chemineau</hi>. Une bronchite se déclara, puis une congestion.</p>
+          <p style="txt_Normal">Le mal fit des progrès rapides et quatre jours plus tard, le poète entrait dans le coma. Il s'est éteint au milieu des siens, après être resté sans connaissance pendant quarante- huit heures. <lb/>Il était né en 1849, à Médéah, où son père, médecin militaire, tenait garnison ; mais sa famille était originaire de la Thiérache, dont la capitale, Hirson, connut au dix-septième siècle un Richepin ménétrier. </p>
+          <p style="txt_Normal">{3}<lb/>LA MORT DU POÈTE DES GUEUX</p>
+          <p style="txt_Normal">Enfant, il suivit son père d'une garnison à l'autre et fit ses premières études à Vanves, comme enfant<lb/>de troupe. Il les continua jusqu'à l'Ecole normale supérieure, en passant par un petit cours — le cours<lb/>Lucron -— où il fit ses débuts d'auteur et de poète qui récite ses vers pour la première fois. </p>
+          <p style="txt_Normal">C'est à l'Ecole Normale, où il entre en 1868, qu'il commença les premières pièces de <hi style="typo_Italique" rend="italic">la Chanson des<lb/>Gueux</hi> dont on connaît l'étrange fortune. Elles valurent à leur auteur des poursuites, une condamnation à 500 francs d'amende et à trente jours de prison, un séjour d'un mois à Sainte-Pélagie et la célébrité du jour au lendemain. Qui eût prédit, à cette époque, que le « rhétoricien révolté contre les lois et la morale et contre la modestie du goût classique, - mais classique lui-même jusqu’aux moelles » entrerait un jour à l'Académie et serait commandeur de la Légion d'honneur, aurait fait douter<lb/> de l'équilibre de ses facultés.</p>
+          <p style="txt_Normal">« Vous trouverez dans la Chanson des gueux, écrit l'académicien Jules Lemaître, parmi les tableaux crapuleux, au milieu des couplets d'infâme argot, où les rimes sonnent comme des hoquets d'ivrogne, de petites pièces qui fleurent, l'anthologie grecque, ce parfum sauva cet<lb/>auteur.</p>
+          <p style="txt_Normal">Ce qu'on pouvait reprocher à ses débuts, c'était le goût « du rare, de l'énorme », le parti pris d'étonner dans sa vie et dans son œuvre, et il persévéra dans la sincérité d'une note excessive en publiant les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Il ne pouvait aller plus loin que pour accueillir de plus vastes sujets d'inspiration lyrique. Il<lb/>se tourna alors vers les spectacles éternels et publia <hi style="typo_Italique" rend="italic">la Mer</hi> en 1886. <hi style="typo_Italique" rend="italic">Mes Paradis</hi> en 1894 étaient dans la plénitude et la sérénité ce qu'avaient été les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> dans l'âpreté et l’excès même. <hi style="typo_Italique" rend="italic">La Bombarde</hi> (1899) était la moisson harmonieuse de l'imagination passant d'un thème à l'autre et du « conte à chanter » à la chanson populaire.</p>
+          <p style="txt_Normal">
+            <lb/>
+            <hi style="typo_gras" rend="bold">L'œuvre théâtrale</hi>
+          </p>
+          <p style="txt_Normal"><lb/>Jean Richepin aborda le théâtre en 1873 avec l<hi style="typo_Italique" rend="italic">'Etoile</hi>, à laquelle André Gill collabora et qui fut jouée au théâtre de La Tour-d'Auvergne.</p>
+          <p style="txt_Normal">Il donna quelque dix ans plus tard, <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> à la Porte-Saint-Martin, après une traduction littérale de <hi style="typo_Italique" rend="italic">Macbeth</hi> et, au principal, à la Comédie-Française : <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, <hi style="typo_Italique" rend="italic">le Flibustier</hi>, <hi style="typo_Italique" rend="italic">Par le Glaive</hi>, <hi style="typo_Italique" rend="italic">Vers la joie</hi>, <hi style="typo_Italique" rend="italic">la Martyre</hi> ; à l'Odéon, <hi style="typo_Italique" rend="italic">le Chemineau</hi>, qui fut son plus grand succès dramatique, à l'Opéra, <hi style="typo_Italique" rend="italic">le Mage</hi>, avec Massenet; à l'Opéra-Comique, <hi style="typo_Italique" rend="italic">le Chemineau</hi>, <hi style="typo_Italique" rend="italic">Miarka</hi>, avec Xavier Leroux et Alexandre Georges ; ici et là, la <hi style="typo_Italique" rend="italic">Martyre</hi>, <hi style="typo_Italique" rend="italic">les Truands</hi>, <hi style="typo_Italique" rend="italic">Don Quichotte</hi>, et en 1906, en collaboration avec Henri Cain, <hi style="typo_Italique" rend="italic">la Belle au bois dormant</hi>.</p>
+          <p style="txt_Normal">Son œuvre en prose commença avec les <hi style="typo_Italique" rend="italic">Etapes d'un réfractaire : Jules Vallès</hi>. Elle fut, abondante avec <hi style="typo_Italique" rend="italic">Madame André</hi>, les <hi style="typo_Italique" rend="italic">Morts bizarres</hi>, écrits à Sainte-Pélagie (1876) <hi style="typo_Italique" rend="italic">la Glu</hi>, dont la pièce fut tirée : <hi style="typo_Italique" rend="italic">Miarka, la fille à l'ourse</hi>, <hi style="typo_Italique" rend="italic">le Pavé</hi>, <hi style="typo_Italique" rend="italic">Braves Gens</hi>, <hi style="typo_Italique" rend="italic">Césarine</hi>, <hi style="typo_Italique" rend="italic">le Cadet</hi>, <hi style="typo_Italique" rend="italic">Truandailles</hi>, <hi style="typo_Italique" rend="italic">la Miseloque</hi>, etc.<lb/><lb/><hi style="typo_gras" rend="bold">Interludes</hi><lb/><lb/>En 1922, il publiait, <hi style="typo_Italique" rend="italic">les Glas</hi>, poèmes dont quelques-uns avaient, attendu vingt-trois ans et, en 1923,<lb/><hi style="typo_Italique" rend="italic">Interludes</hi>, son chant du cygne.</p>
+          <p style="txt_Normal"><lb/>En 1923, il entreprit d'écrire ses mémoires, et il est si difficile de résumer sa vie que lui-même choisit pour titre : <hi style="typo_Italique" rend="italic">Toutes mes vies</hi>. C'est que le poète, que l'Académie reçut en 1909 et qui disait avoir du sang bohémien dans les veines, a exercé, de la sortie de l'Ecole Normale à sa fin, mille métiers : tour à tour marin, bédouin, portefaix ou débardeur, commensal des rois, charmeur de reines de théâtre, suiveur de cirques ambulants, professeur libre, acteur, soldat - il suivit l'armée de Bourbaki comme franc-tireur et fit le coup de feu aux avants-postes, — journaliste, conférencier... et, il en manque. On se souvient qu'il fut même, en 1914, candidat aux élections législatives.</p>
+          <p style="txt_Normal">En 1924, il recevait le Grand Prix Osiris de poésie. Poète, c'est ce qu'il fut toute sa vie, s'enchantant de toutes les impressions, de tous les rythmes et de tous les mots, car il avait, avec le culte du verbe, l'amour des mots qui le composent : </p>
+          <quote rend="quotation" style="txt_Citation">Ces mots qui disent tout, labeur, vœux, peine, joie, </quote>
+          <quote rend="quotation" style="txt_Citation">Rêves, mots pour agir, pleurer, rire, prier, </quote>
+          <quote rend="quotation" style="txt_Citation">Verbe du paysan, verbe de l’ouvrier</quote>
+          <quote rend="quotation" style="txt_Citation">Du soldat, du marin, du gueux, fontaine claire</quote>
+          <quote rend="quotation" style="txt_Citation">Où vient boire en dansant la chanson populaire !</quote>
+          <p style="txt_Normal"><lb/>Rappelons, en terminant, que Jean Richepin s'était un jour laissé tenter par la politique. En 1914, il fut candidat républicain de gauche dans la circonscription de Vervins, contre le député sortant, M. Ceccaldi, radical socialiste. Le poète fut battu, n'ayant recueilli que 5.383 voix alors que 7.718 allaient à son concurrent. Mais il avait connu, sur d'autres scènes, assez de succès pour se consoler de cet échec, d'ailleurs fort honorable, si l'on considère qu'il s'agissait d'un début. — Roger Valbelle.<lb/><lb/><hi style="typo_gras" rend="bold">LES CONDOLÉANCES</hi></p>
+          <p style="txt_Normal"><lb/>Dès la nouvelle de la mort de M. Jean Richepin, le président de la République a chargé un officier de sa maison militaire, le colonel Jules Michel, de porter ses condoléances personnelles à la famille de l'illustre académicien.</p>
+          <p style="txt_Normal"><lb/>Au cours de la soirée, sont venus s'inscrire les membres de l'Académie française, plusieurs ministres et généraux, ainsi qu'un très grand nombre de personnalités du monde des arts et des lettres.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

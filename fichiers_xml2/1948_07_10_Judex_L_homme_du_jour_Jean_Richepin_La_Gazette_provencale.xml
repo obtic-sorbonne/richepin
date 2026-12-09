@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1948</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1948-07-10</term>
+        <term type="title">L’homme du jour : Jean Richepin</term>
+        <term type="author">Judex</term>
+        <term type="publisher">La Gazette provençale</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Judex, « L’homme du jour : Jean Richepin » <hi style="typo_Italique" rend="italic">La Gazette provençale</hi>, 10 juillet 1948, p. 2.</head>
+          <p style="txt_Normal">Jean Richepin est né à Médéa (Algérie), en 1849. Grand poète, il a chanté les clochards, les vagabonds, les truands dans son immortelle « Chanson des Gueux ». Cet ouvrage contient des vers superbes, harmonieusement ciselés.</p>
+          <p style="txt_Normal">Ami des bêtes, Jean Richepin a inclus dans sa « Chanson des Gueux », des poèmes propres à tirer des larmes au lecteur le plus endurci. Citons notamment celui ayant pour titre : « Mon petit toutou ».</p>
+          <p style="txt_Normal">Parmi ses autres recueils lyriques citons : « Les Blasphèmes », « La Mer ».</p>
+          <p style="txt_Normal">Romancier puissant, il est l’auteur de « La Glu » « Miarka », tandis que comme auteur dramatique il a composé « Nana Sahib », « La Martyre », « Par le Glaive » et enfin son fameux « Chemineau »</p>
+          <p style="txt_Normal">Jean Richepin, membre de l'Académie Française en 1908, est mort en 1922.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1928</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1928-08-07</term>
+        <term type="title">Le véritable Mâle</term>
+        <term type="author">Lucien Descaves</term>
+        <term type="publisher">Le Petit Provençal</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Lucien Descaves, « Le véritable Mâle », <hi style="typo_Italique" rend="italic">Le Petit Provençal</hi>, 7 août 1928, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jules Vallès, qui ne fut pas de l’Académie française, y est entré pourtant, il y a quelques semaines, lorsqu’un nouvel élu, M. Emile Mâle, a prononcé l’éloge de son prédécesseur, Jean Richepin.</p>
+          <p style="txt_Normal">Mais Jules Vallès n’a fait, comme on dit, qu’entrer et sortir. Son introducteur occasionnel n’a succombé à la tentation de lui entr’ouvrir la porte, que pour mieux la lui fermer au nez. Bonjour, bonsoir !</p>
+          <p style="txt_Normal">Dans ces conditions-là, peut-être, eût-il mieux valu que M. Emile Mâle s’abstint de parler de Vallès. On ne lui demandait son avis, et encore ! que sur Richepin. Mais celui-ci étant l’auteur d’une petite brochure pas fameuse intitulée : <hi style="typo_Italique" rend="italic">Les étapes d’un réfractaire</hi>, M. Mâle n’a pas cru devoir la passer sous silence... afin de nous montrer tout au moins qu’il ingénie la gaffe supérieurement.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> et <hi style="typo_Italique" rend="italic">Les Blasphèmes,</hi> pouvaient gêner dans les entournures de l’habit vert, un académicien qui l’endosse, comme on chausse les souliers d’un mort. Quel soulagement si l’héritier, sous bénéfice d’inventaire, peut constater qu’on ne sent, dans cette <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> subversive, poursuivie et condamnée, « aucune révolte contre l’ordre social ; le problème de l’inégalité des conditions n’est même pas posé ! »</p>
+          <p style="txt_Normal">Nous nous en doutions un peu ; mais je ne sais pas jusqu’à quel point le compliment eût fait plaisir à Richepin.</p>
+          <p style="txt_Normal">Il est certain qu’une pièce comme <hi style="typo_Italique" rend="italic">Le Chemineau</hi> présente les gueux sous un jour plus favorable à leur admission sous la Coupole ; mais si la <hi style="typo_Italique" rend="italic">Chanson</hi> condamnée sous l’Ordre moral est du même tonneau, avouons qu’elle perd beaucoup de sa valeur.</p>
+          <p style="txt_Normal">Était-ce bien à M. Mâle qu’il appartenait de le faire remarquer ? Sans doute il y a réfractaire et réfractaire. Vallès et Richepin ne sont pas de la même essence, du moment que leur insoumission a enrôlé l’un dans les bataillons fédérés et l’autre dans la Légion d’honneur et la phalange des immortels ; il n’en est pas moins vrai que l’œuvre de Richepin bouscule quelques pots de fleurs emblématiques.</p>
+          <p style="txt_Normal">M. Emile Mâle le félicite d’avoir renié <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi>... C’est une chose évidemment que n’a point faite le révolutionnaire sincère qui répondait à cette question : « Quel est le devoir de l’homme envers Dieu ? »</p>
+          <p style="txt_Normal">— Son devoir est de ne pas s’occuper de Dieu. L’homme toit songer à garder intactes sa santé, sa raison, et sa liberté.</p>
+          <p style="txt_Normal">Vallès avait alors 36 ans ; il en avait cinquante-deux à sa mort, en 1885, et persévérait dans l’impiété dont il avait fait profession une fois pour toutes en disant : « Je ne veux pas qu’on mène mon cadavre à l’église ».</p>
+          <p style="txt_Normal">M. Emile Mâle n’en est pas encore revenu... Le départ de Richepin en musique religieuse vous a une autre allure ; aussi son successeur en est-il réduit à le blâmer seulement... d’avoir parlé argot !</p>
+          <p style="txt_Normal">Nous aimons mieux, hélas ! emprunter des mots nouveaux aux langues étrangères ; l’Académie française, un jour ou l’autre, bon gré mal gré, les francisera dans son Dictionnaire, plutôt que d’y introduire les trouvailles du langage populaire consacrées, par l’usage !</p>
+          <p style="txt_Normal">Je m’attendais, de la part de M. Mâle, à un autre reproche touchant Vallès dont les rameurs de son bateau, tel Alphonse Daudet, prenaient en pitié le pauvre vocabulaire. On ne pouvait pas dire qu’il écrivait mal, mais il lui suffisait pour tout exprimer, d’un si petit nombre de mots qu’on eût pu les lui jouer à l’écarté : s’il perdait, sa plume était brisée</p>
+          <p style="txt_Normal">Je crois bien que la même partie a été proposée à Erckmann-Chatrian. Ils l’ont gagnée contre des écrivains plus brillants, provisoirement enrichis dans le commerce du néologisme et de l’argot, et qui sont pourtant oubliés, tandis qu’on lit encore <hi style="typo_Italique" rend="italic">L’Ami Fritz</hi>, <hi style="typo_Italique" rend="italic">Madame Thérèse</hi> et <hi style="typo_Italique" rend="italic">Les Confidences d’un joueur de clarinette.</hi></p>
+          <p style="txt_Normal">Rendons à M. Mâle cette justice qu’il prend, lui, Jules Vallès par les cornes : le style, un style si propre aux coups de boutoir que l'adversaire atteint en portait la marque imprimée dans sa chair vive.</p>
+          <p style="txt_Normal">On pouvait ne pas partager les opinions politiques et sociales du communard, de l’insurgé, on s’inclinait généralement devant la maîtrise de l’écrivain.</p>
+          <p style="txt_Normal">Pas toujours. Séverine en a témoigné ! Le jour où le Comité de la Société des gens de lettres refusa de participer à l’inauguration du buste de Vallès au Puy, son berceau, un lieutenant-colonel qui faisait partie du Comité et s’appelait Rousset ne put supporter que le talent de Vallès fut invoqué.</p>
+          <p style="txt_Normal">— Ça, c’est à discuter, tranchat-il de son épée d’historien.</p>
+          <p style="txt_Normal">Car les académiciens ne sont pas seuls à en avoir une, avec rigole pour l’écoulement du sang, disait encore Alphonse Daudet.</p>
+          <p style="txt_Normal">Donc, M. Mâle estime, à son tour, que le talent de Jules Vallès est discutable, à preuve les métaphores qui sont incohérentes !</p>
+          <p style="txt_Normal">M. Benjamin Crémieux a déjà relevé le propos et en a profité Sour mettre récrivais — je parle de Vallès —à son rang, le premier.</p>
+          <p style="txt_Normal">Il y eut toujours un certain courage à saluer dans <hi style="typo_Italique" rend="italic">Jacques Vingtras</hi> un chef-d’œuvre « dont la fraîcheur qu’il a gardée surprend et qu’on dirait écrit d’hier, dans la langue la plus drue, la plus savoureuse, la plus classiquement réaliste », déclare la jeune critique en la personne de M. Benjamin Crémieux.</p>
+          <p style="txt_Normal">Je me rappelle qu’Edmond de Goncourt n’admettait pas qu’un auteur parlât de sa mère comme Vallès traite la sienne, et son père par-dessus le marché, dans <hi style="typo_Italique" rend="italic">L’Enfant</hi>.</p>
+          <p style="txt_Normal">C’était aussi l’avis de Maurice Barrès qui, sollicité de se joindre à nous pour honorer, au Père-Lachaise, la mémoire du Réfractaire, répondit à Séverine : « Vallès est l’homme qui nous libère de la famille, de notre père et de notre mère ; qui nous dit : « Juge-les et, s’il y a lieu, condamne-les ». Je repousse cette liberté et je dis : Tu ne jugeras ni ton père ni ta mère. »</p>
+          <p style="txt_Normal">Ah ! la façon spirituelle dont notre amie accusa réception du refus !</p>
+          <p style="txt_Normal">« Ce n’est pas gentil, Barrès. Entre « coucheras » on ne se lâche pas ainsi ! L’Auvergne, votre patrie à tous deux, ne sera pas contente ! »</p>
+          <p style="txt_Normal">Mais enfin Barrès était trop intelligent et trop lettré pour ne pas reconnaître en Vallès « un des maîtres de la langue française », d’accord avez Philarète Charles, dans son cours au Collège de France, à une époque où les hommes de la Commune indistinctement étaient des scélérats.</p>
+          <p style="txt_Normal">Et ce qu’il est bon de rappeler — ou d’apprendre — à M. Emile Mâle, c’est que le jugement de Barres, quant au talent du romancier et du polémiste, avait de l’écho à l’Académie française même.</p>
+          <p style="txt_Normal">Jules Claretie admirait Vallès et ne laissait passer aucune occasion de le manifester.</p>
+          <p style="txt_Normal">Du journaliste, Emile Faguet disait que son style métallique remontait à Sénèque et rencontrait en chemin La Rochefoucauld, La Bruyère, Chamfort, Rivarol et un peu Paul-Louis Courier...</p>
+          <p style="txt_Normal">« Il appartient non pas comme on dit toujours « à la grande lignée française », ajoutait Faguet, mais à une des grandes lignées françaises, et c’est déjà suffisamment beau. » </p>
+          <p style="txt_Normal">Citerai-je encore Jules Lemaître et Georges Lecomte ?</p>
+          <p style="txt_Normal">A la vérité, cette querelle sans motif cherchée à Jules Vallès par M. Emile Mâle peut se résumer d’un mot : le plus mâle des deux n’est pas celui qu’on pense.</p>
+          <p style="txt_Normal">Lucien DESCAVES</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

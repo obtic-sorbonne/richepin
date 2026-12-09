@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-15</term>
+        <term type="title">Les obsèques de Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Fronde</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Les obsèques de Jean Richepin », <hi style="typo_Italique" rend="italic">La Fronde</hi>, 15 décembre 1926, p. 1</head>
+          <p style="txt_Normal">Les obsèques de l’illustre poète Jean Richepin seront célébrées demain jeudi à 10 heures, en l’église Saint-Honoré-d’Eylau.</p>
+          <p style="txt_Normal">L’inhumation aura lieu le vendredi à Pléneuf, près de Lamballe (Côtes-du-Nord)</p>
+          <p style="txt_Normal">
+            <hi style="typo_gras" rend="bold">UNE RUE JEAN RICHEPIN A MONTLUCON</hi>
+          </p>
+          <p style="txt_Normal">Le Conseil municipal a décidé de donner le nom de Jean Richepin à une rue de la ville.</p>
+          <p style="txt_Normal">
+            <hi style="typo_gras" rend="bold">UN HOMAGE DU COMITE NATIONAL DES SPORTS A JEAN RICHEPIN</hi>
+          </p>
+          <p style="txt_Normal">Le Comité National des Sports déposera une gerbe sur le cercueil de Jean Richepin, pour saluer celui qui, dès 1887, 1888, 1897, compta parmi le petit nombre d’intellectuels qui se groupèrent autour de Pierre de Coubertin lorsqu’il mena et soutint la campagne en faveur des exercices physiques et de la pratique des sports.</p>
+          <p style="txt_Normal">Jean Richepin fut un athlète remarquable. Lutteur, boxeur, gymnaste, nageur, il devait à la culture physique quotidienne son extraordinaire vigueur. C’est à ce goût de l’activité musculaire que l’on doit ses hymnes magnifiques à la santé et à la beauté physique.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

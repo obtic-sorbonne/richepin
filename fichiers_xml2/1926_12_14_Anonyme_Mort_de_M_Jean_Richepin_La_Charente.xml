@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-14</term>
+        <term type="title">Mort de M. Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Charente</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Mort de M. Jean Richepin », <hi style="typo_Italique" rend="italic">La Charente</hi>, 14 décembre 1926, p. 2.</head>
+          <p style="txt_Normal">M. Jean Richepin, membre de l’Académie française, est décédé dimanche matin, à six heures à Paris.</p>
+          <p style="txt_Normal">M. Jean Richepin souffrait depuis quelques jours d’une grippe infectieuse. Il y a deux jours, un mieux se manifesta dans son état, mais cette amélioration ne se maintint pas.</p>
+          <p style="txt_Normal">
+            <hi style="typo_gras" rend="bold">Son œuvre</hi>
+          </p>
+          <p style="txt_Normal">Jean Richepin est né à Médéa, il y a 77 ans. Il fut élève de l’Ecole normale supérieure. Il servit pendant la guerre de 1870 dans les francs-tireurs, puis retourna à Paris et collabora à divers journaux. </p>
+          <p style="txt_Normal">L’originalité de son talent ne tarda pas à attirer l’attention sur lui. Sn premier recueil, « <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> » (1876) eut un grand retentissement, et le fit condamner à un mois de prison et 500 francs d’amende. Après avoir été quelque temps marin et débardeur, il publia plusieurs recueils de poésie. Littérateur et romancier, il a beaucoup écrit, s’attachant aux sensations âpres et curieuses ou anomalies psychologiques. Au théâtre, il a donné des pièces dont plusieurs ont eu un vif succès. Dans « Nana-Sahid », Il joua pendant quelque temps le principal rôle auprès de Sarah Bernhardt. Comme librettiste, il est l’auteur, en collaboration avec Alexandre Georges, de l’opéra-comique « Miarka ».</p>
+          <p style="txt_Normal">Jean Richepin était commandeur de la légion d’honneur. Il avait été élu membre de l’Académie française en 1908, en remplacement d’André Theuriet. Il avait été reçu à l’Académie par Maurice Barrès.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

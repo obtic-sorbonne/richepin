@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1937 </title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <tagsDecl/>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1937-12-03</term>
+        <term type="title">Raoul Ponchon le dyonisiaque</term>
+        <term type="author">Robert Dreux</term>
+        <term type="publisher">L’Ordre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Robert Dreux, « Raoul Ponchon le dyonisiaque », <hi style="typo_Italique" rend="italic">L’Ordre</hi>, 3 décembre 1937, p. 1-2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Document recensé par Yves Jacq.</p>
+          <p style="txt_Normal">Si Ponchon n’avait pas vécu, Jean Richepin et Aristide Bruant n’auraient pas existé ou, tout au moins, le plus savoureux de leur œuvre. Car il est indéniable que les fameuses chansons de quartiers de Bruant : <hi style="typo_Italique" rend="italic">A Montrouge</hi>, <hi style="typo_Italique" rend="italic">A Belleville</hi>, <hi style="typo_Italique" rend="italic">A la Roquette</hi>, <hi style="typo_Italique" rend="italic">Au Bois de Boulogne</hi>, procèdent directement du <hi style="typo_Italique" rend="italic">A Montmartre </hi>de Ponchon. </p>
+          <quote rend="quotation" style="txt_Citation">Elle m’a aimé pass’ que j’avais</quote>
+          <quote rend="quotation" style="txt_Citation">Un bilbosco qui lui r’venait</quote>
+          <quote rend="quotation" style="txt_Citation">Et sur la tête un bonnet d’martre,</quote>
+          <quote rend="quotation" style="txt_Citation">A Montmartre…</quote>
+          <quote rend="quotation" style="txt_Citation">Ell’ fut prise par les Versailleux.</quote>
+          <quote rend="quotation" style="txt_Citation">C’est ell’même qui commanda l’feu !</quote>
+          <quote rend="quotation" style="txt_Citation">Elle est tombée’, la gueule ouverte.</quote>
+          <quote rend="quotation" style="txt_Citation">A Montmartre…</quote>
+          <quote rend="quotation" style="txt_Citation">Quand elle a perdu ses couleurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Personne n’y a offert des fleurs,</quote>
+          <quote rend="quotation" style="txt_Citation">Mais moi, j’y ai f… un tertre,</quote>
+          <quote rend="quotation" style="txt_Citation">A Montmartre…</quote>
+          <p style="txt_Normal">Et quant à Richepin, le meilleur de sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, qui est, au reste, et de beaucoup, ce qu’il a fait de mieux, vient manifestement de la même source. Le villonisme mauvais-garçon et franc-lippeur, la truanderie littéraire et haute en couleur de ces poèmes violents et crus naquirent et se réalisèrent sous l’influence de la verve émerillonnée, débordante, incongrue et cordiale de ce Silène ingénu qu’était Raoul Ponchon, dans la forêt des contingences.</p>
+          <p style="txt_Normal">Les vers notoires de Richepin :</p>
+          <quote rend="quotation" style="txt_Citation">De l’Odéon pensif aux tristes Batignolles</quote>
+          <quote rend="quotation" style="txt_Citation">Nous iront comme va la comète qui luit.</quote>
+          <quote rend="quotation" style="txt_Citation">Chez le mastroquet gras qui vend des attignoles</quote>
+          <quote rend="quotation" style="txt_Citation">Nous boirons du vin doux qui fait pisser la nuit.</quote>
+          <quote rend="quotation" style="txt_Citation">Nous pisserons debout, très heureux et très dignes,</quote>
+          <quote rend="quotation" style="txt_Citation">Nous appuyant du front au mur éclaboussé,</quote>
+          <quote rend="quotation" style="txt_Citation">Et les Batignollais verront plus tard des vignes</quote>
+          <quote rend="quotation" style="txt_Citation">Fleurir le long du mur où nous aurons pissé !</quote>
+          <p style="txt_Normal">{2}</p>
+          <quote rend="quotation" style="txt_Citation">Doivent se souvenir avec gratitude de l’odelette sans-gêne fredonnée d’abord par Ponchon :</quote>
+          <quote rend="quotation" style="txt_Citation">Un jour de la s'maine prochaine</quote>
+          <quote rend="quotation" style="txt_Citation">Si le temps est beau,</quote>
+          <quote rend="quotation" style="txt_Citation">Nous irons jusqu’à Fontainebleau.</quote>
+          <quote rend="quotation" style="txt_Citation">Loin des tours de Saint-Sulpice</quote>
+          <quote rend="quotation" style="txt_Citation">Eyentant nos fronts.</quote>
+          <quote rend="quotation" style="txt_Citation">Au pied des chênes, nous pisserons.</quote>
+          <quote rend="quotation" style="txt_Citation">J’ai dédié, n’étant pas riche.</quote>
+          <quote rend="quotation" style="txt_Citation">Cett’ chanson d’ rapin</quote>
+          <quote rend="quotation" style="txt_Citation">A not’ bon ami Jean Richepin.</quote>
+          <p style="txt_Normal">D’ailleurs, en cette bande de poètes, alors jeunes, fort bruyants, tapageurs, avec délices, humeurs de piot, casseurs de vitres et trousseurs de jupes, où brillaient Richepin, les deux Bouchor, Camille de Sainte-Croix, Jules Hoche, Paul Margueritte et — qui le croirait aujourd’hui ? — Paul Bourget, Ponchon était le palladium et le drapeau. Tous lui dédiaient leurs strophes et le célébraient dans leurs vers :</p>
+          <quote rend="quotation" style="txt_Citation">Vous ne serez qu’une aubergine</quote>
+          <quote rend="quotation" style="txt_Citation">Si vous n’avez pas vu Ponchon I</quote>
+          <p style="txt_Normal">C’est que chez Ponchon la truculence, cette enseigne distinctive du groupe, n’était point, comme chez les camarades, travail d’art et virtuosité étudiée ; elle était son génie naturel.</p>
+          <p style="txt_Normal">Ponchon est sorti, tout armé d’un solide appétit et d’un gosier en pente rapide, du cerveau de Rabelais. D’où cet admirable trogne vermeille et cet esprit non moins ensoleillé. Pantagruel l’eût appelé son petit compère et l’excellent gros Saint-Amand l’aurait adoré. Ponchon, de qui la <hi style="typo_Italique" rend="italic">Muse au Cabaret</hi> au reste l’unique recueil de vers, n’a commencé qu’assez tard à faire imprimer ses vers. Ce poète, qui est un vrai poète, s’est toujours peu soucié de la gloire. Et pas du tout du gain. Des années durant, il donna, chaque semaine, des bijoux de belle humeur et de gaîté au <hi style="typo_Italique" rend="italic">Courrier Français</hi> de Jules Roche, qui négligeait totalement de le payer. Ponchon s’en plaignait parfois, mais avec douceur et résignation, car il était fort incapable d’une revendication comminatoire. Il faut dire que ses amis, arrivés, ne le laissèrent jamais manquer de rien. Ils lui devaient, certes, beaucoup de leur talent et ils le lui rendaient en réclame gratuite. Ponchon, avant d’avoir rien publié, était célèbre.</p>
+          <p style="txt_Normal">Une preuve charmante lui en fut, un jour, donnée. Ponchon habitait depuis longtemps dans un hôtel, place de la Sorbonne. Le patron, justement fier de loger un hôte aussi illustre et dont le nom était imprimé dans les livres de gens connus, ne lui réclamait jamais le prix de sa chambre, et Ponchon appréciait fort cette délicatesse. — « C’est d’un homme de bien ! » disait-il. Mais voici que cet hôtelier vendit son fonds. Ponchon songea, non sans tristesse, que le nouveau propriétaire n’aurait pas pour les belles lettres le respect, si favorable, de son prédécesseur.</p>
+          <p style="txt_Normal">Mais en cela il se trompait, heureusement. Le nouveau propriétaire, sitôt installé, se hâta de mon ter chez son locataire et lui dit :</p>
+          <p style="txt_Normal">« Monsieur Ponchon, j’espère bien que vous ne me ferez pas l’affront de quitter la maison et que vous continuerez à habiter ici aux mêmes conditions ! » Ponchon con descendit avec grâce.</p>
+          <p style="txt_Normal">Mais que surtout on ne fasse pas de Ponchon un bohème ! Nul ne fut jamais plus ennemi du désordre et de l’irrégularité que ce luron, grand buveur et fort mangeur. Il se levait dès le matin, pour sa promenade sur les quais où il allait, de boîte en boîte de bouquinistes, chercher l’édition rare ou l’exemplaire unique ; car il était bibliophile, et des plus avisés. Vers midi, on le voyait, à la terrasse du café de Cluny, boulevard Saint-Germain, où deux ou trois pernods bien tassés ne lui inspiraient aucune frayeur. Après son déjeuner, arrosé congrument de quelque Beaune, il se répandait par la ville, cherchant ses rimes à la pipée, et les trouvant riches et sonores. L’apéritif du soir, chez Julien, boulevard des Capucines, lui dispensait encore deux pernods ou trois. Puis un admirateur fervent l’emmenait dîner dans un restaurant sérieux où les vins étaient</p>
+          <p style="txt_Normal">de choix et la chère appréciable. Après quoi, jusqu’à trois heures du matin, à la terrasse Pousset, du carrefour Châteaudun, il lampait nombre de demis de bière, en devisant agréablement. Dire que lorsqu’il reprenait alors le chemin de la rive gauche, il était complètement à jeun serait peut-être exagéré. Mais cela ne se pouvait sentir ni à ses propos toujours alertes ni à sa démarche toujours assurée. La seule marque qui indiquât que peut-être un rien de vent était dans ses voiles, c’était la sensible inclinaison sur l’oreille de son chapeau melon à bords plats</p>
+          <p style="txt_Normal">qui, par temps calme, était posé bien droit au-dessus de ses sourcils !</p>
+          <p style="txt_Normal">,</p>
+          <p style="txt_Normal">Avec tout cela, une dignité d'existence absolue. Ce débraillé était un distant, volontiers solitaire. Il était gourmet en amitié comme en cuisine et ne prodiguait pas sa sympathie, non plus que sa clientèle. Il n’aimait que les choses bonnes et les bonnes gens, et leur demeurait fidèle exactement. Il n’avait jamais mangé de ratatouille, bu de reginglard, ni tutoyé le mufle.</p>
+          <quote rend="quotation" style="txt_Citation">Quiconque a beaucoup bu</quote>
+          <quote rend="quotation" style="txt_Citation">Doit avoir beaucoup retenu !...</quote>
+          <p style="txt_Normal">Ponchon contenait toute la sagesse et toute l’allégresse de la vie. Les ans avaient passé ; ils l’avaient peu changé. Son melon légendaire, a postures diverses, avait été remplacé cependant par un petit feutre mou qui paraissait immuable.</p>
+          <p style="txt_Normal">Son poil avait blanchi, mais sa figure n’avait point pâli. Il semblait une fraise à la crème. Et il avait gardé, pour notre joie et notre affection, le pétillement malicieux de ses yeux couleur de café noir et son brave rire de moine tristanbernardin de Thélème</p>
+          <p style="txt_Normal">Robert Dreux.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Raoul Ponchon est mort hier à la clinique Saint-Joseph où il avait été transporté d’urgence mercredi. Il a été terrassé par une congestion pulmonaire. Il avait eu juste assez de force pour adresser par correspondance son vote aux Goncourt.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

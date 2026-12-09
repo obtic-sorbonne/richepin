@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1926-12</term>
+          <term type="title">Courrier de Paris</term>
+          <term type="author">Baude de Morceley « Courrier de Paris »</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Revue diplomatique</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Baude de Morceley « Courrier de Paris », <hi style="typo_Italique" rend="italic">La Revue diplomatique</hi>, décembre 1926, p.4-5. </head>
+          <p style="txt_Normal">L’Art et la Littérature sont en deuil : Claude Monet et Jean Richepin sont morts. Le premier fut le grand maître de l’impressionnisme.</p>
+          <p style="txt_Normal">Grisé de lumière, il vit et peint parmi les fleurs ; puis, c’est la mer qui l’attire et le retient, puis, il revient aux fleurs, se passionne ensuite pour les <hi style="typo_Italique" rend="italic">Cathédrales</hi>, qu’il nous montre, le matin, l’après-midi, et le soir, au crépuscule. Un de nos critiques les mieux avertis, M. Arsène Alexandre, écrit : « Monet a incontestablement conquis avec la couleur tout ce qui peut se conquérir de fugitif ».</p>
+          <p style="txt_Normal">Je me rappelle le premier <hi style="typo_Italique" rend="italic">manifeste</hi> des peintres impressionnistes : c’était rue Le Peletier, en 1878. Ils étaient à peine connus, et pour se faire connaître, ils battaient la caisse, ils tambourinaient, faisaient le plus de bruit possible. Je n’ai qu’à me recueillir un instant pour voir passer, dans le lointain des choses qui ne sont plus, les ombres de Sisley, de Guilemet, de Degas, de Renouard, de Manet, de Caillebotte – le peintre des locomotives ; puis, plus tard, de Pissaro, de Cézanne – dont on se moquait, et qui moururent illustres. C’était le temps où notre grand Puvis de Chavannes faisait rire les peintres de l’Institut en se faisant refuser au Salon officiel son <hi style="typo_Italique" rend="italic">Pauvre pêcheur</hi> : un personnage étique, debout sur une pauvre barque, à proximité d’une rive déserte, où se dressait un arbre dépouillé de ses feuilles, squelettique. Ce tableau, si triste, crie misère, et MM. les Jurés le dédaignent et passent. Mais il doit être au Louvre aujourd’hui.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Et c’est Jean Richepin qui nous quitte, rapidement fauché par la mort. Jean Richepin, dont la Grèce et les Romains de l’Antiquité eussent fait un dieu ; lui qui, chez nous, représentait, en énergie et en beauté, le Travail et la Pensée, le voilà parti, tandis qu’il aurait pu durer encore des années, libre et vaillant, sans aucune infirmité. « Alerte et droit » comme disaient ses camarades de l’Académie française.</p>
+          <p style="txt_Normal">Je l’ai connu en 1877 – au début de sa carrière glorieuse – peu de temps après le vacarme splendide de <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>. Il était le roi du Quartier Latin. On venait de la rive droite au Café de Médicis – là-bas, là-bas, tout près du Luxembourg – pour admirer sa tête de Lucius Verus, son « torse d’écuyer » et ses gilets de velours rouge, copiés sur celui que {5} portait Théophile Gautier à la première représentation d’Hernani. Il était superbe et radieux, entouré joyeusement, inséparablement de Raoul Ponchon et des frères Bouchor : Maurice et Félix. De belles filles leur servaient à boire, le cœur sur la main. C’était le temps où les brasseries de la Rive gauche n’employaient que du personnel féminin pour servir et satisfaire la jeunesse amoureuse et bruyante.</p>
+          <p style="txt_Normal">Je vis Richepin pour la première fois, dans les bureaux de <hi style="typo_Italique" rend="italic">La République des Lettres</hi>, que dirigeait Catulle Mendès, sous le haut patronage du père Hugo ; il était accompagné de Raoul Ponchon et de Paul Bourget. C’est là que nous fîmes connaissance ; et nous nous retrouvâmes plus tard et souventes fois, chez Nina de Villard, dont le salon était ouvert à tous les poètes comme à tous les artistes. Il y joua, certain soir, une comédie en un acte, qui eut un fameux succès. Nina avait lancé des invitations pompeuses et retentissantes. On y rencontra la princesse Ratazzi, née Bonaparte-Wyse – qui devint plus tard Madame de Rute – et celle-ci nous annonça la présence prochaine de la reine Isabelle d’Espagne et de Tony Révillon – mais ce couple attendu ne parut point.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

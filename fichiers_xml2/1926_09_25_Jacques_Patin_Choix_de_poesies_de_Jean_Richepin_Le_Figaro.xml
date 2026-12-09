@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-09-25</term>
+        <term type="title">Choix de poésies de Jean Richepin</term>
+        <term type="author">Jacques Patin</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jacques Patin, « Choix de poésies de Jean Richepin », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 25 septembre 1926, p. 6.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">L'auteur de ce florilège a dû être bien embarrassé pour le composer. Faire tenir en un seul volume le meilleur et le plus caractéristique de l'œuvre nombreuse, touffue, claironnante et colorée du grand poète Jean Richepin n'était certes pas chose aisée. Pourquoi choisir plutôt telle pièce que telle autre ? Chacune a son éclat, son rythme, sa musique ; il n'en est pas une qui soit indifférente et qui ne semble spontanément jaillie du fond de l'être, qui ne soit un cri involontaire du cœur, de l'esprit ou des sens. Le choix de poésie que publie l'éditeur Fasquelle n'en est pas moins une synthèse exacte et complète de l'œuvre poétique de Jean Richepin. On trouve dans ce volume toutes les faces de son talent, une place égale et juste est faite à chacun des livres qui ont assis sa renommée. C'est d'abord la <hi style="typo_Italique" rend="italic">Chanson des Gueux </hi>qui, du jour au lendemain, rendait célèbre le jeune normalien en rupture de classique ; ce sont les voluptueuses <hi style="typo_Italique" rend="italic">Caresses</hi>, chant d'amour aux juvéniles ardeurs ; ce sont ces éloquents <hi style="typo_Italique" rend="italic">Blasphèmes</hi> qui, sous leurs violences romantiques, cachent un si vibrant appel à l'infini ; c'est la <hi style="typo_Italique" rend="italic">Mer</hi>, toute la mer, tour à tour furieuse et câline, sombre et miroitante, chantée par un matelot qui serait un grand aède ; ce sont <hi style="typo_Italique" rend="italic">Mes paradis</hi>, poèmes de la maturité, où la raison s'unit à la bonté ; c'est la <hi style="typo_Italique" rend="italic">Bombarde</hi>, charmant recueil de chan sons fleurant bon le terroir, ce sont enfin les <hi style="typo_Italique" rend="italic">Poèmes durant la guerre</hi> et <hi style="typo_Italique" rend="italic">les Glas</hi>, vibrants d'héroïsme, de pitié, de douleur et d'indéfectible espoir en des temps meilleurs, dont les derniers vers de l'ode <hi style="typo_Italique" rend="italic">Pour nos poilus</hi> résument la généreuse pensée : </p>
+          <quote rend="quotation" style="txt_Citation">Courage ! Et sur vos fronts vont fleurir les lauriers, </quote>
+          <quote rend="quotation" style="txt_Citation">Plus splendides que ceux des plus fameux guerriers. </quote>
+          <quote rend="quotation" style="txt_Citation">Vous dont le pur roman rendra le leur vulgaire ; </quote>
+          <quote rend="quotation" style="txt_Citation">Car ce que vous aurez tué, vous, c'est la Guerre !</quote>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

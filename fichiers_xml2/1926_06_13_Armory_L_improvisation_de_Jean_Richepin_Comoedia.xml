@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-06-13</term>
+        <term type="title">L’improvisation de Jean Richepin</term>
+        <term type="author">Armory</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Armory, « L’improvisation de Jean Richepin », <hi style="typo_Italique" rend="italic">Comœdia</hi>, 13 juin 1926, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Droit et portant haut sa belle tête touranienne et chenue, sur une stature toujours splendide — bien qu'il approche aujourd'hui de ses quatre-vingts ans ! — Jean Richepin gravit d'un pas ferme les degrés de l'estrade. Il jette un long regard sur l'assemblée, un autre regard sur la statue, et c'est les yeux visiblement pleins de souvenirs et d'émotion, qu'après avoir salué d'un mot cordial l'initiative de Comœdia, il improvise à peu près en ces termes :</p>
+          <p style="txt_Normal">Celle dont nous inaugurons aujourd'hui la statue fut une fée, une fée bienveillante qui apporta à tous ceux qui la connurent la vision des plus belles choses, la notion que les plus hautes chimères de l'esprit étaient en elle réalisées. »</p>
+          <p style="txt_Normal">Et, d'une voix forte, se laissant emporter par l'éloquence du cœur, Jean Richepin poursuit en poète une magnifique évocation de celle qui fut son interprète, avec laquelle il joua même la comédie et qu'il accompagna parfois dans ses glorieuses tournées : </p>
+          <p style="txt_Normal">– Sarah Bernhardt, dit-il, fut un de ces êtres inouïs qui nous font comprendre que l'idéal est le but que nous devons toujours poursuivre ; que la poésie est la fin suprême de l'homme, qu'il vaudrait mieux ne pas vivre si l'on ne pouvait se donner de toute sa tête et de tout son cœur à l'idéal.</p>
+          <p style="txt_Normal">Interrompu par de vifs applaudissements, et comme emporté par la sympathie et l'émotion qui l'entouraient, Jean Richepin, en qui luttent toujours l'orateur et le poète également magnifiques, poursuit :</p>
+          <p style="txt_Normal">Mais Sarah Bernhardt ne fut pas seulement une fée, une princesse merveilleuse : elle fut aussi une des plus grandes travailleuses que j'aie connues. Elle savait que le travail est l'ennoblissement de tout, et elle qui aurait pu vivre adulée dans le loisir, s'astreignit toute sa vie à un labeur débordant. Elle ruisselait littéralement d'activité, donnant à tous l'exemple. Je me souviens l'avoir entendue un jour qu'un jeune acteur obligé de recommencer maintes et maintes fois une entrée, lui disait : « Mais à recommencer si souvent, je vais devenir ridicule ».</p>
+          <p style="txt_Normal">— Quand on travaille, s'écria Sarah de sa vibrante voix, on n'est jamais ridicule.</p>
+          <p style="txt_Normal">Telle fut cette femme miraculeuse, si belle et si grande que ceux qui l'ont connue croient qu'ils ont rêvé et, en effet, c'était bien du rêve qu'elle leur apportait.</p>
+          <p style="txt_Normal">Je me souviens encore qu'une nuit, voyageant avec elle en Norvège, comme après une journée de labeur elle sommeillait, nous apprîmes que dans une petite station il y avait là des paysans qui avaient fait, en carriole ou à cheval, plusieurs lieues pour la voir, ne fût-ce qu'un instant. Nul n'osant prendre la responsabilité de la réveiller, je pris, moi, cette responsabilité. Sarah, sans se plaindre, se fit deux brins de beauté avec un peu de poudre de riz, et apparut à la portière, souriante, charmante.</p>
+          <p style="txt_Normal">Les paysans qui avaient voyagé toute la nuit pour voir l'enchanteresse se retirèrent heureux. Sarah aussi était heureuse. Elle n'était jamais fatiguée lorsqu'il s'agissait d'accomplir sa mission, qui était de disperser partout de la beauté.</p>
+          <p style="txt_Normal">Et maintenant la voilà pour jamais parmi nous, et tous ceux de Paris, tous ceux du vaste monde, tous ceux qui à jamais la connaîtront pourront venir ici perpétuellement recevoir des leçons de grâce, d'harmonie et d'idéal pour lesquels cette fée est venue sur la terre.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

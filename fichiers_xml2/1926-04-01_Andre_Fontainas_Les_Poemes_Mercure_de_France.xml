@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1926-04-01</term>
+          <term type="title">Les Poèmes</term>
+          <term type="author">André Fontainas</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Mercure de France</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">André Fontainas, « Les Poèmes », <hi style="typo_Italique" rend="italic">Mercure de France</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> avril 1926, p. 156</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">M. Alexandre Léty-Courbière nous a depuis longtemps accoutumés à ses redondances abondantes. Souvenez-vous ! clame-t-il, et le buccin grave et profond de M. Jean Richepin accourt à la rescousse. Il n’y met, nous assure-t-il, « aucune complaisance » et y a trouvé l’occasion favorable d’affirmer en quelle estime il tient son art, « le premier de tous ». Parbleu ! Mais le musicien ou le peintre ne seraient-ils point admis à dire du leur exactement la même chose ? Si l’on ne croyait pas son art le premier de tous, pourquoi s’y adonnerait-on ? Au surplus, là n’est pas la question. La poésie lyrique est le premier des arts. En résulte-t-il que M. Léty-Courbière ou même M. Jean Richepin soit un grand poète ? M. Richepin, à ses débuts, l’a donné à penser, et il fut assurément, ce qui est fort noble déjà, un vrai et un beau poète. M. Léty-Courbière s’en donne les attitudes, et du poète patriote, et du poète de guerre, mais j’aperçois chez lui plus de grandiloquence à la manière, si l’on veut, de Déroulède, que de puissance, d’enthousiasme entraînant et d’émotion intime à la manière de Hugo ou, parfois et encore, de M. Jean Richepin.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

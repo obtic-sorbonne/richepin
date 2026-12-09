@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1965_1</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">15/01/1965</term>
+        <term type="title">Jean Richepin et René Char en morceaux choisis</term>
+        <term type="author">Albert Flory</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">La Croix</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Albert Flory, « Jean Richepin et René Char en morceaux choisis », <hi style="typo_Italique" rend="italic">La Croix</hi>, 15 janvier 1965, p. 5.</head>
+  <p style="txt_Normal">Un <hi style="typo_Italique" rend="italic">Choix de poésies</hi>, de Jean Richepin, est publié par les soins de son fils Tiarko, avec une préface de Maurice Genevoix et un curieux appendice du poète belge Robert Goffin. </p>
+  <p style="txt_Normal">Jean Richepin n’est certes pas dans l’ordre de la jeune poésie. Il est juste de constater qu’une bonne partie de son œuvre a vieilli, principalement ceux des poèmes de <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi> qui firent scandale en leur temps, et certains autres de ses <hi style="typo_Italique" rend="italic">Blasphèmes </hi>inutiles. C’était piquer la curiosité malsaine du lecteur avec une facilité trop basse qui fait sourire aujourd’hui où le procédé est, hélas ! dépassé. </p>
+  <p style="txt_Normal">Mais il ne faut pas oublier que Richepin débuta dans la poésie alors que se dessinait, dans le roman, le mouvement naturaliste. Parallèlement à ce mouvement, le poète donna sa <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> aux pièces souvent trop fabriquées, et François Coppée ses <hi style="typo_Italique" rend="italic">Humbles</hi>, où il y a plus de sincérité et un naturalisme aussi vrai que l’autre, le naturalisme de la vertu.</p>
+  <p style="txt_Normal">Par son métier si riche (il est permis de préférer celui de Banville, plus poétique), dont l’éloquence, la rhétorique et la virtuosité excessive ne sont pas absentes, Jean Richepin apparaît comme un parnassien. Mais il est très peuple, et, par son inspiration « populiste », ainsi qu’on dirait aujourd’hui, qui est aussi celle du Coppée de <hi style="typo_Italique" rend="italic">la Grève des forgerons</hi> et du <hi style="typo_Italique" rend="italic">Petit Epicier de Montrouge</hi>, il se montre romantique. Il a un relent hugolien de la cour des miracles et des <hi style="typo_Italique" rend="italic">Misérables</hi>. Si bien qu’on peut le caractériser ainsi : « Un parnassien d’inflexion romantique ». </p>
+  <p style="txt_Normal">J’ai retrouvé avec plaisir, dans ce choix, des pièces que j’ai su par cœur, qui méritent de rester et qui resteront certainement dans les anthologies, comme la poignante <hi style="typo_Italique" rend="italic">Tristesse des bêtes</hi>, de <hi style="typo_Italique" rend="italic">la Chanson des gueux</hi> ; celle du même recueil : <hi style="typo_Italique" rend="italic">Du mouron pour les petits oiseaux</hi>, qu’on croirait échappée des <hi style="typo_Italique" rend="italic">Humbles</hi>, et les admirables tercets de <hi style="typo_Italique" rend="italic">Un vieux lapin</hi>, où le futur auteur du <hi style="typo_Italique" rend="italic">Chemineau</hi> dresse déjà la silhouette du hors-la-loi vagabond et mendiant qui va mourir :</p>
+  <quote rend="quotation" style="txt_Citation">Ah ! là-haut, c’est peut-être là</quote>
+  <quote rend="quotation" style="txt_Citation">Que son espérance exila</quote>
+  <quote rend="quotation" style="txt_Citation">Le but qui toujours recula !</quote>
+  <quote rend="quotation" style="txt_Citation">Ah ! là-haut, c’est peut-être l’arche</quote>
+  <quote rend="quotation" style="txt_Citation">Vers laquelle ce patriarche</quote>
+  <quote rend="quotation" style="txt_Citation">Guida son éternelle marche !</quote>
+  <quote rend="quotation" style="txt_Citation">…………………………………</quote>
+  <quote rend="quotation" style="txt_Citation">Et la vie est un si grand bien</quote>
+  <quote rend="quotation" style="txt_Citation">Que ce vieillard, ce gueux, ce chien,</quote>
+  <quote rend="quotation" style="txt_Citation">Regrette tout, lui qui n’eut rien.</quote>
+  <p style="txt_Normal">Il y a aussi la chanson de la <hi style="typo_Italique" rend="italic">Glu</hi>, qu’on cite si souvent en oubliant le nom de son auteur, parce qu’elle est entrée dans le folklore, dans le glorieux anonymat des cathédrales. L’histoire est dans la tradition barbare du Moyen-Age, mais elle rend un hommage sublime à l’amour maternel. Il s’agit d’une femme qui exige de son soupirant une atroce preuve d’amour. Apporte-moi demain, dit-elle, « l’cœur de ta mèr’ pour mon chien ». Et le malheureux, envoûté, s’exécute. Il tue sa mère. Et voilà qu’il tombe en chemin et que le cœur roule par terre :</p>
+  <quote rend="quotation" style="txt_Citation">Et pendant que l’cœur roulait,</quote>
+  <quote rend="quotation" style="txt_Citation">Et lon lan laire,</quote>
+  <quote rend="quotation" style="txt_Citation">Et lon lan la,</quote>
+  <quote rend="quotation" style="txt_Citation">Et pendant que l’cœur roulait,</quote>
+  <quote rend="quotation" style="txt_Citation">Entendit l’cœur qui parlait</quote>
+  <quote rend="quotation" style="txt_Citation">Et l’cœur disait en pleurant,</quote>
+  <quote rend="quotation" style="txt_Citation">Et lon lan laire,</quote>
+  <quote rend="quotation" style="txt_Citation">Et lon lan la,</quote>
+  <quote rend="quotation" style="txt_Citation">Et l’cœur disait en pleurant,</quote>
+  <quote rend="quotation" style="txt_Citation">Et lon lan laire,</quote>
+  <quote rend="quotation" style="txt_Citation">Et lon lan la,</quote>
+  <quote rend="quotation" style="txt_Citation">Et l’cœur disait en pleurant :</quote>
+  <quote rend="quotation" style="txt_Citation">T’es-tu fait mal, mon enfant ?</quote>
+  <p style="txt_Normal">[…]</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

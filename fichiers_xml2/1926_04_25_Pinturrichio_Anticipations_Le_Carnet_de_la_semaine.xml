@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-04-25</term>
+        <term type="title">Anticipations</term>
+        <term type="author">Pinturrichio</term>
+        <term type="publisher">Le Carnet de la semaine</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pinturrichio, « Anticipations », <hi style="typo_Italique" rend="italic">Le Carnet de la semaine</hi>, 25 avril 1926, p. 10.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le dictionnaire est le grand amusement des Académiciens, particulièrement de ceux d’entre eux qui sont d'anciens normaliens. Ainsi, M. Camille Jullian et M. Jean Richepin déjà nommés ne ratent pas une séance de révision du grand Livre de notre langue.</p>
+          <p style="txt_Normal">Jeudi dernier, après une séance tumultueuse, au cours de laquelle M. Jean Richepin eût voulu enrichir le dictionnaire d’une acception nouvelle du mot <hi style="typo_Italique" rend="italic">Majoration</hi>, le poète des Gueux et l'historien de La Gaule descendaient ensemble l’escalier de l'institut quand ils furent arrêtés par des journalistes.</p>
+          <p style="txt_Normal">– Chers maîtres, quelques détails sur la séance d'aujourd'hui....</p>
+          <p style="txt_Normal">— Nous n’avons pu augmenter la richesse de majoration, répondirent-ils... et M. Richepin ajouta :</p>
+          <p style="txt_Normal">— Les éditeurs pourront quand même continuer à abuser de la majoration trompeuse...</p>
+          <p style="txt_Normal">— Cela embête tellement de gens, les tirages à cent mille, insinua un confrère.</p>
+          <p style="txt_Normal">— Ce qui n’empêche pas qu'on en annonce chaque jour. Et pourtant Dieu sait si l’on en publie de la prose. Bientôt on ne saura plus où loger tous les livres qui se publient... insinua un second confrère.</p>
+          <p style="txt_Normal">Alors, M. Jullian annonça : </p>
+          <p style="txt_Normal">— Savez-vous qu’on vient d'inventer le livre microscopique qui contiendra dans un espace restreint ce qui se publie aujourd’hui dans plusieurs in-quarto. Le livre microscopique sera un petit rouleau de celluloïd que l'on déroulera dans un stéthoscope pour en lire le contenu.</p>
+          <p style="txt_Normal">M. Richepin écoutait ravi, ce qui fit ajouter à M. Jullian : </p>
+          <p style="txt_Normal">— Et l’on annonce mieux encore. Dans quelques années, quand vous ferez un discours, une machine l'enregistrera et l’imprimera illico.</p>
+          <p style="txt_Normal">Alors, je ne ferai plus de discours, répliqua le poète-conférencier.</p>
+          <p style="txt_Normal">— On vous obligera à en faire. </p>
+          <p style="txt_Normal">— Eh bien, répondit M. Richepin, devant la machine extraordinaire je ne prononcerai que des gros mots. Ainsi l’on n’insistera pas.</p>
+          <p style="txt_Normal">Le poète de <hi style="typo_Italique" rend="italic">Miarka</hi> est resté gavroche. Le temps n'a vraiment pas de prise sur lui</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

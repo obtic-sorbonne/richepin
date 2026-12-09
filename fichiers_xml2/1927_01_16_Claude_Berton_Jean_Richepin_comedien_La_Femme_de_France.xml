@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1927</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1927-01-16</term>
+        <term type="title">Jean Richepin, comédien</term>
+        <term type="author">Claude Berton</term>
+        <term type="publisher">La Femme de France</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Claude Berton, « Jean Richepin, comédien », <hi style="typo_Italique" rend="italic">La Femme de France</hi>, 16 janvier 1927, p. 19. </head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jean Richepin, qui vient de mourir, a été un des hommes les plus beaux de son époque et il eut la chance d'avoir été doué par la nature, de la beauté à la mode dans son temps. Avec une barbe d'oriental, noire, frisée, divisée en deux fines pointes, une chevelure de boucles sombres, serrées qui lui couvrait le front et la nuque, ainsi qu'une calotte ronde d'astrakan, le teint mat légèrement cuivré, et, sous des sourcils surbaissés, des yeux verts étincelants, avec de minces stries jaunâtres comme de l'or, il produisait, à première vue, une profonde impression. Un petit nez arrondi du bout, sensuel, aux narines palpitantes, animait de jovialité ce faciès farouche. D'ailleurs, Jean Richepin, de bonne taille, la poitrine large, la taille mince, plutôt gras que maigre, rachetait l'excentricité de sa physionomie, par un aspect bien nourri et arrondi partout qui rassurait. Ce brun robuste et velu jusqu'aux oreilles, n'avait rien de terrible. Tout souriant, avec des petites pommettes bien pleines et des dents de perles, le poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, aurait été classé, par un physiologue, comme un modèle du type digestif, rond, franc, parfaitement accusé dont il possédait l'humeur débonnaire, le goût de la bonne chère et de la vie facile et une fantaisie tempérée par le parfait équilibre d'un bon estomac. En possession d'énormes facilités, doté d'une prodigieuse mémoire des mots, ayant l'acquit précieux, d'une culture étendue, laborieux, sobre, extrêmement régulier dans sa production, Jean Richepin ne maniait que très peu d'idées, mais à celles dont il se faisait le porte-voix, il donnait une sonorité extrême. Il était retentissant. Son imagination n'était pas abondante. Ses romans sont extrêmement pauvres de péripéties et la meilleure comédie de ce farouche révolté contre la société, la divinité et les systèmes philosophiques est une simple idylle, <hi style="typo_Italique" rend="italic">le Flibustier</hi>, bien brève, reposant sur un quiproquo, une erreur sur la personne. Ses grands drames : <hi style="typo_Italique" rend="italic">Par le Glaive</hi>, etc., très médiocres, ne seront jamais repris.</p>
+          <p style="txt_Normal">Jean Richepin adorait le théâtre et les acteurs. Il était comédien avec des dons physiques, voix éclatante, prestance superbe, aucune sensibilité, des effets de force mal ménagés, pas de nuances dans la diction, une terrible monotonie de récitant, nul don d'imitation ; mais son accent d'éloquence incontestable sauvait tout dans certains cas et fit de lui un remarquable conférencier.</p>
+          <p style="txt_Normal">Jean Richepin fut un des premiers auteurs qui crut pouvoir se faire le propre interprète de ses œuvres. Il avait joué à ses débuts, avec André Gill, le caricaturiste-poète, une piécette de leur composition <hi style="typo_Italique" rend="italic">l'Etoile</hi>, et lorsque Sarah Bernhardt lui commanda un grand drame pour la Porte Saint-Martin, dont elle avait pris la direction, il confectionna un énorme <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>. Mécontent de l'acteur qui jouait le principal rôle, il monta lui-même sur la scène. Physiquement, il incarnait un superbe personnage. Dans son costume de prince hindou, il était magnifique à voir, mais son jeu incertain, bruyant, sans éclat, sans vigueur réelle, dans une tonalité monocorde, contrastait totalement avec cette fière et romanesque apparence. La pièce, assez ennuyeuse, malgré l'attraction du poète se présentant devant la rampe comme le partenaire de Sarah Bernhardt, fut un échec.</p>
+          <p style="txt_Normal">Jean Richepin, fort avisé, renonça à ces expériences histrioniques et ne reparut plus jamais sur un théâtre. Il n'en écrivit pas moins de nombreuses pièces, car un acteur vivait en lui. Il avait dû son premier succès à <hi style="typo_Italique" rend="italic">La Glu</hi>, une sorte de drame pseudo-réaliste entre une petite créature dévergondée et un fils de pêcheur sur une petite plage auprès d'un port breton. Réjane, qui venait de créer une série d'amusantes silhouettes dans une revue aux Variétés avec un charme et un esprit éblouissants, accepta, après bien des hésitations, de jouer le rôle dangereux et mélodramatique de la Glu, la femme fatale. Aujourd'hui, on dirait « le Vampire ».</p>
+          <p style="txt_Normal">La pièce, représentée à l'Ambigu, n'était pas bien fameuse. Réjane y fut admirable. Dumas avec la <hi style="typo_Italique" rend="italic">Femme de Claude</hi>, Feuillet, avec <hi style="typo_Italique" rend="italic">le Sphinx</hi>, Meilhac et Halévy avec <hi style="typo_Italique" rend="italic">Frou-Frou</hi>, Augier avec <hi style="typo_Italique" rend="italic">l'Aventurière</hi>, Zola avec <hi style="typo_Italique" rend="italic">Nana</hi>, avaient lancé l'anathème à la femme fatale. Cette génération, peu cultivée, encore imbue de préjugés théologiques où niaisement bourgeois ne comprenait pas encore que le péché des femmes est le péché des hommes et que la faute d'une femme, plus de neuf fois sur dix, est la faute d'un homme. On criait au scandale des « filles » de joie qui « allaient en carrosse devant les honnêtes femmes qui allaient à pied » ; mais on n'offrait aux honnêtes femmes que la sujétion absolue au mari, seigneur et maître, et on ne leur accordait aucun droit civil ou politique. Le respect qu'on leur portait n'empêchait pas qu'on les traitât de « créatures inférieures », parmi les libres-penseurs et de « vase d'impureté », de « chemin d'iniquité », parmi les gens pieux. Tous les hommes, bien entendu, exceptaient leur mère et parfois leurs sœurs de ces injurieuses et stupides qualifications, mais sans réfléchir que ces mères dévouées et patientes, ces chastes sœurs faisaient un total énorme de vertus féminines persévérantes, d'intelligences féminines sans cesse en éveil et d'efforts féminins immesurables, grâce à quoi le monde se perpétuait. La futilité de ces raisonnements amenait Dumas fils à écrire son absurde pamphlet <hi style="typo_Italique" rend="italic">Tue-la !</hi>, sans tenir compte des égarements des sens et de ce qui caractérise les femmes : une suggestibilité extrême qui leur permet de s'adapter aux situations les meilleures comme aux pires aventures, mais qui aussi les laisse à la merci des audacieux sans scrupules, et qu'en somme, elles sont partout bien plus des victimes que des coupables. <hi style="typo_Italique" rend="italic">La Glu</hi> était une sorte de réplique au <hi style="typo_Italique" rend="italic">Tue-la</hi>.</p>
+          <p style="txt_Normal">Réjane a joué <hi style="typo_Italique" rend="italic">la Glu</hi>, comme elle a joué <hi style="typo_Italique" rend="italic">Amoureuse</hi> et <hi style="typo_Italique" rend="italic">Germinie Lacerteux</hi>, avec une âme charnelle, une émotion sensuelle et tendre, une absorption passionnée, un rayonnement gracieux et brutal dont s'illumine soudain la pièce sans psychologie, sans dessous véritable, écrite par le retentissant Richepin.</p>
+          <p style="txt_Normal">Dans ce rôle odieux d'une déchaînée en proie à la furie des sens, Réjane incarnait l'une de ces femmes réelles et vraisemblables, mues par leur instinct, emportées dans l'amour, héroïques ou abominables, dont la scène française, quelques années plus tard, vint montrer enfin les traits véridiques. Cette création féminine était son œuvre, l'explosion de sa personnalité. Jean Richepin n'avait fourni qu'un canevas. Ce fut cependant, en même temps que le lancement de Réjane, comme actrice douée du plus original talent, fait de dramatique puissant, de grâce caressante et d'esprit, le lancement de Richepin, comme auteur dramatique.</p>
+          <p style="txt_Normal">Rien n'était plus opposé que ces deux tempéraments. Jamais Jean Richepin n'écrivit un autre rôle pour Réjane. Pour Coquelin aîné, en quête d'un poète et qui n'avait qu'une inlassable activité et aucun goût, Richepin essaya d'élaborer un grand caractère comique et il composa <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, qui réussit, disons-le, grâce au Théâtre-Français, et grâce à la prodigieuse verve de Coquelin, dont le jeu était un feu d'artifice. Puis, comme le genre comique n'était pas spécialement son fort, car Richepin avait de la truculence, mais bien peu de drôlerie, il se lança avec sa virtuosité de versificateur dans la construction de grandes machines romantiques dont le fracas alterna à la Comédie-Française avec le sec verbiage baroque des conférences dialoguées de Paul Hervieu.</p>
+          <p style="txt_Normal">Pendant ce temps-là, Bernstein, Bataille, Rostand se préparaient, précédés par Donnay, de Curel et Porto-Riche. Le succès foudroyant de Rostand fit l'ombre autour de Richepin.</p>
+          <p style="txt_Normal">Rostand est parvenu à accomplir ce que Richepin a cherché toute sa vie : la création d'une tragi-comédie. Rostand et Richepin étaient deux poètes-comédiens.</p>
+          <p style="txt_Normal">L'amour des costumes brillants, des intérieurs pittoresques, le goût d'organiser un décor autour de soi, étaient manifestes chez l'un comme chez l'autre... Richepin, sobre de tenue à la ville, dans le privé et à la campagne arborait des costumes extraordinaires. Rostand a fait construire l'Arnaga, qui est une décoration de théâtre et il fallait sa réelle distinction, pour que sa manière de s'habiller, combinant des alliances de teintes imprévues (les chaussettes de soie violette avec l'habit vert d'académicien !) ne le rendissent pas ridicule. L'un et l'autre aimaient s'adresser directement au public. Un acteur s'agitait en eux.</p>
+          <p style="txt_Normal">Seulement, dans ce curieux travail de la pensée où l'homme s'entretient avec lui-même, et enchaîne, par un phénomène de mémoire inconsciente des fragments de souvenirs à des fragments de sensations et à des fragments de visions, pour se représenter une imitation de la vie, dans quoi le temps, l'espace, la pesanteur... rien n'arrête sa fantaisie créatrice, Rostand, esprit agile, imagination souple, concevait des péripéties multiples et, des personnages qui n'étaient pas lui prenaient la parole en lui Il les imaginait par contraste, par effet d'opposition ou par le sentiment d'une ressemblance. Ils présentaient l'envers, dont son type idéal était l'endroit. Ces figures n'étaient parfois que des formes de la fatalité auxquelles il donnait un visage humain, ou des reflets, des ombres solidifiées par des mots. Rostand possédait ainsi, autour de son héros central, fait de ses désirs, de ses aspirations, de ses regrets, de ses réminiscences, une masse d'autres personnages extrêmement variés. Il racontait.</p>
+          <p style="txt_Normal">Jean Richepin, orateur, prenait un thème en le retournait dans tous les sens. Un seul personnage parlait en lui. Il développait. Si ce personnage se bornait à broder les variations de son éloquence sur des émotions simples de l'auteur : la mer, la nature... quelque chose d'émouvant sortait de cette monotonie et se transmettait à son auditoire. Mais le développement des mots ne pouvait remplacer les sensations absentes. Elles seules créent la diversité des figures scéniques. Les mots ne peuvent pas les remplacer.</p>
+          <p style="txt_Normal">Ce don du personnage multiplié dans l'imagination représente le vrai don complet du dramaturge. Celui qui ne recèle en lui qu'un personnage, donnera parfois l'illusion de la vie mais le personnage unique n'agira pas, ou bien son action solitaire sera sans aboutissement. Le bon dialogue est une discussion, un effort de contradiction de deux individus l'un contre l'autre. Ce n'est pas une argumentation, si brillante soit-elle.</p>
+          <p style="txt_Normal">Jean Richepin a pu cependant, avec ce personnage unique en lui-même, fournir une carrière. Il avait la sonorité et une abondance verbale extraordinaire. Il ne pouvait avoir l'invention, mais l'expansion de sa robuste santé et de ses conceptions sans l'ombre de bassesse lui donnaient une parole forte et saine, que l'on entendait sans déplaisir quand il ne cherchait pas être trop subtil ou trop fantaisiste.</p>
+          <p style="txt_Normal">Son éloquence devait s'exercer sur des sujets très simples, et ce personnage, peu compliqué, qu'il portait en lui, extériorisé devant la foule, dans ces conditions requises, l'a parfois émue. Il était tapageur, sympathique et populaire, ni spirituel, ni grandiose. Ce fut un homme heureux.</p>
+          <p style="txt_Normal">CLAUDE BERTON</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-13</term>
+        <term type="title">M. Jean Richepin est mort – le grand poète s’éteint à 77 ans</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">La Dépêche</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « M. Jean Richepin est mort – le grand poète s’éteint à 77 ans », <hi style="typo_Italique" rend="italic">La Dépêche</hi>, 13 décembre 1926, p. 1. </head>
+          <p style="txt_Normal">Paris, 12 décembre. — Un grand poète vient de disparaître : Jean Richepin est mort ce matin des suites d'une grippe infectieuse dont il souffrait depuis quelques jours.</p>
+          <p style="txt_Normal">La nouvelle de cette mort a causé une grande sensation dans les milieux littéraires. Membre de l'Académie française depuis de longues années, il jouissait d'une grande influence dans les milieux littéraires. Sa carrière avait été excessivement brillante. Né à Médéa en 1849, il passa par l'Ecole normale supérieure et écrivit dans plusieurs journaux parisiens avant de publier en 1876 son premier recueil de vers : <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>, qui lui rapporta un mois de prison, 500 francs d'amende... et la gloire. Ce livre, qui faisait découvrir un talent excessivement original, eut un immense retentissement.</p>
+          <p style="txt_Normal">Par la suite, Richepin publia d'autres recueils de poèmes qui n'eurent pas moins de succès. Littérateur et romancier, il a beaucoup écrit, s'attachant aux sensations âpres et curieuses, aux anomalies psychologiques. Au théâtre, il a donné des pièces dont plusieurs ont eu un vif succès <hi style="typo_Italique" rend="italic">: Le Chemineau</hi> entre autres. Dans <hi style="typo_Italique" rend="italic">Nana Sahib</hi>, il joua pendant quelque temps le principal rôle auprès de Sarah Bernhardt. Comme librettiste, il est l'auteur, en collaboration avec Alexandre Georges, de l'opéra-comique <hi style="typo_Italique" rend="italic">Miarka</hi>.</p>
+          <p style="txt_Normal">Durant ces dernières années, son éloquence a fait retentir toutes les salles de conférence de la France et de l'étranger. Car le poète, magnifiquement imprévoyant et bon, avait négligé d'amasser des rentes ; il avait dépensé au jour le jour les sommes considérables que lui avaient rapportées ses œuvres, et, sur la fin de sa vie, il se livra donc pour vivre dignement à l'art de la conférence.</p>
+          <p style="txt_Normal">Jean Richepin laisse trois fils :</p>
+          <p style="txt_Normal">Jacques Richepin, poète et auteur dramatique ; Tiarko, musicien, et Jean-Pierre. Il est mort, entouré de sa femme et de ses enfants, dans son hôtel de la villa Guibert, à Auteuil. Jusqu'aux premiers jours de la semaine dernière, avant d'être atteint de la grippe qui devait l'emporter si rapidement, il ne souffrait d'aucun malaise et avait établi lui-même un recueil de morceaux choisis extraits de l'ensemble de ses œuvres. Ce recueil est le dernier ouvrage qu'il ait revu de son vivant ; il vient de paraître ces jours-ci.</p>
+          <p style="txt_Normal">Jean Richepin était commandeur de la Légion d'honneur. C'est en 1908 qu'il avait été élu membre de l'Académie française, en remplacement d'André Theuriet. Il avait été reçu à l'Académie par -Maurice Barrès, qui, dans sa réponse au discours de réception, s'exprima ainsi sur les origines de Jean Richepin :</p>
+          <p style="txt_Normal"><lb/>Vous êtes le fils d'un officier. C'est au hasard de la vie de garnison que vous avez dû de naître en Algérie, Toute votre parenté paternelle et maternelle vivait sur la terre de Thiérache. Un de vos oncles ensemençait ses champs lui-même, disant, que lui seul savait ce que chaque sillon pouvait rendre. Un autre, fermier des terres de l'abbaye de Reims, comptait dans ses étables 200 bœufs et 600 moutons. Vous êtes bien un homme du terroir français</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

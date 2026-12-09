@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-13</term>
+        <term type="title">Jean Richepin est mort</term>
+        <term type="author">Robert de Flers</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Robert de Flers, « Jean Richepin est mort », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 13 décembre 1926, p. 1.</head>
+          <p style="txt_Normal">Jean Richepin est mort. Nous ne pouvons y croire. Il y a peu de jours encore, nous l'avions rencontré, débordant de ce robuste enthousiasme et de cette harmonieuse belle humeur où s'épanouissaient la jeunesse d'un cœur qui n'avait cessé de s'enrichir en se dépensant et la ferveur d'un esprit auquel les choses, les gens, les idées, apparaissaient dans l'éclat et le rayonnement de l'éternel lyrisme. « On parle toujours des neuf Muses, s'écriait-il, il y en a beaucoup plus que ça » Il pensait, en effet, qu'à tous les aspects de la réalité comme à toutes les conceptions de l'intelligence, correspondait une forme poétique, et il n'est point de circonstance de sa vie où il n'ait mis en vers ses joies ou ses douleurs, afin de s'enivrer des unes ou de se consoler des autres. Ce grand assembleur de rimes et de mots, ce grand pourfendeur de la sottise et de l'hypocrisie, ce grand bohémien de la poésie française, était l’homme le plus simple et le plus cordial. Il avait l'accueil splendide et familier. Sa bonté était toujours présente. Quand il rendait un service – et il passa ses jours à en rendre - il semblait si content, que l'on eut dit qu'il l'avait reçu. Et comme il était gai ; Et comme il riait bien, d'un rire de dieu, sonore et frais !</p>
+          <p style="txt_Normal">Et comme, lorsque, brusquement, un souvenir de jadis ou un beau vers de toujours lui revenait à la mémoire, comme il avait vite les larmes aux yeux ! Cher et bon maître, que de fois nous vous avons entendu, en cheminant sur les quais, devant les boîtes des bouquinistes, ressusciter tel moment de votre destin, chargé d'aventures et de sagesse, de colère et de pitié. Vous saviez si bien mêler les livres et la vie qu'ils arrivaient à se confondre et à s'embellir de leurs bienfaits réciproques. Et quelle anthologie vivante vous étiez ! Vous aviez tout lu et tout retenu, les historiens et les poètes, les archéologues et les conteurs. De Virgile à Lucrèce, d'Horace à Catulle, pas un vers qui, dès que vous l'appeliez, ne vînt tonner ou fleurir sur vos lèvres. C'est ainsi que, depuis soixante ans, sans efforts, allègrement, - par monts et par vallées d'une épaule vigoureuse, vous tiriez après vous, sans vous essouffler jamais, la roulotte de la latinité.</p>
+          <p style="txt_Normal">On dira, on a dit déjà, que Jean Richepin était le dernier romantique. C'est le juger un peu trop sur l'apparence. Romantique, il le fut, en effet, par le geste, par le son, par la truculence de certains poèmes et par l'aisance à dégainer la rime comme une épée. Mais, au fond, Richepin a surtout été un classique, par la clarté de son inspiration, par l'ordre et la solidité de son style et, malgré les révoltes de la vingtième année, par un sens merveilleux des grandes traditions. Il estimait qu'une tradition est un guide, et non pas un lien. Il n'aimait pas les liens, et lorsqu'il se sentait menacé de leur entrave, il se dépêchait de les rompre. Il disait de lui-même « Je crois bien que, sans y prendre garde, j'ai toujours été à la fois un briseur de chaînes et un noueur de traditions. » Dans l'admirable <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, son œuvre de début, qui, par un verdict imbécile, lui valût trente jours de prison, il a beau s'abandonner à toutes les outrances de l'image ou du verbe et laisser crépiter dans la flamme de sa colère les rameaux de la langue verte, dès sa préface il se met sous la protection d'une fable de La Fontaine, Le Loup et le Chien. Sans doute dans <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi> le plus romantique de ses recueils de vers y a-t-il quelque intention d'inspirer aux bourgeois des sentiments horrifiques, tout de même que les Jeune-France n'hésitaient pas à renverser la bière de leurs bocks dans un crâne humain. Il y eut scandale, mais un scandale de Jean Richepin ne pouvait être qu'un scandale harmonieux. Dans les Caresses se déchaîne une ardeur voluptueuse qui bouscule au passage le confort sentimental du paisible tiers-état</p>
+          <quote rend="quotation" style="txt_Citation">-Vos amours, ô bourgeois, sont des fromages mous</quote>
+          <quote rend="quotation" style="txt_Citation">Le nôtres, un océan d'alcool, plein de remous.</quote>
+          <p style="txt_Normal">Mais à côté de ces défis et de ces boutades, que de tendres plaintes et que de fantaisies mélancoliques Ces excès et ces beaux désordres disparaissent dans le volume intitulé <hi style="typo_Italique" rend="italic">La Mer</hi>, où le génie lyrique de Jean Richepin vint, cette fois, au secours de l'humanité toute pure. Les paysages de la douleur y prolongent les paysages des flots. Relisez, dès demain, les Trois Matelots de Groix, le Serment, les Litanies sur la Mer, et vous vous sentirez fortifiés et vivifiés par la plénitude du vers, par l'envolée de l'inspiration, par la fermeté de cette langue ardente et colorée où les parfums du terroir se mêlent au sel du rivage.</p>
+          <p style="txt_Normal">Chez Jean Richepin, le romancier demeure au second plan, bien que <hi style="typo_Italique" rend="italic">Miarka ou la Fille à l'Ours</hi>, les <hi style="typo_Italique" rend="italic">Braves Gens</hi> et les <hi style="typo_Italique" rend="italic">Contes de la décadence latine</hi> soient justement célèbres. En revanche, le poète dramatique a tenu et tiendra à la scène une place d'honneur. <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, le <hi style="typo_Italique" rend="italic">Flibustier</hi> et le <hi style="typo_Italique" rend="italic">Chemineau</hi> ont connu et mérité cet événement, si rare au théâtre un grand succès littéraire et populaire.</p>
+          <p style="txt_Normal">Membre de l'Académie française, commandeur de la Légion d’honneur, on s’est plu à répéter que Jean Richepin s'était converti aux honneurs ou plutôt que les honneurs l'avaient converti. C'est absurde. Un poète chante, déchante et rechante, mais il ne se convertit point. Il peut changer de vol, mais non point d'âme. Chaque jeudi, Richepin se rendait ponctuellement à l'Académie, où il était entouré de tant d'affection véritable et où il collaborait avec tant de science et d'allégresse au travail du dictionnaire, mais aussitôt après, vers cinq heures, il se rendait chez son vieil ami Raoul Ponchon, et là, jusqu'au soir, avec ce cher témoin de sa jeunesse, il s'abandonnait aux douceurs du libre entretien. Et si, en se rendant du palais Mazarin à la rue Cujas, il avait fait le chemin en compagnie d'un jeune poète qui lui avait récité ses vers, et auquel il avait prodigué ses conseils de grand aîné, sa journée était complète.</p>
+          <p style="txt_Normal">Le lyrisme est en deuil. Il a perdu son plus vieux, son plus dévoué serviteur, celui qui, après avoir été son enfant de troupe, était devenu son grognard magnifique. Jean Richepin fut un grand poète. On discutera plus tard, son art somptueux et divers. Aujourd'hui nous pleurons celui qui n'est plus. Nous ne l'oublierons pas.</p>
+          <p style="txt_Normal">Comment oublierions-nous son beau visage, ses beaux poèmes, sa belle parole ? Qui n'a pas entendu Jean Richepin à l'inauguration d'une statue se livrer à la fougue de l'improvisation en plein vent, ne saurait imaginer ce qu'est le don de l'éloquence littéraire. Il monte à la légère tribune, qui, pour un jour, fait face au bronze ou au marbre. A peine a-t-il lancé sa première phrase, qu'aussitôt les phrases suivantes s'ordonnent comme d'elles-mêmes, les images se mêlent aux souvenirs, l'anecdote s'illustre d'une belle citation et la verve jaillissante s'apaise juste ce qu'il faut pour faire place à l'émotion. Et le mort nous apparaît. Sa gloire circule parmi nous, vivante. S'il vient à pleuvoir, on n'y prend point garde, car nous sommes ailleurs, là où il a plu au poète de nous conduire. Sur son habit d'académicien, les broderies ne sont plus des verdures officielles. On dirait que le taillis de lauriers voisin les lui a prêtées. Il parle la tête haute, le geste large. Il invoque, il évoque, il provoque ; il rajeuni le passé sans vieillir l'avenir et, à la statue qui, peu à peu, semble s'animer, il verse sa lumière. </p>
+          <p style="txt_Normal">Hélas ! nous n'entendrons plus la belle voix de noire maître. Il nous a quittés couvert de gloire ; d'années et surtout de jeunesse. Il s'en est allé sous un ciel sombre et bas et il aura connu cette tristesse, lui, le poète de la Lumière, de n'avoir pas vu glisser jusqu'à lui, pendant les deux dernières journées de sa vie, un rayon de soleil.</p>
+          <p style="txt_Normal">Robert de Flers</p>
+          <p style="txt_Normal">de l’Académie française.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

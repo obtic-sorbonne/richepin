@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-13</term>
+        <term type="title">Jean Richepin est mort</term>
+        <term type="author">Collectif</term>
+        <term type="publisher">Comœdia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Collectif, « Jean Richepin est mort », <hi style="typo_Italique" rend="italic">Comœdia, </hi>13 décembre 1926, p. 1.</head>
+          <div type="section3" xml:id="div30">
+            <head style="T_3" subtype="level3">René Fuchon, « L’Adieu au poète »</head>
+            <p style="txt_Normal">Il était le dernier survivant du Romantisme intégral, de celui qui s'incarnait non seulement dans les œuvres, où le tumulte verbal, l'abondance métaphorique et l'excès sentimental dominent, parfois jusqu'à les éclipser, les vertus authentiques du style et de la pensée, mais dans la vie quotidienne, les paroles coutumières et les gestes ordinaires. </p>
+            <p style="txt_Normal">Tout enfant, sa légende m'éblouit. Chez mes parents, son nom passait avec celui de Sarah Bernhardt dans les conversations. Il y symbolisait la poésie, telle que le peuple la comprend encore, c'est-à-dire une sorte de folie musicale et généreuse dont l'expression émeut et procure aux moins doués la sensation que leur cœur s'élargit et que leur esprit s'est élevé, quelques instants. </p>
+            <p style="txt_Normal">Quand j'arrivai à Paris, vers 1896, je n'avais, dans ma petite valise, pour toute bibliothèque, qu'un livre de messe et qu'un exemplaire, fatigué par mille lectures, de <hi style="typo_Italique" rend="italic">La Chanson des<lb/>Gueux</hi>, que j'aurais pu réciter, à peu près, par cœur. Et je n'oublierai jamais l'émotion quasi panique qui me saisit peu de temps après, en apercevant, au moment qu'il sortait de la Comédie-Française, où l'on allait donner, quelques jours plus tard, <hi style="typo_Italique" rend="italic">La Martyre</hi>, la haute silhouette touranienne du poète que flanquaient superbement Mounet-Sully et Paul Mounet, ses interprètes, alors encore dans tout le donnant éclat de leur mâle beauté sculpturale.</p>
+            <p style="txt_Normal">Lorsque je fis jouer <hi style="typo_Italique" rend="italic">La Fille de Pilate</hi>, je reçus, sur une carte, quelques mots affectueusement confraternels du poète que j'avais tant admiré dans mon enfance et dès lors au hasard des rencontres, nous causâmes.</p>
+            <p style="txt_Normal">L'âge n'avait pas eu de prise sur son enthousiasme. Jusqu'en ces temps derniers, où je le vis encore quelquefois, le vendredi, aux matinées d'un music-hall, il gardait, tout en appréciant en amateur les périlleux exploits des acrobates, les reins cambrés, la tête haute, le visage ardent, cette chaude sympathie avec toutes les choses de l'art et de la vie qui est le signe souverain de la jeunesse.</p>
+            <p style="txt_Normal">***</p>
+            <p style="txt_Normal">Ne méditait-il pas encore récemment un grand poème métaphysique où il se proposait d'élucider les relations de l'homme et du divin ?</p>
+            <p style="txt_Normal">Il m'en avait, tout en caressant dans sa loge, de sa belle main, le front de mes enfants, au son d'un jazz proche, exposé les grandes lignes ; et la subtilité de sa dialectique égalait la hardiesse de ses conceptions philosophiques.</p>
+            <p style="txt_Normal">Antoine, en l'invitant jadis à faire à l'Odéon une série de conférences sur le Romantisme, nous avait donné l'occasion de découvrir en Jean Richepin un orateur prestigieux que personne, jusqu'alors, n'avait soupçonné.</p>
+            <p style="txt_Normal">Sa grandiloquence naturelle troublait les plus sceptiques et déchaînait finalement l'enthousiasme de tous ses auditeurs.</p>
+            <p style="txt_Normal">Je l'ai entendu à l'inauguration du monument consacré à Sardou, place de la Madeleine.<lb/>Des ouvriers, des employés, des mi- dinettes, massés sur un terre-plein voisin, se régalèrent des anecdotes qu'il improvisa alors et du portrait truculent et malicieux qu'il traça du démon dramatique qu'était l'auteur de Thermidor, et de Nos bons villageois. </p>
+            <p style="txt_Normal">Il était populaire à la façon de Mendès et de Coppée, ses amis et ses émules ; et il jouissait avec noblesse et bonhomie de l'admiration que soulevaient à son passage le souvenir de ses grands succès et sa virile beauté que les années avaient solennisée sans la diminuer.</p>
+            <p style="txt_Normal"><lb/>D'autres, dont c'est la fonction, étudieront son œuvre dans le détail, exposeront ce qui, dans sa masse, a le plus de chance de braver le temps, et distingueront entre ce qui fut en elle rhétorique et réelle inspiration poétique.</p>
+            <p style="txt_Normal">Ici, je veux, simplement, dire un salut très respectueusement ému au poète qui commanda le dernier carré de la bataille romantique.</p>
+            <p style="txt_Normal">Au ciel de l'art, où il n'est plus question d'écoles, sous le sceptre du grand Chemineau grec, il a pris sa place maintenant. Le père Hugo l'a accueilli comme l'un de ses fils. De loin, certainement, Villon et Rutebeuf lui ont fait un petit signe. Et je suis sûr que l'ombre preste d'Edmond Rostand s'est approchée de l'ombre nouvelle et, s'inclinant avec grâce, a murmuré :</p>
+            <p style="txt_Normal">« Vous voici. Maître. »</p>
+            <p style="txt_Normal">René Fuchon</p>
+          </div>
+          <div type="section3" xml:id="div31">
+            <head style="T_3" subtype="level3">Marius Boisson « L'Homme et son Œuvre »</head>
+            <p style="txt_Normal">Né en 1849 à Médéah, Jean Richepin était le fils d'un médecin militaire. Il fit ses dernières études dans un petit pensionnat de Lyon, où son père tenait garnison ; puis entra à l'Ecole Normale, il y délaissa les cours pour la bibliothèque, où il dévora, pendant deux ans, tous les livres qui lui tombaient sous la main. Après quoi, voulant faire de la littérature et désavoué de la famille, il engagea la bataille en pleine<lb/>bohème,<lb/>Son premier ouvrage, paru en 1872, est Les Etapes d'un réfractaire, où il étudie un peu sévèrement Jules Vallès, du haut de ses vingt-trois ans : « Nous croyons qu'il y a lieu de noter en lui quelques instincts mauvais, et qu'il aurait pu, à force d'énergie vers le bien, changer en quelque sorte la direction de sa vie. » Ce petit livre est du reste dédié aux réfractaires et à leurs amis.</p>
+            <p style="txt_Normal">
+              <hi style="typo_gras" rend="bold">Le jeune dieu….</hi>
+            </p>
+            <p style="txt_Normal">Richepin était alors ce qu'il fut longtemps : ardemment sensuel et matérialiste, aveuglément païen, beau garçon, beau mâle, le teint foncé, cuivré, la tignasse opulente, face de jeune dieu robuste, puissant d'encolure, le front haut, le regard droit et fier.</p>
+            <p style="txt_Normal">Bien qu'il eût fait la guerre de 70 dans les francs-tireurs, et en dépit de sa juvénile morale à Vallès, il se rattachait aux individualistes de l'anarchie inopérante, méprisante, aux libertaires aristocrates. On le comprit aussitôt qu'il eut publié <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> (1876). Murger et ses camarades et imitateurs avaient chanté la bohème des garnis ; Richepin s'appropria magnifiquement la bohème de la route. Il avait du reste la nostalgie de la caravane, une sympathie instinctive pour les avaleurs de sabre, les porteurs de gros poids, les lutteurs aux biceps impressionnants, les marins fougueux, les chemineaux forts en gueule. Il méprisait le coquin des villes, le fanandel sédentaire, l'homme des bouges, et clamait son amour des conquérants de la route, du sillon du sillage, des nomades indépendants, des « marcheurs » en quête d'inconnu, les frères et les sujets du poète.</p>
+            <quote rend="quotation" style="txt_Citation">Le poète est le roi des gueux</quote>
+            <p style="txt_Normal">dit-il dans sa célèbre ballade. De fait, dans un moment de détresse morale et de gêne monétaire, il s'était fait embaucher sur un brick.</p>
+            <p style="txt_Normal" rend="ad_local_normal_gras_italique">La Chanson des Gueux.</p>
+            <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> fut poursuivie par le ministère public, et le 15 juillet 1876, Richepin était condamné par défaut, en 98<hi style="typo_Exposant" rend="sup">e</hi> chambre correctionnelle de la Seine, à un mois de prison et 500 francs d'amende ; son éditeur et l'imprimeur du livre ramassèrent dans la distribution 500 francs d'amende. Ils firent tous trois opposition et le jugement fut confirmé.</p>
+            <p style="txt_Normal">Un critique avait dit de <hi style="typo_Italique" rend="italic">La Chanson des Gueux </hi>: « Ce livre est non seulement un mauvais livre, mais encore une mauvaise action ». Dans la préface d'une réédition, le poète défendit son œuvre : « Mon livre excite-t-il à la débauche, au vice au crime ? Voilà ce qu'il fallait démontrer. Or, je nie qu'on puisse le faire. »</p>
+            <p style="txt_Normal">Pourtant <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> contenait plusieurs appels à la revendication sociale, à la justice sommaire par l'incendie :</p>
+            <quote rend="quotation" style="txt_Citation">Ouvrez, ouvrez la porte, </quote>
+            <quote rend="quotation" style="txt_Citation">Aux petiots qu'ont un briquet. </quote>
+            <quote rend="quotation" style="txt_Citation">Les petiots grincent des dents, </quote>
+            <quote rend="quotation" style="txt_Citation">Ohé ! les durs d'oreille !</quote>
+            <quote rend="quotation" style="txt_Citation">Nous verrons là-dedans,</quote>
+            <quote rend="quotation" style="txt_Citation">Bonnes gens,</quote>
+            <quote rend="quotation" style="txt_Citation">Si le feu vous réveille !</quote>
+            <quote rend="quotation" style="txt_Citation"><lb/>Et ailleurs, cette scène de Jacquerie :</quote>
+            <quote rend="quotation" style="txt_Citation">Les feux que nous avons boutés</quote>
+            <quote rend="quotation" style="txt_Citation">Au pied des donjons redoutés,</quote>
+            <quote rend="quotation" style="txt_Citation">Crépitent dans l'ombre. Ecoutez !</quote>
+            <quote rend="quotation" style="txt_Citation">Flambez, castels et châtelains !</quote>
+            <quote rend="quotation" style="txt_Citation"><lb/>Nous prendrons, quand nous serons las,</quote>
+            <quote rend="quotation" style="txt_Citation">Leurs cadavres pour matelas !</quote>
+            <p style="txt_Normal">Mais le jeune poète ne cédait pas qu'à l'emportement, à la révolte, conséquence de misères que personne ne conteste ; il exaltait aussi la vie, les semailles, la sève puissante, les moissons victorieuses, la force épanouie, l'euphorie musculaire, l'étirement satisfait, l'amour sensuel enfin. Peu d'émotion, mais beaucoup d'enthousiasme ; un verbalisme retentissant, des effets oratoires fort réussis, une grande science rhétoricienne, et souvent aussi le lyrisme de bonne source naturelle, allié au plus prestigieux métier romantique. Richepin avait du souffle, de la richesse d'expression et d'images. Au surplus, nourri de grec et de latin, se servant d'une langue belle et solide, gardant classés dans son cerveau des vocables rares, sonores ou colorés.</p>
+            <p style="txt_Normal" rend="ad_local_normal_gras">Son œuvre.</p>
+            <p style="txt_Normal">Mais revenons à l'œuvre du grand poète. Cette œuvre est une forêt. Après <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>, il publia successivement : <hi style="typo_Italique" rend="italic">L'Etoile, Les Blasphèmes, Les Caresses, La Glu, Madame André, Miarka, la fille à l'Ours</hi>, <hi style="typo_Italique" rend="italic">Les Morts bizarres</hi>, <hi style="typo_Italique" rend="italic">Nana Sahib</hi>, drame en vers, que Richepin joua lui-même en 1883, aux côtés de Sarah Bernhardt, <hi style="typo_Italique" rend="italic">Le Pavé</hi>, <hi style="typo_Italique" rend="italic">Quatre petits romans, Sappho, Sophie Monnier Braves gens, Le Cadet, Césarine, La Mer, Truandailles, L'Aimé. La Bombarde, Contes de la décadence romaine, Les débuts de César Borgia, Flamboche, Les grandes amoureuses, La Miseloque, Mes Paradis, Les litanies de la mer. La Gitane, Contes espagnols, Paysages et coins de rue, Lagibasse, L'Aile, L'âme américaine, La Clique (</hi>1915-1916<hi style="typo_Italique" rend="italic">)), Contes sans morale. Le Coin des fous, Proses de guerre ; </hi>ses derniers recueils de poèmes sont<hi style="typo_Italique" rend="italic"> : Poèmes durant la guerre, Interludes, Les Glas. </hi></p>
+            <p style="txt_Normal">On a publié dernièrement un choix bien fait de ses poésies. Deux œuvres dominent cet immense travail : <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> et <hi style="typo_Italique" rend="italic">Le Chemineau</hi>, qui est le grand succès de Richepin à la scène. Ses autres œuvres théâtrales, outre <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, sont <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, trois actes en vers joués à la Comédie-Française en 1886. une traduction de <hi style="typo_Italique" rend="italic">Macbeth</hi>, <hi style="typo_Italique" rend="italic">Le Chemineau</hi> 5 actes en vers.<lb/><hi style="typo_Italique" rend="italic">Le Flibustier</hi>, 3 actes en vers (Comédie-actes (1889); Le Mage, opéra (1891), Par le Glaive, 5 actes en vers. (Comédie-Française. 1892) ; Vers la joie, 5 actes en vers, (Comédie-Francaise, 1894) : Les Truands, 5 actes en vers (1899) ; <hi style="typo_Italique" rend="italic">La Martyre</hi>, 5 actes en vers ; Don Quichotte. huit tableaux en vers. (Comédie-Française. 1905) ; Falstaff, 5 actes en vers. La Belle au bois dormant (avec Henri Cain), créée au Théâtre Sarah-Bernhardt en 1907 ; La route d'émeraude. d'après Eugène Demolder, (Vaudeville. 1008). un Théâtre chimérique, etc., etc.</p>
+            <p style="txt_Normal">Maître diseur de vers et parleur incomparable, Jean Richepin eut de grands succès de conférencier et d'orateur. Resté beau vieillard, solide et sain, il travaillait sans relâche, portant ici et là sa parole chaude et convaincante, bataillant sans cesse pour la poésie, pour sa foi en l'impérissable beauté. Il publiait en ce moment même ses <hi style="typo_Italique" rend="italic">Souvenirs</hi> dans la Revue de France. La mort a engagé la lutte avec un héroïque adversaire. Aujourd'hui une pièce des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> hante notre mémoire. </p>
+            <quote rend="quotation" style="txt_Citation">Que de fois, dans les champs déserts, sur les rivages, </quote>
+            <quote rend="quotation" style="txt_Citation">La nuit, ai-je entendu, frénétique et joyeux, </quote>
+            <quote rend="quotation" style="txt_Citation">Des galops enragés, des musiques sauvages </quote>
+            <quote rend="quotation" style="txt_Citation">Qui versaient dans mon cœur le cœur de mes aïeux.</quote>
+            <quote rend="quotation" style="txt_Citation">Et je les rentrât, ces chansons de voyages, </quote>
+            <quote rend="quotation" style="txt_Citation">Pleines d'orgueil farouche et d'appétit brutal, parlant de liberté, de meurtres, de pillages,</quote>
+            <quote rend="quotation" style="txt_Citation">Sur des rythmes criards aux rimes de métal. </quote>
+            <quote rend="quotation" style="txt_Citation">Tant mieux si ces chansons, âpres, aigres, pareilles </quote>
+            <quote rend="quotation" style="txt_Citation">A des hennissements parmi des bruits d'essieu, </quote>
+            <quote rend="quotation" style="txt_Citation">Font grincer la mâchoire et saigner les oreilles </quote>
+            <quote rend="quotation" style="txt_Citation">Aux fils des Aryas, ces inventeurs de Dieu…</quote>
+            <p style="txt_Normal">Depuis longtemps déjà — depuis au moins son élection à l'Académie française<lb/>— Jean Richepin avait fait taire ses colères, et relégué l'appareil romantique de ses débuts, le spermatozoïde aveugle, les amants s'unissant selon le calendrier républicain, les chemineaux rébarbatifs et l'enfance incendiaire. Au reste, ce blasphémateur n'avait point attaqué les dogmes, n'avait jamais engagé de polémique spécialement anticléricale. Avant jeté son cri vers le ciel muet, sauvagement, comme un homme brutal et sincère, il se reposait, non vaincu mais apaisé, goûtant la beauté pure.</p>
+            <p style="txt_Normal">La jeunesse a moderne », qui le connaissait peu, découvrira plus tard ce maître du verbe, ce poète éperdu, qui maniait l'ample alexandrin comme un charmeur de serpents. Pour nous, qui pleurons l'un des plus parfaits ouvriers de notre langue, nous songeons à sa nostalgie migratrice, à son amour des espaces et des sommets, à ce « là-bas » qu'il évoqua dans la chanson de la Vougne :</p>
+            <quote rend="quotation" style="txt_Citation">Que cherches-tu ? Tu n'en sais rien.</quote>
+            <quote rend="quotation" style="txt_Citation">Ce que je cherche, je ne sais pas.</quote>
+            <quote rend="quotation" style="txt_Citation">Tu roules et je roule. Qu'importe</quote>
+            <quote rend="quotation" style="txt_Citation">Où nous allons, si c'est là-bas.</quote>
+            <p style="txt_Normal">Là-bas, le grand refuge où il nous précède et où nous atterrirons tous.<lb/>Marius Boisson</p>
+          </div>
+          <div type="section3" xml:id="div32">
+            <head style="T_3" subtype="level3"><lb/>Anonyme, « Les derniers moments »</head>
+            <p style="txt_Normal">La villa Guibert. Une impasse bordée de coquettes demeures, que fleurissent des jardinets ; c'est dans l'une d'elles qu'habitait Jean Richepin. De la lumière à la porte vitrée. M. Jacques Richepin est là.</p>
+            <p style="txt_Normal">Il a la bonté de nous conduire lui-même auprès du lit de son père.</p>
+            <p style="txt_Normal">— Il est mort ce matin, entouré de nous tous, sans trop souffrir en gardant sa pleine lucidité ; il avait pris froid, voilà quelques jours, dans un studio où il était allé à Boulogne où l'on tourne <hi style="typo_Italique" rend="italic">Le Chemineau</hi>. Il revint, s'alita, il eut une si forte fièvre que le cœur ne put résister... il est mort comme il le désirait, vite, entouré de ses enfants, de Mme Cora-Laparcerie-Richepin, et sans qu'aucune infirmité ait eu le temps de l'affliger.</p>
+            <p style="txt_Normal">Nous voici dans la chambre de Jean Richepin. Le poète repose dans la blancheur d'un petit lit. On l'a revêtu d'une chemise de soirée au plastron amidonné et qui brille. La petite cravate noire apparaît sous le faux col. Jean Richepin a les mains croisées, son visage calme et pâle où la petite barbe et la moustache légendaires semblent encore folâtres, demeure tel que nous l'avons toujours connu, et tristement nous l'évoquons aux heures où la vie, une vie débordante et joyeuse l’animait, nous revoyons cette tête fière et fine se dresser et de ces lèvres, maintenant muettes à jamais, la parole jaillir, colorée, chaude, pittoresque, toute pétillante d'esprit, avec un son romantique. Dans cette chambre rien qui attriste.<lb/>Les lumières électriques sont allumées. Il y a des fleurs dans les vases, des roses rouges. Cela reste coquet et élégant., Jean Richepin, jusque dans la mort, semble vouloir que tout garde autour de lui la belle humeur qu'il avait, la gaîté énergique. Toutes ces choses pleurent, mais elles cachent leurs larmes, à l'exemple du maître qui les dissimulait sous un inoubliable sourire.</p>
+            <p style="txt_Normal">Jean Richepin n'est plus...</p>
+            <p style="txt_Normal"><lb/>En repartant, dans l'escalier, nous croisons Mme Rosemonde Gérard et M Maurice Rostand, dont Jean Richepin était le parrain.</p>
+            <p style="txt_Normal"><lb/>Un registre est dans l'entrée. Il est déjà couvert de signatures. Le président de la République s'est fait inscrire, et M. Jules Michel, secrétaire général de l'Elysée, a présenté ses condoléances. Les noms les plus illustres entourent celui du chef de l'État. <hi style="typo_Italique" rend="italic">L’Intransigeant</hi> demande que des « honneurs officiels » soient rendus à la dépouille mortelle de cet ardent poète, membre de l'Académie française, commandeur de la Légion d'honneur.</p>
+            <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Comœdia</hi>, qui s'honore d'avoir publié de nombreux articles du maître disparu, s'unit à ce vœu avec toute la piété du souvenir.</p>
+            <p style="txt_Normal"><lb/>Les obsèques.</p>
+            <p style="txt_Normal">Les obsèques de Jean Richepin auront lieu jeudi, à 10 heures. La cérémonie aura lieu à l'église Saint-Honoré d'Eylau. </p>
+          </div>
+          <div type="section3" xml:id="div33">
+            <head style="T_3" subtype="level3">« Une lettre de Jean Richepin »</head>
+            <p style="txt_Normal"><lb/>Il, y a quelques jours à peine, à notre confrère G. Millandy qui sollicitait son concours pour le Théâtre de la Chanson, dans la Salle Comœdia, Jean Richepin, déjà malade, répondait par cet affectueux billet où l'auteur de La Glu ne cache pas son amour pour la petite muse :</p>
+            <p style="txt_Normal">
+              <lb/>
+              <hi style="typo_Italique" rend="italic">Tous mes regrets, cher confrère, de ne pouvoir être des vôtres demain soir ; mais, si profond et vif que soit mon amour pour la chanson, notre gentille et splendide maman, même à son appel, je ne sors plus après le coucher du soleil ! Agréez, je vous prie, mes excuses et l'expression, cher confrère, à nos amis et à vous, de mes bien cordiaux sentiments. </hi>
+            </p>
+            <p style="txt_Normal">Jean RICHEPIN.</p>
+            <p style="txt_Normal"/>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-19</term>
+        <term type="title">Jean Richepin franc-tireur</term>
+        <term type="author">C. Vuillame</term>
+        <term type="publisher">Journal des Débats</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">C. Vuillame, « Jean Richepin franc-tireur », <hi style="typo_Italique" rend="italic">Journal des Débats</hi>, 19 décembre 1926, p. 1.</head>
+          <p style="txt_Normal">En décembre 1870 et janvier 1871, le père de Richepin, en sa qualité de médecin-major, avait été attaché à l’hôpital de Besançon. Son fils Jean avait pris du service dans un corps de francs-tireurs et faisait partie de la garnison de la ville, qui s’attendait d’un jour à l’autre à être assiégée par les Prussiens, dont les Garibaldiens ne parvenaient plus à arrêter la progression du côté de l’Est. </p>
+          <p style="txt_Normal">Malgré la température rigoureuse de cet hiver-là, gardes nationaux bisontins et francs-tireurs allaient chaque jour manœuvrer sur la promenade de Chamars. A la pose de l’exercice, un grand gaillard, à l’allure hardie, au visage énergique, sautait sur un banc ; d’une parole vigoureuse, en un style enflammé, il adressait à ses compagnons d’armes des discours véhéments pour les engager à combattre à outrance, à mourir pour la France et pour la République. Ce jeune orateur était Jean Richepin, dont l’éloquence patriotique produisait une telle impression sur ses auditeurs que quarante ans plus tard, les vieux Bisontins qui se souvenaient de l’avoir entendu, en parlaient encore avec admiration. </p>
+          <p style="txt_Normal">Charles Beauquer, qui depuis fut longtemps député du Doubs, le peintre Antonin Fanart et quelques autres venaient de fonder, sous l’œil bienveillant du préfet du département Edouard Ordinaire, député de l’opposition à la fin de l’Empire, un journal dont le titre indiquait la nuance ; il s’appelait l’<hi style="typo_Italique" rend="italic">Est Républicain</hi>. Chaque soir, le jeune Richepin s’en allait à l’imprimerie Valuet où se faisait le journal, soit pour apprendre les nouvelles de la journée, soit pour corriger la copie qu’il avait remise la veille ou le matin même. Il entrait à l’atelier et bavardait avec les typos qui le trouvaient « bien gentil et pas fier », puis il leur demandait si son article était composé. Cet article était tantôt de la prose suivie quelquefois de ses initiales J.R., tantôt des vers presque toujours satiriques, signés : Quand j’ris j’pince. </p>
+          <p style="txt_Normal">Gardes nationaux, typos et fondateurs de l’<hi style="typo_Italique" rend="italic">Est Républicain</hi>, dont j’ai connu plusieurs, m’ont souvent raconté ces histoires. Mais malgré toutes mes recherches dans les bibliothèques, dans les archives et jusque chez de simples particuliers, je n’ai jamais pu découvrir qu’un seul numéro de ce journal, numéro dans lequel, par malheur, il n’y a pas une ligne de Richepin. </p>
+          <p style="txt_Normal">Il serait intéressant de retrouver la collection de cette feuille qui renferme, sans doute, les premiers écrits de l’illustre académicien qui vient de mourir. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

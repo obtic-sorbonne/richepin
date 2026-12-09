@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-18</term>
+        <term type="title">Hommage à Jean Richepin</term>
+        <term type="author">Maurice Rostand</term>
+        <term type="publisher">Chantecler artistique et littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Maurice Rostand, « Hommage à Jean Richepin », <hi style="typo_Italique" rend="italic">Chantecler artistique et littéraire</hi>, 18 décembre 1926, p. 1. </head>
+          <p style="txt_Normal">Dors, vieux Poète, au bord du simple cimetière,</p>
+          <p style="txt_Normal">Parmi tous ces marins auxquels tu ressemblais.</p>
+          <p style="txt_Normal">Le blasphème est le frère obscur de la prière ;</p>
+          <p style="txt_Normal">Et, s’il existe un Dieu, malgré toi tu priais.</p>
+          <p style="txt_Normal">Les pêcheurs, un instant délaissant leurs filets,</p>
+          <p style="txt_Normal">Viendront te retrouver dans la nuit flibustière ;</p>
+          <p style="txt_Normal">Dors devant l’Océan, toi devant qui mon père</p>
+          <p style="txt_Normal">Venait lire à vingt ans les premiers vers qu’on fait.</p>
+          <p style="txt_Normal">Quand je suis né, c’est toi qui, dans une ballade,</p>
+          <p style="txt_Normal">M’ordonnait d’être un jour un des divins malades</p>
+          <p style="txt_Normal">Que rien ne peut guérir d’un cœur mélodieux :</p>
+          <p style="txt_Normal">« Sois poète !... » as-tu dit quand je venais au monde…</p>
+          <p style="txt_Normal">Quand tu meurs, il faut bien que ma chanson réponde</p>
+          <p style="txt_Normal">A ton premier souhait par un dernier adieu.</p>
+          <p style="txt_Normal">Maurice ROSTAND.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

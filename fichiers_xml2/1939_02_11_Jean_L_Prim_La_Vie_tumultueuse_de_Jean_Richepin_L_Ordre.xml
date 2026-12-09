@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1939</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1939-02-11</term>
+        <term type="title">La Vie tumultueuse de Jean Richepin</term>
+        <term type="author">Jean-L. Prim</term>
+        <term type="publisher">L’Ordre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean-L. Prim, « La Vie tumultueuse de Jean Richepin », L’Ordre, 11 février 1939, p. 2.</head>
+          <p style="txt_Normal">C’est le 9 février 1849 que naissait, à Médéah, Jean Richepin. Fils d’un médecin militaire, il pourra dire plus tard que – comme Verlaine, comme Rimbaud, comme Ponchon, comme les Margueritte – il a été semé dans un endroit, récolté dans un autre.</p>
+          <p style="txt_Normal">Il est baptisé – déjà original ! – par un ancien zouave devenu prêtre. Il suit son père de garnison en garnison : Lyon, Lille, Toulouse, Marseille, Besançon (et, pendant la guerre de Crimée, Belleville). Enfin fixé à Paris, il termine ses études au lycée Charlemagne, puis, en dépit de son père qui veut lui faire faire ses études médicales, il entre à L’Ecole Normale Supérieure, premier de la section des lettres. En 1868, sa légende commence. Une nuit, on aurait trouvé la chapelle de l’Ecole tous flambeaux illuminés, et près de l’autel Richepin avec trois femmes. Trois ! Toujours est-il qu’au bout d’un an à peine, il démissionne ; pendant quelques jours – il faut bien vivre – et c’est si piquant de faire une niche à ses maîtres d’hier ! – il installe au coin de la rue d’Ulm une boutique de frites avec cette enseigne :</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">Frites</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">Jean Richepin</p>
+          <p style="txt_Normal" rend="ad_local_centre-normal">ancien élève de l’Ecole Normale</p>
+          <p style="txt_Normal">On pense le succès qu’il peut avoir. Mais les frites ne rapportent, malgré tout, pas assez. Richepin donne des leçons jusqu’au jour où il partira à travers la France avec une troupe de bohémiens ; il a fait la connaissance de ses nouveaux amis à la foire aux pains d’épice ; devant une baraque de lutteurs forains, dans laquelle le jeune athlète – il faut voir, pour se représenter ce que pouvait être Richepin à vingt ans, la magnifique eau-forte d’Henri Lefort – s’amusait à aller relever les caleçons, se tenait une somnambule extra-lucide qui avait une sœur, une sœur pas vilaine ; Richepin avait 20 ans, la fillette 18 ; l’amour… Les deux jeunes sœurs introduisirent Richepin dans leur nomade famille et de partir sur les routes : l’ex-normalien tenait dans les chœurs de la bande la partie de baryton. Quelques semaines après, à Fontainebleau, des rapins proposèrent aux bohémiens de les portraiturer. Richepin n’avait pas peur de grand’chose à cette époque ; pourtant il recula. Les rapins cependant insistaient pour l’avoir. « C’était lui, disaient-ils, qui, de toute la famille, avait le type bohémien le plus incontestable. » Le soir même, il y eut dans la roulotte une explication orageuse ; depuis quelques jours d’autre part, la sœur de la somnambule paraissait de moins en moins jolie – et de plus en plus sale – à notre jeune homme. La nuit tombée, il s’éclipsa doucement et regagna Paris.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Il entre comme répétiteur dans une boîte à bachot de la Place du Panthéon, l’institution Rocher-Momenheim. On lui donne à surveiller les cornichons (les candidats à Saint-Cyr) : ses élèves sont presque aussi âgés que lui et turbulents. Bah ! Classe d’ouverture. A peine est-il assis à son pupitre que ce sont, dans l’étude, rires mal étouffés et grognements moqueurs. D’abattre aussitôt le poing sur son bureau, si violemment que tous les élèves dressent la tête et :</p>
+          <quote rend="quotation" style="txt_Citation">– Messieurs, je vous prie de croire que ce n’est pas pour mon plaisir que je suis ici. Si vous ne vous amusez pas, je m’amuse moins encore ! Je suis ici pour gagner ma vie. Auriez-vous la prétention de m’en empêcher ? Alors je vous prie de venir me le dire en face, sur la place du Panthéon, où je vous attendrai tout à l’heure. Mais il est bien entendu que, comme nous sommes des gens à peu près du même âge, c’est à coup de poings qu’on s’expliquera. </quote>
+          <p style="txt_Normal">La classe est matée. Elle va bientôt être conquise. A la fin des études, le jeune « pion » apprend à ses élèves à marcher sur les mains, à faire le saut périlleux, ou s’amuse à les soulever avec les dents après les avoir ceinturés d’une serviette.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">La guerre. Elle surprend Richepin à Besançon, où il est parti diriger un petit journal, <hi style="typo_Italique" rend="italic">L’Est</hi>. Il s’engage dans les francs-tireurs de Bourbaki (lisez <hi style="typo_Italique" rend="italic">Césarine</hi>), se bat vaillamment et ne rentre à Paris que pour assister à la Commune. Pendant la tragique semaine des incendies, sur le toit de sa maison, il regarde brûler Paris, les Finances, la Cour des Comptes, les Tuileries. « L’intensité des flammes était telle, racontera-t-il, que je pouvais lire facilement un journal à leur lueur ». Et il ajoutera :</p>
+          <quote rend="quotation" style="txt_Citation">La légende veut que cette nuit-là, j’aie déclamé, de notre toit, l’ode où Hugo montre Néron regardant brûler Rome incendiée par son ordre ; mais, outre que je n’y aurais pas eu le cœur, en un moment aussi tragique, j’étais bien trop préoccupé et angoissé par tout ce qui se passait et allait se passer encore, pour y songer ! La vérité est beaucoup plus simple : je rappelais seulement à mon camarade Crozals l’analogie qu’il y avait entre l’incendie de Rome vu par Hugo, et celui de Paris, devant nos yeux.</quote>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">La Commune vaincue, il recourt l’aventure, suit quelque temps un cirque ambulant, décharge les navires sur les quais de Gênes et de Naples, est matelot à Brest, calfat à Marseille, revient une fois encore à Paris où il se mêle aux milieux littéraires ; il fréquente assidûment Coppée, Maurice Bouchor, Paul Bourget, Ponchon, André Gill ; il écrit dans les journaux radicaux et socialisants : <hi style="typo_Italique" rend="italic">Le Mot d’Ordre</hi>, <hi style="typo_Italique" rend="italic">la Vérité</hi>, <hi style="typo_Italique" rend="italic">le Corsaire</hi>, <hi style="typo_Italique" rend="italic">la Tribune</hi>, <hi style="typo_Italique" rend="italic">la Renaissance</hi>. Son premier article dans <hi style="typo_Italique" rend="italic">la Renaissance</hi> célèbre Arpin, le lutteur, qui vient de mourir, « image de l’Art » que Richepin voudrait massif et puissant. Et voici (1872) son premier livre, <hi style="typo_Italique" rend="italic">Les Etapes d’un réfractaire</hi>, une plaquette de cent pages à peine, précédemment parues dans <hi style="typo_Italique" rend="italic">la Vérité : </hi>le réfractaire, c’est Vallès. Le livre se termine sur ces lignes :</p>
+          <quote rend="quotation" style="txt_Citation">O riches et heureux de ce monde, vous tous qui vivez joyeusement votre vie et qui ne sortez de votre paresse que pour engraisser de cadavres le fumier où pousse l’arbre de vos prospérités, ô vous les repus, vous les gavés, vous les satisfaits, en vérité, je tremble pour vous.</quote>
+          <p style="txt_Normal" rend="ad_local_normal_gras">Jean-L. Prim.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

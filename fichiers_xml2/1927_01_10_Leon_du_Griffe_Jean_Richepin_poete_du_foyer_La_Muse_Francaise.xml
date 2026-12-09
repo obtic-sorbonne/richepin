@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1927</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1927-01-10</term>
+        <term type="title">Jean Richepin, poète du foyer</term>
+        <term type="author">Léon du Griffe</term>
+        <term type="publisher">La Muse Française</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Léon du Griffe, « Jean Richepin, poète du foyer », <hi style="typo_Italique" rend="italic">La Muse Française</hi>, 10 Janvier 1927, p. 42-46.</head>
+          <p style="txt_Normal">MONSIEUR,</p>
+          <p style="txt_Normal">Quel froid il fait ! Je vous écris par une soirée de décembre, dans les jours les plus courts de l'année. Le clair de lune sur le paysage est comme un vernis glacé. C'est le temps où chacun se calfeutre chez soi. Il fait bon tisonner et songer en tisonnant. Comme dans cette retraite, la pensée vagabonde ! Elle erre, au hasard des souvenirs, dans une rêverie disparate.</p>
+          <p style="txt_Normal">Des vers traversent la mémoire. Il me revient ceux-ci de je ne sais plus quel poète :</p>
+          <quote rend="quotation" style="txt_Citation">Hiver, vêtu de blanc, ennemi des feuillages,</quote>
+          <quote rend="quotation" style="txt_Citation">Qui fais, avant le soir, peser sur les villages</quote>
+          <quote rend="quotation" style="txt_Citation">Le calme des déserts et le calme des nuits.</quote>
+          <quote rend="quotation" style="txt_Citation">la suite est brouillée, mais deux vers s'y détachent encore :</quote>
+          <quote rend="quotation" style="txt_Citation">Derrière mes volets assaillis par tes vents,</quote>
+          <quote rend="quotation" style="txt_Citation">Je t'écoute, et te brave, et t'échappe souvent.</quote>
+          <p style="txt_Normal">Le poète s'échappait vers de beaux jours d'amour qu'il avait vécus autrefois, dans une maisonnette blanche, sous un grand soleil, au bord d'une mer tiède, et il avait en lui toutes les ardeurs de la passion et de l'été. Dans sa solitude et sa détresse présentes, il rêvait aussi d'amours nouvelles, plus belles encore et des jours d'un nouvel été, encore plus beaux.</p>
+          <p style="txt_Normal">Dans la petite chambre mansardée où, disait-il, il écrivait ses vers, il s'écriait à la fin de ce poème :</p>
+          <quote rend="quotation" style="txt_Citation">Dans ma chambre infinie où frémit tout l'espace,</quote>
+          <quote rend="quotation" style="txt_Citation">Mon destin souriant retient l'Amour qui passe,</quote>
+          <p style="txt_Normal">(Cet Amour qui passe dans une chambre ! La pensée est meilleure que l'expression.)</p>
+          <p style="txt_Normal">Ainsi les poètes vivent dans un monde qu'ils créent et se libèrent de l'espace et du temps.</p>
+          <p style="txt_Normal">Mais d'autres pensées, et plus tristes, nous viennent aussi. En présence de cette nature, dont nous savons qu'elle est seulement en sommeil, mais qui semble morte, comment ne point voir apparaître l'image de la mort ? Elle surgit en moi, sous l'apparence d'un funèbre cortège. Que de visages disparus, autrefois familiers, reparaissent soudain ! Ce vivant que l'on aimait, que l'on pleura, pourquoi est-il mort ? Cet autre, que l'on connut toujours malheureux, pourquoi était-il né ? Et tous ces gens qui, chaque matin se lèvent et chaque soir se couchent, sans avoir rien fait, entre ce lever et ce coucher, que se nourrir et peiner, pourquoi vivent-ils ? Quand ils ne seront plus, que restera-t-il d'eux ? Quelques regrets au lendemain de leur disparition, puis, après un temps qui ne sera peut-être pas bien long ; plus rien, pas même, comme le dit le poète, « pas même un souvenir ».</p>
+          <p style="txt_Normal">Questions banales, et bien anciennes, mais dont l'esprit ne peut se délivrer.</p>
+          <p style="txt_Normal">D'autres humains laissent, du moins, une trace et un nom.</p>
+          <p style="txt_Normal">Voici dans ce cortège, le groupe de ces prédestinés qu'une persistante vie semble animer encore. Ce sont ceux dont les exemples ou les œuvres continuent d'instruire et de déterminer les hommes. Leur souffle vivifie les générations. Ainsi les pensées que nous donne la mort ne sont pas toutes funèbres. Pour ceux-ci, poètes, savants, héros, il y a, comme pour tous, les draperies de deuil et les lamentations, mais ce sont là de vains hommages : la porte par laquelle ils entrent dans l'éternité est une porte de lumière. Une vie immortelle commence pour eux.</p>
+          <p style="txt_Normal">Voici qu'un dernier venu rejoint le glorieux cortège. Je reconnais cette haute stature, cette courte barbe qui boucle, ce regard vif et souriant. Par une mort soudaine, Jean Richepin est désormais parmi les ombres. J'ai lu tous ses vers autrefois. Il y a de cela bien des années. Richepin n'était pas de ces poètes que je relis de temps en temps. Je n'avais beaucoup goûté ni les <hi style="typo_Italique" rend="italic">Caresses</hi>, ni les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, ni les <hi style="typo_Italique" rend="italic">Paradis</hi>, ni même son recueil sur la <hi style="typo_Italique" rend="italic">Mer</hi> et moins encore la <hi style="typo_Italique" rend="italic">Bombarde</hi>. J'y trouvais trop d'artifice et de facticité pour mon goût. Ce que je préférais dans son œuvre poétique, ce que je mettais au-dessus et à part de tout le reste, ce sont certaines poésies d'un tour populaire et surtout sa fameuse <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>. Elle est son livre le plus original, le plus caractéristique, le mieux réussi. Pour moi, Richepin, c'était donc — à tort ou à raison — le poète des gueux.</p>
+          <p style="txt_Normal">On a raconté, sur le temps de sa jeunesse, bien des anecdotes. On a dit qu'il fut pêcheur, débardeur, romanichel.</p>
+          <p style="txt_Normal">Il se peut. Je n'ai jamais eu l'occasion, ni le désir, de m'enquérir de l'exactitude de ces détails. Qu'il ait vécu d'une existence de nomade, c'est-à-dire qu'il ait été un gueux lui- même, ou plutôt qu'il ait fait le gueux, qu'il ait joué au gueux, cela m'aidait à interpréter l'œuvre que je considérais comme son œuvre principale, à en concilier le ton et le sens.</p>
+          <p style="txt_Normal">Cette <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> donne à son auteur une physionomie particulière, des traits auxquels, dans l'immense cortège des poètes, la postérité se plaira, je pense, à le reconnaître et à le distinguer.</p>
+          <p style="txt_Normal">Je n'ai pas à ma portée les œuvres de Jean Richepin. Elles sont dans une grande bibliothèque qui meuble un grenier où, par ce grand froid, je n'ose me risquer. De ses fenêtres assez mal jointes, les quatre vents y soufflent la grippe et la bronchite. Mais j'ai gardé de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> un souvenir agréable. J'ai aimé la violence, la truculence, la verve savoureuse de ces poèmes, parfois argotiques. Pour ce livre, le poète a été traduit en justice et condamné. On a estimé dangereux quelques piquants de l'écorce. Ils ne l'étaient guère cependant. Si l'on était allé au cœur, peut-être l'Académie française, qui plus tard devait élire Jean Richepin parmi ses membres, lui eût-elle offert un de ses prix Monthyon.</p>
+          <p style="txt_Normal">Ces gueux, en effet, Richepin ne les a pas donnés en exemple. Il les a montrés tels qu'il les a vus. Dans leur adolescence, dans leur jeunesse, ils sont menaçants ; ils peuvent devenir criminels. Celui-ci a un briquet avec lequel il pourrait incendier la grange si on lui en refusait l'asile ; celui-là volera peut-être quelque enfant pour le vendre au faiseur de tours ; celui-là abusera peut-être dans un buisson de quelque bergerette, mais qu’ils vieillissent et leur âme sera livrée aux regrets, et même aux remords. Tant que bouillonne le sang de la jeunesse on peut cheminer, aller pour aller et « sans savoir où » ; si l'on s'arrête un temps, ici pour la moisson, ou là pour la vendange, la tâche finie et la paye touchée, on reprend gaiement sa route, le bâton à la main, une chanson au bec ; mais plus tard, après de tels arrêts, on ne s'éloigne plus d'un pied aussi léger ni la tête aussi fière, d'un de ces villages où vivent les hommes qui ont un toit et une famille ; quand il en faut partir, au lieu de se hâter vers des horizons nouveaux comme vers de nouvelles conquêtes, on ralentit son pas, on fait halte au détour du chemin, l'on s'attarde à contempler ces cheminées qui fument et, si la nuit tombe, ces fenêtres qui s'éclairent. On revoit la table servie, la soupière bouillante, une couronne de visages heureux où rient l'amitié, l'amour, la reconnaissance, les sentiments qui lient les uns aux autres les êtres, — visages de ceux qui ne sont pas des gueux, ce qui ne les empêche pas de chanter aussi, à l'occasion, mais qui chantent d'autres chansons et qui ont la joie de pouvoir chanter en chœur.</p>
+          <p style="txt_Normal">Alors on s'interroge, on s'examine, on se juge, et, d'après le poète, on se condamne. Ecoutez comme il fait parler l'un de ces gueux au terme d'une confession :</p>
+          <quote rend="quotation" style="txt_Citation">Voilà ma vie, ô camarade !</quote>
+          <quote rend="quotation" style="txt_Citation">Elle ne vaut pas un radis.</quote>
+          <quote rend="quotation" style="txt_Citation">Ça commence par une aubade.</quote>
+          <quote rend="quotation" style="txt_Citation">Ça finit par De Prefondis.</quote>
+          <quote rend="quotation" style="txt_Citation">J'ai mal fait.</quote>
+          <p style="txt_Normal">« J'ai mal fait. » Se peut-il désavœu plus net ?</p>
+          <p style="txt_Normal">Et cet autre qui, apercevant un petit enfant endormi, l'embrasse, et que le poète surprend. Entendez ce qu'il en dit :</p>
+          <quote rend="quotation" style="txt_Citation">Lui qui n'a jamais eu famille, ni foyer,</quote>
+          <quote rend="quotation" style="txt_Citation">Ni de femme à chérir, ni d'enfants à choyer,</quote>
+          <quote rend="quotation" style="txt_Citation">Lui qui depuis longtemps ne connut d'autre envie</quote>
+          <quote rend="quotation" style="txt_Citation">Que d'errer sans rien faire au hasard de la vie,</quote>
+          <quote rend="quotation" style="txt_Citation">Il se prend à songer tout bas avec douleur</quote>
+          <quote rend="quotation" style="txt_Citation">Que le travail est bon alors qu'il a pour fleur</quote>
+          <quote rend="quotation" style="txt_Citation">Un enfant dont on veut rendre le sort prospère ;</quote>
+          <quote rend="quotation" style="txt_Citation">C'est triste pour un vieux de n'être pas grand-père.</quote>
+          <p style="txt_Normal">Ainsi les gueux de Jean Richepin sont des pauvres diables qui ont manqué leur vie et qui en souffrent. Le poète ne les admire donc pas ; il ne fait pas d'eux les héros de quelque singulière épopée, mais en montrant leur malheur, il célèbre, au contraire, les joies et les vertus domestiques. Lorsqu'il a fait monter son gueux, son « chemineau » sur le théâtre, il lui a donné pour châtiment de cheminer encore et toujours, — par une exigence de l'amour-propre, de l'orgueil peut-être, et, si l'on veut, de la dignité — lorsque, malgré son désir, il quitte le bourg où il aurait tant de raisons de vivre, et s'en va le long du ruban sans fin des routes, le cœur brisé et des sanglots dans la voix. Il n'est plus désormais qu'une sorte d'Isaac Laquedem.</p>
+          <p style="txt_Normal">Il a l'air bien conventionnel, ce chemineau, quand il se présente à nous ; sa gaieté, son goût des beaux paysages, son exaltation lyrique ne nous semblent guère vrais ; ce n'est point là un révolté, ni un sauvage, c'est un poète qui a pris le personnage d'un gueux, mais, à la fin, devant l'amour et la paternité, le voici un homme comme nous, un homme dont le cœur bat au rythme du nôtre et qui ne se consolera sans doute pas de renoncer aux biens communs qu'il a follement niés et dédaignés.</p>
+          <p style="txt_Normal">Ainsi, Jean Richepin, ancien élève de l'Ecole normale supérieure, décoré de la Légion d'Honneur (officier ? commandeur ? je ne sais), membre de l'Académie française s'est, dès le livre réputé scandaleux de sa bruyante jeunesse, révélé, en même temps que le poète des gueux, un poète de la famille et du foyer. Du moins est-ce l'impression que m'en a laissé ma bien ancienne lecture.</p>
+          <p style="txt_Normal">L'année qui commence va ranimer le souvenir des poètes qui paraissaient il y a un siècle. On va rappeler les noms et les œuvres de l'Ecole romantique. Jean Richepin continuait, non sans relief, parmi nous, leur lignée. Il eut dû voir leur commémoration. L'aveugle mort l'a pris un an trop tôt.</p>
+          <p style="txt_Normal">LÉON DU GRIFFE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

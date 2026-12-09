@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-23</term>
+        <term type="title">Doit-on le dire ?</term>
+        <term type="author">Candide</term>
+        <term type="publisher">Candide</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Candide, « Doit-on le dire ? », <hi style="typo_Italique" rend="italic">Candide</hi>, 23 décembre 1926, p. 1. </head>
+          <p style="txt_Normal">Après la mort de Jean Richepin, des personnes se sont plaintes que le poète eût des obsèques religieuses.</p>
+          <p style="txt_Normal">– C’était bien la peine, a-t-on dit, d’avoir écrit les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, pour être enterré à l’église !</p>
+          <p style="txt_Normal">Moi j’admire plutôt que l’Eglise ait accordé sa bénédiction et ses prières au blasphémateur. Elle a sans doute jugé que ce péché de normalien n’avait pas beaucoup d’importance et que tout cela était littérature.</p>
+          <p style="txt_Normal">D’ailleurs, Jean Richepin, condamné à la prison par les tribunaux de l’Ordre Moral, avait déjà reçu l’absolution académique. L’Eglise n’a pas voulu se montrer plus sévère que l’Académie où le poète, je crois bien, avait été patronné par M. Paul Bourget.</p>
+          <p style="txt_Normal">Allons ! Tout le monde sait qu’un jeune homme qui sortait de l’Ecole Normale, il y a quarante ans, se flattait d’étonner ses contemporains par l’audace de son impiété. La génération suivante les a étonnés par des conversions. Les modes changent et la jeunesse aime contredire. Elle était athée sous le maréchal de Mac-Mahon et catholique sous Combes le persécuteur.</p>
+          <p style="txt_Normal">Venu au monde un peu plus tard, Jean Richepin eût sans doute écrit des <hi style="typo_Italique" rend="italic">Hymnes</hi> ou des <hi style="typo_Italique" rend="italic">Laudes</hi> au lieu d’écrire <hi style="typo_Italique" rend="italic">Les Blasphèmes.</hi></p>
+          <p style="txt_Normal">C’est pourquoi l’Eglise a eu raison d’être indulgente. Il ne faut pas exciter l’esprit de contradiction. Il faut éviter les chocs en retour. Quand un rhétoricien voit qu’on lui impose une idée, il se jette sur l’autre et il la soutient avec éclat, pour peu qu’il soit doué pour la rhétorique, ce qui était le cas de Jean Richepin.</p>
+          <p style="txt_Normal">Son pardon final est une grande leçon. Il ne faut tracasser ni les jeunes gens ni les littérateurs. L’antimilitarisme est né du jour où l’on a envoyé les intellectuels à la caserne. L’impôt sur le revenu sera impopulaire parce qu’il frappe trop durement les écrivains. L’anticléricalisme renaîtra se des inquisiteurs s’attaquent aux livres.</p>
+          <p style="txt_Normal">Un sage gouvernement évite de donner des griefs et des sujets de plainte à ceux qui ont le moyen d’exprimer leur pensée à des milliers d’exemplaires.</p>
+          <p style="txt_Normal">CANDIDE.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

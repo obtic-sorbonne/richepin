@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-10-06</term>
+        <term type="title">Jean Richepin, choix de poésies</term>
+        <term type="author">Marc Varenne</term>
+        <term type="publisher">Le Gaulois</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Marc Varenne, « Jean Richepin, choix de poésies », <hi style="typo_Italique" rend="italic">Le Gaulois, </hi>6 octobre 1926, p. 6.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Elle est loin l'époque où, dans les milieux littéraires, on se demandait avec une certaine anxiété s’il fallait compter M. Jean Richepin au nombre des classiques ou au nombre des romantiques. Le poète de <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi> qui, je crois, s'est toujours moqué de ce souci un peu puéril des classifications, s'est contenté d'avoir du talent, et voilà, semble-t-il, la seule réponse à faire à ceux qui s'inquiétaient de l'étiquette à coller sur l'œuvre, de M. Jean Richepin. Lettré admirable (il suffit pour s'en convaincre de lire la série de ses conférences sur le théâtre grec, sur Shakespeare, ou sur Victor Hugo), M. Jean Richepin possède à fond la technique du vers : c'est un maître ouvrier, c'est aussi un virtuose, et nul n'a jamais refusé de lui reconnaître cette ampleur, ce souffle qui lui ont permis, à diverses reprises, d'atteindre sans effort les plus hauts sommets du lyrisme. </p>
+          <p style="txt_Normal">M. Jean Richepin – qui l'en blâmerait ? – tient à sa légende. Vous souvenez-vous lorsqu'il déclarait être d'origine touranienne ? </p>
+          <quote rend="quotation" style="txt_Citation">J'ai les os fins, la peau jaune, les yeux de cuivre... </quote>
+          <p style="txt_Normal">Il n'abandonne pas cette idée, et dans la dernière page de son choix de poèmes, il nous confie que, grâce à un parchemin datant du seizième siècle, il sait qu'il est « d'erratique extrace ». Nous le savions déjà ; mais ce qu'il importe de ne point ignorer, c'est que celui qui a célébré en termes si puissants les mystères de la, mer, qui a trouvé des accents émouvants pour nous dire la, misère des « pauvres gueux lamentables » et qui n'a pas hésité, dans Les Caresses, à chanter la beauté éternelle de l'amour, celui-là est un grand poète.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

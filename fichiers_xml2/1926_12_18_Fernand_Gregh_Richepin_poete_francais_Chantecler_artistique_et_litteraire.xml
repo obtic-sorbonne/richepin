@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-18</term>
+        <term type="title">Richepin poète français</term>
+        <term type="author">Fernand Gregh</term>
+        <term type="publisher">Chantecler artistique et littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Fernand Gregh, « Richepin poète français », <hi style="typo_Italique" rend="italic">Chantecler artistique et littéraire</hi>, 18 décembre 1926, p. 1.</head>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Nous sommes heureux de mettre sous les yeux de nos lecteurs ces lignes consacrées par notre éminent collaborateur, le poète Fernand Gregh, à Jean Richepin, en une notice qui fut lue à une séance de récitations poétiques de la Comédie française.</hi>
+          </p>
+          <p style="txt_Normal">En même temps qu’une figure aux aspects multiples et digne d’être devenue populaire, Jean Richepin est le représentant le plus illustre des poètes qui ont succédé au romantisme finissant, sans s’inféoder au Parnasse. Pus épris de réalisme que les romantiques, plus vibrant que les parnassiens, richepin aura porté le reflet du naturalisme, dont il fut le contemporain ; aussi sa poésie solide, puissante, sanguine, verveuse, proche de l’âme du peuple, et pourtant allumée à la cime de la flamme romantique, marquera-t-elle dans l’histoire une époque de la sensibilité française, celle qui coïncida avec la première réaction de la santé du pays contre les tristesses de 1870. Jean Richepin n’a pas été seulement le poète pittoresque et hardi de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, il a été le fougueux poète des <hi style="typo_Italique" rend="italic">Caresses</hi>, le poète éloquent des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, le poète rêveur de la <hi style="typo_Italique" rend="italic">Mer,</hi> le grand poète de la <hi style="typo_Italique" rend="italic">Chanson du sang</hi>, cette épopée magnifique consacrée à ses aïeux, et qui égale par la largeur de la conception et la richesse torrentielle du vocabulaire la <hi style="typo_Italique" rend="italic">Légende des siècles </hi>elle-même. Si l’on ne devait pas s’occuper seulement ici du poète lyrique, on rappellerait qu’au théâtre <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi> vint avant les <hi style="typo_Italique" rend="italic">Romanesques</hi> et <hi style="typo_Italique" rend="italic">Cyrano</hi>, et que Richepin est le chaînon d’or qui rejoint Banville à Rostand. Critique en outre, et romancier de haute valeur, et conférencier incomparable, ayant les lettres dans le sang, Jean Richepin demeurera l’un des types littéraires les plus originaux de notre temps, qu’il aura doublement décoré de sa légende et de son œuvre. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

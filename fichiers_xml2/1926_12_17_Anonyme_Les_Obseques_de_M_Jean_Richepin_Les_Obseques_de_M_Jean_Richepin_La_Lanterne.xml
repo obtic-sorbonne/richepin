@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-17</term>
+        <term type="title">Les Obsèques de M. Jean Richepin</term>
+        <term type="author">Anonyme « Les Obsèques de M. Jean Richepin »</term>
+        <term type="publisher">La Lanterne</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme « Les Obsèques de M. Jean Richepin », <hi style="typo_Italique" rend="italic">La Lanterne</hi>, 17 décembre 1926, p. 1-2.</head>
+          <p style="txt_Normal"><lb/>Les obsèques de M. Jean Richepin, membre de l'Académie française, ont été célébrées hier matin, à 10 heures, en l'église Notre-Dame-de-Grâce de Passy. Un char funèbre spécial portait les couronnes adressées, par la Société des auteurs dramatiques, le Société des auteurs dramatiques, la Société des auteurs, compositeurs et éditeurs de musique, la Société des gens de lettres, la Comédie-Française, le théâtre de l'Odéon, l'Association générale des étudiants, l'Œuvre des poètes « à son président », l'Orphelinat des arts, l'Union des arts, l'Université des annales, etc.<lb/>La levée du corps a été faite par le chanoine Hennebique, curé de la paroisse, et l'absoute donnée par Mgr Baudrillart, collègue de M. Jean Richepin à l'Académie française, et son ami.<lb/>Le deuil était représenté par Mme Jean Richepin, veuve du défunt ; M. Jacques Richepin et Mme Cora Laparcerie-Richepin ; M. Tiarko Richepin et MM. Jean-Loup et Jean-Pierre, ses fils et belle-fille et ses petits-enfants ; le baron et la baronne Korff, M. et Mme de Stempowski, ses beaux-frères et belles-sœurs, auxquels s'était joint M. Raoul Ponchon, son vieil et intime ami.</p>
+          <p style="txt_Normal">Les cordons du poêle étaient tenus par M. Edouard Herriot, ministre de l’Instruction publique, représentant le gouvernement ; M. René Doumic, secrétaire perpétuel de l'Académie française ; M. André Rivoire, président, de la Société des auteurs dramatiques, et M. Charles-Henry Hirsch, représentant la Société des gens de lettres. L'Académie française avait adressé une délégation officielle de ses membres, composée de MM. Edouard Estaunié, président ; René Doumic, secrétaire perpétuel ; Georges Lecomte, Pierre de Nolhac et Louis Bertrand. Le président de la République était représenté par M. André Sauger.</p>
+          <p style="txt_Normal">Parmi l'assistance, où les notabilités du monde des lettres et des arts étaient très nombreuses, on remarquait : M. Albert Sarraut, ministre de l'intérieur ; M. Grignon, chef de cabinet de M. Poincaré, représentant le président du conseil ; M. Suard, chef adjoint du cabinet, représentant M. Briand, ministre des affaires étrangères ; le capitaine Baruteau, représentant le ministre de la guerre, un délégué du grand chancelier de la Légion d'honneur ; Mme Paul Deschanel ; le général Gouraud, gouverneur militaire de Paris ; M. Paul Léon, directeur des beaux-arts;<lb/>M. Emile Fabre, administrateur général de la Comédie-Française ; MM. Henri Lavedan, Marcel Prévost, Maurice Donnay, Henri de Régnier, Paul -Valéry, de l'Académie française ; MM. Jules Cambon et Jean Hennessy, ambassadeurs de France ; MM. de Chlapowski, ministre de Pologne ; Diamandy, ministre de Roumanie, etc. –</p>
+          <p style="txt_Normal">{2}</p>
+          <p style="txt_Normal">A l’issue de la cérémonie, plusieurs discours ont été prononcés.</p>
+          <p style="txt_Normal">M. Herriot, ministre de l’instruction publique, représentant le gouvernement, a prononcé un discours dont voici quelques passages :</p>
+          <p style="txt_Normal">« Vous nous quittez, mon cher ami Richepin, drapé dans une prestigieuse légende que vous-même avez contribué à créer. Il nous semble que nous menons aujourd’hui le deuil du dernier des romantiques. Par une affinité peut-être inconsciente, votre <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> se rattache aux <hi style="typo_Italique" rend="italic">Misérables</hi>, vos <hi style="typo_Italique" rend="italic">Caresses</hi>, ce sont vos <hi style="typo_Italique" rend="italic">Chansons des rues et des bois</hi>. Vous affirmiez avec audace votre foi dans la parole du maître, en ces jours où la stupidité, la prétention, l’orgueil cherchent à mordre sur ce géant. D’Hugo, vous avez hérité les rythmes et les cadences, le vocabulaire constamment renouvelé, certain goût pour la métaphore et l’antithèse, peut-être, mais aussi le culte irréprochable de la langue, ce purisme du verbe qui n’est pas, pour un écrivain, la forme la moins appréciable de la probité. De Gautier à Vallès – jusqu’à Vallès, ce maître incomparable qui a formé Jules Renard aussi – tout le romantisme a influé sur vous. </p>
+          <p style="txt_Normal">« Dans quelques mois nous célébrerons un grand anniversaire. Qui donc l’eût commenté mieux que vous ? Votre culture était immense ; elle s’appliquait à tous les temps comme à tous les pays. Mais, lorsque votre curiosité s’appliquait à ces écrivains qui, en vingt ans des <hi style="typo_Italique" rend="italic">Méditations</hi> aux <hi style="typo_Italique" rend="italic">Burgraves</hi>, ont renouvelé tous les sujets, vous léguant, au reste, la formule sur laquelle votre théâtre est fondé ; lorsque vous recherchiez l’influence du romantisme chez un prestidigitateur de vers comme Banville ou chez Baudelaire, que vous ne pouvez pas renier, quelle abondance, quelle puissance de résurrection jaillissaient en vous.</p>
+          <p style="txt_Normal">« Romans, recueils, théâtre, c’est tout ce qu’il y avait en vous de français et, par là même d’humain, qui demeurera dans les mémoires. </p>
+          <p style="txt_Normal">« Sur ce cercueil qui vous enferme, s’il était permis de poser un de vos livres, un de vos chers compagnons, j’y mettrais votre recueil immortel de <hi style="typo_Italique" rend="italic">la Mer</hi>. D’abord, parce qu’il dit votre vie et qu’elle préféra parfois le joug des plus durs métiers au servage de la force ou de la richesse imbécile, parce que vous l’avez écrit en compagnie de la courageuse bohème du large, le dos contre la barre sous le suroit. Puis parce qu’il répond à ceux qui n’ont voulu voir en vous qu’un négateur, qu’un tueur de symboles. Aussi parce que, là, votre prodigieuse imagination verbale, ce tumulte de mots qui jaillissait en vous, votre force que des sujets vulgaires ne parvenait pas à épuiser, votre amour de la vie, votre passion de l’air, de la lumière et du vent, tout ce qui faisait en vous le grand poète s’épure, s’ennoblit ; là tous vos dons vous servent, l’image s’espace et se fleurit ; les rythmes s’allient, se croisent ou se balancent, pareils à ceux de l’Océan ; les nuances les plus subtiles succèdent aux effets les plus hardis. Mon cher Richepin, c’est là que je vous trouve, que je vous admire tout entier. C’est là que j’irai vous chercher. »</p>
+          <p style="txt_Normal">M. Edouard Estaunié, au nom de l’Académie française, évoqua le grand poète amoureux du verbe, le grand lettré passionné pour les œuvres dont s’illustre notre passé.</p>
+          <p style="txt_Normal">M. Charles-Henry Hirsch, au nom de la Société des gens de lettres, apparenta l’œuvre de Richepin à celle de Villon, et M. André Rivoire, au nom de la Société des auteurs, fit l’éloge du poète lyrique du <hi style="typo_Italique" rend="italic">Chemineau</hi>, de l’auteur de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, de <hi style="typo_Italique" rend="italic">Miarka.</hi></p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-13</term>
+        <term type="title">Jean Richepin est mort</term>
+        <term type="author">Collectif</term>
+        <term type="publisher">L’Œuvre</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Collectif, « Jean Richepin est mort », <hi style="typo_Italique" rend="italic">L’Œuvre, </hi>13 décembre 1926, p. 1-2.</head>
+          <p style="txt_Normal">Jean Richepin est mort. Il a succombé hier matin, à 6 heures, des suites d'un refroidissement qui avait dégénéré en grippe. Pendant plusieurs jours, malgré ses soixante-dix-sept ans, il avait lutté, avec toute la force de vie qui était en lui, contre le mal, qui a fini par triompher. Il s'est éteint entouré de tous ceux qu'il aimait, de Mme Jean Richepin, sa femme, de Mme Cora Laparcerie, sa belle-fille, de ses fils Jacques, Tiarko, Jean-Pierre et Jean-Loup, jeune peintre au talent vigoureux, de son petit-fils François, de sa petite-fille Jacqueline et de son vieux et fidèle compagnon Raoul Ponchon.</p>
+          <p style="txt_Normal">M. Jules Michel, secrétaire général de l'Elysée, est venu, dans le courant de la matinée, présenter à la famille de Jean Richepin les condoléances du président de la République.</p>
+          <p style="txt_Normal">Les obsèques du grand poète, auront lieu vraisemblablement mercredi prochain.</p>
+          <div type="section3" xml:id="div35">
+            <head style="T_3" subtype="level3">André Billy, « Le poète et le romancier »</head>
+            <p style="txt_Normal">Il était de force à ne pas mourir. Hélas, la poésie française pleure un de ceux qui l'ont le plus passionnément aimée et servie.</p>
+            <p style="txt_Normal">Picard par son père, beauceron par sa mère, né à Médéah, le 14 février 1849, il fut, dirait-on, comme marqué dès le berceau pour une destinée insolite : ce fut un ancien zouave qui le baptisa. Son père était médecin militaire. Après un séjour à Belleville avec sa mère pendant la guerre de Crimée, l'enfant suivit, de garnison en garnison, les déplacements paternels. Plus tard, il prétendit descendre de race touranienne, d' « erratique extrace », et l’on en riait un peu. Je me demande pourquoi. Est-ce que le sang, l'humeur, la figure ne valent pas l'état-civil ? </p>
+            <p style="txt_Normal">Elève à Charlemagne, puis à Napoléon, il entra à l'Ecole normale supérieure en 1868, mais l'enseignement n'était point son affaire et il ne tarda pas à donner sa démission. Dès lors, il dut gagner sa vie à courir le cachet — et les salles de rédaction. Il figura, paraît-il, dans la troupe d'une baraque foraine. Une bohémienne lui aurait offert sa main, sans autre résultat, que de lui faire prendre la fuite. On le revit dans les journaux et les brasseries du Quartier Latin, avec Paul Arène, Albert Mérat, Emile Blémont, Rollinat. En 1870, on le signale en Franche-Comté, rédacteur en chef de l'Est. Il s'engage sous Bourbaki. La paix revenue — et la misère — Richepin mène avec Ponchon et Bouchor une existence toute villonesque. Ce sont alors les fécondes années de sa formation. Il sait par cœur tous nos poètes, depuis Rutebeuf jusqu'à Baudelaire. Il s'en imprègne et, dans sa tête crépue, toute bruissante de rimes, s'élabore et s'organise le plus prodigieux appareil verbal que nous ayons vu depuis Hugo, avec des richesses argotiques et populaires insoupçonnées de Hugo, dirais-je, si tout n'était pas dans Hugo...<lb/>Bref, Jean Richepin commençait à s'affirmer tel qu'il allait bientôt se faire connaître. En 1872, il publiait à la <hi style="typo_Italique" rend="italic">Vérité</hi> une forte étude sur Vallès, <hi style="typo_Italique" rend="italic">Les étapes d'un réfractaire</hi>. Ce titre sonnait comme un programme, et, en effet, il pourrait servir à résumer toute la carrière au bout de laquelle, en 1909, l'Académie Française attendait Jean Richepin. Réfractaire, il ne l'était pas seulement par ses mœurs, il l'était par sa vêture demeurée, légendaire et dont il nous faut bien parier sous peine de priver ce portrait du pittoresque nécessaire à une complète ressemblance : grand chapeau de feutre gris à pompons rouges, dolman de velours et bottes de hussard hongrois. Quand parut la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, en 1876, la silhouette du jeune poète était déjà notoire., Son talent n'avait plus qu'à faire le reste. Son talent et la bêtise des magistrats... Car la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> fut poursuivie pour outrage aux bonnes mœurs, et condamnée. On enferma l'auteur à Sainte-Pélagie. Heureux temps ! </p>
+            <p style="txt_Normal">Les Caresses parurent en 1876. Après la vie libre et farouche des Gueux, il y chantait l'amour. Sept ans après les Blasphèmes attirèrent sur lui les foudres de Ferdinand Brunetière, qui rendit d'ailleurs justice à son étonnant souffle lyrique. Deux ans après, La Mer, où il évoquait une fugue maritime vraisemblablement contemporaine de la fugue foraine :</p>
+            <quote rend="quotation" style="txt_Citation">Ta tristesse fut tendre à ma mélancolie.</quote>
+            <quote rend="quotation" style="txt_Citation">Ton amertume saine à mes vœux mal-portants.</quote>
+            <quote rend="quotation" style="txt_Citation">Et c'est toujours ta voix sereine que j'entends</quote>
+            <quote rend="quotation" style="txt_Citation">Quand revient ma raison gourmander ma folie.</quote>
+            <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Mes Paradis</hi> sont de 1894. On y lit ces beaux vers dignes d'être gravés sur la tombe de celui qui a rimé la Chanson de la Glu (1882) : </p>
+            <quote rend="quotation" style="txt_Citation">Que ton nom s'abolisse et meure ! Mais défends</quote>
+            <quote rend="quotation" style="txt_Citation">Par le rythme immortel ta pensée éphémère.</quote>
+            <quote rend="quotation" style="txt_Citation">Oh ! faire des chansons qu'apprendront les enfants.</quote>
+            <quote rend="quotation" style="txt_Citation">Vers sans auteur, transmis de grand'mère en grand'-mère !</quote>
+            <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Bombarde </hi>(1899), <hi style="typo_Italique" rend="italic">Poèmes durant la guerre </hi>(1914-1918), <hi style="typo_Italique" rend="italic">Les Glas</hi> (1922), et <hi style="typo_Italique" rend="italic">Interludes</hi> (1923) complètent cette œuvre poétique, la plus sonore, la plus colorée, la plus virile aussi — et l'on a trop oublié, depuis les mièvreries du symbolisme, que la vigueur et l'énergie peuvent être des qualités poétiques — de la période post-romantique. Par elle, Jean Richepin se situe très exactement dans la tradition hugolienne, nonobstant la virtuosité qu'il tenait de l'ambiance parnassienne.</p>
+            <p style="txt_Normal">Le conteur et le romancier qu'il a été aussi ont largement usé de toutes les ressources émotives et pittoresques que le poète mettait à leur disposition. Dans la <hi style="typo_Italique" rend="italic">Glu</hi>, dans <hi style="typo_Italique" rend="italic">Madame André</hi>, dans <hi style="typo_Italique" rend="italic">Miarka, la fille à l'ourse</hi>, dans <hi style="typo_Italique" rend="italic">Le Pavé</hi>, dans <hi style="typo_Italique" rend="italic">Truandailles</hi>, dans <hi style="typo_Italique" rend="italic">La Miseloque</hi>, exultent le même magnifique tempérament de visionnaire, la même imagination d'artiste. La langue en est drue et musculeuse, à la ressemblance de l'homme. L'émotion y est toujours forte, directe, essentiellement communicative. Jean Richepin aura sa place, parmi les conteurs français qui, en pleine période naturaliste, n'ont point consenti que prose fût synonyme de prosaïsme.</p>
+            <p style="txt_Normal">Maintenant, il me reste à dire un mot de l'homme. Il fut exquis. Il fut, en dépit de sa légende, la simplicité même. Je ne l'ai connu que quand l'âge avait déjà dénudé son front, mais quelle allure il gardait ! Quel port de tête ! Quelle fière mine ! Quel regard surtout, plein d'on ne savait quelle royale rêverie, et quel feu y brillait quand l'entretien tombait sur quelque point d'érudition ou de grammaire ! Jusqu'à la fin, la littérature demeura sa préoccupation de tous les instants, et je dirais sa seule préoccupation si je ne craignais que l'écrivain, l'humaniste, le linguiste ne fissent oublier le bel être de chair et de sang, de tourment, et de conquête, pour qui écrire fut inséparable de vivre, et vivre de courir des risques enivrants. Le poète, on ne cessera pas de le lire, mais cet homme-là que je viens d'essayer de dire et qui aima tant les enfants, la lumière, la musique, les formes, les parfums, les paysages, les animaux, cet homme-là qui aima tant la vie, il est mort, et c'est sans compensation.</p>
+            <p style="txt_Normal"><lb/>André Billy</p>
+          </div>
+          <div type="section3" xml:id="div36">
+            <head style="T_3" subtype="level3">Edmond Sée, « L'auteur dramatique »</head>
+            <p style="txt_Normal">Ce grand poète, ce romancier varié, puissant et pénétrant, fut aussi un autour dramatique admirable, et qui servit magnifiquement le théâtre en vers. On peut dire qu'à l'exception d'une ou deux pièces, Jean Richepin ne connut que des succès, et retentissants ! Aussitôt après sa première œuvre, <hi style="typo_Italique" rend="italic">La Glu</hi> (j'entends sa première œuvre importante, car il avait déjà fait représenter <hi style="typo_Italique" rend="italic">L'Etoile</hi>, un acte en vers), après <hi style="typo_Italique" rend="italic">La Glu</hi>, dis-je, drame en prose celui-là, si vigoureux, si poignant, si hardiment « réaliste » déjà, et créé en 1884 par Réjane à la Porte-Saint-Martin, Jean Richepin n’abandonna plus le théâtre, qu'il aimait passionnément. Il y revint à quelques années, parfois à quelques mois d'intervalle. Il donna <hi style="typo_Italique" rend="italic">Nana Sahib</hi>, ou il remplaça son principal interprète Marais, indisposé, et parut glorieusement, aux côtés de Sarah Bernhardt, – pendant de nombreuses soirées. Car la pièce (elle contient des vers d'une fougue, d'une éloquence, d'une sonorité merveilleuses) « portait » sur le public, de la première à la dernière scène ; et construite à la perfection, fertile en surprises, en rebondissements, accusait une rare habileté dramatique.<lb/>Ce furent ensuite, et presque coup sur coup, <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, délicat, savoureux, et si spirituel exercice littéraire « en marge » de Molière, et qui, de par son classicisme même, mérite de demeurer au répertoire de la Comédie-Française (où, d'ailleurs, on doit le reprendre le mois prochain) ; <hi style="typo_Italique" rend="italic">Monsieur Scapin </hi>et <hi style="typo_Italique" rend="italic">Le Flibustier</hi>, drame si pur, si simple et si ingénieux tout ensemble ; avec, comme toile de fond, la mer, cette mer magiquement célébrée par le poète à différentes reprises, mais qui l’inspira ici mieux encore peut-être que partout ailleurs, lui dicta des strophes incomparables, toutes bruissantes encore à nos oreilles et à nos cœurs.</p>
+            <p style="txt_Normal">Un peu plus tard, le dramaturge triomphait à la Comédie-Française avec <hi style="typo_Italique" rend="italic">Par le glaive</hi>, œuvre vibrante, colorée, d'un romantisme truculent, débordante d'ardeur, de générosité et où il exalte les plus nobles sentiments : honneur, devoir, foi patriotique. Vinrent ensuite <hi style="typo_Italique" rend="italic">Vers la joie</hi>, une sorte de conte de fées délicieux, mais dont les tendances allégoriques, voire symboliques, surprirent un peu ; et <hi style="typo_Italique" rend="italic">Le Chemineau</hi>, d'impérissable mémoire. Ce fut l’apogée de la carrière dramatique de Jean Richepin et son œuvre maîtresse : Le soir du <hi style="typo_Italique" rend="italic">Chemineau</hi>, le poète connut une gloire comparable à celle que devait connaître plus tard Rostand, le soir de <hi style="typo_Italique" rend="italic">Cyrano</hi> ; et cette gloire-là, elle s'affirme, s'accroît, s'amplifie à chaque reprise nouvelle. La pièce, qui fit, on peut le dire, la fortune de l'Odéon, entrera un jour (bientôt, nous l'espérons) à la Comédie-Française. Elle y a sa place marquée. Et jamais, je crois bien, un poète ne chanta de façon, plus éclatante, plus pathétique, plus générale humainement, les élans, les instincts violents, mais aussi les scrupules et les mâles tortures du créateur, (du poète, précisément, avide de liberté, assoiffé d'aventures, et contraint (presque à son cœur défendant) de s'arracher au devoir, au bonheur, à l'amour, pour poursuivre sa route semée de fleurs et d'épines, comme poussé par une force, une nécessité, une fatalité supérieures !...</p>
+            <p style="txt_Normal">N'eût-il écrit que <hi style="typo_Italique" rend="italic">Le Chemineau</hi>, Jean Richepin serait assuré de ne point périr !...</p>
+            <p style="txt_Normal">EDMOND SÉE.</p>
+          </div>
+          <div type="section3" xml:id="div37">
+            <head style="T_3" subtype="level3">Le dernier article de Jean Richepin</head>
+            <p style="txt_Normal">Le dernier article de Jean Richepin parut, il y a quelques jours, dans la <hi style="typo_Italique" rend="italic">Revue de France</hi> datée du 1<hi style="typo_Exposant" rend="sup">er </hi>décembre. Ce sont des Souvenirs sur Paul Verlaine et on ne lira pas sans émotion cette conclusion d'une étude consacrée à un grand poète par un autre grand poète.</p>
+            <quote rend="quotation" style="txt_Citation"><lb/>Le pauvre Lélian, le pauvre Gaspard,</quote>
+            <quote rend="quotation" style="txt_Citation">Riche de ses seuls yeux tranquilles,</quote>
+            <p style="txt_Normal">qui demandait que l'on priât pour lui, on a fini par le trouver malin ; on a fini par le<lb/>trouver beau la mort a bien voulu de lui.</p>
+            <p style="txt_Normal">Ah ! certes ! n'est-ce donc pas une sorte de prière qu'on est obligé de faire pour comprendre son œuvre ? Et comment, la comprenant ne l’aimerait-on pas, cette œuvre ? Comment n'excuserait-on pas la vie du poète, s'il n'avait déjà cause gagnée ?</p>
+            <p style="txt_Normal">Et ne fut-on pas, d'abord, la plus belle de toutes les prières, la plus touchante, celle qui fut dite sans texte mais à plein cœur, le jour où tous ses frères en poésie communièrent dans ces admirables obsèques, qu'on lui fit ?</p>
+            <p style="txt_Normal">Ah ! oui, les belles, les douces, les splendides, les inoubliables obsèques ! Voilà combien d’années qui se sont passées depuis lors, et il ne semble toujours y être.</p>
+            <p style="txt_Normal">Pour moi, c'est toujours dans cette sorte d'apothéose faite de suave affection que je prévois le pauvre Lélian, chahute fois que je revis avec sa mémoire, ce qui m'arrive souvent, soit en me rafraîchissant l'âme dans la rosée de ses plus exquis poèmes, soit en relisant ses lettres, surtout les dernières, ces pauvres lettres jaunies, écrites sur du papier d'hospice à l’en-tête administratif, soit en contemplant le très touchant portrait qu'a laissé de lui Carrière, ce portrait dans lequel il semble nimbé de bruine mystique, soit enfin devant le masque funèbre que je possède, un masque qui a été moulé sur son visage mort, et dont le plâtre a gardé quelques-uns de ses cheveux, très fins et très doux, fins comme des cheveux d'enfant, doux comme un duvet de petit oiseau</p>
+          </div>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

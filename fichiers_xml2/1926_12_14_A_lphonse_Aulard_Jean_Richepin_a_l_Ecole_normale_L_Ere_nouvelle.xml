@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-14</term>
+        <term type="title">Jean Richepin à l’Ecole normale</term>
+        <term type="author">A[lphonse] Aulard</term>
+        <term type="publisher">L’Ere nouvelle</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">A[lphonse] Aulard, « Jean Richepin à l’Ecole normale », <hi style="typo_Italique" rend="italic">L’Ere nouvelle</hi>, 14 décembre 1926, p. 1.</head>
+          <p style="txt_Normal">J’ai été le « carré » de Jean Richepin à l’Ecole normale supérieure, c'est-à-dire que (bien qu’il fût un peu plus âgé que moi), j’étais son ancien d’un an, étant de la promotion qui précéda la sienne — celle de 1667 — et il était, lui, de la promotion de 1866. Nous reçûmes ce « conscrit » avec une sympathie amusée. Ce n’était pas un conscrit com me les autres. Sa prestance d’athlète, ses cheveux frisés, son teint cuivré, sa voix sonore, l’aisance de ses manières faisaient contraste avec la timidité un peu étriquée des autres conscrits.</p>
+          <p style="txt_Normal">Il y avait, de tradition, une petite brimade amicale et cocasse. </p>
+          <p style="txt_Normal">On faisait monter le nouveau, tout gauche et tremblant (mais celui-là était d’aplomb et hardi) sur le poêle de la grande étude de première année, et on procédait à son <hi style="typo_Italique" rend="italic">canularium</hi>, qui consistait d’abord en ceci, qu’un ancien lui lisait un discours burlesque, où on le raillait à coup de calembours, en particulier sur son nom. </p>
+          <p style="txt_Normal">Mon nom à moi, dans mon <hi style="typo_Italique" rend="italic">canularium</hi> avait fourni ample et féconde matière, depuis : <hi style="typo_Italique" rend="italic">O l’archéologie</hi> jusqu’à <hi style="typo_Italique" rend="italic">O l’hareng saur</hi>, sans parler des calembours inconvenants, qui n’étaient pas les moins drôles. Je fus chargé du <hi style="typo_Italique" rend="italic">canularium</hi> de Richepin, et j’aime mieux ne pas citer les calembours ou à peu-près dont je me rendis coupable sur son nom, à sa grande joie. </p>
+          <p style="txt_Normal">Cette jeunesse d’alors était gaie, et je suis sûr que Richepin, s’il avait prévu qu’au lendemain de sa mort, qui me cause tant de chagrin, je rappellerais cette gaîté, en aurait été fort satisfait, comme d’une marque de vraie sympathie.</p>
+          <p style="txt_Normal">Sur ce poêle-pilori, les autres conscrits avaient eu une attitude gênée, avec un sourire contraint et un visible désir que la cérémonie prît fin. Richepin, lui, loin d’être intimidé, se campa en personnage goguenard, lança des ripostes et des brocards, fit rire à son profit, et ce fut le brimé qui brima les brimeurs.</p>
+          <p style="txt_Normal">Tel fut le commencement de notre amitié, l’origine de notre sympathie. </p>
+          <p style="txt_Normal">Dans cette prison scolaire qu’était alors l’Ecole normale, sévère internat, Richepin fit entrer avec lui une bouffée d’air frais, et aussi. Africain de naissance, une bouffée d’air d’Afrique, le goût de la santé physique, un anti-bourgeoisisme autre que littéraire. Vif, bien musclé, escrimeur, danseur, il nous dégoûta du pédantisme. </p>
+          <p style="txt_Normal">Les jours de sortie, qui étaient rares alors, il passait son temps place de l’Observatoire, avec des saltimbanques, s’exerçant à faire des poids, lutter et, je crois même, à marcher sur la corde. Dans l’Ecole, il travaillait bien, avec zèle et conscience, mais il aimait (comme nous tous d’ailleurs) à monter sur le toit, dont le zinc lui servait d'ardoise pour écrire, à la craie, de gigantesques déclarations d’amour aux jeunes blanchisseuses du voisinage. C’est lui qui établit cet usage, que nous suivîmes avec une gaie docilité. Son parler truculent, ses anecdotes africaines, le pittoresque exotique de son costume nous étonnaient, nous amusaient et, bientôt, il se fit aimer par la franchise et la bonté de sa camaraderie. </p>
+          <p style="txt_Normal">Il nous aimait aussi. Il adorait Paul Souquet, causeur de génie, qui est mort inconnu. Il taquinait doucement Charles Bayet, le futur historien de l'art byzantin. Il lutinait Gustave Bloch, le sévère historien de l’antiquité. Il me donnait, sur la coupe de ma barbe naissante, des conseils assyriens, qui, réalisés, eussent fait retourner les passants dans la rue. </p>
+          <p style="txt_Normal">Il voyait en nous de gentils prisonniers, mais il étouffait dans la prison. </p>
+          <p style="txt_Normal">Un beau jour, il me déclara qu’il voulait « connaître la pauvreté ». Il donna sa démission. Il ne possédait au monde que cinq francs. Il trouva à louer, sans qu’on lui demandât d’arrhes, une chambre garnie, rue de Vaugirard, en face du Petit-Luxembourg. Il acheta une lampe à alcool et un œuf, sur l’œil jaune duquel il fit un vigoureux sonnet, qu’il m’envoya et que j’ai sottement égaré, sans quoi je vous le citerais.</p>
+          <p style="txt_Normal">On lui procura quelques leçons ; il n’avait pas de besoins ; il cuisinait sur sa lampe à alcool ; il se procura un petit chien frisé, qu’il tenait dans ses bras en déambulant gravement aux galeries de l’Odéon. Il travailla, il écrivit, il était poète, il fit la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, qui est une belle chanson, et originale, un chef d’œuvre de notre littérature. </p>
+          <p style="txt_Normal">Il entra bien vite dans la gloire, et il s'y installa simplement, en honnête homme, sans artifices de réclame, sans malice aucune pour ses confrères, bon camarade dans la vie comme à l’Ecole normale. </p>
+          <p style="txt_Normal">Sa libre pensée, qu’il chanta magnifiquement dans ses <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, était le fonds même de son être moral, et le resta. Au mois dernier, en Bretagne, dans sa petite et charmante maison du Val-André, assis robustement avec ses pékinois sur ses genoux et, à ses pieds, son gros chien-loup (amour de ma petite-fille), il me parla des religions comme il m’en parlait rue d’Ulm, il y a plus d'un demi-siècle. Sa raison resta ferme jusqu’au bout. </p>
+          <p style="txt_Normal">Bonté, génie, probité, voilà mon cher camarade Jean Richepin, tel que je l’ai vu dans sa jeunesse, tel que je l’ai vu, à la veille de sa fin. J’ai dit ces choses, parce qu’elles sont peu connues. Je n’espère pas que l’académicien qui recevra sous la Coupole le successeur de Jean Richepin indique ces traits de son caractère, et c’est bien pour cela que je les indique au jourd’hui, au moment où la mort restaure la gloire du poète. </p>
+          <p style="txt_Normal">A. AULARD.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,240 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1928</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1928-10-22</term>
+        <term type="title">Le “Moine bleu”, parodie du théâtre romantique</term>
+        <term type="author">Georges Girard</term>
+        <term type="publisher">La Lumière</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Girard, « Le “Moine bleu”, parodie du théâtre romantique », <hi style="typo_Italique" rend="italic">La Lumière</hi>, 22 octobre 1928, p. 13.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">D’aucuns jugeraient peut-être le geste impie, mais il serait drôle : pourquoi dans les grandes cérémonies théâtrales commémoratives du romantisme, qui se préparent, ne ferait-on pas une place, oh ! toute petite ! à la parodie ? Elle jouerait si bien le rôle de l’esclave effronté, rappelant à l’imperator que sa gloire est périssable !</p>
+          <p style="txt_Normal">Si jamais – ce que je ne crois pas – cette idée était retenue, une place de choix devrait être réservée aux représentations du <hi style="typo_Italique" rend="italic">Moine bleu</hi>, cette bouffonnerie de génie qui ne fut jamais représentée qu’aux soirées célèbres de Nina de Villars, et qui a pour auteurs Nina elle-même, un jeune poète qui depuis a fait son chemin et déjà en ce temps menait quelque tapage, M. Jean Richepin, enfin Germain Nouveau (qui depuis…, mais alors…) et peut-être ! – Villiers de l’Isle-Adam.</p>
+          <p style="txt_Normal">Il est introuvable, ce drame, et c’est un de mes regrets de n’avoir jamais pu le lire en son entier. Je ne le connais que par l’analyse détaillée qui en a été donnée par M. de Bersaucourt dans le livre qu’il consacre à <hi style="typo_Italique" rend="italic">Nina de Villars et ses amis.</hi> C’était au temps des Parnassiens, au temps où les jeunes avaient nom Jean Richepin, Anatole France, Camille Pelletan, Stéphane Mallarmé. Je ne crois pas que jamais on ait fait plus sanglante parodie des drames célèbres de Victor Hugo.</p>
+          <p style="txt_Normal">Il n’y a pas beaucoup de personnages cependant : Yseult, l’héroïne ; Enguerrand, son mari ; Tristan, le moine bleu, et un nègre, Fenimore, « tantot muet, tantôt sourd ».</p>
+          <p style="txt_Normal">L’histoire se passe au moyen âge et c’est sans doute pourquoi au lever du rideau, le nègre qui met le couvert apporte sur la table une lampe à pétrole surmontée d’un superbe abat-jour, Yseult a à peine trempé sa cuiller dans la soupe, que, retour de la chasse, entre Enguerrand, son mari, qui se présente :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Moi, des Machicoulis, duc et cousin du Roy,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Compte de Monguignon, baron de Sombreflamme !</hi>
+          </p>
+          <p style="txt_Normal">Selon la grande tradition romantique, il en a plein la bouche de ses titres et il n’a pas fini de nous les sortir. </p>
+          <p style="txt_Normal">Selon la même tradition, il est jaloux naturellement et voudrait que son épouse Yseult manifestât à sa vue quelque émotion :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Mais tremblez, tremblez donc un peu sous mon tonnerre !</hi>
+          </p>
+          <p style="txt_Normal">A quoi la pauvrette répond :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Je fais ce que je peux ainsi qu’à l’ordinaire.</hi>
+          </p>
+          <p style="txt_Normal">Alors lui, tel que dans <hi style="typo_Italique" rend="italic">Ruy Blas </hi>:</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Il fait un froid de loup, et j’en ai tué trois…</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">J’ai déjeuné fort bien, sur l’herbe, et dans un mois</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">A moi seul j’ai tué cent des plus belles bêtes.</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">J’ai très soif, cette soupe est trop chaude. Vous êtes</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Charmante, et moi je suis hideusement jaloux. </hi>
+          </p>
+          <p style="txt_Normal">Et puis, pendant qu’Yseult gracieuse insiste en vain pour le faire mettre à table, à lui le grand monologue hugolâtre. Le morceau est de belle venue :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">J’ai pour tout nom Didier, je m’appelle Enguerrand,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">J’étais nu quand je vins au monde, et pas très grand,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">L’Italie est en proie aux ducs, l’Espagne aux comtes,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Monaco ne veut plus, coup dur, rendre ses comptes,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Ici, ceci ! C’est bien ; là, cela ! c’est mieux. Donc</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Sous le poids des soucis mon chef souffre, et mon tronc,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Puis Charles-Quint, puis Mac-Mahon, puis Charlemagne ;</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Voilà pourquoi je veux aller à la campagne !</hi>
+          </p>
+          <p style="txt_Normal">Un peu incohérent, Enguerrand, mais pas plus que sa femme qui se lance dans une confuse histoire d’écurie et de palfrenier, d’où il conclut aussitôt qu’il a été trompé. Mais d’un mot elle le calme : « c’était avant mon mariage », ce qui ne l’empêche pas d’ajouter qu’il manque d’éducation. « J’en suis pourri, madame ! » lui répondit-il, et elle, très douce : « Pourri vous-même. »</p>
+          <p style="txt_Normal">Commencé sur ce ton, le drame s’annonce bien. Mais voici Tristan, le moine bleu, qui se présente. Il refuse de dîner, mais consent, à la prière d’Enguerrand, à leur dire quelque chose, et il se met donc à chanter :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Le p’tit moine qui fait pénitence</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Se lèv’ d’ordinaire au p’tit jour,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Puis dans sa p’tite cellul’ comence</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Par faire un ou deux petits tours. </hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Aussitôt après sa prière</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Il faut qu’il aille à l’Angélus</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Faire un grand salut au p’tit père</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Qui lui rend un petit salut. </hi>
+          </p>
+          <p style="txt_Normal">Et ce poème remplit d’aise le cœur d’Yseult qui le trouve très bien, vraiment très bien, ce moine :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Il est exquis, son œil de flamme me dévore. </hi>
+          </p>
+          <p style="txt_Normal">Mais hélas ! Enguerrand, qui a bien bu et bien mangé, commence à trouver que le moine est de trop et sans plus de façon expédie l’importun.</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Allez vor dans mon oratoire si j’y suis !</hi>
+          </p>
+          <p style="txt_Normal">Il lui plaît, ce moine, à Yseult, il lui plaît, et, se dit-elle :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Réduit en bronze, il ferait bien sur ma pendule !</hi>
+          </p>
+          <p style="txt_Normal">Ce n’est pas un moine naturellement, c’est un amoureux. Et quand ils sont seuls, elle essaye bien de le persuader que son mari n’est plus qu’un frère pour elle, Tristan reste sceptique :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Croyons-le, c’est poli. Toujours la même histoire !</hi>
+          </p>
+          <p style="txt_Normal">Comment Enguerrand ayant chassé Fenimore, le nègre muet, celui-ci recouvre soudain la parole pour lui demander ses gages, comment Enguerrand en est réduit à emprunter dix francs à Tristan pour le calmer, voilà qui nous entraînerait trop loin à narrer. Toujours est-il qu’Enguerrand, l’ingrat, ayant accusé son créancier d’être l’amant d’Yseult et celui-ci lui ayant répondu qu’il en avait menti, le mari éclate :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Ah ! j’ai menti ! menti ! moi, menti ! je pardonne</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">A l’amant de ma femme (au fond, j’ai l’âme bonne),</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Mais, me dire que j’ai menti, moi, menti, moi !</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Moi, des Machicoulis, duc et cousin du Roy,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Comte de Monguignon, baron de Sombreflamme !...</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Ah ! voilà ce qu’il faut laver de cette lame !</hi>
+          </p>
+          <p style="txt_Normal">Et il se met en demeure de repasser son épée de Tolède.</p>
+          <p style="txt_Normal">Heureusement pour lui Tristan arrive à filer et Yseult essaye de calmer son seigneur par des paroles poétiques :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Le chêne qui, noueux, étend son lourd arceau</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">En veut-il à la fleur, en veut-il au ruisseau ?</hi>
+          </p>
+          <p style="txt_Normal">Il n’échappe à personne que le chêne, c’est Enguerrand, la fleur Yseult et le ruisseau Tristan. Mais Enguerrand est de mauvais poil décidément.</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Je ne me mêle pas des affaires du chêne,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Qu’il ne se mêle pas des affaires du frêne !</hi>
+          </p>
+          <p style="txt_Normal">– Quel frêne ? demande Yseult.</p>
+          <p style="txt_Normal">Alors son mari :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Moi, le frêne ! Et j’ai bien raison,</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Ma comparaison vaut votre comparaison.</hi>
+          </p>
+          <p style="txt_Normal">Yseult s’emballe :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Triste frêne, monsieur, vous êtes frénétique !</hi>
+          </p>
+          <p style="txt_Normal">Mais Enguerrand :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Frénétique en effet, mais non pas frêne étique</hi>
+          </p>
+          <p style="txt_Normal">Et comme il veut la tuer, Yseult le supplie d’abord de réfléchir. Mais il a ce mot superbe :</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Si l’on réfléchissait, l’on ne tuerait personne.</hi>
+          </p>
+          <p style="txt_Normal">Donc, la malheureuse, affolée, maudit sa belle-mère en un couplet de belle venue qu’applaudiront toutes les belles-filles !</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Mais alors, quelle femme</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Était donc, entre nous, ma belle-mère infâme</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Qui mit au monde un fils barbare et tel que toi ?</hi>
+          </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Je te tutoie, enfin, car c’est plus fort que moi !</hi>
+          </p>
+          <p style="txt_Normal">Tristan, le pseudo-moine, revient fort à propos pour empêcher un massacre. Il arrange tout, Enguerrand devient soudain son meilleur ami et lui assure : « Votre lit sera fait », cependant qu’Yseult lui murmure : « Ton couvert sera mis ».</p>
+          <p style="txt_Normal">… Le rire est une arme terrible. Je ne sais pas peut-être parodie plus féroce et plus bouffonnement exacte, en sa grandiloquence et son incohérence, du drame romantique que celle-là.</p>
+          <p style="txt_Normal">Georges Girard.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

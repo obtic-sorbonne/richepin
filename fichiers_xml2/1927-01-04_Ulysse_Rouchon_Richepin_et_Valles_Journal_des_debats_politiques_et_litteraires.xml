@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1927_3</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">04/01/1927</term>
+        <term type="title">Richepin et Vallès</term>
+        <term type="author">Ulysse Rouchon</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Journal des débats politiques et littéraires</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">Ulysse Rouchon, « Richepin et Vallès », <hi style="typo_Italique" rend="italic">Journal des débats politiques et littéraires</hi>, 4 janvier 1927, p. 3.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews</p>
+  <p style="txt_Normal">« De tous ceux qui, de près ou de loin, ont façonné votre caractère et vous ont préparé des disciples, aucun n'est comparable à Vallès », indiquait, le 8 février 1909, Maurice Barrès dans le discours qu'il adressait à Jean Richepin en le recevant à l'Académie française ; « l'auteur de <hi style="typo_Italique" rend="italic">Jacques Vingtras</hi> a été votre fascination, parce qu'il est le lettré réfractaire. » C'est, en effet, Jules Vallès qui inspira à Richepin son premier livre, une plaquette in-12, publiée en 1872, chez Lacroix, Verbœckhovën et Cie, après que le texte eut d'abord paru, en 1871, dans la <hi style="typo_Italique" rend="italic">Vérité</hi> d'Edouard Portalis, et dédiée « aux réfractaires et à leurs amis ». A cette époque, les deux hommes ne se connaissaient pas encore, ils devaient se rencontrer plus tard dans l'atelier de Gill, mais ils sympathisaient déjà en esprit. Cette sympathie s'affirma à l'occasion, du petit- volume, encore que l’auteur y eût consigné une grave inexactitude concernant le rôle du candidat républicain aux élections législatives de 1869, si bien que, vers la fin de l'exil, quand Vallès voulut refaire <hi style="typo_Italique" rend="italic">La Rue</hi> de 1867 et de 1870, il pensa à la collaboration du poète de <hi style="typo_Italique" rend="italic">La Chanson des Gueux</hi>, en même temps qu'à celles, de Zola, de Goncourt et d'Alphonse Daudet. Il lui écrivit de Londres à ce propos : </p>
+  <p style="txt_Normal">« Vous pouvez prendre dans <hi style="typo_Italique" rend="italic">La Rue</hi> la meilleure meurtrière de la barricade... Vous auriez à faire non pas l'article isolé, mais la vraie campagne, résolue d'avance... Je voudrais avoir de francs paysages de vie populaire, soleils rouges de la forge ou soleils d'or de Montmartre, et, comme on illustre des champs de bataille, je voudrais que nos rues classiques, tribune de la révolte ou tombeau d'insurgés, eussent leur histoire écrite, et sans déclamation ! Je voudrais que les conventionneux de l'art, littérature, théâtre, poésie, fussent fusillés sans pitié. Je voudrais que le mal social se dressât dans chaque colonne, sans sensiblerie, je dirai presque sans drapeau, mais menaçant par le seul exposé de ses plaies... des plaies qui riraient de leurs lèvres sanglantes aussi bien qu'elles pleureraient. L'ironie doit être une de nos armes, et bien liée pat une courroie de cuir au poignet ! </p>
+  <p style="txt_Normal">La lettre de « Pascal, 10, Upper Woburn, place Easton Road », alla toucher Richepin à Marseille, où il végétait alors. Voici la réponse, inédite, du « Touranien » : </p>
+  <p style="txt_Normal">« 17 septembre [1879]. » </p>
+  <p style="txt_Normal">Mon cher ami, depuis votre dernière lettre, il m'est arrivé diverses choses qui m'ont empêché de vous répondre. J'ai été malade, foutu à terre par des Coliques néphrétiques. Puis, je me suis débattu et me débats encore dans la faillite d'un journal qui me plaque ici sans le sou. Je suis dans la mélasse jusqu'au cou. N'importe ! Je pars quand même pour Paris dans les premiers jours d'octobre. D'ici là, je vais chasser aux sommes qu'on me doit. Mais, payé ou renvoyé à plus tard, je file quand même. Ainsi, pourvu que <hi style="typo_Italique" rend="italic">La Rue</hi> ne paraisse pas avant le 15 octobre, je tirerai ma cartouche dans le premier numéro, c'est entendu. Collaborateur régulier, dites-vous ! Ça me va. Quant aux sujets, j'y serai un irrégulier, par exemple. Vous me demandiez dans votre précédente lettre quelle partie je prenais. Je prends celui de n'en prendre aucune. </p>
+  <p style="txt_Normal">» Pourquoi s'étiqueter d'avance ? Paysages parisiens, théories, paradoxes, déclamations (au bon sens du mot), polémiques de ceci et de cela, au hasard de la veine ou de l'actualité, voilà ce que je choisis, c'est-à-dire tout et rien.</p>
+  <p style="txt_Normal">» Heureux du <hi style="typo_Italique" rend="italic">au mois</hi>. Plus heureux encore du coin libre. Je ne crains qu'une chose, et vous allez en sourire : c'est de ne pouvoir dire <hi style="typo_Italique" rend="italic">tout</hi> ce que j'ai dans le ventre. Vous n'êtes qu'un communard, vous ! Vous avez donc vos principes, vos préjugés (oui, oui), vos respects. Je vous, regarde en arrière, de mon absolu nihilisme. J'irai peut-être- loin dans la négation de certaines choses. Enfin, tant pis ! vous êtes prévenu, réactionnaire. </p>
+  <p style="txt_Normal">» Et puis, peut-être aussi que je ne dirai rien du tout, effrayé à l'idée qu'il faudra défiler tout mon noir chapelet si j'en lâche un. Dans ce cas, je m'en tiendrai à faire tout ce qui concerne mon métier, simplement, et je continuerai d'être le Richepin que vous croyez, et non celui que je suis et que connaissent deux ou trois amis. Nous verrons. </p>
+  <p style="txt_Normal">» Tout à vous. »</p>
+  <p style="txt_Normal">La troisième <hi style="typo_Italique" rend="italic">Rue</hi> sortit le 29 novembre 1879. Elle eut cinq numéros. Seulement, dans aucun d'eux l'on ne rencontre la signature de Richepin. On pourrait en être surpris si l'on ne savait qu'il y eut des tiraillements, de fausses manœuvres et que, finalement, le projet ne se réalisa pas.</p>
+  <p style="txt_Normal">Vallès en ressentit quelque amertume. « L'auteur des <hi style="typo_Italique" rend="italic">Etapes d'un réfractaire</hi> n'est pas le premier venu pour moi, écrivait-il dans le <hi style="typo_Italique" rend="italic">Réveil</hi> du 4 novembre 1881. Il parait qu'il m'a aimé ; il annonce qu'il ne m'aime plus. Il se contentera, dit-il, de m'admirer sans me com prendre. Je crois peu à son admiration, mais je souhaiterais pour lui qu'il me comprît davantage, » </p>
+  <p style="txt_Normal">Peut-être était-ce là demander beaucoup, car il y avait entre eux une question de tempérament. Richepin était, dans ses manières, une sorte de romantique attardé, aimant la couleur et se grisant de truculence verbale, tandis que le fils de la paysanne du Velay avait répudié de bonne heure le tire-l’œil et le clinquant dont il se méfiait instinctivement parce qu'il en avait été d'abord la victime. </p>
+  <p style="txt_Normal">Malgré ces différences, il restait des affinités intellectuelles. Richepin paraît les avoir déter minées lui-même récemment, quand il a parlé de « confraternité d'hommes de lettres s'estimant mutuellement ». </p>
+  <p style="txt_Normal">ULYSSE ROUCHON.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

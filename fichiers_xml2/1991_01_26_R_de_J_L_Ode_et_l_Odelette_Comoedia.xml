@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1911</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1991-01-26</term>
+        <term type="title">L’Ode et l’Odelette</term>
+        <term type="author">R. de J.</term>
+        <term type="publisher">Comoedia</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">R. de J.,« L’Ode et l’Odelette », <hi style="typo_Italique" rend="italic">Comoedia</hi>, 26 janvier 1991, p. 4.</head>
+          <p style="txt_Normal">Le lyrisme de Jean Richepin a pu se donner libre cours dans la causerie qu’il a faite hier sur l’Ode. Il faut le féliciter sans aucune restriction pour avoir fait un admirable exposé de l’histoire de l’Ode en France à travers les siècles. Il faut le complimenter sans réserve pour avoir lu, ou récité de mémoire, avec son beau talent de déclamateur, des odes et des odelettes de Ronsard, de Malherbe, de J-B. Rousseau, de Lamartine, de Victor Hugo, de Théodore de Banville, etc. </p>
+          <p style="txt_Normal">Il a rappelé que les premières odes écrites en langue française furent de simples calques, fort ingénieux d’ailleurs, de celles de Pindare. Ronsard en publia plusieurs livres, annonçant qu’il chantait « L’amour, le vin, les bouquets dissolus, les danses, masques, chevaux victorieux, escrime, joutes et tournois et peu souvent quelque argument de philosophie. » Ronsard possédait une remarquable compréhension de l’harmonie, et cette compréhension est indispensable au poète composant des odes, qui sont la forme poétique se rapprochant le plus du chant musical.</p>
+          <p style="txt_Normal">Scarron et Saint-Amant firent des odes d’une valeur très relative. D’autres poètes cultivèrent ce mode poétique pendant des siècles qui suivirent, mais peu sortirent de la banalité. </p>
+          <p style="txt_Normal">Ce n’est qu’au <hi style="typo_SC" rend="small-caps">xix</hi>e siècle que l’ode s’affranchit des conventions classiques, elle s’éclaire tout à coup et apparaît dans toute la splendeur de sa forme lyrique. Lamartine trouve la véritable forme de l’ode, Victor Hugo, d’abord, ancré dans la manière ancienne, le suit bientôt et compose des morceaux de toute beauté. </p>
+          <p style="txt_Normal">Ce fut de quelques-unes de ces odes que Jean Richepin fit goûter toute la splendeur, en ajoutant encore au lyrisme de l’auteur l’admirable puissance poétique qui est un des charmes de ce conférencier habile entre tous. </p>
+          <p style="txt_Normal">R. de J. </p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

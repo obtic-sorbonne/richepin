@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-18</term>
+        <term type="title">Raoul Ponchon et Jean Richepin – Les premiers et les derniers jours d’une longue amitié</term>
+        <term type="author">Henry Vidal</term>
+        <term type="publisher">Le Figaro, supplément littéraire du dimanche</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Henry Vidal, « Raoul Ponchon et Jean Richepin – Les premiers et les derniers jours d’une longue amitié », <hi style="typo_Italique" rend="italic">Le Figaro, supplément littéraire du dimanche</hi>, 18 décembre 1926, p. 2.</head>
+          <p style="txt_Normal">Il était tard. Les locataires de ce petit hôtel où le chanteur des vins de France a résolu de faire la retraite rentraient en s’ébrouant au seuil, car il pleuvait. Ils suivaient un étroit couloir et, en passant, ils s’arrêtaient pour regarder, durant une seconde, au travers de la vitre, un petit homme âgé, debout, à la barbiche frémissante, s’appuyant des deux poings sur le guéridon du « salon » et qui semblait pleurer.</p>
+          <p style="txt_Normal">L’homme âgé qui pleurait dans le salon de ce petit hôtel, par cette soirée froide, était Raoul Ponchon. Ses souvenirs, qu’il rappelait pour nous, tombaient un à un, lentement, comme les larmes des gouttières tombaient lentement, en cadence, sur l’ardoise de la fenêtre. Raoul Ponchon disait :</p>
+          <p style="txt_Normal">– Je l’ai connu… Mon Dieu ! comme il y a longtemps ! Un demi-siècle, davantage... Ce soir, je ne sais plus… Je l’ai connu tout simplement, près d’ici, dans une taverne. J’avais un bon ami à l’Ecole normale. Bah ! son nom ne vous dira rien. Il a fait toute sa carrière dans le professorat, une morne carrière. Il s’appelait André Pelisson. Le dimanche, quand s’ouvrait devant ses vingt ans les grilles noires de la rue d’Ulm, nous nous retrouvions au café. Pelisson m’y contait les petites histoires des cénobites de l’Université ; il contait leur ennui, la tristesse de leur jeunesse emprisonnée. Et il citait des noms, des noms qui, à la longue, m’étaient comme à lui familiers :</p>
+          <p style="txt_Normal">» – Un tel, si tu savais, Raoul, quel helléniste ce sera !... Un tel… un tel… Et Richepin, un type ! Jean Richepin, lui, c’est le révolté, c’est aussi un curieux poète. Il écrit des chansons populaires et rares, pleine de sève amère… Je te l’amènerai.</p>
+          <p style="txt_Normal">» Un dimanche comme il l’avait promis, Pélisson m’amena le « très curieux poète ». Je le revois ! Il était beau comme un prince de féérie, le teint hâlé et le cheveu rebelle, et le geste abondant. Il ‘assit. Un quart d’heure plus tard, nous avions fait amitié pour la vie… Voilà comment je l’ai connu. </p>
+          <p style="txt_Normal">» A quelque temps de là, un soir, Jean Richepin entra en ouragan dans le café où libre, moi, je passais mes soirées. Il s’exhalait en joie :</p>
+          <p style="txt_Normal">» – Mon vieux Ponchon, s’écria-t-il, bonne nouvelle ! J’abandonne la « boîte ». Je démissionne. J’ai démissionné. Vive la liberté !... Vois-tu, cette vie monastique, décidément, ne m’allait pas. J’ai besoin d’air. J’ai soif d’espace. Plus de cellule, plus de pion, plus de couvre-feu, plus de chaîne ! Ah ! Que c’est bon !... Maintenant, je vais travailler.</p>
+          <p style="txt_Normal">» Travailler, c’est-à-dire chanter, rêver, discuter les poètes, se battre pour l’un d’eux, pour un de ses sonnets. Jeunesse, la jeunesse !...</p>
+          <p style="txt_Normal">» Seulement, il nous fallait vivre, payer le gargotier, le logeur et le cafetier. Nous courions les journaux pour y offrir nos œuvres. C’était dur !... On nous rabrouait trop souvent, mais nous avions au cœur des flammes, et nous avions vingt ans !</p>
+          <p style="txt_Normal">» Voilà comme je l’ai connu. Notre amitié ne s’obscurcit jamais, jamais… Nous nous sommes aimés dès le premier moment, et fraternellement nous nous sommes penchés sur les mêmes bonheurs, sur les mêmes misères et sur les mêmes pages. Voilà…</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Les amusements des promesses, l’illusion des amitiés de la terre qui s’en vont avec les années et les intérêts… » L’Aigle se méprenait quand, devant le cercueil de la princesse palatine, il dénonçait la permanence des « amitiés terrestres » et les voyait se dissipant avec le temps, toujours, et cédant à la convoitise.</p>
+          <p style="txt_Normal">L’entreprise serait très sûre de démontrer que des affections mutuelles pareilles à celles qui unirent, toute une vie durant, le poète mort hier et le poète qui le pleure, ne sont pas l’exception parmi les vrais artistes :</p>
+          <p style="txt_Normal">– Notre amitié ne s’obscurcit jamais… Jean suivait une voie fleurie. Le grand bruit que faisait son nom enchantait mes heures oisives dans le petit café auquel je demeurais fidèle. Il voyageait. Les aventures ? Il y a de la fantaisie, beaucoup de fantaisie dans tout ce qu’on raconte… Et cela l’amusait. On a dit qu’il avait débardé du bois sur les môles du Havre et les quais de Marseille, qu’il avait été saltimbanque et marin… Marin, il l’a été. Je sais pourquoi… Je sais pourquoi, un jour, jadis, Jean s’embarqua… Il avait de la peine. Ce sont des choses qu’il faut taire…</p>
+          <p style="txt_Normal">» Des souvenirs sur lui ? Mon Dieu ! j’en ai… j’en ai. Mais ce soir, voyez-vous, tout se brouille dans ma mémoire, tout est brouillé, les noms, les dates, les visages… Je ne sais plus…</p>
+          <p style="txt_Normal">» Il était bon. Il faut dire qu’il était bon, compatissant et serviable. C’était un grand poète, plus grand qu’on ne le croit… Un cœur, oui, un grand cœur… Un amoureux de la langue française, un amoureux des mots fanés, des mots usés, des mots lumineux, des vieux mots qu’il ressuscitait… Des souvenirs ? Certes ! j’en ai… Mais ce soir ils me fuient…</p>
+          <p style="txt_Normal">» Ce soir, je l’ai vu mettre en bière ! »</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Les derniers jours d’une longue amitié :</p>
+          <p style="txt_Normal">– On a frappé : « Papa est mort ! Papa est mort ! »</p>
+          <p style="txt_Normal">C’est Tiarko qui criait.</p>
+          <p style="txt_Normal">– Papa est mort ! Es-tu fou ? Ce n’est pas possible !</p>
+          <p style="txt_Normal">» J’ai couru. Déjà il était froid parmi les roses rouges… Je n’ai pas pu parler. Je n’ai pas pu lui dire adieu. et je l’ai regardé, et puis je suis parti… J’errais. J’avais mal là…</p>
+          <p style="txt_Normal">» Tout à l’heure, je suis retourné, pour le revoir encore, ah ! la dernière fois… On le mettait en bière. C’est long. Des ouvriers frappaient et soudaient… L’odeur de plomb… Les sanglots… Que c’est long !</p>
+          <p style="txt_Normal">» Et Severin est arrivé… le petit moine. Je dis toujours « le petit moine » par habitude… »</p>
+          <p style="txt_Normal">– Séverin ?</p>
+          <p style="txt_Normal">– Séverin était l’ordonnance du père de Jean Richepin. Quand son « temps » fut fini, son officier lui dit « Séverin, reste à mon service, tu seras bien ». Et Séverin resta. Plus tard, quand son père fut mort, Jean dit à Séverin : « Reste avec nous. Tu es de la famille. » Et Séverin resta chez Jean. Il était illettré, Jean lui apprit à lire, à écrire, à compter. Une fois, il lui dit : « Séverin, mon petit, je vais t’apprendre le latin. » Séverin apprit le latin, mais il déprissait, il n’était plus le même :</p>
+          <p style="txt_Normal">» – Qu’est-ce que tu as ? lui demanda son maître.</p>
+          <p style="txt_Normal">» Il se mit à genoux :</p>
+          <p style="txt_Normal">» – Monsieur Jean, j’ai la foi !... Je suis très malheureux parce que croyant – je crois – je suis trop loin de Dieu. Je voudrais entrer dans les ordres…</p>
+          <p style="txt_Normal">» – Séverin, tu n’y penses pas ?</p>
+          <p style="txt_Normal">» – Aidez-moi, je vous bénirai !</p>
+          <p style="txt_Normal">» Richepin écrivit au père Janvier :</p>
+          <p style="txt_Normal">« Mon père, je vous offre une âme ». Et Séverin devint novice, puis, il fut ordonné… Aujourd’hui, sous sa robe blanche, blanche comme l’est une aile, il est Dominicain.</p>
+          <p style="txt_Normal">» Lorsqu’il a su que Jean avait passé, il est venu, tout gémissant, le petit moine. Il s’est laissé tomber devant la caisse sombre, et a longtemps prié, longtemps… Et puis il s’est levé et, s’adressant à Dieu, il lui a demandé de recevoir son maître avec miséricorde… Il ne récitait pas une prière apprise, non, il improvisait. La ferveur le transfigurait… bon petit moine !</p>
+          <p style="txt_Normal">» Voilà. Des souvenirs ? Et que valent des souvenirs devant la tombe ouverte ? Elle les prend aussi !... Pauvre Jean, pauvre Richepin… Des souvenirs !... Maintenant, je suis seul, tout seul… Comme il fait froid ce soir !... </p>
+          <p style="txt_Normal">» Je ne peux plus, je ne peux plus… J’ai du chagrin… »</p>
+          <p style="txt_Normal">Henry Vidal.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

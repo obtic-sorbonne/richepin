@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-18</term>
+        <term type="title">Hommage à Jean Richepin – Souvenirs et témoignages</term>
+        <term type="author">Collectif</term>
+        <term type="publisher">Le Figaro, supplément littéraire du dimanche</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Collectif, « Hommage à Jean Richepin – Souvenirs et témoignages » <hi style="typo_Italique" rend="italic">Le Figaro, supplément littéraire du dimanche</hi>, 18 décembre 1926, p. 1.</head>
+          <p style="txt_Normal" rend="ad_local_centre_gras">M. Paul Bourget </p>
+          <p style="txt_Normal" rend="ad_localcentreitalique">de l’Académie française</p>
+          <p style="txt_Normal">Mon cher confrère et ami J'ai trop admiré les vers de Jean Richepin et trop aimé l'homme pour ne<lb/>pas m'associer de cœur et d'esprit à l'hommage que le Figaro veut lui rendre. Il aura été, avec Flaubert et Baudelaire, un des écrivains français de la seconde moitié du dix-neuvième siècle qui ont pratiqué le plus heureusement la maxime formulée par Chénier :</p>
+          <p style="txt_Normal">Sur des pensers nouveaux, faisons des vers antiques.</p>
+          <p style="txt_Normal">Aller aussi loin que possible dans la peinture des mœurs et des sentiments modernes et maintenir, avec une intransigeante rigueur, la tradition de la langue classique, toute voisine du latin, tel est le trait commun à ces trois maîtres. C'est la raison pour laquelle ils sont assurés de durer dans leurs hautes parties, de cette durée qu'un de leurs ancêtres de Rome définissait <hi style="typo_Italique" rend="italic">aere perennius</hi>. C'est je crois, l'éloge que ce grand humaniste eût préféré. Vous le rappelez-vous, dans nos séances académiques, énonçant, à propos de chacun des termes discutés des réflexions qui témoignaient, chez ce grand lyrique, d'une science verbale<lb/>prodigieuse par sa minutie et sa sûreté Quelle tristesse de songer que ce bel artiste littéraire nous a quittés pour toujours !</p>
+          <p style="txt_Normal">Affectueusement à vous</p>
+          <p style="txt_Normal">Paul Bourget,</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">M. Henri Régnier</p>
+          <p style="txt_Normal" rend="ad_local_centre_italique">de l’Académie française</p>
+          <p style="txt_Normal">J’ai aimé en Jean Richepin l’homme au cœur généreux, le poète d’un lyrisme tour à tour truculent et pittoresque, toujours éloquent, servi par une rhétorique savante et une impeccable érudition verbale, son œuvre de réalisme romantique aux fortes attaches classiques, toute vibrante de verve, de fiers élans et de vie intense.</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">M. Camille Jullian</p>
+          <p style="txt_Normal" rend="ad_local_centre_italique">de l’Académie française</p>
+          <p style="txt_Normal">Un Gaulois, Richepin ? Si l'on veut. Mais surtout un Français, de franche attitude et de trempe solide. De notre race, il avait la clarté d'esprit, l'habitude des visions nettes, la gaieté inaltérable et la droiture de caractère.</p>
+          <p style="txt_Normal">Et puis il connaissait si parfaitement les qualités et comme les vertus de notre langue ! Pour chaque mot il savait d’où il venait et où il allait et il savait aussi le, rôle que ce mot avait joué, les<lb/>phrases où il avait pris place, les auteurs qui l'avaient illustré. Je ne crois pas qu'aucun écrivain de notre temps ait plus pieusement conservé en lui le souvenir de tous les écrits de France. </p>
+          <p style="txt_Normal">C'est une des forces de la patrie qui s'en va avec Richepin.</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">M. Edmond Haraucourt</p>
+          <p style="txt_Normal">Je crois bien qu'il faut faire ou avoir fait des vers pour rendre au talent de Jean Richepin une pleine justice et pour goûter tout entière sa prestigieuse maîtrise. Il n'est pas orfèvre, et ne daigne il ne cisèle pas la matière, il la pétrit, la dompte, la malaxe, sans effort, et c'est presque un plaisir des<lb/>yeux que de le voir jouer avec les mots, les rimes, les idées. Il travaille en gaîté ; sa pensée n'est qu'une manifestation de sa verve toute son œuvre est le geste de sa joie de vivre.</p>
+          <p style="txt_Normal">Aussi bien, il fut un paradoxe vivant. l'antithèse mise en action classique révolutionnaire, normalien évadé, chemineau humaniste, il allie les incompatibles. Issu des parnassiens, il saute par-dessus pour se raccrocher aux romantiques et rebondir parmi les imagiers du moyen âge. Son existence entière, et jusqu'aux derniers jours, fut d'un tel mouvement qu'il a l'air aujourd'hui, dans cette immobilité qui lui ressemble si peu, de réaliser un dernier paradoxe. </p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">M. Charles Le Goffic</p>
+          <p style="txt_Normal">Un romantique ? Oui, même un sur-romantique, un échappé des <hi style="typo_Italique" rend="italic">Jeune-France</hi> de Gautier, quelque chose comme un Jehan du Seigneur ou un Pétrus Borel parvenu à l'expression et dont la strophe puissante, lestée de réalisme, s'enlève d'un essor aussi franc que celle de Lamartine et de Hugo. Il est sonore et rutilant il y a en lui du rhéteur et du bateleur. Et il affiche un désolant, un incurable matérialisme. Il se sauve par une langue drue, fraîche, savoureuse, cueillie chez les vieux auteurs de la souche gauloise et aux lèvres des paysans et des marins, surtout par une<lb/>sensibilité qui, aussi souvent qu'elle communie avec l'âme populaire, nous en restitue sans effort la couleur et l'accent (voir l'inoubliable chanson de <hi style="typo_Italique" rend="italic">La Glu</hi>). Il n'a jamais rétamé de casseroles peut-être il n'a pas été roulottier, débardeur, pirate, et cet ennemi des conventions sociales s'avère dans la pratique tout pénétré d'ordre latin il respecte la patrie, la césure et la syntaxe. Heureuse inconséquence qui, sous les traits du plus farouche iconoclaste de ce temps, nous permet d'admirer un esprit éminemment traditionnel, ami du clair parler français et lui-même un des maîtres de ce parler.</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">M. Auguste Dorchain</p>
+          <p style="txt_Normal">François Villon et Rabelais, Mathurin Régnier et Saint-Amand, puis, deux siècles plus tard, Victor Hugo, voilà ses aïeux.</p>
+          <p style="txt_Normal">Puissant lyrique, satirique véhément, virtuose extraordinaire, artisan passionné du verbe, voilà le poète, le grand poète. </p>
+          <p style="txt_Normal">Son lyrisme va de la chanson populaire à l'ode quasi pindarique. Telle de ses complaintes semble être sortie du trésor commun et anonyme de la race et prête à bientôt s'y confondre mais depuis les Contemplations personne, comme lui, n'avait su dérouler, enchaîner, exalter, sur de plus vastes thèmes, de plus larges strophes.</p>
+          <p style="txt_Normal">II aima d'amour le vocabulaire, tout le vocabulaire, de celui d'un Bossuet, d'un Saint-Simon ou d'un Pascal, à celui des « crocheteurs du Port-au-Foin », comme déjà le recommandait<lb/>Malherbe. Autant que la syntaxe latine, dont elle est issue, il adora notre syntaxe française, instrument de logique et de lumière. Et il connut trop bien les infinies ressources de notre métrique pour se mettre, en cherchant ailleurs, hors de la communion des siècles et des chefs-d'œuvre.</p>
+          <p style="txt_Normal">Son inspiration ? Son âme ? La Chanson des gueux, livre, en apparence, de<lb/>colère et d'anarchie, est, au fond, un cri permanent de pitié. Sous l'ardente, sensualité des Caresses, un immense besoin de tendresse n'est caché qu'à peine. Le contempteur, insulteur et négateur des Blasphèmes, devant la férocité des lois naturelles, est un révolté, certes, mais d'abord un homme qui cherche, qui interroge, un homme que, sans cesse et malgré soi, l'infini tourmente. Enfin, le matérialiste de Mes Paradis, ces paradis qu'il ne prétend vouloir qu'à portée de la main et à ras de terre, y lève à chaque instant les yeux vers les étoiles.</p>
+          <p style="txt_Normal">Au temps de sa jeunesse, poète ter erré, voyagé par tous les chemins. Plus tard, comme le chemineau de son drame, il a rêvé de la maison, du foyer, de la famille, mais, plus sage que son héros, il ne s'en est point tenu au rêve. Après avoir obéi, par on ne sait quel atavisme, sans doute, à son tempérament, à sa fantaisie, il a senti dans l'existence, comme il l'avait toujours senti dans l'art, la beauté de la règle, qui n'est point une servitude et une gêne, mais un support et une aide à la liberté véritable : et désormais il n’a plus obéi qu'à son cœur ?</p>
+          <p style="txt_Normal">Ce cœur généreux a cessé de battre. Tous ceux qui n'ont pas seulement, admiré le poète, mais connu l'homme, l'ont aimé. Tous ceux qui l'ont aimé le pleurent. Je suis de ceux-là. </p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">M. André Rivoire </p>
+          <p style="txt_Normal">C'était un poète, un vrai, dont le peuple de Paris a salué, hier, respectueusement, les obsèques. Prodigue, généreux, insouciant de ce qui n'était pas la Beauté, il fut toujours prêt à crier secours dès qu'il découvrait une misère ou à proclamer une brusque admiration. Il ne haïssait que les tyrannies, toutes les tyrannies, et bravement, aussitôt, il entrait en bataille, par seul goût du<lb/>risque et du défi. C'est par là peut-être que s'expliquent le mieux les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Et quel prodigieux ouvrier de lettres Il avait tout lu, tout retenu. Ce qui ne l'empêchait pas d'inventer… Au contraire. A la fin de ce dix-neuvième siècle, qui fut celui des grands poètes, il fut l'un des plus dignes de prendre en main le flambeau des illustres disparus.</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">M. Fernand Gregh</p>
+          <p style="txt_Normal">En dépit des apparences, il est assez difficile de situer dans l'évolution de la poésie française le grand indépendant que fut Jean Richepin. Il n'était guère- du Parnasse que par Montparnasse, où il m'a conté avoir beaucoup couru dans sa jeunesse exubérante et bohème.</p>
+          <p style="txt_Normal">On connut, en effet, à la fin du Second Empire, un Parnasse d'inspiration surtout parisienne, issu de certaines pièces de Joseph Delorme et du Baudelaire des <hi style="typo_Italique" rend="italic">Tableaux Parisiens</hi>, et dont le représentant le plus célèbre fut d'abord François Coppée. Coppée et Richepin étaient très amis, et l'étaient restés on se souvient de la preuve héroïque d'amitié que Coppée donna à Richepin en venant voter pour lui, mourant, à l'Académie. Tous les deux étaient forces par leur amour de la ville, qu'ils aimaient jusque dans ses verrues : Coppée chantait surtout les petites gens, et Richepin les pauvres gens.</p>
+          <p style="txt_Normal">C'est en ce sens que ce dernier pourrait se rattacher au Parnasse.</p>
+          <p style="txt_Normal">Au surplus, il constituait à lui tout seul, ou presque tout seul, une école de poésie, qu'il avait appelée l'école des <hi style="typo_Italique" rend="italic">Vivants</hi>. Le nom n'est pas resté, mais il n'importe. L'œuvre seule compte, et<lb/>la théorie ne vaut que pour éclairer de toute œuvre les origines et les tendances. En somme, Jean Richepin a été, entre le <hi style="typo_Italique" rend="italic">Parnasse</hi> et le symbolisme, un moment de la poésie française, romantique par la forme, réaliste par la vision. Et c'est ainsi, je le crois, qu’il apparaîtra dans l'histoire de notre poésie un disciple de Hugo qui, par moments, dans la <hi style="typo_Italique" rend="italic">Chanson du sang</hi>, dans<lb/>la <hi style="typo_Italique" rend="italic">Mer</hi>, dans le <hi style="typo_Italique" rend="italic">Bouc aux enfants</hi> (je cite de mémoire) écrivit des vers dignes de son immense maître, et un contemporain du naturalisme, de Zola, comme lui puissant, comme lui épris des <hi style="typo_Italique" rend="italic">misérables</hi>, et chantre moins de la vie intérieure que de la vie sociale, mais – il ne s'était pas trompé<lb/>– de la Vie.</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">M. Paul Fort</p>
+          <p style="txt_Normal">Jean Richepin fut, dans ses chansons, l'un des poètes le plus près de l'âme.<lb/>populaire il y avait retrouvé les accents de notre folklore, et c'est pourquoi, surtout, je l'aimais et l'admirais.</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">M. Saint-Georges de Bouhélier</p>
+          <p style="txt_Normal">Jean Richepin était un athlète du Verbe. Il ne m'a pas été donné de l’approcher autrement que par hasard, dans des couloirs de théâtre, mais j'admirais l'homme de haute, et fière,<lb/>et martiale prestance, comme j'aimais le poète, si haut en couleurs, si vigoureux sonneur de buccins, si puissant et {2} si abondant en lyrisme Il avait débuté avec la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, un livre écrit sur les grabats de détresse, et qui semble, par moments, comme un procès-verbal de l’Enfer. Ce livre, par lequel il s’opposait au mouvement alors en faveur du Parnasse, avait fait révolution. Il lui avait même valu d’être condamné par les tribunaux de son temps. C’est avec ce livre, comme avec <hi style="typo_Italique" rend="italic">les Caresses</hi> et avec <hi style="typo_Italique" rend="italic">la Mer</hi>, que Richepin peut aborder sans crainte la postérité.</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">M. Albert du Bois</p>
+          <p style="txt_Normal">Avec Jean Richepin, c'est toute une génération qui disparaît une génération dont il serait téméraire de vouloir exprimer d'un seul mot les ambitions ; les tentatives et les efforts. On l'a qualifiée parfois de, « romantique », cette génération de Coppée, de Mendès, de Rostand et de Richepin. Mais si l'on<lb/>entend « romantisme » une certaine exagération des expressions verbales, trahissant un manque de sincérité, ce serait commettre une profonde erreur que de prétendre juger ainsi cea esprits généreux et enthousiastes. Dans leur lyrisme d'animateurs capables de fleurir la vie de précieuses illusions, de<lb/>secouer les cœurs de généreuses colères, ils furent plus sincères, ils furent plus convaincus que ne le sont dans leur scepticisme certains Jeunes sans jeunesse d'aujourd'hui.</p>
+          <p style="txt_Normal">Ce qu'il faut louer dans l'œuvre de Richepin, en plus de la noblesse de l'inspiration, de la générosité des sentiments, ce qu'il faut louer hautement, et, devant les générations nouvelles, louer avec une parfaite certitude de ne point se tromper, c'est sa forme poétique, ce vers de grand Parnassien, ce<lb/>vers solide, taillé en plein cœur de chêne, ce vers dru et sonore, qui toujours souligne le mot essentiel, intelligemment choisi, de son rythme, nettement martelé.</p>
+          <p style="txt_Normal">Cet amour de la forme précieuse, cet art à se servir des ressources du rythme, ne l'avait point empêché d'animer d'une vie passionnée et véhémente les créatures qu'il érigeait en vue de la scène. Son théâtre reste près du cœur de la foule et, ce qui, est très rare, il occupe aussi une place honorée dans la bibliothèque des lettrés.</p>
+          <p style="txt_Normal">Puisse son ombre entendre souvent passer sur « le public » la musique sonore des vers du <hi style="typo_Italique" rend="italic">Chemineau</hi> et du <hi style="typo_Italique" rend="italic">Flibustier</hi>. Mais puisse-t-elle aussi, et surtout, voir les créatures de ses rêves<lb/>Rinalda et Flammeola durant de longues années s'échapper des pages du livre et vivre leurs dramatiques<lb/>aventures, pour l'amateur de belles œuvres, heureux de communier en tête à tête avec une âme généreuse, avec une conscience d'artiste plein de ferveur et de foi.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

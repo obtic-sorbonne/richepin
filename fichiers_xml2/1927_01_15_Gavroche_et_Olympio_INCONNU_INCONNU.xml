@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1927</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1927-01-15</term>
+        <term type="title">INCONNU</term>
+        <term type="author">Gavroche et Olympio</term>
+        <term type="publisher">INCONNU</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Gavroche et Olympio, <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 15 janvier 1927, p.4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La mémoire de Jean Richepin, aux jours charmants de ses « enfances littéraires », était, plus merveilleuse encore dans son « Courrier de Paris » de la Revue Diplomatique, M. Baude de Maurceley, qui trace un spirituel croquis du poète disparu, en donne un exemple typique et fort amusant. Lorsque Richepin avait vingt ans, il suffisait, paraît-il, de réciter devant lui un poème pour qu'il le répétât par cœur, sans broncher, ni d’un mot ni d’une rime. N'eut-il point l'irrévérence, un soir, d'en administrer, la démonstration à Victor Hugo lui-même ? C'était le premier soir qu'il était convié à la table du grand homme, auquel Auguste Vacquerie venait de le présenter. Un autre eût tremblé Richepin ; farouche, plein d'effronterie, risqua, devant Olympio, la plus effarante cabriole intellectuelle</p>
+          <p style="txt_Normal">Hugo, sur la prière de Catulle Mendes, venait de lire une page de vers récemment écrite</p>
+          <p style="txt_Normal">« Pardon, maître, fit audacieusement Jean Richepin, mais ; il me semble bien avoir déjà entendu ou lu ces vers quelque part. » Et il commença de réciter les vers qu'il venait d'entendre tomber des lèvres de Victor Hugo. Celui-ci, fort impressionné d'abord, s'affola ensuite, affirmant que cette page de vers datait de la veille. Tumulte, inquiétude, angoisse chez les personnes présentes. Le maître a pâli il se prend à deux mains ce front puissant que Rodin sculpta. Mlle Drouet, la fidèle amie de Victor Hugo, qui surveilla attentivement et pieusement la vie du magnifique poète, se trouble et va peut-être s'indigner, quand Richepin, tranquille et beau, un sourire triomphant aux lèvres, s'excuse et explique à Hugo que, doué d'une mémoire avantageuse et spéciale, il a pu retenir au passage les vers qu’il avait bien voulu consentir à lire tout à l’heure. Et l’incident fut clos, ainsi. Mais ce ne fut point sans avoir secoué la majesté olympienne de l'auteur de <hi style="typo_Italique" rend="italic">La Légende des Siècles</hi>, à qui il fallut quelques minutes pour se remettre d'une émotion qui faillit l'incommoder.</p>
+          <p style="txt_Normal">Les grands hommes passent, fort justement, pour n'aimer point beaucoup que l'on ait l'air de se moquer d'eux même pour les vénérer de plus près…</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

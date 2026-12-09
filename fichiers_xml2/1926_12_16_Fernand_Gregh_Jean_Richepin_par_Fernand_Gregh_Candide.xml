@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-16</term>
+        <term type="title">Jean Richepin, par Fernand Gregh</term>
+        <term type="author">Fernand Gregh</term>
+        <term type="publisher">Candide</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Fernand Gregh, « Jean Richepin, par Fernand Gregh », <hi style="typo_Italique" rend="italic">Candide</hi>, 16 décembre 1926, p. 3.</head>
+          <p style="txt_Normal">Je l'ai vu sur son lit funèbre il était toujours beau. Sa figure n'était pas celle d'un mort, son teint basané n’avait point pâli. Il reposait. Sa courte barbe frisée, ramenée en avant dans le désordre de l'agonie, et poussée encore par le col de la chemise empesée — ce col qu'il portait toujours bas, largement échancré, pour mieux respirer l'air du ciel, — le faisait ressembler au Hugo embroussaillé des études que Rodin fit à l'eau-forte. Pour préparer son buste immortel. Il apparaissait ainsi, comme Hugo, de la lignée des grands mâles, des Jupiter charmeurs de femmes et adorateurs de l'Eternel Féminin. C'est un bel exemplaire d'humanité qui disparaît. Lui qui, jeune, narguait « les Aryas, ces inventeurs de Dieu », il a vécu pour un dieu, l'Amour, et une déesse, la Poésie. Le dieu l’a comblé, la déesse — en dépit des vicissitudes qu'il y a dans toute vie de poète, — la déesse l'a couronné. Il fut heureux. Il s’en va accompagné d'un long murmure d'affection et d'une admiration où se mêle, il me semble, quelque repentir. « C'est le soir d'un beau jour. »</p>
+          <p style="txt_Normal">Quelque repentir, ai-je dit. Si célèbre, si populaire même qu'il fût, en effet — il était reconnu, salué dans la rue par la foule, et les écoliers du lycée Janson-de-Sailly se le montraient du doigt au coin de la rue de la Tour — il n'avait pas été toujours gâté par la critique des écoles plus récentes, et la jeunesse surtout semblait l'oublier. La mort remet tout au point. Il se fait autour d'un vieillard illustre, quand il meurt, un silence respectueux où tout à coup, après le tumulte contemporain, commence à retentir seule la voix du souvenir. Elle rappelle ce qui fut son beau temps, son âge d'or, l 'époque de sa création encore inouïe et de sa plus verte nouveauté. Soudain le mort rajeunit, comme sa propre dépouille, il se transfigure en se ressemblant, si l'on peut dire, davantage, et il apparaît, selon le beau vers de Mallarmé dont on n'épuise pas en dépit de toutes les citations, de toutes les exhautions, le sens sublime, il apparaît</p>
+          <quote rend="quotation" style="txt_Citation">Tel qu'en lui-même enfin l’Eternité le change.</quote>
+          <p style="txt_Normal">On l'a bien vu, aux articles qui ont paru sur Richepin dès le lendemain de sa dernière nuit. Toutes les épithètes favorables ont monté d'un degré. Et ce n'était pas dû seulement à l'attendrissement naturel des vivants sur les trépassés. Il y avait autre chose : chacun de ceux qui écrivaient sur lui avait fait un effort de synthèse, rassemblé sous ses yeux toute sa vie littéraire, et l'avait revu, par-delà ses dernières œuvres, plus jeune, sinon plus beau, plus farouche, audacieux, rebelle, superbement viril, quand il publiait la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, les <hi style="typo_Italique" rend="italic">Caresses</hi>, les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>, la <hi style="typo_Italique" rend="italic">Mer</hi>. Chacun avait pesé rapidement, dans les justes balances de la postérité que commençait peur lui, le <hi style="typo_Italique" rend="italic">doit</hi> et <hi style="typo_Italique" rend="italic">avoir</hi> de son œuvre. Chacun avait senti, compris, constaté que l’avoir l'emportait et de beaucoup.</p>
+          <p style="txt_Normal">Je viens de sembler peut-être sacrifier un peu facilement ses dernières œuvres. Qu'on ne s'y trompe pas cependant : même dans les <hi style="typo_Italique" rend="italic">Interludes</hi>, surtout dans les <hi style="typo_Italique" rend="italic">Glas</hi>, au triste titre prémonitoire, dans <hi style="typo_Italique" rend="italic">Mes Paradis</hi>, encore plus dans la <hi style="typo_Italique" rend="italic">Bombarde</hi>, le livre de lui que Richepin préférait, j'estime au contraire qu'on trouve des vers dignes d'être admirés. Mais quand ils parurent, s'il était habitué à sa voix, on connaissait sa manière, ses procédés, ses tics — tout le monde en a. On ouvrait le livre : « C'était du Richepin. » On lisait et on classait.</p>
+          <p style="txt_Normal">C'est ainsi que, pour prendre un grand exemple — Albert Thibaudet le disait justement ici-même, et je suis heureux de cette rencontre sur un point capital — les derniers livres de Hugo furent lus d'abord avec quelque distraction — « c'était du Hugo » —, alors qu'ils égalent et peut-être dépassent des livres de sa jeunesse et plus célébrés. Un grand artiste, justement parce qu'il est un grand artiste, ne remet presque jamais les pas dans ses pas. Mais quand il a vécu vieux, on l'a suivi longtemps, on s'y est un peu essoufflé, — et on le laisse volontiers s'enfoncer quasi seul, comme un roi Lear, dans les vastes étendues qui le mènent à la mort.</p>
+          <p style="txt_Normal">Il me souvient d'avoir risqué, dans une première et lointaine Etude sur Victor Hugo, l'idée que le livre de Hugo, si simplement et si magnifiquement intitulé de cette syllabe infinie, Dieu, était encore inédit, qu'il serait un jour comme inventé, et qu'on découvrirait alors des pages de toute beauté, je me réjouis d'avoir été bon prophète — oh ! sans mérite : il suffisait de le lire pour lui rendre justice — et je crois même que le jour est venu.</p>
+          <p style="txt_Normal">Ainsi, les proportions gardées — Richepin était un disciple de Hugo, il eût pu choisir plus mal son maître — on fera un jour des découvertes dans les <hi style="typo_Italique" rend="italic">Glas</hi>, dans <hi style="typo_Italique" rend="italic">Mes Paradis</hi> ou dans la <hi style="typo_Italique" rend="italic">Bombarde</hi>.</p>
+          <p style="txt_Normal">Mais enfin, quand on veut parler de Richepin lyrique, on pense tout de suite, et on pensera surtout aux quatre volumes de sa jeunesse, et d'abord à la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. À jeter sur elle un regard d'ensemble, on se rend compte qu'elle méritait tout son succès. Il y avait en elle de l’inentendu, Depuis Mathurin Régnier, plus satirique, depuis Villon si lointain et Rutebeuf encore plus lointain, personne, comme Richepin, n'avait donné la parole à la pègre. A peine pourrait-on signaler comme ses précurseurs immédiats, Baudelaire qu'il admirait fort, dans <hi style="typo_Italique" rend="italic">Le Vin des Chiffonniers</hi> ou <hi style="typo_Italique" rend="italic">Le Vin de l’Assassin</hi>, et un poète mort en 1822 et qui avait eu un éclair de génie en 1830, le Barbier de la <hi style="typo_Italique" rend="italic">Curée</hi>. Lui aussi, Richepin chantait la « sainte canaille » Et si les dieux de l'Olympe — témoins Chénier et l'éternel Hugo — sont un plus beau thème que les escarpes de « fortifs », — il ne faut pas mépriser les motifs d'inspiration qu'un poète au cœur fraternel peut trouver dans la fréquentation de la plus basse plèbe. Nous savons depuis longtemps qu'il y a une beauté jusque dans Suburre.</p>
+          <p style="txt_Normal">Ce n'est point le hasard qui met ce mot sous ma plume ; c'est, comme disait Montesquieu : « la nature des choses ». Jean Richepin était essentiellement un Latin.</p>
+          <p style="txt_Normal">Du Latin il a la clarté un peu crue, la carrure, la cambrure, la couleur — les Grecs ont la lumière — la cernure énergique de l'adjectif, l'éloquence native, — et les mille tours de la rhétorique.</p>
+          <p style="txt_Normal">Avec son teint bronzé, ses cheveux crêpelés, son corps et son air de gladiateur, c'était un Latin d'Afrique, un Romain de Mauritanie, un citoyen d'Hippone ou de Rusicada, quelque chose comme un contemporain de saint Augustin, nourri des lettres antiques, moins de Virgile d'ailleurs que de Lucain et de Juvénal, et demeuré païen. On le voit très bien faisant une lectio devant un auditoire de belles Romaines coiffées à l'Agrippine ou à la Julia Domna. Et n'est-ce pas ainsi d'ailleurs qu'il a fini, en le durer, comme disent les Anglais, c'est-à-dire en conférencier ?</p>
+          <p style="txt_Normal">Mais — et c'est ce qui complète sa figure changeante et riche en aspects différents — Richepin était aussi un gamin de Paris, un gavroche à origine sans doute tzigane, mais complètement naturalisé montmartrois ou montourigen. Il me disait un jour qu'il avait passé la Commune à Paris, et il ajoutait qu'à travers le désordre de ce temps, grâce à la jeunesse qui bouillait en lui, il ne s'était jamais tant amusé, courant Paris du matin au soir et regardant de tous ses veux. Quoi d'étonnant à cela ? Gavroche est dans la révolution comme dans son élément. Lui, l'enfant de la rue, il en devient, soudain, le maître. Quel plaisir ! C'est en chantant qu'il meurt.</p>
+          <p style="txt_Normal">Cette part de l'œuvre de Richepin — qui a inspiré, je le, crois fermement les chansons souvent admirables d'Aristide Bruant, lequel aurait dû s'appeler Aristide Truand, — cette part populaire où Gavroche a collaboré avec un normalien rompu à toute la technique du style et du vers — demeurera. On récitera toujours la ballade de Navet :</p>
+          <quote rend="quotation" style="txt_Citation">Ce marloupathe pâle et mince</quote>
+          <quote rend="quotation" style="txt_Citation">Se nommait simplement Navet.</quote>
+          <quote rend="quotation" style="txt_Citation">Navet mangeait plus qu'il n'avait...</quote>
+          <p style="txt_Normal">et les <hi style="typo_Italique" rend="italic">Bains à quatre sous</hi> (mais les verrons-nous a ce prix fabuleux ?)</p>
+          <quote rend="quotation" style="txt_Citation">Et les Batignollais verront toujours des vignes...</quote>
+          <p style="txt_Normal">Latin de Numidie, Parisien de la Butte ou de Montparnasse, Jean Richepin aura été au théâtre tout simplement un romantique, un romantique pur sang. Ses grandes « machines », <hi style="typo_Italique" rend="italic">Par le Glaive</hi>, <hi style="typo_Italique" rend="italic">Vers la Joie</hi>, <hi style="typo_Italique" rend="italic">La Martyre</hi>, sont issues directement de Hugo ; même le <hi style="typo_Italique" rend="italic">Chemineau</hi>, en dépit de son côté un peu romance, vient du <hi style="typo_Italique" rend="italic">Théâtre en Liberté</hi> à travers la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Et si le délicieux Monsieur Scapin, par-delà Banville, relève de Regnard, n'oublions pas que les romantiques pardonnaient à Molière — leur bête noire était Racine — et qu'au fond le vers du théâtre romantique, c'est le vers de Molière et de Regnard aéré et brisé.</p>
+          <p style="txt_Normal">Jean Richepin laisse, d'abord, le souvenir d'un homme qui fut parfaitement beau et parfaitement bon, et puis une légende, une légende pleine de pittoresque, qui ornera l'histoire littéraire de la fin du XIX<hi style="typo_Exposant" rend="sup">e</hi> siècle.</p>
+          <p style="txt_Normal">Il laisse enfin une œuvre abondante, variée, solide, puissante, sanguine, verveuse, proche de l'âme du peuple, allumée à la cime d'une flamme, et qui marquera dans l'histoire entre le Parnasse, et le Symbolisme un moment de la poésie française oui fut vraiment le sien.</p>
+          <p style="txt_Normal">Fernand GREGH.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-18</term>
+        <term type="title">Hommage à Jean Richepin – Jean Richepin familier</term>
+        <term type="author">Francis de Croisset</term>
+        <term type="publisher">Le Figaro, supplément littéraire du dimanche</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Francis de Croisset, « Hommage à Jean Richepin – Jean Richepin familier » <hi style="typo_Italique" rend="italic">Le Figaro, supplément littéraire du dimanche</hi>, 18 décembre 1926, p. 1.</head>
+          <p style="txt_Normal">–– Aimez-vous Shakespeare ? me demanda-t-il.</p>
+          <p style="txt_Normal">Je ne répondis pas tout de suite, intimidé. Je m'étais lié avec Jacques Richepin d'une amitié que vingt années n'ont pas démentie, et il m'avait conduit chez son père.</p>
+          <p style="txt_Normal">II était assis dans un fauteuil gothique. La fenêtre, ouverte sur un petit jardin, laissait entrer le printemps de Paris. Frisée, sa barbe de Jupiter pompéien bouclait autour d'un visage de bronze clair, où brillaient des yeux impérieux et tendres. Il souriait d'un sourire qu'on n'inventera plus et qui vous offrait du bonheur. Une robe de chambre rouge l'enveloppait comme d'une flamme. Je savais qu'il était près de la cinquantaine, mais mes vingt ans éblouis contemplaient sa jeunesse.</p>
+          <p style="txt_Normal">––Eh bien, reprit-il, martelant le bureau de son poing – une petite main cuivrée et solide, bosselée de bagues – eh bien, aimez-vous Shakespeare, oui ou non ?</p>
+          <p style="txt_Normal">Jacques Richepin, assis sur la table, me regardait, amusé.</p>
+          <p style="txt_Normal">– Oui, répondis-je résolument, j'aime Shakespeare. Pourquoi ?</p>
+          <p style="txt_Normal">– Parce que l'humanité, tonna Richepin, se divise en deux catégories ceux qui aiment Shakespeare et les mufles. Banville m'a accueilli avec cette phrase-là. C'est une pierre de touche.</p>
+          <p style="txt_Normal">II se leva, rit d'un rire lumineux et gai, sonna et dit :</p>
+          <p style="txt_Normal">– Monsieur aime Shakespeare. Il déjeunera avec nous.</p>
+          <p style="txt_Normal">Ce premier déjeuner fut un enchantement. Richepin savait tout. Il embellissait chaque plat d'une anecdote ou d'un souvenir. Sa conversation fulgurante faisait de la lumière sur la nappe. Je me rappelle avec ravissement la salade que nous mangeâmes, car, à propos de son huile, qui lui venait de Provence, il nous raconta un pèlerinage gitane aux Saintes-Maries-de-la-Mer, fit surgir les murailles d'Aigues-Mortes, dressa une armée de cyprès, fit apparaître des taureaux avec leurs gardians et acheva sa salade sur des vers de Mistral ! Et je me souviens aussi qu'il m'offrit des figues, car elles l'incitèrent à nous parler de Heredia, de Pierre Louys et d'Homère !</p>
+          <p style="txt_Normal">Il interrompait une citation par un vieux refrain, car il était bourdonnant de souvenirs et de chansons comme, l'été, les lauriers sont pleins de rayons et d'abeilles. Il savait toutes les chansons méditerranéennes, qu'elles fussent françaises, italiennes, arabes ou espagnoles, et, avec son grand air de contrebandier, il les chantait de sa voix latine, à la fois sonore et douce. </p>
+          <p style="txt_Normal">Prodigieuse, sa culture amoureuse et vivante fondait le passé dans le présent. Il aimait tant les poètes que, disparus, il les ressuscitait. Il ne tenait pas compte de la mort qui, hélas ne semblait pas faite pour lui. Il savait que Shakespeare était mort, mais je crois bien qu'il n'y a jamais cru et, s'il parlait de Ponchon comme d'un ami, il parlait d'Horace comme d'un camarade. Il avait vénéré Hugo et Mistral, aimé Banville et Verlaine, mais, dédaigneux des siècles, il avait une façon de parler de Lucrèce ou d'Ovide à vous faire croire qu'ils allaient entrer. Sans doute, dans une vie antérieure, avait-il, sous les colonnes du Parthénon, devisé avec Platon des dieux immortels, ces beaux dieux athlétiques auxquels il ressemblait.</p>
+          <p style="txt_Normal">Je revois, les yeux brouillés de larmes, la lumière de ce clair déjeuner. Mais ce sont toutes les minutes que j'ai vécues auprès de mon cher et bon maître que j'évoque, le cœur déchiré. Il était si simple, si humain, si chaleureux Il aurait inventé la bonté. Un peu anxieuse, sa première phrase était toujours Que puis-je faire pour vous ? » Et le seul moyen de le rasséréner était de lui demander un service.</p>
+          <p style="txt_Normal">Mais il était trop viril pour ne pas savoir haïr. Il haïssait tout ce qui est laid : le mensonge, l'hypocrisie, l'avarice, la lâcheté. Il détestait tout cela avec une indignation lyrique où il entrait encore plus de surprise que de colère. Surtout, il y entrait une incroyable jeunesse. Il avait gardé ce que Fernand Gregh a appelé le don d'enfance C'est dire à quel point il était optimiste. Il était mieux que joyeux il était insouciant. Pour lui, le bonheur, c'était toujours, un projet, et la vie, une improvisation.<lb/>A près de soixante ans, il aimait encore les jeux, et je l'ai vu, prêchant d'exemple, qui enseignait aux enfants à sauter à la perche Aujourd'hui, l'on écrirait de Richepin qu'il fut sportif, mais c'est un qualificatif que son allégresse dépassait. </p>
+          <p style="txt_Normal">C'est au grand air qu'il était le plus merveilleux. A Paris, il avait beau bomber le torse, il s'y trouvait à l'étroit il avait toujours l'air d'un dieu en vacances ! A la campagne, ce grand poète naturel retrouvait sa liberté. Il a écrit sur la mer les plus beaux vers qu'elle ait inspirés, mais il disait d'elle les plus belles choses qu'on ait jamais dites. Sa présence grandissait un paysage. En Provence, où j'ai passé des jours à ses côtés, il composait à lui seul une églogue. Il savait le nom de toutes les fleurs et, comme d'autres potinent sur les femmes, sur chacune d'elles il racontait une histoire. Il savait comment on vanne le blé, fane le foin, vendange les raisins et, par les belles nuits d'été, il vous faisait de telles confidences sur les étoiles que, lorsqu'il vous disait bonsoir, on croyait qu'il y remontait II y avait en lui un bohème, un laboureur, un vigneron, un marin et un chasseur subtil comme un braconnier. Personne n'a été plus amoureux de la nature et plus près d'elle. Quand, tout seul, les bras croisés, embroussaillé de sa magnifique crinière, il contemplait un champ ou un coin de forêt, il semblait avoir poussé là, avec les blés ou, avec les arbres, et tenant au sol de France comme par des racines.</p>
+          <p style="txt_Normal">Francis de Croisset</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

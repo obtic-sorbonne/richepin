@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1927</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1927-01-09</term>
+        <term type="title">Lettre de Paris - Jean Richepin</term>
+        <term type="author">Guy de Montgailhard</term>
+        <term type="publisher">L’Avenir des Hautes-Pyrénées</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Guy de Montgailhard, « Lettre de Paris - Jean Richepin », <hi style="typo_Italique" rend="italic">L’Avenir des Hautes-Pyrénées</hi>, 9 janvier 1927, p. 2.</head>
+          <p style="txt_Normal">Notre dernier grand poète est mort. Le continuateur de la lignée merveilleuse, qui va de François Villon à Victor Hugo, en passant par Lamartine, par Banville, par Verlaine, qui résumait l’esprit, le cœur et le génie national, s’est éteint en pleine force, en plein travail, comme une lampe encore vigoureuse, qu’un souffle pernicieux éteignit. </p>
+          <p style="txt_Normal">Son œuvre demeurera entière et robuste, comme il le fut lui-même dans toutes les activités littéraires. Prose et poésie, théâtre, journalisme, romans, conférences, le virent tour à tour donner la mesure d’un talent entier, qui fulgura au-dessus du niveau banal de la littérature imposée par la mode, la politique ou le souci de la popularité. Sa force, son énergie personnelle, embrassèrent toutes les formes, et ses moindres articles demeureront un exemple parfait de style et de pensée que nos littérateurs actuels atteindront difficilement. </p>
+          <p style="txt_Normal">Il avait un passé splendide : né à Médéa, le 9 février 1849, Jean Richepin entra à l’Ecole Normale, et le Lycée de Douai, où il fit ses premières études, garde pieusement ses vers de début, qui datent de 1865. On connaît ses luttes, je dirai ses prisons, car sa <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> fut poursuivie et lui valut une condamnation : peut-être également la notoriété. <hi style="typo_Italique" rend="italic">Les Blasphèmes</hi>, qui suivirent, ne lui attirèrent point la sympathie de la critique. Mais que d’œuvres superbes parurent en suite !... Je cite au hasard : <hi style="typo_Italique" rend="italic">La Mer</hi>, ce chef-d’œuvre impérissable ; <hi style="typo_Italique" rend="italic">Mes paradis </hi>; <hi style="typo_Italique" rend="italic">L’Etoile</hi> ; <hi style="typo_Italique" rend="italic">Nana Sahib</hi> ; <hi style="typo_Italique" rend="italic">Le Flibustier</hi>, qui demeurera éternellement à notre répertoire national ; <hi style="typo_Italique" rend="italic">Par le Glaive</hi> ; <hi style="typo_Italique" rend="italic">la Martyre</hi> ; <hi style="typo_Italique" rend="italic">le Chemineau</hi>, autres pièces immortelles ; et, en prose, ces livres merveilleux : <hi style="typo_Italique" rend="italic">Miarka</hi>, <hi style="typo_Italique" rend="italic">Césarine</hi>, <hi style="typo_Italique" rend="italic">la Glu</hi>, qui, portées à la scène, connurent et connaîtront des succès définitifs. </p>
+          <p style="txt_Normal">Jean Richepin, admirable prosateur, restera notre dernier grand poète, celui qui fit chanter la langue française avec des accents non morbides, non empruntés à la mode infâme des arrivistes qui ne composent que d’après le goût imposé par la veulerie contemporaine ou le souci de plaire aux métèques qui nous ont envahis.</p>
+          <p style="txt_Normal">Guy de Montgailhard</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

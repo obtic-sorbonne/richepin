@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1927</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1927-02-27</term>
+        <term type="title">Le Cinéma</term>
+        <term type="author">Saint Gilles</term>
+        <term type="publisher">Revue française politique et littéraire</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Saint Gilles, « Le Cinéma », <hi style="typo_Italique" rend="italic">Revue française politique et littéraire</hi>, 27 février 1927, p. 25.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Au lendemain de la mort de Jean Richepin, il est émouvant de voir revivre sur l’écran la silhouette généreuse de l’un de ses héros les plus populaires. On a tiré du <hi style="typo_Italique" rend="italic">Chemineau</hi> un film intéressant, traité dans une note large, saine et riche du lyrisme qui anime les pages du drame.</p>
+          <p style="txt_Normal">Les sites admirables de la verte Normandie offraient aux réalisateurs leurs cadres divers et pittoresques. Ils ont su les utiliser pour encadrer avec art l’aventure de Toinette et du « coureur de grands chemins » que Richepin conta dans une langue savoureuse et colorée.</p>
+          <p style="txt_Normal">Toinet, le fils du chemineau, reconnu par un brave homme, grandit heureux, jusqu’à ce qu’il s’éprenne de la douce Aline, fille de maître Pierre. Celui-ci, dur aux autres comme à lui-même, refuse son consentement au mariage.</p>
+          <p style="txt_Normal">Le chemineau revient au village. En échange d’un service rendu, il exige du terrible fermier l’union de Toinet et d’Aline. Puis, ayant dicté sa volonté, il reprend la grand’route et marche vers l’immense horizon qui l’attire irrésistiblement.</p>
+          <p style="txt_Normal">Il était nécessaire, pour assurer la continuité de l’action, de créer une période de transition qui n’existe pas dans le drame. La production est d'ailleurs ornée de détails séduisants. La vie campagnarde, avec ses joies trop brèves, ses peines si rudes et ses haines parfois farouches, est dépeinte habilement. L’interprétation est suffisante avec Denise Lorys qui montre de la simplicité et de l’émotion. Chemineau alerte et d’impressionnante carrure, Henri Baudin donne un certain relief au héros de Richepin.</p>
+          <p style="txt_Normal">Saint-Gilles.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

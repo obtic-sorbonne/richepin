@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-15</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Bulletin municipal officiel de la ville de Paris</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Jean Richepin », <hi style="typo_Italique" rend="italic">Bulletin municipal officiel de la ville de Paris</hi>, 15 décembre 1926, p. 5323.</head>
+          <p style="txt_Normal">M. le Président. — Messieurs, je suis assuré d'interpréter vos sentiments unanimes, ceux de notre population tout entière en associant le Conseil municipal à la douleur de la famille du maître Jean Richepin et au deuil des lettres françaises.</p>
+          <p style="txt_Normal">M. d'Andigné. — Très bien !</p>
+          <p style="txt_Normal">M. le Président. — Poète, romancier, dramaturge. Jean Richepin s'est révélé, à travers des œuvres d'une extraordinaire diversité, comme un des plus prestigieux ouvriers de notre langue. Il est de ceux qui ont accru de joyaux inestimables le magnifique patrimoine artistique de notre pays. En votre nom, j'incline devant sa mémoire l'hommage ému des regrets de Paris, de son admiration et de sa gratitude. (Très bien ! Très bien !)</p>
+          <p style="txt_Normal">M. Raoul Brandon. — Très bien !</p>
+          <p style="txt_Normal">M. le Préfet de la Seine. - J'associe l'Administration à l'hommage qui vient d'être rendu par M. le Président, au nom de l'Assemblée, à la mémoire du grand Français qui vient de disparaître et qui, pendant un demi-siècle, a si puissamment contribué à maintenir l'auréole de gloire au front de la Cité. (Très bien !)</p>
+          <p style="txt_Normal">M. André Gayot. — M. le Président de la 4e Commission comptait, je le sais, associer la Commission de l'Enseignement et des Beaux-arts à l'hommage qui vient d'être rendu à la mémoire de Jean Richepin.</p>
+          <p style="txt_Normal">En son absence momentanée, et au nom de la 4e Commission toute entière, permettez-moi, bien que nouveau venu dans cette Assemblée, de joindre nos regrets unanimes, à ceux qui viennent d'être exprimés à l'occasion de la mort du grand poète qui vient de disparaître et qui honora magnifiquement les lettres françaises dans toutes les branches où sa prodigieuse activité se manifesta. (Très bien ! Très bien !)</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

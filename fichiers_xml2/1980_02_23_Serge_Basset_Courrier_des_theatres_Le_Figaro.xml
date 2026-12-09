@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1902</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1980-02-23</term>
+        <term type="title">« Courrier des théâtres</term>
+        <term type="author">Serge Basset</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Serge Basset, « Courrier des théâtres, <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 23 février 19802, p. 4.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Une autre lettre que M. Henry Bataille vient d'adresser à M. Jean Richepin : </p>
+          <p style="txt_Normal">Monsieur, </p>
+          <p style="txt_Normal">« Il y a masques et masques, » comme dit fort bien M. Serge Basset. Le mot Masque est pris par moi dans un sens figuré et extrêmement général. Mais c'est une image qui fait le fond même de ma pièce, et vous comprendrez que j'y tienne. </p>
+          <p style="txt_Normal">Ah ! comment les auteurs dramatiques feront-ils, dans cent ans, pour trouver un titre vierge ? Toutefois, — et en attendant, — si vous avez en cartons une pièce portant ce titre, il est bien naturel que, de votre côté, vous n'y changiez rien. Et, pour ma part, je tiens à dire que, le jour où cette pièce sera représentée, je serai simplement heureux de voir mon titre renouvelé par le très cher poète des <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. </p>
+          <p style="txt_Normal">Henry Bataille. </p>
+          <p style="txt_Normal">Le temps est loin — heureusement ! — où sur une rencontre fortuite d'idées, d'images ou de titres, les poètes, selon le joli mot de Ménage, se jetaient leur Muse à la tête !...</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-16</term>
+        <term type="title">N’écrivez jamais !</term>
+        <term type="author">Dangeau</term>
+        <term type="publisher">La Petite Gironde</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Dangeau, « N’écrivez jamais ! » <hi style="typo_Italique" rend="italic">La Petite Gironde</hi>, 16 décembre 1926, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">En mars 1848. Victor Hugo adressait aux électeurs parisiens une proclamation commençant en ces termes : </p>
+          <p style="txt_Normal">« Je ne me présente pas. A quoi bon ? Tout homme ayant écrit une page, sa vie y est naturellement présente, s'il y a mis sa conscience et son cœur. » </p>
+          <p style="txt_Normal">En son temps, cette phrase fit quelque peu sourire. Mais les électeurs de Vervins, qui ne la connaissaient évidemment pas, en appliquèrent rigoureusement l'esprit au poète Jean Richepin, en 1914, lorsqu’il fut candidat contre Pascal Ceccaldi. </p>
+          <p style="txt_Normal">Ah ! tu viens ici défendre l'ordre, la prospérité, la patrie, toutes les institutions sacrées ? Eh bien ! mon gaillard, nous allons savoir ce qu'il faut vraiment penser de tes déclarations. Tu as écrit plus d'une page ta vie y est naturellement présente. Nous allons l'y chercher ! </p>
+          <p style="txt_Normal">Et en avant, les déclamations contre la société de la « <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> », la rhétorique impie des « Blasphèmes ». Défenseur des mœurs, toi, l’écrivain condamné à un mois de prison pour les avoir outragées ! Evidemment, quand Jean Richepin s'était embarqué sur cette galère, il ne se doutait pas de ce que des lutteurs politiques peuvent tirer des œuvres d'un adversaire. On le lui fit bien voir. Ses fantaisies les plus oubliées, celles qu’il avait rimées des soirs de jeunesse pour l'amusement de compagnons jeunes comme lui et où il avait mis le plus de sa truculence laborieuse et de sa « haulte gresse » de normalien en goguette, on les déterra, on les chuchota aux électeurs, on les lui jeta à la face. Il y a encore dans ce pays radical des femmes qui vont à l'église. Le candidat de l’ordre leur apparut vite comme un suppôt du diable, un bohémien voleur d'enfants, un ennemi de la propriété et des gendarmes, un réprouvé, etc.</p>
+          <p style="txt_Normal">A quoi Richepin avait beau répondre en montrant ses titres bourgeois, l’Académie, la Légion d'honneur, peu s'en fallait qu'on crût à un déguisement.</p>
+          <p style="txt_Normal">Il était parti de Paris avec un état-major de jeunes gens qui croyaient aller à une facile et brillante croisade et n'étaient pas fâchés de montrer à des politiciens professionnels comment les pactes entendent la politique quand ils s'y mettent. </p>
+          <p style="txt_Normal">Ces messieurs imitèrent abondamment Ceccaldi et ses amis de Béotiens et autres gentillesses littéraires Mais ceux-ci s’en fichaient. Il ne s’agissait pas de littérature, mais de mandat.</p>
+          <p style="txt_Normal">***</p>
+          <p style="txt_Normal">Les réunions données par le pauvre écrivain d'abord assez calmes, seulement empoisonnées d'une sorte de curiosité épaisse et un peu gouailleuse, devinrent vite houleuses, puis tout à fait hostiles. Richepin était un conférencier éblouissant qui hypnotisait littéralement les auditrices des Annales. Mais, en s'adressant au peuple il avait cru devoir changer de manière, lui parler sa langue ou ce qu’il croyait sa langue. Ce n'était pas ce qu'on attendait de lui. Un académicien, on pensait qu'il allait parler tout en sucre. Pas du tout. Il s'efforçait de s'exprimer comme les autres. Alors, A quoi bon ? Et on lui répondait par des grossièretés. Si bien qu’un jour, exaspéré par des hurlements que sa voix n’arrivait pas à couvrir, il remplaça la parole par le geste et adressa à cet auditoire ce que les militaires appellent une basane. Alors, ce fut fini. Cette gaminerie, qui aurait plu au « Chat-Noir », parut scandaleuse dans une réunion, et ses adversaires l'exploitèrent de main de maître. La bataille était perdue, et c'était non pas Richepin, mais la littérature qui était vaincue. </p>
+          <p style="txt_Normal">DANGEAU</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

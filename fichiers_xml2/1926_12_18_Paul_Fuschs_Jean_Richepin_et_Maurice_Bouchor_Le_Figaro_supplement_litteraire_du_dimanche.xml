@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-18</term>
+        <term type="title">Jean Richepin et Maurice Bouchor</term>
+        <term type="author">Paul Fuschs</term>
+        <term type="publisher">Le Figaro, supplément littéraire du dimanche</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Paul Fuschs, « Jean Richepin et Maurice Bouchor », <hi style="typo_Italique" rend="italic">Le Figaro, supplément littéraire du dimanche</hi>, 18 décembre 1926, p. 2.</head>
+          <p style="txt_Normal">Etranges détours de la destinée ! II a suffi des hasards d'une rencontre, d'une relation commune, d’une même passion pour la poésie, d'un semblable goût de l’aventure et du feu de la jeunesse pour cimenter la pure et forte amitié qui lia deux êtres aussi dissemblables que le furent Jean Richepin et Maurice Bouchor. Ils différaient totalement. L'un, fils du soleil, aux yeux de braise, à la chevelure noire et broussailleuse ; l'autre, venu des pays du Nord, regard clair, barbe blonde et soyeuse ; le premier, brûlé par l'amour exclusif de la vie, volontiers dressé alors contre les lois divines et humaines le second, ardent aussi mais tendre surtout et, dès la jeunesse, hanté par l'attrait du mystère. Nulle amitié, pourtant, ne fut plus complète, plus profonde. Pendant de longues années, Jean Richepin et Maurice Bouchor vécurent côte à côte, partageant même parfois le même logis. Ils connurent les mêmes plaisirs, ils<lb/>mirent en commun tous les rêves de la Vingt-cinquième année. Avec Raoul Ponchon et Paul Bourget. Ils formèrent, il y a bientôt un demi-siècle, l'étrange quatuor qui fait déjà figure légendaire dans l'histoire des lettres. Paul Bourget, dans « Soirée de jeunes gens » (<hi style="typo_Italique" rend="italic">Les Aveux</hi>), a évoqué ces heures d'ardente jeunesse :</p>
+          <quote rend="quotation" style="txt_Citation">Ce soir-là, nous étions quatre bons camarades,</quote>
+          <quote rend="quotation" style="txt_Citation">Tous jeunes, tous joyeux et liés très longtemps</quote>
+          <quote rend="quotation" style="txt_Citation">Pour avoir en commun, depuis sept ou huit ans,</quote>
+          <quote rend="quotation" style="txt_Citation">Connu bien des jours gais et bien des jours maussades,</quote>
+          <quote rend="quotation" style="txt_Citation">……………………………………………………………………………….</quote>
+          <quote rend="quotation" style="txt_Citation">Exaltons-nous, et fous d’émotions lyriques</quote>
+          <quote rend="quotation" style="txt_Citation">Comme un mangeur d’opium tenant nos yeux ouverts,</quote>
+          <quote rend="quotation" style="txt_Citation">Laissons-nous enlever, dans les mondes féériques !</quote>
+          <quote rend="quotation" style="txt_Citation">Des vers ! Des vers ! Qui sait encore de beaux vers ?...</quote>
+          <p style="txt_Normal">Et c’est le poète d’<hi style="typo_Italique" rend="italic">Edel</hi>, aussi, qui a tracé ce portrait de Richepin :</p>
+          <quote rend="quotation" style="txt_Citation">Le poète Chambœuf, lui, n’a pas vingt-sept ans :</quote>
+          <quote rend="quotation" style="txt_Citation">Un type étrange, un nez carré, de belles dents,</quote>
+          <quote rend="quotation" style="txt_Citation">Un tas de cheveux noirs bouclés, des yeux de cuivre ;</quote>
+          <quote rend="quotation" style="txt_Citation">En art, comme ne morale, il n’a qu’une loi : vivre,</quote>
+          <quote rend="quotation" style="txt_Citation">Être intense ! Il s’est fait jeter dans un cachot</quote>
+          <quote rend="quotation" style="txt_Citation">Pour son premier recueil, un livre amer et chaud</quote>
+          <quote rend="quotation" style="txt_Citation">Où tout le Paris bas – voyou, fille, bohème</quote>
+          <quote rend="quotation" style="txt_Citation">– Parlait sa langue crue et poussée à l’extrême,</quote>
+          <quote rend="quotation" style="txt_Citation">C’est le Caracalla du Louvre, trait pour trait ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et cet oseur, qui fait de lui ce qu’il lui plait,</quote>
+          <quote rend="quotation" style="txt_Citation">Energique et taillé, pour la lutte, en athlète,</quote>
+          <quote rend="quotation" style="txt_Citation">Serait clown ou tribun s’il n’était pas poète.</quote>
+          <p style="txt_Normal">Les ans ont passé, la vie les a séparé ces jeunes hommes dont chacun, à sa manière, devait se faire un grand nom dans les lettres, et voici que celui dont la forte carrure semblait défier le temps est parti le premier !</p>
+          <p style="txt_Normal">Maurice Bouchor, parvenu au terme d’une longue carrière ; toute consacrée au culte et à l’expression de l’idéal le plus élevé, est en train de faire le bilan de son œuvre, d’en composer une anthologie.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

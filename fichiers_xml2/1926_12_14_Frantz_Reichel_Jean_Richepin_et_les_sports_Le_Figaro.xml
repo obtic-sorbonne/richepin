@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1926</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1926-12-14</term>
+        <term type="title">Jean Richepin et les sports</term>
+        <term type="author">Frantz-Reichel</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Frantz-Reichel, « Jean Richepin et les sports »<hi style="typo_Italique" rend="italic">, Le Figaro</hi>, 14 décembre 1926, p. 6.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Avec Jean Richepin, les sports perdent le plus sincère, le plus enthousiaste de leurs amis, et le poète qui les a le mieux chantés. Jean Richepin avait été d'ailleurs et était un magnifique athlète. C'est avec passion qu'il avait pratiqué les exercices physiques les plus variés et les plus hardis, car il avait le culte de son corps et la passion de la vigueur, de la souplesse, de la vitesse. Il trouvait nobles, de forte et saine éducation, les jeux du muscle, et surtout les sports de combat qui mettent a l'épreuve l'énergie et le courage, les forment et les trempent. Il avait par la pratique des exercices acquis une magnifique prestance dont il était fier, et qui faisait l’admiration de ses camarades de l'Ecole normale. </p>
+          <p style="txt_Normal">Jusqu'à son dernier jour il s'adonna à la pratique quotidienne de la culture physique afin de garder à ses muscles une vigueur et une élasticité qui lui permettaient, à 78 ans, de se mesurer sans ridicule avec ses enfants et petits-enfants. Lorsque Pierre de Coubertin engagea, en 1887, la campagne en faveur de la renaissance des exercices physiques de plein air, Jean Richepin mit sa lyre, son enthousiasme, son éloquence entraînante au service d'une cause qu'il n'a cessé de servir par les vers et par l'exemple. Dans une remarquable étude consacrée à la littérature sportive contemporaine, et aux poètes du sport, Alphonse Séché a recueilli quelques-uns des poèmes dans lesquels Jean Richepin célébra l'ivresse des efforts physiques. De l'un d'eux, la Statue vivante, écrit en 1902, détachons ces quelques strophes débordantes d'allégresse :</p>
+          <quote rend="quotation" style="txt_Citation">Je les plains, les purs cerveaux</quote>
+          <quote rend="quotation" style="txt_Citation">À leur seul culte dévots,</quote>
+          <quote rend="quotation" style="txt_Citation">Ignorant ce que tu vaux</quote>
+          <quote rend="quotation" style="txt_Citation">Et ta noble gymnastique,</quote>
+          <quote rend="quotation" style="txt_Citation">Ô corps qu’ils ont en mépris</quote>
+          <quote rend="quotation" style="txt_Citation">Et dont je dirai le prix,</quote>
+          <quote rend="quotation" style="txt_Citation">Corps sain, vigoureux, bien pris,</quote>
+          <quote rend="quotation" style="txt_Citation">Dur, souple, agile, élastique !</quote>
+          <quote rend="quotation" style="txt_Citation">………….</quote>
+          <quote rend="quotation" style="txt_Citation">Être, au long d’un jour entier,</quote>
+          <quote rend="quotation" style="txt_Citation">Chasseur, rameur, chalutier ;</quote>
+          <quote rend="quotation" style="txt_Citation">Faire, ainsi qu’un du métier,</quote>
+          <quote rend="quotation" style="txt_Citation">Des haltères, du trapèze ;</quote>
+          <quote rend="quotation" style="txt_Citation">Sans peur d’y casser ses os,</quote>
+          <quote rend="quotation" style="txt_Citation">Voler comme les oiseaux,</quote>
+          <quote rend="quotation" style="txt_Citation">Prendre les airs pour des eaux</quote>
+          <quote rend="quotation" style="txt_Citation">Où l’on flotte et plus ne pèse ;</quote>
+          <p style="txt_Normal">Ce poème, Jean Richepin le dit, avec quelle ardeur, quelle exaltation, le 31 mai 1923, au cours d'une soirée que le Comité National des Sports avait organisée pour commémorer le 35° anniversaire du Comité Jules Simon, fondé sur l'initiative du baron Pierre de Coubertin pour la rénovation des exercices physiques dans l'enseignement. A cette même soirée, Jean Riche pin dit un autre poème,<hi style="typo_Italique" rend="italic"> les Surhommes</hi>, spécialement écrit pour cette cérémonie. En voici un des plus beaux passages :</p>
+          <quote rend="quotation" style="txt_Citation">Non, le front ne perd point ce que gagne le torse. </quote>
+          <quote rend="quotation" style="txt_Citation">Un tronc solide sous une solide écorce</quote>
+          <quote rend="quotation" style="txt_Citation">Empêche-t-il qu’un arbre ait des fruits et des fleurs ?</quote>
+          <quote rend="quotation" style="txt_Citation">Le chêne aux larges mains berce des nids siffleurs.</quote>
+          <quote rend="quotation" style="txt_Citation">Milon, qui porte un bœuf, le tue et le dévore,</quote>
+          <quote rend="quotation" style="txt_Citation">Est disciple – sais-tu de qui ? – de Pythagore.</quote>
+          <quote rend="quotation" style="txt_Citation">Pour entendre un tel maître et tout ce qu’il entend,</quote>
+          <quote rend="quotation" style="txt_Citation">Il fallait n’être pas une brute pourtant !</quote>
+          <quote rend="quotation" style="txt_Citation">Eschyle fut boxeur. Sophocle fut athlète</quote>
+          <quote rend="quotation" style="txt_Citation">Cela, loin d’amoindrir leur gloire, la complète. </quote>
+          <quote rend="quotation" style="txt_Citation">Auraient-ils chanté mieux en n’étant pas ainsi ?</quote>
+          <quote rend="quotation" style="txt_Citation">Et que dis-tu du grand Léonard de Vinci ?</quote>
+          <quote rend="quotation" style="txt_Citation">Sublime artiste en tout, profond savant, esthète ?</quote>
+          <quote rend="quotation" style="txt_Citation">L’idée a-t-elle donc mal germé dans sa tête</quote>
+          <quote rend="quotation" style="txt_Citation">A cause qu’il avait les membres résistants </quote>
+          <quote rend="quotation" style="txt_Citation">Et qu’il était le plus bel homme de son temps ?</quote>
+          <quote rend="quotation" style="txt_Citation">Va, va ! Si tu le peux dans tes mâles années,</quote>
+          <quote rend="quotation" style="txt_Citation">Exerce les vigueurs qui te furent données,</quote>
+          <quote rend="quotation" style="txt_Citation">Sans peur que ton esprit ait ton corps pour tombeau,</quote>
+          <quote rend="quotation" style="txt_Citation">Même si le génie en toi met ton flambeau,</quote>
+          <quote rend="quotation" style="txt_Citation">Tu vois bien que les feux n’en sont pas ridicules</quote>
+          <quote rend="quotation" style="txt_Citation">Pour être à bout de bras portés par des Hercules.</quote>
+          <quote rend="quotation" style="txt_Citation">Fils d’un monde où le corps humain se rabougrit,</quote>
+          <quote rend="quotation" style="txt_Citation">Laisse nos purs cerveaux, dont l’estomac s’aigrit,</quote>
+          <quote rend="quotation" style="txt_Citation">Cultiver leur pensée en l’arrosant de bile.</quote>
+          <quote rend="quotation" style="txt_Citation">Toi, tâche d ‘être grand sans végéter, débile ;</quote>
+          <quote rend="quotation" style="txt_Citation">Et, comme à l’heure antique où l’homme heureux, serein,</quote>
+          <quote rend="quotation" style="txt_Citation">Avait une âme haute et dans un corps d’airain,</quote>
+          <quote rend="quotation" style="txt_Citation">Invoque, aux jeux, où corps et âme, tu t’amuses,</quote>
+          <quote rend="quotation" style="txt_Citation">Phoibos, Apollon, dieu du Soleil et des Muses,</quote>
+          <quote rend="quotation" style="txt_Citation">Inventeur de la lyre, accoucheur des cerveaux,</quote>
+          <quote rend="quotation" style="txt_Citation">Mais tout ensemble archer et dompteur de chevaux,</quote>
+          <quote rend="quotation" style="txt_Citation">Qui se raidit, ainsi qu’un lutteur sur l’arène,</quote>
+          <quote rend="quotation" style="txt_Citation">Pour mener droit son chat à la quadruple rêne</quote>
+          <quote rend="quotation" style="txt_Citation">Et, lorsqu’il veut vider son carquois lumineux,</quote>
+          <quote rend="quotation" style="txt_Citation">Tend des muscles de marbre où se gonflent des nœuds.</quote>
+          <p style="txt_Normal">Il aimait tous les sports et sur eux il publia dans <hi style="typo_Italique" rend="italic">l’Auto-Vélo</hi> – première forme de l’<hi style="typo_Italique" rend="italic">Auto</hi> d’aujourd’hui – une série de poèmes en prose, dont l’un, <hi style="typo_Italique" rend="italic">Ballade du football</hi>, au caractère étrangement sauvage. Voyez-en plutôt le premier couplet :</p>
+          <quote rend="quotation" style="txt_Citation">Avec un hé ! Avec un ho ! Ceci est la ballade du football et des deux gars irlandais qui ont joué du football la plus belle partie qu’on y ait jamais jouée. Avec un hé ! Avec un ho ! Avec un hé ! pour boire une pinte à leur santé ! avec un ho ! pour danser une gigue en leur honneur ! Avec un hé ! Avec un ho ! chantons la gloire de Jim et chantons la gloire de Joe ! Et si je mens d’une syllabe en contant leur histoire, telle que l’a contée ma grand’mère, avec un hé ! avec un ho ! que la langue me tombe du palais, avec un hé ! avec un ho !</quote>
+          <p style="txt_Normal">Lorsque, après la guerre, un vaste mouvement se déchaîna en faveur des sports, Jean Richepin se mît à la tête de celui qui avait pour but d’associer intimement les arts aux sports. Il saisissait ainsi l’occasion d’appliquer une formule qui lui tenait au cœur. « Elargit l’art par le sport, ennoblir le sport par l’esprit. »</p>
+          <p style="txt_Normal">Le groupement qu’il présidait, <hi style="typo_Italique" rend="italic">Lettres, Arts et Sports</hi>, organisa alors aux Galeries Barbazanges une fort remarquable exposition qui a eu les plus heureuses conséquences sur l’art sportif dans ses différentes expressions.</p>
+          <p style="txt_Normal">Le Comité National des Sports, les Fédérations sportives, les Sociétés sportives et les sportifs se devront d’honorer le grand et glorieux ami qu’ils ont perdu avec la mort de Jean Richepin</p>
+          <p style="txt_Normal">Frantz-Reichel</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

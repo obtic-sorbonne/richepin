@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1927</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1927-01-01</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Paul Bourget</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Revue des deux mondes</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Paul Bourget, « Jean Richepin », <hi style="typo_Italique" rend="italic">La Revue des deux mondes</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> janvier 1927, p. 212-216 </head>
+          <p style="txt_Normal">L'œuvre de Jean Richepin est, son beau talent s'est exercé dans des directions trop diverses pour que le raccourci d'une note écrite dans l'émotion de son départ puisse en définir le complexe et puissant caractère. Il a publié plus de quinze volumes de romans et de nouvelles, autant de pièces de théâtre, d'innombrables articles de journaux, poursuivi de retentissantes campagnes de conférences et donné les six grands recueils de poésie qui le placent au premier rang des lyriques contemporains. Cet immense travail s'est accompli dans un constant renouvellement de sa manière. <hi style="typo_Italique" rend="italic">Madame André</hi>, son premier roman, livre d'analyse et de psychologie, ne ressemble pas plus à <hi style="typo_Italique" rend="italic">Miarka, la fille à l'Ourse</hi>, que ce pittoresque récit au <hi style="typo_Italique" rend="italic">Cadet</hi> et à <hi style="typo_Italique" rend="italic">Braves gens</hi>, qui suivirent. Pareillement ses drames héroïques <hi style="typo_Italique" rend="italic">Nana-Sahib</hi>, <hi style="typo_Italique" rend="italic">Par le Glaive</hi>, la <hi style="typo_Italique" rend="italic">Martyre</hi>, ne se relient que par la maîtrise du vers au <hi style="typo_Italique" rend="italic">Chemineau</hi>, au <hi style="typo_Italique" rend="italic">Flibustier</hi>, à <hi style="typo_Italique" rend="italic">Monsieur Scapin</hi>, et les chroniques réunies sous le titre le <hi style="typo_Italique" rend="italic">Pavé</hi>, suites de croquis de Paris gravés à l'eau-forte, révèlent chez leur auteur des facultés d'observation émotive, si l'on peut dire, qui n'étonnent pas ceux qui l'ont connu et aimé. </p>
+          <p style="txt_Normal">Ce vaillant ouvrier littéraire, ­- il aimait à s'appeler ainsi lui-même, dans nos conversations de jeunesse , était aussi un homme, profondément, infiniment humain. Les truculents paradoxes, auxquels il se complaisait volontiers à cette date, étaient les défenses d'une sensibilité d'autant plus vive qu'il la cachait davantage. Mais qui peut, ayant l'intuition des choses de l'âme, se rappeler le cri « T'es-tu fait mal, mon enfant ? » dans la Glu, ou la tragique et sublime légende : <hi style="typo_Italique" rend="italic">L’Ile </hi>{213} <hi style="typo_Italique" rend="italic">Maudite</hi>, ou telle chanson dans le recueil de la <hi style="typo_Italique" rend="italic">Mer</hi>, par exemple, la poignante romance <hi style="typo_Italique" rend="italic">Larmes</hi>, qui commence :</p>
+          <quote rend="quotation" style="txt_Citation">Pleurons nos chagrins, chacun le nôtre </quote>
+          <quote rend="quotation" style="txt_Citation">Une larme tombe, puis une autre.</quote>
+          <quote rend="quotation" style="txt_Citation">Toi, que pleures-tu ? Ton doux pays,</quote>
+          <quote rend="quotation" style="txt_Citation">Tes parents quittés, ta fiancée ;</quote>
+          <quote rend="quotation" style="txt_Citation">Moi, mon existence dépensée</quote>
+          <quote rend="quotation" style="txt_Citation">En vœux trahis</quote>
+          <p style="txt_Normal">et ne pas y reconnaître l'accent d'un cœur trop aisément blessable par la vie. Dans ce chantre des gueux et des truands, il y avait, comme chez son ancêtre, le Villon des « neiges d'antan », un élégiaque, demeuré assez jeune, assez naïf, au meilleur sens du mot, pour que sa plus secrète ambition fût, il l'a dit un jour,</p>
+          <quote rend="quotation" style="txt_Citation">De faire des chansons qu'apprendront des enfants…</quote>
+          <p style="txt_Normal">Je voudrais prendre texte de ce vers pour indiquer un point qui me parait essentiel dans le développement de l'art de Richepin. Ce souhait d'être l'interprète aimé des simples n'est pas, chez lui, une fantaisie d'un instant. Son éthique intellectuelle a été tout entière dominée par cette conviction, qui l'apparente, si éloignés que soient leurs deux génies, à Pierre Loti, que les natures primitives sont celles dont les hommes d'éducation raffinée reçoivent les plus instructives, les plus efficaces leçons. Je le revois, à l'instant où je trace ces lignes, dans la cour de l'École normale, où j'étais allé lui rendre visite, on était en 1869, simple vétéran de rhétorique à Louis-le-Grand, et je revois, se promenant avec nous, son camarade Victor Brochard, le futur auteur d'un livre si perspicace sur les Sceptiques grecs et qui devait nous donner le spectacle d'un stoïcisme vraiment antique dans la longue souffrance de sa dernière maladie. Je les entends, l'un et l'autre, discuter sur Platon et sur Aristote, puis Richepin parler des poètes de Rome et réciter, avec cette mémoire infaillible qu'il conserva jusqu'à la fin, des morceaux de Juvénal et de Claudien. Il commentait les détails de style de ces deux auteurs, ses préférés, avec une précision qui prouvait une connaissance supérieure de la langue, comme il avait tout à l'heure prouvé, en répondant à Brochard, une {214} étonnante érudition philosophique. Puis brusquement, et sans transition, il me demande si j'admire Thérésa, la chanteuse de café-concert à la mode, et, à son propos, il se met à vanter la poésie populaire, et de la même voix qui s'extasiait sur <hi style="typo_Italique" rend="italic">l'Expende Annibalem, quoi libras in duce summo Inverties </hi>? Il déclame :</p>
+          <quote rend="quotation" style="txt_Citation">Derrière chez nous il y a un vieux bocage,</quote>
+          <quote rend="quotation" style="txt_Citation">Le rossignol il y chant'tous les jours ;</quote>
+          <quote rend="quotation" style="txt_Citation">Là il y dit en son charmant langage</quote>
+          <quote rend="quotation" style="txt_Citation">Les malheureux sont malheureux toujours…</quote>
+          <p style="txt_Normal">Au regard si fin de ses, yeux jaunes, « ses yeux de cuivre », comme il a dit un jour en faisant son propre portrait, j'eus l'impression qu'il étudiait sur moi l'effet produit par ce contraste de ses admirations et de ses cultures. Ce pluriel n'est ici que la notation d'une vérité qui me semble plus évidente encore avec le recul dos années. Le brillant élève de Charlemagne, le normalien reçu dans les premiers à la licence, avait aperçu, d'instinct et très nettement, le danger de l'instruction par les livres. Elle risque de dépersonnaliser l'esprit, en substituant l'image de la vie à la vie même, l'expression de la réalité à cette réalité. De là, cette évasion vers les primitifs, qui conduit un Loti, voyageur par métier, dans l'Extrême-Orient, en Mauritanie, n'importe où, hors de la civilisation, et qui pousse Richepin, prisonnier de Paris, dans le monde des outlaws du faubourg ou de la banlieue, parmi ceux que Vallès venait d'appeler si justement les réfractaires.</p>
+          <p style="txt_Normal">Je viens de nommer l'écrivain qui eut, dans ces années de formation, l'emprise la plus forte sur le poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. J'ignore s'il a fait réimprimer la brochure qu'il lui consacra au lendemain de la Commune, et qui permet de mesurer l'influence de cet apôtre de toutes les révoltes. Lui aussi, Vallès était un lettré. Lui aussi avait reçu l'enseignement de l'Université, et réagi comme le normalien de 1869, en demandant aux déclassés, aux non classés plutôt, un renouveau de vivification. La différence réside en ceci, qu'âpre et violent prosateur, possédant à un rare degré le don du pittoresque et celui de l'invective, Vallès n'était pas un artiste. Il se servait de sa plume comme d'une arme, attiré, avant tout, par l'action. Richepin, lui, sauf pendant la guerre de 1870, où il servit en {215} qualité de franc-tireur, fut uniquement, continûment, passionnément, un écrivain dévoué à son métier, comme pouvaient l'être au leur les admirables artisans des vieilles corporations. Cette dévotion se manifeste chez lui par un souci réfléchi de la technique, et voici se rapprocher des maîtres du xvne siècle cet audacieux, qui ouvrait son premier recueil par l'appel, fameux à l'époque :</p>
+          <quote rend="quotation" style="txt_Citation">Venez à moi claquepatins,</quote>
+          <quote rend="quotation" style="txt_Citation">Loqueteux, joueurs de musettes.</quote>
+          <p style="txt_Normal">C'est qu'une fois devant son papier, toute sa science du verbe, parachevée au séminaire de la rue d'Ulm, se réveille en lui. Ces mœurs de bohème qu'il veut noter, il en montrera toutes les hardiesses, toutes les brutalités, mais ce sera en respectant, avec un scrupule qui ne s'est jamais démenti, le génie héréditaire de notre langue. Il la connaît si bien Il devait, dans son poème aux Latins, composé au cours de l'autre guerre, celle de 1914, revendiquer fièrement cette tradition :</p>
+          <p style="txt_Normal">Oui, nos âmes d'hier sont des âmes latines. Ce Touranien, qui professe le « mépris des lois », cet ami des « hurlubiers », des « gouges » et des « momignards », ainsi qu'il est écrit dans la pièce liminaire de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, est un humaniste que sa prose et ses vers rattachent à nos classiques, par un jugement infaillible de la valeur des vocables, par la sûreté logique de la construction des phrases, par la clarté du style et l'ordre de la composition. Cette correction sévère de la forme, unie à la nouveauté hardie du fond, le met dans la ligne de Flaubert et de Baudelaire qui, l'un et l'autre, furent également de très hardis novateurs dans le choix de la matière traitée par eux, et les élèves des maîtres du passé dans leur facture. Mathurin Régnier aurait pu écrire avec Richepin :</p>
+          <quote rend="quotation" style="txt_Citation">Voici venir l'hiver tueur des pauvres gens</quote>
+          <quote rend="quotation" style="txt_Citation">Ainsi qu’un dur baron précédé de sergents,</quote>
+          <quote rend="quotation" style="txt_Citation">Il fait, pour s’annoncer, courir le long des rues</quote>
+          <quote rend="quotation" style="txt_Citation">La gelée aux doigts blancs et les bises bourrues ;</quote>
+          <p style="txt_Normal">De même que Boileau des <hi style="typo_Italique" rend="italic">Embarras de Paris</hi> se retrouve dans ce <hi style="typo_Italique" rend="italic">Crépuscule du soir</hi> où le rêveur des <hi style="typo_Italique" rend="italic">Fleurs du mal </hi>s’écrie :</p>
+          <p style="txt_Normal">{216}</p>
+          <quote rend="quotation" style="txt_Citation">On entend çà et là les cuisines siffler,</quote>
+          <quote rend="quotation" style="txt_Citation">Les théâtres glapir, les orchestres ronfler ;</quote>
+          <p style="txt_Normal">et La Bruyère n'aurait pas renié les portraits de caractères tracés dans <hi style="typo_Italique" rend="italic">Madame Bovary</hi> ou dans <hi style="typo_Italique" rend="italic">l'Education sentimentale</hi>. Tous les trois, Flaubert, Baudelaire et Richepin, resteront comme des épigones du romantisme, rentrés dans la grande voie historique de la littérature nationale, par la plus magnifique probité professionnelle. Il me reste à marquer le domaine où Richepin, à mon sens, est vraiment incomparable, et c'est celui dont le vers sur les enfants que je citais plus haut formule le programme. Il est, avec Gabriel Vicaire, le seul de nos poètes, je crois bien, qui ait rivalisé de grâce et de force, de fantaisie et de naturel, de mouvement et d'harmonie avec les chansons populaires, dont il me vantait le charme, lors de nos lointaines rencontres dans la cour de l'École normale. Dans un recueil publié en 1899 et qu'il a nommé la <hi style="typo_Italique" rend="italic">Bombarde</hi>, avec ce sous-titre, <hi style="typo_Italique" rend="italic">contes à chanter,</hi> il s'est surpassé lui-même. Je pense à la joie qu'aurait éprouvée Goethe, si amoureux de ces légendes évocatrices, à la fois symboliques et ingénues, légendaires et modernisées, à lire ces chefs-d'œuvre qui s'appellent les <hi style="typo_Italique" rend="italic">Tristes Noces</hi>, <hi style="typo_Italique" rend="italic">le Bon Gille</hi>, <hi style="typo_Italique" rend="italic">Michaud sans casquette</hi>, <hi style="typo_Italique" rend="italic">l'Heure à venir</hi>, <hi style="typo_Italique" rend="italic">Long j'y vas</hi>, <hi style="typo_Italique" rend="italic">les Deux Ménétriers</hi>, <hi style="typo_Italique" rend="italic">le Grain de blé</hi>. Je voudrais penser aussi que ceux, sous les yeux de qui tombera cette page trop sommaire, les reliront ces poèmes et ils sentiront, ce que j'ai senti si vivement en les reprenant moi-même, quel bon serviteur les Lettres françaises viennent de perdre.</p>
+          <p style="txt_Normal">PAUL BOURGET.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
