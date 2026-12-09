@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1905</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1905-10-22</term>
+        <term type="title">Richepin Normalien</term>
+        <term type="author">Léo Claretie</term>
+        <term type="publisher">Les Annales politiques et littéraires</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Léo Claretie, « Richepin Normalien » <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 22 octobre 1905, p. 259-260.</head>
+          <p style="txt_Normal">Peu de gens savent que Richepin, le chantre des gueux, dont la Comédie-Française vient de jouer une œuvre nouvelle, est un ancien normalien. On pourrait peut-être s'en douter à constater l'érudition de sa poésie, que traversent, de-ci de-là, des guirlandes cueillies à la couronne de Méléagre, ou des réminiscences des idylles de « l'aïeul Théocrite ». Il n'est pas toujours si classique ; mais, malgré les écarts et les aventures de son talent, on a gardé de lui, à l'Ecole normale, un souvenir vivant et sympathique. Il y a quelques années, quand on préparait la fête de gala pour le centenaire de la rue d'Ulm, c'est à Richepin qu'on pensa aussitôt pour lui demander d'écrire une pièce d'à-propos.</p>
+          <p style="txt_Normal">Les circonstances qui l'amenèrent à l'Ecole sont curieuses. Il me les a bien joliment contées. C'est à son corps défendant qu'il entra, en 1868, à l'Ecole normale. Après avoir achevé ses études au lycée Napoléon et passé son baccalauréat, il voulait rester à Paris pour être poète ! Mais il n'avait que seize ans. Ses parents le trouvaient bien {260} jeune pour le lâcher sur le pavé de la grande ville. Ils n'avaient, d'ailleurs, pas de quoi lui faire une pension. Son père, médecin militaire, désirait le voir exercer sa profession. On le garda donc dans sa famille, à Douai, et, pour gagner du temps contre sa prétendue vocation, on le mit externe au lycée de la ville, en philosophie. Une année s'écoula. L’année suivante, il commença des études scientifiques et médicales avec son père. Il voulait toujours retourner à Paris pour être poète ! </p>
+          <p style="txt_Normal">Un de ses professeurs engagea son père à le pousser vers l'Ecole normale. Un an ou deux pour s'y préparer, trois ans à l'Ecole, cela devait le conduire à ses vingt et un ans passés et lui donnerait, ensuite, un gagne-pain. Il entra à la pension Massin. Au bout d'un an, — il arrivait à tout avec une égale facilité, — il était reçu à l'Ecole normale.</p>
+          <p style="txt_Normal">— J'y entrai, nous dit-il, avec le ferme propos de ne point suivre la carrière universitaire, et même de demeurer rue d'Ulm le moins longtemps possible.</p>
+          <p style="txt_Normal">C'était en 1868. Dans sa promotion, il se trouvait avec B. Zeller, l'historien ; le philosophe Brochard, Collignon, de Crozals, Lippmann, le chimiste. En même temps que lui, parmi ses anciens ou ses conscrits, il connut, à l'Ecole, des <hi style="typo_Italique" rend="italic">archicubes</hi> qui ont fait leur voie : Liard, Rabier, Jallifîer, Debidour, Couat, Cartault, Renan, l'astronome ; Aulard, Faguet, le fin critique ; Hémon, Chantavoine, le doux poète ; Burdeau, qui fut président de la Chambre. </p>
+          <p style="txt_Normal">Des hommes et des choses il a gardé ces impressions, qu'il m'a écrites :</p>
+          <quote rend="quotation" style="txt_Citation">« Je passai ma licence, le premier de ma section, je l'avoue. Ma seconde année fut coupée par un congé de quatre mois, soi-disant pour cause de maladie. Puis, la guerre arriva, et je ne fus jamais cube. De mes seize mois à l'Ecole normale, j'ai gardé quelques très bons souvenirs, deux ou trois chères et solides amitiés, le bénéfice de vives discussions philosophiques et littéraires dans une société d'esprits alertes, aiguisés, curieux, une copieuse provision de lectures substantielles, et, surtout, l'entraînement aux longues séances de travail. »</quote>
+          <p style="txt_Normal">Ces paroles sont aimables et pour l'Ecole et pour les camarades. Le piquant est que la trace de ces « lectures substantielles » n'a pas disparu. Si l'on ouvre le registre des prêts de livres de la bibliothèque de l'Ecole normale pour l'année 1869, on trouve la liste des livres qu'il emprunta. Suivant l'usage, il a lui-même inscrit les titres, et, devant l'indication de chaque volume, il a signé. La page est trouée d'une déchirure : ce sont les normaliens subséquents qui ont arraché chacune de ces signatures pour conserver un autographe de Richepin à vingt ans. Lui-même ne reverrait pas sans émotion, apparemment, ces lignes qu'il griffonnait sur la table de la bibliothèque, petit normalien inconnu et misérable, ignorant de sa destinée et des fortunes étonnantes qu'elle lui réservait. Dans la liste de ses emprunts, on distingue deux parts : l'une pour les lectures forcées, exigées par la préparation des travaux de conférences, car il n'y a pas apparence qu'il ait choisi par goût, et spontanément, l'Histoire Grecque, de Grote, Jules César, ou le Calceus Mysticus. Mais l'autre lot de lectures porte bien la marque d'un esprit curieux et aventureux, ami de la poésie précieuse ou populacière, lisant les rondeaux du duc d'Orléans ou les Repues, de Villon, les Tragiques, de d'Aubigné, les Contemporains de Molière, par Fournel, les Chants Populaires de la Grèce, de Fauriel, les romans d'Athénée, les vers empanachés de Lucain, les Poêtes Lyriques Grecs, de Bergk. Le voici même qui prend la grammaire espagnole de Sobrino et qui déchiffre dans le texte le <hi style="typo_Italique" rend="italic">Don Quichotte</hi>. En haut de la page, une de ses signatures est restée : elle n'a pas changé depuis, et c'est encore celle de ses lettres. Cette persistance est indice de volonté. Dès seize ans, il a voulu être poète ; à travers toutes les péripéties de sa vie cahotée, il n'a jamais perdu de vue son point de mire.</p>
+          <quote rend="quotation" style="txt_Citation">« Je ne perdis rue d'Ulm, m'écrit-il, ni mon invincible désir d'être poète ni mon amour de l'indépendance. Au contraire, jusqu'à vingt et un ans, ayant la vie faite d'avance si je suivais la filière, je préférai me jeter au hasard dans les sentiers de traverse, sans lendemain assuré, mais en liberté pleine et entière, et poète. Somme toute, ajoute-t-il, je n'ai lieu d'être fier ni honteux de mon séjour là-bas, et ceux qui me louent comme ceux qui me blâment d'avoir passé par l'École normale sont aussi raisonnables que s'ils me louaient ou me blâmaient d'avoir passé par l'école de natation ».</quote>
+          <p style="txt_Normal">Pourtant, il semble bien que Richepin apprît rue d'Ulm autre chose que la natation, car il ne nage pas toujours selon les principes, ce qui importe peu. A coup sûr, son stage ne lui a pas nui ; mais, à considérer son œuvre, on doute lequel est le plus étonnant, ou d'apprendre que Richepin est normalien, ou de trouver, dans le Mémorial des travaux des anciens élèves de la rue d'Ulm, entre une thèse sur l'induction et un essai philologique, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, la <hi style="typo_Italique" rend="italic">Glu</hi> ou <hi style="typo_Italique" rend="italic">Nana Sahib</hi>.</p>
+          <p style="txt_Normal">LÉO CLARETIE</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

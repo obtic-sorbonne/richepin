@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1903</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1903-04-05</term>
+        <term type="title">Richepin plagié</term>
+        <term type="author">L. B.</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">L. B., « Richepin plagié », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 5 avril 1903, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Vienne, 4 avril</hi>. —Le <hi style="typo_Italique" rend="italic">Deutches Volkslheater</hi> est poursuivi par le poète français pour plagiat de sa pièce La Dubarry. Le représentant viennois de M. Richepin invoque le paragraphe 51 du code autrichien, qui édicte une amende de 200 à 4.000 couronnes ou une peine à six mois d'emprisonnement pour la violation du droit d'auteur.</p>
+          <p style="txt_Normal">Jean Richepin avait écrit, en effet, entre le 18 juillet 1899 et le 1er juillet de l'année suivante, une pièce en trois parties, ayant ce titre, et il avait autorisé un sieur Belasco à la faire représenter aux Etats-Unis et en Angleterre.</p>
+          <p style="txt_Normal">Belasco opéra quelques changements insignifiants et s'appropria la pièce à telle enseigne, que par l'intermédiaire d'Hélène Odilon, qui faisait alors-une tournée en Amérique, il céda la pièce au théâtre viennois.</p>
+          <p style="txt_Normal">Le 8 novembre 1902, passant outre aux protestations de Richepin, le Deutches Volkstheater, joua <hi style="typo_Italique" rend="italic">La Dubarry, comédie en 5 actes, de David Belasco, traduction allemande d'Hélène Odilon</hi>.</p>
+          <p style="txt_Normal">Le texte de Richepin comporte trois parties. Le premier acte est intitulé « La Grisette »; le second, en 3 tableaux, « Le petit lever, l'orgie à Louveciennes et « Après la mort du roi »; le troisième, « l'amoureuse ».</p>
+          <p style="txt_Normal">La pièce représentée au Deutches Volkstheater, ne serait qu'une grossière traduction de l'œuvre très littéraire de Richepin, avec quelques changements de noms. L'amant de la Dubarry s'appelle, par exemple, au lieu de Rohan-Rochefort, Cossé-Brissac.</p>
+          <p style="txt_Normal">Le Deutscher Volkstheater et Mme Odilon prennent, ce semble, leur bien où ils le trouvent. On n'a pas oublié que M. Pierre Louys eut déjà maille à partir avec la même scène, à propos d'une pièce tirée à son insu de son roman Aphrodite et intitulée Chrysis.</p>
+          <p style="txt_Normal">La Carrière, d'Abel Hermant, fut représentée dans un autre théâtre de Vienne, sans que l'affiche portât d'autres indications d'auteurs que le comte Bombelles et le journaliste Engel.</p>
+          <p style="txt_Normal">Que ces actes de piraterie littéraire aient lieu dans quelque coin perdu de province passe encore, mais dans une capitale comme.</p>
+          <p style="txt_Normal">Vienne, c'est à n'y pas croire. — L. B.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

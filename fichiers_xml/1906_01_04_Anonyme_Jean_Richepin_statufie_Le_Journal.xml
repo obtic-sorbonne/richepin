@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1906</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1906-01-04</term>
+        <term type="title">Jean Richepin statufié</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Journal</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-05">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Jean Richepin statufié », <hi style="typo_Italique" rend="italic">Le Journal</hi>, 4 janvier 1906, p. 6.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Un comité vient de se former à Médéah (Algérie), dans le but d’élever une statue, dans cette ville, à notre collaborateur Jean Richepin, l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, du <hi style="typo_Italique" rend="italic">Chemineau</hi>, de <hi style="typo_Italique" rend="italic">Miarka</hi>, de <hi style="typo_Italique" rend="italic">Don Quichotte</hi>, etc.</p>
+          <p style="txt_Normal">Jean Richepin est, on le sait, originaire de Médéah.</p>
+          <p style="txt_Normal">Dans une lettre fort spirituelle, le poète a écrit à un de nos confrère algériens, - qui avait pris l’initiative de la souscription, - et l’a détourné de ce projet.</p>
+          <p style="txt_Normal">Le comité n’en est pas moins décidé à poursuivre son but.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

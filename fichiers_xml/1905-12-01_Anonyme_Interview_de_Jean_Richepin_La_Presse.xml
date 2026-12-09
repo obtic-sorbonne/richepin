@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1905_11</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1905-12-01</term>
+          <term type="title">Interview de Jean Richepin</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">La Presse</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Interview de Jean Richepin », <hi style="typo_Italique" rend="italic">La Presse</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> décembre 1905, p. 3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">L'assemblée générale des auteurs a eu lieu cet après-midi. — Le cas de M. Michel Carré. Cet après-midi a eu lieu, dans l'Hôtel des Ingénieurs civils, rue Blanche, l'assemblée générale de la Société des auteurs et compositeurs dramatiques. La principale question inscrite à l'ordre du jour est celle du trust ; les auteurs ont à examiner le cas de M. Michel Carré, accusé d'avoir fait représenter une pièce aux Folies Dramatiques, théâtre qui n'a plus de traité avec la Société. </p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">Interview de Jean Richepin</p>
+          <p style="txt_Normal">M. George Ohnet, atteint d'une laryngite, étant obligé de garder la chambre aujourd'hui, le fauteuil présidentiel a été occupé par M. Jean Richepin, vice-président. Quelques instants avant la séance, nous avons pu joindre l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. — Mes fonctions, nous dit-il, m'obligent à une certaine réserve. Néanmoins, je puis vous annoncer que je prendrai la parole pour m'élever hautement contre le trust. Je ne prétends pas, re marquez-le, que notre Société soit parfaite. Ses règlements sont, je l'avoue, trop anciens. Il faut les réviser et les perfectionner. Vous savez, néanmoins, comme moi, l'excellence de son principe. Crions ses grandes qualités et avouons entre nous ses petits défauts. — Et quelle sera votre attitude si vous n'obtenez pas gain de cause contre les trusters. — Nous l'ignorons... Nous ne l'avons pas prévue, car un pareil résultat nous paraît bien peu probable. Tous les dramaturges à l'heure actuelle se sentent, menacés et se serrent les coudes. — Cependant Michel Carré et Tristan Bernard ?... — Les exceptions confirment la règle. — Dans une récente interview, M. Roy, le banquier du trust, a parlé du « péril étranger ». — Oui, je sais, il est vaguement question d'une Société financière étrangère dont le but serait d'accaparer tous les théâtres de Paris. Je ne crois pas beaucoup â ce prétendu syndicat. Il n'a d'autre but que de nous terrifier. ' — Et s'il existait, cependant ? — Baste ! nous lutterions contre lui également. Les directeurs anglais ou allemands en seraient réduits à jouer perpétuellement des pièces étrangères. — Et vous estimez qu'elles ne tarderaient guère à n'avoir plus cours en France ? — J'en suis sûr. Nous parlons à M. Jean Richepin de la question des stagiaires de la Société, qui sont au nombre de quatre mille et donc beaucoup sont mécontents de n'avoir pas été consultés au cours des débats actuels. — Mais, nous dit le poète, pourquoi ne s'en expliquent-ils pas ? Le comité ne demande pas mieux que d'écouter leurs plaintes et de les accueillir favorablement si elles sont justifiées. Prenons note de cette bonne parole. </p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">EN SÉANCE </p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">Un coup de théâtre. — M. Michel Carré s'incline, </p>
+          <p style="txt_Normal">M. Richepin, prenant la parole au début de la séance, expose tout d'abord à la com mission qu'il occupe la place de l'excellent et si dévoué président de la Société que la maladie oblige à ne pas sortir de chez lui. Il indique avec quelles angoisses il s'était résigné au périlleux honneur et au devoir plutôt pénible de présider cette assemblée générale extraordinaire. Il ajoute qu'il est chargé d'annoncer à l'assemblée que M. Mi chel Carré dans un mouvement touchant est venu apporter à la commission — en la priant d'en faire part à l'assemblée générale—une lettre par laquelle il reconnaît que sa conduite qui n'était que la conséquence logique des idées qu'il voulait défendre, pouvait être de nature à causer un conflit grave, dont il serait désolé d'être la cause. M. Michel Carré déclare donc être prêt à se conformer à l'esprit de solidarité auquel ses camarades ont fait appel. En conséquence, il déclare accepter l'arbitrage qui lui avait été proposé par la commission, conformément aux articles 27 et 28 des statuts de la Société. M. Richepin dit que, dans ces conditions, l'ordre du jour de l'assemblée générale étant épuisé, la séance est levée. L'assemblée a applaudi et acclamé la décision de M. Michel Carré. </p>
+          <p style="txt_Normal" rend="TEI_local_normal_gras">Un incident </p>
+          <p style="txt_Normal">M. Richepin et la plupart des membres de là commission qui avaient pris place au bu reau venaient de quitter la salle où s'était tenue la réunion, lorsqu'un certain nombre de sociétaires firent entendre des protestations. Un -des membres de la commission fit re marquer que celle-ci, en vertu des statuts, ne pouvait faire autrement que de prendre acte de l'amende honorable de M. Michel Carré, car ses droits, dans ces conditions, demeuraient intacts. Néanmoins, la résolution suivante était aussitôt rédigée et signée par une vingtaine de sociétaires : « Nous, soussignés, sociétaires delà Société des auteurs et compositeurs dramatiques, nous demandons, conformément à l'article 21 des statuts, la réunion immédiate d'unie nouvelle assemblée générale, qui aura comme objet la discussion complète et libre des infractions à l'acte social et des sanctions à intervenir. » Les choses en sont là.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

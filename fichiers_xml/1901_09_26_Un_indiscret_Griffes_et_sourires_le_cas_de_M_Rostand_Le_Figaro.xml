@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1901</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1901-09-26</term>
+        <term type="title">Griffes et sourires, le cas de M. Rostand</term>
+        <term type="author">Un indiscret</term>
+        <term type="publisher">Le Figaro</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Un indiscret, « Griffes et sourires, le cas de M. Rostand », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 26 septembre 1901, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews</p>
+          <p style="txt_Normal">N trouvez-vous pas qu’on est bien sévère pour M. Edmond Rostand ? Sous prétexte qu’il n’a pas réussi un poème de bienvenue à S. M. l’Impératrice et à son auguste époux, on oublie <hi style="typo_Italique" rend="italic">les Romanesques</hi>, <hi style="typo_Italique" rend="italic">la Princesse lointaine</hi>, <hi style="typo_Italique" rend="italic">la Samaritaine</hi>, <hi style="typo_Italique" rend="italic">Cyrano</hi> et <hi style="typo_Italique" rend="italic">l’Aiglon</hi>.</p>
+          <p style="txt_Normal">A un dîner où je me trouvais, j’entendis un monsieur fort grave déclarer :</p>
+          <p style="txt_Normal">– Il est « fini ». C’est « l’œuvre » d’un homme fini !</p>
+          <p style="txt_Normal">M. Edouard Drumont, avec sa verve paradoxale de Grand Inquisiteur parisien, estimant que M. Rostand a manqué à nos hôtes impériaux, réclame contre lui des poursuites judiciaires.</p>
+          <p style="txt_Normal">Du haut en bas de la Presse quotidienne s’élève un tollé contre le jeune académicien. Dans les salons réputés littéraires – pourquoi, mon Dieu ? – les dames qu’on voyait naguère se pâmer aux Cadets de Gascogne s’indignent contre l’auteur de « Oh ! Oh ! c’est une Impératrice. »</p>
+          <p style="txt_Normal">J’avoue que ce « Oh ! oh ! c’est une Impératrice ! » ressemble un peu à : « Ce n’est pas dans une musette ! » ou ! « Ce n’est pas de la petite bière ! » ou : « Ben ! mon colon ! » ou encore aux exclamations que poussent les interprètes de Courteline quand entre le duc de Guise. </p>
+          <p style="txt_Normal">Mais quoi ! M. Emile Berr, qui reprochait ici même ces quelques vers au brillant auteur, concluait uniquement à ceci : que le poème officiel n’est pas du ressort de M. Rostand – et là est la note juste.</p>
+          <p style="txt_Normal">Que M. Rostand ne soit pas un auteur de « cantates », eh bien !... tant mieux pour lui ! C’est une spécialité qui n’est point digne qu’on la recherche, et ces vers, faits sur mesure, sont mieux la besogne d’un rimeur que le travail d’un poète.</p>
+          <p style="txt_Normal">Comme Paris est injuste ! Il élève sur les mille boucliers de la gloire un jeune poète, fait cortège à ses succès, l’acclame, l’encense. Et, tout à coup, pour une vétille – car c’en est une – il abaisse ses bras tendus, le héros tombe à terre, et les cris d’admiration se changent en injure</p>
+          <p style="txt_Normal">De ce fait, que d'exemples ne constatons-nous pas ? Pour n'en citer qu'un seul parmi les plus illustres, Jean Richepin, qui fut à juste titre une manière de roi de Paris se, vit, du jour au lendemain, pour un insuccès qui ne prouvait rien contre sa gloire, jeté à bas de son trône par ceux-là mêmes qui le lui avaient bâti. Pourquoi ? Ne demeure-t-il pas l'auteur, de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, des <hi style="typo_Italique" rend="italic">Caresses</hi>, des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> et de ce roman — un pur chef-d'œuvre — j'ai cité <hi style="typo_Italique" rend="italic">Madame André</hi> ? Qu'importe au créateur du <hi style="typo_Italique" rend="italic">Flibustier</hi>, de la <hi style="typo_Italique" rend="italic">Glu</hi>, du <hi style="typo_Italique" rend="italic">Chemineau</hi>, la déception passagère d'un échec ?</p>
+          <p style="txt_Normal">Imaginez que M. Pierre Louys, après le triomphe d’<hi style="typo_Italique" rend="italic">Aphrodite</hi> où M. Maurice Barrès après le <hi style="typo_Italique" rend="italic">Jardin de Bérénice</hi> eussent écrit un mauvais livre. Quels cris on aurait poussés ! « Il est vidé !... Il a fait une belle chose, mais il ne la fera pas deux fois. Ce fut un accident. Il n’a aucun talent ». Et allez donc !</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Le Mariage de Figaro</hi> est un des plus précieux joyaux de notre couronne littéraire. <hi style="typo_Italique" rend="italic">La Mère coupable</hi> est « en toc ». Cela prouve-t-il quoi que ce soit contre Beaumarchais ? Voltaire a bien écrit <hi style="typo_Italique" rend="italic">Zaïre !</hi></p>
+          <p style="txt_Normal">On ne pardonne guère à ceux qui ont gravi le périlleux chemin de la gloire d’avoir, trop jeunes, des lauriers au front. On veut qu’aux fleurs qu’ils ont cueillies se mêlent quelques épines. Voudrait-on faire payer au célèbre dramaturge l’insolence de son bonheur ?</p>
+          <p style="txt_Normal">Je veux croire que là n’est point la raison qui fait travailler dans les boudoirs tant de jolies perruches et qui dans les fumoirs fait débiter aux messieurs sérieux tant de sérieuses bêtises.</p>
+          <p style="txt_Normal">La raison – je l’espère – est plus digne à la fois du public et de M. Rostand. La raison est qu’on a fait du triomphateur de <hi style="typo_Italique" rend="italic">Cyrano</hi> un dieu, et que les dieux ne peuvent pas avoir d’humaines défaillances.</p>
+          <p style="txt_Normal">On ne châtie bien que ceux qu’on aime. M. Rostand ne doit peut-être voir dans les reproches excessifs qu’on lui adresse qu’une preuve… cruelle d’amour. </p>
+          <p style="txt_Normal">Et le cas du jeune et célèbre auteur se synthétise, je pense, dans ce mot que me disait, hier soir, une spirituelle mondaine :</p>
+          <p style="txt_Normal">– On a le droit d’être injuste pour Rostand. Il a tant de talent. </p>
+          <p style="txt_Normal">En somme, c’est presque logique.</p>
+          <p style="txt_Normal">Un indiscret.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

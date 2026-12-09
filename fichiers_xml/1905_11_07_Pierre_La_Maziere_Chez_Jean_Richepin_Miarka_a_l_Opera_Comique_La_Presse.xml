@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1905</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1905-11-07</term>
+        <term type="title">Chez Jean Richepin – Miarka à l’Opéra-Comique</term>
+        <term type="author">Pierre La Mazière</term>
+        <term type="publisher">La Presse</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Pierre La Mazière, « Chez Jean Richepin – Miarka à l’Opéra-Comique », <hi style="typo_Italique" rend="italic">La Presse</hi>, 7 novembre 1905, p. 3.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Légende plutôt que roman, légende pittoresque et truculente, toute débordante de lyrisme, Miarka, la fille à l'ourse, parue il y a quelque vingt ans, devait, par son caractère même, devenir un jour drame musical. Divisée en chapitre brefs, d'une couleur intense :</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">« Miarka naît, Miarka grandit, </p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Miarka s'instruit, Miarka n'aime pas, </p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Miarka se défend, Miarka s'en va — »,</p>
+          <p style="txt_Normal">elle offrait déjà, dans la première version de Jean Richepin beaucoup de parties immédiatement <hi style="typo_Italique" rend="italic">musicables</hi> avec ses chansons <hi style="typo_Italique" rend="italic">romané</hi>, sauvages et nostalgiques comme l'âme des Bohémiens toujours errants : </p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">La route est faite pour aller, </p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Puisqu'elle est plate. </p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">La roue est faite pour tourner,</p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Puisqu'elle est ronde... </p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">... Cours, marche ! Le nuage ne s'arrêta </p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Que pour pleuvoir, </p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Et le Romané ne se fixe </p>
+          <p style="txt_Normal" rend="ad_localcentrenormal">Que pour pleurer. </p>
+          <p style="txt_Normal">C'est presque cette version qui nous sera donnée, avec quelques atténuations aux quelles l'auteur a dû consentir. Il se déclare enchanté : </p>
+          <p style="txt_Normal">— Tout va bien. Alexandre Georges a écrit sur mon poème une partition, aux belles phrases sonores, pleine de couleur et d'originalité. La distribution est simplement merveilleuse : Mme Héglon qui est la beauté même, est arrivée, à force d'art et d'obstination à se muer en une vieille Bohémienne fière, in domptable et farouche. Marguerite Carré (Miarka) a su rendre, comme aucune artiste, peut-être n'aurait pu le faire, toute la complexité de cette « ch'tiote gueuse » désignée par les tarots pour être <hi style="typo_Italique" rend="italic">Reine des Romani</hi> et à laquelle, en effet, un jour, le Roi (Lucazeau) chante la sauvage chanson d'amour : </p>
+          <quote rend="quotation" style="txt_Citation">« C'est toi que j'ai reconnue, </quote>
+          <quote rend="quotation" style="txt_Citation">Aux serpents de tes cheveux, </quote>
+          <quote rend="quotation" style="txt_Citation">Aux saphirs verts de tes yeux, ». </quote>
+          <p style="txt_Normal">et avec qui elle s'engage sur la route qui ne mène nulle part — la route que suit éternellement le bon. Bohémien « au talon écorché ». Jean Perier, qui, à un très rare, talent de composition (souvenez-vous de la <hi style="typo_Italique" rend="italic">Basoche</hi>, de <hi style="typo_Italique" rend="italic">Fiamette</hi>, etc.) unit un sens artiste et une compréhension plus rares encore sera Gleude l'Innocent, tour à tour tendre ment dévoué, amoureux, craintif, puis forcené, qui, un jour, meurt entre les griffes de l'ourse nourrice de Miarka, pour avoir voulu se ruer, ivre de désirs sur celle qui ne doit être qu'au Roi de sa race errante.</p>
+          <p style="txt_Normal">II est superflu, tant M. Albert Carré nous a habitués à des prodiges de parler de la mise en scène — et les décors sont de Jusseaume.</p>
+          <p style="txt_Normal">Pierre La Mazière</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

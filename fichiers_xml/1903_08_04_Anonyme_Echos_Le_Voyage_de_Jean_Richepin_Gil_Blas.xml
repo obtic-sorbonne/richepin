@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1903</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1903-08-04</term>
+        <term type="title">Echos – Le Voyage de Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Echos – Le Voyage de Jean Richepin », <hi style="typo_Italique" rend="italic">Gil Blas</hi>, 4 août 1903, p. 1. </head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La liste déjà longue des hommes de lettres français qui vont aux Etats-Unis, soit pour y conférencier, soit pour y surveiller la représentation d'une pièce de théâtre, s'enrichit d'un nom célèbre, celui de M. Jean Richepin, qui part en octobre. Il visitera tour à tour New-York, Washington, Chicago, et peut-être ira-t-il jusqu'au Pacifique, à San-Francisco, en passant par Saint-Louis, où des milliers d'Américains, Français d'origine, le réclament déjà.</p>
+          <p style="txt_Normal">Les Américains connaîtront, en sa robuste personne, un littérateur de race. Jean Richepin, qui n'est pas « gendelettre » le moins du monde, est cependant le type le plus complet de l'homme de lettres, ayant, avec la pensée hautaine, l'écriture impeccable et le souci constant de la forme qui, chez lui, est superbe.</p>
+          <p style="txt_Normal">Ce voyage aux Etats-Unis a été organisé par une femme de l'activité la plus intelligente et la plus lettrée, miss Marbury. Mme Richepin, dont la grâce parisienne et la beauté feront sensation dans la haute société américaine, accompagne son mari avec ses deux enfants.</p>
+          <p style="txt_Normal">La réception qui attend à New-York notre brillant collaborateur sera d'autant plus cordiale qu'on sait que sa venue en Amérique est indépendante de toutes combinaisons utilitaires — utilitaires pour certaines associations et compagnies — et que ce n'est pas à sa personne que s'applique le mot fameux que prononça M. Hyde, président de l'Equitable-Life et de l'Alliance française :</p>
+          <p style="txt_Normal">— Il faut faire parler les Français aux Etats- Unis pour les faire taire à Paris.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

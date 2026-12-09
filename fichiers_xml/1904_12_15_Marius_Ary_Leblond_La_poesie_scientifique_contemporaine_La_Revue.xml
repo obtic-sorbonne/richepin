@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1904</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1904-12-15</term>
+        <term type="title">La poésie scientifique contemporaine</term>
+        <term type="author">Marius-Ary Leblond</term>
+        <term type="publisher">La Revue</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Marius-Ary Leblond, « La poésie scientifique contemporaine », <hi style="typo_Italique" rend="italic">La Revue</hi>, 15 décembre 1904, p. 452-454.</head>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">I</p>
+          <p style="txt_Normal">En vérité, les mêmes jeunes artistes que la grandeur mélancolique des vers de M. Sully-Prudhomme a conquis à la poésie philosophique, auraient été plutôt détournés de la science par la brutalité tapageuse de M. Jean Richepin. Il venait jeter dans la poésie son tempérament indomptable d’Algérien des villes de garnison. Il reprenait, lui aussi, après l’auteur de <hi style="typo_Italique" rend="italic">La Justice</hi>, le thème de la désillusion qui suit l’analyse scientifique, et, sans parler de ses vers célèbres sur le spermatozoïde, venait proclamer qu’après les analyses de Vauquelin et Fourcroy, les larmes jadis, « diamants du cœur » n’étaient plus que</p>
+          <quote rend="quotation" style="txt_Citation">Eau, sel, soude, mucus et phosphate de chaux. </quote>
+          <p style="txt_Normal">Ses <hi style="typo_Italique" rend="italic">Sonnets amers</hi> raillaient les désirs d’infini et les élans vers le mystère, et ses <hi style="typo_Italique" rend="italic">Vrais Savants</hi> la vanité de la science. Enfant du Sud, passé assez brusquement des villes militaires à l’Université, il essayait de cacher sous des airs pendards les angoisses de sa naïveté soudain désillusionnée, et pleurait après le mystère en se soûlant pour s’étourdir : c’est la sorte de désespérance métaphysique dont peut être susceptible un Algérien né grivois. Il y avait là bien plutôt un athéisme hystérique que le matérialisme austère de la science. On ne trouve dans Les Blasphèmes que du romantisme modernisé et perverti : l’auteur n’a guère vu dans les étoiles qu’une poudre de diamants, et l’astronomie n’a servi à cet Olympio de de l’Extrême Midi qu’à lui montrer l’infériorité de l’homme.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">La Mer</hi> (1886) prouve un esprit plus mûr, un talent plus ferme. Voulant écrire un poème qui ne fût ni une transposition en vers de l’ouvrage de Michelet, ni une suite connue de chansons sentimentales sur l’existence bohème du marin, il songea à renouveler et à élargir son sujet par une conception scientifique :</p>
+          <p style="txt_Normal">{453}</p>
+          <p style="txt_Normal">Nous estimons que pour chanter ce tout vivant C’est peu d’être poète, il faut être savant. Il annonçait qu’il avait « surtout » lu beaucoup de livres « savants », il avouait ne pas ignorer le discrédit dans lequel le public français tient aujourd’hui ceux qui tentent d’introduire la science dans les vers ; et, arrogant de se croire le premier à braver la tradition, il s’enhardissait en montrant comment, aux premiers âges, les Homère et les Valmiki furent à la fois des aèdes et des sages ». M. Richepin chante la Mer au commencement du monde, quand la Terre ne portait encore d’habitants, et il l’évoque aux époques extrêmes où la planète glacée aura perdu l’animal et la plante. Visiblement soucieux de ne point effaroucher le public, il intercale des poésies familières, voire badines, entre d’autres qui sont de teneur plus grave, et il commence l’éloge scientifique de la mer par l’exposition de vérités banales : il voit dans la mer le grenier de la terre, à cause de l’abondance de sa faune, et aussi la grande purificatrice du globe par le Sel, principe vivifiant de l’air que nous respirons, « sel désinfecter du monde ». Puis quelques paysages aquatiques font visiter le « jardin vivant » de la mer où croissent, confuses, bêtes et plantes, que M. Richepin décrit en leur cherchant des analogies avec les formes de la flore et de la faune terrestres, se dispensant souvent de l’épithète pittoresque par l’empli i de termes inédits, tels que : campanulaire, pennatule, stérée, mondaine, planaire, lustres et pantelles.</p>
+          <p style="txt_Normal">Laborieusement, il tenta d’animer son vers aux lueurs des poissons dont il dit avec lenteur les souplesses électriques. Il voulut approfondir son imagination du mystère qui pullule dans la mer, en songeant qu’elle contient les cétacés, ces premières et antiques formes de la vie, et qu’elle recèle peut-être encore des êtres fantastiques que nous ne voyons pas, datant de siècles lointains, — merveilleux sous-marin exploité depuis Hugo par les Jules Verne, et, plus tard, les Wells et les Kipling. De là, M. Richepin crut pouvoir s’élever aux « grandes chansons » de son poème. Il dénombra les algues par leur nom : cramiez, eutocarpée, vulve, agape, plocarnium, luminaire. Notre humanité germait en elles, car les algues sont « nos aïeules authentiques » qui progressèrent jusqu’à devenir la bête-plante, formèrent les forêts dans lesquelles errèrent plésiosaure, ichtyosaure et ptérodactyle, car de l’algue partit l’illusoire vers de magnifiques destinées. En l’algue</p>
+          <p style="txt_Normal">« est éclos L’amour commençant son ère </p>
+          <p style="txt_Normal">Par l’obscur protoplasme</p>
+          <p style="txt_Normal">qui forma La cellule et la modère. »</p>
+          <p style="txt_Normal">{454}</p>
+          <p style="txt_Normal">M. Richepin se console de ne pouvoir formuler comment le corps simple se forma en la cellule, car il peut, du moins, énumérer les différentes hypothèses que soulève le problème de l’organisation de la matière animée. M. Richepin, qui sembla toujours apprécier fermement en la science celle qui explique le mystère des sexes et la reproduction, chantera désormais la Mer comme le sexe immense d’où germa la vie ; et il se complaît, non sans vaccination et souvent non sans grandeur, à suivre les évolutions de notre genèse aux profondeurs de l’eau. Il accepta sans contrôle la célèbre découverte du <hi style="typo_Italique" rend="italic">Bathybios</hi> dans l’Atlantique et s’en autorisa pour placer résolument notre origine dans la mer et en tirer la chaîne des êtres jusqu’aux mammifères. Pour mieux affirmer nos origines marines, il retint de l’embryologie cette notion que l’homme, dans l’œuf, passe par des stades de formes aquatiques. Puis, ayant, avec une patiente naïveté, insisté sur la petitesse de notre origine, il jugea bon de montrer combien cette genèse reste supérieure à celle que recèle la religion :</p>
+          <p style="txt_Normal">C’est donc nous-mêmes qui nous fîmes, Et nous sommes nos créateurs. Seulement, il ne s’en autorise plus pour « blasphémer », comme si, persuadé par la sérénité de la méthode scientifique qu’il consulte, par les lents et tranquilles développements de la vie qu’il dut constater, il a désormais compris l’inutile arrogance des gestes et des cris. Certes, beaucoup de rhétorique fige l’inspiration, et il reste que son œuvre est la rhétorique de la science comme celle de M Sully-Prudhomme en est la philosophie ; mais, du moins, les poèmes où M. Richepin s’efforce de développer une suite de propositions scientifiques, offrent-ils un intérêt de pense — monotone, mais exacte — de beaucoup supérieure à la fausse inspiration des accents grivois, badins, vantards et déclamatoires de son recueil précédent. Ce que M. Richepin, ancien élève de l’Ecole normale, portait en lui de naturellement lent et didactique trouva ici sa juste application. Et il garde le mérite d’avoir fait comprendre qu’on ne pouvait, aujourd’hui, traiter des sujets aussi vastes et vitaux, <hi style="typo_Italique" rend="italic">La Mer</hi>, qu’en s’aidant des acquisitions et des hypothèses de la science moderne, dans un dessein de synthèse.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

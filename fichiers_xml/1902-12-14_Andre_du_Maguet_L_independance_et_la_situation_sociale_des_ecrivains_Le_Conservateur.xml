@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1902_18</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">14/12/1902</term>
+          <term type="title">L’indépendance et la situation sociale des écrivains</term>
+          <term type="author">André du Maguet</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Conservateur</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">André du Maguet, « L’indépendance et la situation sociale des écrivains », <hi style="typo_Italique" rend="italic">Le Conservateur</hi>, 14 décembre 1902, p. 1.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Le travail de l'auteur provoque l'indépendance de caractère. </p>
+          <p style="txt_Normal">Tous les écrivains dignes de ce nom, ayant tenu la plume depuis leur adolescence jusqu’au jour de leur mort, ont vécu en indépendants et en fantaisistes. Le travail assujettissant de la bureaucratie est contraire à la conception et à la nature même de l’art littéraire. </p>
+          <p style="txt_Normal">C’est à cette réalité permanente, qu’il faut attribuer la misère des plus profonds penseurs. </p>
+          <p style="txt_Normal">Quelques écrivains ont fait exception à la règle générale, et sont morts riches, comme Victor Hugo, mais ils constituent de rares heureux. </p>
+          <p style="txt_Normal">L’histoire en mains, je vais le démontrer, depuis les temps primitifs jusqu'à nos jours. </p>
+          <p style="txt_Normal">Chez l’auteur, au sens rigoureux du mot, il y a deux vies, la vie intellectuelle et la vie sociale. La première peut être en possession des plus belles richesses, la seconde peut être en possession d'une lamentable indigence. </p>
+          <p style="txt_Normal">La postérité n’a souci que de la <hi style="typo_Italique" rend="italic">vie intellectuelle</hi> de l’écrivain, elle ne s’arrête que sur son œuvre, sa situation matérielle est pour elle chose tertiaire, et si elle l’examine, ce n’est que pour déplorer quand elle a été une série d’infortunes et d’injustes persécutions. L’écrivain grec le plus ancien, Homère dont nous avons tous traduit <hi style="typo_Italique" rend="italic">l’Illiade</hi> et l'<hi style="typo_Italique" rend="italic">Odyssée </hi>composait ses poèmes, et allait de porte en porte mendier son pain. </p>
+          <p style="txt_Normal">Cette indigence, n'a aucunement nui à l’œuvre du glorieux poète, elle est de nos jours intente aux programmes classiques de l’université, et dans les meilleures familles, les précepteurs l’enseignent à leurs élèves. </p>
+          <p style="txt_Normal">Au surplus, André Chénier a chanté Homère dans sa touchante pièce de l’<hi style="typo_Italique" rend="italic">Aveugle</hi>, et son frère Marie-Joseph Chénier a écrit dans un moment de juste inspiration : </p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Trois mille ans ont passé sur la cendre d'Homère, et depuis trois mille ans Homère, respecté est encore jeune de gloire et d'immortalité. </hi>
+          </p>
+          <p style="txt_Normal">Les maîtres de la peinture, eux-mêmes, n’ont pas voulu laisser dans l’oubli le chantre de l’illiade, et Ingres nous a donné au musée du Louvre, <hi style="typo_Italique" rend="italic">Homère déifié</hi>. </p>
+          <p style="txt_Normal">Le Dante auteur de la divine comédie a connu l’infortune et l’exil, et Milton, auteur du <hi style="typo_Italique" rend="italic">Paradis Perdu</hi> est mort misérable et aveugle. </p>
+          <p style="txt_Normal">Serait-il suffisant de nous arrêter à ces différentes citations. </p>
+          <p style="txt_Normal">Non et nous continuons à donner des exemples. </p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Corneille</hi> fut lui aussi bien éprouvé par le malheur, et certain jour, ses amis le virent porter des chaussures trouées par l’usure. Sans oublier que lorsque l’auteur du <hi style="typo_Italique" rend="italic">Cid</hi> mourut, il était tellement dans la détresse que Racine venait de faire une démarche auprès de Louis XIV, pour que le roy soleil lui laissai sa pension. </p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Joseph de Maistre</hi> émigré et démuni de ressources, fut réduit à couper son bois lui-même par le plus cruel des froids et souvent à Saint-Pétersbourg l’auteur des <hi style="typo_Italique" rend="italic">Considérations sur la Révolution française</hi> dina avec du pain sec en buvant de l’eau. </p>
+          <p style="txt_Normal">Au dix-neuvième siècle, <hi style="typo_Italique" rend="italic">Béranger</hi> et <hi style="typo_Italique" rend="italic">Balzac</hi> vécurent longtemps dans les mansardes et Lamartine serait mort de faim sans une pension de l’impératrice Eugénie. </p>
+          <p style="txt_Normal">J’arrive à mes contemporains. Il y a dix-sept ans j’aperçus souvent à la terrasse de <hi style="typo_Italique" rend="italic">Tortoni</hi> aujourd’hui détruite, le romancier Barbey</p>
+          <p style="txt_Normal">d’Aurevilly. Il écrivit la <hi style="typo_Italique" rend="italic">Vieille maitresse</hi> un chef-d’œuvre psychologique au boulevard St-Germain. Je vois encore ce vieux gentilhomme auteur portant beau son jabot et ses manches de dentelles. Quand Aurevilly mourut, il n’avait pas un sou en poche, et ce fut François Coppée de L’Académie française qui régla ses obsèques. </p>
+          <p style="txt_Normal">Au temps de <hi style="typo_Italique" rend="italic">ma splendeur</hi>, vers 1889 j'habitais avec ma famille un appartement de la rue Victor Massé à deux pas du <hi style="typo_Italique" rend="italic">Chat Noir</hi> J’allais souvent passer des heures dans cet établissement du tout Paris lettré, en compagnie de mon vieil ami le comte Albert de Neuville l’original chansonnier. </p>
+          <p style="txt_Normal">J'ai encore à ce sujet dans l’œil, Salis et sa belle barbe blonde, Jules Jouy et <hi style="typo_Italique" rend="italic">Mac Nab</hi>, puis seul, débraillé, décoiffé et laissant voir un front, monumental ; <hi style="typo_Italique" rend="italic">Verlaine</hi> devant son verre d'absinthe. </p>
+          <p style="txt_Normal">L'excellent poëte se trouvait alors dans une misère noire. Souvent Salie le lais sait coucher sur ses banquettes parce qu'il n'avait pas de domicile. </p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Verlaine </hi>malgré sa détresse n’en a pas moins laissé des œuvres de valeur, et le jour de ses obsèques il y avait une telle foule d’admirateurs pour l'accompagner à sa dernière demeure que l’église Saint-Etienne Dumont se trouva trop petite et beaucoup dont je tus du nombre, durent rester à la porte faute de place. Jean Richepin lui-même connut les horreurs de la faim car pour manger il se fit <hi style="typo_Italique" rend="italic">portefaix</hi>. </p>
+          <p style="txt_Normal">Voilà il me semble une jolie nomenclature d’écrivains malheureux et des plus célèbres. </p>
+          <p style="txt_Normal">La misère n’a aucunement diminué leur talent, voire même leur génie. </p>
+          <p style="txt_Normal">Mais en face de la faim et du manque de gite, les penseurs frappés par l’implacable destin ont eu l’indépendance, ils ont pu quand l’inspiration grondait en eux, caresser la sensation exquise du concept. Ils ont philosophiquement dédaigné les railleries de l’insolente richesse de l’argent. On ne saura jamais assez en féliciter <hi style="typo_Italique" rend="italic">leur mémoire</hi>. </p>
+          <p style="txt_Normal">André du Magné</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

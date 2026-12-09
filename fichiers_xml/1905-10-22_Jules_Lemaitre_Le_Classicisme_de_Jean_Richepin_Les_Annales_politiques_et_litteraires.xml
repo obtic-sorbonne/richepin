@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1905_7</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">22/10/1905</term>
+          <term type="title">Le Classicisme de Jean Richepin</term>
+          <term type="author">Jules Lemaître</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Les Annales politiques et littéraires</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jules Lemaître, « Le Classicisme de Jean Richepin », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 22 octobre 1905, p. 264.</head>
+          <p style="txt_Normal">... J'aime ses exubérances, son orgueil, ses effets de muscles, son outrance, sa manie de révolte. Je voudrais pouvoir dire que M. Richepin est, en poésie, un superbe animal, un étalon de prix, de croupe un peu massive. C'est plaisir d'assister à ses ébats et à ses pétarades.</p>
+          <p style="txt_Normal">Mais (et c'est ce qui, suivant les goûts, nous gâte M. Richepin ou nous le rend plus curieux à considérer) cet étalon a fait d'excellentes humanités. C'est un rhétoricien révolté contre les lois et la morale, et contre la modestie du goût classique, mais classique lui-même, et jusqu'aux moelles, dans son insurrection. Ce Touranien possède tous les bons auteurs aryas. C'est le sein de l'Alma mater qu'il a tété, ce prince des « merligodgiers », et il est tout gonflé de son lait. Il n'y a guère d'écrivains, au dix-neuvième siècle, chez qui abondent à ce point les réminiscences ou même les imitations de la littérature classique, grecque, latine et française. Vous trouverez, dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, parmi les tableaux crapuleux, au milieu des couplets d'infâme argot où les rimes sonnent' comme des hoquets d'ivrognes, de petites pièces qui fleurent l'anthologie grecque. Un mot du divin Platon, cité en grec, revient dans le refrain d'une chanson philosophique qui explique que nous « sommes des animaux » et que la suprême sagesse est de vivre comme un porc. Sept épigraphes grecques précèdent les alexandrins où le poète célèbre la vieillesse honorée d'un Nestor casqué de soie. Dans les Blasphèmes, vous rencontrerez des souvenirs directs de Lucrèce, de Pline l'Ancien et de Juvénal (je ne parle pas des réminiscences de Musset et d'Hugo), et, dans la <hi style="typo_Italique" rend="italic">Mer</hi>, des morceaux de poésie didactique et descriptive qui vous feront songer, selon votre humeur, soit au Virgile des Géorgiques, soit à l'abbé Delille. Décidément, il reste sensible que Hohaul, fils de Braguli et petit-fils de Rivno, a passé par l'Ecole normale. Surtout, M. Jean Richepin reste tout imprégné de Villon, de Marot, de Rabelais, de Régnier.</p>
+          <p style="txt_Normal">Il reprend beaucoup de leurs vocables oubliés. Il y ajoute des mots populaires ou des mots spéciaux empruntés à la langue des divers métiers. Il se compose ainsi un immense vocabulaire, fortement bariolé et médiocrement homogène. S'il vous faut un exemple, relisez, je vous prie, la première page de <hi style="typo_Italique" rend="italic">Miarka</hi> :</p>
+          <p style="txt_Normal" rend="TEI_localcitationprose">... C'est qu'il faut profiter vite des belles journées au pays de Thiérache... Un coup de vent soufflant du Nord, une tournasse de pluie arrivant des Ardennes, et les buriots de blé ont bientôt fait de verser, la paille en l'air et le grain pourri dans la glèbe. Aussi, quand le ciel bleu permet de rentrer la moisson biensèche, tout le monde quitte la ferme et s'égaille à la besogne. Les vieux, les jeunes, jusqu'aux infirmes et aux bancroches, tout le monde s'y met et personne n'est de trop. Il y a de la peine à prendre et des services à rendre pour quiconque est à peu près valide. Tandis que les hommes et les commères ahannent au rude labeur, les petits et les marmiteux sont utiles pour les œuvres d'aide, étirer les liens des gerbes, râteler les javelles éparses, ramoyer les pannes cassées par la corne des fourches ou simplement émoucher les chevaux, dont le ventre frissonne et saigne à la piqûre des taons et dont l'œil est cerclé de <hi style="typo_Italique" rend="italic">bestioles vrombissantes.</hi>
+						</p>
+          <p style="txt_Normal">Assurément, ce style est savoureux, mais trop chargé, trop savant et, peu s'en faut, pédant. M. Richepin croit mieux peindre en n'employant que des mots aussi familiers et particuliers que possible. Mais, ces mots, il semble qu'il les cherche et les accumule avec trop de peine à la fois et de satisfaction ; et l'impression directe des choses s'évanouit dans ce labeur de grammairien. Puis, ces mots qui nous tirent l'œil nous empêchent de voir le tableau. Ce ne sont ni les vocables curieux ni les expressions outrées qui donnent la sensation des objets : c'est, le plus souvent, un certain arrangement de mots fort simples et très connus. M. Richepin est un peu la dupe des mots : il les aime trop en eux-mêmes, pour leur figure de gueux ou de « hurlubiers ».</p>
+          <p style="txt_Normal">En général, son style, remarquez-le, est amusant plutôt que proprement pittoresque. Ce bohémien fougueux a de petits divertissements grammaticaux de mandarin très lettré. C'en est un que d'avoir écrit tant de pièces en argot, dans la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Notez que la plupart des poètes parnassiens (à plus forte raison, les bons « symbolistes ») considèrent M. Richepin comme un retardataire, et tantôt comme le dernier des romantiques, tantôt comme un lointain disciple de Boileau.</p>
+          <p style="txt_Normal">— Ce n'est, disent-ils, qu'un normalien exaspéré.</p>
+          <p style="txt_Normal">Ils ne sauraient peut-être pas dire pourquoi ; mais ils le sentent.</p>
+          <p style="txt_Normal">Et, alors, voici ce qui arrive : M. Richepin a beau être un insurgé, avoir la passion des gros mots et des plus abominables crudités de pensée et de style, la perfection de sa rhétorique nous met en défiance. Nous sommes tentés de croire qu'un si savant homme, si profondément imbu des meilleures traditions littéraires, n'est pas un Touranien bien authentique ; que la glorification, dans toute son œuvre, des gueux et des irréguliers en tout genre n'est peut-être bien qu'un jeu d'esprit. Et, en effet, ses ouvrages ont souvent, je ne sais comment, un air d'insincérité. Si l'on n'était forcément, renseigné, par les journaux ou autrement, sur la personne et sur la vie de M. Richepin, il y a fort à parier qu'on dirait tout d'abord, en lisant ses livres :</p>
+          <p style="txt_Normal">— Hum ! tant de goût pour la gueuserie, tant de férocité dans l'irrévérence, cela n'est pas naturel. C'est amusant, très amusant ; mais je ne frémis point du tout et ne suis point ému un seul instant, pas même d'horreur. Je suis sûr que l'auteur de ces livres truculents et magnifiquement cyniques ou blasphématoires est quelque bourgeois bien régulier, bien placide, bon père et bon époux, et Arya comme vous et moi.</p>
+          <p style="txt_Normal">Eh bien ! on se tromperait sans doute un peu ; car, si vous lisez M. Richepin sans parti pris, vous sentirez certainement, à l'origine de toutes ses inspirations, un très sincère et violent instinct de libre vie animale et de révolte contre tout, qui a sa grandeur ; mais le malheur est que la rhétorique s'en mêle ensuite et, très visiblement, le goût de la virtuosité pour elle-même, et aussi le désir puéril d'épouvanter les philistins. Il est intéressant de démêler, dans les principales œuvres de M. Richepin, la part d'inspiration franche et la part d'artifice littéraire, ce qui appartient au Touranien contempteur des dieux et des lois, et ce qui appartient à l'Arya enfileur de mots.</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">JULES LEMAITRE,</hi>
+          </p>
+          <p style="txt_Normal">de l'Académie française.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

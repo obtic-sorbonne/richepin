@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1903</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1903-06-28</term>
+        <term type="title">Nos auteurs</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Monde Artiste</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Nos auteurs », <hi style="typo_Italique" rend="italic">Le Monde Artiste</hi>, 28 juin 1903, p. 411.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">M. Jean Richepin est à Faremoutiers, près de Coulommiers. Il achève, dans le calme de la grande campagne, la pièce que l'Amérique lui a commandée. Titre : <hi style="typo_Italique" rend="italic">M</hi><hi style="typo_Exposant" rend="sup">lle</hi><hi style="typo_Italique" rend="italic"> Napoléon</hi>. Trois actes et quatre tableaux ; 44 personnages parlant ou chantant. Mlle Napoléon, c'est M<hi style="typo_Exposant" rend="sup">lle</hi> Mars, et l'action se déroule à la Comédie-Française (1809) ; à Compiègne (toujours en 1809) ; au Café de la Paix et au Bal de l'Opéra (1815). M<hi style="typo_Exposant" rend="sup">lle</hi> Napoléon, ce sera Mlle Anna Held. L'œuvre de Richepin passera le 1er octobre au Knic Kerbocker-Theater de New-York.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

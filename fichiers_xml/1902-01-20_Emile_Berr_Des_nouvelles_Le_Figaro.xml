@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1902_5</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">20/01/1902</term>
+          <term type="title">Des nouvelles</term>
+          <term type="author">Emile Berr</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Figaro</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Emile Berr, « Des nouvelles », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 20 janvier 1902, p. 4.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">L’éditeur Fasquelle a eu l’excellente idée de créer une collection nouvelle de « Contes de tous les pays ». Trois volumes de cette collection ont déjà paru : M. J. Vilbort nous donne un recueil de <hi style="typo_Italique" rend="italic">Contes flamands</hi> dont les sujets sont empruntés, pour la plupart, aux légendes de la Campine anversoise ; M. Jean Revel, l’auteur de <hi style="typo_Italique" rend="italic">Rustres</hi>, a rédigé le volume des <hi style="typo_Italique" rend="italic">Contes normands</hi>, où s’étalent sa connaissance minutieuse et son amour farouche de nos ruraux de l’Ouest ; à Jean Richepin a été demandé le volume des <hi style="typo_Italique" rend="italic">Contes espagnols</hi>, qui est tout à fait curieux : vingt-quatre histoires très courtes, mais toutes pleines de belle lumière, et de belle couleur, et de belles passions, où s’évoque « l’âme adorable et féroce de l’Espagne » - l’âme que M. Jean Richepin nous dit « avoir eue, lui aussi, là-bas » !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

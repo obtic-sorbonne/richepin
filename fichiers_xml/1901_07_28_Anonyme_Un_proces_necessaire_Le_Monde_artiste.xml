@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1901</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1901-07-28</term>
+        <term type="title">Un procès nécessaire</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Monde artiste</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Un procès nécessaire », <hi style="typo_Italique" rend="italic">Le Monde artiste</hi>, 28 juillet 1901, p. 477-478.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Un procès est engagé par M. Jean Richepin contre l’auteur-directeur américain bien connu M. David Belasco. Voici quelques renseignements sur cette curieuse affaire.</p>
+          <p style="txt_Normal">M. Belasco, de passage à Paris l'année dernière, avait chargé M. Richepin d'écrire pour lui une pièce sur la vie de la Du Barry. D'après le contrat, l'œuvre devait être produite avant le 1er janvier 1901.</p>
+          <p style="txt_Normal">{478}</p>
+          <p style="txt_Normal">M. Richepin s'exécuta et expédia l'œuvre commandée dans les délais voulus. La pièce déplut à M. Belasco, qui, aussitôt après l'avoir lue, la renvoyait à M. Richepin en lui donnant par lettre les raisons de son refus. Mais M. Belasco avait promis une Du Barry quelconque à l'actrice américaine Mlle Leslie Carter, et il se mit à écrire la pièce lui-même, qui est maintenant terminée et prête à entrer en répétitions.</p>
+          <p style="txt_Normal">A cette nouvelle, M. Richepin a chargé son <hi style="typo_Italique" rend="italic">attorney</hi> (avoué) de New-York, de notifier à M. Belasco que, s'il ne lui fait pas tenir immédiatement cinq cents dollars, comme compensation pour non-exécution de contrat, il le citera devant les tribunaux, et qu'en outre il lui fera faire défense de produire aucune pièce sur la vie de Mme Du Barry.</p>
+          <p style="txt_Normal">L'affaire en est là. M. Belasco a fait annoncer dans les journaux que rien ne pourra arrêter la première représentation de son œuvre, fixée aux premiers jours d'octobre. Le sans-gène américain est vraiment extraordinaire.</p>
+          <p style="txt_Normal">Il serait trop facile, après avoir lu une pièce, d'en écrire une autre sur le même sujet et d'en supputer les bénéfices !</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

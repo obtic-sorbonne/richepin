@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1902_15</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">12/11/1902</term>
+          <term type="title">Les Huîtres</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Français</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Les Huîtres », <hi style="typo_Italique" rend="italic">Le Français</hi>, 12 novembre 1902, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Va-t-il falloir nous méfier des huîtres, uni sont l’un des mets les plus goûtés dans les soupers ? Va-t-il falloir nous abstenir de réveillonner traditionnellement avec la douzaine de maronnes ou de portugaises ?</p>
+          <p style="txt_Normal">C’est ce que l’on se demandait ce matin en apprenant qu'un cas d’empoisonnement très grave s’était produit.</p>
+          <p style="txt_Normal">Le poète Jean Richepin, en effet, vient d'être atteint d’une fièvre que l’on croit être une fièvre typhoïde.</p>
+          <p style="txt_Normal">Les huîtres seraient la cause du mal, et — suivant les on-dit —- on ne saurait trop cette année se méfier de cet aliment.</p>
+          <p style="txt_Normal">Ce ne serait pas seulement M. Jean Richepin mais encore M. Léon Daudet, qui aurait été victime d’un empoisonnement semblable et aurait contracté une fièvre typhoïde en mangeant des huîtres à Venise.</p>
+          <p style="txt_Normal">La nouvelle de ces empoisonnements, survenant en pleine saison et alors que, depuis deux mois, les huîtres, comme chaque hiver, affluent en grande quantité sur le marché parisien, était faite pour provoquer une grosse émotion.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

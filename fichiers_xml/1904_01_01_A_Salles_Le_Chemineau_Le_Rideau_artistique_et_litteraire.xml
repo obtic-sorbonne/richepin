@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1904_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">NA/01/1904</term>
+          <term type="title">Le Chemineau</term>
+          <term type="author">A Salles</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Rideau artistique et littéraire</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">A Salles, « Le Chemineau », <hi style="typo_Italique" rend="italic">Le Rideau artistique et littéraire</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> janvier 1904, p. 2.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Le Chemineau</hi> fit, il y a quelques années, les délices des habitués de l'Odéon. La pièce de Richepin fut ensuite jouée à Montparnasse où elle obtint un très grand succès.</p>
+          <p style="txt_Normal">En voici la succincte analyse :</p>
+          <p style="txt_Normal">Le Chemineau, amoureux de la vie libre au grand air des champs de la nature, voyage de village en village, offrant le service de ses bras aux fermiers pour les récoltes et les travaux de la moisson, surtout « quand la faim se fait sentir ».</p>
+          <p style="txt_Normal">Le destin l'a conduit à la ferme de Maître Pierre, où il rencontre Toinette, employée à la ferme pour confectionner les repas des moissonneurs.</p>
+          <p style="txt_Normal">Toinette est aimée de François, premier garçon de ferme de Maître Pierre, et qui veut l’épouser, mais, le Chemineau a aussi levé les yeux sur la jolie campagnarde : comme c'est un rude gars à l'ouvrage et un beau garçon, celle-ci s'amourache de lui, et fatalement Toinette succombe.</p>
+          <p style="txt_Normal">Elle espère devenir la femme du Chemineau, mais l'oiseau des bois et des grands chemins ne s'est servi de la fille de ferme que comme passe-temps et il est déjà reparti au moment où Toinette rêvait d'un avenir plein d'amour et de bonheur.</p>
+          <p style="txt_Normal">François console de son mieux la délaissée et il l'épouse, mais la faute de Toinette doit avoir un souvenir vivant de cet amour de passage en la personne de son fils Toinet, bâtard du Chemineau.</p>
+          <p style="txt_Normal">Vingt-deux ans se sont écoulés, Toinet a grandi et aime Aline, fille de Maître Pierre, mais comme celui-ci connaît le secret de la naissance de Toinet, il ne veut pas donner son consentement pour le mariage et fait un esclandre dans la maison de François en menaçant de tout divulguer. </p>
+          <p style="txt_Normal">Après une absence de vingts-deux ans, le Chemineau revient et se trouve en présence de son ancienne amoureuse Toinette et apprend qu'il a un fils. Alors le vagabond est transfiguré, un sentiment amer et le remords de l'acte qu'il a commis lui poignent le cœur et l'infatigable, marcheur se promet de racheter sa faute par une œuvre à laquelle il se dévoue corps et âme : le mariage du bâtard Toinet, son fils, avec Aline, la fille du riche fermier Maître Pierre.</p>
+          <p style="txt_Normal">Le Chemineau a réussi à unir les deux jeunes gens, après avoir fini par vaincre les résistances du père d'Aline. Voilà quatre grands mois qu'il est « stationnaire » lui que le grand air de la liberté attire — dans la maison de François, à coté de Toinette, de son fils et d'Aline, mais le souvenir des voyages sous la chaleur du jour et les longues nuits passées sous le ciel étoile, en un mot, les plaines immenses de la nature lui manquent.</p>
+          <p style="txt_Normal">De plus, il se considère comme prenant une part de bonheur à ceux à qui il avait créé une situation misérable, et, sourd aux prières de tous ceux qui voulaient le retenir, il n'écoute que la voix de sa conscience ; il profite d'une absence des hôtes de la maison et part recommencer sa vie vagabonde.</p>
+          <p style="txt_Normal">La pièce de M. Jean Richepin est très, bien interprétée par notre troupe dramatique. Félicitons notamment M. Beuye, qui continue, la série de ses représentations dans le rôle du Chemineau, MM, Angelot, Morval, Deville, Legay. — Mme Carrère, très applaudie dans le rôle de la jolie fille de ferme, Toinette, Mmes Daurarid, Angelot.</p>
+          <p style="txt_Normal">A. Salles.</p>
+          <quote rend="quotation" style="txt_Citation">Le Chemineau</quote>
+          <quote rend="quotation" style="txt_Citation">Je vais partout, à l'aventure, </quote>
+          <quote rend="quotation" style="txt_Citation">Je vais toujours le nez au vent, </quote>
+          <quote rend="quotation" style="txt_Citation">Comme un loup cherche sa pâture, </quote>
+          <quote rend="quotation" style="txt_Citation">Comme un loup, je mange pourtant,</quote>
+          <quote rend="quotation" style="txt_Citation">El j'ai, sur ma pauvre figure,</quote>
+          <quote rend="quotation" style="txt_Citation">Les rides d'un homme souffrant,</quote>
+          <quote rend="quotation" style="txt_Citation">Je me moque de ma tournure, </quote>
+          <quote rend="quotation" style="txt_Citation">Je suis le second Juif-Errant !</quote>
+          <quote rend="quotation" style="txt_Citation">De partout, ma foi, l’on me chasse, </quote>
+          <quote rend="quotation" style="txt_Citation">J'en ris ; tout cela me tracasse... </quote>
+          <quote rend="quotation" style="txt_Citation">Triste société !</quote>
+          <quote rend="quotation" style="txt_Citation">Mais seul, je vais où bon me semble. </quote>
+          <quote rend="quotation" style="txt_Citation">Content, c'est si bon d'être ensemble </quote>
+          <quote rend="quotation" style="txt_Citation">Avec sa liberté !</quote>
+          <quote rend="quotation" style="txt_Citation">Gratien Lorétan</quote>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

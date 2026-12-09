@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1901</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1901-05-05</term>
+        <term type="title">L’Impératrice</term>
+        <term type="author">Georges Bans</term>
+        <term type="publisher">La Critique</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Bans, « L’Impératrice », <hi style="typo_Italique" rend="italic">La Critique</hi>, 5 mai 1901 p.72.</head>
+          <p style="txt_Normal">C’est un bien drôle de temps que celui où les directeurs de théâtres nous conduisent. Voilà qu’ils affichent les noms des interprètes en lettres doubles du titre de la pièce. Les traditions s’en vont avec la venue des nouvelles étoiles. À l’Olympia, le nom d’Otéro s’étale immense, scandaleusement prometteur, sous le titre de la pantomime de Jean Richepin, <hi style="typo_Italique" rend="italic">L’Impératrice</hi>.</p>
+          <p style="txt_Normal">Merveilleusement montée, avec un luxe digne de l’époque, avec des costumes et des décors magnifiques, cette pantomime où l’on chante et où l’on est obligé de promener des pancartes explicatives, contient de belles choses et semble plutôt un scénario d’opéra abandonné.</p>
+          <p style="txt_Normal">Il y a un épisode charmant, celui où le bon jeune homme qui a entrepris de distraire l’impératrice de Bysance, arrive au palais monté sur une autruche de carton qui ressemble terriblement à madame l’oie de Jean Véber. Grâce à la menthe magique, il sèmera l’amour sur son passage et déchainera les passions violentes. L’impératrice (M<hi style="typo_Exposant" rend="sup">lle</hi> Otéro) payera de sa vie une minute de folie érotique dansée superbement près du corps de son amant (M. Paul Franck).</p>
+          <p style="txt_Normal">La partition n’est malheureusement pas à la hauteur des passions représentées. Il n’y a guère à retenir qu’une valse et l’entrée de trompettes du premier acte. Au troisième tableau, dans le port de Bysance, il y a une réminiscence des clochettes et des lointains de <hi style="typo_Italique" rend="italic">Napoli</hi> de Charpentier, inconcevable chez Paul Vidal.</p>
+          <p style="txt_Normal">Georges Bans.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

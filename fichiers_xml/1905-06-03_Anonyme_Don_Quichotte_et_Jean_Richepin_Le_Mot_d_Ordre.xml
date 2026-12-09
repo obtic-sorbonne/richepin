@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1905_5</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">03/06/1905</term>
+          <term type="title">Don Quichotte et Jean Richepin</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Mot d’Ordre</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « » Don Quichotte » et Jean Richepin », <hi style="typo_Italique" rend="italic">Le Mot d’Ordre</hi>, 3 juin 1905, p 2-3.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Au moment où l’Espagne vient de célébrer le troisième centenaire de Cervantès, la Comédie-Française met en répétition un Don Quichotte de M. Jean Richepin. Voilà qui prouve, une fois de plus, à quel point nos comédiens ordinaires ont le sens de l’actualité.</p>
+          <p style="txt_Normal">Au lendemain de la lecture aux artistes qui fut, parait-il, triomphale, je suis allé demander à l’auteur de tant de pièces à succès ses impressions et ses souvenirs sur la gestation de ce dernier, né de sa verve féconde.</p>
+          <p style="txt_Normal">M. Jean Richepin va, dans la vie, avec une réputation de poète subversif — que lui valurent ses premiers livres — et une allure de romantique aventureux qui effraye un peu les bourgeois. Dans notre époque prosaïque, il apporte une spontanéité de verbe et une fantaisie de geste qui sont d’un autre âge. Et certains ne lui pardonnent pas de ne pas ressembler à tout le monde. L’Académie, qui s’ouvre à des talents moins abondants, mais plus rassis, ne lui a pas entrebâillé sa porte. Il est vrai qu'il ne prit jamais la peine d’y frapper. Il s’en console en vivant, au milieu des siens, la vie qu’il aime, l'été à Noirmoutiers, l’hiver, dans son vieil appartement de la rue Notre-Dame-des-Champs, où l’ameublement lui-même a des truculentes orientales que répudieraient nos jeunes arrivistes à la mode, clients de Mapple et sectateurs de l’art nouveau.</p>
+          <p style="txt_Normal">C’est là que j’ai trouvé, droit et robuste comme aux belles années de jeunesse et d'aventure autour de la tête ronde du « touranien », les cheveux bouclés ont grisonné, mais la barbe garde toujours son pli ascétique et, sous le veston d’intérieur, le torse, qui se moule dans un jersey, conserve la sveltes vigoureuse de l’homme de sport.</p>
+          <p style="txt_Normal">— « Mon Dieu oui, m’a dit M. Richepin, me revoici à la Comédie-Française. Je n’y avais plus pénétré, comme auteur, depuis la <hi style="typo_Italique" rend="italic">Martyre</hi>. Vous vous souvenez peut-être de cette pièce, que l’on accueillit sans indulgence. Partant de cette idée philosophique que, à toutes les époques de mouvement violent, on a vu des jeunes femmes de la plus haute naissance, faisant litière de leurs préjugés aristocratiques, seconder les novateurs révolutionnaires, en dégoût de ce qui est, j’avais placé mon action au temps des martyres des premiers chrétiens. Bien que j’eusse essayé de tenir la balance égale entre le paganisme et le christianisme, je n’avais pas pu ne pas manifester mon admiration pour la ferveur des martyrs et ma sympathie pour leur doctrine. Cela fut mal interprété. On se rappelait les <hi style="typo_Italique" rend="italic">Blasphèmes</hi>. Ceux qui les avaient applaudis comme une œuvre antireligieuse — ou même anticléricale — me reprochèrent la <hi style="typo_Italique" rend="italic">Martyre</hi> comme une concession à l’esprit religieux. De même ceux qu’ils avaient scandalisés, jugèrent peu convenable que le même écrivain osât ensuite glorifier les martyrs chrétiens. De sorte que je ne satisfis personne et qu’on me le fit voir.</p>
+          <p style="txt_Normal">» Depuis cette époque, je n’avais fait aucune tentative pour aborder de nouveau notre première scène dramatique. Mais je gardais quelques sujets en réserve. Il y a deux ans, j’eus l’occasion d’en causer avec l’administrateur de la Comédie. Je lui donnai le choix. Il se prononça pour Don Quichotte. Voilà comment j’ai été amené à faire cette pièce dont je caressais l’idée depuis longtemps. Je l'ai écrite l’an dernier, à la campagne. Je l’ai lue au début de cette saison. Elle fut immédiatement reçue. Et, actuellement, on la répète. J’aurais souhaité qu’elle pût être représentée pendant le séjour du roi d’Espagne. Mais le succès de Notre Jeunesse et du Duel me recule à l’année prochaine. »</p>
+          <p style="txt_Normal">Votre Don Quichotte suit-il de près l’action du roman de Cervantès ?</p>
+          <p style="txt_Normal">— « Autant que faire se peut. Ce qui manque au chef-d’œuvre du génial Espagnol — au point de vue scénique, s’entend — c’est une action principale. Le Don Quichotte de Cervantès est une série d’épisodes. Je me suis efforcé de les conserver dans toute leur saveur originelle. Ainsi l’épisode des moulins à vent, celui de la Sierra-Morena, ceux de Dulcinée et de Maritorne ont leur place dans ma pièce et l’action principale que j’ai imaginée ne leur nuit en rien. C'était là l’écueil : trouver une action principale intéressante, mais qui ne reléguât point au second plan les créations du romancier. Quant au personnage de Don Quichotte, c’est un brave homme que les romans de chevalerie ont rendu fou. Dans les intervalles de sa folie, il se montre poli, affable, prévenant, plein de bon sens et même d’esprit. Puis, sa crise {3} le reprend, il ne reconnaît plus personne, voit des ennemis dans les moulins à vent et des duchesses dans les servantes d’auberge. C’est ainsi, je crois, que Cervantès l’a conçu. Mais, quand on manie un pareil personnage, il faut tenir compte aussi de l’idée que s’en font nos contemporains. Les commentateurs ont l’habitude de mettre dans les ouvrages des grands écrivains beaucoup plus de choses que n’en ont mises les auteurs eux-mêmes. Voyez comme on nous a creusé <hi style="typo_Italique" rend="italic">Hamlet</hi>, pour y découvrir une foule d’idées, de symboles et de pensées philosophiques que Shakespeare, sans doute, n’avait jamais eues. <hi style="typo_Italique" rend="italic">Don Quichotte </hi>a subi un sort semblable. A force de l’expliquer, de l’analyser, de le disséquer, on a quelque peu modifié son caractère primitif. Au lieu de l’honnête fou comique de Cervantès, on nous en a fait un parangon de toutes les vertus et un chevalier de tous les idéals. J’ai tâché de marier les deux conceptions, afin de sauvegarder la vérité littéraire et de ne pas trop surprendre le public.</p>
+          <p style="txt_Normal">« Pour interpréter ce personnage compliqué et intéressant, j’avais toujours songé à Leloir, outre qu’il est l’homme du rôle physiquement, il a tout le talent qu’il faut pour en mettre pleinement en valeur le caractère. Il campera un superbe Don Quichotte. Le jeune Brunot, plein de verve et de qualités, fera un Sancho très amusant et Georges Berr sera parfait dans un troisième personnage de premier plan, comme sera parfaite aussi Mlle Leconte. Nous aurons d’ailleurs tout le temps de travailler et de fignoler l’interprétation. Il serait un peu bien prématuré aujourd’hui de nous étendre davantage, ne trouvez-vous pas ? Nous en reparlerons à la rentrée. »</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

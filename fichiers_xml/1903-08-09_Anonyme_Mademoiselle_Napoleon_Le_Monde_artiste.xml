@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1903_6</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">09/08/1903</term>
+          <term type="title">Mademoiselle Napoléon</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Monde artiste</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Mademoiselle Napoléon », <hi style="typo_Italique" rend="italic">Le Monde artiste</hi>, 9 août 1903, p. 506.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Nous sommes en mesure de donner quelques renseignements tout à fait inédits sur cette œuvre inédite de notre grand poète Jean Richepin.</p>
+          <p style="txt_Normal">A la suite du succès remporté à New-York par <hi style="typo_Italique" rend="italic">La Dubarry</hi>, la pièce historique que M. Richepin avait écrite spécialement pour l'Amérique, M. Ziegfeld, le directeur du Knickerbocker-Theatre, a tenu à avoir, lui aussi, une pièce de notre auteur. C'est donc sur commande, et avec un traité des plus avantageux, que M. Richepin vient de se mettre au travail et de composer <hi style="typo_Italique" rend="italic">Mademoiselle Napoléon</hi>, comédie en trois actes et quatre tableaux.</p>
+          <p style="txt_Normal">A peine achevée, <hi style="typo_Italique" rend="italic">Mademoiselle Napoléon</hi> a été lue ces jours-ci par l'auteur au directeur américain, qui repart demain lundi pour New-York avec le manuscrit, les maquettes des décors et les dessins de costumes. Et d'ores et déjà, la première représentation — qui sera certainement sensationnelle— est fixée aux derniers jours du prochain mois d'octobre.</p>
+          <p style="txt_Normal">Les costumes ont été reconstitués par M. Chaîneux, le dessinateur de la Comédie-Française. Les accessoires, les tableaux et les bustes qui figurent au foyer de la Maison de Molière, ont été copiés scrupuleusement. Quant à la musique de scène, elle a été confiée à un compositeur américain de grand talent, dont les Etats-Unis se disputent les partitions à prix d'or.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Mademoiselle Napoléon </hi>comporte quatre tableaux, avons-nous dit.</p>
+          <p style="txt_Normal">Le premier tableau représente le <hi style="typo_Italique" rend="italic">Foyer de la Comédie-Française</hi> en 1809. Tout le monde élégant de l'époque y figure :</p>
+          <p style="txt_Normal">M<hi style="typo_Exposant" rend="sup">me</hi> la duchesse d'Abrantès ; M<hi style="typo_Exposant" rend="sup">me</hi> Récamier ; la maréchale Lefebvre, M<hi style="typo_Exposant" rend="sup">me</hi> Sans-Gêne, Ney, Murât, l'Abbé Delisle, Geoffroy, le critique du <hi style="typo_Italique" rend="italic">Journal des Débats</hi> ; le peintre David ; Ducis, et les comédiens, Baptiste aîné, Fleury, M<hi style="typo_Exposant" rend="sup">me</hi> Raucourt, Talma, qui, ce soir-là même, joue le rôle de Néron dans <hi style="typo_Italique" rend="italic">Britannicus</hi>.</p>
+          <p style="txt_Normal">Le deuxième tableau représente le Parc de Compiègne, en 1809 toujours. Une grande pelouse, et l'étang où miroite un clair de lune changeant. Un kiosque praticable avec de curieux effets d'éclairage. Et, dans le fond, le château tout illuminé pour une fête de nuit. C'est dans ce décor qu'apparaît Napoléon avec Constant, son valet de chambre, Roustan, son mamelouk ; c'est là que se déroule une des plus jolies scènes de comédie que nous connaissions.</p>
+          <p style="txt_Normal">Le troisième tableau représente le <hi style="typo_Italique" rend="italic">Café de la Paix</hi>, tout en glaces, avec ses tables et ses divans ; avec son grouillement d'uniformes et de masques. Cinq ans plus tard. Nous sommes en 1814. Napoléon est à l'Ile d'Elbe.</p>
+          <p style="txt_Normal">Au fond, à gauche, l'escalier et le corridor qui communiquent avec la salle de l'Opéra. A droite, le beau comptoir en acajou du temps. Costumes de tous genres. A l'Opéra, il y bal masqué en l'honneur des Alliés, et le Czar et l'Empereur d'Autriche y coudoient les royalistes et les officiers russes, autrichiens, allemands et anglais. Des Gardes du Corps de Louis XVIII circulent dans la foule ; ils sont habillés en mousquetaires. Le Corps de Ballet de l'Opéra fait irruption dans la salle, et danse un pas populaire, le Rigodon. L'acte finit par une provocation aux Alliés et une bagarre très mouvementée.</p>
+          <p style="txt_Normal">Le quatrième tableau représente un coin du Dauphiné, 1814. Quinze jours après le Débarquement de Napoléon. La campagne. Une clairière. Au fond, une colline où se dresse un moulin à vent. C'est là que l'action romanesque et passionnante se dénoue, tandis que Napoléon, dans le lointain, passe avec son état-major et ses divisions, sorte d'apothéose dans le Soleil levant.</p>
+          <p style="txt_Normal">Les personnages principaux sont :</p>
+          <p style="txt_Normal">Mlle Mars ;</p>
+          <p style="txt_Normal">Napoléon ;</p>
+          <p style="txt_Normal">Le capitaine Noël, fiancé de Mlle Mars ;</p>
+          <p style="txt_Normal">Choupille, vieux comédien ;</p>
+          <p style="txt_Normal">Mme Philippart ;</p>
+          <p style="txt_Normal">Mlle Raucourt ;</p>
+          <p style="txt_Normal">La soubrette Flora ;</p>
+          <p style="txt_Normal">Fouché ;</p>
+          <p style="txt_Normal">Roustan ;</p>
+          <p style="txt_Normal">Deux Agents de la Police politique.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Mademoiselle Napoléon</hi> sera représentée d'abord à New-York, puis dans toutes les villes de l'Union et du Canada. Le directeur, M. Florence Ziegfeld, transportera matériel et artistes (200 personnes au moins) par un train spécial qu'il a fait construire et qu'il a dénommé Olympia-Car.</p>
+          <p style="txt_Normal">M. Ziegfeld qui a inauguré cette énorme affaire théâtrale, est le mari de Mme Anna Held. Cette célèbre divette, tout à la fois Réjane et Granier, créera le rôle de Mademoiselle Napoléon, qui exige tout ensemble une diseuse, une chanteuse et une danseuse de premier ordre.</p>
+          <p style="txt_Normal">Mademoiselle Napoléon sera donnée trois années de suite, quarante semaines par année : au total, huit ou neuf cents fois.</p>
+          <p style="txt_Normal">Enfin, pour que la langue si belle, si savoureuse et si éloquente de Richepin, ne perde rien de ses qualités brillantes, la traduction de Mademoiselle Napoléon a été confiée à un poète érudit, M. Herbert.</p>
+          <p style="txt_Normal">Tout cela est intéressant à un double point de vue : particulier, parce qu'une œuvre de M. Richepin constitue un véritable événement littéraire ; général, car cette tentative montre que le génie dramatique de nos auteurs tient toujours une place prépondérante dans les théâtres à l'étranger.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1902</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1902-01-29</term>
+        <term type="title">L’homme de génie</term>
+        <term type="author">Jean Frollo</term>
+        <term type="publisher">Le Petit Parisien</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Jean Frollo, « L’homme de génie », <hi style="typo_Italique" rend="italic">Le Petit Parisien</hi>, 29 janvier 1902, p. 1.</head>
+          <p style="txt_Normal">Le ministre de l'Instruction publique vient de fixer le programme des grandes fêtes qui seront données à Paris pour la célébration du centenaire de Victor Hugo. Nos lecteurs connaissent ce programme et je n'y reviens pas. Il eût été curieux néanmoins que les pathologistes de l'école de Lombroso laissassent passer une occasion si éminemment favorable à la reprise de leurs théories.</p>
+          <p style="txt_Normal">On sait que pour ces messieurs, le crime, la vertu et jusqu'au génie lui-même sont des produits naturels comme le sucre et le vitriol. La pensée n'est plus qu'une simple sécrétion du cerveau. A l'état normal, cette pensée ne s'élève jamais au-dessus d'un certain degré déterminé. L'homme sain, c'est l'homme d'intelligence moyenne. Quant à l'homme de talent, et surtout à l'homme de génie, il faut ne voir en eux que des dégénérés, des malades. Le génie est l'effet d'une irritation intermittente et puissante du cerveau ; le talent, pour s'accompagner d'une excitation plus faible, ne s'explique pas lui-même différemment.</p>
+          <p style="txt_Normal">Telle est, dans ses grandes lignes, la théorie de M. Lombroso et des pathologistes de son école. Mais, tout d'abord, il ne paraît point que cette théorie soit aussi originale qu'on l’a cru. Elle est plus qu'en germe dans le fameux mot de Sénèque « Il n'y a point de génie sans un grain de démence. » Le docteur Moreau, de Tours, n'a fait que moderniser ce mot, quand il a écrit que le génie n'était qu'une névrose et M. Lombroso, lui-même, répétait sous une autre forme le docteur Moreau de Tours, quand il écrivait que le génie est une simple déchéance organique.</p>
+          <p style="txt_Normal">Victor Hugo, l'homme génial par excellence, assimilé à un fou, voilà de ces conséquences qui devraient faire reculer les théoriciens de la psychologie morbide, si les théoriciens étaient capables de reculer devant quelque chose.</p>
+          <p style="txt_Normal">Il n'y eut point d'être physiquement et intellectuellement mieux organisé que Victor Hugo. Il atteignit l'extrême vieillesse sans avoir jamais éprouvé aucune maladie grave, sans montrer aucun de ces signes de sénilité qui sont si fréquentes chez les hommes les mieux constitués. Jusqu'au bout, son cerveau garda une lucidité merveilleuse. Il mourut en pleine possession de lui-même. Ses dernières paroles, empreintes de je ne sais quel caractère augurai et sacré, couronnent magnifiquement sa vie.</p>
+          <p style="txt_Normal">N'importe Pour M. Lombroso et son école, Victor Hugo est un dégénéré. Sans doute il n'a pas les oreilles en anse, ni le champ visuel asymétrique. Son écriture est régulière. Il ne fut jamais soumis à des vertiges, à la lypémanie, au délire mélancolique. On constate bien chez lui une certaine exaltation du moi ; il y a bien des moments où il n'est pas loin de se considérer comme l'ombilic du monde. Mais ces petites faiblesses ne suffiraient point pour en faire un névropathe ; aussi n'est-ce point de ces faiblesses que l'école de Lombroso tire argument. La preuve que Victor Hugo était un dégénéré, ce n'est pas Victor Hugo lui-même qui la fournit c'est son frère Abel et c'est sa fille Adèle ; Abel mourut fou et Adèle fut enfermée dans une maison de santé. D'où il suit que Victor Hugo était inévitablement touché peu ou prou du mal qui a frappé son frère et sa fille.</p>
+          <p style="txt_Normal">Il semblerait vraiment qu'on ne doive réfuter que par le mépris des paradoxes si outrageants. Sans doute l'homme de génie et l'homme de talent lui-même sont sujets, comme le commun des mortels, aux petites infirmités de la nature humaine et sans doute aussi il y a des hommes de génie dont la raison a fini par sombrer dans la démence. Vous en trouverez chez M. Lombroso la liste au grand complet et même plus qu'au complet, puisqu'il l'a enrichie de noms comme ceux de Gounod, Ampère, Schopenhauer, Pascal, Jeanne d'Arc, Socrate, etc., chez lesquels, nous autres, profanes, nous n'aurions pas distingué le plus petit grain de folie. Mais M. Lombroso n'est point homme qu'arrêtent ces sortes de considérations. Il a réponse à tout. Dans le cas d'un Gounod, d'un Ampère, d'un Pascal, comme d'un Victor Hugo, il répliquera que vous êtes dupe des apparences « que la seule différence des génies intègres se réduit en fin de compte à une moindre exagération des symptômes, à une moindre fréquence dans la note absurde, qui, cependant, ne fait jamais défaut; que, s'ils n'étaient pas fous, ils étaient épileptiques sans le savoir; que l'identité du génie et de l'épilepsie nous est prouvée par cette inconscience active et puissante qui, chez l’un, crée des chefs-d'œuvre, chez l'autre produit des convulsions ».</p>
+          <p style="txt_Normal">Mais il faut voir dans l'application les théories de M. Lombroso ! Darwin avait de la dyspepsie et de l'anémie spinale c'était un névropathe ; Socrate avait le nez court et aplati c'était un névropathe ; Volta avait les apophyses styloïdes très saillantes c'était un névropathe ; Alcibiade, Démosthène, Virgile, Charles-Quint étaient bègues c'étaient des névropathes et névropathes encore Schiller, parce que, pour provoquer l'inspiration, il fourrait dans le tiroir de sa table à écrire des pommes à demi pourries ; Pitt et Fox, parce qu'ils abusaient du porter ; Bossuet, parce qu'il s'enfermait dans une chambre froide en ayant soin de s'envelopper la tête de linges chauds; Cujas, parce qu'il se couchait à plat ventre sur un tapins ; Leibniz, parce qu'il méditait horizontalement ; Lulli, parce qu'il battait la mesure sur le dos de sa main; Donizetti, parce qu'il injuriait sa femme ; Byron, parce qu'il rossait la Guiccioli ; Hugo, enfin, parce qu'au fur et à mesure qu'il noircissait un feuillet, il le jetait par dessus son épaule.</p>
+          <p style="txt_Normal">Et, tout de même, si ce sont là des signes de dégénérescence, il n'y a pas un seul de nos contemporains qui ne soit un dégénéré, depuis Balzac, qui ne pouvait travailler qu'en robe de moine, jusqu'à M. Jean Richepin, qui s'entraîne sur le trapèze à ses exercices intellectuels, en passant par Alexandre Dumas fils, dont l'inspiration demeurait réfractaire tant qu'il n'avait pas enfilé son pantalon de zouave et sa chemise de flanelle rouge. Stuart-Mill a fait remarquer, quelque part, que les pathologistes ont, plus que personne, le travers commun à tous les spécialistes ils se butent à chercher dans leur propre spécialité la théorie entière des phénomènes qu'ils étudient et ne ferment que trop souvent l'oreille aux explications venues d'ailleurs. Il en est du génie comme de la criminalité. Chez les criminels aussi on a constaté parfois quelques signes de dégénérescence, tels que l'asymétrie de la face, l'irrégularité de la dentition, l'absence du lobule de l'oreille, etc. Mais ces signes sont-ils vraiment caractéristiques d'un état mental qui ne peut se concilier avec la responsabilité ? Le juge devra-t-il voir nécessairement un dégénéré dans le prévenu qui aura la face de travers, les dents mal plantées et les oreilles incomplètes.</p>
+          <p style="txt_Normal">Je suis, pour ma part, de l'avis de M. Louis Proal, que ce ne sont point par ces signes extérieurs qu'un bon juge appréciera l'intelligence et la volonté d'un prévenu, qu'il est plus sage de les mesurer par leurs manifestations et qu'en fin de compte, comme l'a dit profondément Flourens, les facultés intellectuelles ne se prouvent que par les facultés intellectuelles. On a tiré des conséquences tellement excessives des signes de dégénérescence physique qu'elles ont fait protester jusqu'à M. Lombroso en personne.</p>
+          <p style="txt_Normal">« Certains aliénistes, dit-il, en arrivent à soutenir le concept d'une dégénérescence stomatique et psychique qui ferait suite à l'hérédité morbide et qui irait en progressant toujours dans la suite des générations jusqu'à la stérilité. Ils exagèrent ce concept au point de se contenter d'un seul des signes de dégénérescence, même du plus insignifiant, pour admettre l'irresponsabilité de l'individu, M. Lombroso refuse d'aller jusqu'à ces excès. Comme il arrive d'ordinaire, le maître a été dépassé ici par les disciples. Mais lui-même s'était-il suffisamment gardé des hypothèses arbitraires ? M. Cherbuliez a très bien montré que cet habile pathologiste est surtout un laborieux compilateur d'anecdotes, mais que, parmi les anecdotes qui lui fournissent contre les hommes de génie ses arguments les plus péremptoires, beaucoup sont suspectes et la plupart moins concluantes qu'il ne croit. Il n'est pas prouvé, par exemple, que La Fontaine ait composé en songe sa fable des Deux Pigeons. Il n'est pas plus certain que Clément VI, Malebranche et Cornélius aient été de purs imbéciles jusqu'au jour où ils devinrent hommes d'esprit pour avoir reçu un coup de pied de cheval qui leur fendit le crâne. Et, d'autre part, si nous devons accepter que Newton bourra un jour sa pipe avec le doigt d'une de ses nièces, que Mozart, en coupant sa viande, se coupait souvent les doigts, ce n'est pas une raison suffisante pour que nous croyons avec M. Lombroso que Mozart et Newton étaient des candidats à la folie.</p>
+          <p style="txt_Normal">« Comment se défendre d'un sentiment d'horreur, avoue lui-même le célèbre pathologiste, à la pensée d'associer aux idiots et aux criminels les grands génies qui représentent les plus hautes manifestations de l'esprit humain ? »</p>
+          <p style="txt_Normal">Le jour où M. Lombroso a écrit ces lignes, il a prononcé sa propre condamnation. Et c'est ainsi qu'Hugo reste pour nous Hugo, c'est-à-dire une intelligence magnifiquement complète, le contraire d'un malade ou d'un dégénéré.</p>
+          <p style="txt_Normal">JEAN FROLLO</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

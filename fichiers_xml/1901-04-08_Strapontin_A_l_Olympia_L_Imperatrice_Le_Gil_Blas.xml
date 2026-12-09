@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1901_1</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">08/04/1901</term>
+          <term type="title">A l’Olympia : L’Impératrice</term>
+          <term type="author">Strapontin</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Gil Blas</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Strapontin, « A l’Olympia : <hi style="typo_Italique" rend="italic">L’Impératrice</hi> »<hi style="typo_Italique" rend="italic">,</hi>
+							<hi style="typo_Italique" rend="italic">Le Gil Blas</hi>, 8 avril 1901, p. 4.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jamais on n'a vu plus brillante réunion d'élégances parisiennes qu'à l'Olympia, où l'œuvre d'un poète et d'un musicien prestigieux était applaudie par une chambrée véritablement unique. Le scénario de Jean Richepin, sur lequel Paul Vidal a écrit une musique exquise, où les trouvailles de rythme abondent à chaque page, justifie d'ailleurs tous les enthousiasmes.</p>
+          <p style="txt_Normal">C'est une fable byzantine d'une invention à la fois magnifique et primitive, d'un décor somptueux et raffiné, une légende d'Orient où le merveilleux asiatique s'allie à la fantaisie naïve du moyen-âge, un conte de Milet qui serait transposé par l'imagination d'un trouvère.</p>
+          <p style="txt_Normal">Prestiges de sorcellerie, langueurs et passions d'impératrice, rêves de volupté païenne, toutes les richesses et toutes les grâces de la poésie sont accumulées en ces trois tableaux qui se déroulent devant nous avec une magnificence inouïe de décor et de figuration.</p>
+          <p style="txt_Normal">Impossible d'imaginer sujet plus poétique et plus intéressant que celui de ce merveilleux ballet : Psellias et Myrrha sont tombés dans une profonde misère ; tous deux sont désespérés, ils sont accablés par l'adversité persistante, quand ils sont abordés par une vieille sorcière à laquelle ils racontent leur misère et qui s'intéresse à leur triste sort. Au même moment, des trompettes retentissent ; des soldats paraissent ; ils escortent un coffre plein d'or que l'impératrice fait promettre à celui qui parviendrait à la guérir de son incurable ennui. Cette richesse excite bien des convoitises ; c'est à qui s'efforcera de la gagner. La sorcière en donne les moyens mystérieux à Psellias, qui, malgré l'opposition de Myrrha va tenter la conquête de ce trésor.</p>
+          <p style="txt_Normal">Au deuxième tableau, nous sommes dans le parloir de l'Impératrice. Elle est toujours rongée par une affreuse mélancolie ; tous ses gens sont désespérés de cette tristesse. Psellias parait, en bizarre équipage, monté sur une autruche. Il se fait fort, dit-il, d'égayer l'impératrice. Et cela grâce à une herbe magique dont lui a fait don la sorcière. Il en montre les effets comiques sur le chef des gardes, qui, après l'avoir respirée, se livre aux contorsions les plus burlesques, sur le chef des eunuques, auquel des désirs viennent aussitôt et qui se jette sur une des suivantes de l'Impératrice. Celle-ci, pour la première fois, rit aux éclats. Pselias lui fait à son tour respirer l'herbe magique. C'est soudain une femme nouvelle : ardente amoureuse, elle s'éprend de Psellias et le suit jusque dans la ville.</p>
+          <p style="txt_Normal">Et le troisième tableau nous la montre parmi les gens du port. Ivre de l'herbe magique, éprise de celui qui l'a guérie de sa tristesse, elle boit, danse et chante. Mais Myrrha, l'amante délaissée, survient. Elle devine la rivale dans cette femme superbe et somptueusement paré, qui ne quitte plus Psellias.</p>
+          <p style="txt_Normal">Elle se venge cruellement en la frappant d'un coup d'épée arrachée aux mains d'un garde.</p>
+          <p style="txt_Normal">Et le ciel se teinte de rouge, une aube sanglante apparait en même temps que le sang ruisselle des blessures faites à l'impératrice.</p>
+          <p style="txt_Normal">Telle est, narrée avec trop de sécheresse, cette fable exquise conçue par le génie d'un grand poète. Mais ce qu'il faudrait pouvoir indiquer, ce sont tous les détails charmants, les trouvailles gracieuses qui abondent dans ces trois tableaux qui ont soulevé d'enthousiasme le public d'élite accouru pour assister à ce spectacle sensationnel.</p>
+          <p style="txt_Normal">L'interprétation est de premier ordre. M. Paul Franck devient l'un des mimes les plus remarquables de ce temps ; sa lutte imaginaire avec le sanglier dans la mort d'Adonis est ce qu'on peut rêver de plus impressionnant ; et l'entrée d'Otero, chapée d'or et d'argent, mîtrée de gemmes précieuses, avec sa démarche lente et hautaine, ton visage d'une immobilité hiératique. Et sa mort, à l'aube sanglante, dans la gloire du matin, alors que la pourpre de ses mains blessées et de sa chair immolée parle poignard d'une rivale, saigne glorieusement, en même temps que saigne dans le ciel la triomphante aurore ! C'est un poème inoubliable.</p>
+          <p style="txt_Normal">STRAPONTIN.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

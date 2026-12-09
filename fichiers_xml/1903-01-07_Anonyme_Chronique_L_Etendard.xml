@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1903_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">07/01/1903</term>
+          <term type="title">Chronique</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">L’Étendard</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Chronique »,<hi style="typo_Italique" rend="italic"> L’Étendard</hi>, 7 janvier 1903, p. 2. </head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Pourquoi, dans notre pays de France où les choses de l'esprit ont cependant un rang à part, les œuvres littéraires sont-elles moins protégées contre l'imitation que les denrées commerciales ? On voit, en effet, resplendir sur les boites de sardines, sur les pianos et sur les tablettes de chocolat de superbes étiquettes portant ces mots ; la loi punit les contrefacteurs. Or, ceci n'est écrit sur aucun livre, sur aucune œuvre littéraire. Les peintres, les sculpteurs peuvent mieux se défendre contre les faussaires, — pour appeler les imitateurs par le seul nom qui leur convienne — que l’auteur d’un roman ou d'une pièce de théâtre. Si on imite leurs œuvres ou leur signature, on est passible des tribunaux et toujours condamné à une forte amende ou à de la prison. Il est fort difficile à un littérateur de se défendre pareillement. J'en puis citer deux exemples frappants, qui sont d'hier et d’aujourd’hui.</p>
+          <p style="txt_Normal">Un beau jour, M. Jean Richepin voit arriver chez lui un imprésario d’Amérique, qui lui commande une pièce de théâtre dont la première représentation aura lieu là-bas, et il lui offre de signer un traité splendide. M. Richepin accepte, signe, compose la pièce et l’envoie. Elle lui est retournée au bout de quelques mois avec la mention : refusée. Mais, après quelques mois encore, une pièce ayant le même titre et ressemblant ù la sienne à quelques adjectifs près, est donnée en Amérique avec un succès énorme : on l’y joue encore. Heureusement, à la réception de son manuscrit refusé, M. Richepin avait eu la bonne idée d’appeler un homme de loi et de faire apposer sa signature sur chaque page de son œuvre. II lui sera donc peut-être possible de se faire rendre justice et de retirer quelque bénéfice d’une œuvre écrite par lui, mais représentée sous le nom d’un faussaire auquel elle rapporte une petite fortune. Mon autre exemple est plus ignoble encore. Et la chose est d’hier. </p>
+          <p style="txt_Normal">Le directeur d’une grande revue parisienne— oui, c’est bien « parisienne » que j’écris — demande à une jeune Norwégienne, qui connaît le français comme sa propre langue, un article documenté sur son pays. </p>
+          <p style="txt_Normal">Cette jeune fille n’est pas en France. Elle a regagné sa patrie à la suite de revers de fortune, et écrire dans une revue parisienne très connue lui ouvrira peut-être la porte d’autres revues. </p>
+          <p style="txt_Normal">Elle accepte donc avec reconnaissance et écrit l’article demandé. Il lui est retourné quelque temps après qu’elle l’eut envoyé avec une lettre où il lui était dit qu’on était désolé, mais que son article traitait justement la question norvégienne de la même façon qu’un article que la revue possédait déjà. </p>
+          <p style="txt_Normal">Ce qui veut dire que son étude, habilement- démarquée, fut refaite à peu de frais et ne coûta rien au directeur de la revue. </p>
+          <p style="txt_Normal">Comment se défendre en pareille occasion ? Quel recours avoir contre le faussaire ? C’est un autre côté de la question de la traite des blanches, et l’on devrait lui donner une solution afin d’obliger à plus de respect de l’œuvre d’autrui les directeurs indélicats de grandes revues parisiennes ou étrangères.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

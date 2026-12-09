@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1905</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1905-12-01</term>
+          <term type="title">Assemblée d’auteurs – Trust contre Trust</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Matin</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Assemblée d’auteurs – Trust contre Trust », <hi style="typo_Italique" rend="italic">Le Matin</hi>, 1<hi style="typo_Exposant" rend="sup">er</hi> décembre 1905, p. 2. </head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal" rend="ad_local_centre_gras">Comme le « Matin » l’avait prédit, la réunion d’hier a été calme et composée de concessions mutuelles, qui sont loin de satisfaire tout le monde.</p>
+          <p style="txt_Normal">La réunion de la Société des auteurs dramatiques, convoquée spécialement pour exclure M. Michel Carré, a au lieu hier à deux heures.</p>
+          <p style="txt_Normal">Cette assemblée qualifiée d'extraordinaire n'a rien eu que de très ordinaire, car, selon tous les précédents de cette étrange association, elle a été purement et simplement escamotée.</p>
+          <p style="txt_Normal">On avait convoqué à grand bruit les trois cents privilégiés de la littérature, pour réduire M. Michel Carré en poudre. Sur un signe de M. Richepin, président, les cent cinquante membres accourus pour aider à l'exécution, énergiquement fidèles il leurs principes de n'avoir pas d'opinion et d'obéir au geste, ont brusquement apaisé leur soif de carnage, et tout s'est terminé en un volcan d'amour.</p>
+          <p style="txt_Normal">Un volcan d'amour bref. Toute l'aimable éruption n'a duré que cinq minutes. </p>
+          <p style="txt_Normal">Voici à la suite de quelles négociations : Affolés par le grand lavage de linge que la Société des auteurs allait avoir à faire en public Il la suite des conflits actuels, affolés à l'idée que tant d'habits de premières allaient être contraints de montrer leurs dessous douteux, les dirigeants de la Société ont imaginé le palliatif suivant avant-hier, M. Michel Carré, à la suite d'une longue entrevue avec M. Capus, était entendu par ta commission des auteurs. On le supplia de sauver la société, a la veille de chavirer s'il persistait dans son attitude. Il se laissa toucher par tant de larmes et de prières. On décida que, dans un but d'apaisement, l'auteur dissident accepterait un de ces arbitrages bizarres si illégalement prévus dans les statuts. En revanche, on lui promit que, s'il consentait à l'embrassement général qui allait résulter de cette concession, la Société des auteurs s'entendrait dans le plus bref délai avec MM. Richemont et Deval, et qu'elle ne chercherait plus noise dorénavant aux auteurs qui veulent vivre de leur travail. Et M. Michel Carré embrassa, après avoir néanmoins pris la précaution de rappeler par lettre à M. Alfred Capus, habile inventeur de cette « combinazione », dans quelles conditions il acceptait l'étreinte.</p>
+          <p style="txt_Normal">Comme de coutume, la commission n’a pas communiqué aux auteurs réunis les raisons pour lesquelles, après, avoir, appelé. l'assemblée guillotiner M. Michel Carré, elle avait été forcée par les événements de transformer cette triste cérémonie en fête de famille.</p>
+          <p style="txt_Normal">Mais le problème reste entier.</p>
+          <p style="txt_Normal">Déjà une fois, étouffée sous le poids de ses, injustices, la Société des auteurs avait demandé la paix aux révoltés. C'est au nom de l'amitié et de la confraternité qu'elle obtint des auteurs et des directeurs, qui lui firent un procès l'an dernier, le désistement d'appel. Elle avait gagné en première instance mais elle avait la terreur d'avoir à replaider sa piteuse cause d'oppression. La signature obtenue, elle chicana, ergota, et finit ainsi par faire le deuxième saut vers la catastrophe.</p>
+          <p style="txt_Normal">Le Matin se réjouit de la tournure que les choses ont prise. En ce qui concerne M. Michel Carré, notre rôle s'achève, et nous l'autorisons bien volontiers il, remplacer par son nom, sur l'affiche des Folies-Dramatiques, le nom du Malin, que celui-ci, pour défendre la cause de la liberté du théâtre, lui avait prêté de grand cœur.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

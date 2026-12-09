@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1902</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1902-04-06</term>
+        <term type="title">Bulletin bibliographique</term>
+        <term type="author">Memento</term>
+        <term type="publisher">Le Monde artiste</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Memento, « Bulletin bibliographique », <hi style="typo_Italique" rend="italic">Le Monde artiste</hi>, 6 avril 1902, p. 221.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">[…]</p>
+          <p style="txt_Normal">Le nouveau numéro de <hi style="typo_Italique" rend="italic">l'Art du Théâtre</hi> est en grande partie consacré à la reprise des <hi style="typo_Italique" rend="italic">Burgraves</hi>.</p>
+          <p style="txt_Normal">C'est au plus lyrique de nos poètes modernes, à Jean Richepin, que l'<hi style="typo_Italique" rend="italic">Art du Théâtre </hi>confia l'agréable lâche de parler du « Lyrique suprême », Victor Hugo ; on peut donc affirmer que l'éblouissement des images ne repose pas seulement sur les gravures, qui d'ailleurs sont, comme toujours, exécutées avec le plus grand soin. C'est toute l'élite de la Comédie-Française qui défile dans ce numéro, grâce aux portraits de M<hi style="typo_Exposant" rend="sup">mes</hi> Bartet, et Segond-Weber, de MM. Mounet-Sully, Silvain, Albert Lambert, Paul Mounet, Fenoux, Delaunay, etc.</p>
+          <p style="txt_Normal">[…]</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

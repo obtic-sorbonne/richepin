@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1902_2</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">1902</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Henri d’Alméras</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Avant la gloire, Paris</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_1" subtype="level1">Henri d’Alméras, « Jean Richepin », <hi style="typo_Italique" rend="italic">Avant la gloire</hi>, Paris, 1902, p. 103-112</head>
+          <p style="txt_Normal">Jean Richepin</p>
+          <p style="txt_Normal">De tous les romans qu’a écrits Richepin, aucun n’est aussi dramatique et aussi intéressant que sa vie.</p>
+          <p style="txt_Normal">Né en Algérie, à Médéah, le 14 février 1849, fils d’un médecin militaire, il fut baptisé par un ancien zouave devenu prêtre. Ce jour-là, sans doute, un peu de poudre trainait dans le bénitier.</p>
+          <p style="txt_Normal">Quinze ou vingt ans plus tard, il devait faire tous les efforts possibles pour persuader à ses futurs biographes et pour se persuader à lui-même qu’il descendait de quelque bohémien, de quelque chef de tribu errante, illustre sans doute, mais dont le nom n’a pas survécu. Il invoquait comme preuves – et elles parurent généralement insuffisantes, - l’étrangeté, un peu artificielle, de son visage vaguement méphistophélique et son goût excessif, au moins en apparence, pour la vie nomade. </p>
+          <p style="txt_Normal">Pendant la guerre de Crimée, Richepin vint habiter Belleville avec sa mère. La paix signée, il suivit son père dans toutes ses garnisons et s’y fit bientôt connaître par son talent exceptionnel à jouer du tambour – et même de la grosse caisse.</p>
+          <p style="txt_Normal">De retour à Paris, il termina ses études au lycée Charlemagne et au lycée Napoléon. Sa famille aurait voulu faire de lui un médecin, mais il préféra se préparer à l’Ecole Normale. Ses professeurs le lui avaient vivement conseillé. Il était, mais avec une originalité d’esprit difficile à concilier avec les succès universitaires, l’écolier modèle, la bête à concours, qui prouve la supériorité d’une méthode et l’excellence d’un établissement. Il avait déjà un goût très vif pour la rhétorique. Comme tout le monde l’avait prévu, il passa un très brillant examen, en 1868.</p>
+          <p style="txt_Normal">Pour un jeune homme de dix-neuf ans, ardent et ambitieux, qui avait ou, ce qui revient au même, croyait avoir du sang de touranien dans les veines, aucun métier ne pouvait paraître plus déplaisant et plus insipide que celui de professeur. La monotonie et l’effacement de cette carrière de tout repos réservée, semble-t-il, a des natures paisibles et résignées, alarmèrent son besoin d’activité et de bruit. Il recula avec effroi devant la triste perspective d’une vie humble, discrète et médiocre. </p>
+          <p style="txt_Normal">Démissionnaire pour incompatibilité d’humeur, le Normalien émancipé connut bientôt toutes les amertumes d’une situation qui n’avait rien de brillant ni de sûr. Journaliste intermittent, il casait de temps en temps des articles bien écrits mais mal payés – mieux eût valu le contraire – dans des journaux ou des revues que personne ne lisait. Il donnait, à des prix infimes, sa misère étant trop visible pour qu’on n’essayât pas de l’exploiter, des leçons de français, de grec, de latin et même de mathématiques. Quand les élèves manquaient, il lui arriva parfois – mais ceci n’est peut-être qu’une légende – de s’engager comme lutteur dans des baraques foraines. C’est ainsi, dit-on, qu’il fit partie d’une troupe de bohémiens qui allaient, sur leur roulotte, de village en village. La sœur du chef, matrone ardent mais un peu mûre, devient éprise, malgré les préjugés de sa race, du jeune étranger et lui offrit bravement sa main. Il se hâta de fuir, dans la crainte du coup de couteau qui suit inévitablement, chez ces peuplades naïves, un refus trop catégorique ou une résistance trop prolongée.</p>
+          <p style="txt_Normal">En 1869, Richepin était secrétaire de rédaction d’une feuille d’avant-garde qui avait ses bureaux place de la Sorbonne et qui défendait, avec moins d’éclat qu’elle n’aurait voulu, l’école naturaliste. Il retrouvait au café Voltaire quelques jeunes écrivains qui étaient tout à fait acquis aux idées nouvelles : Paul Arène, Mérat, Valade, Emile Blément, Pierre Elzear, Lafagette, Rollinat. Ce groupe, dont l’influence fut assez sérieuse, servait de trait d’union entre les Réalistes et les Parnassiens.</p>
+          <p style="txt_Normal">Au moment où éclata la guerre de 1870, Richepin était rédacteur en chef de l’<hi style="typo_Italique" rend="italic">Est</hi>, journal de la Franche-Comté. Il s’engagea dans les francs-tireurs de Bourbaki et se battit vaillamment.</p>
+          <p style="txt_Normal">Après la paix, recommença la vie de misère, de misère un peu bruyante. Un groupe s’était formé qui se rattachait à Villon beaucoup plus qu’à Murger et représentait la bohème truculente. Ceux qui en faisaient partie – Raoul Ponchon, Maurice Bouchor, le mûlatre Fenimore Fougère, le peintre Dupont, Juvigny – cassaient les reverbères, embrassaient les servantes, qui protestaient mollement, s’attardaient aux longues beuveries et se grisaient d’ailleurs de rhétorique beaucoup plus que de bière ou de vin. Ils auraient bien voulu, comme leur maître Villon, <hi style="typo_Italique" rend="italic">rosser le guet</hi>, mais c’est un divertissement qui depuis un siècle coûte trop cher en France.</p>
+          <p style="txt_Normal">Un cénacle, même exubérant, ne suffisait pas à l’activité déjà fébrile de Richepin. Il avait été accueilli avec empressement par un groupe de Bretons, buveurs infatiguables, et par une société de Haïtiens qui le considéraient, à cause de son teint bronzé et de ses cheveux crépus, comme un Haïtien honoraire.</p>
+          <p style="txt_Normal">Dans ces milieux disparates, si différents d’esprit et de langage, se formait, s’enrichissait sans trêve un des plus curieux talents <hi style="typo_Italique" rend="italic">verbaux</hi> de notre temps. Richepin lisait beaucoup et des livres de tout genre. Il étudiait la langue classique dans les chefs-d’œuvre du dix-septième siècle et celle du moyen âge dans les poèmes de Rutebeuf, de Villon ou de Marot. Il connaissait l’argot – celui des quartiers populaires et celui des grandes routes – presque aussi bien que le latin. Il accumulait ainsi cet énorme répertoire de mots qui devait tant servir à sa réputation.</p>
+          <p style="txt_Normal">En attendant d’utiliser cette richesse patiemment acquise, sans cesse augmentée, il se bornait, faute de mieux, à collaborer au <hi style="typo_Italique" rend="italic">Mot d’Ordre</hi>, au <hi style="typo_Italique" rend="italic">Corsaire</hi>, vaillants journaux dont le plus grand défaut était de n’avoir pas d’argent. Il publiait dans la <hi style="typo_Italique" rend="italic">Vérité</hi> les « Etapes d’un réfractaire », réunies en volume en 1872, et qui forment l’étude la plus intéressante qu’on ait consacrée à l’admirable écrivain qui fut Jules Vallès. </p>
+          <p style="txt_Normal">La même année, dans ce petit théâtre de la rue de la Tour-d’Auvergne, aujourd’hui disparu, et qui rappelle de curieux souvenirs littéraires, il faisait représenter l’<hi style="typo_Italique" rend="italic">Etoile</hi>, pièce écrite en collaboration avec André Gill et dans laquelle jouèrent les deux auteurs, devant un public un peu étonné, mais très sympathique.</p>
+          <p style="txt_Normal">De 1872 à 1876, le jeune écrivain, condamné à d’ingrates et stériles besognes, obligé de se dépenser en menue monnaie, ne donna aucune œuvre digne de lui. Heureusement, l’originalité de son attitude l’avait rendu presque célèbre dans le monde des lettres. Ce n’est pas impunément, à Paris, qu’on affecte de se distinguer du vulgaire par une excentricité d’esprit ou de costume plus ou moins préméditée. L’auteur de l’<hi style="typo_Italique" rend="italic">Etoile</hi> ne l’ignorait pas. Parmi les « Etapes d’un réfractaire » in considérait sans doute celle-là comme indispensable au succès.</p>
+          <p style="txt_Normal">Connaître son temps, c’est encore le plus sûr moyen qu’on ait trouvé de ne pas en être dupe. Aux époques héroïques de la littérature, que nous admirons d’autant plus que nous les connaissons moins, il pouvait suffire, pour réussir, d’avoir du talent. Et, sans remonter trop loin, je ne me figure pas Stendhal ou Mérimée déguisés en Italiens de la Renaissance pour aider à la vente de leurs livres. Ils s’habillaient comme tout le monde et ne tenaient pas à être trop remarqués. Il y avait alors une critique littéraire, confiée à des lettrés, et qui signalait les œuvres remarquables. Le métier d’écrivain, qui rapportait peu, n’était pratiqué que par une élite. </p>
+          <p style="txt_Normal">Après la guerre, le nombre des littérateurs augmenta dans d’énormes proportions. A défaut de talent très personnel, presque tous les débutants apportaient dans une carrière dont ils pressentaient les difficultés, un désir féroce d’arriver, d’arriver par tous les moyens, à tout prix, et une merveilleuse aptitude à tirer parti des moindres productions de leur plume. Les mœurs de l’ancienne Bohême, celle de Murger, avec le nonchaloir et le désintéressement qu’elles supposaient, disparaissaient à peu près complètement pour faire place à des pratiques d’habile commerçant qui apprécie les avantages de l’argent et sait comment on en gagne. La littérature désormais, - Balzac avait pressenti et annoncé cette évolution, - s’appuya sur cette force énorme : la publicité, la publicité constante et ininterrompue. On commença à lancer des écrivains comme des produits pharmaceutiques.</p>
+          <p style="txt_Normal">Il est évident qu’avec ces mœurs nouvelles le débutant qui se contentait de perfectionner sans cesse son talent, accumulait des œuvres remarquables, et ne comptait que sur son mérite, même exceptionnel, pour vaincre l’indifférence du public, se vouait inévitablement à une obscurité honorable mais douloureuse.</p>
+          <p style="txt_Normal">Richepin le comprit très vite. On ne saurait lui faire un reproche de s’être douté du relief que donnaient à un jeune écrivain, très désireux de ne pas être ignoré, un grand chapeau de feutre gris, un chapeau de tyrolien égayé par deux pompons rouges, un veston de velours et un pantalon de hussard hongrois.</p>
+          <p style="txt_Normal">-Quel est ce grand chapeau ? murmuraient les foules déjà conquises.</p>
+          <p style="txt_Normal">Et il se trouvait toujours quelqu’un pour répondre :</p>
+          <p style="txt_Normal">-C’est Jean Richepin, un jeune poète d’avenir. On dit beaucoup de bien des œuvres qu’il écrira.</p>
+          <p style="txt_Normal">Cette réputation, d’ailleurs si légitimé, commmença ainsi, par le choix heureux d’un chapeau imprévu et l’habile parti tiré de deux pompons rouges et d’un veston de velours.</p>
+          <p style="txt_Normal">En somme, l’habile écrivain, entrainé par son tempérament de lutteur, guidé par sa connaissance de l’universelle sottise, se bornait à employer, avec une exagération qui en doublait la valeur, des procédés ultra-modernes dont aucun de ses confrères ne contestait l’utilité.</p>
+          <p style="txt_Normal">Les autres, plus médiocres et plus timorés, tiraient des coups de pistolet dans la rue pour forcer les passants à se retourner. Il tira des coups de canon.</p>
+          <p style="txt_Normal">Le premier fut la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> (1876)</p>
+          <p style="txt_Normal">Œuvre très remarquable évidemment, pleine d’une poésie ardente et vigoureuse, mais qui aurait passé, malgré ses audaces voulues, presque inaperçue si un journal n’en avait vertueusement dénoncé l’immoralité. Les scrupules du <hi style="typo_Italique" rend="italic">Charivari</hi> parurent excessifs, mais son intervention rendit un grand service à l’auteur.</p>
+          <p style="txt_Normal">Traduit devant les tribunaux, Richepin fut condamné à un mois de prison et cinq cent francs d’amende. Sainte-Pélagie lui ouvrit ses portes hospitalières, et dans un « cachot », qui n’avait rien d’effrayant, il écrivit les <hi style="typo_Italique" rend="italic">Morts bizarres</hi>.</p>
+          <p style="txt_Normal">Ce qui dut surtout lui sembler bizarre, ce fut le médiocre effet de la condamnation sur la vente du livre.</p>
+          <p style="txt_Normal">Généralement, quand un ouvrage est signalé par la justice comme immoral, le nombre de ses lecteurs augmente dans d’énormes proportions qu’on peut pour ainsi dire déterminer d’avance. Chaque mois de prison, en thèse générale, représente une édition – mais il s’agit presque uniquement dans ce calcul des ouvrages en prose : les poètes sont toujours sacrifiés.</p>
+          <p style="txt_Normal">Lorsque l’auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> sortit de prison, les frais du procès, le payement de l’amende, l’avaient mis dans une grande gêne. Beaucoup de journalistes, affectant un rigorisme difficile à prévoir, se fermaient devant le « condamné ». La plupart de ses confrères se demandaient s’ils avaient intérêt à l’accabler ou à le défendre. Pour ne pas les obliger à se décider trop vite, il quitta Paris.</p>
+          <p style="txt_Normal">Un autre, peut-être, aurait été écrasé, définitivement vaincu par cette persistance de déveine, mais la vigueur physique, chez Richepin, venait en aide à la vigueur morale. Après avoir chanté les gueux, il n’hésita pas à en devenir un lui-même, et le rude métier de débardeur sur les quais de Bordeaux permit au poète d’attendre des jours meilleurs. </p>
+          <p style="txt_Normal">Il ne les attendit pas longtemps. Revenu à Paris, il put entrer au <hi style="typo_Italique" rend="italic">Gil Blas</hi> et y trouver une collaboration sérieuse. Ce n’était pas encore la gloire, mais c’était la vie assurée.</p>
+          <p style="txt_Normal"><hi style="typo_Italique" rend="italic">Les Caresses</hi>, en 1877, <hi style="typo_Italique" rend="italic">La Glu</hi>, jouée à l’Ambigu le 27 janvier 1883, et dans laquelle se révéla une actrice, presque inconnue alors, Réjane, ne furent guère que des succès d’estime. Le public, le grand public, celui qui consacre et quelquefois fabrique de toutes pièces les réputations, restait rétif. Il falllait pour l’émouvoir un second coup de canon. Ce fut <hi style="typo_Italique" rend="italic">Nana-Sahib.</hi>
+					</p>
+          <p style="txt_Normal">La première de ce drame avait lieu, sans grand éclat, le 20 décembre 1883 à la Porte-Saint-Martin, que dirigeaient Lous Derenbourg et Maurice Bernhardt. Sarah Bernhardt s’était occupée elle-même de la mise en scène, avec le peintre Clairin. Les vers étaient très beaux et les décors splendides, mais le public se réservait.</p>
+          <p style="txt_Normal">Le 26 décembre, vers 9 heures du soir, sur les boulevards, dans les cafés « littéraires », dans les salles de rédaction, le bruit se répand que l’auteur de <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> joue le principal rôle dans sa pièce. Quelques minutes après, le théâtre était bondé.</p>
+          <p style="txt_Normal">Au début du spectacle, M. Talbot, grave comme un augure – à l’époque où ils ne se regardaient pas sans rire – avait fait cette annonce :</p>
+          <p style="txt_Normal">« Mesdames et Messieurs, M. Marais, sérieusement indisposé, s’est trouvé dans l’impossibilité de jouer <hi style="typo_Italique" rend="italic">Nana-Sahib</hi> ce soir. M. Jean Richepin, l’auteur de la pièce, veut bien essayer de le remplacer. »</p>
+          <p style="txt_Normal">Il le remplaça à merveille. On admira sa diction parfaite, l’énergie très dramatique de son geste et l’art incomparable avec lequel il sut exprimer les plus beaux passages, les couplets les plus décisifs. On s’étonna surtout que cet acteur improvisé eût si rapidement appris son rôle.</p>
+          <p style="txt_Normal">Cette fois le coup de canon avait porté. Le 27 décembre, le lendemain de cette sensationnelle représentation, Richepin était célèbre.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

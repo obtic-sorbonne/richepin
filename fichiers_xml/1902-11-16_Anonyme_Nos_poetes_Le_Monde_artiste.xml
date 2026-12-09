@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1902_16</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">16/11/1902</term>
+          <term type="title">Nos poètes</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Monde artiste</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « Nos poètes », <hi style="typo_Italique" rend="italic">Le Monde artiste</hi>, 16 novembre 1902, p. 731-732.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Jean Richepin, qui vient d'être assez gravement malade, va partir pour le pays du soleil où il achèvera sa convalescence. L'auteur qui, dans tant de poèmes, de drames, de livres, de romans et de chansons a répandu de si vives clartés et y a mis tout ce que l'intelligence et le cœur ont d'intimes trésors, de tendresse et de passion, est aujourd'hui {732} complètement rétabli ; il ne lui faut plus maintenant qu'un peu de ces rayons « qui ne sont pas seulement de la lueur comme dans notre ciel parisien, mais qui pleuvent tout chauds du fond d'un horizon de pourpre »...</p>
+          <p style="txt_Normal">Et tandis que Richepin s'apprête à partir pour l'Orient, une petite feuille espagnole, le <hi style="typo_Italique" rend="italic">Diario de Cadiz</hi>, nous apprend qu'Edmond Rostand, — un autre chantre de Beauté, de Jeunesse, de belle et loyale nature, l'auteur de ce Cyrano « où la vie et l'amour circulent dans chaque vers comme fait le sang dans les veines d'un homme vaillant », passera cet hiver à Malaga, où il a acheté pour 190,000 pesetas (160,000 francs), une splendide villa qui appartenait à un député des Cortès.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

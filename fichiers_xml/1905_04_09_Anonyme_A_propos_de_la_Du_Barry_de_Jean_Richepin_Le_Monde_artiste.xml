@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1905</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1905-04-09</term>
+        <term type="title">A propos de la Du Barry de Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Monde artiste</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « A propos de la <hi style="typo_Italique" rend="italic">Du Barry </hi>de Jean Richepin », <hi style="typo_Italique" rend="italic">Le Monde artiste</hi>, 9 avril 1905 p. 237.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Une anecdote peu connue et qui vaut bien d'être reproduite nous est passée sous les yeux cette semaine.</p>
+          <p style="txt_Normal">Pendant les fêtes de son mariage, en mai 1770, Marie-Antoinette avait remarqué une femme d'éclatante beauté, vêtue d'habits magnifiques et couverte de pierreries, qui, plusieurs fois, s'était assise à souper à la même table que la famille royale.</p>
+          <p style="txt_Normal">– Quelle est la situation de cette dame ? demanda-t-elle à sa dame d'honneur, la comtesse de Noailles.</p>
+          <p style="txt_Normal">La dame d'honneur balbutia. Le duc d'Agen, pour rompre la glace, dit : </p>
+          <p style="txt_Normal">– Elle est chargée d'amuser le roi, madame.</p>
+          <p style="txt_Normal">– Dans ce cas, riposta ingénument la Dauphine, vous pouvez lui dire qu'elle aura en moi une rivale ; car, moi aussi, je veux plaire au roi ».</p>
+          <p style="txt_Normal">Le mot fut colporté dans toute la Cour et fît fortune.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

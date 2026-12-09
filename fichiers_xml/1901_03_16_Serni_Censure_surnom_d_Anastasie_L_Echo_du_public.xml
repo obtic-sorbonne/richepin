@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1901</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1901-03-16</term>
+        <term type="title">Censure ; surnom d’Anastasie</term>
+        <term type="author">Serni</term>
+        <term type="publisher">L’Echo du public</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Serni, « Censure ; surnom d’Anastasie », <hi style="typo_Italique" rend="italic">L’Echo du public</hi>, 16 mars 1901, p. 1301-1302.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Article recensé par Yves Jacq.</p>
+          <p style="txt_Normal">La question de la censure, soulevée par les modifications exigées dans la pièce de M. de Croisset, va être chaudement discutée aujourd’hui à la réunion du Comité de la Société des auteurs dramatiques. On affirme que MM. Victorien Sardou et Jean Richepin, notamment, vont prendre carrément position.</p>
+          <p style="txt_Normal">A ce propos le spirituel Gandillot, que nous avons rencontré hier, a bien voulu nous donner son opinion sur l’affaire de la censure et l’interdiction de la pièce de l’Athénée.</p>
+          <p style="txt_Normal">Mon opinion, mon cher ami, est bien simple. </p>
+          <p style="txt_Normal">Je suis, vous le savez, un parisien irréductible de la liberté. Que le spectateur chimérique dont la pudeur aura vraiment été surprise malgré elle au théâtre porte plainte aux Tribunaux s’il lui convient, mais il est pharamineux que, cent ans après la prise de la Bastille, on empêche sous quelque prétexte que ce soit, le public d’aller où cela lui plaît. Le droit commun voilà ce que nous réclamons nous autres gens de théâtre soucieux de notre dignité professionnelle (nous sommes d’ailleurs peu nombreux), et non ce régime de tolérance qui nous est imposée avec les obligations dégradantes de la carte et de la visite. Pour un peu, Dieu me pardonne, on nous ferait passer par le service anthropométrique quand nous donnons une pièce.</p>
+          <p style="txt_Normal">Un petit drame administratif s’est déroulé dans cette affaire. C’est avec une cruelle surprise que nous avons appris qu’un des plus distingués fonctionnaires des Beaux-Arts, M. Gauné avait été sacrifié par mesure de {1302} rigueur à la vindicte du scandalisé perpétuel, l’honorable M. Bérenger.</p>
+          <p style="txt_Normal">La note de l’<hi style="typo_Italique" rend="italic">Agence Havas</hi> explique mal la faute professionnelle dont serait censé s’être rendu coupabl M. Gauné. Il n’y a pas un auteur dramatique, qui ne soit trouvé en rapport avec lui, qui ne puisse se féliciter du tact parfait avec lequel M. Gauné a toujours su remplir ses fonctions.</p>
+          <p style="txt_Normal">Pour ma part, il me faisait presque aimer cette institution de la Censure qu’en farouche librettiste je voudrais cependant, sans vouloir supprimer, car lorsque j’avais la bonne fortune d’avoir affaire à lui, je n’ai jamais rencontré qu’un conseiller aussi avisé que discret et je faisais toujours mon profit de ces très fines observations.</p>
+          <p style="txt_Normal">Et voilà pourquoi, cher ami, je suis très étonné. </p>
+          <p style="txt_Normal">PS. – A remarquer, à propos de tout ceci, que par décret du 30 septembre 1870, le gouvernement de la Défense nationale a supprimé la Commission d’examen des ouvrages dramatiques, et qu’elle subsiste depuis <hi style="typo_Italique" rend="italic">illégalement</hi>.</p>
+          <p style="txt_Normal">Serni.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

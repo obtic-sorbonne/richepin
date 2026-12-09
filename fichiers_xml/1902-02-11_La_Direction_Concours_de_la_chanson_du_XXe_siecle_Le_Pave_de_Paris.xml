@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1902_7</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">11/02/1902</term>
+        <term type="title">Concours de la chanson du XXe siècle</term>
+        <term type="author">La Direction</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">vide</term>
+        <term type="publisher">Le Pavé de Paris</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_2" subtype="level2">La Direction, « Concours de la chanson du XX<hi style="typo_Exposant" rend="sup">e</hi> siècle » <hi style="typo_Italique" rend="italic">Le Pavé de </hi>Paris, 11 février 1902, p. 3.</head>
+  <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+  <p style="txt_Normal">Il est ouvert dès aujourd’hui. La prime en sera de 500 francs et on l’attribuera à la chanson, romance ou poésie accompagnée de musique qui sera choisie par un comité sous la présidence du poète des Gueux, notre ami Jean Richepin, dont le concours nous est promis et que nous réclamons au nom de la jeune génération des poètes. Tous les genres seront admis, sauf l’obscène. Le ou les prix pourront être partagés entre le poète et le musicien. Les 500 francs iront jusqu’à 1,000 francs si le public nous aide. Et nous n’en doutons pas, à Paris on aime à encourager les belles-lettres et les beaux-arts... indépendants.</p>
+  <p style="txt_Normal">La première fête de la Chanson du XX<hi style="typo_Exposant" rend="sup">e</hi> siècle aura lieu en avril ou mai ou plus tard.</p>
+  <p style="txt_Normal">Et tout cela, avait-on s’écrier : pour un abonnement d’un franc ? Parfaitement ! Puisque tout progresse, progressons et avec la chanson inaugurons — la plume au vent — le journal du XX<hi style="typo_Exposant" rend="sup">e</hi> siècle.</p>
+  <p style="txt_Normal">Nous disons au public : qui nous aime nous suive. </p>
+  <p style="txt_Normal">La Direction.</p>
+  <p style="txt_Normal">P-S. — Ajoutons que nos abonnés non parisiens, ceux qui ne pourront pas profiter de nos invitations, ne seront pas oubliés. Nous allons chercher une combinaison pour résoudre cette difficulté et nous la réaliserons peut-être avec notre Concours d’art (celui que nous avons fait entrevoir plus haut) et dont nous reparlerons un autre jour, en voilà bien assez pour cette fois.</p>
+  <p style="txt_Normal">L’on voit que nous ne créons pas une entreprise de luche, nous ne demandons qu à vire honorablement, nous le demandons^ notre bailleur de fonds, le lecteur au petits et à nos collaborateurs. C’est à eux de seconder 1® Pavé de Paris pour qu’il décroche la timbale.</p>
+  <p style="txt_Normal">En retour, que nos collaborateurs, tous indistinctement, soient assurés que nous ne les oublierons pas, il leur sera réservé leur légitime part dans les résultats de notre commune entreprise.</p>
+  <p style="txt_Normal">C’est ainsi que le Pavé de Paris pratiqua la solidarité et s’inspirera de l'esprit du nouveau siècle.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>
+

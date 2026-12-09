@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1904_5</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">25/12/1904</term>
+          <term type="title">La Millième de Carmen</term>
+          <term type="author">Anonyme</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Le Monde artiste</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « La Millième de Carmen », <hi style="typo_Italique" rend="italic">Le Monde artiste</hi>, 25 décembre 1904, p. 826.</head>
+          <p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Vingt-neuf ans se sont écoulés depuis la première de <hi style="typo_Italique" rend="italic">Carmen</hi>. Le chef-d'œuvre injustement rabaissé autrefois, vient d'être consacré par le plus éclatant triomphe qu'ait jamais remporté une pièce du répertoire musical contemporain. Les générations nouvelles ont révisé le faux jugement du passé ; de peu viable qu'on l'avait dit, l'ouvrage de Bizet est devenu si populaire qu'il fournit un large appoint aux manifestations lyriques les plus diverses en tous pays. L'iniquité est une chose détestable qui appartient à toutes les époques ; c'est pourquoi les réparations gagnent de valeur avec le temps.</p>
+          <p style="txt_Normal">Carmen contestée en 1873, trouve son apothéose en 1904. Et quelle apothéose ! Le plus grand de nos poètes, Jean Richepin, chante en vers ardents et magnifiques le génie du plus original d'entre tous les compositeurs français du XIXe siècle. Il dit leur fait aux éternels sottisiers et venge Bizet des attaques d'une critique malfaisante.</p>
+          <p style="txt_Normal">La soirée de vendredi demeurera inoubliable. L'admirable artiste qu'est Mme Emma Calvé a fait oublier toutes les titulaires du rôle complexe, infiniment difficile, de la cigarière capiteuse, pittoresque, passionnée jusqu'à la férocité, amoureuse jusqu'à l'impudence, toute de caprice, damnable et toujours tentante. Elle a joué mieux que jamais, comme inspirée par la chère mémoire du regretté compositeur. Mme Marie Thiéry, enfiévrée du désir de glorifier aussi le maître, a été une superbe Micaëla ; M. Clément a prêté à Don José toute la valeur de son beau talent, et les moindres rôles ont été tenus brillamment.</p>
+          <p style="txt_Normal">M<hi style="typo_Exposant" rend="sup">lles</hi> Badet et Richomme ont dansé d'une façon ravissante la Flamenca, réglée par Mme Mariquita, et sous la direction impeccable de M. Luigini, l'orchestre a souligné les nuances les plus subtiles de cette musique éclatante, vivante, personnelle, et que des sots ont trouvée jadis « terne et froide ».</p>
+          <p style="txt_Normal">Que dire de Mlle Bartet, si ce n'est que l'éminente artiste est sans rivale dans l'art de la déclamation ? O l'adorable Muse vivante et charmeuse ! Et comme les vers solides, pleins, coupants de Jean Richepin ont pris des inflexions savantes par la voix de leur interprète ! Ce fut un triomphe et pour l'exquise sociétaire de la Comédie-Française, et pour l'auteur qui triomphera de nouveau, avant longtemps, sur le théâtre de Molière.</p>
+          <p style="txt_Normal">Il est intéressant de rappeler que lors de la première de Carmen, le 3 mars 1875, sous la direction Camille du Locle, la distribution était la suivante :</p>
+          <p style="txt_Normal">Don José, M. Lhérie ; Escamillo, M. Bouhy ; Le Dancaïre, M. Potel ; Le Remandado, M. Barnolt ; Moralès, M. Duvernoy ; Zuniga, M. Dufriche ; Lillas Pastia, M. Nathan ; Un guide, M. Teste ; Carmen, Mme Galli-Marié ; Micalëa, Mlle Chapuis ; Mercedes, Mlle Chevalier ; Frasquita, Mlle Ducasse.</p>
+          <p style="txt_Normal">Par la suite, le rôle de Carmen fut abordé par Mlle Castagne en 1884; Mme Blanche Deschamps, en 1886; Mme Vaillant-Couturier en 1888; Mme Nardi, en 1889; Mlle Fouquet et Tarquini d'Or, en 1891 ; Mmes Segied Arnoldson, Esther Chevalier, de Béridez et Calvé, en 1892; Mlle Wyns, en 1894 ; Mlle Nina Pack en 1895; Mme de Nuovina en 1897; Mlles de Lussan, Thévenet, Georgette Leblanc, Passama, Fanchon Thompson, en 1898; Mme Marié de l'isle, en 1899; Mmes Bressler-Gianoli et Delna, en 1900; Mlles Claire Friché et Cortez en 1903.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

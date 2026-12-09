@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1905_9</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2023-04-25+02:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident=""/>
+      </langUsage>
+      <textClass>
+        <keywords scheme="indexation">
+          <term type="id">vide</term>
+          <term type="date">01/12/1905</term>
+          <term type="title">Jean Richepin</term>
+          <term type="author">Georges Ricou ; André Charlot</term>
+          <term type="recipient">vide</term>
+          <term type="lang">fr</term>
+          <term type="edition">vide</term>
+          <term type="publisher">Supplément à l'art du théâtre</term>
+          <term type="topTitle">vide</term>
+          <term type="project">Jean Richepin</term>
+        </keywords>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Georges Ricou et André Charlot, « Jean Richepin », <hi style="typo_Italique" rend="italic">Supplément à l’Art du théâtre</hi>, décembre 1905, p. XCVIII-XCIV.</head>
+          <p style="txt_Normal">Derrière le Luxembourg, une rue calme, tranquille, où les voitures ne se hasardent que rarement, où les promeneurs ont l'air paisible, où les passants vont d'une allure mesurée, le nez flairant les étoiles et les yeux mirant le ciel : c'est la rue Notre-Dame-des-Champs où demeure M. Jean Richepin.<lb/>M. Jean Richepin s'est retiré dans cette rue pour y trouver le silence et la quiétude propices à la rêverie. Et, de fait, nul endroit ne pouvait mieux être choisi. On se croirait en province dans une petite ville austère et somnolente, bien loin de Paris. Le matin, quand le poète sort, c'est à peine s'il croise quelques personnes : des professeurs, des rentiers ou des bourgeois paisibles, des ecclésiastiques, des artistes qui, silencieux, vont vers le Luxembourg dont les arbres dépouillés de leurs feuilles,<lb/>s'endorment dans la brume...</p>
+          <p style="txt_Normal">Ce matin, le Luxembourg, mélancolique et gris, repose sous le ciel gris et mélancolique de novembre... Noires et bleuâtres les branches des arbres s'allongent, s'étirent dans le brouillard et, une à une, les dernières feuilles couleur de rouille et d'or se détachent de leur tige, tournoient et tombent... Il fait<lb/>triste à suivre les allées où agonisent les feuilles dont la terre est jonchée... mais, la tristesse et la mélancolie des arbres qui gémissent est douce à l'âme des poètes et, volontiers, M. Jean Richepin s'attarde à fouler des feuilles mortes en suivant les allées. Ces promenades sont ses meilleures heures de travail.</p>
+          <p style="txt_Normal">M. Jean Richepin a ceci de particulier qu'il travaille et qu'il écrit mentalement. Comme poète il suit son inspiration et lui obéit ; mais, dans la majorité des cas, le poète évoque l'idée, suit l'inspiration et, pour la réaliser, pour lui donner la forme requise par les règles de l'art poétique, il lui est nécessaire d'en chercher l'expression, sur le papier et par écrit. Il compose le vers, le discute et l'arrête enfin quand il en conçoit la perfection. M. Jean Richepin n'agit pas précisément de la sorte.</p>
+          <p style="txt_Normal">Au lieu de chercher la forme définitive de sa pensée, « par l'écriture », après avoir jeté son inspiration sur le papier, M. Richepin en cherche l'expression exacte et juste, mentalement. Le travail de vérification s'effectue par l'esprit, sans que le poète ait recours à aucun moyen matériel. Le vers établi de tête, est ainsi créé dans sa forme définitive... L'écriture ne fait que le fixer, tel qu'il a été conçu, sans le modifier ni le trans- former. C'est ainsi que M. Jean Richepin peut composer ses poèmes en se promenant : il les pense d'abord, les réalise ensuite, et les écrit quand ils sont complètement achevés.</p>
+          <p style="txt_Normal">Certainement l'œuvre entière de M. Jean Richepin n'est pas née ainsi. En de rares occasions, il lui est arrivé de travailler ses vers, en les écrivant, mais comme tout poète de race vraiment inspiré, l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> ne pratique que fort peu les principes chers à Boileau. « Vingt fois sur le métier » est un précepte dont les prosateurs peuvent se faire une loi alors que les poètes doivent à leur art de s'en affranchir. Le vers doit surgir d'un seul jet de l'inspiration, suivant le tempérament et la nature de l’homme qui l'a conçu ; dans aucun cas il ne doit être le fruit d'un enfantement labo-<lb/>rieux qui le torture et lui enlève sa franchise, sa sincérité, car il cesse alors d'être poétique. Les vers de M. Jean Richepin, sains, vigoureux, d'une force parfois un peu rude, mais toujours beaux, naissent naturellement. Le procédé d'écriture ne les crée pas de toutes pièces ; il n'est point besoin de les modifier, de les transformer après conception : tels le poète les a pensés tels il les écrit, d'une écriture robuste, bien dessinée et régulière... </p>
+          <p style="txt_Normal">M. Jean Richepin travaille surtout au cours de ses promenades, soit qu'il réside en cette lointaine et paisible rue Notre-Dame-des-Champs, soit qu'il ait fui Paris et se soit retiré à la<lb/>campagne ou aux îles Baléares. Les routes deviennent son cabinet de travail ; en les suivant il laisse chevaucher son imagination, la bride sur le cou, et lorsqu'elle cueille une touffe de vers rustiques fleurant bon la verdure et la fraîcheur, le poète sertit les vers avec des rimes brillantes et clair-sonnantes, et c'est ainsi qu'il créé des poèmes. A Paris, ce magnifique jardin du Luxembourg, où tant d'autres artistes et non des moindres, aimaient à rêver, remplace les grandes routes. Jean Richepin erre dans les allées, aux heures où il n'y a pas que de rares promeneurs, désireux de repos, des étudiants et des artistes eux aussi, qui demandent aux grands arbres si noirs et si tristes, dans la brume lamentable de ce matin de novembre, de leur chanter quelqu'une de ces chansons d'hiver, âpres et aiguës, que le vent souffle à travers les branches.</p>
+          <p style="txt_Normal">Quand il rentre chez lui, M. Jean Richepin a, le plus souvent, terminé sa tâche. Il n'accomplit plus guère que l'ouvrage d'un copiste.</p>
+          <p style="txt_Normal">Il transcrit de son esprit sur les feuillets de papier, les vers qu'il a cueillis au hasard de son inspiration et de sa promenade. Et cet ouvrage il l'accomplit sous les yeux de quelques poètes notoires, dont les portraits, accrochés aux murs, ont l'apparence d'images divines. En fait ce sont bien là les divinités du lieu, ces physionomies de Théophile Gautier, de Baudelaire, de Barbey d'Aurevilly, de Verlaine et d'Edgar Poë, dont les regards glissent doucement, affectueux et souriants, sur la table de chêne surchargée de papiers devant laquelle M. Jean Richepin vient s'asseoir et sur les bibliothèques pleines de volumes qui s'appuient aux murs.</p>
+          <p style="txt_Normal">L'atelier dont M. Jean Richepin a fait son bureau, est perdu dans son appartement, comme la rue qu'il habite est perdue dans Paris. Pour y parvenir, il faut suivre une série de couloirs qui côtoient des pièces décorées et meublées avec magnificence, d'œuvres d'art et de meubles mauresques, d'une époque déjà lointaine. Dans cet atelier, très clair, qui prend jour, sur des jardins et sur la rue, par deux grandes baies vitrées, aucun bruit ne monte. Le silence y est religieux. Il semble que derrière ses murs, le monde n'existe plus et que l'aspect environnant se soit fixé immuablement sur les vitres. On y pénètre avec recueillement, un peu gêné d'abord, d'un calme aussi profond, d'une tranquillité aussi placide et c'est avec curiosité que les yeux errent des bibliothèques à l'immense cheminée de chêne, ornée de figures d'anges en bois sculpté, peintes à la façon antique.</p>
+          <p style="txt_Normal">L'intimidation première que l'on éprouve en pénétrant chez M. Jean Richepin disparaît bientôt. Elle cède la place à un sentiment de bien-être extraordinaire. Cet atelier est un endroit séduisant, qui garde ce charme profond de l'intimité, cette grâce avenante d'un séjour préféré que l'on a tout fait pour rendre agréable et plaisant. Malgré le ciel gris d'hiver, la clarté tombe des verrières et ne laisse nulle part un coin d'ombre. La lumière se pose partout, douce, assoupie, créant une atmosphère légère dans laquelle on se sent à l'aise, sans effort.</p>
+          <p style="txt_Normal">Autour de soi, les volumes multiples s'alignent aux rayons des casiers, et leurs reliures, aux tons atténués, pour la plupart anciennes, font l'effet d'une étoffe curieusement ornée, posée à même la muraille. Quelques tableaux, deux portraits de Richepin, des tapisseries anciennes, des verdures et des motifs à personnages, un certain nombre de bois sculptés, des armes, complètent l'aspect de cette pièce dont on ne pourrait préciser le style ; son arrangement manque d'unité. L'ameublement et l'ornementation sont empruntés à des époques différentes, mais l'ensemble, un peu rude peut-être, ne manque ni d'harmonie, ni d'agrément, tout en conservant une apparence bizarre, inattendue, particulièrement originale.</p>
+          <p style="txt_Normal">Dans ce bureau où il travaillé, quand il a quitté les allées du Luxembourg, M. Jean Richepin accomplit la plus grande part de son labeur, en tant que poète dramatique. Pour écrire une pièce de théâtre, il ne lui est plus possible de s'abandonner complètement à l'inspiration, et de laisser les rimes et les rythmes s'assembler dans la composition d'un poème dont la<lb/>beauté littéraire pourrait être évidente, alors que, scéniquement, ce poème serait une erreur. Le théâtre est un art particulier qui commande une esthétique spéciale ; pour le pratiquer, le poète doit se plier à des exigences et établir des calculs dont il lui serait inutile de s'embarrasser, en toute autre occasion. ;<lb/>M. Jean Richepin s'en est rendu compte et sans restreindre son inspiration, sans la réduire, il lui faut cependant la maîtriser, trouver la voie dans laquelle elle pourra s'épanouir librement. Un poète est toujours tenté de se laisser emporter par son sujet, de négliger les, réalités scéniques, les obligations de dialogue que la conduite de l'action impose, pour, s'échapper à chaque éclaircie poétique, et construire, à côté et en dehors de l'œuvre même, de véritables morceaux de lyrisme. C'est là un écueil qu'il faut éviter à tout prix pour ne pas rendre la pièce en vers injouable, et c'est un écueil. contre lequel un poète de nature comme M. Jean Richepin se heurterait sans cesse s'il ne prenait le parti de régler son inspiration, de l'enfermer dans les développements utiles à l'action. Pour arriver à cette possession de soi-même, l'auteur du Chemineau use d'un moyen qui est certainement le meilleur, pour cette double raison qu'il laisse toute liberté d'envol à son imagination et en contrôle immédiatement et rigoureusement les effets. M. Jean Richepin, après avoir conçu l'idée de sa pièce, après avoir arrêté le plan et fixé la succession des péripéties, se joue à lui-même les scènes. Mentalement, il compose les vers, suivant le caractère et l'esprit du personnage, et il en évoque la forme réalisée en les prononçant avec le ton et dans le sentiment. Il peut alors juger de leur justesse, de leur opportunité et de leur utilité. De cette façon, il cherche jusqu'à l'impression parfaite, l'expression poétique des répliques nécessaires au développement du sujet. Il ne risque pas de s'écarter, en de délicates et précieuses imaginations, de l'arrangement qu'il a lui-même créé, après en avoir reconnu l'excellence, et il obtient ainsi le mouvement indispensable au théâtre. Alors que, comme poète, M. Jean Richepin se fie à son inspiration seule, ciselée sous sa forme la plus pure et la plus vigoureuse, comme dramaturge, il en contrôle l'opportunité et sacrifie la plus riche de ses trouvailles, ou la plus exquise, au souci de ne pas nuire à l'action dramatique.<lb/>La grande facilité de travail mental qui caractérise le vigoureux poète de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, lui permet d'accomplir cette tâche qui pourrait paraître singulièrement. ardue à tout autre, moins entraîné à transcrire ses inspirations, d'esprit, sous une forme poétique.<lb/>M.. Jean Richepin peut travailler facilement pendant huit et jusqu'à dix heures par jour, pendant les périodes d'activité cérébrale. Ensuite, il demeure en repos et n'écrit pas même un. vers, pendant une ou deux semaines. Puis, de nouveau, il se remet à son labeur ; une période d'activité plus robuste succède aux jours de calme pendant lesquels les idées se sont développées inconsciemment. Elles fleurissent quand le poète entre- prend son œuvre, après l'avoir rêvée dans ses promenades au jardin du Luxembourg.<lb/>C'est ainsi que furent écrits le <hi style="typo_Italique" rend="italic">Don Quichotte</hi> que la Comédie-Française a récemment représenté et la <hi style="typo_Italique" rend="italic">Miarka</hi> dont le succès fut si prodigieux à l'Opéra-Comique. Le chevalier de la Manche erra, sans s'en douter, dans cette rue si calme de Notre-Dame-des-Champs, et le bon poète qui le mena le long des allées du Luxembourg, alors que l'été s'épanouissait aux arbres et quand l'hiver dépouillait les branches, le fit aussi s'escrimer contre d'imaginaires moulins à vent dans son atelier tranquille, tiède et silencieux, sous le regard bienveillant de Barbey d'Aurevilly qui dût certainement l'encourager dans ses folles entreprises... tandis que Baudelaire et Théophile Gautier devaientsourire à la grâce sauvage et pittoresque de la fille des Romanis à l'exquise et poétique Miarka. </p>
+          <p style="txt_Normal">Georges RICOU et ANDRE CHARLOT</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

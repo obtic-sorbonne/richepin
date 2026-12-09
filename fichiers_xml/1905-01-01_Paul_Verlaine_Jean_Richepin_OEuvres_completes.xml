@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+<teiHeader>
+  <fileDesc>
+    <titleStmt>
+      <title type="main">1905_1</title>
+    </titleStmt>
+    <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <edition>
+        <date>2023-04-25+02:00</date>
+      </edition>
+    </editionStmt>
+    <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+      <publisher/>
+      <ab type="papier">
+        <dimensions>
+          <dim type="pagination"/>
+        </dimensions>
+        <date/>
+      </ab>
+      <idno type="book"/>
+      <ab type="lodel">
+        <date/>
+      </ab>
+    </publicationStmt>
+    <sourceDesc>
+      <p>COMMONS/Métopes : 1.0</p>
+    </sourceDesc>
+  </fileDesc>
+  <encodingDesc>
+    <editorialDecl>
+      <normalization rendition="notes">
+        <p rendition="note" select="restart"/>
+        <p rendition="table" select="restart"/>
+        <p rendition="annexe" select="restart"/>
+        <p rendition="floatingText" select="restart"/>
+      </normalization>
+    </editorialDecl>
+  </encodingDesc>
+  <profileDesc>
+    <langUsage>
+      <language ident=""/>
+    </langUsage>
+    <textClass>
+      <keywords scheme="indexation">
+        <term type="id">vide</term>
+        <term type="date">1905</term>
+        <term type="title">Jean Richepin</term>
+        <term type="author">Paul Verlaine</term>
+        <term type="recipient">vide</term>
+        <term type="lang">fr</term>
+        <term type="edition">Vanier</term>
+        <term type="publisher">Œuvres complètes</term>
+        <term type="topTitle">vide</term>
+        <term type="project">Jean Richepin</term>
+      </keywords>
+    </textClass>
+  </profileDesc>
+  <revisionDesc>
+    <listChange>
+      <change type="creation" when="2023-04-25">XML-TEI file creation</change>
+    </listChange>
+  </revisionDesc>
+</teiHeader>
+	<text xml:id="text">
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+<div type="section1" xml:id="div1">
+  <head style="T_1" subtype="level1">Paul Verlaine, « Jean Richepin » dans Œuvres complètes, Tome 1, Editions Vanier (Messein) 1905, p. 323-327.</head>
+  <p style="txt_Normal">Jean Richepin, littérateur français, né à Médéah (Algérie), en 1849. Son père était médecin militaire.</p>
+  <p style="txt_Normal">Il fut un temps quelque chose comme chef d’école. On appelait son groupe « les Vivants » par opposition sans doute aux derniers Parnassiens que la presse avait intitulés « les Impassibles », en vertu de leur tenue pas assez dégagée, un peu sanglée, de très jeunes hommes excessivement respectueux de leurs Vers.</p>
+  <p style="txt_Normal">Faisaient partie de ce nouveau conventicule : Maurice Bouchor, depuis délivré de tout mutualisme pour de belles œuvres personnelles ; Raoul Ponchon, indépendant aussi lui, avec son très grand talent gai bien à lui ; d’autres encore.</p>
+  <p style="txt_Normal">Après d’excellentes études, Richepin entra à l’École Normale, cette pépinière d’écrivains guindés également, c’est si naturel avec une telle éducation ! mais eux non sans quelque pente vers un peu lourd chic boulevardier, une aisance vaguement provinciale avec une bruyante étiquette parisienne. Le passage de notre écrivain à l’alma mater de la {324}<ref target="#324"/> rue d’Ulm fut de courte durée par suite d’espiègleries dans le genre de celles que n’a point encore tout à fait fait oublier l’auteur de <hi style="typo_Italique" rend="italic">NanaSaïb</hi> et des Blasphèmes.</p>
+  <p style="txt_Normal">Passons.</p>
+  <p style="txt_Normal">Ses débuts furent assez difficiles et confus. On le voit, vers 1875, sortir relativement du rang par une petite pièce en vers écrite de compte à demi avec le pauvre Gill. Ça s’appelait « le Fou ». Le grand coup de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi> et une campagne de plusieurs années au Gil Blas, alors dans toute la force de sa nouveauté, préparèrent la fortune littéraire de M. Richepin qui dès lors compta dans la littérature contemporaine entre les écrivains de marque.</p>
+  <p style="txt_Normal">Des romans, <hi style="typo_Italique" rend="italic">Madame André</hi>, un recueil de nouvelles, les <hi style="typo_Italique" rend="italic">Morts bizarres</hi>, son meilleur livre, <hi style="typo_Italique" rend="italic">la Glu</hi>, d’où fut tirée une pièce intéressante, suivirent.</p>
+  <p style="txt_Normal">Inutile de revenir en cette biographie, qui veut rester toute littéraire, sur certains faits de vie plus privée que théâtrale dont les journaux retentirent trop naguère. Une artiste dramatique des plus connues du monde entier fut mêlée, femme, à ces détails qui ne regardaient personne et dès lors le devoir d’un galant homme est de se taire bien vite pour passer à d’autres choses. <hi style="typo_Italique" rend="italic">Nana-Saïb</hi> et une traduction en prose d’une pièce de Shakespeare vinrent bientôt attester toute l’inanité des assertions d’un certain ordre et de certaines gens sur l’état <ref target="#325"/>mental de Richepin qu’on avait dit successivement fou, moine, que sais-je encore !</p>
+  <p style="txt_Normal">Puis l’auteur, marié et retiré dans sa famille, se tut assez longtemps, mais affligea par la suite les amis de son talent par la publication intempestive, en tout cas, des Blasphèmes. Peu généreux en ces temps de persécution, ces poèmes agressifs où trop peu de sincérité se montre pour être impie, du moins s’ils étaient écrits en beaux ou bons vers ? Mais non ! la grosse trivialité du fond ne le cède qu’au banal de la forme. Dans la Chansons des Gueux, quelques « morceaux » bons surnageaient tout comme dans les arlequins des bas restaurants, pour parler la langue de l’auteur : rusticités pas trop fausses, échos relativement sincères des faubourgs, etc., encore qu’on s’y afflige de marcher dans des choses comme :<lb/>« Nous boirons du vin doux qui fait pisser la nuit »</p>
+  <p style="txt_Normal">« Ma sœur a pas encor douze ans. »</p>
+  <p style="txt_Normal">tandis que dans les <hi style="typo_Italique" rend="italic">Blasphèmes</hi> il n’y a que de grosses cochonneries ou des inepties rancies, troisième eau de Voltaire et de Diderot, exprimées dans la langue de Joseph Prudhomme d’après la poétique de Jacques Delille et autres Luce de Lancival.</p>
+  <p style="txt_Normal"><lb/>« — La mer ! puisse-t-elle </p>
+  <p style="txt_Normal">Laver ta rancœur, »<ref target="#326"/>
+					</p>
+  <p style="txt_Normal">{326}</p>
+  <p style="txt_Normal">ô lecteur ! mais non encore ! La Mer de M. Richepin est une Bièvre sans rivages de grossièreté par-ci, de platitude par-là, de médiocrité partout. Du reste, l’insuccès absolu de cet ouvrage, j’entends l’insuccès auprès des vrais liseurs, puisqu’il est de foi que le Public ne s’occupe même pas de vers, cc même suffisant, en admettant que ces mots suffisamment, suffisant, puissent ne pas être, eux aussi, de tristes blasphèmes, appliqués à cette chose non moins énorme que très rare et très divine, un Poète !</p>
+  <p style="txt_Normal">M. Richepin est tout jeune encore. Il n’a plus les soucis du pain quotidien ; il vit heureux dans son ménage et <hi style="typo_Italique" rend="italic">l’aurea mediocritas</hi> le caresse depuis belle lurette. Son talent d’écrivain en prose est incontestable. Qu’il l’emploie à des œuvres enfin vraiment fortes sinon tout à fait saines. Il a de l’esprit et de l’audace dans l’esprit, l’entregent ne lui manque pas, ni l’aplomb nécessaire non plus. Il peut relever sa réputation un peu déchue, il le doit ! Plus dorénavant de <hi style="typo_Italique" rend="italic">Gueux</hi> suspects, de <hi style="typo_Italique" rend="italic">Blasphèmes</hi> éventés, de <hi style="typo_Italique" rend="italic">Mer</hi> qu’on serait tenté de compléter par la particule mise en arrière ; — la prose évidemment l’appelle et le couronnera. Roman, drame, <ref target="#327"/>{327} comédie, nouvelle, journalisme, quelle carrière n’est pas ouverte à cet ingénieux, à cet habile, à cet érudit !</p>
+  <p style="txt_Normal">Qu’il y entre donc pour de bon sa tête d’empereur de la Décadence haute, son corps musculeux droit, sa blague et sa verve en avant ?</p>
+  <p style="txt_Normal">Ça lui vaudra infiniment mieux que de se faire capucin de cartes ou poète en baudruche.</p>
+</div>
+
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1902</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1902-11-22</term>
+        <term type="title">Néfaste – Parfois – Influence de Jean Richepin sur la lyre française</term>
+        <term type="author">Alphonse Allais</term>
+        <term type="publisher">La Lanterne</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Alphonse Allais, « Néfaste – Parfois – Influence de Jean Richepin sur la lyre française », <hi style="typo_Italique" rend="italic">La Lanterne</hi>, 22 novembre 1902, p. 2.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">
+            <hi style="typo_Italique" rend="italic">Pour Tiarko</hi>
+          </p>
+          <p style="txt_Normal">De tous les beaux vers de Richepin qu’on avait dits, ce soir-là, deux particulièrement demeurèrent dans l’esprit du jeune homme.</p>
+          <p style="txt_Normal">C’étaient ces deux-ci, qui se trouvent, sauf erreur, dans la <hi style="typo_Italique" rend="italic">Chanson aryenne </hi>:</p>
+          <p style="txt_Normal">Nous nous étalons</p>
+          <p style="txt_Normal">sur des étalons.</p>
+          <p style="txt_Normal">Cette rime : <hi style="typo_Italique" rend="italic">étalons et étalons</hi> le tourmenta toute la nuit, et, le lendemain matin, sans avoir rien cherché, par simple et inconscient génie, le jeune homme, en se réveillant, murmura, complétant l’idée du maître :</p>
+          <quote rend="quotation" style="txt_Citation">Nous nous étalons</quote>
+          <quote rend="quotation" style="txt_Citation">Sur des étalons,</quote>
+          <quote rend="quotation" style="txt_Citation">Et nous percherons</quote>
+          <quote rend="quotation" style="txt_Citation">Sur des percherons.</quote>
+          <p style="txt_Normal">Et alors, la torture de la hantise commença pour lui ; le pauvre garçon était poète ! Et quel poète !</p>
+          <p style="txt_Normal">Hier, il est venu me lire son morceau. Je n’ai pas la prétention que ce genre plaise à tout le monde ; il sera même très âprement discuté dans les milieux littéraires ; mais nul ne songera à en discuter la curieuse et fertile tendance :</p>
+          <quote rend="quotation" style="txt_Citation">Nous nous étalons</quote>
+          <quote rend="quotation" style="txt_Citation">Sur des étalons,</quote>
+          <quote rend="quotation" style="txt_Citation">Et nous percherons</quote>
+          <quote rend="quotation" style="txt_Citation">Sur des percherons !</quote>
+          <quote rend="quotation" style="txt_Citation">C’est nous qui bâtons,</quote>
+          <quote rend="quotation" style="txt_Citation">A coups de bâtons,</quote>
+          <quote rend="quotation" style="txt_Citation">L’âne des Gottons</quote>
+          <quote rend="quotation" style="txt_Citation">Que nous dégottons !...</quote>
+          <quote rend="quotation" style="txt_Citation">Mais nous l’estimons (1)</quote>
+          <quote rend="quotation" style="txt_Citation">Mieux dans les timons.</quote>
+          <p style="txt_Normal">Un joli couplet sur l’amour brutal :</p>
+          <quote rend="quotation" style="txt_Citation">Nous nous marions</quote>
+          <quote rend="quotation" style="txt_Citation">A vous Marions</quote>
+          <quote rend="quotation" style="txt_Citation">Riches en jambons.</quote>
+          <quote rend="quotation" style="txt_Citation">Nous vous enjambons</quote>
+          <quote rend="quotation" style="txt_Citation">Et nous vous chaussons,</quote>
+          <quote rend="quotation" style="txt_Citation">Catins, tels chaussons !</quote>
+          <p style="txt_Normal">Rappel à de plus délicates et subtiles caresses :</p>
+          <quote rend="quotation" style="txt_Citation">Oh ! plutôt nichons</quote>
+          <quote rend="quotation" style="txt_Citation">Chez nous des nichons !</quote>
+          <quote rend="quotation" style="txt_Citation">Vite polissons,</quote>
+          <quote rend="quotation" style="txt_Citation">Les doux polissons !</quote>
+          <quote rend="quotation" style="txt_Citation">Pompons les pompons</quote>
+          <quote rend="quotation" style="txt_Citation">Et les repompons !</quote>
+          <p style="txt_Normal">En passant, un chœur vigoureux d’intrépides pêcheurs :</p>
+          <quote rend="quotation" style="txt_Citation">C’est nous qui poissons</quote>
+          <quote rend="quotation" style="txt_Citation">Des tas de poissons,</quote>
+          <quote rend="quotation" style="txt_Citation">Et qui les salons</quote>
+          <quote rend="quotation" style="txt_Citation">Loin des vains salons !</quote>
+          <p style="txt_Normal">Fatigués de l’amour brutal, les subtiles caresses, de la pêche et des salaisons, si nous faisions un bon repas ?</p>
+          <quote rend="quotation" style="txt_Citation">Oyez-moi ce menu :</quote>
+          <quote rend="quotation" style="txt_Citation">Tout d’abord, pigeons,</quote>
+          <quote rend="quotation" style="txt_Citation">Sept ou huit pigeons !</quote>
+          <quote rend="quotation" style="txt_Citation">Du vieux Pô (2) tirons</quote>
+          <quote rend="quotation" style="txt_Citation">Quelques potirons !</quote>
+          <quote rend="quotation" style="txt_Citation">Aux doux veaux rognons,</quote>
+          <quote rend="quotation" style="txt_Citation">Qu’alors nous oignons</quote>
+          <quote rend="quotation" style="txt_Citation">Du jus des oignons</quote>
+          <quote rend="quotation" style="txt_Citation">Puis, enfin, bondons</quote>
+          <quote rend="quotation" style="txt_Citation">Nous de gras bondons</quote>
+          <quote rend="quotation" style="txt_Citation">Les vins ? Avalons</quote>
+          <quote rend="quotation" style="txt_Citation">D’exquis Avallons</quote>
+          <quote rend="quotation" style="txt_Citation">Après quoi ponchons</quote>
+          <quote rend="quotation" style="txt_Citation">D’odorants ponchons (3)</quote>
+          <p style="txt_Normal">Mais tout ce programme exige beaucoup d’argent. Vite en route pour le Klondike :</p>
+          <quote rend="quotation" style="txt_Citation">Ah ! thésaurisons !</quote>
+          <quote rend="quotation" style="txt_Citation">Vers tes horizons</quote>
+          <quote rend="quotation" style="txt_Citation">Alaska, filons !</quote>
+          <quote rend="quotation" style="txt_Citation">A nous tes filons !</quote>
+          <p style="txt_Normal">Une rude vie que celle des chercheurs d’or :</p>
+          <quote rend="quotation" style="txt_Citation">Pour manger, visons</quote>
+          <quote rend="quotation" style="txt_Citation">Au front des Visons, </quote>
+          <quote rend="quotation" style="txt_Citation">Pour boire, lichons</quote>
+          <quote rend="quotation" style="txt_Citation">L’âpre eau des lichons (4)</quote>
+          <p style="txt_Normal">Malheureusement, je ne puis tout citer (le poème ne comporte pas moins de 1,342 vers).</p>
+          <p style="txt_Normal">Quelques passages sont d’un symbolisme dont, malgré ma très vive intelligence, m’échappe la signification.</p>
+          <p style="txt_Normal">Celui-ci entre autres :</p>
+          <quote rend="quotation" style="txt_Citation">Ce que nous savons</quote>
+          <quote rend="quotation" style="txt_Citation">C’est grâce aux savons</quote>
+          <quote rend="quotation" style="txt_Citation">Que nous décochons !</quote>
+          <quote rend="quotation" style="txt_Citation">Au gras des cochons</quote>
+          <p style="txt_Normal">Le sens des deux derniers vers est plus tangible :</p>
+          <quote rend="quotation" style="txt_Citation">Oh ! mon chat, virons,</quote>
+          <quote rend="quotation" style="txt_Citation">Car nous chavirons !</quote>
+          <quote rend="quotation" style="txt_Citation">Le fait est qu’il y a un peu de ça !</quote>
+          <p style="txt_Normal">Alphonse Allais.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

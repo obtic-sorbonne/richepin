@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1905</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1905-10-12</term>
+        <term type="title">M. Jean Richepin</term>
+        <term type="author">Max Heller</term>
+        <term type="publisher">Gil Blas</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Max Heller, « M. Jean Richepin »<hi style="typo_Italique" rend="italic">, Gil Blas</hi>, 12 octobre 1905, p. 1.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">La Comédie-Française va représenter <hi style="typo_Italique" rend="italic">Don Quichotte</hi>, drame héroï-comique en trois parties, en vers, de M. Jean Richepin.</p>
+          <p style="txt_Normal">Nous avons rendu visite hier soir au prestigieux poète.</p>
+          <p style="txt_Normal">On sait qu'il habite au deuxième étage d'une maison « bourgeoise », rue Notre-Dame-des-Champs. Dans cette voie peu fréquentée, les gens qui font des affaires s'aventurent rarement. On n'y rencontre que des travailleurs de la pensée, principalement des artistes. En soulevant les rideaux de son salon, l'auteur de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi> pouvait, naguère encore, apercevoir les fenêtres des appartements du regretté Bouguereau et de M. Jean-Paul Laurens. Avant d'être nommé directeur de la Villa Médicis, M. Carolus-Duran fut aussi son voisin.</p>
+          <p style="txt_Normal">…Une femme de chambre accorte nous précède dans un long couloir obscur et tortueux.</p>
+          <p style="txt_Normal">Au bruit de nos pas, une tenture se soulève.</p>
+          <p style="txt_Normal">Une main s'empare vivement de notre main, la serre à la broyer. C'est M. Jean Richepin qui nous souhaite la bienvenue.</p>
+          <p style="txt_Normal">Vraiment, le grand écrivain répond assez mal, au physique, à l'idée que l'on se fait communément d'un poète. Sans doute, sur ses larges épaules, malgré ses cinquante-cinq ans, il porte noblement la tête, mais sa chevelure annelée, descendant jusqu'au milieu du front, dans un savant désordre, donne à sa physionomie quelque chose de barbare. Les pointes de la moustache se dressent, menaçantes. Des flots de barbe semée de fils d'argent envahissent le bas du visage. Seuls, les regards sont d'un rêveur : hors des yeux petits et gris, d'un gris léger, ils flottent continuellement, indécis. </p>
+          <p style="txt_Normal">M. Jean Richepin nous désigna un siège, près de lui, et l'entretien commença.</p>
+          <p style="txt_Normal">— D'abord un peu de biographie, n'est-ce cas ? Je suis né à Médéah, au hasard des Changements incessants de garnison de mon père, un médecin militaire. Comme Verlaine, Rimbaud, Ponchon, les frères Margueritte même, je puis dire que j'ai été semé dans un endroit, récolté dans un autre.</p>
+          <p style="txt_Normal">« Très jeune, j'ai beaucoup voyagé. J'ai visité Lyon, Lille, Toulouse, Marseille, Besançon. C'est que l'armée de Napoléon III avait les qualités, mais aussi les défauts des armées professionnelles. Elle constituait, véritablement, malgré le nombre considérable d'éléments divers dont elle était composée, une petite famille. Malheureusement, cette famille ne restait jamais en place.</p>
+          <p style="txt_Normal">« Mon père souhaitait faire de moi un médecin, mais un de mes professeurs du lycée de Douai lui conseilla plutôt de tourner mes vues sur l'Ecole normale. « Ainsi, expliquait-il, votre fils ne se trouvera pas <hi style="typo_Italique" rend="italic">tout de suite</hi> « sur le pavé de Paris. » A vrai dire, le professorat ne me souriait guère, mais, de même que l'appétit vient en mangeant, ainsi je pris goût pour l'étude dès mon entrée à l'Ecole, dans un bon rang. Deux années durant, levé à cinq heures, couché à dix, je lus tous les livres qui me tombèrent sous la main. Naturellement, la bibliothèque de l'Ecole ne renfermait que des bouquins de littérature ancienne, d'histoire, de philosophie. Ce sont ces derniers que je « dévorai » avec le plus de plaisir et aussi, sans doute, avec le plus de fruit.</p>
+          <p style="txt_Normal">« Quand éclata la guerre, je donnai ma démission. C'est peu après la signature du traité de Francfort que se place ma venue dans le monde littéraire.</p>
+          <p style="txt_Normal">« Tout de suite, je manifestai des goûts farouches d'indépendance, de sauvagerie presque. A cette époque, on ne jurait que par les parnassiens. Je refusai de me « faire » parnassien. Plus tard, lorsque les naturalistes, puis les symbolistes rayonnèrent, je restai sourd aux appels des uns et des autres. Je puis me vanter de n'avoir jamais appartenu à aucune école. »</p>
+          <p style="txt_Normal">M. Jean Richepin nous parle ensuite de ses relations avec diverses célébrités modernes et contemporaines :</p>
+          <p style="txt_Normal">– J'ai été très lié avec Barbey d'Aurevilly. Voici d'ailleurs sa photographie, sur cette étagère. Approchez-vous et lisez la dédicace. Elle est fort curieuse.</p>
+          <p style="txt_Normal">Je m’approche et je lis :</p>
+          <p style="txt_Normal">« Ma <hi style="typo_Italique" rend="italic">féminilité </hi>vous remercie et mes deux sexes vous sont très reconnaissants. »</p>
+          <p style="txt_Normal">L'auteur de <hi style="typo_Italique" rend="italic">la Glu</hi> nous explique qu'un jour il avait demandé à l'écrivain, en manière d'éloge, s'il ne possédait pas deux âmes, une âme d'homme et l'autre féminine. Le romancier répondit par l'envoi de sa photographie et de la dédicace. </p>
+          <p style="txt_Normal">M. Jean Richepin s'honore encore d’avoir été l'intime ami de Théodore de Banville. Il nous montre, sur son bureau, un portrait de l'auteur des <hi style="typo_Italique" rend="italic">Odes funambulesques</hi>. Rochegrosse <hi style="typo_Italique" rend="italic">pinxit</hi></p>
+          <p style="txt_Normal">Il n'a eu avec José-Maria de Heredia, « l'admirable oiseleur du sonnet d'Antoine et de Cléopâtre », que « des relations de lettres et de dîners ». Il n'est jamais allé chez lui.</p>
+          <p style="txt_Normal">Parmi ses amis politiques, l'auteur de <hi style="typo_Italique" rend="italic">Par le Glaive</hi> cite avec quelque orgueil M. Léon Bourgeois et M. le sénateur Rivet. Ce n'est pas à dire pour cela qu'il suive les séances du Luxembourg et du Palais-Bourbon. Il se flatte même de lire les journaux au hasard, sans distinction d'opinions. De sa vie, M. Jean Richepin n'a jamais voté.</p>
+          <p style="txt_Normal">Il préfère ouvrir toutes grandes les portes de son salon, le soir, devant Mme Emma Calvé.</p>
+          <p style="txt_Normal">— Une ou deux fois par semaine, pour ma femme et pour moi, pour nous seuls, l'incomparable artiste vient chanter en patois cévenol des chansons populaires. Elle nous tient sous le charme, des heures entières. Cette Carmen-là, le public l'ignore. Qu'il est à plaindre !</p>
+          <p style="txt_Normal">Quand il ne rime pas, M. Jean Richepin passe son temps à faire un peu de peinture, de sculpture « comme tous ceux qui aiment à fréquenter les artistes », ou de la musique. L'auteur du <hi style="typo_Italique" rend="italic">Chemineau</hi> est compositeur à ses heures. Alors, il interprète lui-même ses œuvres.</p>
+          <p style="txt_Normal">Au reste, dans ce cabinet de travail, tous les arts sont judicieusement représentés. Sur la cheminée, le buste du maître, par Bernstamm, voisine avec une statuette de Rodin. Dans une niche curieusement ouvragée, voici deux saints de bois, rapportés d'un voyage en Bretagne.</p>
+          <p style="txt_Normal">Ici, sur ce mur, une aquarelle de Raoul Ponchon ; un peu plus loin, les portraits glorieusement groupés de Flaubert, de Tolstoï, d'Edgar Poe, de Baudelaire.</p>
+          <p style="txt_Normal">Et partout des livres, sur les fauteuils, les chaises, les guéridons, partout ! La bibliothèque anglaise fléchit sous le poids de dix mille volumes, classiques latins et grecs, « dans le texte », traductions d'ouvrages égyptiens, chinois, persans, le Ramayana, l’Avesta, le Coran, le Maha Bhærata les Prairies d'or, tout Hugo, tout Lamartine, tout Musset, tout Balzac, tout Théophile Gauthier ». ,</p>
+          <p style="txt_Normal">— Je n'aperçois pas, dis-je, l'Histoire de l’ingénieux hidalgo don Quichotte de la Manche, par Michel Cervantès de Saavedra ?</p>
+          <p style="txt_Normal">— Cet ouvrage est, depuis longtemps, mon livre de Chevet.</p>
+          <p style="txt_Normal">« Mon engouement s'explique. Cervantès a déployé, au long de son « histoire », les qualités d'un grand romancier par le nombre, la variété et l'originalité des épisodes ; il s'y montre tour à tour plein de bonhomie et de malice, sachant s'élever jusqu'au lyrisme sans emphase, et glisser au milieu de la description la plus bouffonne des critiques profondément justes à l'adresse de ses contemporains et des nôtres.</p>
+          <p style="txt_Normal">Son but principal a été de tourner en ridicule les romans de chevalerie dont, à son époque, on était infatué ; mais, chemin faisant, il dénonce et combat des travers beaucoup moins innocents. Son ouvrage a eu et continue d'avoir une portée mondiale.</p>
+          <p style="txt_Normal">M. Jean Richepin déplore que Michel Cervantès n'ait pas vu le jour de ce côté-ci des Pyrénées.</p>
+          <p style="txt_Normal">— On imagine mal les drames de Shakespeare écrits par un Français. Dante lui-même, né ailleurs qu'en Italie, n'eût peut-être pas été un incomparable poète. L'auteur de <hi style="typo_Italique" rend="italic">Don Quichotte</hi>, lui, brillait par un grand nombre des qualités qui sont, aujourd'hui encore, l'apanage de nos plus prestigieux romanciers.</p>
+          <p style="txt_Normal">— Vouloir tirer une pièce de <hi style="typo_Italique" rend="italic">Don Quichotte</hi> était une entreprise hardie ?</p>
+          <p style="txt_Normal">— C'est vrai. Je l'ai tentée, cependant.</p>
+          <p style="txt_Normal">« J'ai naturellement accentué le côté poétique de mon héros. Petit à petit, à mesure que l'action progresse, le hobereau burlesque qu'il ne cesse, somme toute, jamais d'être dans le roman, disparaît pour faire place à un chevalier noble de sentiments, noble d'allures, dont rien n'étanche la soif d'idéal. Commencée en bouffonnerie, ma pièce s'achève dans la gravité, voire le lyrisme.</p>
+          <p style="txt_Normal">— Etes-vous satisfaits de vos interprètes ?</p>
+          <p style="txt_Normal">— Absolument. Parlons d'abord de M. Leloir. Comme cet excellent artiste avait, suivant l'expression consacrée le « physique-de l'emploi », c'est à lui que j'ai pensé tout naturellement pour jouer le rôle de don Quichotte. M. Leloir arrivera en scène la lance au poing., juché sur un cheval aussi grand et anguleux que lui. J'oserai dire que l'homme et la bête se complètent admirablement.</p>
+          <p style="txt_Normal">« Et je ne féliciterai pas moins mon principal interprète de l'intelligence vraiment remarquable avec laquelle il est entrée dans la peau — ou mieux dans l'armure — de son personnage.</p>
+          <p style="txt_Normal">Cependant, la tâche que je lui avais confiée n'était point aisée. Son rôle est très nuancé. Le héros de Cervantès est un fou, à de certaines heures, mais, en dehors de ses crises de lyrisme intempestif, c'est un excellent homme. Il adore sa nièce. Leloir qui, jusqu'ici, s'était contenté de faire rire, mué en don Quichotte, saura aussi émouvoir. Au dernier tableau, il meurt de superbe façon.</p>
+          <p style="txt_Normal">« Pour remplir le rôle de Sancho Pança — remplir est bien le terme qui convient — j'ai porté mon choix sur un acteur à l'air bonhomme, à la voix grasse, dont la panse sera joufflue à souhait, M. Brunot. Georges Berr aura l'air d'un parfait bandit ; c'est lui que j'ai chargé de ressusciter Ginès de Passamont. Sur son visage tragique, M. Jacques Fenoux appliquera le masque du bachelier Samson Caraasco. MM.</p>
+          <p style="txt_Normal">Dehelly et Dessonnes seront des amoureux d'une infinie séduction.</p>
+          <p style="txt_Normal">« Mme Marie Leconte a composé son rôle de petite ingénue dramatique avec sa conscience habituelle. Revivant sous ses traits, Dorothea sera tout simplement, adorable.</p>
+          <p style="txt_Normal">« C'est Mme Amel qui fera la gouvernante ; Mme Kath, Thérèse Pança ; Rachel Boyer, Dulcinée, etc.</p>
+          <p style="txt_Normal">« Je ne puis vous citer les noms de mes autres interprètes ; vraiment, je craindrais de vous importuner : ils sont trop. Il n'y a pas, en effet, dans <hi style="typo_Italique" rend="italic">Don Quichotte</hi> moins de vingt-huit rôles parlants.</p>
+          <p style="txt_Normal">— Et combien de figurants ?</p>
+          <p style="txt_Normal">— Quarante. Chose un peu surprenante à la Comédie-Française, ces modestes collaborateurs ne seront nullement « figés ». Ils s'animeront à la voix de leurs chefs, ils grouilleront, au point qu'à de certains moments les spectateurs pourront se croire chez Antoine !</p>
+          <p style="txt_Normal">M. Jean Richepin nous vante ensuite les mérites... des deux excellents quadrupèdes à qui il a confié la mission délicate de ressusciter l'un Rossinante, l'autre, l'âne de Sancho.</p>
+          <p style="txt_Normal">Ces interprètes dernier cri ont été loués dans un manège du faubourg Saint-Antoine — sorte de Conservatoire pour bêtes, où l'on n'accomplit jamais de réformes — qui a la spécialité de fournir les animaux habitués au public.</p>
+          <p style="txt_Normal">Rossinante ne fera, à vrai dire, que passer sur scène, mais l'âne « jouera », pendant cinq grandes minutes. Gageons que le public suivra attentivement le moindre de ses gestes.</p>
+          <p style="txt_Normal">— Combien de décors, cher maître ?</p>
+          <p style="txt_Normal">— Huit ! Les trois de la première partie ont été brossés par Jambon. Ils représentent le <hi style="typo_Italique" rend="italic">patio</hi> et la boutique du barbier, l'appartement de don Quichotte, une petite place de village, la nuit — une nuit espagnole, agrémentée de sérénades.</p>
+          <p style="txt_Normal">« Le rideau se lèvera ensuite sur les gorges de la Sierra Morena. C'est au fond de ces gorges que mon héros exécutera sa charge légendaire contre les moulins à vent tournoyant — car mes moulins auront des ailes pour s'en servir.</p>
+          <p style="txt_Normal">« Une minute et demie d'entr'acte, et nous nous retrouvons dans la fameuse hôtellerie où Sancho Pança, rudement malmené, pousse des lamentations jusqu'aux étoiles.</p>
+          <p style="txt_Normal">« Nouvelle manœuvre du rideau, troisième triomphe du décorateur Amable. <hi style="typo_Italique" rend="italic">Ecce </hi>l'ermitage qui sert de refuge aux galériens.</p>
+          <p style="txt_Normal">« Le dernier acte se passe sur la terrasse du duc d'Ossuna, puis dans la chambre à coucher de don Quichotte. Agonie, mort de mon héros. »</p>
+          <p style="txt_Normal">M. Jean Richepin a écrit son drame à Pourville, près de Dieppe, chez son ami Paul Milliet, le distingué librettiste. Pendant trois ans, il s'est astreint à travailler dix heures par jour, prenait à peine le temps de se substenter.</p>
+          <p style="txt_Normal">En possession du précieux manuscrit, au mois de juin 1904, M. Claretie s'empressa de le lire et d'adresser à son talentueux auteur un bulletin de réception.</p>
+          <p style="txt_Normal">M. Jean Richepin a mis lui-même son drame en scène, avec l'aide de M. Leloir. Et ce n'était pas trop du poète et de l'artiste pour venir à bout d'un travail aussi considérable. En même temps que de faire œuvre de littérature, l'émule de Cervantès ne s'est-il pas proposé de nous séduire par la multitude des figurants et des décors ?</p>
+          <p style="txt_Normal">Plaisir cérébral, plaisir des yeux. M. Jean Richepin a doublement droit à notre gratitude et à nos applaudissements.</p>
+          <p style="txt_Normal">Max Heller.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>

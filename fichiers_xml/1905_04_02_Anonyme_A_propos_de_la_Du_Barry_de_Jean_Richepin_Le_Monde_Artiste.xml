@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title type="main">1905</title>
+      </titleStmt>
+      <editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <edition>
+          <date>2024-03-21+01:00</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+        <publisher/>
+        <ab type="papier">
+          <dimensions>
+            <dim type="pagination"/>
+          </dimensions>
+          <date/>
+        </ab>
+        <idno type="book"/>
+        <ab type="lodel">
+          <date/>
+        </ab>
+      </publicationStmt>
+      <sourceDesc>
+        <p>COMMONS/Métopes : 1.0</p>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <editorialDecl>
+        <normalization rendition="notes">
+          <p rendition="note" select="restart"/>
+          <p rendition="table" select="restart"/>
+          <p rendition="annexe" select="restart"/>
+          <p rendition="floatingText" select="restart"/>
+        </normalization>
+      </editorialDecl>
+    </encodingDesc>
+    <profileDesc>
+      <langUsage>
+        <language ident="fr-FR"/>
+      </langUsage>
+      <textClass>
+        <term type="date">1905-04-02</term>
+        <term type="title">A propos de la Du Barry, de Jean Richepin</term>
+        <term type="author">Anonyme</term>
+        <term type="publisher">Le Monde Artiste</term>
+      </textClass>
+    </profileDesc>
+    <revisionDesc>
+      <listChange>
+        <change type="creation" when="2024-03-04">XML-TEI file creation</change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:id="text">
+    <body>
+      <div type="chapitre" xml:id="mainDiv">
+        <div type="section1" xml:id="div1">
+          <head style="T_2" subtype="level2">Anonyme, « A propos de la <hi style="typo_Italique" rend="italic">Du Barry</hi>, de Jean Richepin », <hi style="typo_Italique" rend="italic">Le Monde Artiste</hi>, 2 avril 1905, p. 220.</head>
+          <p style="txt_Normal" rend="ad_localRetroNews">Ce document est extrait du site RetroNews.</p>
+          <p style="txt_Normal">Au cours de nos recherches historiques, nous avons eu la bonne fortune de trouver les documents intéressants qu'on va lire et qui sont d'actualité, au moment du triomphe de la <hi style="typo_Italique" rend="italic">Du Barry</hi> à Londres.</p>
+          <p style="txt_Normal">Notre grand poète demeure rue Notre-Dame des-Champs, et chose curieuse, sur l'emplacement de la maison où réside actuellement l'auteur de la <hi style="typo_Italique" rend="italic">Du Barry</hi>, s'élevèrent au XVIII<hi style="typo_Exposant" rend="sup">e</hi> siècle l'hôtel de l'Abbé Terray et l'hôtel de la comtesse de Tournon</p>
+          <p style="txt_Normal">Or, cette comtesse de Tournon, fille d'un gentilhomme pauvre de Vivarais, n'était autre que la vicomtesse Du Barry. Le Roi avait signé le 18 juillet 1773 au contrat de son mariage avec le neveu de Mme Du Barry, qui avait été page, officier d'infanterie, puis cornette des chevau-légers de la garde avec le rang de mestre-de-camp de cavalerie. Le mari était le fils de Jean Du Barry.</p>
+          <p style="txt_Normal">Quant à l'Abbé Terray, le ministre de Louis XV, que Jean Richepin a fait revivre dans son drame, il s'était fait construire dans cette même rue Notre Dame-des-Champs un hôtel somptueux. Il y avait mis un lit de 80,000 livres, qu'on montrait aux curieux. Les méchantes langues assuraient que le lit avait été commandé surtout pour la marquise de Fleury, courtisane d'une rare beauté, connue aussi sous le nom moins élégant de la Dufresne, et qui avait consenti à fêter la pendaison de la crémaillère avec Terray.</p>
+        </div>
+      </div>
+    </body>
+  </text>
+</TEI>
