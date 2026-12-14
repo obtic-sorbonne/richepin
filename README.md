@@ -80,3 +80,6 @@ L'interface reprend le module de [Risala](https://github.com/obtic-sorbonne/risa
 
 Motasem Alrahabi motasem.alrahabi@sorbonne-universite.fr
 
+## Licence
+MIT © 2026 Motasem Alrahabi
+
