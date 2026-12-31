@@ -1,0 +1,211 @@
+Textes : 15 ; annotatrices : {'annotatrice_B': 15, 'annotatrice_A': 15}
+Annotations « skipped » conservées : [('P1_1876_10.xml', 'annotatrice_B'), ('P2_1876_35.xml', 'annotatrice_A'), ('P2_1876_38.xml', 'annotatrice_A')]
+
+ACCORD ENTRE ANNOTATRICES (annotatrice_A / annotatrice_B) sur 397 phrases
+étiquette                        kappa     A     B
+valorisation                     0.391    53    24
+devalorisation                   0.400    60    31
+valorisation/oeuvre              0.278    23    10
+valorisation/personne            0.301    13     6
+valorisation/les-deux            0.419     9     5
+valorisation/autre              -0.008     7     2
+devalorisation/oeuvre            0.388     8     7
+devalorisation/personne          0.382    16     9
+devalorisation/les-deux          0.110    15     2
+devalorisation/autre             0.311    21     9
+phrase entière (ensemble)        0.330
+accord brut (ensemble identique)   76.1%
+Arbitrage : 95 décisions lues dans ../annotations/Arbitrage_desaccords_1876.xlsx
+
+SYSTÈME mistral-large-4-0-fsl (référence : arbitrage) : 397 phrases évaluées
+étiquette                           P      R     F1   VP   FP   FN
+valorisation                    0.481  0.776  0.594   38   41   11
+devalorisation                  0.385  0.839  0.528   47   75    9
+valorisation/oeuvre             0.529  0.857  0.655   18   16    3
+valorisation/personne           0.391  0.600  0.474    9   14    6
+valorisation/les-deux           0.000  0.000  0.000    0    0    8
+valorisation/autre              0.182  0.800  0.296    4   18    1
+devalorisation/oeuvre           0.216  0.667  0.327    8   29    4
+devalorisation/personne         0.206  0.538  0.298    7   27    6
+devalorisation/les-deux         0.500  0.111  0.182    1    1    8
+devalorisation/autre            0.316  0.818  0.456   18   39    4
+macro-F1 (valeur)                             0.561
+macro-F1 (valeur + cible)                     0.336
+phrases exactes (valeur)                      68.8%
+
+SYSTÈME mistral-medium-3-5-fsl (référence : arbitrage) : 397 phrases évaluées
+étiquette                           P      R     F1   VP   FP   FN
+valorisation                    0.680  0.694  0.687   34   16   15
+devalorisation                  0.357  0.732  0.480   41   74   15
+valorisation/oeuvre             0.548  0.810  0.654   17   14    4
+valorisation/personne           0.562  0.600  0.581    9    7    6
+valorisation/les-deux           0.000  0.000  0.000    0    0    8
+valorisation/autre              0.000  0.000  0.000    0    6    5
+devalorisation/oeuvre           0.220  0.750  0.340    9   32    3
+devalorisation/personne         0.194  0.462  0.273    6   25    7
+devalorisation/les-deux         0.000  0.000  0.000    0    5    9
+devalorisation/autre            0.205  0.409  0.273    9   35   13
+macro-F1 (valeur)                             0.583
+macro-F1 (valeur + cible)                     0.265
+phrases exactes (valeur)                      72.5%
+
+SYSTÈME mistral-small-2603-fsl (référence : arbitrage) : 397 phrases évaluées
+étiquette                           P      R     F1   VP   FP   FN
+valorisation                    0.415  0.694  0.519   34   48   15
+devalorisation                  0.333  0.554  0.416   31   62   25
+valorisation/oeuvre             0.515  0.810  0.630   17   16    4
+valorisation/personne           0.185  0.333  0.238    5   22   10
+valorisation/les-deux           0.000  0.000  0.000    0    0    8
+valorisation/autre              0.043  0.200  0.071    1   22    4
+devalorisation/oeuvre           0.316  0.500  0.387    6   13    6
+devalorisation/personne         0.079  0.231  0.118    3   35   10
+devalorisation/les-deux         0.000  0.000  0.000    0    1    9
+devalorisation/autre            0.189  0.318  0.237    7   30   15
+macro-F1 (valeur)                             0.468
+macro-F1 (valeur + cible)                     0.210
+phrases exactes (valeur)                      66.0%
+
+SYSTÈME regles-inverser (référence : arbitrage) : 397 phrases évaluées
+étiquette                           P      R     F1   VP   FP   FN
+valorisation                    0.242  0.612  0.347   30   94   19
+devalorisation                  0.197  0.661  0.303   37  151   19
+valorisation/oeuvre             0.000  0.000  0.000    0    0   21
+valorisation/personne           0.000  0.000  0.000    0    0   15
+valorisation/les-deux           0.000  0.000  0.000    0    0    8
+valorisation/autre              0.000  0.000  0.000    0    0    5
+devalorisation/oeuvre           0.000  0.000  0.000    0    0   12
+devalorisation/personne         0.000  0.000  0.000    0    0   13
+devalorisation/les-deux         0.000  0.000  0.000    0    0    9
+devalorisation/autre            0.000  0.000  0.000    0    0   22
+macro-F1 (valeur)                             0.325
+phrases exactes (valeur)                      42.8%
+
+SYSTÈME regles-ignorer (référence : arbitrage) : 397 phrases évaluées
+étiquette                           P      R     F1   VP   FP   FN
+valorisation                    0.238  0.510  0.325   25   80   24
+devalorisation                  0.201  0.625  0.304   35  139   21
+valorisation/oeuvre             0.000  0.000  0.000    0    0   21
+valorisation/personne           0.000  0.000  0.000    0    0   15
+valorisation/les-deux           0.000  0.000  0.000    0    0    8
+valorisation/autre              0.000  0.000  0.000    0    0    5
+devalorisation/oeuvre           0.000  0.000  0.000    0    0   12
+devalorisation/personne         0.000  0.000  0.000    0    0   13
+devalorisation/les-deux         0.000  0.000  0.000    0    0    9
+devalorisation/autre            0.000  0.000  0.000    0    0   22
+macro-F1 (valeur)                             0.315
+phrases exactes (valeur)                      45.8%
+
+SYSTÈME mistral-large-4-0-zsl (référence : arbitrage) : 397 phrases évaluées
+étiquette                           P      R     F1   VP   FP   FN
+valorisation                    0.494  0.796  0.609   39   40   10
+devalorisation                  0.388  0.804  0.523   45   71   11
+valorisation/oeuvre             0.528  0.905  0.667   19   17    2
+valorisation/personne           0.375  0.600  0.462    9   15    6
+valorisation/les-deux           0.000  0.000  0.000    0    0    8
+valorisation/autre              0.150  0.600  0.240    3   17    2
+devalorisation/oeuvre           0.214  0.750  0.333    9   33    3
+devalorisation/personne         0.214  0.462  0.293    6   22    7
+devalorisation/les-deux         0.000  0.000  0.000    0    0    9
+devalorisation/autre            0.273  0.682  0.390   15   40    7
+macro-F1 (valeur)                             0.566
+macro-F1 (valeur + cible)                     0.298
+phrases exactes (valeur)                      69.5%
+
+SYSTÈME mistral-medium-3-5-zsl (référence : arbitrage) : 397 phrases évaluées
+étiquette                           P      R     F1   VP   FP   FN
+valorisation                    0.613  0.776  0.685   38   24   11
+devalorisation                  0.359  0.661  0.465   37   66   19
+valorisation/oeuvre             0.514  0.905  0.655   19   18    2
+valorisation/personne           0.458  0.733  0.564   11   13    4
+valorisation/les-deux           0.000  0.000  0.000    0    1    8
+valorisation/autre              0.000  0.000  0.000    0    5    5
+devalorisation/oeuvre           0.211  0.667  0.320    8   30    4
+devalorisation/personne         0.158  0.231  0.187    3   16   10
+devalorisation/les-deux         0.067  0.111  0.083    1   14    8
+devalorisation/autre            0.243  0.409  0.305    9   28   13
+macro-F1 (valeur)                             0.575
+macro-F1 (valeur + cible)                     0.264
+phrases exactes (valeur)                      72.5%
+
+SYSTÈME mistral-small-2603-zsl (référence : arbitrage) : 397 phrases évaluées
+étiquette                           P      R     F1   VP   FP   FN
+valorisation                    0.368  0.714  0.486   35   60   14
+devalorisation                  0.362  0.679  0.472   38   67   18
+valorisation/oeuvre             0.395  0.810  0.531   17   26    4
+valorisation/personne           0.212  0.467  0.292    7   26    8
+valorisation/les-deux           0.182  0.250  0.211    2    9    6
+valorisation/autre              0.000  0.000  0.000    0   14    5
+devalorisation/oeuvre           0.333  0.583  0.424    7   14    5
+devalorisation/personne         0.108  0.308  0.160    4   33    9
+devalorisation/les-deux         0.167  0.111  0.133    1    5    8
+devalorisation/autre            0.262  0.500  0.344   11   31   11
+macro-F1 (valeur)                             0.479
+macro-F1 (valeur + cible)                     0.262
+phrases exactes (valeur)                      63.5%
+
+SYNTHÈSE (référence : arbitrage)
+système                            phrases  F1 val. F1 déval.  macro-F1  F1 cible  exactes
+mistral-large-4-0-fsl                  397    0.594     0.528     0.561     0.336    68.8%
+mistral-medium-3-5-fsl                 397    0.687     0.480     0.583     0.265    72.5%
+mistral-small-2603-fsl                 397    0.519     0.416     0.468     0.210    66.0%
+regles-inverser                        397    0.347     0.303     0.325         —    42.8%
+regles-ignorer                         397    0.325     0.304     0.315         —    45.8%
+mistral-large-4-0-zsl                  397    0.609     0.523     0.566     0.298    69.5%
+mistral-medium-3-5-zsl                 397    0.685     0.465     0.575     0.264    72.5%
+mistral-small-2603-zsl                 397    0.486     0.472     0.479     0.262    63.5%
+
+McNEMAR (valeur) mistral-large-4-0-fsl vs mistral-medium-3-5-fsl : 36 phrases justes seulement pour mistral-large-4-0-fsl, 51 seulement pour mistral-medium-3-5-fsl, p = 0.1329 (test exact)
+
+McNEMAR (valeur) mistral-large-4-0-fsl vs mistral-small-2603-fsl : 65 phrases justes seulement pour mistral-large-4-0-fsl, 54 seulement pour mistral-small-2603-fsl, p = 0.3594 (test exact)
+
+McNEMAR (valeur) mistral-large-4-0-fsl vs regles-inverser : 139 phrases justes seulement pour mistral-large-4-0-fsl, 36 seulement pour regles-inverser, p = 0.0000 (test exact)
+
+McNEMAR (valeur) mistral-large-4-0-fsl vs regles-ignorer : 134 phrases justes seulement pour mistral-large-4-0-fsl, 43 seulement pour regles-ignorer, p = 0.0000 (test exact)
+
+McNEMAR (valeur) mistral-large-4-0-fsl vs mistral-large-4-0-zsl : 23 phrases justes seulement pour mistral-large-4-0-fsl, 26 seulement pour mistral-large-4-0-zsl, p = 0.7754 (test exact)
+
+McNEMAR (valeur) mistral-large-4-0-fsl vs mistral-medium-3-5-zsl : 37 phrases justes seulement pour mistral-large-4-0-fsl, 52 seulement pour mistral-medium-3-5-zsl, p = 0.1374 (test exact)
+
+McNEMAR (valeur) mistral-large-4-0-fsl vs mistral-small-2603-zsl : 68 phrases justes seulement pour mistral-large-4-0-fsl, 47 seulement pour mistral-small-2603-zsl, p = 0.0617 (test exact)
+
+McNEMAR (valeur) mistral-medium-3-5-fsl vs mistral-small-2603-fsl : 54 phrases justes seulement pour mistral-medium-3-5-fsl, 28 seulement pour mistral-small-2603-fsl, p = 0.0054 (test exact)
+
+McNEMAR (valeur) mistral-medium-3-5-fsl vs regles-inverser : 152 phrases justes seulement pour mistral-medium-3-5-fsl, 34 seulement pour regles-inverser, p = 0.0000 (test exact)
+
+McNEMAR (valeur) mistral-medium-3-5-fsl vs regles-ignorer : 147 phrases justes seulement pour mistral-medium-3-5-fsl, 41 seulement pour regles-ignorer, p = 0.0000 (test exact)
+
+McNEMAR (valeur) mistral-medium-3-5-fsl vs mistral-large-4-0-zsl : 49 phrases justes seulement pour mistral-medium-3-5-fsl, 37 seulement pour mistral-large-4-0-zsl, p = 0.2354 (test exact)
+
+McNEMAR (valeur) mistral-medium-3-5-fsl vs mistral-medium-3-5-zsl : 22 phrases justes seulement pour mistral-medium-3-5-fsl, 22 seulement pour mistral-medium-3-5-zsl, p = 1.0000 (test exact)
+
+McNEMAR (valeur) mistral-medium-3-5-fsl vs mistral-small-2603-zsl : 63 phrases justes seulement pour mistral-medium-3-5-fsl, 27 seulement pour mistral-small-2603-zsl, p = 0.0002 (test exact)
+
+McNEMAR (valeur) mistral-small-2603-fsl vs regles-inverser : 133 phrases justes seulement pour mistral-small-2603-fsl, 41 seulement pour regles-inverser, p = 0.0000 (test exact)
+
+McNEMAR (valeur) mistral-small-2603-fsl vs regles-ignorer : 126 phrases justes seulement pour mistral-small-2603-fsl, 46 seulement pour regles-ignorer, p = 0.0000 (test exact)
+
+McNEMAR (valeur) mistral-small-2603-fsl vs mistral-large-4-0-zsl : 51 phrases justes seulement pour mistral-small-2603-fsl, 65 seulement pour mistral-large-4-0-zsl, p = 0.2273 (test exact)
+
+McNEMAR (valeur) mistral-small-2603-fsl vs mistral-medium-3-5-zsl : 35 phrases justes seulement pour mistral-small-2603-fsl, 61 seulement pour mistral-medium-3-5-zsl, p = 0.0103 (test exact)
+
+McNEMAR (valeur) mistral-small-2603-fsl vs mistral-small-2603-zsl : 42 phrases justes seulement pour mistral-small-2603-fsl, 32 seulement pour mistral-small-2603-zsl, p = 0.2954 (test exact)
+
+McNEMAR (valeur) regles-inverser vs regles-ignorer : 2 phrases justes seulement pour regles-inverser, 14 seulement pour regles-ignorer, p = 0.0042 (test exact)
+
+McNEMAR (valeur) regles-inverser vs mistral-large-4-0-zsl : 31 phrases justes seulement pour regles-inverser, 137 seulement pour mistral-large-4-0-zsl, p = 0.0000 (test exact)
+
+McNEMAR (valeur) regles-inverser vs mistral-medium-3-5-zsl : 37 phrases justes seulement pour regles-inverser, 155 seulement pour mistral-medium-3-5-zsl, p = 0.0000 (test exact)
+
+McNEMAR (valeur) regles-inverser vs mistral-small-2603-zsl : 51 phrases justes seulement pour regles-inverser, 133 seulement pour mistral-small-2603-zsl, p = 0.0000 (test exact)
+
+McNEMAR (valeur) regles-ignorer vs mistral-large-4-0-zsl : 37 phrases justes seulement pour regles-ignorer, 131 seulement pour mistral-large-4-0-zsl, p = 0.0000 (test exact)
+
+McNEMAR (valeur) regles-ignorer vs mistral-medium-3-5-zsl : 42 phrases justes seulement pour regles-ignorer, 148 seulement pour mistral-medium-3-5-zsl, p = 0.0000 (test exact)
+
+McNEMAR (valeur) regles-ignorer vs mistral-small-2603-zsl : 58 phrases justes seulement pour regles-ignorer, 128 seulement pour mistral-small-2603-zsl, p = 0.0000 (test exact)
+
+McNEMAR (valeur) mistral-large-4-0-zsl vs mistral-medium-3-5-zsl : 37 phrases justes seulement pour mistral-large-4-0-zsl, 49 seulement pour mistral-medium-3-5-zsl, p = 0.2354 (test exact)
+
+McNEMAR (valeur) mistral-large-4-0-zsl vs mistral-small-2603-zsl : 67 phrases justes seulement pour mistral-large-4-0-zsl, 43 seulement pour mistral-small-2603-zsl, p = 0.0279 (test exact)
+
+McNEMAR (valeur) mistral-medium-3-5-zsl vs mistral-small-2603-zsl : 65 phrases justes seulement pour mistral-medium-3-5-zsl, 29 seulement pour mistral-small-2603-zsl, p = 0.0003 (test exact)
