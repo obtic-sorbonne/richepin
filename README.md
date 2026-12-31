@@ -84,5 +84,5 @@ L'interface reprend le module de [Risala](https://github.com/obtic-sorbonne/risa
 Motasem Alrahabi motasem.alrahabi@sorbonne-universite.fr
 
 ## Licence
-MIT © 2026 Motasem Alrahabi
+Les données du corpus sont diffusées sous licence CC BY-NC 4.0
 
