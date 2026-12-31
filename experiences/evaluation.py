@@ -26,7 +26,7 @@ Vers cités : les phrases listées dans ./input/vers_cites.json (option --vers) 
 de l'accord et des scores, comme dans annoter_llm.py (602 phrases - 205 vers = 397).
 Annotations « skipped » (was_cancelled) : conservées, signalées dans le rapport.
 Alias (--alias ancien=nouveau) : une annotation faite sous un autre compte compte pour
-une annotatrice (ex. --alias motasem.alrahabi@sorbonne-universite.fr=c30duverne@gmail.com).
+une annotatrice (ex. --alias arbitre=annotatrice_A).
 
 Chaque surlignage est rattaché à la phrase où il commence (même découpage que
 annoter_llm.py) : les limites exactes du passage ne comptent pas.
