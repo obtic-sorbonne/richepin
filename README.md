@@ -33,7 +33,10 @@ Les jugements critiques sont annotés phrase par phrase. Chaque jugement reçoit
 | Valeur | valorisation / dévalorisation |
 | Cible | œuvre / personne / les deux / autre |
 
-L'accord et le désaccord, les émotions et la source du jugement ne sont pas annotés à ce stade. Les annotations sont encodées par `<seg ana="#…">` ou `<s ana="#…">`, en renvoyant à la `<taxonomy>` déclarée dans l'en-tête. L'annotation du recueil de 1876 est en cours ; l'échantillon annoté et son évaluation se trouvent dans `annotations/` et `experiences/`.
+L'accord et le désaccord, les émotions et la source du jugement ne sont pas annotés à ce stade. Les annotations sont encodées par `<seg ana="#…">` ou `<s ana="#…">`, en renvoyant à la `<taxonomy>` déclarée dans l'en-tête. 
+Le recueil de 1876 est annoté : 15 textes à la main, avec arbitrage, et les 53 autres automatiquement par Mistral Medium.
+
+L'échantillon annoté et son évaluation se trouvent dans `annotations/` et `experiences/`.
 
 ---
 
