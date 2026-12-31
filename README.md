@@ -39,7 +39,9 @@ L'accord et le désaccord, les émotions et la source du jugement ne sont pas an
 
 ## Article associé
 
-Alrahabi, M., Duverne, C. et Richard, J., « Des contraintes aux découvertes : le bricolage numérique comme démarche d'analyse de la réception critique de Jean Richepin », *Humanités numériques*, n° 16, soumis. Les dossiers `annotations/` et `experiences/` permettent d'en reproduire les résultats.
+Alrahabi, M., Duverne, C. et Richard, J., « Des contraintes aux découvertes : le bricolage numérique comme démarche d'analyse de la réception critique de Jean Richepin », *Humanités numériques*, n° 16, soumis. 
+
+Les dossiers `annotations/` et `experiences/` permettent d'en reproduire les résultats.
 
 ## Contact
 
