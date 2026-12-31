@@ -1,6 +1,6 @@
-# Richepin — Corpus critique de Jean Richepin (1876–1977)
+# Richepin — Réception critique de Jean Richepin (1849-1926)
 
-**Richepin** est une chaîne de traitement et une interface web pour l'édition, l'indexation et l'exploration de la réception critique de Jean Richepin : les comptes rendus parus dans la presse au moment du scandale de *La Chanson des gueux* (1876), puis la réception critique ultérieure, jusqu'en 1977.
+**Richepin** est une chaîne de traitement et une nouvelle version d'Ariane, interface de fouille et de lecture de textes, pour l'édition, l'indexation et l'exploration de la réception critique de Jean Richepin. Le corpus réunit près de 700 textes critiques parus dans la presse, rassemblés dans le cadre de la thèse de Justine Richard (Université de Caen Normandie, 2024). L'épisode de *La Chanson des gueux* (1876) y est représenté par 68 textes.
 
 Projet ObTIC – Sorbonne Université, avec l'Université de Lorraine et l'Université de Reims Champagne-Ardenne.
 
@@ -8,13 +8,16 @@ Projet ObTIC – Sorbonne Université, avec l'Université de Lorraine et l'Unive
 
 ## Présentation du projet
 
-Le corpus est encodé en XML-TEI. Chaque article est décrit par ses métadonnées (auteur, titre, périodique, lieu, date, page, source) et annoté selon trois catégories de jugement :
+Le corpus est encodé en XML-TEI, en recueils annuels : un fichier par année, avec un `<div>` par article. Le recueil de 1876 est aussi découpé en un fichier par article (`1876_1.xml` à `1876_68.xml`). Chaque article est décrit par ses métadonnées (auteur, titre, périodique, lieu, date, page, source).
 
-| Catégorie | Valeurs |
+Les jugements critiques sont annotés phrase par phrase. Chaque jugement reçoit une valeur et une cible :
+
+| Dimension | Valeurs |
 |---|---|
-| Évaluation | appréciation / dépréciation |
-| Positionnement | accord / désaccord |
-| Argumentation | accusation / défense |
+| Valeur | valorisation / dévalorisation |
+| Cible | œuvre / personne / les deux / autre |
+
+L'accord et le désaccord, les émotions et la source du jugement ne sont pas annotés à ce stade. L'annotation du recueil de 1876 est en cours ; la grille et son évaluation sont décrites dans l'article associé (Alrahabi, Duverne et Richard, *Humanités numériques*, n° 16, à paraître).
 
 L'interface permet la lecture des articles annotés, la recherche plein texte, le filtrage par métadonnées et par annotations, des visualisations (chronologie, réseau des critiques, carte) et l'interrogation du corpus par un LLM.
 
