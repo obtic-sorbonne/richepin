@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1872</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident="fr-FR"/>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1872</titlePart>
+					<titlePart style="T_3_Article" type="main">Mai</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Anonyme, « Les Étapes d’un Réfractaire, Jules Vallès, PAR JEAN RICHEPIN », <hi style="typo_Italique" rend="italic">Le Corsaire</hi>, 19 mai 1872, p. 4. </head>
+					<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du Site RetroNews.</p>
+					<p style="txt_Normal">Nos lecteurs n’ont sans doute, pas oublié les feuilletons si intéressants que notre collaborateur Jean Richepin consacrait, l’an dernier dans la <hi style="typo_Italique" rend="italic">Vérité</hi>, aux Réfractaires et à Jules Vallès.</p>
+					<p style="txt_Normal">L’accueil fait par le public et la presse à cette étude décidèrent l’auteur à en faire un livre. Il a donc réuni des faits nouveaux et des observations plus curieuses. Il a ajouté certaines réflexions, et surtout une conclusion, qu’il eût été impossible, au lendemain de la commune, de faire entendre à la bourgeoisie affolée de peur et avide de répression.</p>
+					<p style="txt_Normal">C’est donc maintenant une œuvre à la fois complète et nouvelle. Plus que jamais on peut dire du livre ce qu’écrivait un journal à propos des feuilletons : « C’est amusant comme un roman, et c’est instructif comme un chapitre de morale. »</p>
+					<p style="txt_Normal">Un vif attrait ajouté au volume, est le portrait de Vallès, gravé à l’eau-forte par le célèbre et populaire André Gill.</p>
+					<p style="txt_Normal">C’est la semaine prochaine, que les éditeurs Lacroix, Verbœchoven et C<hi style="typo_Exposant" rend="sup">e</hi>, mettront en vente</p>
+					<p style="txt_Normal" rend="TEI_localcentreitalique">Les Étapes d'un Réfractaire,</p>
+					<p style="txt_Normal" rend="TEI_localcentrenormal">Par Jean Richepin.</p>
+					<div type="section2" xml:id="div2">
+						<head style="T_2" subtype="level2">Anonyme, « Bibliographie », <hi style="typo_Italique" rend="italic">Le Corsaire</hi>, 26 mai 1872, p. 4.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du Site RetroNews.</p>
+						<p style="txt_Normal">Au moment de mettre en vente les <hi style="typo_Italique" rend="italic">Étapes d’un Réfractaire</hi>, la maison Lacroix a reçu avis que la censure interdit le portrait de Vallès qui devait se trouver en tête du volume. De là vient le retard qui reporte au mardi 28 l'apparition du livre de notre collaborateur Jean Richepin.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div3">
+					<head style="T_1" subtype="level1">Juillet</head>
+					<div type="section2" xml:id="div4">
+						<head style="T_2" subtype="level2">Anonyme, « Les Étapes d’un réfractaire, Jules Vallès, par Jean Richepin », <hi style="typo_Italique" rend="italic">Le Corsaire, </hi>24 juillet 1872 p. 4.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du Site RetroNews.</p>
+						<p style="txt_Normal">On se rappelle que la censure avait frappé d’interdiction le portrait de <hi style="typo_Italique" rend="italic">Vallès</hi>, fait par André Gill, et qui devait se trouver en tête des <hi style="typo_Italique" rend="italic">Etapes d’un Réfractaire</hi>.</p>
+						<p style="txt_Normal">Les démarches inutiles de l’auteur et de l’éditeur pour faire lever cette interdiction ont longtemps retardé la publication de cette curieuse et remarquable brochure.</p>
+						<p style="txt_Normal">Nous sommes heureux d’annoncer qu’elle est enfin parue et mise en vente.</p>
+						<p style="txt_Normal">Inutile d’ajouter que nous la recommandons chaudement à nos lecteurs.</p>
+					</div>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1917</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1917</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Janvier</head>
+					<div type="section2" xml:id="div2">
+						<head style="T_2" subtype="level2">Anonyme, « M. Jean Richepin à la Société des Conférences », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 10 février 1917, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Les réunions du vendredi, consacrées par la Société des conférences à la «Moisson prochaine », viennent de se poursuivre par une conférence de M. Jean Richepin sur le « Paysan Cette moisson prochaine, l'homme de lx campagne la prépare depuis le premier jour de la guerre, y apportant, auprès de ses frères d'armes, les qualités propres qu'il tient de sa via passée près de la terre. Il faudra le recul dtt temps pour apercevoir dans ses détails la tlcho qu'if a remplie mais elle se dessine déjà pouh le spectateur d'aujourd'hui, et l'on peut dès maintenant discerner dans quelle large mesur.il a contribué à former l'âme nouvelle de la France armée. La conférence de M. Jean Richepin paraîtra le 24 février dans la Revue hebdomadaire. Mercredi 14, à deux heures et demie « Verdun », par Mgr Ginisty, évêque de Verdun.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div3">
+					<head style="T_1" subtype="level1">Mars</head>
+					<div type="section2" xml:id="div4">
+						<head style="T_2" subtype="level2">Pierre S. « Retour à la Terre, par M. Jean Richepin » <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 4 mars 1917, p. 5.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">M. Jean Richepin s'est improvisé économiste, mais non sans retomber à tout moment dans son péché de poète — c'est là sa propre expression — il a chanté en des strophes vivifiantes et pleines, la terre, la vieille terre, la nourrice, la maman, Elle, la Terre !</p>
+						<p style="txt_Normal">Sa parole a trouvé des accents lyriques pour évoquer ce sentiment fort et sacré de l'amour du sol, plus fort que tout, qui dépasse la vie, et qui habite même le cœur de l'enfant assisté, et du chemineau qui chemine.</p>
+						<p style="txt_Normal">Puis faisant taire sa lyre une minute, Jean Richepin expliqua la valeur de la terre, représentant une richesse stable, la valeur de production qu'elle atteint quand elle est travaillée ; il défendit la cause. des cultivateurs durement frappés par le fisc ; il confia son espoir d'un retour à cette terre, blessée jusque dans sa moelle et dont il faudra refaire le sang, à qui il faudra attacher le plus de serviteurs possible.</p>
+						<p style="txt_Normal">Il termina en contant l'histoire du grain de blé toujours changeant, d'or ou d'argent, mais toujours vivant, ce grain de blé qui chante :</p>
+						<quote rend="quotation" style="txt_Citation">Mon amour de la vie luit comme une étoile,</quote>
+						<p style="txt_Normal">le grain de blé qui est comme le symbole de la Terre douloureuse, mais éternellement renaissante.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div5">
+					<head style="T_1" subtype="level1">Avril</head>
+					<div type="section2" xml:id="div6">
+						<head style="T_2" subtype="level2">Anonyme, « La reconnaissance nationale », <hi style="typo_Italique" rend="italic">Le Sémaphore de Marseille</hi>, 12 avril1917, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">M. le Président de la République Française vient d’accorder son haut patronage à l’Association patriotique « La Reconnaissance Nationale » que préside M. Jean Richepin, de l’Académie Française.</p>
+						<p style="txt_Normal">Cette association, qui compte déjà plus de deux mille adhérents, a pour unique but la glorification des morts pour la Patrie au moyen des stèles commémoratives artistiques en marbre et en bronze, formant tableau d’honneur, sur lesquelles leurs noms sont gravés.</p>
+						<p style="txt_Normal">Ces stèles commémoratives sont <hi style="typo_Italique" rend="italic">offertes</hi> par la « Reconnaissance Nationale » aux communes de France, des Colonies et des pays de protectorat français qui les demandent à l’Association, en fournissant les noms des originaires de ces communes « Morts au Champ d’honneur ». (Cotisation annuelle, 3 francs, à adresser à M. Marcel Triaire, trésorier, au siège de l’Association, 129, rue de l’Université, 7<hi style="typo_Exposant" rend="sup">e</hi> arrondissement de Paris).</p>
+						<p style="txt_Normal">Pour recevoir les statuts, et tous autres renseignements, écrire à M. J.-B Belloc, secrétaire général de « La Reconnaissance Nationale » (même adresse)</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div7">
+					<head style="T_1" subtype="level1">Mai</head>
+					<div type="section2" xml:id="div8">
+						<head style="T_2" subtype="level2">Anonyme, « La Clique », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 23 mai 1917, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Un des meilleurs livres consacrés à la guerre vient de paraître chez l'éditeur Flammarion. Il est de Jean Richepin, de ce prestigieux, de cet incomparable écrivain auquel nous devons : <hi style="typo_Italique" rend="italic">La Chanson des gueux, la Glu, Madame André, Césarine.</hi>
+						</p>
+						<p style="txt_Normal">Qu'est-ce que <hi style="typo_Italique" rend="italic">la Clique</hi> ?... <hi style="typo_Italique" rend="italic">La Clique</hi> — qui porte en sous-titre cette mention : « 1915-1916 » — est, en quelque sorte, le carnet de guerre de l'éminent académicien. Dans l'étincelante préface de son livre, Jean Richepin (en rappelant qu'il est un ancien enfant de troupe, élève tambour du 82° de ligne) explique pourquoi il a choisi pour son œuvre ce titre bref et sonore. Il a choisi ce titre parce que... Mais pourquoi redire ici très mal ce qu'ailleurs Richepin a dit si bien ?</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div9">
+					<head style="T_1" subtype="level1">Juin</head>
+					<div type="section2" xml:id="div10">
+						<head style="T_2" subtype="level2">Jean-Jacques Brousson, « Les Livres »<hi style="typo_Italique" rend="italic">, Excelsior</hi>, 5 juin 1917, p. 5.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Il ne faut pas mêler les torchons avec les serviettes ; il ne faut pas confondre la <hi style="typo_Italique" rend="italic">clique</hi>, terme péjoratif, qui sert à flétrir une bande de gens douteux, avec la <hi style="typo_Italique" rend="italic">clique</hi>, qui désigne, en argot militaire le peloton compose de clairons et de tambours.</p>
+						<p style="txt_Normal">Cette glorieuse clique-là, nous explique l'ancien enfant de troupe, élève tambour du 82<hi style="typo_Exposant" rend="sup">e</hi> de ligne, Jean Richepin, tient noblement du verbe cliquer, d'où sont issus aussi <hi style="typo_Italique" rend="italic">cliqueter</hi>, <hi style="typo_Italique" rend="italic">cliquetis</hi>...</p>
+						<p style="txt_Normal">Et, de fait, il règne, dans cet étincelant recueil d'articles, un furieux <hi style="typo_Italique" rend="italic">taratantara</hi> ! Ce qui m'ébahit, c'est qu'on puisse tant étinceler sans se consumer. Feu M. Jourdain faisait de la prose sans le savoir. Notre conférencier national, Jean Richepin, est lyrique de la tête aux pieds. Je n'ai point l'heur, d'être de ses familiers : j'en ai regret. Je ne sais, en effet, sur quel rythme et de quel ton il réclame à sa Nicole ahurie sa robe de chambre de pourpre surteinte et ses pantoufles de velours cramoisi... Mais je suis bien assuré que la phrase est cadensée et imagée. Ah ! que de fleurs, de fleurs artificielles, dans cette illustre pantoufle !</p>
+						<p style="txt_Normal">L'ennuyeux de cette sublimité continue, c'est qu'on finit par n'y plus prendre garde. Rien ne ressemble plus à un gueux que l'éternel endimanché.</p>
+						<p style="txt_Normal">Jean Richepin incante tout ce qu'il touche, tout, et jusqu'à la vulgaire table des matières de sa Clique. Ponctuée avec un peu d'adresse, la litanie des titres formerait un poème assez cliquant. Ainsi, que dites-vous de cette strophe : </p>
+						<quote rend="quotation" style="txt_Citation">Les profiteurs</quote>
+						<quote rend="quotation" style="txt_Citation">Bêtes de proie</quote>
+						<quote rend="quotation" style="txt_Citation">Les mercants</quote>
+						<quote rend="quotation" style="txt_Citation">Bromhydroses !</quote>
+						<p style="txt_Normal">Est-ce pas lapidaire ? Et cette autre :</p>
+						<quote rend="quotation" style="txt_Citation">Pour toi quand même !</quote>
+						<quote rend="quotation" style="txt_Citation">Groecull</quote>
+						<quote rend="quotation" style="txt_Citation">Leur ventre</quote>
+						<quote rend="quotation" style="txt_Citation">Tous au front !</quote>
+						<p style="txt_Normal">Et cette dernière, qui contient dans sa concision imprévue un si joli poème d'amour :</p>
+						<quote rend="quotation" style="txt_Citation">Celui que j'aime.</quote>
+						<quote rend="quotation" style="txt_Citation">N'en parlons pas,</quote>
+						<quote rend="quotation" style="txt_Citation">Fier-à-bras…</quote>
+						<quote rend="quotation" style="txt_Citation">Au gui l'an neuf !</quote>
+						<p style="txt_Normal">Avec de la musique de Raynaldo Hahn, cela tirerait, certainement, de délicieuses larmes des yeux les plus langoureux.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div11">
+					<head style="T_1" subtype="level1">Juillet</head>
+					<div type="section2" xml:id="div12">
+						<head style="T_2" subtype="level2">Anonyme, « Les mères françaises en Italie », <hi style="typo_Italique" rend="italic">Ciné-</hi>Journal, 21 juillet 1917, p. 10.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Le film bien connu de Jean Richepin ayant été recommandé par le bureau de propagande française, la maison <hi style="typo_Italique" rend="italic">Cinès</hi> s'est fait un plaisir et un devoir de prendre à sa charge ce film en Italie pour faire œuvre agréable à la France. Elle a fait, d'accord avec la maison Eclipse, modifier une ou deux scènes pour les rendre plus claires au public italien. Elle a fait voir de nouveaux tableaux de guerre française qui sont intercalés dans la deuxième partie et qui forment ainsi une propagande excellente, et elle a lancé le film à grands renforts de publicité dans toute l’ltalie.</p>
+						<p style="txt_Normal">A Rome, au <hi style="typo_Italique" rend="italic">Théâtre Cinès</hi>, le succès a été énorme. Plusieurs ministres, des Ambassadeurs, toute la haute Société ont beaucoup applaudi : Sarah Bernhardt, Signoret et les héroïques Mères Françaises.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div13">
+					<head style="T_1" subtype="level1">Octobre</head>
+					<div type="section2" xml:id="div14">
+						<head style="T_2" subtype="level2">Anonyme, « Souvenez-vous ! », <hi style="typo_Italique" rend="italic">Le Radical</hi>,15 octobre 1917, p. 1.</head>
+						<p style="txt_Normal">Par les soins de la Ligue « Souvenez-vous », une exposition de documents relatifs aux crimes allemands a été organisée aux galeries Georges Petit. L'inauguration a eu lieu en présence de M. J.-L. Breton, sous-secrétaire d'Etat à la guerre, et du général Dubail, gouverneur militaire de Paris. Le président de la Ligue, M. Jean Richepin, a prononcé une allocution où, avec son ardente éloquence, il a dégagé la signification de cette émouvante exposition.</p>
+						<p style="txt_Normal">L'exposition, qu'on ne saurait visiter sans un frisson d'indignation et d'horreur, évoque les crimes allemands par l'image photographies du service photographique de l'armée, tableaux, dessins, cartes postales — et par l'affiche un grand nombre des proclamations des gouverneurs des villes de France et de Belgique occupées par' les Allemands, proclamations où la barbarie allemande s'affirme par des menaces et où il n'est question que de réquisitions, d'amendes, de désignation d'otages, d'évacuations, de condamnations à mort et d'exécutions.</p>
+					</div>
+					<div type="section2" xml:id="div15">
+						<head style="T_2" subtype="level2">Le Voyageur, « La vie intellectuelle », <hi style="typo_Italique" rend="italic">Ce qu’il faut dire</hi>, 20 octobre 1917, p. 4.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">— A la galerie Georges Petit, la ligue <hi style="typo_Italique" rend="italic">Souvenez-vous !</hi> a organisé une exhibition. On sait que cette ligue est présidée par l'histrion Jean Richepin de l’Académie française. Jadis, Richepin tonitruait des « Blasphèmes » et taillait des basanes à Ceccaldi, au grand scandale des jeunes pucelettes des Annales ; aujourd'hui, il bouffe du <hi style="typo_Italique" rend="italic">boche</hi>, tout comme Léon Daudet et avec une stupidité incomparablement supérieure à celle, déjà considérable pourtant, de l'engueuleur du Roy.</p>
+						<p style="txt_Normal">Cette <hi style="typo_Italique" rend="italic">ligue</hi> n’est qu’une caricature de la Haine, où le grotesque l’emporte sur l’odieux. Qu’une « Exposition » de cet acabit ait pu se produire sans qu’aucune protestation fût émise, c'est un signe des temps. Le public qui se presse dans ces salles est à la hauteur de l'esprit des organisations. Aucun de ces ovidés ne semble s’apercevoir que les soldats allemands, auteurs des méfaits plus ou moins amplifiés dont l’écœurante figuration couvre les murs, ne sont que ce que sont les soldats de toutes les nations lorsque les armées victorieuses se trouvent en pays conquis. Les criminels imbéciles qui prêchent la haine ne veulent plus voir qu'ils la recueilleront pour eux-mêmes. Le régime de contrainte que nous subissons les empêche de voir l'orientation exacte de l’esprit populaire, ils sèment le vent, ils récolteront la tempête.</p>
+						<p style="txt_Normal">Quant à la valeur artistique de cette lamentable exhibition, elle se chiffre par 0.</p>
+						<p style="txt_Normal">[…]</p>
+					</div>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

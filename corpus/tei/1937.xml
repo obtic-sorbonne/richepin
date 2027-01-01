@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1937</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1937 </titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Anonyme, « Tics et manies », <hi style="typo_Italique" rend="italic">Bretagne</hi>, 16<hi style="typo_Exposant" rend="sup">e</hi> année, n° 152, octobre 1937, p. 274.</head>
+					<p style="txt_Normal">Selon Lombroso, rien ne ressemble plus à un fou en proie à un accès qu’un homme de génie qui médite ses conceptions et leur donne une forme.</p>
+					<p style="txt_Normal">Lombroso exagérait.</p>
+					<p style="txt_Normal">Mais tous les écrivains ont eu leurs manies. Rappelons que pour Ampère, Mistral et Catulle Mendès la marche était une nécessité. Richepin, avant de se mettre au travail, avait recours aux haltères ou au trapèze. Chateaubriand, lorsqu’il dictait un article à un secrétaire, se promenait pieds nus sur le carreau froid de sa chambre. Théophile Gautier, Baudelaire et François Coppée ne pouvaient travailler qu’entourés de chats – comme Huysmans. Léon Cladel écrivait en sabots avec des chiens dans un grenier, et pour trouver ses idées, il marchait par intervalles, accompagné de sa meute. Enfin, pendant qu’ils écrivaient : Alphonse Daudet souriait avec malice ; Emile Zola parlait ses phrases tout haut, Edmond de Goncourt agitait ses lèvres comme s’il mangeait ; Jules Lemaître caressait sa moustache de sa main gauche ; Henri de Bornier se grattait la tête ; Emile Bergerat sifflait ; E. Renan regardait la paume de sa main comme pour y chercher l’inspiration ; Villiers de l’Isle-Adam dessinait entre chaque phrase ; Charles Le Goffic dictait ses articles à sa femme au milieu des piles de livres en fumant la pipe ; Anatole Le Braz travaillait silencieux devant son bureau à l’exemple d’un fonctionnaire appliqué, mais quand il faisait ses cours, il se promenait dans sa classe, s’arrêtant par instants quand il s’agissait pour lui de mieux fixer l’attention de son auditoire…</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

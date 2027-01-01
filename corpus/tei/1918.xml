@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1918</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1918</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Mars</head>
+					<div type="section2" xml:id="div2">
+						<head style="T_2" subtype="level2">Anonyme, « M. Jean Richepin à l’honneur », <hi style="typo_Italique" rend="italic">Le Carnet de la semaine</hi>, 3 mars 1918, p. 7.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">C'est donc M. Jean Richepin qui recevra le Maréchal Joffre à l’Académie Française. M. Maurice Barrès va être jaloux. M. Jean Richepin, lui, est fort content. La réception du Maréchal fera certainement le maximum, et, beaucoup plus que devant le public des « Annales », l’auteur du <hi style="typo_Italique" rend="italic">Chemineau</hi> trouvera une occasion de faire valoir ses qualités oratoires. S’exprimera-t-il sur le mode prosaïque, ou bien, en dépit des traditions académiques, sur le mode lyrique ? Si M. Jean Richepin parle en vers sous le prétexte qu’il est poète, il faudra donc que Joffre parle par la bouche des canons, sous cet autre prétexte qu’il est maréchal !</p>
+						<p style="txt_Normal">Les voix se rencontrèrent toutes sur le plus grand nom de la plus grande guerre.</p>
+						<p style="txt_Normal">— C’est que Galieni est mort, dit un des votants. On sait qu’un bulletin désigna Foch. La presse a parlé à ce propos de plaisanterie. Nous croyons savoir que ce vote avait valeur d’opinion, sinon stratégique du moins politique. Mais lequel parmi les a immortels », a commis cette entrave à l’union sacrée de l’élection ?</p>
+						<p style="txt_Normal">L’amusant serait que ce fut M. Jean Richepin lui-même, que le seul hasard du roulement a voué à l’honneur de recevoir le Maréchal Joffre.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div3">
+					<head style="T_1" subtype="level1">Septembre </head>
+					<div type="section2" xml:id="div4">
+						<head style="T_2" subtype="level2">Pierre S., « Les cours de M. Jean Richepin », <hi style="typo_Italique" rend="italic">Les Annales politiques et littéraires</hi>, 15 septembre 1918, p. 6.</head>
+						<p style="txt_Normal" rend="TEI_local_centre_gras">L’Âme Américaine </p>
+						<p style="txt_Normal" rend="TEI_local_centre_gras">A travers quelques-uns de ses poètes, penseurs et écrivains.</p>
+						<p style="txt_Normal">La série de M. Jean Richepin excite une vive curiosité : Elle est tout entière consacrée à nos amis d'Amérique. L'éminent poète à travers l'histoire et la littérature américaines veut montrer la formation lente de cette race qui a commencé par les Peaux-Rouges et s'épanouit magnifiquement dans le héros d'aujourd'hui.</p>
+						<p style="txt_Normal">Nous n'avons plus le choix d'ignorer les événements qui ont forme leur caractère et leur génie particulier. Tout de l'Amérique nous devient cher, et dans la promenade merveilleuse que M. Jean Richepin nous fera faire à travers leurs philosophes, leurs poètes, leurs écrivains, leurs grands hommes, nous reconnaîtrons les signes précurseurs de l'Américain d'aujourd'hui que nous avions pressenti, en mêlant jadis noire fortune à la sienne et qui, aujourd'hui, dans un élan inouï, vient au champ d'honneur mêler son sang au nôtre.</p>
+						<p style="txt_Normal">Voici l'ordre de ces conférences qui auront lieu le mercredi à partir du 20 novembre.</p>
+						<p style="txt_Normal">I. La vieille terre des Peaux-Rouges, le Dernier des Mohicans, de Fenimore Cooper à Longfellow.</p>
+						<p style="txt_Normal">II. La mêlée des races depuis le XVIIIe jusqu'au XXe siècle.</p>
+						<p style="txt_Normal">III. La guerre de l'Indépendance et la nation constituée.</p>
+						<p style="txt_Normal">IV. Le premier Américain type : Ben-jamin Franklin. </p>
+						<p style="txt_Normal">V. La case de l'oncle Tom, les Poètes antiesclavagistes. </p>
+						<p style="txt_Normal">VI. Le grand romancier Nathaniel Hawthorne. </p>
+						<p style="txt_Normal">VII. Le philosophe-poète Emerson. </p>
+						<p style="txt_Normal">VIII. Les humoristes : d'Irving à Marc Twain. </p>
+						<p style="txt_Normal">IX. La Californie : Bret Harte et le Klondike Jack London. </p>
+						<p style="txt_Normal">X. Edgar Poe. L'exilé de l'art pour l'art.</p>
+						<p style="txt_Normal">XI. Le prophète de la Démocratie : Whitmann.</p>
+						<p style="txt_Normal">XII. Le dernier métaphysicien de l'Amérique : William James.</p>
+						<p style="txt_Normal">XIII. La Femme américaine.</p>
+						<p style="txt_Normal">XIV. Poètes d'hier, d'aujourd'hui, de demain. </p>
+						<p style="txt_Normal">XV. Les trois grands Présidents : Washington, Lincoln et Wilson. La nouvelle Atlantide.</p>
+						<p style="txt_Normal">M. Jean Richepin qui parle parfaitement l'anglais, est plongé tout le jour dans des bouquins anglais — ou plutôt américains. — Il découvre des chefs-d'œuvre et y prend un plaisir infini... Un plaisir moindre évidemment que celui qu'il donnera à son auditoire par sa parole évocatrice.</p>
+						<p style="txt_Normal">Ces conférences paraîtront toutes dans le Journal de l'Université. Toutes les poésies, toutes les pages d'auteurs célèbres lues par M. Jean Richepin, seront données dans le texte original, c'est-à-dire en anglais avec la traduction en regard... Cela sera une excellente leçon d'anglais — dans un temps où tout le monde doit apprendre et savoir cette langue désormais mondiale et cela donnera au journal un intérêt original et classique.</p>
+						<p style="txt_Normal">PIERRE S.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div5">
+					<head style="T_1" subtype="level1">Octobre</head>
+					<div type="section2" xml:id="div6">
+						<head style="T_2" subtype="level2">« La débâcle touranienne », <hi style="typo_Italique" rend="italic">Mercure de France</hi>, 16 octobre 1918, p. 765.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Autrefois, M. Jean Richepin se vantait volontiers de son origine touranienne. C’est fini maintenant. Devenu poète national sans avoir de grands dons – et combien il faut l’en louer – pour la poésie officielle, le poète de <hi style="typo_Italique" rend="italic">la Chanson des gueux </hi>chante aujourd’hui « l’obstiné poilu », fait rimer plusieurs fois dans un quart d’heure « monde » avec « bête immonde », bref, il s’ennuye. Où est le temps – heureux âge – où il pouvait en toute innocence du cœur et croyant la chose possible parler dans un poème de « squelettes de phallus ». On était fort comme un Turc. Aujourd’hui il vaut mieux parler d’autre chose. La double défaite des Bulgares Turcomans et des Turcs de Palestine a ôté tout son charme à l’origine touranienne. Il n’y a plus qu’un académicien qui conserve quelque indulgence pour la Turquie, c’est M. Pierre Loti qui évoque parfois non sans plaisir Azyadé et d’autres fantômes d’Orient.</p>
+					</div>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

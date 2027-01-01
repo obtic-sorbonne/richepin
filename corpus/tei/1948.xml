@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1948</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1948</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Juillet</head>
+					<div type="section2" xml:id="div2">
+						<head style="T_2" subtype="level2">Judex, « L’homme du jour : Jean Richepin » <hi style="typo_Italique" rend="italic">La Gazette provençale</hi>, 10 juillet 1948, p. 2.</head>
+						<p style="txt_Normal">Jean Richepin est né à Médéa (Algérie), en 1849. Grand poète, il a chanté les clochards, les vagabonds, les truands dans son immortelle « Chanson des Gueux ». Cet ouvrage contient des vers superbes, harmonieusement ciselés.</p>
+						<p style="txt_Normal">Ami des bêtes, Jean Richepin a indu dans sa « Chanson des Gueux », des poèmes propres à tirer des larmes au lecteur le plus endurci. Citons notamment celui ayant pour titre : « Mon petit toutou ».</p>
+						<p style="txt_Normal">Parmi ses autres recueils lyriques citons : « Les Blasphèmes », « La Mer ».</p>
+						<p style="txt_Normal">Romancier puissant, il est l’auteur de « La Glu » « Miarka », tandis que comme auteur dramatique il a composé « Nana Sahib », « La Martyre », « Par le Glaive » et enfin son fameux « Chemineau »</p>
+						<p style="txt_Normal">Jean Richepin, membre de l'Académie Française en 1908, est mort en 1922.</p>
+					</div>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

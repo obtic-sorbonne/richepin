@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1878</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1878</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Mars</head>
+					<div type="section2" xml:id="div2">
+						<head style="T_2" subtype="level2">Arvède Barine, « Lettres parisiennes de M. Emile Zola », <hi style="typo_Italique" rend="italic">La Revue politique et littéraire</hi>, 9 mars 1878, p. 849-853.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">[…]</p>
+						<p style="txt_Normal">{852}</p>
+						<p style="txt_Normal">A la suite de M. Coppée et dans la même direction, M. Zola place deux des derniers venus parmi les jeunes poêtes, M. Maurice Bouchor, qu’il met en garde contre sa trop grande facilité, et M. Jean Richepin, qui lui inspire les curieuses réflexions qu’on va lire sur l’emploi de l'argot et les expressions brutales :</p>
+						<p style="txt_Normal">« Le livre (de M. Richepin), <hi style="typo_Italique" rend="italic">la Chanson des Gueux</hi>, est au fond très-remarquable. Richepin s’y montre réaliste déterminé, ne reculant pas devant les mots crus et appelant les choses laides par leur nom. Quelques pièces sont même écrites, par places, en argot. Je dois dire que ce sont celles qui me plaisent le moins. Il me semble que Richepin se donne trop de peine pour être peuple.</p>
+						<p style="txt_Normal">« Pour peindre le peuple, il faut avant tout de la bonhomie. Il est trop clair que chez Richepin les détails grossiers ne découlent pas du fond même du sujet ; ils sont introduits pour l’effet.</p>
+						<p style="txt_Normal">« Là est le danger pour l’école réaliste. Dans le mouvement naturaliste qui est en train de s’accomplir, on prend souvent la grossièreté pour la vérité. Une note criarde n’est pas toujours une note juste. Au contraire, pour peindre nos classes inférieures, il faut beaucoup de mesure et d’harmonie. C’est pourquoi Richepin, qui se donne pour un réaliste, me fait plutôt l'effet d’un romantique. Ses « gueux » appartiennent à Callot plus qu’à la vie contemporaine... Je voudrais lui voir plus de souci de la vérité. »</p>
+						<p style="txt_Normal">On sait à présent à quoi s’en tenir sur ce que M. Zola ne veut pas. Ce qui suit explique non moins clairement ce qu’il {853} veut et ce qu’il attend avec confiance, en dépit des quelques phrases pessimistes que nous avons relevées au début :</p>
+						<p style="txt_Normal">« La vie réelle commence visiblement à fournir aux poètes une nouvelle poésie, C’est une grande faute de penser que poésie signifie mensonge. Je suis convaincu qu’il surgira un mute qui extraira du milieu contemporain une large formule poétique. Une blanchisseuse sur son radeau ; un jardin public rempli de promeneurs ; un forgeron, là où résonne le bruit du marteau ; le départ d’un train de chemin de fer, et jusqu’à un marché, avec ses marchandes et ses revendeuses à la toilette, — tout ce qui vit, tout ce qui nous entoure peut devenir un sujet de poésie. Pour accomplir cette transformation, il suffira qu’un poêle de génie invente une nouvelle langue poétique. La forme paraît être l’obstacle à surmonter. Actuellement, on ne s’est pas encore décidé à employer certains mots. Coppée est trop timide, et Richepin trop hardi. Quand l’instrument sera trouvé, la poésie réaliste triomphera. »</p>
+						<p style="txt_Normal">[…]</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div3">
+					<head style="T_1" subtype="level1">Septembre</head>
+					<div type="section2" xml:id="div4">
+						<head style="T_2" subtype="level2">Paul Bourget, « La Genèse du roman contemporain » <hi style="typo_Italique" rend="italic">La Vie littéraire</hi>, 5 septembre 1878, p. 1.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Ivresse profonde, et dont la Restauration fut le réveil. J’ai dit ici même, à propos de Musset, que la nostalgie de la bataille jeta les jeunes cœurs dans le romantisme. On a dit que c’était le libéralisme en littérature, on aurait dû dire le bonapartisme au sens de ce mot, en ces temps lointains où le culte de la colonne et de la révolution ne faisait qu’un. Ce fut une seconde lampée de vin moins ardente que la première, mais encore bien chaude, car elle incendia toutes les têtes. Les Jeune-France méritaient vraiment ce beau nom, aujourd’hui ridicule, comme le devient, par une étrange fatalité, tout ce qui nous rappelle un enthousiasme dissipé. Les gens de 1830 se mirent tout simplement à inventer la littérature. Eux aussi, se virent colossaux. Richepin a dit spirituellement de lui et de ses amis : « Nous avons l’air de notre buste. » Boutade aujourd’hui, conviction alors, et conviction qui exaltait les facultés en les exaspérant. Les journalistes qui reprochent son orgueil au dernier grand survivant de cette période, M. Victor Hugo, devraient aussi lui reprocher la date de sa naissance. Cette sorte de confiance énorme en sa propre personne —justifiée ici par une incroyable durée de succès — est une des conditions du génie. Il en est de l’intelligence comme de certains fusils : il faut viser trop haut pour toucher juste.</p>
+					</div>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

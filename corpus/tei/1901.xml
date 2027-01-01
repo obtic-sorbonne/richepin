@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1901</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1901</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Avril</head>
+					<div type="section2" xml:id="div2">
+						<head style="T_2" subtype="level2">Strapontin, « A l’Olympia : <hi style="typo_Italique" rend="italic">L’Impératrice</hi> »<hi style="typo_Italique" rend="italic">,</hi>
+							<hi style="typo_Italique" rend="italic">Le Gil Blas</hi>, 8 avril 1901, p. 4.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Jamais on n'a vu plus brillante réunion d'élégances parisiennes qu'à l'Olympia, où l'œuvre d'un poète et d'un musicien prestigieux était applaudie par une chambrée véritablement unique. Le scénario de Jean Richepin, sur lequel Paul Vidal a écrit une musique exquise, où les trouvailles de rythme abondent à chaque page, justifie d'ailleurs tous les enthousiasmes.</p>
+						<p style="txt_Normal">C'est une fable byzantine d'une invention à la fois magnifique et primitive, d'un décor somptueux et raffiné, une légende d'Orient où le merveilleux asiatique s'allie à la fantaisie naïve du moyen-âge, un conte de Milet qui serait transposé par l'imagination d'un trouvère.</p>
+						<p style="txt_Normal">Prestiges de sorcellerie, langueurs et passions d'impératrice, rêves de volupté païenne, toutes les richesses et toutes les grâces de la poésie sont accumulées en ces trois tableaux qui se déroulent devant nous avec une magnificence inouïe de décor et de figuration.</p>
+						<p style="txt_Normal">Impossible d'imaginer sujet plus poétique et plus intéressant que celui de ce merveilleux ballet : Psellias et Myrrha sont tombés dans une profonde misère ; tous deux sont désespérés, ils sont accablés par l'adversité persistante, quand ils sont abordés par une vieille sorcière à laquelle ils racontent leur misère et qui s'intéresse à leur triste sort. Au même moment, des trompettes retentissent ; des soldats paraissent ; ils escortent un coffre plein d'or que l'impératrice fait promettre à celui qui parviendrait à la guérir de son incurable ennui. Cette richesse excite bien des convoitises ; c'est à qui s'efforcera de la gagner. La sorcière en donne les moyens mystérieux à Psellias, qui, malgré l'opposition de Myrrha va tenter la conquête de ce trésor.</p>
+						<p style="txt_Normal">Au deuxième tableau, nous sommes dans le parloir de l'Impératrice. Elle est toujours rongée par une affreuse mélancolie ; tous ses gens sont désespérés de cette tristesse. Psellias parait, en bizarre équipage, monté sur une autruche. Il se fait fort, dit-il, d'égayer l'impératrice. Et cela grâce à une herbe magique dont lui a fait don la sorcière. Il en montre les effets comiques sur le chef des gardes, qui, après l'avoir respirée, se livre aux contorsions les plus burlesques, sur le chef des eunuques, auquel des désirs viennent aussitôt et qui se jette sur une des suivantes de l'Impératrice. Celle-ci, pour la première fois, rit aux éclats. Pselias lui fait à son tour respirer l'herbe magique. C'est soudain une femme nouvelle : ardente amoureuse, elle s'éprend de Psellias et le suit jusque dans la ville.</p>
+						<p style="txt_Normal">Et le troisième tableau nous la montre parmi les gens du port. Ivre de l'herbe magique, éprise de celui qui l'a guérie de sa tristesse, elle boit, danse et chante. Mais Myrrha, l'amante délaissée, survient. Elle devine la rivale dans cette femme superbe et somptueusement paré, qui ne quitte plus Psellias.</p>
+						<p style="txt_Normal">Elle se venge cruellement en la frappant d'un coup d'épée arrachée aux mains d'un garde.</p>
+						<p style="txt_Normal">Et le ciel se teinte de rouge, une aube sanglante apparait en même temps que le sang ruisselle des blessures faites à l'impératrice.</p>
+						<p style="txt_Normal">Telle est, narrée avec trop de sécheresse, cette fable exquise conçue par le génie d'un grand poète. Mais ce qu'il faudrait pouvoir indiquer, ce sont tous les détails charmants, les trouvailles gracieuses qui abondent dans ces trois tableaux qui ont soulevé d'enthousiasme le public d'élite accouru pour assister à ce spectacle sensationnel.</p>
+						<p style="txt_Normal">L'interprétation est de premier ordre. M. Paul Franck devient l'un des mimes les plus remarquables de ce temps ; sa lutte imaginaire avec le sanglier dans la mort d'Adonis est ce qu'on peut rêver de plus impressionnant ; et l'entrée d'Otero, chapée d'or et d'argent, mîtrée de gemmes précieuses, avec sa démarche lente et hautaine, ton visage d'une immobilité hiératique. Et sa mort, à l'aube sanglante, dans la gloire du matin, alors que la pourpre de ses mains blessées et de sa chair immolée parle poignard d'une rivale, saigne glorieusement, en même temps que saigne dans le ciel la triomphante aurore ! C'est un poème inoubliable.</p>
+						<p style="txt_Normal">STRAPONTIN.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div3">
+					<head style="T_1" subtype="level1">Mai</head>
+					<div type="section2" xml:id="div4">
+						<head style="T_2" subtype="level2">Georges Bans, « L’Impératrice », <hi style="typo_Italique" rend="italic">La Critique</hi>, 5 mai 1901 p.72.</head>
+						<p style="txt_Normal">C’est un bien drôle de temps que celui où les directeurs de théâtres nous conduisent. Voilà qu’ils affichent les noms des interprètes en lettres doubles du titre de la pièce. Les traditions s’en vont avec la venue des nouvelles étoiles. À l’Olympia, le nom d’Otéro s’étale immense, scandaleusement prometteur, sous le titre de la pantomime de Jean Richepin, <hi style="typo_Italique" rend="italic">L’Impératrice</hi>.</p>
+						<p style="txt_Normal">Merveilleusement montée, avec un luxe digne de l’époque, avec des costumes et des décors magnifiques, cette pantomime où l’on chante et où l’on est obligé de promener des pancartes explicatives, contient de belles choses et semble plutôt un scénario d’opéra abandonné.</p>
+						<p style="txt_Normal">Il y a un épisode charmant, celui où le bon jeune homme qui a entrepris de distraire l’impératrice de Bysance, arrive au palais monté sur une autruche de carton qui ressemble terriblement à madame l’oie de Jean Véber. Grâce à la menthe magique, il sèmera l’amour sur son passage et déchainera les passions violentes. L’impératrice (M<hi style="typo_Exposant" rend="sup">lle</hi> Otéro) payera de sa vie une minute de folie érotique dansée superbement près du corps de son amant (M. Paul Franck).</p>
+						<p style="txt_Normal">La partition n’est malheureusement pas à la hauteur des passions représentées. Il n’y a guère à retenir qu’une valse et l’entrée de trompettes du premier acte. Au troisième tableau, dans le port de Bysance, il y a une réminiscence des clochettes et des lointains de <hi style="typo_Italique" rend="italic">Napoli</hi> de Charpentier, inconcevable chez Paul Vidal.</p>
+						<p style="txt_Normal">Georges Bans.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div5">
+					<head style="T_1" subtype="level1">Juillet</head>
+					<div type="section2" xml:id="div6">
+						<head style="T_2" subtype="level2">Anonyme, « Un procès nécessaire », <hi style="typo_Italique" rend="italic">Le Monde artiste</hi>, 28 juillet 1901, p. 477-478.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Un procès est engagé par M. Jean Richepin contre l’auteur-directeur américain bien connu M. David Belasco. Voici quelques renseignements sur cette curieuse affaire.</p>
+						<p style="txt_Normal">M. Belasco, de passage à Paris l'année dernière, avait chargé M. Richepin d'écrire pour lui une pièce sur la vie de la Du Barry. D'après le contrat, l'œuvre devait être produite avant le 1er janvier 1901.</p>
+						<p style="txt_Normal">{478}</p>
+						<p style="txt_Normal">M. Richepin s'exécuta et expédia l'œuvre commandée dans les délais voulus. La pièce déplut à M. Belasco, qui, aussitôt après l'avoir lue, la renvoyait à M. Richepin en lui donnant par lettre les raisons de son refus. Mais M. Belasco avait promis une Du Barry quelconque à l'actrice américaine Mlle Leslie Carter, et il se mit à écrire la pièce lui-même, qui est maintenant terminée et prête à entrer en répétitions.</p>
+						<p style="txt_Normal">A cette nouvelle, M. Richepin a chargé son <hi style="typo_Italique" rend="italic">attorney</hi> (avoué) de New-York, de notifier à M. Belasco que, s'il ne lui fait pas tenir immédiatement cinq cents dollars, comme compensation pour non-exécution de contrat, il le citera devant les tribunaux, et qu'en outre il lui fera faire défense de produire aucune pièce sur la vie de Mme Du Barry.</p>
+						<p style="txt_Normal">L'affaire en est là. M. Belasco a fait annoncer dans les journaux que rien ne pourra arrêter la première représentation de son œuvre, fixée aux premiers jours d'octobre. Le sans-gène américain est vraiment extraordinaire.</p>
+						<p style="txt_Normal">Il serait trop facile, après avoir lu une pièce, d'en écrire une autre sur le même sujet et d'en supputer les bénéfices !</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div7">
+					<head style="T_1" subtype="level1">Septembre </head>
+					<div type="section2" xml:id="div8">
+						<head style="T_2" subtype="level2">Un indiscret, « Griffes et sourires, le cas de M. Rostand », <hi style="typo_Italique" rend="italic">Le Figaro</hi>, 26 septembre 1901, p. 1.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews</p>
+						<p style="txt_Normal">[…]</p>
+						<p style="txt_Normal">De ce fait, que d'exemples ne constatons-nous pas ? Pour n'en citer qu'un seul parmi les plus illustres, Jean Richepin, qui fut à juste titre une manière de roi de Paris se, vit, du jour au lendemain, pour un insuccès qui ne prouvait rien contre sa gloire, jeté à bas de son trône par ceux-là mêmes qui le lui avaient bâti. Pourquoi ? Ne demeure-t-il pas l'auteur, de la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>, des <hi style="typo_Italique" rend="italic">Caresses</hi>, des <hi style="typo_Italique" rend="italic">Blasphèmes</hi> et de ce roman — un pur chef-d'œuvre — j'ai cité <hi style="typo_Italique" rend="italic">Madame André</hi> ? Qu'importe au créateur du <hi style="typo_Italique" rend="italic">Flibustier</hi>, de la <hi style="typo_Italique" rend="italic">Glu</hi>, du <hi style="typo_Italique" rend="italic">Chemineau</hi>, la déception passagère d'un échec ?</p>
+					</div>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

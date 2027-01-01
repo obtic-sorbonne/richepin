@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1946</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1946</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Eugène Berteaux, « Comment la <hi style="typo_Italique" rend="italic">Fille à l’Ourse</hi> prit le chemin de l’Opéra-Comique, <hi style="typo_Italique" rend="italic">En ce temps-là, souvenirs</hi>, Editions du Bateau ivre, 1946, p. 76-79.</head>
+					<p style="txt_Normal">En décembre 1931, l’honneur et la joie du cœur m’étaient échus d’avoir à parler, à quelques jours d’intervalle, en Sorbonne, au Conservatoire, puis à la « radio », du solide et très coloré compositeur Alexandre Georges que ses célèbres <hi style="typo_Italique" rend="italic">Chansons de Miarka</hi>, extraites de la pittoresque « Fille à l’Ourse » de Jean Richepin, mirent en vedette dès leur sensationnelle apparition.</p>
+					<p style="txt_Normal">A la Sorbonne – où, en ce même amphithéâtre {77}Descartes, trente-huit ans plus tôt, ma déconfiture de « recalé au bachot » s’était étalée – il s’agissait de commenter pour le public du Quartier Latin une suite de « lieds » tirés précisément par Alexandre Georges de la saisissante « Promenade Franciscaine » d’Émile Vitta, curieux et puissant poète, mis en excommunication majeure par certains pontifes de l’Académie, défenseurs outranciers de la morale « laïque et obligatoire », mais que divers critiques littéraires, demeurés probes et indépendants, n’eurent peut-être pas tort de dénommer « le François Villon de nos jours »… Je sais bien que d’autres analystes plus influençables se complurent à gratifier de la même et insigne appellation le bon Jehan Rictus, lui aussi libertaire spiritualiste, que Francis Carco, incomparable en habilité poétique, s’empressa de pasticher… Histoires de filiations plus ou moins cachées et rivalités officieusement entretenues par la <hi style="typo_Italique" rend="italic">Revue des Deux Mondes</hi> de René Doumic, dit « le glacial intègre »… Revenons donc à Alexandre Georges puis à <hi style="typo_Italique" rend="italic">Miarka</hi>, sa fée bienfaitrice quoique par instants maussade, ainsi qu’il arrive parfois.</p>
+					<p style="txt_Normal">Au Conservatoire, j’avais été flatteusement chargé par le loyal et chaleureux Alfred Bruneau qui, cette année-là présidait le « Salon des Musiciens français », de louanger l’éminent illustrateur musical de cette sauvage et bohémienne <hi style="typo_Italique" rend="italic">Miarka</hi> à l’occasion de la séance annuelle de l’Association. Le concert avait pour but de fêter le nouvel octogénaire {78} que je revois encore, parfaitement heureux d’assister à sa propre apothéose comme en témoignaient ses yeux bleus et candides, regard exprimant son étonnement et sa reconnaissance envers la Providence d’être arrivé, sans dégâts physiques, à additionner pour la quatrième fois ses vingt printemps. Henri Busser et moi, nous l’avions installé, malgré ses réticences de modestie, au centre de la scène exiguë de la vieille Salle au décor pompéien, au milieu de l’orchestre, face à ses auditeurs ; et sa confusion émue était touchante alors qu’il recevait sur ses épaules de grand gars du Nord, robuste tel un chêne antique, des gerbes de fleurs à lui prodiguées dans un enthousiasme unanime parce que pleinement mérité et parce que tout le monde l’aimait.</p>
+					<p style="txt_Normal">Ce « don quichottiste » et doux Alexandre Georges était réellement un artiste d’exception en ce sens qu’une noire série de hasards néfastes et d’imprévus hostiles ne purent jamais avoir raison de sa charmante bonne humeur et de cet imperturbable optimisme nourri de confiance en la vie et de croyance en l’au-delà, apanage des vrais forts.</p>
+					<p style="txt_Normal">Au temps heureux de la « Closerie des Lilas » dont j’ai tenté de fixer le souvenir en ce même recueil de plus ou moins lointaines évocations, j’avais conçu l’ambition de parfaire, « en amateur », mes chancelantes connaissances musicales et de m’initier aux secrets de l’harmonie et du contrepoint. Né à Saint-Quentin, mon père était l’ami et {79} le presque compatriote d’Alexandre Georges qui, lui, avait vu le jour à Arrasa. Le professeur souhaité était tout indiqué… Chaque samedi matin, c’était le long et agréable trajet pédestre de la rive gauche à la rive droite, du boulevard Montparnasse à la rue du Rocher, pour la leçon, et la correction de mes « bases chiffées » - méthode de Niedermeyer à coup sûr moins aride que celle de l’établissement officiel de la rue du Faubourg Poissonnière.</p>
+					<p style="txt_Normal">« -Vois-tu bien, me répétait le pourtant indulgent et patient Alexandre Georges, tu ne parviendras jamais à m’apporter un devoir correct</p>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>

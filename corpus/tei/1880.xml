@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" change="metopes_edition">
+	<teiHeader>
+		<fileDesc>
+			<titleStmt>
+				<title type="main">1880</title>
+			</titleStmt>
+			<editionStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<edition>
+					<date>2023-04-25+02:00</date>
+				</edition>
+			</editionStmt>
+			<publicationStmt xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<publisher/>
+				<ab type="papier">
+					<dimensions>
+						<dim type="pagination"/>
+					</dimensions>
+					<date/>
+				</ab>
+				<idno type="book"/>
+				<ab type="lodel">
+					<date/>
+				</ab>
+			</publicationStmt>
+			<sourceDesc>
+				<p>COMMONS/Métopes : 1.0</p>
+			</sourceDesc>
+		</fileDesc>
+		<encodingDesc>
+			<editorialDecl>
+				<normalization rendition="notes">
+					<p rendition="note" select="restart"/>
+					<p rendition="table" select="restart"/>
+					<p rendition="annexe" select="restart"/>
+					<p rendition="floatingText" select="restart"/>
+				</normalization>
+			</editorialDecl>
+		</encodingDesc>
+		<profileDesc>
+			<langUsage>
+				<language ident=""/>
+			</langUsage>
+		</profileDesc>
+		<revisionDesc>
+			<listChange>
+				<change type="creation" when="2023-04-25">XML-TEI file creation</change>
+			</listChange>
+		</revisionDesc>
+	</teiHeader>
+	<text xml:id="text">
+		<front>
+			<titlePage xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink">
+				<docTitle>
+					<titlePart style="T_3_Article" type="main">1880</titlePart>
+				</docTitle>
+			</titlePage>
+		</front>
+		<body>
+			<div xmlns:mml="http://www.w3.org/1998/Math/MathML" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xlink="http://www.w3.org/1999/xlink" type="chapitre" xml:id="mainDiv">
+				<div type="section1" xml:id="div1">
+					<head style="T_1" subtype="level1">Février</head>
+					<div type="section2" xml:id="div2">
+						<head style="T_2" subtype="level2">Dancourt, « Courrier de Paris », <hi style="typo_Italique" rend="italic">La Gazette</hi>, 6 février 1880, p. 2.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">[…]</p>
+						<p style="txt_Normal">Autre exemple, M. Jean Richepin dont les idées athées et excessives ne m’empêcheront jamais de reconnaître le grand talent d’écrivain, solide et nourri de fortes études, publia il y a trois ans, la <hi style="typo_Italique" rend="italic">Chanson des Gueux</hi>. Certes il y avait là des appels violents, des tableaux féroces. On saisit le livre, et on ne le rendit qu’après suppression, destruction, de trois ou quatre poëmes particulièrement signalés. Car il s’agissait de vers, remarquez-le. Ce n’était plus de la prose, comme <hi style="typo_Italique" rend="italic">Nana</hi>, de la prose qui s’adresse à tout le monde : il s’agissait de petits poëmes, de vers, c’est-à-dire d’une langue qui écarte et ennuie énormément de gens : qui ne s’adresse qu’à des lettrés. A telles enseignes que le premier jour l’apparition de la <hi style="typo_Italique" rend="italic">Chanson des gueux</hi>, M. Louis Veuillot, dans <hi style="typo_Italique" rend="italic">L’Univers</hi>, tout en signalant les dangereuses tendances du poëte, ne put s’empêcher d’en constater la valeur littéraire. Aujourd’hui il est impossible de se procurer <hi style="typo_Italique" rend="italic">La Chanson des Gueux </hi>dans son intégralité. La justice a prononcé : il faut se contenter de l’édition expurgée.</p>
+					</div>
+					<div type="section2" xml:id="div3">
+						<head style="T_2" subtype="level2">Léon Millot, « Chronique de la Presse », <hi style="typo_Italique" rend="italic">La Justice</hi>, 7 Février 1880, p. 3.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">[…]</p>
+						<p style="txt_Normal">La furibonde <hi style="typo_Italique" rend="italic">Gazette de France</hi>, qui s'en douterait ? se plaint que l'on ait interdit les <hi style="typo_Italique" rend="italic">diaboliques</hi> (à la cantharide) de Barbey d'Aurevilly, qu'on ait mutilé l'Arétin, qu'on ait coupé Jean Richepin, et Ch. Baudelaire, et que Mme Marc de Montifaud ait été traduite devant les polices les plus correctionnelles. Oui, Dancourt de la <hi style="typo_Italique" rend="italic">Gazette</hi> s'apitoie à la pensée que jamais, au grand jamais, on ne pourra <hi style="typo_Italique" rend="italic">proh</hi> ! <hi style="typo_Italique" rend="italic">pudor</hi> ! relire la <hi style="typo_Italique" rend="italic">Lesbos</hi> de Baudelaire, cette apologie de <hi style="typo_Italique" rend="italic">Mlle Giraud ma femme</hi> avant la lettre et que certaine pièce de Richepin, frappée par la justice, soit perdue pour la postérité.</p>
+						<p style="txt_Normal">Nous partageons les regrets de Dancourt ; malheureusement cet accès de libéralisme inattendu n'est qu'à fleur de peau. C'est pour demander des poursuites contre <hi style="typo_Italique" rend="italic">Nana</hi> qu'il plaint Baudelaire, Mme Marc de Montifaud et Richepin.</p>
+						<p style="txt_Normal">[…]</p>
+					</div>
+					<div type="section2" xml:id="div4">
+						<head style="T_2" subtype="level2">Christian de Trogoff, « Courrier des théâtres », <hi style="typo_Italique" rend="italic">Le Corsaire</hi>, 23 février 1880, p. 4.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Une bonne nouvelle pour les délicats : Notre collaborateur Jean Richepin vient de terminer un grand drame en cinq actes, en vers, qui sera joué l'hiver prochain à l'Odéon.</p>
+						<p style="txt_Normal">Bon début pour M. de La Rounat.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div5">
+					<head style="T_1" subtype="level1">Octobre</head>
+					<div type="section2" xml:id="div6">
+						<head style="T_2" subtype="level2">Arthur Meyer, « L’heure de l’absinthe », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 30 octobre 1880, p. 1.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal"/>
+						<p style="txt_Normal">[…]</p>
+						<p style="txt_Normal">Cinq heures. Au café Américain, MM. Chapron, Richepin, Silvestre, causent autour de la même table.</p>
+						<p style="txt_Normal">M. Chapron a de l'esprit, mais il a surtout une malignité qu'il sertit dans un style très précieux. Les phrases sont travaillées et rendues bizarres à plaisir par un mélange de tournures propres aux vieux écrivains et d'expressions modernes – ou futures. La philosophie de M. Chapron est celle de M. Prudhomme. Il fait profession, avec un talent excessif, de préférer à une artiste la ménagère qui ravaude les bas de ses enfants. Il n'aime plus les femmes, et cela lui donne un air blasé qui sied. Pour M. Richepin, il s'étudie à être journaliste et il essaie de se débarrasser de la toge universitaire dont il reste toujours un pan pour la doublure de son veston. Affectant un langage souvent mâtiné d'argot, il ne peut, à son regret, dissimuler tout à fait le normalien Richepin qui était sans doute un habile en vers latins. Il se permet le hiatus et éveille l'idée d'un professeur de rhétorique avec un faux nez. Il est l'auteur d'un livre qui promettait un grand poète et le donnait presque : <hi style="typo_Italique" rend="italic">La Chanson des gueux. </hi>On le retrouvera quelque jour.</p>
+					</div>
+				</div>
+				<div type="section1" xml:id="div7">
+					<head style="T_1" subtype="level1">Novembre</head>
+					<div type="section2" xml:id="div8">
+						<head style="T_2" subtype="level2">Tout-Paris, « M. Barbey d’Aurevilly », <hi style="typo_Italique" rend="italic">Le Gaulois</hi>, 16 novembre 1880, p 1.</head>
+						<p style="txt_Normal" rend="TEI_localRetroNews">Ce document est extrait du site RetroNews.</p>
+						<p style="txt_Normal">Au cirque d'Eté, les samedis soirs, vous le rencontrerez en cravate rouge brodée d'or, sa redingote pincée à la taille, ses gants à côtes moulant sa main de patricien. Son pantalon de tricot blanc rayé d'une bande de soie vert tendre ou rose pale, braquant sur les jambes de Mlle Océana ou sur la taille svelte de Mme Elisa un jumelle de capitaine de vaisseau ; « mon canon Krupp », dit-il plaisamment. Sa figure, basanée comme celle d'un Maure, est largement coupée d'une moustache de bachi-bouzouk, et, s'il soulève son chapeau pour saluer un spectateur qui passe devant lui en gagnant sa place, le regard stupéfié de la voisine, s'aperçoit que la coiffe du chapeau est, elle aussi, d’un rose exquis. Et cependant il cause haut, darde des mots comme des flèches – porte à sa bouche la corne de cerf qui termine sa mince cravache, celle de ses cannes qu’il appelle plaisamment « sa femme » – corne de cerf autour de laquelle s’enroule un anneau d’argent timbré de son blason symbolique : deux barbeaux d’azur sur champ de sable. Inoubliable apparition qui fait se retourner la badauderie vulgaire, et aussi le véritable lettré qui reconnaît un des princes de la critique et du roman, dans le dandy cambré sur sa stalle et suivant avec passion : les cabrioles de ces acrobates aux maillots bariolés. « Ils font avec leur corps ce que nous faisons avec nos phrases, dit-il à l'ami qui l'accompagne, et qui d'ordinaire est Octave Uzanne, le bibliophile délicat, ou Jean Richepin, un poète qu'il aime, autant pour son talent que pour sa préoccupation du dandysme.</p>
+					</div>
+				</div>
+			</div>
+		</body>
+	</text>
+</TEI>
