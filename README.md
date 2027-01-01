@@ -1,6 +1,6 @@
 # Richepin — Réception critique de Jean Richepin (1849-1926)
 
-Consulter le corpus en ligne : obtic-sorbonne.github.io/richepin ». 
+Consulter le corpus en ligne : [obtic-sorbonne.github.io/richepin](https://obtic-sorbonne.github.io/richepin/) 
 
 Corpus, annotations et expériences consacrés à la réception critique de Jean Richepin. Le corpus réunit près de 700 textes critiques parus dans la presse, rassemblés dans le cadre de la thèse de Justine Richard (Université de Caen Normandie, 2024). L'épisode de *La Chanson des gueux* (1876) y est représenté par 68 textes.
 
